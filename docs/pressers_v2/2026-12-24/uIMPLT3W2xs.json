@@ -1,0 +1,105 @@
+{
+  "video_title": "Jonathan Kuminga Postgame Interview After Win Against Milwaukee Bucks | 12.23.26",
+  "speakers_seen": [
+    "Jonathan Kuminga",
+    "Meghan McPeak"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jonathan Kuminga",
+      "speakers": [
+        "Unidentified reporter",
+        "Jonathan Kuminga"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Jonathan Kuminga on breaking the Timberwolves' three-game losing streak",
+      "names_mentioned": [],
+      "excerpt": "we lost three in a row and that's not really like us",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "JK, you guys are able to snap that three-game losing streak. The Bucks did not make this easy on you. They put a lot of pressure down the stretch. What was it mentally that you guys needed to check into to finish this game?"
+        },
+        {
+          "speaker": "Jonathan Kuminga",
+          "text": "First of all, they are a good team. Anytime they have a chance to win, it's against anybody in this league. I think just the mindset, we lost three in a row and that's not really like us. We got to find a way to come over that three-game loss. So, just off the gate, we trying to play as hard as we can, run around, be all over, and I think that's how we got the win."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jonathan Kuminga on snapping the Timberwolves losing streak: We lost three in a row and that is not really like us. We had to find a way to come over that three game loss and just play as hard as we can.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga discusses the mindset required for the Minnesota Timberwolves to end their three-game losing streak after a victory against the Milwaukee Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jonathan Kuminga",
+      "speakers": [
+        "Unidentified reporter",
+        "Jonathan Kuminga"
+      ],
+      "timestamp": "00:39",
+      "summary_phrase": "Jonathan Kuminga on his offensive rhythm and aggressive play",
+      "names_mentioned": [],
+      "excerpt": "I just try to stay aggressive. I think it starts with the offensive rebound.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Offensively, you were able to mix it up in that first half, get inside, knock down some outside shots as well too. How much did mixing it up allow you to kind of get into a rhythm and a flow?"
+        },
+        {
+          "speaker": "Jonathan Kuminga",
+          "text": "I just try to stay aggressive. I think it starts with the offensive rebound. The more I fit into the offensive rebound, the more I get myself going. So, I just try to come off the gate and just be that spark for my teammates and help us win."
+        }
+      ],
+      "start_seconds": 39,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jonathan Kuminga on finding his rhythm: I just try to stay aggressive. I think it starts with the offensive rebound. The more I fit into the offensive rebound, the more I get myself going.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jonathan Kuminga explains how his aggressive play and offensive rebounding helped him find a rhythm during the game against the Milwaukee Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "uIMPLT3W2xs",
+  "url": "https://www.youtube.com/watch?v=uIMPLT3W2xs",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-24T03:42:41Z",
+  "duration_seconds": 68,
+  "processed_at": "2026-12-24T04:03:42Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

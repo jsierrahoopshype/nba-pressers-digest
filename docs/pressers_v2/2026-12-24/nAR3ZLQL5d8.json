@@ -10,15 +10,15 @@
       "timestamp": "00:00",
       "summary_phrase": "Luguentz Dort on the team's defensive intensity and offensive opportunities",
       "names_mentioned": [],
-      "excerpt": "just seeing some of the opportunities that we had and then I had, just going downhill",
-      "quote": "They play a certain style of defense and, just seeing the game, seeing some of the opportunities that we had and then I had, just going downhill and being able to draw contact.",
+      "excerpt": "just seeing some of the opportunities that we had and then not had, just going downhill",
+      "quote": "They play a certain style of defense and just seeing the game, seeing some of the opportunities that we had and then not had, just going downhill and being able to draw contact.",
       "text_blocks": [],
       "start_seconds": 0,
       "end_seconds": 13,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Luguentz Dort on finding offensive opportunities against the Pistons defense: I was just going downhill and being able to draw contact.",
+      "social_post": "Luguentz Dort on the Hawks offensive approach against the Pistons defense: seeing the game and going downhill to draw contact.",
       "team": "Atlanta Hawks",
       "structured": {
         "speaker_role": "player",
@@ -28,7 +28,7 @@
           "DET"
         ],
         "topics": [],
-        "context": "Luguentz Dort discusses his offensive approach and ability to draw contact against the Pistons defense.",
+        "context": "Luguentz Dort discusses the defensive style of the opponent and his team's offensive approach during the postgame press conference.",
         "best": false,
         "prompt": "47544341"
       }
@@ -37,17 +37,17 @@
       "rank": 2,
       "speaker": "Luguentz Dort",
       "timestamp": "00:30",
-      "summary_phrase": "Luguentz Dort on his focus on developing his overall game",
+      "summary_phrase": "Luguentz Dort on his commitment to improving his overall game",
       "names_mentioned": [],
       "excerpt": "I'm always trying to work on my overall game and trying my best to be at the right spot",
-      "quote": "Throughout the whole season, I'm always trying to work on my overall game and trying my best to be at the right spot and be ready for whatever I get those type of shots. Obviously, I was working on it, coach is right, and today was just a night that I had some good looks and they were falling.",
+      "quote": "Throughout the whole season, I'm always trying to work on my overall game and trying my best to be at the right spot and be ready for whatever I get those type of shots. I was working on it, coach is right, and today it was just a night that I had some good looks and they were falling. I trust my work, I work hard and I like that we as a team have a good thing going on right now where we try our best to show up every game and be consistent.",
       "text_blocks": [],
       "start_seconds": 30,
-      "end_seconds": 53,
+      "end_seconds": 67,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 2,
-      "social_post": "Luguentz Dort on his offensive rhythm: I am always trying to work on my overall game and trying my best to be at the right spot. Today was just a night that I had some good looks and they were falling.",
+      "social_score": 3,
+      "social_post": "Luguentz Dort says he trusts his work after a strong shooting night: I work hard and I like that we as a team have a good thing going on right now where we try our best to show up every game and be consistent.",
       "team": "Atlanta Hawks",
       "structured": {
         "speaker_role": "player",
@@ -56,7 +56,7 @@
           "ATL"
         ],
         "topics": [],
-        "context": "Luguentz Dort explains his focus on individual development and his comfort with his shot selection.",
+        "context": "Luguentz Dort reflects on his season-long efforts to improve his shooting consistency and his confidence in his work ethic.",
         "best": false,
         "prompt": "47544341"
       }
@@ -64,14 +64,14 @@
     {
       "rank": 3,
       "speaker": "Luguentz Dort",
-      "timestamp": "01:08",
-      "summary_phrase": "Luguentz Dort on his comfort level with the new system",
+      "timestamp": "01:14",
+      "summary_phrase": "Luguentz Dort on his comfort level with the team's system",
       "names_mentioned": [],
-      "excerpt": "now it's just get adjusted to the system and obviously get better",
-      "quote": "I'm comfortable. It's basketball at the end of the day. Been playing against a lot of the guys that I'm on the team with right now, so now it's just get adjusted to the system and obviously get better, but I'm getting comfortable day by day.",
+      "excerpt": "I'm comfortable, it's basketball at the end of the day.",
+      "quote": "I'm comfortable, it's basketball at the end of the day. Been playing against a lot of the guys that I'm on the team with right now, so now it's just getting adjusted to the system and obviously get better, but I'm getting comfortable day by day.",
       "text_blocks": [],
-      "start_seconds": 68,
-      "end_seconds": 86,
+      "start_seconds": 74,
+      "end_seconds": 92,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 2,
@@ -84,7 +84,7 @@
           "ATL"
         ],
         "topics": [],
-        "context": "Luguentz Dort describes his ongoing adjustment to the team's system.",
+        "context": "Luguentz Dort describes his ongoing adjustment to the team system and his growing comfort level with his new teammates.",
         "best": false,
         "prompt": "47544341"
       }
@@ -92,33 +92,32 @@
     {
       "rank": 4,
       "speaker": "Luguentz Dort",
-      "timestamp": "01:34",
-      "summary_phrase": "Luguentz Dort on handling competitive intensity and Cason Wallace's ejection",
+      "timestamp": "01:44",
+      "summary_phrase": "Luguentz Dort on managing competitive energy during physical games",
       "names_mentioned": [
-        "Cason Wallace"
+        "Cade Cunningham"
       ],
       "excerpt": "it's competition, obviously you can never go over the limit",
-      "quote": "It's competition, obviously you can never go over the limit and that's just on our side to take those type of decision. But Cason Wallace is a high competitive guy, he's out there playing really hard. If the little chip in his shoulder happens sometimes, it's just competition.",
+      "quote": "It's competition, obviously you can never go over the limit and that's just on our side to take those type of decisions. But Cade Cunningham is a high competitive guy, he's out there playing really hard. If there's a little chip in his, it's going to happen sometimes. It's just competition, and he'll be okay and he'll be good to go for the next game.",
       "text_blocks": [],
-      "start_seconds": 94,
-      "end_seconds": 112,
+      "start_seconds": 104,
+      "end_seconds": 129,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 5,
-      "social_post": "Luguentz Dort on Cason Wallace getting ejected: Cason is a high competitive guy. If the little chip in his shoulder happens sometimes, it is just competition.",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Luguentz Dort on the physical matchup with Cade Cunningham: It is competition. If there is a little chip in his it is going to happen sometimes. It is just competition and he will be okay.",
       "team": "Atlanta Hawks",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "Cason Wallace"
+          "Cade Cunningham"
         ],
         "teams": [
-          "ATL"
+          "ATL",
+          "DET"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Luguentz Dort comments on Cason Wallace being ejected during the game.",
+        "topics": [],
+        "context": "Luguentz Dort comments on the competitive nature of Cade Cunningham following a physical matchup between the two teams.",
         "best": true,
         "prompt": "47544341"
       }
@@ -126,18 +125,18 @@
     {
       "rank": 5,
       "speaker": "Luguentz Dort",
-      "timestamp": "02:16",
-      "summary_phrase": "Luguentz Dort on his focus on improving his shot fake",
+      "timestamp": "02:33",
+      "summary_phrase": "Luguentz Dort on using film study to improve his paint scoring",
       "names_mentioned": [],
       "excerpt": "getting to the paint and being patient was a big one",
-      "quote": "I watch a lot of film. There's a lot of stuff that I feel like I can try to do on the court. I watch my previous game and some of the stuff that I missed the opportunity to do. Getting to the paint and being patient was a big one. Just being able to read the game, get to the paint, two feet, and see what's my options, if it's shooting the ball or just passing the ball out.",
+      "quote": "I watch a lot of film. There's a lot of stuff that I feel like I can try to do on the court. I watch my previous games and some of the stuff that I missed the opportunity to do. Getting to the paint and being patient was a big one, just being able to read the game, get to the paint, two feet, and see what's my options, if it's shooting the ball or just passing the ball out. I've been working on it, it's something that I can do to help the team.",
       "text_blocks": [],
-      "start_seconds": 136,
-      "end_seconds": 167,
+      "start_seconds": 153,
+      "end_seconds": 190,
       "speaker_confidence": "named",
-      "news_score": 3,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Luguentz Dort on his film study: Getting to the paint and being patient was a big one. Just being able to read the game, get to the paint, two feet, and see what my options are.",
+      "social_post": "Luguentz Dort on his film study: Getting to the paint and being patient was a big one. Just being able to read the game, get to the paint, two feet, and see what is my options.",
       "team": "Atlanta Hawks",
       "structured": {
         "speaker_role": "player",
@@ -146,7 +145,7 @@
           "ATL"
         ],
         "topics": [],
-        "context": "Luguentz Dort explains how he uses film study to improve his decision-making in the paint.",
+        "context": "Luguentz Dort explains how he uses film study to improve his decision-making and patience when driving into the paint.",
         "best": false,
         "prompt": "47544341"
       }
@@ -154,18 +153,18 @@
     {
       "rank": 6,
       "speaker": "Luguentz Dort",
-      "timestamp": "03:11",
-      "summary_phrase": "Luguentz Dort on the impact of his inside-outside offensive game",
+      "timestamp": "03:25",
+      "summary_phrase": "Luguentz Dort on the importance of paint touches for offensive rhythm",
       "names_mentioned": [],
       "excerpt": "whenever the ball gets to the paint, a lot of defense collapse",
-      "quote": "I feel like it's a tool that I have in my game, to be able to get to the paint and draw some attention. Whenever the ball gets to the paint, a lot of defense collapse, so from there it's just a read and give me a rhythm to get involved into the game with the guys. We're a team that play really fast and go downhill and we want to play from there.",
+      "quote": "It's a tool that I have in my game, to be able to get to the paint and draw some attention. Whenever the ball gets to the paint, a lot of defense collapse, so from there it's just a read and it gives me a rhythm to get involved into the game with the guys. We're a team that plays really fast and go downhill and we want to play from there, so if we keep doing that, it's always going to be beneficial for us.",
       "text_blocks": [],
-      "start_seconds": 191,
-      "end_seconds": 219,
+      "start_seconds": 205,
+      "end_seconds": 238,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Luguentz Dort on the Hawks offensive identity: Whenever the ball gets to the paint, a lot of defense collapse. We are a team that plays really fast and goes downhill.",
+      "social_post": "Luguentz Dort on the importance of paint touches: Whenever the ball gets to the paint, a lot of defense collapse, so from there it is just a read and it gives me a rhythm to get involved into the game.",
       "team": "Atlanta Hawks",
       "structured": {
         "speaker_role": "player",
@@ -174,7 +173,7 @@
           "ATL"
         ],
         "topics": [],
-        "context": "Luguentz Dort discusses the importance of his inside-outside game for the team's offensive rhythm.",
+        "context": "Luguentz Dort discusses the importance of paint touches for creating offensive rhythm and collapsing the opposing defense.",
         "best": false,
         "prompt": "47544341"
       }
@@ -190,7 +189,7 @@
   "channel_team": "Atlanta Hawks",
   "published": "2026-12-24T03:19:39Z",
   "duration_seconds": 241,
-  "processed_at": "2026-12-24T03:29:08Z",
+  "processed_at": "2026-12-24T04:03:50Z",
   "run_id": "2026-12-24-overnight",
   "is_one_off": false
 }

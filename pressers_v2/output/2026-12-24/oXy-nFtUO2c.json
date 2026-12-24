@@ -1,0 +1,215 @@
+{
+  "video_title": "Micah Nori Postgame Interview | Portland Trail Blazers 104, Boston Celtics 107 (OT) | Dec. 23, 2026",
+  "speakers_seen": [
+    "Micah Nori"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Nori",
+      "timestamp": "00:06",
+      "summary_phrase": "Micah Nori on Portland's consistent competitive effort all season",
+      "names_mentioned": [],
+      "excerpt": "the one thing that we've done all year is compete, so that it wasn't surprising.",
+      "quote": "I think the effort and the fight was great. I think the one thing that we've done all year is compete, so that it wasn't surprising. Just like a lot of teams in the NBA, when you're down guys, like we have been as well, they all seem to step up. Michael Potter comes in and he finds himself being a plus-20 when he hasn't played in a while. We got a lot of contributions from a lot of guys.",
+      "start_seconds": 6,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori praised the Blazers effort in their overtime loss to Boston, noting that despite being shorthanded, the team continues to compete and find contributions from unexpected places like Michael Potter.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Michael Potter"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Micah Nori discusses the team's competitive effort and contributions from players like Michael Potter during the postgame interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Nori",
+      "timestamp": "00:34",
+      "summary_phrase": "Micah Nori credits offensive rebounding for Boston's victory",
+      "names_mentioned": [],
+      "excerpt": "the game came down to, you know, they get 26 offensive rebounds to our seven.",
+      "quote": "Quite honestly the game came down to, you know, they get 26 offensive rebounds to our seven, and then they get 14 more shot, more field goal attempts because of it. And then they also had five more free throws. So to lose that game by three and giving a really good team five more free throws and 14 more shots, it's tough to overcome that.",
+      "start_seconds": 34,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Micah Nori pointed to the rebounding disparity as the deciding factor in the loss to the Celtics, noting that giving up 26 offensive rebounds and 14 extra shot attempts is simply too much to overcome.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Micah Nori explains that Portland lost to Boston due to a significant disparity in offensive rebounds and total field goal attempts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Nori",
+      "timestamp": "01:57",
+      "summary_phrase": "Micah Nori on team resilience despite missing key players",
+      "names_mentioned": [
+        "Ja Morant",
+        "Damian Lillard"
+      ],
+      "excerpt": "I commend our guys for every single night thinking they and knowing that they have a chance.",
+      "quote": "We've probably been whole the first four games of the season before Ja went out, and so I think they're used to it. And I commend our guys for every single night thinking they and knowing that they have a chance if we defend, if we take care of the ball and if we rebound it. The turnovers crept up and we finished with 17. It crept up in the second half, Deni ends up with six of them, and then the offensive rebounds.",
+      "start_seconds": 117,
+      "end_seconds": 149,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori says the Blazers have grown accustomed to playing shorthanded, but emphasized that turnovers and offensive rebounding were the primary issues that cost them the game against Boston.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ja Morant",
+          "Deni Avdija"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Micah Nori discusses the team's resilience while missing players like Ja Morant and addresses Deni Avdija's turnover issues.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Micah Nori",
+      "timestamp": "02:56",
+      "summary_phrase": "Micah Nori praises the performance of Toumani Camara and Deni Avdija",
+      "names_mentioned": [
+        "Toumani Camara",
+        "Deni Avdija"
+      ],
+      "excerpt": "Toumani has been phenomenal and he and Deni have been, they're they're every night.",
+      "quote": "Toumani has been phenomenal and he and Deni have been, they're they're every night. Deni did a really good job, especially on a night when the three ball wasn't going for he and Scoot and they both have shot it pretty decently of late and Drew as well. But Toumani has just to go six for 11 from three and the defense that he had to play, and both those guys, because of the overtime, one gets to 40 and Deni almost 44 minutes, so I commend them.",
+      "start_seconds": 176,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Micah Nori commended Toumani Camara and Deni Avdija for their heavy workloads and defensive effort in the overtime loss, specifically highlighting Camara's six made threes.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Toumani Camara",
+          "Deni Avdija",
+          "Scoot Henderson",
+          "Drew Eubanks"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori praises the defensive effort and heavy minutes played by Toumani Camara and Deni Avdija in the overtime loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Micah Nori",
+      "timestamp": "03:51",
+      "summary_phrase": "Micah Nori on Drew Eubanks' impact and hustle",
+      "names_mentioned": [
+        "Drew Eubanks"
+      ],
+      "excerpt": "especially I felt like in the first half he essentially kept us in the game.",
+      "quote": "Especially I felt like in the first half he essentially kept us in the game. It was teetering there, especially the start of the second quarter, and then we inserted him a little bit sooner than what we probably would have liked to, but we needed to make sure we kept it within striking distance. And then I think he was the head of the snake. I think we finished the second quarter on a 20 to two run.",
+      "start_seconds": 231,
+      "end_seconds": 261,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori credited Drew Eubanks for keeping the Blazers in the game during the first half, calling him the head of the snake during the team's 20 to 2 run in the second quarter.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Drew Eubanks"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori highlights the impact Drew Eubanks had on the game during the second quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Micah Nori",
+      "timestamp": "04:51",
+      "summary_phrase": "Micah Nori on defensive strategy against Jayson Tatum and Paul George",
+      "names_mentioned": [
+        "Jayson Tatum",
+        "Paul George"
+      ],
+      "excerpt": "we basically said we want those two guys to have the amount of points match their number of field goal attempts.",
+      "quote": "We talked about the game and coming into tonight, we basically said we want those two guys to have the amount of points match their number of field goal attempts, if that makes sense. Because that means we're keeping them off the free throw line, we're not allowing them to affect us with the three ball as much and they take a combined 49 shots and they scored 47 points. So we did it there.",
+      "start_seconds": 291,
+      "end_seconds": 320,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Micah Nori explained the Blazers defensive strategy against Jayson Tatum and Paul George, aiming to keep their points equal to their field goal attempts to limit free throws and three pointers.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jayson Tatum",
+          "Paul George"
+        ],
+        "teams": [
+          "POR",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Micah Nori explains the defensive strategy used to limit the efficiency of Jayson Tatum and Paul George.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "oXy-nFtUO2c",
+  "url": "https://www.youtube.com/watch?v=oXy-nFtUO2c",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-24T03:58:39Z",
+  "duration_seconds": 359,
+  "processed_at": "2026-12-24T04:03:30Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

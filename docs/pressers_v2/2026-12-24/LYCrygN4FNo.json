@@ -1,0 +1,84 @@
+{
+  "video_title": "Keyonte talks about what this win means, playing at MSG vs. Knicks",
+  "speakers_seen": [
+    "Keyonte George"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Keyonte George",
+      "timestamp": "00:05",
+      "summary_phrase": "Keyonte George on the significance of winning at Madison Square Garden",
+      "names_mentioned": [],
+      "excerpt": "if you don't wake up to play in this building then what are you about?",
+      "quote": "It means a lot. When you go on these long road trips, you get together for a very long time. It feels like us versus the world. Obviously the trip hasn't went how we wanted to, but coming into a place like this, we were just telling ourselves, if you don't wake up to play in this building then what are you about? We understood that we have to leave it all on the floor for those 48 minutes and that's what we did tonight.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Keyonte George on winning at MSG: If you do not wake up to play in this building then what are you about. The Jazz felt it was us versus the world tonight.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Keyonte George reflects on the team's victory at Madison Square Garden during a road trip.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Keyonte George",
+      "timestamp": "00:41",
+      "summary_phrase": "Keyonte George on his development and chemistry with teammates",
+      "names_mentioned": [
+        "Will"
+      ],
+      "excerpt": "Will has taught me every read that I should know.",
+      "quote": "Guys are coming back, understanding their spots. I feel like I was able to get a better understanding starting camp. As the guys come back, the flights, the conversations on the buses, you start to really talk hoop and figure each other out. I'm just taking what the game gives me. Will has taught me every read that I should know, and I'm just going out there. If there's two on the ball, find a pocket. If there's somebody open in the corner, try to find the corner. When I get these guys the ball in space, they're playmakers and they're at their best when they got space.",
+      "text_blocks": [],
+      "start_seconds": 41,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Keyonte George says the Jazz are finding their rhythm as guys return from injury and the team spends more time together on the road. He is focused on making the right reads and getting his teammates the ball in space.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Will Hardy"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Keyonte George discusses his personal development and the importance of team chemistry and coaching.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "LYCrygN4FNo",
+  "url": "https://www.youtube.com/watch?v=LYCrygN4FNo",
+  "channel_team": "Utah Jazz",
+  "published": "2026-12-24T04:00:29Z",
+  "duration_seconds": 90,
+  "processed_at": "2026-12-24T04:03:24Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

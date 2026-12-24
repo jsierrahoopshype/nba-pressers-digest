@@ -1,0 +1,139 @@
+{
+  "video_title": "Will Hardy talks about Ace, individual player skill sets, physicality vs. Knicks",
+  "speakers_seen": [
+    "Will Hardy"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Will Hardy",
+      "timestamp": "00:00",
+      "summary_phrase": "Will Hardy on the defensive benefits of using a zone",
+      "names_mentioned": [],
+      "excerpt": "the zone had some good moments, different look, makes your opponent have to play a little bit differently",
+      "quote": "I thought the zone had some good moments, different look, makes your opponent have to play a little bit differently offensively. We tried to pick our spots when we used it, but I thought the zone, it leans on different parts of your defense, the first one being communication. There's a lot of problem solving in a zone that's not quite as linear as playing man-to-man. You're in space, teams play differently against it, so you can't perfectly predict what the possessions are going to look like, so it takes a ton of communication, the guys thinking and talking as a group.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Will Hardy on the Jazz using zone defense: It leans on different parts of your defense, the first one being communication. There is a lot of problem solving in a zone that is not quite as linear as playing man to man.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy explains the defensive benefits and communication requirements of using a zone defense during a media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Will Hardy",
+      "timestamp": "01:04",
+      "summary_phrase": "Will Hardy on relying on individual player skills in late-clock situations",
+      "names_mentioned": [
+        "Ace"
+      ],
+      "excerpt": "we do rely on the players' individual abilities, especially late clock. That's when these guys' skill sets",
+      "quote": "As coaches in this league, we do rely on the players' individual abilities, especially late clock. That's when these guys' skill sets are on full display. I thought Ace did a good job of recognizing when was his moment and when he needed to get off it. He's done a good job of recognizing matchups. I've been most impressed with his patience. He doesn't seem rushed in those moments. He gets to his spot and has made some pretty clean reads.",
+      "verbatim_original_language": "",
+      "start_seconds": 64,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Will Hardy on Ace: I have been most impressed with his patience. He does not seem rushed in those moments. He gets to his spot and has made some pretty clean reads.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ace Bailey"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy discusses the importance of individual player skill sets in late-clock situations and praises the patience shown by Ace Bailey.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Will Hardy",
+      "timestamp": "01:46",
+      "summary_phrase": "Will Hardy on winning the possession battle against the Knicks",
+      "names_mentioned": [],
+      "excerpt": "we leave tonight winning the possession battle, which is a huge deal for us",
+      "quote": "We were more consistent taking care of the ball. We obviously had some moments that weren't perfect, but we leave tonight winning the possession battle, which is a huge deal for us. I thought we made a lot of good reads on kick-outs. For us to shoot 46 threes, I thought we continued to make consistent plays on those kick-out reads, whether we were making shots or not. We lived through a couple of moments there. I felt like to start the fourth quarter, we got a couple of good looks and just missed, and the guys stayed with the process of it. I think that shows growth.",
+      "verbatim_original_language": "",
+      "start_seconds": 106,
+      "end_seconds": 148,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Will Hardy on the Jazz winning the possession battle against the Knicks: We were more consistent taking care of the ball. We leave tonight winning the possession battle, which is a huge deal for us.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Will Hardy reflects on his team's ball security and offensive decision-making during their game against the New York Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Will Hardy",
+      "timestamp": "02:48",
+      "summary_phrase": "Will Hardy on matching the physicality of the Knicks",
+      "names_mentioned": [],
+      "excerpt": "I thought we actually were the more physical team for stretches of this game",
+      "quote": "I think our focus was really high. There have been moments where we've had a little bit of slippage when things have been going well. I don't know if we've always anticipated the other team ramping up their physicality. Those five guys that were on the court to start the game, they won the NBA Finals last year, they've been in really big moments, they're not going to be worried about being down nine in a regular season game. I thought the guys really anticipated that their physicality is going to pick up, their crashing is going to pick up, and we need to get sharper. I thought we actually were the more physical team for stretches of this game.",
+      "verbatim_original_language": "",
+      "start_seconds": 168,
+      "end_seconds": 214,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Will Hardy on matching the physicality of the Knicks: I thought the guys really anticipated that their physicality is going to pick up and we need to get sharper. I thought we actually were the more physical team for stretches of this game.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Will Hardy discusses his team's ability to match the physicality of the New York Knicks throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "tEdi9vCHVMU",
+  "url": "https://www.youtube.com/watch?v=tEdi9vCHVMU",
+  "channel_team": "Utah Jazz",
+  "published": "2026-12-24T03:56:44Z",
+  "duration_seconds": 240,
+  "processed_at": "2026-12-24T04:03:35Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

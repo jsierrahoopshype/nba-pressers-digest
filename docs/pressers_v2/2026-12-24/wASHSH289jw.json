@@ -1,0 +1,197 @@
+{
+  "video_title": "Cam Spencer Walk-Off Interview | Grizzlies vs. Raptors",
+  "speakers_seen": [
+    "Rob Fischer",
+    "Cam Spencer"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cam Spencer",
+      "speakers": [
+        "Unidentified reporter",
+        "Cam Spencer"
+      ],
+      "timestamp": "00:04",
+      "summary_phrase": "Cam Spencer on the Grizzlies' offensive ball movement and team connectivity",
+      "names_mentioned": [
+        "Cam Spencer"
+      ],
+      "excerpt": "I think just guys sharing the ball. Once we gained an advantage on that end, the ball was popping.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Cam, the offense looked so good tonight. It looked easy. What made it look so easy?"
+        },
+        {
+          "speaker": "Cam Spencer",
+          "text": "I think just guys sharing the ball. Once we gained an advantage on that end, the ball was popping and just finding the open man. It was fun basketball to play."
+        }
+      ],
+      "start_seconds": 4,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cam Spencer on the Grizzlies offensive flow tonight: I think just guys sharing the ball. Once we gained an advantage on that end, the ball was popping and just finding the open man. It was fun basketball to play.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cam Spencer discusses the Grizzlies' offensive ball movement and team chemistry following a win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cam Spencer",
+      "speakers": [
+        "Rob Fischer",
+        "Cam Spencer"
+      ],
+      "timestamp": "00:15",
+      "summary_phrase": "Cam Spencer on the Grizzlies' defensive intensity and rim protection",
+      "names_mentioned": [
+        "Scotty Pippen Jr."
+      ],
+      "excerpt": "Obviously got great rim protection, guys like Scotty were coming in and causing havoc on the ball.",
+      "text_blocks": [
+        {
+          "speaker": "Rob Fischer",
+          "text": "I thought the impressive thing about tonight's game was not only offensively but defensively. It felt like there was never a lull. You guys didn't take a possession off tonight."
+        },
+        {
+          "speaker": "Cam Spencer",
+          "text": "Yeah, I agree. I think everybody was connected on that end. Obviously got great rim protection, guys like Scotty were coming in and causing havoc on the ball, just making it easy for everybody on that end and just very well connected."
+        }
+      ],
+      "start_seconds": 15,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cam Spencer credits the Grizzlies defensive intensity to being connected: I think everybody was connected on that end. Obviously got great rim protection, guys like Scotty were coming in and causing havoc on the ball.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scotty Pippen Jr."
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cam Spencer praises the team's defensive connectivity and the rim protection provided by Scotty Pippen Jr.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cam Spencer",
+      "speakers": [
+        "Unidentified reporter",
+        "Cam Spencer"
+      ],
+      "timestamp": "00:34",
+      "summary_phrase": "Cam Spencer on the impact of Cam Boozer's playmaking abilities",
+      "names_mentioned": [
+        "Cam Boozer"
+      ],
+      "excerpt": "He makes the game so easy for his teammates, just fun to play with.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You had a big assist night tonight. Cam Boozer again, a big assist night, the team has a big assist night. How much does Cam help with that area of this team and getting to where you guys want to be in that area?"
+        },
+        {
+          "speaker": "Cam Spencer",
+          "text": "It's fun. It's great to have him back, man. He makes the game so easy for his teammates, just fun to play with. Obviously he's great with his passing and his timing of those passes, again, makes the game easy for all of us and it's great to have him back out there."
+        }
+      ],
+      "start_seconds": 34,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cam Spencer on having Cam Boozer back in the lineup: He makes the game so easy for his teammates, just fun to play with. Obviously he is great with his passing and his timing of those passes.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cam Boozer"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cam Spencer discusses the impact of Cam Boozer's return and his playmaking ability on the team's success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cam Spencer",
+      "speakers": [
+        "Unidentified reporter",
+        "Cam Spencer"
+      ],
+      "timestamp": "00:55",
+      "summary_phrase": "Cam Spencer on the importance of protecting home court",
+      "names_mentioned": [
+        "Stu"
+      ],
+      "excerpt": "We want to protect the crib as Stu always says.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How important for you guys to win on this home court and get back over 500 again?"
+        },
+        {
+          "speaker": "Cam Spencer",
+          "text": "Very important. We want to protect the crib as Stu always says. A good one tonight, obviously going on the road for a couple more and then come back and play San Antonio here, so want to keep doing our job at home."
+        }
+      ],
+      "start_seconds": 55,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cam Spencer on the importance of the Grizzlies protecting their home court: We want to protect the crib as Stu always says. A good one tonight, want to keep doing our job at home.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Cam Spencer emphasizes the importance of winning at home and protecting their home court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "wASHSH289jw",
+  "url": "https://www.youtube.com/watch?v=wASHSH289jw",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-24T03:44:18Z",
+  "duration_seconds": 83,
+  "processed_at": "2026-12-24T04:03:40Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

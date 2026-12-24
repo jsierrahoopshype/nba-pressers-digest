@@ -1,0 +1,177 @@
+{
+  "video_title": "Joe Mazzulla EXPLAINS How Jayson Tatum is So CLUTCH | Celtics vs Trail Blazers Postgame",
+  "speakers_seen": [
+    "Joe Mazzulla"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "00:13",
+      "summary_phrase": "Joe Mazzulla on Derrick White's leadership and competitive impact",
+      "names_mentioned": [
+        "Derrick White"
+      ],
+      "excerpt": "he's a huge emotional leader for our team",
+      "quote": "We always talk about leadership and the roles that each guy plays and he's a huge emotional leader for our team. He had another one of my favorite plays where mistake at one end and chase down back tip steal in the first half. He's just an emotional leader, chips away, makes a big time three, a bunch of free throws, defensive, taking a charge, defensive, a steal. So tonight he just showed his true competitiveness and has the ability to play just any different way. He brings me a lot of joy watching him play and you kind of saw that in his competitiveness tonight.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Joe Mazzulla calls Derrick White a huge emotional leader for the Celtics and says watching him play brings him a lot of joy because of his true competitiveness",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Derrick White"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joe Mazzulla discusses Derrick White's leadership and competitive contributions during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "01:08",
+      "summary_phrase": "Joe Mazzulla on the team's resilience and overcoming offensive struggles",
+      "names_mentioned": [],
+      "excerpt": "you can fall into a trap throughout a season when you're playing well thinking that you're just expected to play well",
+      "quote": "You can fall into a trap throughout a season when you're playing well thinking that you're just expected to play well. That's just not how it goes. To me the resilience came in the first half. We had 12 offensive rebounds at halftime, down 11. We had two possessions with three or four offensive rebounds, we had the back tip steal. We had a bunch of plays and it's a perfect thing that we've been talking about, right? Can you go back to the locker room, not be distracted by the scoreboard and say, 'Hey, are we playing well?' Tonight was we were playing well and losing from a mindset standpoint. We had 14 turnovers, half of them were crap that we got to clean up but the other half were just part of the game.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla on the Celtics resilience despite trailing early saying they were playing well from a mindset standpoint even while losing on the scoreboard",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla reflects on the team's resilience and mindset during the first half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "03:53",
+      "summary_phrase": "Joe Mazzulla on the importance of winning while shooting poorly",
+      "names_mentioned": [],
+      "excerpt": "you have to be able to win in different ways",
+      "quote": "You have to be able to win in different ways. We want to win games when we're not shooting well. That's part of developing the type of identity that we need to have. Obviously the shot making is a strength of our team but it's not the only strength and it's not the top strength. The top strength is our competitive joy and defensive intensity. Those attributes are going to shuffle. Some nights it's going to be our shot making, every night it's got to be our joy and connection and our defensive intensity.",
+      "text_blocks": [],
+      "start_seconds": 233,
+      "end_seconds": 269,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla says the Celtics top strength is not shot making but rather their competitive joy and defensive intensity",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla explains the importance of winning through defensive intensity and effort rather than just shooting performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "05:58",
+      "summary_phrase": "Joe Mazzulla on his relationship with Jayson Tatum",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "I'm me and he's him",
+      "quote": "I'm Joe Mazzulla and he's Jayson Tatum. I had no business didn't have it on the bingo card that I was going to be able to coach him. I think having an understanding that I'm very fortunate as a coach. There's a lot of people who grind their ass off in coaching and I'm obviously, you know, God has a plan and there's a blessing there but at the end of the day, I'm me and he's him. I got to make sure I have the humility to know that and not everybody gets to coach the type of players that I've been able to coach in my short career.",
+      "text_blocks": [],
+      "start_seconds": 358,
+      "end_seconds": 400,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Joe Mazzulla reflects on coaching Jayson Tatum saying he is very fortunate and has the humility to know that not everyone gets to coach the type of players he has in his career",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla shares his perspective on the privilege of coaching Jayson Tatum.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "06:51",
+      "summary_phrase": "Joe Mazzulla on Jayson Tatum's ability to self-regulate",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "I don't care from a result standpoint if he plays well I care about where he's at psychologically and mentally",
+      "quote": "I mean I think his ability to self-regulate doesn't really matter whether the last shot went in or the first quarter went in. Again to his standard, he didn't play well in the first half but he stuck with it. To me I don't care from a result standpoint if he plays well I care about where he's at psychologically and mentally and he's always has the ability to just get to the next play and move on from there and he wants those type of shots and he's been great at them.",
+      "text_blocks": [],
+      "start_seconds": 411,
+      "end_seconds": 447,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Joe Mazzulla praises Jayson Tatum for his ability to self regulate and move on to the next play regardless of how he performed in the first half",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla discusses Jayson Tatum's mental toughness and ability to move on to the next play regardless of previous results.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "p0knAqbBfYE",
+  "url": "https://www.youtube.com/watch?v=p0knAqbBfYE",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-24T03:54:40Z",
+  "duration_seconds": 527,
+  "processed_at": "2026-12-24T04:03:45Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
