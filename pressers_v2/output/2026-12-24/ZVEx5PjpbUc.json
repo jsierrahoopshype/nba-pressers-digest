@@ -1,0 +1,343 @@
+{
+  "video_title": "Media Availability: Coach Caporn, Kyshawn George, and Bilal Coulibaly | 12.23.26",
+  "speakers_seen": [
+    "Adam Caporn",
+    "Kyshawn George",
+    "Bilal Coulibaly"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:28",
+      "summary_phrase": "Adam Caporn on the Wizards' need to play with speed",
+      "names_mentioned": [
+        "Kyshawn"
+      ],
+      "excerpt": "We had to play fast. And so I thought we generated good looks with speed.",
+      "quote": "At that stage when we were down, we were trying to play fast. And so I thought we generated good looks with speed. We had Kyshawn as part of the offense. I wanted to get him involved quicker, but shots showed up pretty quick and we had to take quick ones. I liked our process there. I thought the shots we generated were okay, but they had to be quick. And that was the plan.",
+      "text_blocks": [],
+      "start_seconds": 28,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Adam Caporn says the Wizards were trying to play fast while trailing to generate looks and liked the process despite the quick shots required.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Head coach Adam Caporn discusses the team's offensive strategy and pace during a media availability session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Adam Caporn",
+      "timestamp": "01:47",
+      "summary_phrase": "Adam Caporn on the Wizards' recent use of zone defense",
+      "names_mentioned": [],
+      "excerpt": "We've been playing seven to eight possessions of zone every game for the last five games.",
+      "quote": "We've been playing seven to eight possessions of zone every game for the last five games and it's been really good efficiency-wise. Teams are putting time into to prepare for it. We work that into our coverages, especially when we feel like the other team's comfortable and we don't want to use a timeout, we use that to adjust.",
+      "text_blocks": [],
+      "start_seconds": 107,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Adam Caporn says the Wizards have been running zone defense for 7 to 8 possessions per game recently to keep opponents off balance without needing to use timeouts.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Adam Caporn explains the team's recent implementation of zone defense to manage game flow.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Adam Caporn",
+      "timestamp": "03:21",
+      "summary_phrase": "Adam Caporn on Deandre Ayton's performance and defensive errors",
+      "names_mentioned": [
+        "Deandre Ayton",
+        "AD"
+      ],
+      "excerpt": "Deandre played really well. The last game AD was out. I liked what he did tonight.",
+      "quote": "Deandre played really well. The last game AD was out. I liked what he did tonight with his effort and energy. That stretch, we made defensive errors up with the guards and not finding our matchups and it put Deandre in a difficult spot. It wasn't on him, is my opinion. It was on a few of us, and they made some key baskets in that stretch.",
+      "text_blocks": [],
+      "start_seconds": 201,
+      "end_seconds": 227,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Adam Caporn defends Deandre Ayton after recent defensive lapses, noting that the errors were on the guards for not finding their matchups rather than on the big man.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Deandre Ayton"
+        ],
+        "teams": [
+          "WAS",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Adam Caporn defends Deandre Ayton's performance while addressing defensive errors made by the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Adam Caporn",
+      "timestamp": "05:24",
+      "summary_phrase": "Adam Caporn on the Wizards' need to improve offensive execution",
+      "names_mentioned": [],
+      "excerpt": "We just have too many empty possessions that don't start well with an action.",
+      "quote": "We just have too many empty possessions that don't start well with an action when the defense is back. With the NBA schedule, it's hard to have a lot of practice time, so I think we've improved that with film and walkthroughs recently, but it's an area to focus. When we have a good start, get a good action, committed to cutting and screening well, good things happen. We know that.",
+      "text_blocks": [],
+      "start_seconds": 324,
+      "end_seconds": 351,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Adam Caporn identifies empty offensive possessions as a primary area for improvement for the Wizards, emphasizing the need for better cutting and screening.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Adam Caporn discusses the need for better offensive execution and the challenges of limited practice time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kyshawn George",
+      "timestamp": "08:16",
+      "summary_phrase": "Kyshawn George on the team's focus during back-to-back games",
+      "names_mentioned": [
+        "Bilal"
+      ],
+      "excerpt": "Just focus on the game plan and the little things. Just taking it step by step.",
+      "quote": "Just focus on the game plan and the little things. Just taking it step by step, possession by possession. Just doing your job. If you have to be in the shift, close out with a high hand, hit your man, go get the rebound, and then run and play simple. I think we did a good job of reacting to that in the second half. Bilal came in and made some crazy plays that helped us to pick the energy up in the building as well. So just focus on the little things on the winning plays.",
+      "text_blocks": [],
+      "start_seconds": 496,
+      "end_seconds": 533,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kyshawn George credits Bilal Coulibaly for bringing energy to the building with his hustle plays during the second half of their recent game.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bilal Coulibaly"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Kyshawn George discusses the team's focus on winning plays and praises Bilal Coulibaly's energy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kyshawn George",
+      "timestamp": "10:15",
+      "summary_phrase": "Kyshawn George on the impact of playing alongside Tyus Jones",
+      "names_mentioned": [
+        "Tyus Jones"
+      ],
+      "excerpt": "He's a terrific creator. I believe you can get in the paint off a pick and roll.",
+      "quote": "He's a terrific creator. I believe you can get in the paint off a pick and roll at any time. He's going to put you, put guys in a situation where you're going to be able to, if you're a big just catch it and dunk it and if you're a shooter just catch and shoot it. He's been a good job of just touching the paint and you know, spreading that to shooters.",
+      "text_blocks": [],
+      "start_seconds": 615,
+      "end_seconds": 643,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kyshawn George praises Tyus Jones as a terrific creator, noting his ability to consistently get into the paint and put teammates in positions to score.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyus Jones"
+        ],
+        "teams": [
+          "WAS",
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kyshawn George describes the playmaking abilities of Tyus Jones during a media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Bilal Coulibaly",
+      "timestamp": "12:06",
+      "summary_phrase": "Bilal Coulibaly on his commitment to playing hard and diving",
+      "names_mentioned": [],
+      "excerpt": "I think I've always tried to do that. Sometimes it just doesn't happen.",
+      "quote": "I think I've always tried to do that. Sometimes it just doesn't happen. You don't have the chance to dive on the loose ball, stuff like that. But whenever it happens, I will do it. So yeah, that's something that's just in me, I'll do it.",
+      "text_blocks": [],
+      "start_seconds": 726,
+      "end_seconds": 744,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Bilal Coulibaly on his hustle: Diving for loose balls is just something that is in me and I will do it whenever the chance arises.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Bilal Coulibaly explains his mindset regarding hustle plays like diving for loose balls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Bilal Coulibaly",
+      "timestamp": "12:40",
+      "summary_phrase": "Bilal Coulibaly on communicating with teammates to bring energy",
+      "names_mentioned": [
+        "Alex"
+      ],
+      "excerpt": "Talk, probably communicated a little more with the guys, especially on the screens like the bigs.",
+      "quote": "Talk, probably communicated a little more with the guys, especially on the screens like the bigs, you know. We're telling Alex to call it early so I could really like bring some energy, get to the body, play hard, be really physical. So yeah, I think that helped too.",
+      "text_blocks": [],
+      "start_seconds": 760,
+      "end_seconds": 779,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bilal Coulibaly says the Wizards are focusing on earlier communication on screens to help him play with more physicality and energy on the defensive end.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Alex Sarr"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bilal Coulibaly discusses the importance of communication with teammates like Alex Sarr to maintain defensive energy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Bilal Coulibaly",
+      "timestamp": "14:01",
+      "summary_phrase": "Bilal Coulibaly on Kyshawn George's development and confidence",
+      "names_mentioned": [
+        "Kyshawn"
+      ],
+      "excerpt": "First of all, he's always been so confident. He's been working hard since he got here.",
+      "quote": "First of all, he's always been so confident. He's been working hard since he got here. So there's no surprise. He just deserves it for real.",
+      "text_blocks": [],
+      "start_seconds": 841,
+      "end_seconds": 851,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Bilal Coulibaly on Kyshawn George: There is no surprise in his recent performance because he has been working hard since he got here and he deserves it.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kyshawn George"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bilal Coulibaly praises the hard work and confidence shown by his teammate Kyshawn George.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Bilal Coulibaly",
+      "timestamp": "15:05",
+      "summary_phrase": "Bilal Coulibaly on the growth he has seen in AJ",
+      "names_mentioned": [
+        "AJ"
+      ],
+      "excerpt": "Playing with a lot more pace to his game, playing off two, too, kicking the ball out more.",
+      "quote": "Playing with a lot more pace to his game, playing off two, too, kicking the ball out more. Yeah, he's been reading the game a lot better each and every game. So yeah, he just got to keep building on that.",
+      "text_blocks": [],
+      "start_seconds": 905,
+      "end_seconds": 921,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bilal Coulibaly says he has seen growth in AJ, noting that he is playing with more pace and reading the game much better each time out.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "AJ Johnson"
+        ],
+        "teams": [
+          "WAS",
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bilal Coulibaly comments on the recent development and improved decision-making of AJ Johnson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "ZVEx5PjpbUc",
+  "url": "https://www.youtube.com/watch?v=ZVEx5PjpbUc",
+  "channel_team": "Washington Wizards",
+  "published": "2026-12-24T04:59:25Z",
+  "duration_seconds": 933,
+  "processed_at": "2026-12-24T05:26:31Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}
