@@ -1,0 +1,206 @@
+{
+  "video_title": "Lakers vs Nuggets | Postgame Interviews x Highlights: December 23, 2026",
+  "speakers_seen": [
+    "JJ Redick",
+    "Ziaire Williams",
+    "Austin Reaves",
+    "Bronny James",
+    "Collin Sexton"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "JJ Redick",
+      "timestamp": "00:23",
+      "summary_phrase": "JJ Redick on Lakers' performance and team resilience",
+      "names_mentioned": [],
+      "excerpt": "I told the guys, look, only team in the league that hasn't been down 20 in a game.",
+      "quote": "I told the guys, look, only team in the league that hasn't been down 20 in a game. We played 30th game tonight. I don't think we played well in the sense of our communication, our physicality, and our thought process at times. We also didn't shoot well and they did. We brought it up on the trip a couple times about, you know, bend don't break. We broke tonight and that has not happened to our group. It's not going to be a trend. Our group has been awesome to be around every day and it's not going to change my belief or my opinion of this group at all.",
+      "verbatim_original_language": "",
+      "start_seconds": 23,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "JJ Redick says the Lakers broke tonight against Denver and it is not going to be a trend. He remains confident in the group despite the poor communication and physicality in their 30th game of the season.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses the Lakers' loss to the Nuggets and his assessment of the team's performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ziaire Williams",
+      "timestamp": "04:05",
+      "summary_phrase": "Ziaire Williams on Denver's dominance and Lakers' execution",
+      "names_mentioned": [],
+      "excerpt": "Denver was the harder playing team. They wanted it more than us. We didn't execute.",
+      "quote": "Denver was the harder playing team. They wanted it more than us. We didn't execute, couldn't get in a rhythm, couldn't get stops, and yeah, they punch us in the face. So, just got to flush this one and be better on Christmas.",
+      "verbatim_original_language": "",
+      "start_seconds": 245,
+      "end_seconds": 262,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Ziaire Williams did not mince words after the Lakers loss to Denver. He said Denver was the harder playing team and they simply got punched in the face.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Ziaire Williams reacts to the Lakers' loss against the Denver Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Austin Reaves",
+      "timestamp": "08:44",
+      "summary_phrase": "Austin Reaves on Lakers' poor performance against Denver",
+      "names_mentioned": [],
+      "excerpt": "We played terrible and they played really good, so we'll flush this one and move on.",
+      "quote": "We played terrible and they played really good, so we'll flush this one and move on to Christmas Day.",
+      "verbatim_original_language": "",
+      "start_seconds": 524,
+      "end_seconds": 531,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Austin Reaves kept it brief after the Lakers loss to the Nuggets. He said they played terrible and they are looking to flush this one and move on to Christmas Day.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Austin Reaves comments on the Lakers' poor performance in their game against Denver.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Bronny James",
+      "timestamp": "12:16",
+      "summary_phrase": "Bronny James on Lakers' loss and upcoming Christmas matchup",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "It's just one of those days. I think we've been playing good recently, so it was bound to happen.",
+      "quote": "It's just one of those days. I think we've been playing good recently, so it was bound to happen one of those times. It's another game we got to just lock in our game plan and try to come out with a win. It's probably not the right circumstance in my situation at the moment, but good to feel like that.",
+      "verbatim_original_language": "",
+      "start_seconds": 736,
+      "end_seconds": 759,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Bronny James on the Lakers loss to Denver. He says it was just one of those days and it was bound to happen eventually after they had been playing good recently.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Bronny James reflects on the Lakers' loss and looks ahead to the upcoming Christmas game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Collin Sexton",
+      "timestamp": "15:03",
+      "summary_phrase": "Collin Sexton on Luka Doncic's injury and team response",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "It's a tough thing to see him go down, anybody to go down, but especially our guy.",
+      "quote": "It's a tough thing to see him go down, anybody to go down, but especially our guy, the one that headed the snake. So, I think we all have to just step up. Depending on if he plays next game or not, we all have to fill some shoes and just continue to rally around him as he comes back. I know it's not going to be easy for sure, so hopefully tomorrow he's good to go.",
+      "verbatim_original_language": "",
+      "start_seconds": 903,
+      "end_seconds": 933,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "Collin Sexton on Luka Doncic going down with an injury. He says it is tough to see the guy who heads the snake go down and the team has to step up to fill his shoes.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Collin Sexton discusses the impact of Luka Doncic's injury on the team.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Collin Sexton",
+      "timestamp": "17:48",
+      "summary_phrase": "Collin Sexton on maintaining team hunger after tough loss",
+      "names_mentioned": [],
+      "excerpt": "Continue to stay hungry and continue to stay on the hero's journey.",
+      "quote": "Continue to stay hungry and continue to stay on the hero's journey. At the end of the day, we have to continue to know like it's one team, one goal. We might have a little setback here and there, but at the end of the day do not let it to linger. It's just like you miss a shot, okay, don't miss the next one. So just continue to move on from the last one and correct some things, but don't forget the feeling.",
+      "verbatim_original_language": "",
+      "start_seconds": 1068,
+      "end_seconds": 1100,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Collin Sexton says the team needs to stay hungry and continue the hero journey despite setbacks. He says do not let the loss linger just like you would not let a missed shot affect the next one.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Collin Sexton talks about the team's mindset following a recent loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "_Cgl-pQWYpU",
+  "url": "https://www.youtube.com/watch?v=_Cgl-pQWYpU",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-24T07:01:24Z",
+  "duration_seconds": 1255,
+  "processed_at": "2026-12-24T07:26:20Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

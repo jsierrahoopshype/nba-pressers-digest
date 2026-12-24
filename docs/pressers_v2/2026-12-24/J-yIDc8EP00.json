@@ -1,0 +1,210 @@
+{
+  "video_title": "Caleb Martin Postgame After 26 Points | Mavericks vs. Kings",
+  "speakers_seen": [
+    "Caleb Martin",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Caleb Martin",
+      "timestamp": "00:13",
+      "summary_phrase": "Caleb Martin on team chemistry and building rhythm",
+      "names_mentioned": [],
+      "excerpt": "This group is, you know, we kind of start to know what we expect from each other.",
+      "quote": "Just playing, just playing with confidence and, you know, just getting in a rhythm. The more we play on the floor with each other, this group is, you know, we kind of start to know what we expect from each other and where our spots are and our tendencies as a team. So, just kind of feeling it out and just getting more comfortable with the guys.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Caleb Martin on the Mavericks finding their rhythm: The more we play on the floor with each other, this group is starting to know what we expect from each other and where our spots are.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Caleb Martin discusses the team's developing chemistry and rhythm during a postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Caleb Martin",
+      "timestamp": "00:57",
+      "summary_phrase": "Caleb Martin on playing alongside a 6'10\" playmaker",
+      "names_mentioned": [],
+      "excerpt": "I'm very grateful and fortunate to have a guy like him that's picking up the game.",
+      "quote": "Obviously, we're very grateful and fortunate to have a guy like him that's picking up the game so easy and so fast. It's just, you can just tell in real-time how slow the game is becoming for him. Obviously, a guy like that who can go get you 40 in any given night and then tack on 15 assists, you don't see that very often from a guy just turning 20. So, like I always say, I'm glad he's on our team.",
+      "text_blocks": [],
+      "start_seconds": 57,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Caleb Martin on his teammate: You can tell in real time how slow the game is becoming for him. A guy who can go get 40 on any given night and then tack on 15 assists, you do not see that very often from a guy just turning 20.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Caleb Martin praises a young teammate for his playmaking ability and high-scoring performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Caleb Martin",
+      "timestamp": "02:21",
+      "summary_phrase": "Caleb Martin on the team's game-by-game focus",
+      "names_mentioned": [],
+      "excerpt": "We're not trying to look games and, you know, 20 games from now.",
+      "quote": "We've always thought that from the jump. Simply because we're not thinking too far ahead, we're not getting ahead of ourselves. We understand it's a game-by-game thing for us. We're not trying to look games and, you know, 20 games from now. I think that's the beauty of this team is that when we're focused on that, we don't think that far ahead because we understand how much more room we have to grow as a group.",
+      "text_blocks": [],
+      "start_seconds": 141,
+      "end_seconds": 171,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Caleb Martin says the Mavericks are keeping a game by game focus: We are not trying to look 20 games from now. I think that is the beauty of this team is that we understand how much more room we have to grow.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Caleb Martin explains the team's philosophy of focusing on one game at a time rather than looking ahead.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Caleb Martin",
+      "timestamp": "03:42",
+      "summary_phrase": "Caleb Martin on the collaborative relationship with coach Dusty May",
+      "names_mentioned": [
+        "Dusty May"
+      ],
+      "excerpt": "It really is a collaboration on both ends and I feel like you don't get that often.",
+      "quote": "It's like a lot of dialogue that goes on with Dusty. He's able to talk things out with you and you're able to give some suggestions and really figure out things in real-time. He trusts the group on things that we see and how we feel like we should navigate as well. So, it really is a collaboration on both ends and I feel like you don't get that often. So, you know, we're very grateful for him as well to be able to have the comfortability to share our thoughts and have them received and work together as that. But, no, he's been awesome. He's been great.",
+      "text_blocks": [],
+      "start_seconds": 222,
+      "end_seconds": 264,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Caleb Martin on the coaching style of Dusty May: It really is a collaboration on both ends and I feel like you do not get that often. He trusts the group on things that we see and how we feel like we should navigate.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dusty May"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Caleb Martin describes the collaborative relationship between the players and head coach Dusty May.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Caleb Martin",
+      "timestamp": "05:30",
+      "summary_phrase": "Caleb Martin on his teammate's aggressive pursuit of free throws",
+      "names_mentioned": [],
+      "excerpt": "I just love that he's staying ultra-aggressive no matter what's being called or what's not.",
+      "quote": "Regardless of how the past has been for him, not, you know, which I feel like there's been times that he should have gotten more calls and been on the line even more, especially before like this month, but just in general, he creates so much force going to the basket. I'm just glad that he's just stayed on top of it, just keep going, keep pursuing the paint, keep pursuing the rim and just putting pressure and leaving it, you know, continue to put pressure on the rest to to to call those. And he just, I just love that he's staying ultra-aggressive no matter what's being called or what's not. He doesn't get, you know, caught up in that.",
+      "text_blocks": [],
+      "start_seconds": 330,
+      "end_seconds": 377,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Caleb Martin on his teammate staying aggressive: I love that he is staying ultra aggressive no matter what is being called or what is not. He does not get caught up in that.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Caleb Martin commends a teammate for his aggressive playstyle and persistence in drawing fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Caleb Martin",
+      "timestamp": "06:39",
+      "summary_phrase": "Caleb Martin on the team's growth and chemistry",
+      "names_mentioned": [],
+      "excerpt": "We just got a really good group of guys who really do want to make it work.",
+      "quote": "I think that we're just, like I said before, I think that we're just figuring each other out. We're just kind of knowing what to expect and understanding each other's playstyle and spots and tendencies and, you know, just being able to feed off each other like that. I think the more that we play, just the, and we just got a really good group of guys who really do want to make it work and make the game easier for one another. And a lot of guys who root for the next man up and I think that's a big part of it too when our bench comes in and it could be anybody's night, you know, on any given night, you know what I'm saying? So, I think that just has a lot to do with it. We just have a good group.",
+      "text_blocks": [],
+      "start_seconds": 399,
+      "end_seconds": 441,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Caleb Martin on the team chemistry: We just have a really good group of guys who really do want to make it work and make the game easier for one another.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Caleb Martin reflects on the team's overall growth and the unselfish nature of the roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "J-yIDc8EP00",
+  "url": "https://www.youtube.com/watch?v=J-yIDc8EP00",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-24T06:47:21Z",
+  "duration_seconds": 441,
+  "processed_at": "2026-12-24T07:26:38Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

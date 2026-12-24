@@ -2,7 +2,15 @@
 
 # Best of the best
 
-**1. Big Dave — "Patrick Williams, he popped up on the injury report, hamstring, he was downgraded to questionable, he is out." — Patrick Williams ruled out with hamstring injury** [04:36](https://www.youtube.com/watch?v=zau67ltwlNM&t=276s)
+**1. Collin Sexton — "It's a tough thing to see him go down, anybody to go down, but especially our guy." — Collin Sexton on Luka Doncic's injury and team response** [15:03](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=903s)
+
+Collin Sexton: "It's a tough thing to see him go down, anybody to go down, but especially our guy, the one that headed the snake. So, I think we all have to just step up. Depending on if he plays next game or not, we all have to fill some shoes and just continue to rally around him as he comes back. I know it's not going to be easy for sure, so hopefully tomorrow he's good to go."
+
+[https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=903s](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=903s)
+
+From: [Lakers vs Nuggets \| Postgame Interviews x Highlights: December 23, 2026](https://www.youtube.com/watch?v=_Cgl-pQWYpU) · *Los Angeles Lakers*
+
+**2. Big Dave — "Patrick Williams, he popped up on the injury report, hamstring, he was downgraded to questionable, he is out." — Patrick Williams ruled out with hamstring injury** [04:36](https://www.youtube.com/watch?v=zau67ltwlNM&t=276s)
 
 Big Dave: "**Patrick Williams**, he popped up on the injury report, hamstring, he was downgraded to questionable, he is out."
 
@@ -10,7 +18,7 @@ Big Dave: "**Patrick Williams**, he popped up on the injury report, hamstring, h
 
 From: [BULLS PREGAME: Can Josh Giddey & the Bulls Fight to Avoid a HEAT SWEEP?! \| CHGO Bulls](https://www.youtube.com/watch?v=zau67ltwlNM) · *Chicago Bulls*
 
-**2. Derik Queen — "I'm gonna try to get a flagrant foul on Trey or Jordan Poole" — Derik Queen on upcoming game against former teammates** [02:34](https://www.youtube.com/watch?v=3TD1gV0stzw&t=154s)
+**3. Derik Queen — "I'm gonna try to get a flagrant foul on Trey or Jordan Poole" — Derik Queen on upcoming game against former teammates** [02:34](https://www.youtube.com/watch?v=3TD1gV0stzw&t=154s)
 
 **Unidentified speaker:** "What's it going to be like Saturday? I guess you're going to play against some of your old teammates."
 
@@ -21,16 +29,6 @@ From: [BULLS PREGAME: Can Josh Giddey & the Bulls Fight to Avoid a HEAT SWEEP?! 
 From: [Derik Queen \| Pelicans vs. Thunder Postgame Interview 12/23/26](https://www.youtube.com/watch?v=3TD1gV0stzw) · *New Orleans Pelicans*
 
 <small>[Clip it](presserclips://clip?v=3TD1gV0stzw&t=154&q=7) · [Send to Slack](presserclips://clip?v=3TD1gV0stzw&t=154&q=7&slack=1)</small>
-
-**3. Obi Toppin — "Everybody was sticking together and fighting until the end." — Obi Toppin on the team's resilience after falling behind early** [07:50](https://www.youtube.com/watch?v=t8sLW-mqWVA&t=470s)
-
-Obi Toppin: "Everybody was sticking together and fighting until the end. TJ was crying the whole damn game. Everybody was sticking together, even down to the coach. Rick made sure everybody was together, the players made sure everybody was together, and we fought as brothers all the way until the end."
-
-[https://www.youtube.com/watch?v=t8sLW-mqWVA&t=470s](https://www.youtube.com/watch?v=t8sLW-mqWVA&t=470s)
-
-From: [Rick Carlisle, Obi Toppin, Andrew Nembhard & Pascal Siakam On Big Win Over Suns \| Postgame Media](https://www.youtube.com/watch?v=t8sLW-mqWVA) · *Indiana Pacers*
-
-<small>[Clip it](presserclips://clip?v=t8sLW-mqWVA&t=470&q=4) · [Send to Slack](presserclips://clip?v=t8sLW-mqWVA&t=470&q=4&slack=1)</small>
 
 **4. Ryan Rollins — "It is always tough to see somebody that gave me the opportunity leave." — Ryan Rollins on the team's reaction to John Horst's departure** [02:33](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=153s)
 
@@ -62,13 +60,15 @@ From: [Hawks vs. Pistons Postgame Press Conference: Head Coach Quin Snyder](http
 
 <small>[Clip it](presserclips://clip?v=q5eP65S8S3g&t=282&q=5) · [Send to Slack](presserclips://clip?v=q5eP65S8S3g&t=282&q=5&slack=1)</small>
 
-**7. Cooper Flagg — "we need guys to keep stepping up and I'm going to keep stepping up" — Cooper Flagg on his aggressive play and team contributions** [03:42](https://www.youtube.com/watch?v=Vy-qx5X_UCg&t=222s)
+**7. Mike Woodson — "I told Zach during that moment and I told him after the game, it was a five-point game." — Mike Woodson explains the final play decision with Zach** [04:44](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=284s)
 
-Cooper Flagg: "Just being aggressive. Obviously, **Kyle** went down, he's been down for a couple games and just got to continue to step it up. We have a lot of people that have been stepping up, **Kyle** tonight, **Max**, **Zack** last night. We need guys to keep stepping up and I'm going to keep stepping up and we're just going to keep making the right plays and trying to keep winning these games."
+**Unidentified speaker:** "Towards the end of the game, the last play there, it looks like there was some kind of miscommunication on that last play. Looks like you and **Zach** kind of might have had an interaction."
 
-[https://www.youtube.com/watch?v=Vy-qx5X_UCg&t=222s](https://www.youtube.com/watch?v=Vy-qx5X_UCg&t=222s)
+**Mike Woodson:** "I told **Zach** during that moment and I told him after the game, it was a five-point game and he pulls up from three and to me that's a home run play. You either going to make it or miss and I'm saying take the ball to the bucket, a two is just as good or a foul, it stops the clock and then you come back and reset your defense and that's to me that's how you win and he went for the home run, short, the ball hit the front of the rim, they got the rebound, pretty much that's the game. Somehow you got to prolong it by taking it to the hole and perhaps getting fouled or three-point play or just a layup, then we can set our defense and probably trap again and possibly get a steal and do it that way but not just play it out like that and go for the home run. I didn't like that and he knows that, I talked about it after the game as well."
 
-From: [Cooper Flagg Postgame After 39 Points, 15 Assists \| Mavericks vs. Kings](https://www.youtube.com/watch?v=Vy-qx5X_UCg) · *Dallas Mavericks*
+[https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=284s](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=284s)
+
+From: [Mike Woodson declines comment on officiating in Kings’ loss \| NBC Sports California](https://www.youtube.com/watch?v=k-UwSZd6Bwo) · *Sacramento Kings*
 
 **8. Dylan Harper — "That page is never going to be closed." — Dylan Harper on the emotional weight of the recent loss** [00:45](https://www.youtube.com/watch?v=9xgHNlc6Oso&t=45s)
 
@@ -80,7 +80,15 @@ From: [Dylan Harper on Preparing for Knicks Christmas Day Matchup](https://www.y
 
 <small>[Clip it](presserclips://clip?v=9xgHNlc6Oso&t=45&q=2) · [Send to Slack](presserclips://clip?v=9xgHNlc6Oso&t=45&q=2&slack=1)</small>
 
-**7. Cooper Flagg — "I'm worried about my teammates, my organization, coaches, front office, what they think." — Cooper Flagg on ignoring media rankings and focusing on team** [04:17](https://www.youtube.com/watch?v=Vy-qx5X_UCg&t=257s)
+**9. Caleb Martin — "I'm very grateful and fortunate to have a guy like him that's picking up the game." — Caleb Martin on playing alongside a 6'10" playmaker** [00:57](https://www.youtube.com/watch?v=J-yIDc8EP00&t=57s)
+
+Caleb Martin: "Obviously, we're very grateful and fortunate to have a guy like him that's picking up the game so easy and so fast. It's just, you can just tell in real-time how slow the game is becoming for him. Obviously, a guy like that who can go get you 40 in any given night and then tack on 15 assists, you don't see that very often from a guy just turning 20. So, like I always say, I'm glad he's on our team."
+
+[https://www.youtube.com/watch?v=J-yIDc8EP00&t=57s](https://www.youtube.com/watch?v=J-yIDc8EP00&t=57s)
+
+From: [Caleb Martin Postgame After 26 Points \| Mavericks vs. Kings](https://www.youtube.com/watch?v=J-yIDc8EP00) · *Dallas Mavericks*
+
+**10. Cooper Flagg — "I'm worried about my teammates, my organization, coaches, front office, what they think." — Cooper Flagg on ignoring media rankings and focusing on team** [04:17](https://www.youtube.com/watch?v=Vy-qx5X_UCg&t=257s)
 
 Cooper Flagg: "I don't really care. I'm just playing, trying to get better every single day and whatever the media, whatever the people want to say, they can say it and I'm worried about my teammates, my organization, coaches, front office, what they think and other than that, just keep it pushing and keep getting better."
 
@@ -88,7 +96,7 @@ Cooper Flagg: "I don't really care. I'm just playing, trying to get better every
 
 From: [Cooper Flagg Postgame After 39 Points, 15 Assists \| Mavericks vs. Kings](https://www.youtube.com/watch?v=Vy-qx5X_UCg) · *Dallas Mavericks*
 
-**8. Jaren Jackson Jr. — "He grows every hour. He's that young, so about every hour I hear something new." — Jaren Jackson Jr. on his teammate's continued growth** [02:26](https://www.youtube.com/watch?v=olMNfuGM6H8&t=146s)
+**11. Jaren Jackson Jr. — "He grows every hour. He's that young, so about every hour I hear something new." — Jaren Jackson Jr. on his teammate's continued growth** [02:26](https://www.youtube.com/watch?v=olMNfuGM6H8&t=146s)
 
 Jaren Jackson Jr.: "He grows every hour. He's that young, so about every hour I hear something new. He had a nice fit today too. You're going to grow a lot in your early years for sure, and I told him that and he told me that he doesn't understand what that means, which is perfect."
 
@@ -98,7 +106,7 @@ From: [Jaren Jackson Jr. talks about getting a win on the road, playing well vs.
 
 <small>[Clip it](presserclips://clip?v=olMNfuGM6H8&t=146&q=7) · [Send to Slack](presserclips://clip?v=olMNfuGM6H8&t=146&q=7&slack=1)</small>
 
-**9. Jalen Suggs — "Losing him is tough. He was playing amazing defense. His presence was definitely felt down there." — Jalen Suggs on defensive adjustments without Goga Bitadze** [06:16](https://www.youtube.com/watch?v=Buif0yt8GdI&t=376s)
+**12. Jalen Suggs — "Losing him is tough. He was playing amazing defense. His presence was definitely felt down there." — Jalen Suggs on defensive adjustments without Goga Bitadze** [06:16](https://www.youtube.com/watch?v=Buif0yt8GdI&t=376s)
 
 Jalen Suggs: "Losing him is tough. He was playing amazing defense. His presence was definitely felt down there, so it makes a difference for sure. But there's no excuse to give up 129. We still got great defensive players, we got a great defensive scheme. We just got to do it, and we didn't, and it cost us the game."
 
@@ -108,7 +116,7 @@ From: [POSTGAME SOUND: CHARLOTTE HORNETS VS. ORLANDO MAGIC \| COACH SWEENEY, BAN
 
 <small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=376&q=7) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=376&q=7&slack=1)</small>
 
-**10. Luguentz Dort — "it's competition, obviously you can never go over the limit" — Luguentz Dort on managing competitive energy during physical games** [01:44](https://www.youtube.com/watch?v=nAR3ZLQL5d8&t=104s)
+**13. Luguentz Dort — "it's competition, obviously you can never go over the limit" — Luguentz Dort on managing competitive energy during physical games** [01:44](https://www.youtube.com/watch?v=nAR3ZLQL5d8&t=104s)
 
 Luguentz Dort: "It's competition, obviously you can never go over the limit and that's just on our side to take those type of decisions. But **Cade Cunningham** is a high competitive guy, he's out there playing really hard. If there's a little chip in his, it's going to happen sometimes. It's just competition, and he'll be okay and he'll be good to go for the next game."
 
@@ -118,7 +126,23 @@ From: [Hawks vs. Pistons Postgame Press Conference: Luguentz Dort](https://www.y
 
 <small>[Clip it](presserclips://clip?v=nAR3ZLQL5d8&t=104&q=4) · [Send to Slack](presserclips://clip?v=nAR3ZLQL5d8&t=104&q=4&slack=1)</small>
 
-**11. Kel'el Ware — "I feel like I could have done a better job in the paint, just stopping that presence down there" — Kel'el Ware on defensive lapses and paint protection** [01:10](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=70s)
+**14. Domantas Sabonis — "every other quarter, you know, we're in the game, that first quarter kind of went away" — Domantas Sabonis on the Kings' inconsistent first-quarter performance** [00:09](https://www.youtube.com/watch?v=D83HKBRKn2E&t=9s)
+
+Domantas Sabonis: "If you look at them, every other quarter, you know, we're in the game, that first quarter kind of went away and it puts us in a bad spot all game."
+
+[https://www.youtube.com/watch?v=D83HKBRKn2E&t=9s](https://www.youtube.com/watch?v=D83HKBRKn2E&t=9s)
+
+From: [Domantas Sabonis blames Kings’ first quarter for loss to Mavs \| NBC Sports California](https://www.youtube.com/watch?v=D83HKBRKn2E) · *Sacramento Kings*
+
+**15. Ziaire Williams — "Denver was the harder playing team. They wanted it more than us. We didn't execute." — Ziaire Williams on Denver's dominance and Lakers' execution** [04:05](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=245s)
+
+Ziaire Williams: "Denver was the harder playing team. They wanted it more than us. We didn't execute, couldn't get in a rhythm, couldn't get stops, and yeah, they punch us in the face. So, just got to flush this one and be better on Christmas."
+
+[https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=245s](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=245s)
+
+From: [Lakers vs Nuggets \| Postgame Interviews x Highlights: December 23, 2026](https://www.youtube.com/watch?v=_Cgl-pQWYpU) · *Los Angeles Lakers*
+
+**16. Kel'el Ware — "I feel like I could have done a better job in the paint, just stopping that presence down there" — Kel'el Ware on defensive lapses and paint protection** [01:10](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=70s)
 
 Kel'el Ware: "We are not going to make every shot. The other team is not going to make every shot either. I feel like it is on me too, just to do a better job in the paint. They had **Bones Hyland**, he was making threes, so I feel like I could have done a better job in the paint, just stopping that presence down there, but I take the blame for that."
 
@@ -128,7 +152,7 @@ From: [Kel'el Ware Postgame Media Availability \| 12.23.26](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=ro3a6tFuE1s&t=70&q=3) · [Send to Slack](presserclips://clip?v=ro3a6tFuE1s&t=70&q=3&slack=1)</small>
 
-**12. Donovan Mitchell — "To see him find a way to make the offense easier for everybody is truly impressive." — Donovan Mitchell on James Harden's historic career and playmaking ability** [00:58](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=58s)
+**17. Donovan Mitchell — "To see him find a way to make the offense easier for everybody is truly impressive." — Donovan Mitchell on James Harden's historic career and playmaking ability** [00:58](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=58s)
 
 Donovan Mitchell: "**James Harden** tonight passes **A. Thomas**, he moves into the top 10 all-time assists. Now he joins **Laron James** as just one of two players top 10 in assists and scoring. The best part about it is seeing how he's able to still do it at the age he's doing it. To see him find a way to make the offense easier for everybody is truly impressive. It's different, and obviously having played against him in his prime, to see that and to see him still be effective and still find ways to get guys involved is truly impressive."
 
@@ -138,7 +162,7 @@ From: [Cavs at Wizards \| Donovan Mitchell & Jarrett Allen Post Game \| 12.23.20
 
 <small>[Clip it](presserclips://clip?v=tPmwIVk5nVQ&t=58&q=2) · [Send to Slack](presserclips://clip?v=tPmwIVk5nVQ&t=58&q=2&slack=1)</small>
 
-**13. Drew Stevens — "The other two guys that really did it for me were Pelle Larsson and Noah Clowney." — Pelle Larsson and Noah Clowney's impact on Bulls defense** [09:05](https://www.youtube.com/watch?v=zau67ltwlNM&t=545s)
+**18. Drew Stevens — "The other two guys that really did it for me were Pelle Larsson and Noah Clowney." — Pelle Larsson and Noah Clowney's impact on Bulls defense** [09:05](https://www.youtube.com/watch?v=zau67ltwlNM&t=545s)
 
 Drew Stevens: "The other two guys that really did it for me were **Pelle Larsson** and **Noah Clowney**. Pat hit some huge threes, played really solid defense, and one of the things I am looking for tonight is who has any chance of filling that role of playing against Bam and Giannis and offering them some sort of resistance when it comes to the paint."
 
@@ -146,7 +170,7 @@ Drew Stevens: "The other two guys that really did it for me were **Pelle Larsson
 
 From: [BULLS PREGAME: Can Josh Giddey & the Bulls Fight to Avoid a HEAT SWEEP?! \| CHGO Bulls](https://www.youtube.com/watch?v=zau67ltwlNM) · *Chicago Bulls*
 
-**14. Pascal Siakam — "I think we are getting better. Long way to go, but everyone is playing within themselves." — Pascal Siakam on building team identity and defensive consistency** [13:15](https://www.youtube.com/watch?v=t8sLW-mqWVA&t=795s)
+**19. Pascal Siakam — "I think we are getting better. Long way to go, but everyone is playing within themselves." — Pascal Siakam on building team identity and defensive consistency** [13:15](https://www.youtube.com/watch?v=t8sLW-mqWVA&t=795s)
 
 Pascal Siakam: "I think we are getting better. Long way to go, but everyone is playing within themselves. We started to understand each other a little bit, and I think the more we buckle down on defense, I think that is going to help us have a greater opportunity to win games, which that is what we want to do right now. I have belief in our team that we can win a lot of games even with Ty out."
 
@@ -156,7 +180,7 @@ From: [Rick Carlisle, Obi Toppin, Andrew Nembhard & Pascal Siakam On Big Win Ove
 
 <small>[Clip it](presserclips://clip?v=t8sLW-mqWVA&t=795&q=8) · [Send to Slack](presserclips://clip?v=t8sLW-mqWVA&t=795&q=8&slack=1)</small>
 
-**15. Bilal Coulibaly — "I think I've always tried to do that. Sometimes it just doesn't happen." — Bilal Coulibaly on his commitment to playing hard** [12:06](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=726s)
+**20. Bilal Coulibaly — "I think I've always tried to do that. Sometimes it just doesn't happen." — Bilal Coulibaly on his commitment to playing hard** [12:06](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=726s)
 
 Bilal Coulibaly: "I think I've always tried to do that. Sometimes it just doesn't happen. You don't have the chance to dive on the loose balls, stuff like that. But whenever it happens, I will do it. So yeah, that's something that's just in me, I'll do it."
 
@@ -166,7 +190,7 @@ From: [Media Availability: Coach Caporn, Kyshawn George, and Bilal Coulibaly \| 
 
 <small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=726&q=8) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=726&q=8&slack=1)</small>
 
-**16. Obi Toppin — "Everybody was sticking together and fighting until the end." — Obi Toppin on the team's collective effort to overcome a deficit** [07:50](https://www.youtube.com/watch?v=t8sLW-mqWVA&t=470s)
+**21. Obi Toppin — "Everybody was sticking together and fighting until the end." — Obi Toppin on the team's collective effort to overcome a deficit** [07:50](https://www.youtube.com/watch?v=t8sLW-mqWVA&t=470s)
 
 Obi Toppin: "Everybody was sticking together and fighting until the end. **TJ** was carrying the whole damn game. Everybody was sticking together, even down to the coach. Rick made sure everybody was together, the players made sure everybody was together, and we fought as brothers all the way until the end."
 
@@ -176,7 +200,7 @@ From: [Rick Carlisle, Obi Toppin, Andrew Nembhard & Pascal Siakam On Big Win Ove
 
 <small>[Clip it](presserclips://clip?v=t8sLW-mqWVA&t=470&q=4) · [Send to Slack](presserclips://clip?v=t8sLW-mqWVA&t=470&q=4&slack=1)</small>
 
-**17. Jarrett Allen — "We still need to work on our defensive effort in a lot of areas." — Jarrett Allen on the team's defensive focus heading into the break** [06:01](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=361s)
+**22. Jarrett Allen — "We still need to work on our defensive effort in a lot of areas." — Jarrett Allen on the team's defensive focus heading into the break** [06:01](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=361s)
 
 Jarrett Allen: "I think the message is that we're finding things that work for us. We're finding ways to win the game, we're finding ways to get everybody involved, and that should be the thing that we should focus on going forward. I think we still need to work on our defensive effort in a lot of areas, but still on the offensive end when we got that cleaned up, we look unstoppable."
 
@@ -186,7 +210,7 @@ From: [Cavs at Wizards \| Donovan Mitchell & Jarrett Allen Post Game \| 12.23.20
 
 <small>[Clip it](presserclips://clip?v=tPmwIVk5nVQ&t=361&q=6) · [Send to Slack](presserclips://clip?v=tPmwIVk5nVQ&t=361&q=6&slack=1)</small>
 
-**18. Jonathan Kuminga — "I just try to stay aggressive. I think it starts with the offensive rebound." — Jonathan Kuminga on his offensive rhythm and aggressive play** [00:39](https://www.youtube.com/watch?v=uIMPLT3W2xs&t=39s)
+**23. Jonathan Kuminga — "I just try to stay aggressive. I think it starts with the offensive rebound." — Jonathan Kuminga on his offensive rhythm and aggressive play** [00:39](https://www.youtube.com/watch?v=uIMPLT3W2xs&t=39s)
 
 **Unidentified reporter:** "Offensively, you were able to mix it up in that first half, get inside, knock down some outside shots as well too. How much did mixing it up allow you to kind of get into a rhythm and a flow?"
 
@@ -198,7 +222,7 @@ From: [Jonathan Kuminga Postgame Interview After Win Against Milwaukee Bucks \| 
 
 <small>[Clip it](presserclips://clip?v=uIMPLT3W2xs&t=39&q=2) · [Send to Slack](presserclips://clip?v=uIMPLT3W2xs&t=39&q=2&slack=1)</small>
 
-**19. Cam Spencer — "He makes the game so easy for his teammates, just fun to play with." — Cam Spencer on the impact of Cam Boozer's playmaking abilities** [00:34](https://www.youtube.com/watch?v=wASHSH289jw&t=34s)
+**24. Cam Spencer — "He makes the game so easy for his teammates, just fun to play with." — Cam Spencer on the impact of Cam Boozer's playmaking abilities** [00:34](https://www.youtube.com/watch?v=wASHSH289jw&t=34s)
 
 **Unidentified reporter:** "You had a big assist night tonight. **Cam Boozer** again, a big assist night, the team has a big assist night. How much does Cam help with that area of this team and getting to where you guys want to be in that area?"
 
@@ -210,7 +234,7 @@ From: [Cam Spencer Walk-Off Interview \| Grizzlies vs. Raptors](https://www.yout
 
 <small>[Clip it](presserclips://clip?v=wASHSH289jw&t=34&q=3) · [Send to Slack](presserclips://clip?v=wASHSH289jw&t=34&q=3&slack=1)</small>
 
-**20. Jamal Shead — "I think their length and, you know, they're just they had a lot of bodies." — Jamal Shead on Memphis Grizzlies' length and depth** [00:05](https://www.youtube.com/watch?v=JxXWh2vTgKc&t=5s)
+**25. Jamal Shead — "I think their length and, you know, they're just they had a lot of bodies." — Jamal Shead on Memphis Grizzlies' length and depth** [00:05](https://www.youtube.com/watch?v=JxXWh2vTgKc&t=5s)
 
 Jamal Shead: "I think their length and, you know, they're just they had a lot of bodies. I think everybody that was on their injury report came back and, you know, ready to play and available. So they had their whole team and they were just very aggressive with us knowing that we're on a back-to-back and we're down a couple bodies, but also their length was a real factor tonight."
 
@@ -219,36 +243,6 @@ Jamal Shead: "I think their length and, you know, they're just they had a lot of
 From: [Jamal Shead \| Post Game at Grizzlies \| December 23, 2026](https://www.youtube.com/watch?v=JxXWh2vTgKc) · *Toronto Raptors*
 
 <small>[Clip it](presserclips://clip?v=JxXWh2vTgKc&t=5&q=1) · [Send to Slack](presserclips://clip?v=JxXWh2vTgKc&t=5&q=1&slack=1)</small>
-
-**21. Keyonte George — "if you don't wake up to play in this building then what are you about?" — Keyonte George on the significance of winning at Madison Square Garden** [00:05](https://www.youtube.com/watch?v=LYCrygN4FNo&t=5s)
-
-Keyonte George: "It means a lot. When you go on these long road trips, you get together for a very long time. It feels like us versus the world. Obviously the trip hasn't went how we wanted to, but coming into a place like this, we were just telling ourselves, if you don't wake up to play in this building then what are you about? We understood that we have to leave it all on the floor for those 48 minutes and that's what we did tonight."
-
-[https://www.youtube.com/watch?v=LYCrygN4FNo&t=5s](https://www.youtube.com/watch?v=LYCrygN4FNo&t=5s)
-
-From: [Keyonte talks about what this win means, playing at MSG vs. Knicks](https://www.youtube.com/watch?v=LYCrygN4FNo) · *Utah Jazz*
-
-<small>[Clip it](presserclips://clip?v=LYCrygN4FNo&t=5&q=1) · [Send to Slack](presserclips://clip?v=LYCrygN4FNo&t=5&q=1&slack=1)</small>
-
-**22. Kyshawn George — "He's a terrific creator. I believe you can get in the paint off a pick and roll." — Kyshawn George on Trey Young's impact as a creator** [10:15](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=615s)
-
-Kyshawn George: "He's a terrific creator. I believe you can get in the paint off a pick and roll at any time. He's going to put guys in a situation where you're going to be able to, if you're a big just catch it and dunk it and if you're a shooter just catch and shoot it. He's been a good job of just touching the paint and you know spreading that to shooters."
-
-[https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=615s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=615s)
-
-From: [Media Availability: Coach Caporn, Kyshawn George, and Bilal Coulibaly \| 12.23.26](https://www.youtube.com/watch?v=ZVEx5PjpbUc) · *Washington Wizards*
-
-<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=615&q=7) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=615&q=7&slack=1)</small>
-
-**22. Andrew Nembhard — "I think it was a full team deal. We were trying to shrink the floor." — Andrew Nembhard on the team's defensive effort against the Suns** [08:20](https://www.youtube.com/watch?v=t8sLW-mqWVA&t=500s)
-
-Andrew Nembhard: "I think it was a full team deal. We were trying to shrink the floor and just have a lot of bodies when he's looking to score the ball. I think we did a good job communicating on that side of the floor."
-
-[https://www.youtube.com/watch?v=t8sLW-mqWVA&t=500s](https://www.youtube.com/watch?v=t8sLW-mqWVA&t=500s)
-
-From: [Rick Carlisle, Obi Toppin, Andrew Nembhard & Pascal Siakam On Big Win Over Suns \| Postgame Media](https://www.youtube.com/watch?v=t8sLW-mqWVA) · *Indiana Pacers*
-
-<small>[Clip it](presserclips://clip?v=t8sLW-mqWVA&t=500&q=5) · [Send to Slack](presserclips://clip?v=t8sLW-mqWVA&t=500&q=5&slack=1)</small>
 
 ---
 
@@ -291,6 +285,38 @@ Tuomas Iisalo: "I would say just what I mentioned before, finding the open man. 
 [https://www.youtube.com/watch?v=-0hd9kZQOsk&t=255s](https://www.youtube.com/watch?v=-0hd9kZQOsk&t=255s)
 
 <small>[Clip it](presserclips://clip?v=-0hd9kZQOsk&t=255&q=4) · [Send to Slack](presserclips://clip?v=-0hd9kZQOsk&t=255&q=4&slack=1)</small>
+
+---
+
+## Full Mavericks Postgame vs. Kings | Dusty May, Cooper Flagg & Caleb Martin — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=0Xw1LWkI11M](https://www.youtube.com/watch?v=0Xw1LWkI11M)
+
+_Speakers identified: Dusty May, Caleb Martin, Cooper Flagg_
+
+**3. Dusty May — "Our guys never panicked. We call them clap-backs when you get scored on to get it up" — Dusty May on the team's resilience and ability to counter runs** [02:20](https://www.youtube.com/watch?v=0Xw1LWkI11M&t=140s)
+
+Dusty May: "The Kings made some great runs and they got going and our guys, they never panicked. We call them clap-backs when you get scored on to get it up the court and try to attack before their defense is set and I thought there were a couple pivotal moments when we were able to counter one of their runs with a quick basket to just calm the storm a little bit and I think those are big because then you set your defense, you regroup a little bit."
+
+[https://www.youtube.com/watch?v=0Xw1LWkI11M&t=140s](https://www.youtube.com/watch?v=0Xw1LWkI11M&t=140s)
+
+**7. Dusty May — "It's just nice to know that that we have the the focus and and confidence" — Dusty May on the team's focus and confidence during the road trip** [06:32](https://www.youtube.com/watch?v=0Xw1LWkI11M&t=392s)
+
+Dusty May: "It's just nice to know that that we have the the focus and and and confidence to really sit down and get stops late. We got some different variability in our lineups with switching some guys and not switching other guys but if you force tough shots and you can come up with the rebounds, which we're starting to do, then you give yourself a chance, especially when you have someone that's going to create an open shot like Coop is."
+
+[https://www.youtube.com/watch?v=0Xw1LWkI11M&t=392s](https://www.youtube.com/watch?v=0Xw1LWkI11M&t=392s)
+
+**15. Caleb Martin — "I love being, uh, you know over here close to to Reno" — Caleb Martin on his relationship with Reno and the community** [15:16](https://www.youtube.com/watch?v=0Xw1LWkI11M&t=916s)
+
+Caleb Martin: "I love being, uh, you know over here close to to Reno, it's, you know, like a second home to me and, um, I have a lot of great relationships I still have to this day because that with us going to school there and obviously being in this area and the love and support I've always had, um, uh, from that school and and Reno and and the people there, so, uh, it's always fun to come back towards this way."
+
+[https://www.youtube.com/watch?v=0Xw1LWkI11M&t=916s](https://www.youtube.com/watch?v=0Xw1LWkI11M&t=916s)
+
+**17. Caleb Martin — "It really does, uh, put guys in the best mental and physical state they can be" — Caleb Martin on the importance of trust between players and coaches** [16:55](https://www.youtube.com/watch?v=0Xw1LWkI11M&t=1015s)
+
+Caleb Martin: "It really does, uh, put guys in the best mental and physical state they can be whenever you step on the court. Whenever you feel like your coaches and your team is behind you, uh, it really does, uh, give you that sense of confidence that you can go out there and just be yourself and I think that's, um, that's a very, uh, that's like a superpower in this league."
+
+[https://www.youtube.com/watch?v=0Xw1LWkI11M&t=1015s](https://www.youtube.com/watch?v=0Xw1LWkI11M&t=1015s)
 
 ---
 
@@ -484,6 +510,26 @@ Taylor Jenkins: "It's a challenge for sure. We're asking a lot of him defensivel
 
 ---
 
+## Mike Woodson, Domantas Sabonis recap Kings’ loss to Mavericks | NBC Sports California — *Sacramento Kings*
+
+Source: [https://www.youtube.com/watch?v=8qQtma-2p0g](https://www.youtube.com/watch?v=8qQtma-2p0g)
+
+_Speakers identified: Mike Woodson, Domantas Sabonis_
+
+**8. Domantas Sabonis — "Flag one there 23 times, you know, so that's most of them, you know, but yeah, they were being aggressive." — Domantas Sabonis on the opponent's free throw frequency** [07:43](https://www.youtube.com/watch?v=8qQtma-2p0g&t=463s)
+
+Domantas Sabonis: "Flag one there 23 times, you know, so that's most of them, you know, but yeah, they were being aggressive, you know. Once the game goes like that and one player is getting fouls like that, you know, it's it's I think we all had some foul trouble, you know, guys were switching in and out, you know, trying to get it right, you know, and we were just trying to stop them from getting downhill."
+
+[https://www.youtube.com/watch?v=8qQtma-2p0g&t=463s](https://www.youtube.com/watch?v=8qQtma-2p0g&t=463s)
+
+**9. Domantas Sabonis — "I feel like we're competing at a high level, you know, close to 48 minutes every game." — Domantas Sabonis on team competitiveness and home games** [08:33](https://www.youtube.com/watch?v=8qQtma-2p0g&t=513s)
+
+Domantas Sabonis: "I feel like we're competing at a high level, you know, close to 48 minutes every game and I think everyone sees, you know, we're trending in the right direction, you know, and we just got to get over the hump and get a win."
+
+[https://www.youtube.com/watch?v=8qQtma-2p0g&t=513s](https://www.youtube.com/watch?v=8qQtma-2p0g&t=513s)
+
+---
+
 ## Dylan Harper on Preparing for Knicks Christmas Day Matchup — *San Antonio Spurs*
 
 Source: [https://www.youtube.com/watch?v=9xgHNlc6Oso](https://www.youtube.com/watch?v=9xgHNlc6Oso)
@@ -660,6 +706,38 @@ Jalen Suggs: "I thought **Jalen Suggs** and **AB** did a great job of pressuring
 
 ---
 
+## Domantas Sabonis blames Kings’ first quarter for loss to Mavs | NBC Sports California — *Sacramento Kings*
+
+Source: [https://www.youtube.com/watch?v=D83HKBRKn2E](https://www.youtube.com/watch?v=D83HKBRKn2E)
+
+_Speakers identified: Domantas Sabonis_
+
+**1. Domantas Sabonis — "every other quarter, you know, we're in the game, that first quarter kind of went away" — Domantas Sabonis on the Kings' inconsistent first-quarter performance** [00:09](https://www.youtube.com/watch?v=D83HKBRKn2E&t=9s)
+
+Domantas Sabonis: "If you look at them, every other quarter, you know, we're in the game, that first quarter kind of went away and it puts us in a bad spot all game."
+
+[https://www.youtube.com/watch?v=D83HKBRKn2E&t=9s](https://www.youtube.com/watch?v=D83HKBRKn2E&t=9s)
+
+**2. Domantas Sabonis — "apart from him being super talented, his IQ is on another level and he just reads the game" — Domantas Sabonis on the growth and basketball IQ of Cooper Flagg** [00:28](https://www.youtube.com/watch?v=D83HKBRKn2E&t=28s)
+
+Domantas Sabonis: "Apart from him being super talented, his IQ is on another level and he just reads the game and is usually making all the right reads every time."
+
+[https://www.youtube.com/watch?v=D83HKBRKn2E&t=28s](https://www.youtube.com/watch?v=D83HKBRKn2E&t=28s)
+
+**3. Domantas Sabonis — "we're trying to be aggressive defensively, trying to do all our coverages, and the last couple games" — Domantas Sabonis on the Kings' defensive aggressiveness and foul trouble** [01:19](https://www.youtube.com/watch?v=D83HKBRKn2E&t=79s)
+
+Domantas Sabonis: "We're trying to be aggressive defensively, trying to do all our coverages, and the last couple games they've been calling more fouls than usual."
+
+[https://www.youtube.com/watch?v=D83HKBRKn2E&t=79s](https://www.youtube.com/watch?v=D83HKBRKn2E&t=79s)
+
+**4. Domantas Sabonis — "it's just to keep everyone positive. It's hard to go your own way and as one of the captains" — Domantas Sabonis on maintaining team morale during a difficult stretch** [02:08](https://www.youtube.com/watch?v=D83HKBRKn2E&t=128s)
+
+Domantas Sabonis: "It's just to keep everyone positive. It's hard to go your own way and as one of the captains of the team, trying and keeping everyone in a good place together and having hope. We have I think 10 games at home now, a stretch or eight out of 10, something like that, and you need to win your games at home in the NBA."
+
+[https://www.youtube.com/watch?v=D83HKBRKn2E&t=128s](https://www.youtube.com/watch?v=D83HKBRKn2E&t=128s)
+
+---
+
 ## Mitch Johnson on Spurs Being a Close Group On and Off the Court — *San Antonio Spurs*
 
 Source: [https://www.youtube.com/watch?v=EH7-Gc0IIbk](https://www.youtube.com/watch?v=EH7-Gc0IIbk)
@@ -809,6 +887,50 @@ Ryan Rollins: "He is always on the glass. He just has a knack for going to get t
 [https://www.youtube.com/watch?v=GZLOyAOHZkU&t=174s](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=174s)
 
 <small>[Clip it](presserclips://clip?v=GZLOyAOHZkU&t=174&q=5) · [Send to Slack](presserclips://clip?v=GZLOyAOHZkU&t=174&q=5&slack=1)</small>
+
+---
+
+## Caleb Martin Postgame After 26 Points | Mavericks vs. Kings — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=J-yIDc8EP00](https://www.youtube.com/watch?v=J-yIDc8EP00)
+
+_Speakers identified: Caleb Martin, Unidentified speaker_
+
+**1. Caleb Martin — "This group is, you know, we kind of start to know what we expect from each other." — Caleb Martin on team chemistry and building rhythm** [00:13](https://www.youtube.com/watch?v=J-yIDc8EP00&t=13s)
+
+Caleb Martin: "Just playing, just playing with confidence and, you know, just getting in a rhythm. The more we play on the floor with each other, this group is, you know, we kind of start to know what we expect from each other and where our spots are and our tendencies as a team. So, just kind of feeling it out and just getting more comfortable with the guys."
+
+[https://www.youtube.com/watch?v=J-yIDc8EP00&t=13s](https://www.youtube.com/watch?v=J-yIDc8EP00&t=13s)
+
+**2. Caleb Martin — "I'm very grateful and fortunate to have a guy like him that's picking up the game." — Caleb Martin on playing alongside a 6'10" playmaker** [00:57](https://www.youtube.com/watch?v=J-yIDc8EP00&t=57s)
+
+Caleb Martin: "Obviously, we're very grateful and fortunate to have a guy like him that's picking up the game so easy and so fast. It's just, you can just tell in real-time how slow the game is becoming for him. Obviously, a guy like that who can go get you 40 in any given night and then tack on 15 assists, you don't see that very often from a guy just turning 20. So, like I always say, I'm glad he's on our team."
+
+[https://www.youtube.com/watch?v=J-yIDc8EP00&t=57s](https://www.youtube.com/watch?v=J-yIDc8EP00&t=57s)
+
+**3. Caleb Martin — "We're not trying to look games and, you know, 20 games from now." — Caleb Martin on the team's game-by-game focus** [02:21](https://www.youtube.com/watch?v=J-yIDc8EP00&t=141s)
+
+Caleb Martin: "We've always thought that from the jump. Simply because we're not thinking too far ahead, we're not getting ahead of ourselves. We understand it's a game-by-game thing for us. We're not trying to look games and, you know, 20 games from now. I think that's the beauty of this team is that when we're focused on that, we don't think that far ahead because we understand how much more room we have to grow as a group."
+
+[https://www.youtube.com/watch?v=J-yIDc8EP00&t=141s](https://www.youtube.com/watch?v=J-yIDc8EP00&t=141s)
+
+**4. Caleb Martin — "It really is a collaboration on both ends and I feel like you don't get that often." — Caleb Martin on the collaborative relationship with coach Dusty May** [03:42](https://www.youtube.com/watch?v=J-yIDc8EP00&t=222s)
+
+Caleb Martin: "It's like a lot of dialogue that goes on with Dusty. He's able to talk things out with you and you're able to give some suggestions and really figure out things in real-time. He trusts the group on things that we see and how we feel like we should navigate as well. So, it really is a collaboration on both ends and I feel like you don't get that often. So, you know, we're very grateful for him as well to be able to have the comfortability to share our thoughts and have them received and work together as that. But, no, he's been awesome. He's been great."
+
+[https://www.youtube.com/watch?v=J-yIDc8EP00&t=222s](https://www.youtube.com/watch?v=J-yIDc8EP00&t=222s)
+
+**5. Caleb Martin — "I just love that he's staying ultra-aggressive no matter what's being called or what's not." — Caleb Martin on his teammate's aggressive pursuit of free throws** [05:30](https://www.youtube.com/watch?v=J-yIDc8EP00&t=330s)
+
+Caleb Martin: "Regardless of how the past has been for him, not, you know, which I feel like there's been times that he should have gotten more calls and been on the line even more, especially before like this month, but just in general, he creates so much force going to the basket. I'm just glad that he's just stayed on top of it, just keep going, keep pursuing the paint, keep pursuing the rim and just putting pressure and leaving it, you know, continue to put pressure on the rest to to to call those. And he just, I just love that he's staying ultra-aggressive no matter what's being called or what's not. He doesn't get, you know, caught up in that."
+
+[https://www.youtube.com/watch?v=J-yIDc8EP00&t=330s](https://www.youtube.com/watch?v=J-yIDc8EP00&t=330s)
+
+**6. Caleb Martin — "We just got a really good group of guys who really do want to make it work." — Caleb Martin on the team's growth and chemistry** [06:39](https://www.youtube.com/watch?v=J-yIDc8EP00&t=399s)
+
+Caleb Martin: "I think that we're just, like I said before, I think that we're just figuring each other out. We're just kind of knowing what to expect and understanding each other's playstyle and spots and tendencies and, you know, just being able to feed off each other like that. I think the more that we play, just the, and we just got a really good group of guys who really do want to make it work and make the game easier for one another. And a lot of guys who root for the next man up and I think that's a big part of it too when our bench comes in and it could be anybody's night, you know, on any given night, you know what I'm saying? So, I think that just has a lot to do with it. We just have a good group."
+
+[https://www.youtube.com/watch?v=J-yIDc8EP00&t=399s](https://www.youtube.com/watch?v=J-yIDc8EP00&t=399s)
 
 ---
 
@@ -1250,6 +1372,50 @@ Bilal Coulibaly: "Playing with a lot more pace to his game, playing off two, two
 
 ---
 
+## Lakers vs Nuggets | Postgame Interviews x Highlights: December 23, 2026 — *Los Angeles Lakers*
+
+Source: [https://www.youtube.com/watch?v=_Cgl-pQWYpU](https://www.youtube.com/watch?v=_Cgl-pQWYpU)
+
+_Speakers identified: JJ Redick, Ziaire Williams, Austin Reaves, Bronny James, Collin Sexton_
+
+**1. JJ Redick — "I told the guys, look, only team in the league that hasn't been down 20 in a game." — JJ Redick on Lakers' performance and team resilience** [00:23](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=23s)
+
+JJ Redick: "I told the guys, look, only team in the league that hasn't been down 20 in a game. We played 30th game tonight. I don't think we played well in the sense of our communication, our physicality, and our thought process at times. We also didn't shoot well and they did. We brought it up on the trip a couple times about, you know, bend don't break. We broke tonight and that has not happened to our group. It's not going to be a trend. Our group has been awesome to be around every day and it's not going to change my belief or my opinion of this group at all."
+
+[https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=23s](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=23s)
+
+**2. Ziaire Williams — "Denver was the harder playing team. They wanted it more than us. We didn't execute." — Ziaire Williams on Denver's dominance and Lakers' execution** [04:05](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=245s)
+
+Ziaire Williams: "Denver was the harder playing team. They wanted it more than us. We didn't execute, couldn't get in a rhythm, couldn't get stops, and yeah, they punch us in the face. So, just got to flush this one and be better on Christmas."
+
+[https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=245s](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=245s)
+
+**3. Austin Reaves — "We played terrible and they played really good, so we'll flush this one and move on." — Austin Reaves on Lakers' poor performance against Denver** [08:44](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=524s)
+
+Austin Reaves: "We played terrible and they played really good, so we'll flush this one and move on to Christmas Day."
+
+[https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=524s](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=524s)
+
+**4. Bronny James — "It's just one of those days. I think we've been playing good recently, so it was bound to happen." — Bronny James on Lakers' loss and upcoming Christmas matchup** [12:16](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=736s)
+
+Bronny James: "It's just one of those days. I think we've been playing good recently, so it was bound to happen one of those times. It's another game we got to just lock in our game plan and try to come out with a win. It's probably not the right circumstance in my situation at the moment, but good to feel like that."
+
+[https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=736s](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=736s)
+
+**5. Collin Sexton — "It's a tough thing to see him go down, anybody to go down, but especially our guy." — Collin Sexton on Luka Doncic's injury and team response** [15:03](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=903s)
+
+Collin Sexton: "It's a tough thing to see him go down, anybody to go down, but especially our guy, the one that headed the snake. So, I think we all have to just step up. Depending on if he plays next game or not, we all have to fill some shoes and just continue to rally around him as he comes back. I know it's not going to be easy for sure, so hopefully tomorrow he's good to go."
+
+[https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=903s](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=903s)
+
+**6. Collin Sexton — "Continue to stay hungry and continue to stay on the hero's journey." — Collin Sexton on maintaining team hunger after tough loss** [17:48](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=1068s)
+
+Collin Sexton: "Continue to stay hungry and continue to stay on the hero's journey. At the end of the day, we have to continue to know like it's one team, one goal. We might have a little setback here and there, but at the end of the day do not let it to linger. It's just like you miss a shot, okay, don't miss the next one. So just continue to move on from the last one and correct some things, but don't forget the feeling."
+
+[https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=1068s](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=1068s)
+
+---
+
 ## LIVE: Pelicans vs. Thunder Postgame Interviews 12/23/2026 — *New Orleans Pelicans*
 
 Source: [https://www.youtube.com/watch?v=aY6OQZmBric](https://www.youtube.com/watch?v=aY6OQZmBric)
@@ -1367,6 +1533,70 @@ Jordan Ott: "We were missing some energy in general. I think that's normal after
 [https://www.youtube.com/watch?v=hRw4P78-lF4&t=206s](https://www.youtube.com/watch?v=hRw4P78-lF4&t=206s)
 
 <small>[Clip it](presserclips://clip?v=hRw4P78-lF4&t=206&q=3) · [Send to Slack](presserclips://clip?v=hRw4P78-lF4&t=206&q=3&slack=1)</small>
+
+---
+
+## Mike Woodson declines comment on officiating in Kings’ loss | NBC Sports California — *Sacramento Kings*
+
+Source: [https://www.youtube.com/watch?v=k-UwSZd6Bwo](https://www.youtube.com/watch?v=k-UwSZd6Bwo)
+
+_Speakers identified: Unidentified speaker, Mike Woodson_
+
+**1. Mike Woodson — "I can't even comment on it. You watched the game, you saw exactly what I saw." — Mike Woodson addresses Mavericks' free throw advantage in loss** [00:00](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=0s)
+
+**Unidentified reporter:** "I know you talked about it in pregame that you don't want to get fined for the officiating, but tonight 38 free throws for the Mavericks and 16 for your team. Is that on you guys, is it just the way the game was played?"
+
+**Mike Woodson:** "I can't even comment on it. You watched the game, you saw exactly what I saw. They're playing well, you got to tip your hat to them on that and Dusty is doing a great job with their team and I just got to get our team understanding it's okay to win. I got to help them more."
+
+[https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=0s](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=0s)
+
+**2. Mike Woodson — "I can't fault effort, man. I thought tonight we gave effort after coming off that Orlando game." — Mike Woodson discusses team effort and missing key players** [00:40](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=40s)
+
+**Unidentified reporter:** "It was a valiant effort by you guys. Domantas was just talking about how you guys have been playing 48 minutes more over the last several games. What did you see from your guys tonight out there especially down the stretch and even though this is a loss, is there anything encouraging that you can take away from this game?"
+
+**Mike Woodson:** "I can't fault effort, man. I thought tonight we gave effort after coming off that Orlando game because we were stuck in mud there and we competed tonight. When you miss guys like **Leaky** and **Kegan** who has length to go against their length, we missed that tonight. But again, it's next man up and I thought our bench came in and battled and gave us what they could give us, but we just couldn't overcome the fouls and the rebounding. That was the big difference I thought."
+
+[https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=40s](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=40s)
+
+**3. Mike Woodson — "Hopefully we'll get Kegan and Leaky back soon because that gives us at the perimeter spots a little more length." — Mike Woodson on matching physicality with a smaller roster** [01:47](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=107s)
+
+**Unidentified reporter:** "When you look around the league, there are a lot of big physical star players who like **Cooper**, like **Wemby** and so on. For you guys with a smaller roster, what is the key to trying to match that physicality that they have that you guys can try to work on this year going forward?"
+
+**Mike Woodson:** "Hopefully we'll get **Kegan** and **Leaky** back soon because that gives us at the perimeter spots a little more length. I didn't play **Dylan** tonight, but we're slowly trying to get **Max** back in the groove. His layoff I thought set him back a little bit in terms of his conditioning and so that's been work in progress because we can use him when he's truly right. I thought he had a good rookie year and got hurt and so he's battling and coming back. But **Domantas** and **Precious**, they battled tonight, but it just wasn't good enough and I got to somehow convince them it's okay to be good enough and figure out how to win here at home."
+
+[https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=107s](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=107s)
+
+**4. Mike Woodson — "He had two big buckets down the stretch because we had defensive lapses, our coverage failed down the stretch." — Mike Woodson evaluates Caleb Martin's fourth quarter performance** [02:55](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=175s)
+
+**Unidentified reporter:** "Of course **Cooper** had his moments, but **Caleb Martin** who was in foul trouble in the first half, he caught fire in that fourth quarter. What did you see that he was doing to cause all that damage?"
+
+**Mike Woodson:** "He had two big buckets down the stretch because we had defensive lapses, our coverage failed down the stretch where we just didn't communicate our switches and they burned us on them, he did in particularly. But that's just two plays. There are a number of plays, I mean when we took the lead, we didn't execute two or three possessions down the floor then they were able to come back and take the lead and we could never get it back."
+
+[https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=175s](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=175s)
+
+**5. Mike Woodson — "When you look at our record at 4 and 24, guys are searching, they're looking over their shoulders." — Mike Woodson on the team's struggle to close out games** [03:40](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=220s)
+
+**Unidentified reporter:** "You mentioned tonight and a few times before the idea of you got to show the team that it's okay to win games. Just kind of curious what that means from your perspective?"
+
+**Mike Woodson:** "When you look at our record at 4 and 24, guys are searching, they're looking over their shoulders and where you might have a layup, you smoke a layup and key rebounds, you're right there and you don't come up with it. Those are things that are correctable that you got to fix. You got to almost play a perfect game to win and when I say I got to get them to understand it's okay to win, that means you got to do all those things and we're not doing them in a 48-minute ball game, we're doing them in spurts and that's what's beating us, I think."
+
+[https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=220s](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=220s)
+
+**6. Mike Woodson — "I told Zach during that moment and I told him after the game, it was a five-point game." — Mike Woodson explains the final play decision with Zach** [04:44](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=284s)
+
+**Unidentified speaker:** "Towards the end of the game, the last play there, it looks like there was some kind of miscommunication on that last play. Looks like you and **Zach** kind of might have had an interaction."
+
+**Mike Woodson:** "I told **Zach** during that moment and I told him after the game, it was a five-point game and he pulls up from three and to me that's a home run play. You either going to make it or miss and I'm saying take the ball to the bucket, a two is just as good or a foul, it stops the clock and then you come back and reset your defense and that's to me that's how you win and he went for the home run, short, the ball hit the front of the rim, they got the rebound, pretty much that's the game. Somehow you got to prolong it by taking it to the hole and perhaps getting fouled or three-point play or just a layup, then we can set our defense and probably trap again and possibly get a steal and do it that way but not just play it out like that and go for the home run. I didn't like that and he knows that, I talked about it after the game as well."
+
+[https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=284s](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=284s)
+
+**7. Mike Woodson — "I live my fantasies through these players in terms of trying to put a game plan together." — Mike Woodson on the challenges of coaching and team development** [06:01](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=361s)
+
+**Unidentified reporter:** "To follow that up, with the takeover and everything, the change of the guard and everything, what's the most difficult part for you in all of this? Can you put that into words?"
+
+**Mike Woodson:** "It's not difficult. This is something I've been doing a long time, man, and I still love teaching. I live my fantasies through these players in terms of trying to put a game plan together with my staff and hope like hell it works and the downside is when it don't work and you lose, you're always searching and that's kind of where I am as a coach. I go home and I watch film and I come to work early, I leave late. This is all I know, this is what I do, so I'm not going to quit, I'm going to keep pushing and scrapping and trying to get these guys to scrape and scrap to see if we can get this thing turned around and start winning."
+
+[https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=361s](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=361s)
 
 ---
 

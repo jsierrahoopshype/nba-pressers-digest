@@ -1,0 +1,677 @@
+{
+  "video_title": "Full Mavericks Postgame vs. Kings | Dusty May, Cooper Flagg & Caleb Martin",
+  "speakers_seen": [
+    "Dusty May",
+    "Caleb Martin",
+    "Cooper Flagg"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:40",
+      "summary_phrase": "Dusty May on Caleb Martin's clutch performance and defensive intensity",
+      "names_mentioned": [
+        "Caleb Martin"
+      ],
+      "excerpt": "He plays every possession like it's very important and it's nice to see guys that do that",
+      "quote": "Timely shots, great finishes. He defends, he plays every possession like it's very important and it's nice to see guys that do that have success putting the ball in the hole, especially with the efficiency that he did it with. Early foul trouble could have got him out of rhythm, he had to sit for an extended period of time, but our other guys held it in the road and like I said, Coop trusted him late and he made big, big shots.",
+      "text_blocks": [],
+      "start_seconds": 40,
+      "end_seconds": 72,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May on Caleb Martin: He plays every possession like it is very important and it is nice to see guys that do that have success.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb Martin"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses Caleb Martin's performance and impact during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "UefX0YZCe3k",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "01:16",
+      "summary_phrase": "Dusty May on Cooper Flagg's expanding game and playmaking ability",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "He's trusting his teammates as much as anything else. They're playing off of him well",
+      "quote": "Trusting his teammates as much as anything else. They're playing off of him well. There was a period in the third quarter, late third quarter, when we had been playing one-on-one much too frequently and we started finding some quick passes and he finds guys in short rolls, he continues to find guys on skips, he finds Gaff and Rez late at the rim, early on pockets. Just showing a little bit of everything and then you factor in that he's knocking down threes at a pretty consistent clip in the last couple days and getting to the line and he just makes big shot after big shot, especially in crunch time and he's a winning player.",
+      "text_blocks": [],
+      "start_seconds": 76,
+      "end_seconds": 121,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Dusty May on Cooper Flagg: He is knocking down threes at a consistent clip and he just makes big shot after big shot in crunch time. He is a winning player.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dusty May explains how Cooper Flagg has improved his playmaking and decision-making for the team.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "UefX0YZCe3k",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "02:20",
+      "summary_phrase": "Dusty May on the team's resilience and ability to counter runs",
+      "names_mentioned": [],
+      "excerpt": "Our guys never panicked. We call them clap-backs when you get scored on to get it up",
+      "quote": "The Kings made some great runs and they got going and our guys, they never panicked. We call them clap-backs when you get scored on to get it up the court and try to attack before their defense is set and I thought there were a couple pivotal moments when we were able to counter one of their runs with a quick basket to just calm the storm a little bit and I think those are big because then you set your defense, you regroup a little bit.",
+      "text_blocks": [],
+      "start_seconds": 140,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on the team's resilience: We call them clap-backs when you get scored on to get it up the court and try to attack before their defense is set.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Dusty May describes how the team handled runs made by the Sacramento Kings during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "03:36",
+      "summary_phrase": "Dusty May on Zach Edey's defensive impact and energy",
+      "names_mentioned": [
+        "Zach Edey"
+      ],
+      "excerpt": "Zach's just active and he's exerting a lot of energy defensively",
+      "quote": "Zach's just active and he's exerting a lot of energy defensively. I thought he made some tough, tough shots on him and in this league, you're going to get scored on if you take that primary assignment a lot and I think Zach just stayed with it and you know, when you see a guy make a tough, tough shot and the defender just get to the next thing, that's a proud moment because that's what you're going to see and there's no time for us to dwell, drop our heads, just just keep playing and get to the next the next action and our guys did that.",
+      "text_blocks": [],
+      "start_seconds": 216,
+      "end_seconds": 258,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dusty May on Zach Edey: When you see a guy make a tough shot and the defender just gets to the next thing that is a proud moment.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach Edey"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May praises Zach Edey for his defensive effort and resilience after being scored on.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "UefX0YZCe3k",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "04:21",
+      "summary_phrase": "Dusty May on the strategic decision to have complementary players attack the rim",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "We just felt like Coop was in such a role that they were going to be really",
+      "quote": "We just felt like Coop was in such a role that they were going to be really, really keen on him and so we thought we could just steal a paint touch, a finish or a drop-off to Gaff on the drive if if Coop used his leverage and guys set a good screen, Coop raced off of it and a little fake hand-off, play action fake and Caleb had a couple really nice finishes on the same type of action.",
+      "text_blocks": [],
+      "start_seconds": 261,
+      "end_seconds": 292,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May on the offensive strategy: We felt like Coop was in such a role that they were going to be really keen on him so we thought we could steal a paint touch or a drop-off to Gaff on the drive.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg",
+          "Caleb Martin"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dusty May explains the strategic decision to use Cooper Flagg as a decoy to create opportunities for Caleb Martin.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "UefX0YZCe3k",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dusty May",
+      "timestamp": "05:12",
+      "summary_phrase": "Dusty May on Sergio Llull's return and gradual integration",
+      "names_mentioned": [
+        "Sergio Llull"
+      ],
+      "excerpt": "Really just to work him back in. When guys are out that long, it's tough to get",
+      "quote": "Really just to work him back in. When guys are out that long, it's tough to get back into rhythm and the flow of the game and so we we wanted to just get him acclimated back with what we're doing and let him feel the game again and and you know, just gradually build up and I thought he was good. He played well, had a big free throw, had a couple nice passes, I thought his defense was sound and and he looked healthy.",
+      "text_blocks": [],
+      "start_seconds": 312,
+      "end_seconds": 345,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May on Sergio Llull: We wanted to just get him acclimated back with what we are doing and let him feel the game again and gradually build up.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Sergio Llull"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dusty May discusses the plan to integrate Sergio Llull back into the rotation following his absence.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "UefX0YZCe3k",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dusty May",
+      "timestamp": "06:32",
+      "summary_phrase": "Dusty May on the team's focus and confidence during the road trip",
+      "names_mentioned": [],
+      "excerpt": "It's just nice to know that that we have the the focus and and confidence",
+      "quote": "It's just nice to know that that we have the the focus and and and confidence to really sit down and get stops late. We got some different variability in our lineups with switching some guys and not switching other guys but if you force tough shots and you can come up with the rebounds, which we're starting to do, then you give yourself a chance, especially when you have someone that's going to create an open shot like Coop is.",
+      "text_blocks": [],
+      "start_seconds": 392,
+      "end_seconds": 423,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May on the team's defensive focus: It is nice to know that we have the focus and confidence to really sit down and get stops late.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May comments on the team's defensive focus and confidence during the road trip.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Cooper Flagg",
+      "timestamp": "07:38",
+      "summary_phrase": "Cooper Flagg on his recent playmaking and slowing down the game",
+      "names_mentioned": [],
+      "excerpt": "Just slowing down. You know, getting continue to slow down and just making the right reads",
+      "quote": "Just slowing down. You know, getting continue to slow down and just making the right reads and and finding the right people out there.",
+      "text_blocks": [],
+      "start_seconds": 458,
+      "end_seconds": 467,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Luka Doncic on his playmaking: Just slowing down and making the right reads and finding the right people out there.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Luka Dončić reflects on his approach to slowing down the game and making better reads.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Vy-qx5X_UCg",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 9,
+      "speaker": "Cooper Flagg",
+      "timestamp": "08:02",
+      "summary_phrase": "Cooper Flagg on Cooper Flagg's confidence and shooting",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "He's been shooting very well this year and obviously he bounced back from last year",
+      "quote": "Huge, it's huge. Cooper's been, you know, he's been shooting very well this year and obviously he bounced back from last year, so it's been great just to see, you know, his confidence get back to an all-time high and we need him to step up and and continue to knock down those shots and you know, when he lets them go with confidence, you know, everybody believes it's going in and it looks great.",
+      "text_blocks": [],
+      "start_seconds": 482,
+      "end_seconds": 511,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Luka Doncic on Cooper Flagg: His confidence is at an all-time high and when he lets them go with confidence everybody believes it is going in.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Luka Dončić discusses the impact of Cooper Flagg's shooting and confidence on the team.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Vy-qx5X_UCg",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 10,
+      "speaker": "Cooper Flagg",
+      "timestamp": "08:26",
+      "summary_phrase": "Cooper Flagg on the team's focus on daily improvement",
+      "names_mentioned": [],
+      "excerpt": "We're just focused on the present, you know, getting better every single day",
+      "quote": "We're just focused on the present, you know, getting better every single day, um, handling, um, whatever's in front of us and tonight with the Kings, last night with the, uh, with the Warriors, so just continuing to handle, uh, what's right in front of us and, you know, we'll let everything else kind of happen and fall into place.",
+      "text_blocks": [],
+      "start_seconds": 506,
+      "end_seconds": 529,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Luka Doncic on the team's mindset: We are just focused on the present getting better every single day and handling whatever is in front of us.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "SAC",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Luka Dončić explains the team's mindset of focusing on daily improvement rather than looking ahead.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Vy-qx5X_UCg",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 11,
+      "speaker": "Cooper Flagg",
+      "timestamp": "09:32",
+      "summary_phrase": "Cooper Flagg on his goal to draw more fouls",
+      "names_mentioned": [],
+      "excerpt": "Just getting downhill, um, like I always have and and being more patient",
+      "quote": "Just getting downhill, um, like I always have and and being more patient, you know, just violently rip throughs, um, playing off two feet better, um, reading close outs, reading, uh, guys' hand, being smart, I know we're in the bonus and guys are playing, you know, two hands, he just making sure I use that to my advantage.",
+      "text_blocks": [],
+      "start_seconds": 572,
+      "end_seconds": 595,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Luka Doncic on drawing fouls: Getting downhill and being more patient and making sure I use the bonus to my advantage.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Luka Dončić describes his tactical approach to drawing fouls and reading defenses.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Vy-qx5X_UCg",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 12,
+      "speaker": "Caleb Martin",
+      "timestamp": "12:20",
+      "summary_phrase": "Caleb Martin on team chemistry and playing with confidence",
+      "names_mentioned": [],
+      "excerpt": "Just playing, just playing with confidence and you know, just getting into a rhythm",
+      "quote": "Just playing, just playing with confidence and you know, just getting into a rhythm. The more we play, uh, on the floor with each other, this group is, you know, we kind of start to kind of know where we expect from each other and where our spots are and our tendencies and stuff as a team, so just kind of feeling it out and just getting more comfortable with the guys.",
+      "text_blocks": [],
+      "start_seconds": 740,
+      "end_seconds": 768,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Caleb Martin on team chemistry: The more we play on the floor with each other we start to know what we expect from each other and where our spots are.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Caleb Martin discusses the development of team chemistry and comfort level among the players.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "J-yIDc8EP00",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Caleb Martin",
+      "timestamp": "13:04",
+      "summary_phrase": "Caleb Martin on playing alongside Cooper Flagg",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "We're very grateful and fortunate to have a guy like him that's picking up the game",
+      "quote": "I mean obviously we're very grateful and fortunate to have a guy like him that's picking up the game so easy and so fast and it's just a, you can just tell in real time how slow the game is becoming for him and obviously a guy like that who can go get you 40 in any given night and then, you know, tag on 15 assists, you don't see that very often from just a guy just turning 20, so, um, like I always say, I'm glad he's on our team.",
+      "text_blocks": [],
+      "start_seconds": 784,
+      "end_seconds": 819,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 8,
+      "social_post": "Caleb Martin on Cooper Flagg: You can tell in real time how slow the game is becoming for him. A guy who can go get you 40 and tag on 15 assists you do not see that very often from a guy just turning 20.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Caleb Martin expresses appreciation for playing alongside Cooper Flagg and his rapid development.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "J-yIDc8EP00",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Caleb Martin",
+      "timestamp": "14:29",
+      "summary_phrase": "Caleb Martin on the team's focus on game-by-game growth",
+      "names_mentioned": [],
+      "excerpt": "We don't really think that far ahead because we understand it's a game by game thing",
+      "quote": "We don't really think that far ahead because we understand it's a game by game thing for us. We're not trying to look, uh, games and, you know, second, you know, uh, you know, 20 games from now. When I when I I think that's the beauty of this team is that we're not focused on that, we don't think that far ahead because we understand how much we have, uh, how much more room we have to grow as a as a group and and we don't really, uh, think that we're able to do that, we're just continuing to focus on getting better each and every day with each other.",
+      "text_blocks": [],
+      "start_seconds": 869,
+      "end_seconds": 912,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Caleb Martin on the team's growth: We do not really think that far ahead because we understand it is a game by game thing for us.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Caleb Martin reiterates the team's focus on game-by-game growth.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "J-yIDc8EP00",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Caleb Martin",
+      "timestamp": "15:16",
+      "summary_phrase": "Caleb Martin on his relationship with Reno and the community",
+      "names_mentioned": [],
+      "excerpt": "I love being, uh, you know over here close to to Reno",
+      "quote": "I love being, uh, you know over here close to to Reno, it's, you know, like a second home to me and, um, I have a lot of great relationships I still have to this day because that with us going to school there and obviously being in this area and the love and support I've always had, um, uh, from that school and and Reno and and the people there, so, uh, it's always fun to come back towards this way.",
+      "text_blocks": [],
+      "start_seconds": 916,
+      "end_seconds": 948,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Caleb Martin on returning to Reno: I love being over here close to Reno. It is like a second home to me and I have a lot of great relationships there.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Caleb Martin shares his personal connection to the Reno area.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Caleb Martin",
+      "timestamp": "16:06",
+      "summary_phrase": "Caleb Martin on the collaborative dialogue with Dusty May",
+      "names_mentioned": [
+        "Dusty May"
+      ],
+      "excerpt": "It's like a lot of dialogue that goes on with Dusty. He's just able to talk",
+      "quote": "It's like a lot of dialogue that goes on with Dusty. He's just able to talk things out with you and, um, you're able to give suggestions and, um, really figure out things in real time and he trusts the group on on things that we see and and how we, uh, feel like we should navigate as well, so it really is a collaboration, um, on both ends and, um, uh, I thought you don't you don't get that often.",
+      "text_blocks": [],
+      "start_seconds": 966,
+      "end_seconds": 997,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Caleb Martin on Dusty May: It really is a collaboration on both ends and you do not get that often in this league.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dusty May"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Caleb Martin describes the collaborative relationship and open dialogue he has with coach Dusty May.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "J-yIDc8EP00",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Caleb Martin",
+      "timestamp": "16:55",
+      "summary_phrase": "Caleb Martin on the importance of trust between players and coaches",
+      "names_mentioned": [],
+      "excerpt": "It really does, uh, put guys in the best mental and physical state they can be",
+      "quote": "It really does, uh, put guys in the best mental and physical state they can be whenever you step on the court. Whenever you feel like your coaches and your team is behind you, uh, it really does, uh, give you that sense of confidence that you can go out there and just be yourself and I think that's, um, that's a very, uh, that's like a superpower in this league.",
+      "text_blocks": [],
+      "start_seconds": 1015,
+      "end_seconds": 1042,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Caleb Martin on trust: Whenever you feel like your coaches and your team is behind you it gives you that sense of confidence that you can go out there and just be yourself.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Caleb Martin emphasizes the importance of trust between players and coaches for team performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Caleb Martin",
+      "timestamp": "17:49",
+      "summary_phrase": "Caleb Martin on Cooper Flagg's persistence in drawing fouls",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "He creates so much force going to the basket. I'm just glad that he's just",
+      "quote": "Regardless of how his, you know, the past has been for him, not, you know, which I, you know, I feel like there's been times that he's should have gotten more calls and been on the line even more, um, especially before like this month, but just in general, I mean he creates so much force going to the basket. I'm just glad that he's just just stayed on top of it, just keep going, keep pursuing the paint, keep pursuing the rim and just putting pressure and and, uh, leaving it, you know, continue to put pressure on the rest to to to call those.",
+      "text_blocks": [],
+      "start_seconds": 1069,
+      "end_seconds": 1110,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Caleb Martin on Cooper Flagg: He creates so much force going to the basket. I am just glad he keeps pursuing the rim and putting pressure on the refs to call those.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Caleb Martin discusses Cooper Flagg's persistence in attacking the rim and drawing fouls.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "J-yIDc8EP00",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Caleb Martin",
+      "timestamp": "18:47",
+      "summary_phrase": "Caleb Martin on the team's growth and chemistry",
+      "names_mentioned": [],
+      "excerpt": "I think that we're just, like I said before, I think that we're just figuring each other out",
+      "quote": "I think that we're just, like I said before, I think that we're just figuring each other out. We're just kind of knowing what to expect and and understanding each other's play style and spots and, uh, tendencies and, uh, you know, just being able to feed off each other like that. I think the more that we play just the and we just got a really good group of guys who really do want to make it work and make things the game easier for one another.",
+      "text_blocks": [],
+      "start_seconds": 1127,
+      "end_seconds": 1161,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Caleb Martin on team chemistry: We have a really good group of guys who really do want to make it work and make the game easier for one another.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Caleb Martin reflects on the team's ongoing process of learning each other's tendencies and playing styles.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "J-yIDc8EP00",
+        "rank": 6
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "0Xw1LWkI11M",
+  "url": "https://www.youtube.com/watch?v=0Xw1LWkI11M",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-24T06:49:23Z",
+  "duration_seconds": 1169,
+  "processed_at": "2026-12-24T07:26:51Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

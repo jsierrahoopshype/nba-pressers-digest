@@ -1,0 +1,139 @@
+{
+  "video_title": "Domantas Sabonis blames Kings’ first quarter for loss to Mavs | NBC Sports California",
+  "speakers_seen": [
+    "Domantas Sabonis"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Domantas Sabonis",
+      "timestamp": "00:09",
+      "summary_phrase": "Domantas Sabonis on the Kings' inconsistent first-quarter performance",
+      "names_mentioned": [],
+      "excerpt": "every other quarter, you know, we're in the game, that first quarter kind of went away",
+      "quote": "If you look at them, every other quarter, you know, we're in the game, that first quarter kind of went away and it puts us in a bad spot all game.",
+      "text_blocks": [],
+      "start_seconds": 9,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Domantas Sabonis says the Kings' slow start against the Mavs put them in a hole they could not climb out of. He noted that the team was competitive in every other quarter.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Domantas Sabonis discusses the Kings' poor first-quarter performance during their loss to the Mavericks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Domantas Sabonis",
+      "timestamp": "00:28",
+      "summary_phrase": "Domantas Sabonis on the growth and basketball IQ of Cooper Flagg",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "apart from him being super talented, his IQ is on another level and he just reads the game",
+      "quote": "Apart from him being super talented, his IQ is on another level and he just reads the game and is usually making all the right reads every time.",
+      "text_blocks": [],
+      "start_seconds": 28,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Domantas Sabonis is impressed by Cooper Flagg, saying his basketball IQ is on another level and he is usually making all the right reads every time.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Domantas Sabonis shares his assessment of Cooper Flagg's basketball intelligence and talent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Domantas Sabonis",
+      "timestamp": "01:19",
+      "summary_phrase": "Domantas Sabonis on the Kings' defensive aggressiveness and foul trouble",
+      "names_mentioned": [],
+      "excerpt": "we're trying to be aggressive defensively, trying to do all our coverages, and the last couple games",
+      "quote": "We're trying to be aggressive defensively, trying to do all our coverages, and the last couple games they've been calling more fouls than usual.",
+      "text_blocks": [],
+      "start_seconds": 79,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Domantas Sabonis on the Kings' recent defensive struggles: We are trying to be aggressive and execute our coverages, but the officials have been calling more fouls than usual lately.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Domantas Sabonis addresses the team's defensive aggressiveness and recent foul trouble.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Domantas Sabonis",
+      "timestamp": "02:08",
+      "summary_phrase": "Domantas Sabonis on maintaining team morale during a difficult stretch",
+      "names_mentioned": [],
+      "excerpt": "it's just to keep everyone positive. It's hard to go your own way and as one of the captains",
+      "quote": "It's just to keep everyone positive. It's hard to go your own way and as one of the captains of the team, trying and keeping everyone in a good place together and having hope. We have I think 10 games at home now, a stretch or eight out of 10, something like that, and you need to win your games at home in the NBA.",
+      "text_blocks": [],
+      "start_seconds": 128,
+      "end_seconds": 151,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "As a captain, Domantas Sabonis says his focus is keeping the team positive during this stretch. He emphasized the importance of the upcoming home stand, saying you need to win your games at home in the NBA.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Domantas Sabonis explains his role as a captain in maintaining team morale during a challenging stretch of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "D83HKBRKn2E",
+  "url": "https://www.youtube.com/watch?v=D83HKBRKn2E",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-24T06:48:36Z",
+  "duration_seconds": 151,
+  "processed_at": "2026-12-24T07:26:29Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

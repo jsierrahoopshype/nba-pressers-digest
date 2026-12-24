@@ -1,0 +1,386 @@
+{
+  "video_title": "Mike Woodson, Domantas Sabonis recap Kings’ loss to Mavericks | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson",
+    "Domantas Sabonis"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "speakers": [],
+      "timestamp": "00:39",
+      "summary_phrase": "Mike Woodson on Kings' effort and need for better execution",
+      "names_mentioned": [
+        "Leaky",
+        "Keegan"
+      ],
+      "excerpt": "I just got to get our team understanding it's okay to win. I got to help them more.",
+      "quote": "I can't fault effort. I thought tonight we gave effort after coming off that Orlando game, because we were stuck in mud there. We competed tonight. When you miss guys like Leaky and Keegan, who has length to go against their length, we missed that tonight. But again, it's next man up and I thought our bench came in and battled, gave us what they could give us, but we just couldn't overcome the fouls and the rebounding. That was the big difference I thought. I just got to get our team understanding it's okay to win. I got to help them more.",
+      "verbatim_original_language": "",
+      "start_seconds": 39,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson says he has to help his team understand that it is okay to win. He noted that the team is currently struggling to execute for a full 48 minutes.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Leaky",
+          "Keegan"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mike Woodson discusses the impact of missing players Leaky and Keegan on the team's perimeter length during a post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "k-UwSZd6Bwo",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "speakers": [],
+      "timestamp": "02:06",
+      "summary_phrase": "Mike Woodson on perimeter length and Max Christie's recovery",
+      "names_mentioned": [
+        "Keegan",
+        "Leaky",
+        "Max"
+      ],
+      "excerpt": "Hopefully we'll get Keegan and Leaky back soon because that gives us, at the perimeter spots, a little more length.",
+      "quote": "Hopefully we'll get Keegan and Leaky back soon because that gives us, at the perimeter spots, a little more length. I didn't play Dylan tonight, but we're slowly trying to get Max back in the groove. His layoff I thought set him back a little bit in terms of his conditioning, so that's been work in progress because we can use him when he's truly right. I thought he had a good rookie year and got hurt, so he's battling coming back, but Domantas and Precious they battled tonight, but it just wasn't good enough.",
+      "verbatim_original_language": "",
+      "start_seconds": 126,
+      "end_seconds": 163,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson says Max Christie is still working on his conditioning after his layoff and the team is hoping to get Keegan Murray and Leaky Black back soon to add perimeter length.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keegan",
+          "Leaky",
+          "Dylan",
+          "Max Christie",
+          "Domantas Sabonis",
+          "Precious"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mike Woodson provides injury and rotation updates regarding Keegan, Leaky, Max Christie, and Dylan following the game.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "k-UwSZd6Bwo",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "speakers": [],
+      "timestamp": "02:55",
+      "summary_phrase": "Mike Woodson on Caleb Martin's fourth quarter performance",
+      "names_mentioned": [
+        "Caleb Martin"
+      ],
+      "excerpt": "He had two big buckets down the stretch because we had defensive lapses.",
+      "quote": "He had two big buckets down the stretch because we had defensive lapses. Our coverage failed down the stretch where we just didn't communicate our switches and they burn us on them. He did in particularly, but that's just two plays. There are a number of plays. When we took the lead, we didn't execute. Two or three possessions down the floor then they were able to come back and take the lead and we could never get it back.",
+      "verbatim_original_language": "",
+      "start_seconds": 175,
+      "end_seconds": 206,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson points to defensive lapses and a failure to communicate switches as the reason for the team's struggles down the stretch against Caleb Martin.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb Martin"
+        ],
+        "teams": [
+          "SAC",
+          "MIA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson explains how defensive lapses and communication failures allowed Caleb Martin to score key baskets late in the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "k-UwSZd6Bwo",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Woodson",
+      "speakers": [],
+      "timestamp": "03:40",
+      "summary_phrase": "Mike Woodson on the team's need to play perfect games",
+      "names_mentioned": [],
+      "excerpt": "You got to almost play a perfect game to win.",
+      "quote": "When you look at our record at 4 and 24, guys are searching, they're looking over their shoulders. Where you might have a layup, you smoke a layup, or key rebounds, you're right there and you don't come up with it. Those are things that are correctable that you got to fix. You got to almost play a perfect game to win. When I say I got to get them to understand it's okay to win, that means you got to do all those things. We're not doing them in a 48-minute ball game. We're doing them in spurts and that's what's beating us I think.",
+      "verbatim_original_language": "",
+      "start_seconds": 220,
+      "end_seconds": 261,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "With a 4 and 24 record, Mike Woodson says his players are searching and looking over their shoulders, adding that the team currently has to play a perfect game to win.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson reflects on the team's struggles and the need for consistent execution to improve their 4-24 record.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "k-UwSZd6Bwo",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Woodson",
+      "speakers": [],
+      "timestamp": "04:47",
+      "summary_phrase": "Mike Woodson on the final play decision with Zach",
+      "names_mentioned": [
+        "Zach"
+      ],
+      "excerpt": "I told Zach doing that moment and I told him after the game, it was a five-point game.",
+      "quote": "I told Zach doing that moment and I told him after the game, it was a five-point game and he pulls up from three and to me that's a home run play. You either going to make it or miss and I'm saying take the ball to the bucket. A two's just as good or a foul. It stops the clock and then you come back and reset your defense and that's to me that's how you win. He went for the home run, the ball hit the front of the rim, they got the rebound. Pretty much that's the game. Somehow you got to prolong it by taking it to the hole and perhaps getting fouled or three-point play or just a layup.",
+      "verbatim_original_language": "",
+      "start_seconds": 287,
+      "end_seconds": 335,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mike Woodson was not happy with a late game shot selection from Zach, calling it a home run play when he wanted him to take the ball to the bucket to stop the clock.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson critiques Zach for taking a three-point shot instead of driving to the basket during a critical late-game possession.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "k-UwSZd6Bwo",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Domantas Sabonis",
+      "speakers": [],
+      "timestamp": "07:04",
+      "summary_phrase": "Domantas Sabonis on the impact of the first quarter",
+      "names_mentioned": [],
+      "excerpt": "Every other quarter, you know, we're in the game, that first quarter kind of went away and it kind puts us in a bad spot all game.",
+      "quote": "Every other quarter, you know, we're in the game, that first quarter kind of went away and it kind puts us in a bad spot all game.",
+      "verbatim_original_language": "",
+      "start_seconds": 424,
+      "end_seconds": 434,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Domantas Sabonis says the first quarter put the team in a bad spot for the rest of the game.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Domantas Sabonis explains how a poor first quarter performance put the team in a difficult position for the remainder of the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "D83HKBRKn2E",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Domantas Sabonis",
+      "speakers": [],
+      "timestamp": "07:22",
+      "summary_phrase": "Domantas Sabonis on Cooper's growth and basketball IQ",
+      "names_mentioned": [
+        "Cooper"
+      ],
+      "excerpt": "Apart from him being super talented, you know, his IQ is on another level and he just reads the game.",
+      "quote": "Apart from him being super talented, you know, his IQ is on another level and he just reads the game and is usually making all the right reads every time.",
+      "verbatim_original_language": "",
+      "start_seconds": 442,
+      "end_seconds": 454,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Domantas Sabonis praises his teammate's growth, saying his basketball IQ is on another level and he is usually making all the right reads.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Domantas Sabonis praises Cooper for his high basketball IQ and ability to read the game correctly.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "D83HKBRKn2E",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Domantas Sabonis",
+      "speakers": [],
+      "timestamp": "07:43",
+      "summary_phrase": "Domantas Sabonis on the opponent's free throw frequency",
+      "names_mentioned": [],
+      "excerpt": "Flag one there 23 times, you know, so that's most of them, you know, but yeah, they were being aggressive.",
+      "quote": "Flag one there 23 times, you know, so that's most of them, you know, but yeah, they were being aggressive, you know. Once the game goes like that and one player is getting fouls like that, you know, it's it's I think we all had some foul trouble, you know, guys were switching in and out, you know, trying to get it right, you know, and we were just trying to stop them from getting downhill.",
+      "verbatim_original_language": "",
+      "start_seconds": 463,
+      "end_seconds": 492,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Domantas Sabonis notes the foul trouble the team faced while trying to stop the opponent from getting downhill.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Domantas Sabonis discusses the team's foul trouble and the challenge of stopping the opponent from getting downhill.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Domantas Sabonis",
+      "speakers": [],
+      "timestamp": "08:33",
+      "summary_phrase": "Domantas Sabonis on team competitiveness and home games",
+      "names_mentioned": [],
+      "excerpt": "I feel like we're competing at a high level, you know, close to 48 minutes every game.",
+      "quote": "I feel like we're competing at a high level, you know, close to 48 minutes every game and I think everyone sees, you know, we're trending in the right direction, you know, and we just got to get over the hump and get a win.",
+      "verbatim_original_language": "",
+      "start_seconds": 513,
+      "end_seconds": 530,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Domantas Sabonis believes the team is trending in the right direction and competing at a high level for nearly 48 minutes every game.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Domantas Sabonis expresses confidence that the team is competing well and trending in the right direction despite recent losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Domantas Sabonis",
+      "speakers": [],
+      "timestamp": "09:13",
+      "summary_phrase": "Domantas Sabonis on keeping the team positive",
+      "names_mentioned": [],
+      "excerpt": "It's hard to go your own way, you know, and as one of the captains of the team.",
+      "quote": "It's hard to go your own way, you know, and as one of the captains of the team, you know, trying keeping everyone in a good place together and you know, having hope. You know, we have I think 10 games at home now, a stretch or eight out of 10, something like that and you need to win your games at home in the NBA. So, you know, if we can take care of a good portion of those, you know, that would be good going into the new year.",
+      "verbatim_original_language": "",
+      "start_seconds": 553,
+      "end_seconds": 576,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Domantas Sabonis says it is important for the team to take advantage of their upcoming stretch of home games to build momentum going into the new year.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Domantas Sabonis discusses his role as a captain in maintaining team morale and the importance of an upcoming home game stretch.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "D83HKBRKn2E",
+        "rank": 4
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "8qQtma-2p0g",
+  "url": "https://www.youtube.com/watch?v=8qQtma-2p0g",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-24T07:00:15Z",
+  "duration_seconds": 576,
+  "processed_at": "2026-12-24T07:26:18Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
