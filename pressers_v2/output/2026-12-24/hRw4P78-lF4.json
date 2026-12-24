@@ -1,0 +1,131 @@
+{
+  "video_title": "Head Coach Jordan Ott Postgame Media Availability | 12-23-26",
+  "speakers_seen": [
+    "Jordan Ott"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:14",
+      "summary_phrase": "Jordan Ott on the Suns' defensive struggles and transition defense",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "they were able to set their defense. So it was a little bit of turnovers there",
+      "quote": "The flow of the game, we had that gap early and then the second quarter they picked up with their physicality defensively. Made it really hard to score on them and then it just snowballs. You let them get out and run where they're really good early in the shot clock. The ball was moving for them and then again, then they're able to set their defense. So it was a little bit of turnovers there in the second quarter, just weren't able to score enough to keep the scoreboard moving. I thought overall our defense was pretty good once we got them into the half court, we just couldn't get them there consistently enough.",
+      "start_seconds": 14,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jordan Ott says the Suns struggled to stop the transition game in the second quarter after the opponent ramped up their physicality defensively.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Head coach Jordan Ott discusses the Phoenix Suns' defensive struggles and transition defense during his postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:55",
+      "summary_phrase": "Jordan Ott on the team's offensive stagnation in the second quarter",
+      "names_mentioned": [],
+      "excerpt": "a little stuck in mud, I think. Obviously we didn't have the juice",
+      "quote": "A little stuck in mud, I think. Obviously we didn't have the juice. Try to anticipate that as much as you can but also try to find reasons to keep it going what we had there in the first quarter. And then they were just physically able to put their hands, they did a great job keeping us in front. We weren't able to create an advantage, weren't able to get in the paint. We got some looks that we weren't able to quite knock down to try to extend the lead when we had the opportunity there in the second quarter.",
+      "start_seconds": 55,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the second quarter offensive slump: We were stuck in mud and did not have the juice to create advantages or get into the paint.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott explains the team's offensive stagnation and inability to generate paint touches during the second quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Ott",
+      "timestamp": "02:23",
+      "summary_phrase": "Jordan Ott on the team's mid-range shooting and shot quality",
+      "names_mentioned": [],
+      "excerpt": "we just got to continue to find the high quality shots of our guys",
+      "quote": "We just got to continue to find the high quality shots of our guys. You'd love to, wherever that high quality shot, threes don't always mean it's high quality. A lot of times the rim is the high quality, it's harder for us to get there. Love to emphasize it in transition the best we can, hitting our rollers the best we can, but we know we're a mid-range shooting team. So we'll continue to find the best high quality shots we can get and hopefully it's just more shots. We have to win the possession game more often than not and that's something we didn't do tonight.",
+      "start_seconds": 143,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jordan Ott acknowledges the Suns are a mid range shooting team but emphasizes the need to win the possession game to generate higher quality looks.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott addresses the team's shot quality and reliance on mid-range shooting following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:26",
+      "summary_phrase": "Jordan Ott on the team's energy levels and upcoming holiday break",
+      "names_mentioned": [],
+      "excerpt": "we were missing some just energy in general. I think that's normal after the road trip",
+      "quote": "We were missing some just energy in general. I think that's normal after the road trip, I think that's normal going into the holiday break. This two-day break will be good, we'll flush this one out and then we'll move on. But we've had a good run, but the NBA is humbling. So you never know, that's every night you got to bring it. We didn't quite have it tonight and we'll bring it again after Christmas.",
+      "start_seconds": 206,
+      "end_seconds": 236,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jordan Ott on the Suns energy levels before the holiday break: The NBA is humbling and you have to bring it every night. We did not quite have it tonight.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott reflects on the team's lack of energy and the upcoming holiday break after the loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "hRw4P78-lF4",
+  "url": "https://www.youtube.com/watch?v=hRw4P78-lF4",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-24T05:48:01Z",
+  "duration_seconds": 277,
+  "processed_at": "2026-12-24T06:35:13Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

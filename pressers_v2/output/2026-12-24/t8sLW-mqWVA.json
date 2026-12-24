@@ -1,0 +1,229 @@
+{
+  "video_title": "Rick Carlisle, Obi Toppin, Andrew Nembhard & Pascal Siakam On Big Win Over Suns | Postgame Media",
+  "speakers_seen": [
+    "Rick Carlisle",
+    "Obi Toppin",
+    "Andrew Nembhard",
+    "Pascal Siakam"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:01",
+      "summary_phrase": "Rick Carlisle on the impact of Nembhard guarding Devin Booker",
+      "names_mentioned": [
+        "Nembhard",
+        "Devin Booker"
+      ],
+      "excerpt": "It just energized our team and we just went forward from there.",
+      "quote": "The game turned when Nembhard started to guard Booker and just made it harder on him. Booker is a great player, you can't stop a guy, but it just energized our team and we just went forward from there. We certainly need to get better starts.",
+      "text_blocks": [],
+      "start_seconds": 1,
+      "end_seconds": 19,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Rick Carlisle says the game turned when Andrew Nembhard started guarding Devin Booker. He noted that while you cannot stop a player like Booker, the defensive effort energized the team to move forward.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Andrew Nembhard",
+          "Devin Booker"
+        ],
+        "teams": [
+          "IND",
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Rick Carlisle discusses how Andrew Nembhard guarding Devin Booker changed the momentum of the game against the Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:56",
+      "summary_phrase": "Rick Carlisle on the team's defensive strategy for perimeter players",
+      "names_mentioned": [
+        "Aaron Nesmith",
+        "Wesley",
+        "Furphy"
+      ],
+      "excerpt": "We'd like to have him guarding the best perimeter player for 40 minutes.",
+      "quote": "We'd like to have him guarding the best perimeter player for 40 minutes, but right now it's not realistic. Aaron takes some reps and Wesley had a few good reps throughout the last few games with the better players. Furphy did some good things before the whistle started blowing.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rick Carlisle says it is not realistic for Andrew Nembhard to guard the best perimeter player for 40 minutes, noting that Aaron Nesmith and Ben Sheppard are also taking reps on those assignments.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aaron Nesmith",
+          "Wesley Matthews",
+          "Johnny Furphy"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Rick Carlisle explains the rotation and defensive assignments for perimeter players on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rick Carlisle",
+      "timestamp": "02:30",
+      "summary_phrase": "Rick Carlisle on Tyrese Haliburton's leadership and ball security",
+      "names_mentioned": [
+        "Tyrese Haliburton",
+        "Pascal Siakam"
+      ],
+      "excerpt": "The key stat is ball security, no turnovers. He just ran the team really well.",
+      "quote": "The key stat is ball security, no turnovers. He just ran the team really well. He has a great feel and he works with Pascal as well as anybody we have. Those two guys dictate a lot for us offensively. The other thing that's really emerged is Pascal's leadership on this team. He's setting such a strong example for how you have to approach these games, especially on the road, to have a chance to win.",
+      "text_blocks": [],
+      "start_seconds": 150,
+      "end_seconds": 179,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Rick Carlisle praised Tyrese Haliburton for his ball security and leadership, while highlighting Pascal Siakam for setting a strong example for how to approach road games.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyrese Haliburton",
+          "Pascal Siakam"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rick Carlisle praises the leadership and offensive chemistry between Tyrese Haliburton and Pascal Siakam.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Obi Toppin",
+      "timestamp": "07:50",
+      "summary_phrase": "Obi Toppin on the team's resilience after falling behind early",
+      "names_mentioned": [
+        "TJ McConnell"
+      ],
+      "excerpt": "Everybody was sticking together and fighting until the end.",
+      "quote": "Everybody was sticking together and fighting until the end. TJ was crying the whole damn game. Everybody was sticking together, even down to the coach. Rick made sure everybody was together, the players made sure everybody was together, and we fought as brothers all the way until the end.",
+      "text_blocks": [],
+      "start_seconds": 470,
+      "end_seconds": 489,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 9,
+      "social_post": "Obi Toppin on the team's resilience during the win against Phoenix: TJ McConnell was crying the whole damn game. Everybody was sticking together and we fought as brothers all the way until the end.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "T.J. McConnell",
+          "Rick Carlisle"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Obi Toppin discusses the team's resilience and unity during their comeback win against the Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Andrew Nembhard",
+      "timestamp": "08:20",
+      "summary_phrase": "Andrew Nembhard on the team's defensive effort against the Suns",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "I think it was a full team deal. We were trying to shrink the floor.",
+      "quote": "I think it was a full team deal. We were trying to shrink the floor and just have a lot of bodies when he's looking to score the ball. I think we did a good job communicating on that side of the floor.",
+      "text_blocks": [],
+      "start_seconds": 500,
+      "end_seconds": 517,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Andrew Nembhard says the defensive effort against the Suns was a full team deal, focusing on shrinking the floor and communicating to put bodies in front of the ball.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Andrew Nembhard explains the team's defensive strategy of shrinking the floor to contain the Suns' scorers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Pascal Siakam",
+      "timestamp": "11:55",
+      "summary_phrase": "Pascal Siakam on the team's defensive focus and intensity",
+      "names_mentioned": [],
+      "excerpt": "That's what we want to do. I think as a team we know that that's going to help.",
+      "quote": "That's what we want to do. I think as a team we know that that's going to help us get better right now. So I think there's a lot of focus on it and coaches are doing a good job preparing us for games and it's all about effort. I thought we had that effort today.",
+      "text_blocks": [],
+      "start_seconds": 715,
+      "end_seconds": 737,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Pascal Siakam says the team is focused on defensive intensity and effort, noting that the coaching staff is doing a good job preparing the group for games.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Pascal Siakam discusses the team's defensive focus and the importance of collective effort in their recent performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "t8sLW-mqWVA",
+  "url": "https://www.youtube.com/watch?v=t8sLW-mqWVA",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-12-24T06:33:07Z",
+  "duration_seconds": 835,
+  "processed_at": "2026-12-24T06:35:01Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}
