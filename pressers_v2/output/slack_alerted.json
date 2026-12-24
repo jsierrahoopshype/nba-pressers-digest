@@ -115,6 +115,12 @@
    "run_id": "2026-12-14-overnight",
    "slot_date": "2026-12-14"
   },
+  "1xRq-JMu3t0": {
+   "at": "2026-12-24T10:29:48Z",
+   "quote": "my legs are super massive and heavy i do all the treatment stuff but i feel like my body is not used to this kind of random season i never really played in a situation where i played this much basketb",
+   "run_id": "2026-12-24-overnight",
+   "slot_date": "2026-12-24"
+  },
   "2DgrVocrv8g": {
    "at": "2026-12-23T09:10:48Z",
    "quote": "before the game the pistons they take the fight to the start of every possession and if you don t attack it they ll chew you up were you guys able to force 20 turnovers tonight and really dictate temp",
@@ -2177,6 +2183,12 @@
    "run_id": "2026-12-19-overnight",
    "slot_date": "2026-12-19"
   },
+  "eVH_vTErM00": {
+   "at": "2026-12-24T10:29:48Z",
+   "quote": "it s cold right now i have to deal with some ice it s all right just something to deal with every here and there through a season it sucks that it is the shooting on the right arm but i ll be all righ",
+   "run_id": "2026-12-24-overnight",
+   "slot_date": "2026-12-24"
+  },
   "eWJysW1SeHw": {
    "at": "2026-12-22T09:55:59Z",
    "quote": "we are going to talk i am telling you from this point forward there is a lot of sacrilegious talk trading draymond green that s sacrilegious to the warriors but we might be at that point kristaps porz",
@@ -3312,38 +3324,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "1xRq-JMu3t0": {
-   "channel": "HoopsHype",
-   "clip_count": 6,
-   "content_type": "presser",
-   "date": "2026-12-24",
-   "is_one_off": false,
-   "queued_at": "2026-12-24T10:29:48Z",
-   "run_id": "2026-12-24-overnight",
-   "run_slot": "overnight",
-   "single_speaker": true,
-   "slot_date": "2026-12-24",
-   "speaker": "Yaxel Lendeborg",
-   "title": "Yaxel Lendeborg 12/23/26 Postgame - Warriors vs Clippers, 'I can't say I watched a Xmas game before'",
-   "top_quote": "My legs are super massive and heavy. I do all the treatment stuff, but I feel like my body is not used to this kind of random season. I never really played in a situation where I played this much basketball, so I feel like I just got to adjust to that. Today I was pretty miserable with it, but I got on the bike a little bit more, so I'm going to keep trying out different solutions to see.",
-   "video_id": "1xRq-JMu3t0"
-  },
-  "eVH_vTErM00": {
-   "channel": "HoopsHype",
-   "clip_count": 11,
-   "content_type": "presser",
-   "date": "2026-12-24",
-   "is_one_off": false,
-   "queued_at": "2026-12-24T10:29:48Z",
-   "run_id": "2026-12-24-overnight",
-   "run_slot": "overnight",
-   "single_speaker": true,
-   "slot_date": "2026-12-24",
-   "speaker": "Stephen Curry",
-   "title": "Stephen Curry 12/23/26 Postgame - Warriors vs Clippers, 'I thought rest would help, but it doesn't'",
-   "top_quote": "It's cold right now, I have to deal with some ice. It's all right, just something to deal with every here and there through a season. It sucks that it is the shooting on the right arm, but I'll be all right.",
-   "video_id": "eVH_vTErM00"
-  }
- }
+ "pending": {}
 }
