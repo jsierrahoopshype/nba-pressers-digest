@@ -8,19 +8,19 @@
       "rank": 1,
       "speaker": "Dusty May",
       "timestamp": "00:40",
-      "summary_phrase": "Caleb Martin's impact on Mavericks' victory",
+      "summary_phrase": "Caleb Martin's efficient scoring and defensive impact in the win",
       "names_mentioned": [
         "Caleb Martin"
       ],
-      "excerpt": "He defends, he plays every possession like it's very important.",
-      "quote": "Caleb Martin's play, obviously the three-pointer was huge, but 26 points were all. Timely shots, great finishes. He defends, he plays every possession like it's very important, and it's nice to see guys that do that have success putting the ball in the hole, especially with the efficiency that he did it with.",
+      "excerpt": "He defends, he plays every possession like it's very important",
+      "quote": "Caleb Martin's timely shots, great finishes. He defends, he plays every possession like it's very important and it's nice to see guys that do that have success putting the ball in the hole, especially with the efficiency that he did it with. Early foul trouble could have got him out of rhythm, he had to sit for an extended period of time, but I thought our other guys held it in the road and then, like I said, Coop trusted him late and he made big, big shots.",
       "verbatim_original_language": "",
       "start_seconds": 40,
-      "end_seconds": 60,
+      "end_seconds": 74,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "Dusty May praised Caleb Martin after his 26 point performance against the Kings saying he plays every possession like it is very important and it is nice to see guys that do that have success",
+      "social_post": "Dusty May praised Caleb Martin for his efficiency and defensive effort in the win against the Kings, noting that he plays every possession like it is very important.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "coach",
@@ -33,7 +33,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Dusty May discusses Caleb Martin's performance and impact during the postgame press conference.",
+        "context": "Dusty May discusses Caleb Martin's performance and efficiency during the team's win against the Kings.",
         "best": false,
         "prompt": "47544341"
       }
@@ -42,34 +42,19 @@
       "rank": 2,
       "speaker": "Dusty May",
       "timestamp": "01:15",
-      "summary_phrase": "Flag's career-high performance and growth",
+      "summary_phrase": "Flag's career-high performance and his growing role as a playmaker",
       "names_mentioned": [
         "Flag"
       ],
-      "excerpt": "What do you attribute to his expanding of his game and the assist coming?",
-      "quote": "",
+      "excerpt": "He's trusting his teammates as much as anything else. They're playing off of him well.",
+      "quote": "Flag's 15 points, a career high just two games after he had previous career high against the Bulls. He's trusting his teammates as much as anything else. They're playing off of him well. There was a period in the third quarter, late third quarter, when we had been playing one-on-one much too frequently and we started finding some quick passes and he finds guys in short rolls, he continues to find guys on skips, he finds Gaff and Rez late at the rim, early on pockets. He just shown a little bit of everything.",
       "verbatim_original_language": "",
-      "text_blocks": [
-        {
-          "speaker": "Unidentified reporter",
-          "text": "15 points for Flag, a career high just two games after he had previous career high against the Bulls."
-        },
-        {
-          "speaker": "Dusty May",
-          "text": "What do you attribute to his expanding of his game and the assist coming? Trusting his teammates as much as anything else. They are playing off of him well."
-        }
-      ],
-      "speakers": [
-        "Unidentified reporter",
-        "Dusty May"
-      ],
-      "reporter_split": true,
       "start_seconds": 75,
-      "end_seconds": 93,
+      "end_seconds": 111,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "Dusty May on the growth of Flag after his second career high in three games saying it comes down to trusting his teammates as much as anything else",
+      "social_post": "Dusty May on Flag setting a new career high: He is trusting his teammates as much as anything else and showing a little bit of everything as a playmaker.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "coach",
@@ -77,12 +62,13 @@
           "Flag"
         ],
         "teams": [
-          "DAL"
+          "DAL",
+          "CHI"
         ],
         "topics": [
           "teammates"
         ],
-        "context": "Dusty May explains the growth and recent career-high performance of Flag.",
+        "context": "Dusty May praises Flag's career-high scoring performance and his improved playmaking ability for his teammates.",
         "best": false,
         "prompt": "47544341"
       }
@@ -91,20 +77,20 @@
       "rank": 3,
       "speaker": "Dusty May",
       "timestamp": "03:36",
-      "summary_phrase": "Zach's energy and defensive effort",
+      "summary_phrase": "Zach's active defense and ability to handle pressure in crunch time",
       "names_mentioned": [
         "Zach",
         "A-Cuff"
       ],
       "excerpt": "Zach's just active and he's exerting a lot of energy defensively.",
-      "quote": "Zach's just active and he's exerting a lot of energy defensively. I thought A-Cuff made some tough, tough shots on him, and I thought he, you know, in this league, you're going to get scored on if you take that primary assignment a lot, and I think Zach just stayed with it. And you know, when you see a guy make a tough, tough shot and the defender just get to the next thing, that's a proud moment because that's what you're going to see and there's no time for us to dwell, drop our heads, just just keep playing and get to the next the next action.",
+      "quote": "Zach's just active and he's exerting a lot of energy defensively. I thought A-Cuff made some tough, tough shots on him and I thought he, you know, in this league, you're going to get scored on if you take that primary assignment a lot and I think Zach just stayed with it. When you see a guy make a tough, tough shot and the defender just get to the next thing, that's a proud moment because that's what you're going to see and there's no time for us to dwell, drop our heads, just keep playing and get to the next the next action.",
       "verbatim_original_language": "",
       "start_seconds": 216,
-      "end_seconds": 258,
+      "end_seconds": 256,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Dusty May on Zach staying with his defensive assignments despite getting scored on saying when a guy makes a tough shot and the defender just gets to the next thing that is a proud moment",
+      "social_post": "Dusty May on Zach taking the primary defensive assignment: In this league you are going to get scored on, but I am proud of how he stays with it and gets to the next action.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "coach",
@@ -115,7 +101,7 @@
           "DAL"
         ],
         "topics": [],
-        "context": "Dusty May praises the defensive effort and resilience shown by Zach during the game.",
+        "context": "Dusty May comments on Zach's defensive effort and his ability to maintain focus after being scored on.",
         "best": false,
         "prompt": "47544341"
       }
@@ -124,26 +110,27 @@
       "rank": 4,
       "speaker": "Dusty May",
       "timestamp": "04:21",
-      "summary_phrase": "Importance of complementary players attacking the rim",
+      "summary_phrase": "Strategic decision-making in clutch time to maximize offensive efficiency",
       "names_mentioned": [
         "Caleb",
-        "Coop"
+        "Coop",
+        "Gaff"
       ],
-      "excerpt": "I think the easy thing to do is just put it in Coop's hands.",
-      "quote": "I think the easy thing to do is just put it in Coop's hands and know that he's going to generate something pretty good. And we just felt like Coop was in such a role that they were going to be really, really keen on him, and so we thought we could just steal a paint touch, a finish, or drop off to Gaf on the drive if Coop used his leverage. And guys set a good screen, Coop raced off of it and a little fake handoff ball, a little fake handoff play action fake and Caleb had a couple of really nice finishes on the same type of action.",
+      "excerpt": "The easy thing to do is just put it in Coop's hands",
+      "quote": "The easy thing to do is just put it in Coop's hands and know that he's going to generate something pretty good and we just felt like Coop was in such a role that they were going to be really, really keen on him and so we thought we could just steal a paint touch, a finish, or drop off to Gaff on the drive if Coop used his leverage. Guys set a good screen, Coop raced off of it and a little fake handoff ball, a little fake handoff play action fake and Caleb had a couple of really nice finishes on the same type of action.",
       "verbatim_original_language": "",
       "start_seconds": 261,
-      "end_seconds": 304,
+      "end_seconds": 303,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Dusty May explains the offensive strategy against the Kings noting that they wanted to avoid just putting the ball in Coop's hands and instead focus on getting paint touches and finishes from other players",
+      "social_post": "Dusty May explains the late game strategy: We felt like the defense was going to be really keen on Coop, so we used a fake handoff action to generate paint touches and finishes.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
           "Coop",
-          "Gaf",
+          "Gaff",
           "Caleb Martin"
         ],
         "teams": [
@@ -152,7 +139,73 @@
         "topics": [
           "coaching decisions"
         ],
-        "context": "Dusty May explains the offensive strategy used to generate scoring opportunities for teammates.",
+        "context": "Dusty May explains the strategic decision to run specific offensive actions involving Coop and Caleb Martin during clutch time.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "05:06",
+      "summary_phrase": "Sergio's return to play and gradual integration into the rotation",
+      "names_mentioned": [
+        "Sergio"
+      ],
+      "excerpt": "Really just a working back in. When guys are out that long, it's tough to get back",
+      "quote": "Really just a working back in. When guys are out that long, it's tough to get back into rhythm and the flow of the game and so we we wanted to just get him acclimated back with what we're doing and let him feel the game again and and, you know, just gradually build up. I thought he was good. He played well, had a big free throw, had a couple of nice passes, I thought his defense was sound and he looked healthy.",
+      "verbatim_original_language": "",
+      "start_seconds": 306,
+      "end_seconds": 338,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on Sergio returning to the rotation: It is tough to get back into the flow after being out that long, but he looked healthy and his defense was sound.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Sergio"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dusty May evaluates Sergio's performance and health as he returns to the rotation after an extended absence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dusty May",
+      "timestamp": "05:37",
+      "summary_phrase": "Santi's critical second-half energy and offensive rebounding contributions",
+      "names_mentioned": [
+        "Santi"
+      ],
+      "excerpt": "I thought Santi's activity in the second half was key for us.",
+      "quote": "I thought Santi's activity in the second half was key for us. He was flying around, he defended, he got us those extra possessions and like I said, they're exasperated whenever you're on a you're going through a tough stretch and the other team has some momentum and some rhythm and when you can keep them off of offense from maybe 40, 50, 60 seconds, it does a lot for your team and the morale and they're energizing plays and they're contagious.",
+      "verbatim_original_language": "",
+      "start_seconds": 337,
+      "end_seconds": 369,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dusty May says Santi's second half energy was key: When you can keep the other team off offense for 40 or 50 seconds, those are energizing plays and they are contagious.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Santi"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May highlights the impact of Santi's energy and offensive rebounding during the second half of the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -168,7 +221,7 @@
   "channel_team": "Dallas Mavericks",
   "published": "2026-12-24T06:27:41Z",
   "duration_seconds": 454,
-  "processed_at": "2026-12-24T06:35:01Z",
+  "processed_at": "2026-12-24T06:39:56Z",
   "run_id": "2026-12-24-overnight",
   "is_one_off": false,
   "no_clips": true,
