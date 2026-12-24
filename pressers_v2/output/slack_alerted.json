@@ -3324,5 +3324,54 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "52VptCdQJUw": {
+   "channel": "Oklahoma City Thunder",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-24",
+   "is_one_off": false,
+   "queued_at": "2026-12-24T20:19:41Z",
+   "run_id": "2026-12-24T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-24",
+   "speaker": "Mark Daigneault",
+   "title": "Coach Daigneault on Second Half Responce | Postgame Media | December 23, 2026",
+   "top_quote": "I thought we were great at halftime. I don't want to underestimate that. They obviously chipped away and took a lead, and I thought the group to start the fourth was stabilizing, especially defensively and on the glass, and then we were able to continue that through the rest of the fourth quarter. So, fourth quarter defense was excellent, great job on the glass, heart really helped us there. K. Rich obviously gives us a huge lift tonight, so real positive step forward tonight.",
+   "video_id": "52VptCdQJUw"
+  },
+  "9ap6P9Tgqi8": {
+   "channel": "Oklahoma City Thunder",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-24",
+   "is_one_off": false,
+   "queued_at": "2026-12-24T20:19:41Z",
+   "run_id": "2026-12-24T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-24",
+   "speaker": "Aday Mara",
+   "title": "Aday Mara on Playing Together | Postgame Media | December 23, 2026",
+   "top_quote": "I feel you are just playing together, knowing each other. And obviously having players like Shai that take so much gravity on the court makes it way easier for us to play and to have space. So I think it just makes everything. I am trying to learn what he wants and how he wants it, and same thing with him with me. So it is just the more experience that we get playing together, the better we are going to play.",
+   "video_id": "9ap6P9Tgqi8"
+  },
+  "XGVp7FuialU": {
+   "channel": "Oklahoma City Thunder",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-24",
+   "is_one_off": false,
+   "queued_at": "2026-12-24T20:19:41Z",
+   "run_id": "2026-12-24T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-24",
+   "speaker": "Isaiah Hartenstein",
+   "title": "Isaiah Hartenstein on Defense | Postgame Media | December 23, 2026",
+   "top_quote": "I think we have just been doing a good job moving the ball. I think guys have been confident with what they are doing. I think we have a lot of trust in all our guys. It is also just a different unit. Offensively, we have a lot more offensive guys and now we are just finding ways to adjust to just keep getting better on defense because I think that is the only reason we have been losing lately. It is just some of the defensive stuff and I think we are just going to keep learning, keep building, and every game I think guys are getting better at that.",
+   "video_id": "XGVp7FuialU"
+  }
+ }
 }

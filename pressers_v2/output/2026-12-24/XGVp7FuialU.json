@@ -1,0 +1,181 @@
+{
+  "video_title": "Isaiah Hartenstein on Defense | Postgame Media | December 23, 2026",
+  "speakers_seen": [
+    "Isaiah Hartenstein"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Isaiah Hartenstein",
+      "timestamp": "00:16",
+      "summary_phrase": "Isaiah Hartenstein on the Thunder's offensive consistency and defensive challenges",
+      "names_mentioned": [],
+      "excerpt": "I think we have a lot of trust in all our guys.",
+      "quote": "I think we have just been doing a good job moving the ball. I think guys have been confident with what they are doing. I think we have a lot of trust in all our guys. It is also just a different unit. Offensively, we have a lot more offensive guys and now we are just finding ways to adjust to just keep getting better on defense because I think that is the only reason we have been losing lately. It is just some of the defensive stuff and I think we are just going to keep learning, keep building, and every game I think guys are getting better at that.",
+      "text_blocks": [],
+      "start_seconds": 16,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Isaiah Hartenstein says the Thunder are focused on defensive adjustments to stop their recent slide, noting that defensive consistency is the main reason for their recent losses.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Isaiah Hartenstein discusses the team's offensive consistency and the need for defensive improvement during a postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Isaiah Hartenstein",
+      "timestamp": "00:51",
+      "summary_phrase": "Isaiah Hartenstein on the physicality of playing alongside Chet Holmgren and Kenrich Williams",
+      "names_mentioned": [
+        "Chet Holmgren",
+        "Kenrich Williams"
+      ],
+      "excerpt": "Mark has been doing a great job of just finding ways to get the best players on the court.",
+      "quote": "I think we are just finding ways to win. I think Chet, Kenrich, and me, I think that is just, we have some of the best players on the team and so I think Mark has been doing a great job of just finding ways to get the best players on the court. It has been working good. I think that rating-wise it has been really good and I think we are just building on that. It is very early. When we first had Chet and me out there it was terrible too, so I think for us we are just going to keep building.",
+      "text_blocks": [],
+      "start_seconds": 51,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Isaiah Hartenstein on playing alongside Chet Holmgren and Kenrich Williams, saying the coaching staff is finding ways to get their best players on the court as they continue to build chemistry.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chet Holmgren",
+          "Kenrich Williams",
+          "Mark Daigneault"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "coaching decisions",
+          "teammates"
+        ],
+        "context": "Isaiah Hartenstein reflects on playing alongside Chet Holmgren and Kenrich Williams and praises Mark Daigneault for his lineup management.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Isaiah Hartenstein",
+      "timestamp": "01:42",
+      "summary_phrase": "Isaiah Hartenstein on Chet Holmgren's aggressive play and impact",
+      "names_mentioned": [
+        "Chet Holmgren"
+      ],
+      "excerpt": "Chet has been great in just being aggressive.",
+      "quote": "Chet has been great in just being aggressive. I think he has been one of the real bright spots this year, just how he has come in, no fear, and he has been really big for us on both ends of the court.",
+      "text_blocks": [],
+      "start_seconds": 102,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Isaiah Hartenstein praises Chet Holmgren for his aggressive play, calling him one of the real bright spots for the Thunder this season on both ends of the court.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chet Holmgren"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Isaiah Hartenstein praises the aggressive play and overall impact of his teammate Chet Holmgren.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Isaiah Hartenstein",
+      "timestamp": "01:53",
+      "summary_phrase": "Isaiah Hartenstein on regaining his confidence in shooting three-pointers",
+      "names_mentioned": [
+        "Chet Holmgren"
+      ],
+      "excerpt": "I think for me it was more just getting the confidence back in it.",
+      "quote": "The last couple years I have always had my friends from Germany text me like, 'Why are you not shooting threes no more?' Just because growing up I was shooting threes, I was coming off screens, step-back threes, and now going to not shooting them was kind of weird for them. For me it was more just getting the confidence back in it, getting more in rhythm back with it, finding reasons to actually shoot them. I think before it was always I was just in the dunker and I kind of shot them out of rhythm. But I think now, especially playing with Chet, I have to just shoot them with confidence. It is not like a new thing that I could never shoot before, it is just figured out how to shoot, but I think it is just finally getting that confidence back in the shot.",
+      "text_blocks": [],
+      "start_seconds": 113,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Isaiah Hartenstein says he is finally getting his confidence back to shoot threes, noting that playing with Chet Holmgren has helped him find his rhythm again after years of being used primarily in the dunker spot.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chet Holmgren"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Isaiah Hartenstein explains his process of regaining confidence in his three-point shooting while playing alongside Chet Holmgren.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Isaiah Hartenstein",
+      "timestamp": "02:56",
+      "summary_phrase": "Isaiah Hartenstein on the privilege of playing on Christmas Day",
+      "names_mentioned": [],
+      "excerpt": "I think it is just really special. I think it is a privilege.",
+      "quote": "It means a lot. I wish I would be playing back home, but it means a lot. Growing up, I was back in Germany so you always stayed up and watched those games. It was always kind of a part of Christmas for me. You would open up the presents and then you would stay up, my parents would let me stay up and watch those games. I think it is just really special. I think it is a privilege. I do not think every player gets to be able to play in games like that and so I definitely do not take those games for granted.",
+      "text_blocks": [],
+      "start_seconds": 176,
+      "end_seconds": 214,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Isaiah Hartenstein reflects on the privilege of playing on Christmas Day, sharing how he used to stay up late in Germany as a kid to watch the holiday games.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Isaiah Hartenstein shares his thoughts on the significance and privilege of playing in an NBA Christmas Day game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "XGVp7FuialU",
+  "url": "https://www.youtube.com/watch?v=XGVp7FuialU",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-24T17:30:00Z",
+  "duration_seconds": 214,
+  "processed_at": "2026-12-24T20:19:19Z",
+  "run_id": "2026-12-24T2018Z-20utc",
+  "is_one_off": false
+}

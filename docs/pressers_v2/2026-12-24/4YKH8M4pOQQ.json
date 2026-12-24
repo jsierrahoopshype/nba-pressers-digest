@@ -1,0 +1,195 @@
+{
+  "video_title": "Ian Begley reacts to Brunson, Hart comments after Knicks' loss to Utah, talks ways to turn it around",
+  "speakers_seen": [
+    "Ian Begley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ian Begley",
+      "timestamp": "00:16",
+      "summary_phrase": "Mikal Bridges and Josh Hart on the Knicks' lack of spirit",
+      "names_mentioned": [
+        "Mikal Bridges",
+        "Josh Hart"
+      ],
+      "excerpt": "the group lacking spirit and playing without enough attention to detail",
+      "quote": "Mikal Bridges talking about the group lacking spirit and playing without enough attention to detail. Josh Hart saying the joy and the sacrifice that was apparent last year, that's something that group needs to find again. Those words may sound like cliches, but when they're coming from this group given how they've played, I think those words are significant ones and there is a sacrifice issue here with the group.",
+      "text_blocks": [],
+      "start_seconds": 16,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Ian Begley notes that Mikal Bridges and Josh Hart pointing out a lack of spirit and sacrifice in the Knicks locker room is significant given the team's current struggles. There is a real sacrifice issue with this group right now.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Mikal Bridges",
+          "Josh Hart"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ian Begley discusses comments from Mikal Bridges and Josh Hart regarding the team's lack of spirit and sacrifice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ian Begley",
+      "timestamp": "01:16",
+      "summary_phrase": "Knicks' public stance against mid-season contract extensions",
+      "names_mentioned": [
+        "Karl-Anthony Towns",
+        "Josh Hart",
+        "Miles McBride"
+      ],
+      "excerpt": "the Knicks then saying publicly that they were not going to negotiate any extensions during the season",
+      "quote": "Go back to the beginning of the regular season. The Knicks then saying publicly that they were not going to negotiate any extensions during the season. And so that leaves Karl-Anthony Towns, Josh Hart, Miles McBride with uncertainty hanging over their futures, particularly with the trade deadline coming up.",
+      "text_blocks": [],
+      "start_seconds": 76,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "With the trade deadline approaching, the Knicks' public stance against mid-season extensions leaves players like Karl-Anthony Towns, Josh Hart, and Miles McBride facing uncertainty about their futures.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns",
+          "Josh Hart",
+          "Miles McBride"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Ian Begley explains the Knicks' policy of not negotiating contract extensions during the season and how it affects specific players.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ian Begley",
+      "timestamp": "02:37",
+      "summary_phrase": "Trade rumors and team performance impacting the Knicks",
+      "names_mentioned": [],
+      "excerpt": "the Knicks know what's going on on the floor right now and it's not pretty",
+      "quote": "When you're a team that's had success, sometimes it's easy to brush off those trade rumors. But the Knicks know what's going on on the floor right now and it's not pretty. So I think the trade rumors, the immediate future of some guys, I think that's also impacting what you're seeing on the floor.",
+      "text_blocks": [],
+      "start_seconds": 157,
+      "end_seconds": 178,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ian Begley suggests that the Knicks' poor performance on the floor is being compounded by the noise surrounding trade rumors and the immediate future of several players on the roster.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Ian Begley discusses how ongoing trade rumors and poor team performance are impacting the players on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ian Begley",
+      "timestamp": "05:16",
+      "summary_phrase": "Knicks' roster needs ahead of the trade deadline",
+      "names_mentioned": [
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "any bigger trade to me would be in part increasing the offer to Karl-Anthony Towns on his extension",
+      "quote": "Looking ahead to the trade deadline, you're looking at a backup big, you're looking at maybe a secondary ball-handler. Any bigger trade to me would be in part increasing the offer to Karl-Anthony Towns on his extension. There hasn't been a huge gap there over the last couple weeks, and so you want to increase that offer, you probably have to get off some future salary in order to stay around that second apron.",
+      "text_blocks": [],
+      "start_seconds": 316,
+      "end_seconds": 344,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Looking toward the trade deadline, the Knicks may need to move future salary to stay under the second apron if they want to increase their extension offer to Karl-Anthony Towns.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "trades",
+          "contracts"
+        ],
+        "context": "Ian Begley outlines the Knicks' roster needs ahead of the trade deadline and potential salary cap implications for contract extensions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ian Begley",
+      "timestamp": "07:23",
+      "summary_phrase": "Knicks' urgent need to address bench depth",
+      "names_mentioned": [
+        "Landry Shamet"
+      ],
+      "excerpt": "the most immediate concern and fixable thing is addressing the bench and finding somebody to go alongside Landry Shamet",
+      "quote": "To me, the most immediate concern and fixable thing is addressing the bench and finding somebody to go alongside Landry Shamet and getting a secondary ball-handler that can get Jalen Brunson off the ball a little bit. This is not a random loss for a team that's playing well. This is a pattern here for the Knicks.",
+      "text_blocks": [],
+      "start_seconds": 443,
+      "end_seconds": 465,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Ian Begley identifies the Knicks' immediate needs as finding a backup big and a secondary ball-handler to help Jalen Brunson. He notes that the team's recent play is a concerning pattern rather than a random loss.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Landry Shamet",
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ian Begley identifies the need for bench depth and a secondary ball-handler to assist Jalen Brunson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "content_type": "podcast",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "4YKH8M4pOQQ",
+  "url": "https://www.youtube.com/watch?v=4YKH8M4pOQQ",
+  "channel_team": "New York Knicks",
+  "published": "2026-12-24T15:32:43Z",
+  "duration_seconds": 501,
+  "processed_at": "2026-12-24T20:19:30Z",
+  "run_id": "2026-12-24T2018Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

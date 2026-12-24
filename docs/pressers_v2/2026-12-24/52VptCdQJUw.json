@@ -1,0 +1,147 @@
+{
+  "video_title": "Coach Daigneault on Second Half Responce | Postgame Media | December 23, 2026",
+  "speakers_seen": [
+    "Mark Daigneault"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mark Daigneault",
+      "timestamp": "00:10",
+      "summary_phrase": "Mark Daigneault praises team's defensive stabilization in the fourth quarter",
+      "names_mentioned": [
+        "K. Rich"
+      ],
+      "excerpt": "fourth quarter defense was excellent, great job on the glass, heart really helped us there",
+      "quote": "I thought we were great at halftime. I don't want to underestimate that. They obviously chipped away and took a lead, and I thought the group to start the fourth was stabilizing, especially defensively and on the glass, and then we were able to continue that through the rest of the fourth quarter. So, fourth quarter defense was excellent, great job on the glass, heart really helped us there. K. Rich obviously gives us a huge lift tonight, so real positive step forward tonight.",
+      "text_blocks": [],
+      "start_seconds": 10,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mark Daigneault credited the Thunder fourth quarter defense and rebounding for the win tonight, noting that the group was stabilizing when it mattered most.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault discusses the team's defensive performance and rebounding efforts during the fourth quarter of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mark Daigneault",
+      "timestamp": "00:48",
+      "summary_phrase": "Mark Daigneault on K. Rich's physical impact in the fourth quarter",
+      "names_mentioned": [
+        "K. Rich"
+      ],
+      "excerpt": "he really controlled the interior in the fourth quarter especially",
+      "quote": "He really controlled the interior in the fourth quarter especially. He played the whole fourth, I couldn't take him out. He was getting too much done, he was playing with great energy. We were moving him from the four to the five based on whether or not he was out there with the die, and I thought he gave us obviously a great performance tonight.",
+      "text_blocks": [],
+      "start_seconds": 48,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on K. Rich playing the entire fourth quarter: He really controlled the interior and was playing with great energy.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kenrich Williams"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault explains why he kept Kenrich Williams on the floor for the entire fourth quarter due to his interior impact.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mark Daigneault",
+      "timestamp": "01:22",
+      "summary_phrase": "Mark Daigneault on Shai Gilgeous-Alexander's offensive maturity and decision-making",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "he's really developed his understanding of how to blend his attacks",
+      "quote": "He's really developed his understanding of how to blend his attacks. He still finds his spots obviously and finds times to be aggressive. I thought he really controlled the third when we opened that lead up, but he also knows when to get off and he knows what -- he's just learned that from so much experience. So, we just -- he was good tonight. I thought we got great performances out of a lot of guys. We needed everybody tonight to get the win on the second night of a back-to-back.",
+      "text_blocks": [],
+      "start_seconds": 82,
+      "end_seconds": 117,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on Shai Gilgeous-Alexander: He has really developed his understanding of how to blend his attacks and knows when to be aggressive versus when to get off the ball.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault evaluates Shai Gilgeous-Alexander's offensive maturity and his ability to balance aggression with decision-making.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mark Daigneault",
+      "timestamp": "01:58",
+      "summary_phrase": "Mark Daigneault on Chet Holmgren's development in pick-and-roll and spacing",
+      "names_mentioned": [
+        "Chet Holmgren"
+      ],
+      "excerpt": "he's really worked on his pick-and-roll game and his spacing",
+      "quote": "I think the first thing is not about his post scoring, which is, he's really worked on his pick-and-roll game and his spacing, and that's layered a good foundation for him offensively and it's allowed him to be effective every night. Around the basket, he uses his size, he offensive rebounds, which we saw tonight. And then on a night like tonight, where we go inside to him and can play through him a little bit and he can make some stuff happen there, he layers that on top of the foundation and he gets 25 or whatever he got. So, I continue to be impressed with his maturity and commitment to the foundational things, the fundamental things. It's what's going to make him the most consistent player he can be over time, but obviously his talent just busts out on a night like tonight.",
+      "text_blocks": [],
+      "start_seconds": 118,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mark Daigneault says Chet Holmgren is becoming more consistent by focusing on his pick and roll game and spacing before layering in his post scoring.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Chet Holmgren"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault discusses the development of Chet Holmgren's fundamental offensive skills including his pick-and-roll game and spacing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "52VptCdQJUw",
+  "url": "https://www.youtube.com/watch?v=52VptCdQJUw",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-24T17:27:52Z",
+  "duration_seconds": 203,
+  "processed_at": "2026-12-24T20:19:18Z",
+  "run_id": "2026-12-24T2018Z-20utc",
+  "is_one_off": false
+}
