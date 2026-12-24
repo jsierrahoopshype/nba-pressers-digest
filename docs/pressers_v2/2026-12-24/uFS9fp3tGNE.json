@@ -1,0 +1,168 @@
+{
+  "video_title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs Hawks   12.23.26 #NBA",
+  "speakers_seen": [
+    "J.B. Bickerstaff"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:05",
+      "summary_phrase": "J.B. Bickerstaff credits Hawks' shooting performance for Pistons' loss",
+      "names_mentioned": [],
+      "excerpt": "they shot the ball 70 percent in the first half from three from the field",
+      "quote": "Give them credit, they played well. They shot the ball 70 percent in the first half from three from the field. I thought they did a really good job. They play fast typically, but understanding the rest scenario, I think they did a good job of taking advantage of that, playing even faster, playing with more tempo. We were just a step slow tonight, couldn't get into them defensively like we typically do, but give them credit.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "J.B. Bickerstaff credits the Hawks for their hot shooting in the first half, noting the Pistons were a step slow defensively tonight.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff discusses the Pistons' loss to the Hawks and credits the opponent for their high shooting percentage.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:40",
+      "summary_phrase": "J.B. Bickerstaff dismisses concerns over Pistons' second-half shooting slump",
+      "names_mentioned": [],
+      "excerpt": "shit happens",
+      "quote": "Shit happens.",
+      "text_blocks": [],
+      "start_seconds": 40,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "J.B. Bickerstaff kept it brief when asked about the Pistons shooting slump tonight: Shit happens.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff reacts to a question regarding the Pistons' shooting struggles during the second half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:50",
+      "summary_phrase": "J.B. Bickerstaff maintains confidence in Pistons' consistent defensive identity",
+      "names_mentioned": [],
+      "excerpt": "consistently you know what you get from us",
+      "quote": "Last night we were great defensively. I thought we were great offensively last night. Tonight we just had a bad night and it happens. Consistently you know what you get from us. You guys watch it every night. You know what we look like consistently. So I don't think there's a problem. Like I said, we just had a bad night.",
+      "text_blocks": [],
+      "start_seconds": 50,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "J.B. Bickerstaff says there is no cause for concern after a bad shooting night, insisting the team's defensive identity remains consistent.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff defends the team's consistency following a poor performance against the Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:12",
+      "summary_phrase": "J.B. Bickerstaff addresses impact of tight schedule on team performance",
+      "names_mentioned": [],
+      "excerpt": "we've got to manage our way through it",
+      "quote": "We don't ever look at it that way. The reality of it is, it is what it is, and we've got to manage our way through it. There were areas that were in our control that we could have been better. So we'll pay attention to those things and then try to improve coming out after the holiday.",
+      "text_blocks": [],
+      "start_seconds": 72,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "J.B. Bickerstaff on the team's busy schedule: We don't look at it that way. The reality is it is what it is, and we have to manage our way through it.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff comments on how the team manages the challenges of a tight schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:43",
+      "summary_phrase": "J.B. Bickerstaff discusses Paul Reed's impact and early foul trouble",
+      "names_mentioned": [
+        "Paul Reed"
+      ],
+      "excerpt": "he's impactful for us, we know that",
+      "quote": "He's impactful for us, we know that, the energy that he brings. I thought he was great in that shift when we went on a run. But again, he was doing what he does, being aggressive, trying to make those plays, and we missed him when he wasn't out there.",
+      "text_blocks": [],
+      "start_seconds": 103,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "J.B. Bickerstaff highlights Paul Reed's impact off the bench, noting the team missed his energy when he was sidelined by foul trouble.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Paul Reed"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "J.B. Bickerstaff discusses the impact Paul Reed had on the game and the effect of his early foul trouble.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "uFS9fp3tGNE",
+  "url": "https://www.youtube.com/watch?v=uFS9fp3tGNE",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-24T05:35:04Z",
+  "duration_seconds": 125,
+  "processed_at": "2026-12-24T05:48:12Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

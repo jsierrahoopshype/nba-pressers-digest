@@ -10,11 +10,11 @@ Big Dave: "**Patrick Williams**, he popped up on the injury report, hamstring, h
 
 From: [BULLS PREGAME: Can Josh Giddey & the Bulls Fight to Avoid a HEAT SWEEP?! \| CHGO Bulls](https://www.youtube.com/watch?v=zau67ltwlNM) · *Chicago Bulls*
 
-**2. Derik Queen — "I'm gonna try to get a flagrant foul on Trey or Jordan Pool." — Derik Queen on facing former teammates this Saturday** [02:34](https://www.youtube.com/watch?v=3TD1gV0stzw&t=154s)
+**2. Derik Queen — "I'm gonna try to get a flagrant foul on Trey or Jordan Poole" — Derik Queen on upcoming game against former teammates** [02:34](https://www.youtube.com/watch?v=3TD1gV0stzw&t=154s)
 
 **Unidentified speaker:** "What's it going to be like Saturday? I guess you're going to play against some of your old teammates."
 
-**Derik Queen:** "Yeah. I'm gonna try to get a flagrant foul on **Trey** or **Jordan Pool**. Probably run through one of their screens, probably foul them. Do something. I'm gonna do something, but **Mike** said he on that, **T-Man** said he on that, so we just got to back them."
+**Derik Queen:** "Yeah, I'm gonna try to get a flagrant foul on **Trey** or **Jordan Poole**. Probably run through one of their screens, probably foul them. Do something, I'm gonna do something but **Mike** said he on that, **T-Mann** said he on that, so we just got to back them."
 
 [https://www.youtube.com/watch?v=3TD1gV0stzw&t=154s](https://www.youtube.com/watch?v=3TD1gV0stzw&t=154s)
 
@@ -120,15 +120,15 @@ Drew Stevens: "The other two guys that really did it for me were **Pelle Larsson
 
 From: [BULLS PREGAME: Can Josh Giddey & the Bulls Fight to Avoid a HEAT SWEEP?! \| CHGO Bulls](https://www.youtube.com/watch?v=zau67ltwlNM) · *Chicago Bulls*
 
-**13. Kyshawn George — "He's a terrific creator. I believe you can get in the paint off a pick and roll." — Kyshawn George on the impact of playing alongside Tyus Jones** [10:15](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=615s)
+**13. Bilal Coulibaly — "I think I've always tried to do that. Sometimes it just doesn't happen." — Bilal Coulibaly on his commitment to playing hard** [12:06](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=726s)
 
-Kyshawn George: "He's a terrific creator. I believe you can get in the paint off a pick and roll at any time. He's going to put you, put guys in a situation where you're going to be able to, if you're a big just catch it and dunk it and if you're a shooter just catch and shoot it. He's been a good job of just touching the paint and you know, spreading that to shooters."
+Bilal Coulibaly: "I think I've always tried to do that. Sometimes it just doesn't happen. You don't have the chance to dive on the loose balls, stuff like that. But whenever it happens, I will do it. So yeah, that's something that's just in me, I'll do it."
 
-[https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=615s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=615s)
+[https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=726s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=726s)
 
 From: [Media Availability: Coach Caporn, Kyshawn George, and Bilal Coulibaly \| 12.23.26](https://www.youtube.com/watch?v=ZVEx5PjpbUc) · *Washington Wizards*
 
-<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=615&q=6) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=615&q=6&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=726&q=8) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=726&q=8&slack=1)</small>
 
 **14. Jarrett Allen — "We still need to work on our defensive effort in a lot of areas." — Jarrett Allen on the team's defensive focus heading into the break** [06:01](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=361s)
 
@@ -184,15 +184,15 @@ From: [Keyonte talks about what this win means, playing at MSG vs. Knicks](https
 
 <small>[Clip it](presserclips://clip?v=LYCrygN4FNo&t=5&q=1) · [Send to Slack](presserclips://clip?v=LYCrygN4FNo&t=5&q=1&slack=1)</small>
 
-**19. Bilal Coulibaly — "I think I've always tried to do that. Sometimes it just doesn't happen." — Bilal Coulibaly on his commitment to playing hard and diving** [12:06](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=726s)
+**19. Kyshawn George — "He's a terrific creator. I believe you can get in the paint off a pick and roll." — Kyshawn George on Trey Young's impact as a creator** [10:15](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=615s)
 
-Bilal Coulibaly: "I think I've always tried to do that. Sometimes it just doesn't happen. You don't have the chance to dive on the loose ball, stuff like that. But whenever it happens, I will do it. So yeah, that's something that's just in me, I'll do it."
+Kyshawn George: "He's a terrific creator. I believe you can get in the paint off a pick and roll at any time. He's going to put guys in a situation where you're going to be able to, if you're a big just catch it and dunk it and if you're a shooter just catch and shoot it. He's been a good job of just touching the paint and you know spreading that to shooters."
 
-[https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=726s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=726s)
+[https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=615s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=615s)
 
 From: [Media Availability: Coach Caporn, Kyshawn George, and Bilal Coulibaly \| 12.23.26](https://www.youtube.com/watch?v=ZVEx5PjpbUc) · *Washington Wizards*
 
-<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=726&q=7) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=726&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=615&q=7) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=615&q=7&slack=1)</small>
 
 ---
 
@@ -244,47 +244,47 @@ Source: [https://www.youtube.com/watch?v=3TD1gV0stzw](https://www.youtube.com/wa
 
 _Speakers identified: Derik Queen, Unidentified speaker_
 
-**1. Derik Queen — "we just messing up as a team at the end of the game off." — Derik Queen on Pelicans' late-game execution struggles** [00:00](https://www.youtube.com/watch?v=3TD1gV0stzw&t=0s)
+**1. Derik Queen — "we just messing up as a team the end of the game off" — Derik Queen on Pelicans' late-game execution and defensive struggles** [00:00](https://www.youtube.com/watch?v=3TD1gV0stzw&t=0s)
 
-**Unidentified reporter:** "Derik, I noticed home standing and go like y'all wanted it. What do you think kind of went wrong on this on this back end?"
+**Unidentified reporter:** "Derik, I noticed home standing didn't go like y'all wanted. What do you think kind of went wrong on this homestand?"
 
-**Derik Queen:** "A lot. Not closing games, little mistakes, not finishing plays, defense. Just all of it. That and the little stuff. We just messing up as a team at the end of the game off."
+**Derik Queen:** "A lot. Not closing games, little mistakes, not finishing plays, defense. Just all of that. I mean, that and the little stuff. We just messing up as a team the end of the game off."
 
 [https://www.youtube.com/watch?v=3TD1gV0stzw&t=0s](https://www.youtube.com/watch?v=3TD1gV0stzw&t=0s)
 
 <small>[Clip it](presserclips://clip?v=3TD1gV0stzw&t=0&q=1) · [Send to Slack](presserclips://clip?v=3TD1gV0stzw&t=0&q=1&slack=1)</small>
 
-**2. Derik Queen — "I feel like we played more together. I feel like our defense got better." — Derik Queen on team growth during the homestand** [00:23](https://www.youtube.com/watch?v=3TD1gV0stzw&t=23s)
+**2. Derik Queen — "I feel like we played more together. I feel like our defense got better" — Derik Queen on team growth and defensive improvements during homestand** [00:24](https://www.youtube.com/watch?v=3TD1gV0stzw&t=24s)
 
 **Unidentified reporter:** "Did you see any growth during this homestand with the team? Did you see some things that y'all did do well?"
 
-**Derik Queen:** "Yeah, I feel like we played more together. I feel like our defense got better. We held them under 110. I think we hold most of the teams under 110 besides one of the teams. But it was overtime in regulation. Our defense been getting better and we playing more as a team. But we got to stick together in the fourth quarter, the last six minutes."
+**Derik Queen:** "Yeah, I feel like we played more together. I feel like our defense got better. What they have, like 96 points today, something like that? 108? Oh, never mind. I mean, holding them under 110. I think we hold most of the teams under 110 besides one of the teams. But it was overtime in regulation. Our defense been getting better and we playing more as a team. But we got to stick together in the fourth quarter or the last six minutes."
 
-[https://www.youtube.com/watch?v=3TD1gV0stzw&t=23s](https://www.youtube.com/watch?v=3TD1gV0stzw&t=23s)
+[https://www.youtube.com/watch?v=3TD1gV0stzw&t=24s](https://www.youtube.com/watch?v=3TD1gV0stzw&t=24s)
 
-<small>[Clip it](presserclips://clip?v=3TD1gV0stzw&t=23&q=2) · [Send to Slack](presserclips://clip?v=3TD1gV0stzw&t=23&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=3TD1gV0stzw&t=24&q=2) · [Send to Slack](presserclips://clip?v=3TD1gV0stzw&t=24&q=2&slack=1)</small>
 
-**3. Derik Queen — "he started like sharing the ball, making good paint decisions, scoring, making his shots, defense." — Derik Queen on Jeremiah's recent performance improvements** [00:57](https://www.youtube.com/watch?v=3TD1gV0stzw&t=57s)
+**3. Derik Queen — "he hit a snake, he started sharing the ball, making good paint decisions, scoring, making his shots" — Derik Queen on Jeremiah's recent performance and impact** [00:57](https://www.youtube.com/watch?v=3TD1gV0stzw&t=57s)
 
 **Unidentified speaker:** "Derik, what have you seen out of **Jeremiah** the last few games? Seems like he's really found his game again."
 
-**Derik Queen:** "Like I said, he to hit a snake. He started like sharing the ball, making good paint decisions, scoring, making his shots, defense. All that just been a good spark for us."
+**Derik Queen:** "Yeah, like I said, he hit a snake, he started sharing the ball, making good paint decisions, scoring, making his shots, defense. All that just been a good spark for us."
 
 [https://www.youtube.com/watch?v=3TD1gV0stzw&t=57s](https://www.youtube.com/watch?v=3TD1gV0stzw&t=57s)
 
 <small>[Clip it](presserclips://clip?v=3TD1gV0stzw&t=57&q=3) · [Send to Slack](presserclips://clip?v=3TD1gV0stzw&t=57&q=3&slack=1)</small>
 
-**4. Derik Queen — "Just defense, trying to contain them, keeping them off the boards." — Derik Queen on defensive strategy against size** [01:17](https://www.youtube.com/watch?v=3TD1gV0stzw&t=77s)
+**4. Derik Queen — "just defense trying to contain them, keeping them off the boards" — Derik Queen on defensive focus against larger opponents** [01:17](https://www.youtube.com/watch?v=3TD1gV0stzw&t=77s)
 
-**Unidentified reporter:** "For you and in front court in general, you guys just went through **Wemby**, **Edi**, and now **Amara**. Just there's a lot of size there. What was the focus the last three games going against that?"
+**Unidentified reporter:** "For you and in frontcourt in general, you guys just went through **Wembanyama**, **Edy**, and now **Amaro**. Just there's a lot of size there. What was the focus the last three games going against that?"
 
-**Derik Queen:** "Just defense, trying to contain them, keeping them off the boards. I feel like they all taller than me, even **DJ**. I feel like we did a pretty good job. They caught some lobs over our head, but happens, they taller. But I feel like one-on-one defense was pretty good. I feel like keeping them off the glass was all right. But we just got to cut up, cut off all that stuff and control, we control and just play hard and just keep trying to contain our matchup."
+**Derik Queen:** "Just defense trying to contain them, keeping them off the boards. I felt like, I mean, they all taller than me, even **DJ**. I felt like we did a pretty good job. Like they caught some lobs over our head, but happens, they taller. But I felt like one-on-one defense was pretty good. I felt like keeping them off the glass was all right. But we just got to cut up, cut off all that stuff and control, we control and just play hard and just keep trying to contain our matchup."
 
 [https://www.youtube.com/watch?v=3TD1gV0stzw&t=77s](https://www.youtube.com/watch?v=3TD1gV0stzw&t=77s)
 
 <small>[Clip it](presserclips://clip?v=3TD1gV0stzw&t=77&q=4) · [Send to Slack](presserclips://clip?v=3TD1gV0stzw&t=77&q=4&slack=1)</small>
 
-**5. Derik Queen — "Yes sir, yes we are." — Derik Queen on commitment to coach Moses's system** [01:59](https://www.youtube.com/watch?v=3TD1gV0stzw&t=119s)
+**5. Derik Queen — "almost getting there whatever" — Derik Queen on team buy-in to Moses' coaching philosophy** [01:59](https://www.youtube.com/watch?v=3TD1gV0stzw&t=119s)
 
 **Unidentified reporter:** "Are y'all still pretty much bought into the message that **Moses** is preaching as far as like, you know, just almost getting there or whatever?"
 
@@ -294,35 +294,45 @@ _Speakers identified: Derik Queen, Unidentified speaker_
 
 <small>[Clip it](presserclips://clip?v=3TD1gV0stzw&t=119&q=5) · [Send to Slack](presserclips://clip?v=3TD1gV0stzw&t=119&q=5&slack=1)</small>
 
-**6. Derik Queen — "Just trying to get those guys the ball. They need the ball to help the team." — Derik Queen on integrating new players into the rotation** [02:08](https://www.youtube.com/watch?v=3TD1gV0stzw&t=128s)
+**6. Derik Queen — "just trying to get those guys the ball, they need the ball to help the team" — Derik Queen on integrating new pieces with Mike and Jaylen** [02:08](https://www.youtube.com/watch?v=3TD1gV0stzw&t=128s)
 
-**Unidentified reporter:** "We're working in a few new pieces as well. What's been your process getting used to playing with **Mike** and **Jaylen**?"
+**Unidentified reporter:** "You're working in a few new pieces as well. What's been your process getting used to playing with **Mike** and **Jaylen**?"
 
-**Derik Queen:** "Yeah, so just trying to get those guys the ball. They need the ball to help the team and stuff. But just trying to get them acclimated, keep getting them acclimated as quick as possible and just play off them, I guess."
+**Derik Queen:** "Yeah, so just trying to get those guys the ball, they need the ball to help the team and stuff. But just trying to get them acclimated, keep getting them acclimated as quick as possible and just play off them, I guess."
 
 [https://www.youtube.com/watch?v=3TD1gV0stzw&t=128s](https://www.youtube.com/watch?v=3TD1gV0stzw&t=128s)
 
 <small>[Clip it](presserclips://clip?v=3TD1gV0stzw&t=128&q=6) · [Send to Slack](presserclips://clip?v=3TD1gV0stzw&t=128&q=6&slack=1)</small>
 
-**7. Derik Queen — "I'm gonna try to get a flagrant foul on Trey or Jordan Pool." — Derik Queen on facing former teammates this Saturday** [02:34](https://www.youtube.com/watch?v=3TD1gV0stzw&t=154s)
+**7. Derik Queen — "I'm gonna try to get a flagrant foul on Trey or Jordan Poole" — Derik Queen on upcoming game against former teammates** [02:34](https://www.youtube.com/watch?v=3TD1gV0stzw&t=154s)
 
 **Unidentified speaker:** "What's it going to be like Saturday? I guess you're going to play against some of your old teammates."
 
-**Derik Queen:** "Yeah. I'm gonna try to get a flagrant foul on **Trey** or **Jordan Pool**. Probably run through one of their screens, probably foul them. Do something. I'm gonna do something, but **Mike** said he on that, **T-Man** said he on that, so we just got to back them."
+**Derik Queen:** "Yeah, I'm gonna try to get a flagrant foul on **Trey** or **Jordan Poole**. Probably run through one of their screens, probably foul them. Do something, I'm gonna do something but **Mike** said he on that, **T-Mann** said he on that, so we just got to back them."
 
 [https://www.youtube.com/watch?v=3TD1gV0stzw&t=154s](https://www.youtube.com/watch?v=3TD1gV0stzw&t=154s)
 
 <small>[Clip it](presserclips://clip?v=3TD1gV0stzw&t=154&q=7) · [Send to Slack](presserclips://clip?v=3TD1gV0stzw&t=154&q=7&slack=1)</small>
 
-**8. Derik Queen — "More effort, being more in the stance, better shape, getting in shape and stuff." — Derik Queen on his defensive development this season** [02:58](https://www.youtube.com/watch?v=3TD1gV0stzw&t=178s)
+**8. Derik Queen — "more effort, been more in the stance, better shape" — Derik Queen on his personal defensive improvement this season** [02:58](https://www.youtube.com/watch?v=3TD1gV0stzw&t=178s)
 
 **Unidentified reporter:** "Where do you feel like you kind of grown defensively this season?"
 
-**Derik Queen:** "More effort, being more in the stance, better shape, getting in shape and stuff and yeah, listening to the game plan."
+**Derik Queen:** "More effort, been more in the stance, better shape, getting in shape and stuff, and yeah, listening to the game plan."
 
 [https://www.youtube.com/watch?v=3TD1gV0stzw&t=178s](https://www.youtube.com/watch?v=3TD1gV0stzw&t=178s)
 
 <small>[Clip it](presserclips://clip?v=3TD1gV0stzw&t=178&q=8) · [Send to Slack](presserclips://clip?v=3TD1gV0stzw&t=178&q=8&slack=1)</small>
+
+**9. Derik Queen — "they said they got in at 2:00" — Derik Queen on when the team arrived for the game** [03:09](https://www.youtube.com/watch?v=3TD1gV0stzw&t=189s)
+
+**Unidentified speaker:** "Talk to **Michael P** last night, **Michael P**?"
+
+**Derik Queen:** "No, they got in late. They said they got in at 2:00."
+
+[https://www.youtube.com/watch?v=3TD1gV0stzw&t=189s](https://www.youtube.com/watch?v=3TD1gV0stzw&t=189s)
+
+<small>[Clip it](presserclips://clip?v=3TD1gV0stzw&t=189&q=9) · [Send to Slack](presserclips://clip?v=3TD1gV0stzw&t=189&q=9&slack=1)</small>
 
 ---
 
@@ -974,85 +984,101 @@ Source: [https://www.youtube.com/watch?v=ZVEx5PjpbUc](https://www.youtube.com/wa
 
 _Speakers identified: Adam Caporn, Kyshawn George, Bilal Coulibaly_
 
-**1. Adam Caporn — "We had to play fast. And so I thought we generated good looks with speed." — Adam Caporn on the Wizards' need to play with speed** [00:28](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=28s)
+**1. Adam Caporn — "Trey bears a heavy load as a clutch performer and he's done a good job of it." — Adam Caporn on trusting Kyshawn George in clutch moments** [00:19](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=19s)
 
-Adam Caporn: "At that stage when we were down, we were trying to play fast. And so I thought we generated good looks with speed. We had **Kyshawn** as part of the offense. I wanted to get him involved quicker, but shots showed up pretty quick and we had to take quick ones. I liked our process there. I thought the shots we generated were okay, but they had to be quick. And that was the plan."
+Adam Caporn: "At that stage when we were down, we were trying to play fast. I thought we generated good looks with speed. I wanted to get **Kyshawn George** involved quicker, but shots showed up pretty quick and we had to take quick ones. I do think recently we have incorporated **AJ** last game, and I would consider some of the moments we went to **Kyshawn George** today in the clutch as well as **AJ**. Trey bears a heavy load as a clutch performer and he's done a good job of it. He's going to do better because he's about that, and I do trust him."
 
-[https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=28s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=28s)
+[https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=19s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=19s)
 
-<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=28&q=1) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=28&q=1&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=19&q=1) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=19&q=1&slack=1)</small>
 
-**2. Adam Caporn — "We've been playing seven to eight possessions of zone every game for the last five games." — Adam Caporn on the Wizards' recent use of zone defense** [01:47](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=107s)
+**2. Adam Caporn — "We've been playing seven to eight possessions of zone every game for the last five games." — Adam Caporn on the team's recent defensive zone success** [02:32](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=152s)
 
-Adam Caporn: "We've been playing seven to eight possessions of zone every game for the last five games and it's been really good efficiency-wise. Teams are putting time into to prepare for it. We work that into our coverages, especially when we feel like the other team's comfortable and we don't want to use a timeout, we use that to adjust."
+Adam Caporn: "We've been playing seven to eight possessions of zone every game for the last five games and it's been really good efficiency-wise. Teams are putting time into to prepare for it. **Meral** hit a three on it late on a skip pass. We work that into our coverages, especially when we feel like the other team's comfortable and we don't want to use a timeout, we use that to adjust."
 
-[https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=107s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=107s)
+[https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=152s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=152s)
 
-<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=107&q=2) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=107&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=152&q=2) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=152&q=2&slack=1)</small>
 
-**3. Adam Caporn — "Deandre played really well. The last game AD was out. I liked what he did tonight." — Adam Caporn on Deandre Ayton's performance and defensive errors** [03:21](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=201s)
+**3. Adam Caporn — "I like what he did tonight with his effort and energy." — Adam Caporn on DeAndre Ayton's energy and defensive performance** [03:21](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=201s)
 
-Adam Caporn: "Deandre played really well. The last game **AD** was out. I liked what he did tonight with his effort and energy. That stretch, we made defensive errors up with the guards and not finding our matchups and it put Deandre in a difficult spot. It wasn't on him, is my opinion. It was on a few of us, and they made some key baskets in that stretch."
+Adam Caporn: "**DeAndre Ayton** played really well. The last game **AD** was out, I like what he did tonight with his effort and energy. That stretch we made defensive errors up with the guards and not finding our matchups and it put **DeAndre Ayton** in a difficult spot. It wasn't on him in my opinion, it was on a few of us and they made some key baskets in that stretch, but I like a lot of what **DeAndre Ayton**'s brought when he's been out there."
 
 [https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=201s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=201s)
 
 <small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=201&q=3) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=201&q=3&slack=1)</small>
 
-**4. Adam Caporn — "We just have too many empty possessions that don't start well with an action." — Adam Caporn on the Wizards' need to improve offensive execution** [05:24](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=324s)
+**4. Adam Caporn — "He's always like that. He's got a great confidence and he's just always had it." — Adam Caporn on Riley's confidence and development** [04:45](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=285s)
 
-Adam Caporn: "We just have too many empty possessions that don't start well with an action when the defense is back. With the NBA schedule, it's hard to have a lot of practice time, so I think we've improved that with film and walkthroughs recently, but it's an area to focus. When we have a good start, get a good action, committed to cutting and screening well, good things happen. We know that."
+Adam Caporn: "He's always like that. He's got a great confidence and he's just always had it. The killer instinct, it factor, he has it and he had it from day one. He's just really improved his defense and three-point shooting and that makes him easier to play and that gives him a chance to show his special talent on offense."
 
-[https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=324s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=324s)
+[https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=285s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=285s)
 
-<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=324&q=4) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=324&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=285&q=4) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=285&q=4&slack=1)</small>
 
-**5. Kyshawn George — "Just focus on the game plan and the little things. Just taking it step by step." — Kyshawn George on the team's focus during back-to-back games** [08:16](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=496s)
+**5. Adam Caporn — "We just have too many empty possessions that don't start well with an action when the defense is back." — Adam Caporn on the team's need to improve offensive execution** [05:25](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=325s)
 
-Kyshawn George: "Just focus on the game plan and the little things. Just taking it step by step, possession by possession. Just doing your job. If you have to be in the shift, close out with a high hand, hit your man, go get the rebound, and then run and play simple. I think we did a good job of reacting to that in the second half. **Bilal** came in and made some crazy plays that helped us to pick the energy up in the building as well. So just focus on the little things on the winning plays."
+Adam Caporn: "We just have too many empty possessions that don't start well with an action when the defense is back. With the NBA schedule, it's hard to have a lot of practice time, so I think we've improved that with film and walkthroughs recently, but it's an area to focus. When we have a good start, get a good action, committed to cutting and screening well, good things happen. We know that and so it's an area of focus."
+
+[https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=325s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=325s)
+
+<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=325&q=5) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=325&q=5&slack=1)</small>
+
+**6. Kyshawn George — "Just focus on the game plan and the little things, just taking it step by step." — Kyshawn George on the team's focus during back-to-back games** [08:16](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=496s)
+
+Kyshawn George: "Just focus on the game plan and the little things, just taking it step by step, possession by possession. Just doing your job. If you have to be in the shift, close out with a high hand, hit your man, go get the rebound and then run and play simple. I think we did a good job of reacting to that in the second half. **Bilal** came in, made some crazy plays that allowed us to pick the energy up in the building as well, so just focus on the little things on the winning plays."
 
 [https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=496s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=496s)
 
-<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=496&q=5) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=496&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=496&q=6) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=496&q=6&slack=1)</small>
 
-**6. Kyshawn George — "He's a terrific creator. I believe you can get in the paint off a pick and roll." — Kyshawn George on the impact of playing alongside Tyus Jones** [10:15](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=615s)
+**7. Kyshawn George — "He's a terrific creator. I believe you can get in the paint off a pick and roll." — Kyshawn George on Trey Young's impact as a creator** [10:15](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=615s)
 
-Kyshawn George: "He's a terrific creator. I believe you can get in the paint off a pick and roll at any time. He's going to put you, put guys in a situation where you're going to be able to, if you're a big just catch it and dunk it and if you're a shooter just catch and shoot it. He's been a good job of just touching the paint and you know, spreading that to shooters."
+Kyshawn George: "He's a terrific creator. I believe you can get in the paint off a pick and roll at any time. He's going to put guys in a situation where you're going to be able to, if you're a big just catch it and dunk it and if you're a shooter just catch and shoot it. He's been a good job of just touching the paint and you know spreading that to shooters."
 
 [https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=615s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=615s)
 
-<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=615&q=6) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=615&q=6&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=615&q=7) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=615&q=7&slack=1)</small>
 
-**7. Bilal Coulibaly — "I think I've always tried to do that. Sometimes it just doesn't happen." — Bilal Coulibaly on his commitment to playing hard and diving** [12:06](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=726s)
+**8. Bilal Coulibaly — "I think I've always tried to do that. Sometimes it just doesn't happen." — Bilal Coulibaly on his commitment to playing hard** [12:06](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=726s)
 
-Bilal Coulibaly: "I think I've always tried to do that. Sometimes it just doesn't happen. You don't have the chance to dive on the loose ball, stuff like that. But whenever it happens, I will do it. So yeah, that's something that's just in me, I'll do it."
+Bilal Coulibaly: "I think I've always tried to do that. Sometimes it just doesn't happen. You don't have the chance to dive on the loose balls, stuff like that. But whenever it happens, I will do it. So yeah, that's something that's just in me, I'll do it."
 
 [https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=726s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=726s)
 
-<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=726&q=7) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=726&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=726&q=8) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=726&q=8&slack=1)</small>
 
-**8. Bilal Coulibaly — "Talk, probably communicated a little more with the guys, especially on the screens like the bigs." — Bilal Coulibaly on communicating with teammates to bring energy** [12:40](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=760s)
+**9. Bilal Coulibaly — "Talk, probably communicated a little more with the guys, especially on the screens like the bigs." — Bilal Coulibaly on his communication with teammates** [12:40](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=760s)
 
-Bilal Coulibaly: "Talk, probably communicated a little more with the guys, especially on the screens like the bigs, you know. We're telling **Alex** to call it early so I could really like bring some energy, get to the body, play hard, be really physical. So yeah, I think that helped too."
+Bilal Coulibaly: "Talk, probably communicated a little more with the guys, especially on the screens like the bigs, you know. We're telling **Alex** to call it early so I could really like bring some energy, get to the body, play hard, be really physical, so yeah, I think that helped too."
 
 [https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=760s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=760s)
 
-<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=760&q=8) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=760&q=8&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=760&q=9) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=760&q=9&slack=1)</small>
 
-**9. Bilal Coulibaly — "First of all, he's always been so confident. He's been working hard since he got here." — Bilal Coulibaly on Kyshawn George's development and confidence** [14:01](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=841s)
+**10. Bilal Coulibaly — "It's been impressive. He's been really good, really confident taking the tough shots." — Bilal Coulibaly on Kyshawn George's development and confidence** [13:40](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=820s)
 
-Bilal Coulibaly: "First of all, he's always been so confident. He's been working hard since he got here. So there's no surprise. He just deserves it for real."
+Bilal Coulibaly: "It's been impressive. He's been really good, really confident taking the tough shots. He's making them at a high rate, so yeah, really proud of him."
+
+[https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=820s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=820s)
+
+<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=820&q=10) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=820&q=10&slack=1)</small>
+
+**11. Bilal Coulibaly — "First of all, he's always been so confident. He's been working hard since he got here." — Bilal Coulibaly on Kyshawn George's work ethic** [14:01](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=841s)
+
+Bilal Coulibaly: "First of all, he's always been so confident. He's been working hard since he got here, so there's no surprise. He just deserves it."
 
 [https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=841s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=841s)
 
-<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=841&q=9) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=841&q=9&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=841&q=11) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=841&q=11&slack=1)</small>
 
-**10. Bilal Coulibaly — "Playing with a lot more pace to his game, playing off two, too, kicking the ball out more." — Bilal Coulibaly on the growth he has seen in AJ** [15:05](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=905s)
+**12. Bilal Coulibaly — "Playing with a lot more pace to his game, playing off two, two, kicking the ball out more." — Bilal Coulibaly on AJ's growth and playmaking** [15:04](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=904s)
 
-Bilal Coulibaly: "Playing with a lot more pace to his game, playing off two, too, kicking the ball out more. Yeah, he's been reading the game a lot better each and every game. So yeah, he just got to keep building on that."
+Bilal Coulibaly: "Playing with a lot more pace to his game, playing off two, two, kicking the ball out more. Yeah, he's been reading the game a lot better each and every game, so yeah, he just got to keep building on that."
 
-[https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=905s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=905s)
+[https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=904s](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=904s)
 
-<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=905&q=10) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=905&q=10&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=904&q=12) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=904&q=12&slack=1)</small>
 
 ---
 
@@ -1637,6 +1663,54 @@ Jarrett Allen: "Just trusting each other. We know that we're better than we were
 [https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=400s](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=400s)
 
 <small>[Clip it](presserclips://clip?v=tPmwIVk5nVQ&t=400&q=7) · [Send to Slack](presserclips://clip?v=tPmwIVk5nVQ&t=400&q=7&slack=1)</small>
+
+---
+
+## Post Game Press Conference l J.B. Bickerstaff l Pistons vs Hawks   12.23.26 #NBA — *Detroit Pistons*
+
+Source: [https://www.youtube.com/watch?v=uFS9fp3tGNE](https://www.youtube.com/watch?v=uFS9fp3tGNE)
+
+_Speakers identified: J.B. Bickerstaff_
+
+**1. J.B. Bickerstaff — "they shot the ball 70 percent in the first half from three from the field" — J.B. Bickerstaff credits Hawks' shooting performance for Pistons' loss** [00:05](https://www.youtube.com/watch?v=uFS9fp3tGNE&t=5s)
+
+J.B. Bickerstaff: "Give them credit, they played well. They shot the ball 70 percent in the first half from three from the field. I thought they did a really good job. They play fast typically, but understanding the rest scenario, I think they did a good job of taking advantage of that, playing even faster, playing with more tempo. We were just a step slow tonight, couldn't get into them defensively like we typically do, but give them credit."
+
+[https://www.youtube.com/watch?v=uFS9fp3tGNE&t=5s](https://www.youtube.com/watch?v=uFS9fp3tGNE&t=5s)
+
+<small>[Clip it](presserclips://clip?v=uFS9fp3tGNE&t=5&q=1) · [Send to Slack](presserclips://clip?v=uFS9fp3tGNE&t=5&q=1&slack=1)</small>
+
+**2. J.B. Bickerstaff — "shit happens" — J.B. Bickerstaff dismisses concerns over Pistons' second-half shooting slump** [00:40](https://www.youtube.com/watch?v=uFS9fp3tGNE&t=40s)
+
+J.B. Bickerstaff: "Shit happens."
+
+[https://www.youtube.com/watch?v=uFS9fp3tGNE&t=40s](https://www.youtube.com/watch?v=uFS9fp3tGNE&t=40s)
+
+<small>[Clip it](presserclips://clip?v=uFS9fp3tGNE&t=40&q=2) · [Send to Slack](presserclips://clip?v=uFS9fp3tGNE&t=40&q=2&slack=1)</small>
+
+**3. J.B. Bickerstaff — "consistently you know what you get from us" — J.B. Bickerstaff maintains confidence in Pistons' consistent defensive identity** [00:50](https://www.youtube.com/watch?v=uFS9fp3tGNE&t=50s)
+
+J.B. Bickerstaff: "Last night we were great defensively. I thought we were great offensively last night. Tonight we just had a bad night and it happens. Consistently you know what you get from us. You guys watch it every night. You know what we look like consistently. So I don't think there's a problem. Like I said, we just had a bad night."
+
+[https://www.youtube.com/watch?v=uFS9fp3tGNE&t=50s](https://www.youtube.com/watch?v=uFS9fp3tGNE&t=50s)
+
+<small>[Clip it](presserclips://clip?v=uFS9fp3tGNE&t=50&q=3) · [Send to Slack](presserclips://clip?v=uFS9fp3tGNE&t=50&q=3&slack=1)</small>
+
+**4. J.B. Bickerstaff — "we've got to manage our way through it" — J.B. Bickerstaff addresses impact of tight schedule on team performance** [01:12](https://www.youtube.com/watch?v=uFS9fp3tGNE&t=72s)
+
+J.B. Bickerstaff: "We don't ever look at it that way. The reality of it is, it is what it is, and we've got to manage our way through it. There were areas that were in our control that we could have been better. So we'll pay attention to those things and then try to improve coming out after the holiday."
+
+[https://www.youtube.com/watch?v=uFS9fp3tGNE&t=72s](https://www.youtube.com/watch?v=uFS9fp3tGNE&t=72s)
+
+<small>[Clip it](presserclips://clip?v=uFS9fp3tGNE&t=72&q=4) · [Send to Slack](presserclips://clip?v=uFS9fp3tGNE&t=72&q=4&slack=1)</small>
+
+**5. J.B. Bickerstaff — "he's impactful for us, we know that" — J.B. Bickerstaff discusses Paul Reed's impact and early foul trouble** [01:43](https://www.youtube.com/watch?v=uFS9fp3tGNE&t=103s)
+
+J.B. Bickerstaff: "He's impactful for us, we know that, the energy that he brings. I thought he was great in that shift when we went on a run. But again, he was doing what he does, being aggressive, trying to make those plays, and we missed him when he wasn't out there."
+
+[https://www.youtube.com/watch?v=uFS9fp3tGNE&t=103s](https://www.youtube.com/watch?v=uFS9fp3tGNE&t=103s)
+
+<small>[Clip it](presserclips://clip?v=uFS9fp3tGNE&t=103&q=5) · [Send to Slack](presserclips://clip?v=uFS9fp3tGNE&t=103&q=5&slack=1)</small>
 
 ---
 

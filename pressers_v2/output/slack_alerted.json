@@ -3090,18 +3090,18 @@
   },
   "3TD1gV0stzw": {
    "channel": "New Orleans Pelicans",
-   "clip_count": 8,
+   "clip_count": 9,
    "content_type": "presser",
    "date": "2026-12-24",
    "is_one_off": false,
-   "queued_at": "2026-12-24T05:26:39Z",
+   "queued_at": "2026-12-24T05:48:25Z",
    "run_id": "2026-12-24-overnight",
    "run_slot": "overnight",
    "single_speaker": true,
    "slot_date": "2026-12-24",
    "speaker": "Derik Queen",
    "title": "Derik Queen | Pelicans vs. Thunder Postgame Interview 12/23/26",
-   "top_quote": "Derik, I noticed home standing and go like y'all wanted it. What do you think kind of went wrong on this on this back end? A lot. Not closing games, little mistakes, not finishing plays, defense. Just all of it. That and the little stuff. We just messing up as a team at the end of the game off.",
+   "top_quote": "Derik, I noticed home standing didn't go like y'all wanted. What do you think kind of went wrong on this homestand? A lot. Not closing games, little mistakes, not finishing plays, defense. Just all of that. I mean, that and the little stuff. We just messing up as a team the end of the game off.",
    "video_id": "3TD1gV0stzw"
   },
   "58KzxJ-nbFY": {
@@ -3314,18 +3314,18 @@
   },
   "ZVEx5PjpbUc": {
    "channel": "Washington Wizards",
-   "clip_count": 10,
+   "clip_count": 12,
    "content_type": "presser",
    "date": "2026-12-24",
    "is_one_off": false,
-   "queued_at": "2026-12-24T05:26:39Z",
+   "queued_at": "2026-12-24T05:48:25Z",
    "run_id": "2026-12-24-overnight",
    "run_slot": "overnight",
    "single_speaker": false,
    "slot_date": "2026-12-24",
    "speaker": "Adam Caporn",
    "title": "Media Availability: Coach Caporn, Kyshawn George, and Bilal Coulibaly | 12.23.26",
-   "top_quote": "At that stage when we were down, we were trying to play fast. And so I thought we generated good looks with speed. We had Kyshawn as part of the offense. I wanted to get him involved quicker, but shots showed up pretty quick and we had to take quick ones. I liked our process there. I thought the shots we generated were okay, but they had to be quick. And that was the plan.",
+   "top_quote": "At that stage when we were down, we were trying to play fast. I thought we generated good looks with speed. I wanted to get Kyshawn George involved quicker, but shots showed up pretty quick and we had to take quick ones. I do think recently we have incorporated AJ last game, and I would consider some of the moments we went to Kyshawn George today in the clutch as well as AJ. Trey bears a heavy load as a clutch performer and he's done a good job of it. He's going to do better because he's about that, and I do trust him.",
    "video_id": "ZVEx5PjpbUc"
   },
   "_iq6jRj--3g": {
@@ -3519,6 +3519,22 @@
    "title": "LIVE: Pelicans vs. Thunder Pregame w/ Jamahl Mosley 12/23/2026",
    "top_quote": "They still have Shai. I think he starts it and ends it. That's what he does. His ability to lead this group with how he's playing, what he causes on the floor, the gravity, the weight he carries, just being able to focus on him and how he creates for others. But then just the gravity of when he has the ball and when he doesn't, you've got to focus on that. The two bigs that they play at times, it creates a tough matchup for us to get in the paint.",
    "video_id": "twjEqMB4L8I"
+  },
+  "uFS9fp3tGNE": {
+   "channel": "Detroit Pistons",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-24",
+   "is_one_off": false,
+   "queued_at": "2026-12-24T05:48:25Z",
+   "run_id": "2026-12-24-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-24",
+   "speaker": "J.B. Bickerstaff",
+   "title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs Hawks   12.23.26 #NBA",
+   "top_quote": "Give them credit, they played well. They shot the ball 70 percent in the first half from three from the field. I thought they did a really good job. They play fast typically, but understanding the rest scenario, I think they did a good job of taking advantage of that, playing even faster, playing with more tempo. We were just a step slow tonight, couldn't get into them defensively like we typically do, but give them credit.",
+   "video_id": "uFS9fp3tGNE"
   },
   "uIMPLT3W2xs": {
    "channel": "Minnesota Timberwolves",

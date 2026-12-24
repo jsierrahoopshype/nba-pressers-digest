@@ -13,25 +13,25 @@
         "Derik Queen"
       ],
       "timestamp": "00:00",
-      "summary_phrase": "Derik Queen on Pelicans' late-game execution struggles",
+      "summary_phrase": "Derik Queen on Pelicans' late-game execution and defensive struggles",
       "names_mentioned": [],
-      "excerpt": "we just messing up as a team at the end of the game off.",
+      "excerpt": "we just messing up as a team the end of the game off",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
-          "text": "Derik, I noticed home standing and go like y'all wanted it. What do you think kind of went wrong on this on this back end?"
+          "text": "Derik, I noticed home standing didn't go like y'all wanted. What do you think kind of went wrong on this homestand?"
         },
         {
           "speaker": "Derik Queen",
-          "text": "A lot. Not closing games, little mistakes, not finishing plays, defense. Just all of it. That and the little stuff. We just messing up as a team at the end of the game off."
+          "text": "A lot. Not closing games, little mistakes, not finishing plays, defense. Just all of that. I mean, that and the little stuff. We just messing up as a team the end of the game off."
         }
       ],
       "start_seconds": 0,
-      "end_seconds": 23,
+      "end_seconds": 22,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 2,
-      "social_post": "Derik Queen on the Pelicans late game struggles: We are just messing up as a team at the end of the game off.",
+      "social_post": "Derik Queen on the Pelicans struggles closing out games: We are just messing up as a team at the end of the game.",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "player",
@@ -41,7 +41,7 @@
           "OKC"
         ],
         "topics": [],
-        "context": "Derik Queen discusses the team's struggles with late-game execution following the Pelicans' loss to the Thunder.",
+        "context": "Derik Queen discusses the team's struggles with late-game execution and defensive lapses during their recent homestand.",
         "best": false,
         "prompt": "47544341"
       }
@@ -53,10 +53,10 @@
         "Unidentified reporter",
         "Derik Queen"
       ],
-      "timestamp": "00:23",
-      "summary_phrase": "Derik Queen on team growth during the homestand",
+      "timestamp": "00:24",
+      "summary_phrase": "Derik Queen on team growth and defensive improvements during homestand",
       "names_mentioned": [],
-      "excerpt": "I feel like we played more together. I feel like our defense got better.",
+      "excerpt": "I feel like we played more together. I feel like our defense got better",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
@@ -64,15 +64,15 @@
         },
         {
           "speaker": "Derik Queen",
-          "text": "Yeah, I feel like we played more together. I feel like our defense got better. We held them under 110. I think we hold most of the teams under 110 besides one of the teams. But it was overtime in regulation. Our defense been getting better and we playing more as a team. But we got to stick together in the fourth quarter, the last six minutes."
+          "text": "Yeah, I feel like we played more together. I feel like our defense got better. What they have, like 96 points today, something like that? 108? Oh, never mind. I mean, holding them under 110. I think we hold most of the teams under 110 besides one of the teams. But it was overtime in regulation. Our defense been getting better and we playing more as a team. But we got to stick together in the fourth quarter or the last six minutes."
         }
       ],
-      "start_seconds": 23,
-      "end_seconds": 57,
+      "start_seconds": 24,
+      "end_seconds": 64,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Derik Queen says the Pelicans have shown growth on defense during this homestand but emphasizes they have to stick together in the final six minutes.",
+      "social_post": "Derik Queen says the Pelicans defense has improved during this homestand: We just got to stick together in the fourth quarter or the last six minutes.",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "player",
@@ -81,7 +81,7 @@
           "NOP"
         ],
         "topics": [],
-        "context": "Derik Queen reflects on the team's defensive progress and the need for better cohesion during the final minutes of games.",
+        "context": "Derik Queen reflects on the team's defensive growth and the need for better cohesion in the final minutes of games.",
         "best": false,
         "prompt": "47544341"
       }
@@ -94,11 +94,11 @@
         "Derik Queen"
       ],
       "timestamp": "00:57",
-      "summary_phrase": "Derik Queen on Jeremiah's recent performance improvements",
+      "summary_phrase": "Derik Queen on Jeremiah's recent performance and impact",
       "names_mentioned": [
         "Jeremiah"
       ],
-      "excerpt": "he started like sharing the ball, making good paint decisions, scoring, making his shots, defense.",
+      "excerpt": "he hit a snake, he started sharing the ball, making good paint decisions, scoring, making his shots",
       "text_blocks": [
         {
           "speaker": "Unidentified speaker",
@@ -106,15 +106,15 @@
         },
         {
           "speaker": "Derik Queen",
-          "text": "Like I said, he to hit a snake. He started like sharing the ball, making good paint decisions, scoring, making his shots, defense. All that just been a good spark for us."
+          "text": "Yeah, like I said, he hit a snake, he started sharing the ball, making good paint decisions, scoring, making his shots, defense. All that just been a good spark for us."
         }
       ],
       "start_seconds": 57,
       "end_seconds": 77,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 2,
-      "social_post": "Derik Queen praises Jeremiah for his recent play: He started sharing the ball making good paint decisions scoring making his shots defense. All that just been a good spark for us.",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Derik Queen on Jeremiah finding his rhythm: He started sharing the ball, making good paint decisions, scoring, making his shots, defense. All that just been a good spark for us.",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "player",
@@ -127,7 +127,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Derik Queen praises Jeremiah for his recent improvements in playmaking, scoring, and defensive effort.",
+        "context": "Derik Queen praises his teammate Jeremiah for his recent improvements in decision-making and overall performance.",
         "best": false,
         "prompt": "47544341"
       }
@@ -140,39 +140,44 @@
         "Derik Queen"
       ],
       "timestamp": "01:17",
-      "summary_phrase": "Derik Queen on defensive strategy against size",
+      "summary_phrase": "Derik Queen on defensive focus against larger opponents",
       "names_mentioned": [
-        "Wemby",
-        "Edi",
-        "Amara",
+        "Wembanyama",
+        "Edy",
+        "Amaro",
         "DJ"
       ],
-      "excerpt": "Just defense, trying to contain them, keeping them off the boards.",
+      "excerpt": "just defense trying to contain them, keeping them off the boards",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
-          "text": "For you and in front court in general, you guys just went through Wemby, Edi, and now Amara. Just there's a lot of size there. What was the focus the last three games going against that?"
+          "text": "For you and in frontcourt in general, you guys just went through Wembanyama, Edy, and now Amaro. Just there's a lot of size there. What was the focus the last three games going against that?"
         },
         {
           "speaker": "Derik Queen",
-          "text": "Just defense, trying to contain them, keeping them off the boards. I feel like they all taller than me, even DJ. I feel like we did a pretty good job. They caught some lobs over our head, but happens, they taller. But I feel like one-on-one defense was pretty good. I feel like keeping them off the glass was all right. But we just got to cut up, cut off all that stuff and control, we control and just play hard and just keep trying to contain our matchup."
+          "text": "Just defense trying to contain them, keeping them off the boards. I felt like, I mean, they all taller than me, even DJ. I felt like we did a pretty good job. Like they caught some lobs over our head, but happens, they taller. But I felt like one-on-one defense was pretty good. I felt like keeping them off the glass was all right. But we just got to cut up, cut off all that stuff and control, we control and just play hard and just keep trying to contain our matchup."
         }
       ],
       "start_seconds": 77,
-      "end_seconds": 125,
+      "end_seconds": 126,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Derik Queen on defending against elite size: They all taller than me. I feel like we did a pretty good job. They caught some lobs over our head but happens they taller.",
+      "social_post": "Derik Queen on defending the league's tallest players: They all taller than me. I felt like one on one defense was pretty good. I felt like keeping them off the glass was all right.",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "player",
-        "subjects": [],
+        "subjects": [
+          "Victor Wembanyama",
+          "Edy",
+          "Amaro"
+        ],
         "teams": [
-          "NOP"
+          "NOP",
+          "SAS"
         ],
         "topics": [],
-        "context": "Derik Queen explains the defensive strategy used to contain opposing big men over the last three games.",
+        "context": "Derik Queen explains the defensive challenges of facing larger opponents like Victor Wembanyama, Edy, and Amaro.",
         "best": false,
         "prompt": "47544341"
       }
@@ -185,11 +190,11 @@
         "Derik Queen"
       ],
       "timestamp": "01:59",
-      "summary_phrase": "Derik Queen on commitment to coach Moses's system",
+      "summary_phrase": "Derik Queen on team buy-in to Moses' coaching philosophy",
       "names_mentioned": [
         "Moses"
       ],
-      "excerpt": "Yes sir, yes we are.",
+      "excerpt": "almost getting there whatever",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
@@ -203,9 +208,9 @@
       "start_seconds": 119,
       "end_seconds": 131,
       "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 1,
-      "social_post": "Derik Queen confirms the Pelicans are still bought into the message coach Moses is preaching.",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Derik Queen confirms the Pelicans are still bought into the message Moses is preaching.",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "player",
@@ -218,7 +223,7 @@
         "topics": [
           "coaching decisions"
         ],
-        "context": "Derik Queen confirms that the players remain committed to the system implemented by coach Moses.",
+        "context": "Derik Queen confirms that the players remain committed to the coaching philosophy implemented by Moses.",
         "best": false,
         "prompt": "47544341"
       }
@@ -231,20 +236,20 @@
         "Derik Queen"
       ],
       "timestamp": "02:08",
-      "summary_phrase": "Derik Queen on integrating new players into the rotation",
+      "summary_phrase": "Derik Queen on integrating new pieces with Mike and Jaylen",
       "names_mentioned": [
         "Mike",
         "Jaylen"
       ],
-      "excerpt": "Just trying to get those guys the ball. They need the ball to help the team.",
+      "excerpt": "just trying to get those guys the ball, they need the ball to help the team",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
-          "text": "We're working in a few new pieces as well. What's been your process getting used to playing with Mike and Jaylen?"
+          "text": "You're working in a few new pieces as well. What's been your process getting used to playing with Mike and Jaylen?"
         },
         {
           "speaker": "Derik Queen",
-          "text": "Yeah, so just trying to get those guys the ball. They need the ball to help the team and stuff. But just trying to get them acclimated, keep getting them acclimated as quick as possible and just play off them, I guess."
+          "text": "Yeah, so just trying to get those guys the ball, they need the ball to help the team and stuff. But just trying to get them acclimated, keep getting them acclimated as quick as possible and just play off them, I guess."
         }
       ],
       "start_seconds": 128,
@@ -252,7 +257,7 @@
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Derik Queen on integrating new teammates Mike and Jaylen: Just trying to get those guys the ball. They need the ball to help the team and stuff.",
+      "social_post": "Derik Queen on integrating new teammates Mike and Jaylen: Just trying to get those guys the ball, they need the ball to help the team and stuff.",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "player",
@@ -266,7 +271,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Derik Queen discusses the process of integrating new teammates Mike and Jaylen into the rotation.",
+        "context": "Derik Queen discusses the process of integrating new teammates Mike and Jaylen into the Pelicans' rotation.",
         "best": false,
         "prompt": "47544341"
       }
@@ -279,14 +284,14 @@
         "Derik Queen"
       ],
       "timestamp": "02:34",
-      "summary_phrase": "Derik Queen on facing former teammates this Saturday",
+      "summary_phrase": "Derik Queen on upcoming game against former teammates",
       "names_mentioned": [
         "Trey",
-        "Jordan Pool",
+        "Jordan Poole",
         "Mike",
-        "T-Man"
+        "T-Mann"
       ],
-      "excerpt": "I'm gonna try to get a flagrant foul on Trey or Jordan Pool.",
+      "excerpt": "I'm gonna try to get a flagrant foul on Trey or Jordan Poole",
       "text_blocks": [
         {
           "speaker": "Unidentified speaker",
@@ -294,21 +299,21 @@
         },
         {
           "speaker": "Derik Queen",
-          "text": "Yeah. I'm gonna try to get a flagrant foul on Trey or Jordan Pool. Probably run through one of their screens, probably foul them. Do something. I'm gonna do something, but Mike said he on that, T-Man said he on that, so we just got to back them."
+          "text": "Yeah, I'm gonna try to get a flagrant foul on Trey or Jordan Poole. Probably run through one of their screens, probably foul them. Do something, I'm gonna do something but Mike said he on that, T-Mann said he on that, so we just got to back them."
         }
       ],
       "start_seconds": 154,
       "end_seconds": 180,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 5,
       "social_score": 9,
-      "social_post": "Derik Queen on facing his former teammates this Saturday: I am going to try to get a flagrant foul on Trey or Jordan Pool. Probably run through one of their screens probably foul them. I am going to do something.",
+      "social_post": "Derik Queen is looking forward to playing his former teammates on Saturday: I am going to try to get a flagrant foul on Trey or Jordan Poole. Probably run through one of their screens, probably foul them.",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "player",
         "subjects": [
           "Trey",
-          "Jordan Pool"
+          "Jordan Poole"
         ],
         "teams": [
           "NOP"
@@ -316,7 +321,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Derik Queen jokingly comments on his plan to play physically against former teammates in the upcoming game.",
+        "context": "Derik Queen jokes about his upcoming matchup against former teammates Trey and Jordan Poole.",
         "best": false,
         "prompt": "47544341"
       }
@@ -329,9 +334,9 @@
         "Derik Queen"
       ],
       "timestamp": "02:58",
-      "summary_phrase": "Derik Queen on his defensive development this season",
+      "summary_phrase": "Derik Queen on his personal defensive improvement this season",
       "names_mentioned": [],
-      "excerpt": "More effort, being more in the stance, better shape, getting in shape and stuff.",
+      "excerpt": "more effort, been more in the stance, better shape",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
@@ -339,15 +344,15 @@
         },
         {
           "speaker": "Derik Queen",
-          "text": "More effort, being more in the stance, better shape, getting in shape and stuff and yeah, listening to the game plan."
+          "text": "More effort, been more in the stance, better shape, getting in shape and stuff, and yeah, listening to the game plan."
         }
       ],
       "start_seconds": 178,
       "end_seconds": 191,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 3,
       "social_score": 2,
-      "social_post": "Derik Queen on his defensive development this season: More effort being more in the stance better shape getting in shape and stuff and yeah listening to the game plan.",
+      "social_post": "Derik Queen on his defensive growth this season: More effort, been more in the stance, better shape, and listening to the game plan.",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "player",
@@ -356,7 +361,51 @@
           "NOP"
         ],
         "topics": [],
-        "context": "Derik Queen identifies increased effort, conditioning, and adherence to the game plan as keys to his defensive growth.",
+        "context": "Derik Queen attributes his personal defensive improvement this season to better conditioning and adherence to the game plan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Derik Queen",
+      "speakers": [
+        "Unidentified speaker",
+        "Derik Queen"
+      ],
+      "timestamp": "03:09",
+      "summary_phrase": "Derik Queen on when the team arrived for the game",
+      "names_mentioned": [
+        "Michael P"
+      ],
+      "excerpt": "they said they got in at 2:00",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Talk to Michael P last night, Michael P?"
+        },
+        {
+          "speaker": "Derik Queen",
+          "text": "No, they got in late. They said they got in at 2:00."
+        }
+      ],
+      "start_seconds": 189,
+      "end_seconds": 197,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Derik Queen notes the team arrived late last night, getting in at 2:00.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Michael P"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Derik Queen clarifies that the team arrived late at 2:00 AM prior to their game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -372,7 +421,7 @@
   "channel_team": "New Orleans Pelicans",
   "published": "2026-12-24T04:28:41Z",
   "duration_seconds": 202,
-  "processed_at": "2026-12-24T05:26:25Z",
+  "processed_at": "2026-12-24T05:48:13Z",
   "run_id": "2026-12-24-overnight",
   "is_one_off": false
 }
