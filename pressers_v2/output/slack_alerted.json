@@ -3197,5 +3197,86 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "EH7-Gc0IIbk": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-24",
+   "is_one_off": false,
+   "queued_at": "2026-12-24T01:27:48Z",
+   "run_id": "2026-12-24-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-24",
+   "speaker": "Mitch Johnson",
+   "title": "Mitch Johnson on Spurs Being a Close Group On and Off the Court",
+   "top_quote": "Dylan Disu was really touched by the show of support he got last night at Don Bosco. It is just another example of how close this crew is and how much they celebrate each other. Obviously, it was a very cool experience for Dylan and a lot of family and friends from this way. So for him to bring his San Antonio crew with his crew back from Jersey, a very cool experience and show of support.",
+   "video_id": "EH7-Gc0IIbk"
+  },
+  "X50bCW5X7Eo": {
+   "channel": "HoopsHype",
+   "clip_count": 10,
+   "content_type": "presser",
+   "date": "2026-12-23",
+   "is_one_off": false,
+   "queued_at": "2026-12-24T01:27:48Z",
+   "run_id": "2026-12-24-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-24",
+   "speaker": "Cyro",
+   "title": "Is Cooper Flagg ALREADY the Best American Player in the NBA?",
+   "top_quote": "Cooper hasn't shown that he can just say in the fourth, 'We're going to win this game because of me.' He needs to find his Boobie Gibson and take him to the playoffs where you're like, 'Holy crap, he's winning games with Boobie Gibson as his shooting guard.' I agree, but he just started his second year. I think we should give it a little more time before we annoy him as the greatest American player.",
+   "video_id": "X50bCW5X7Eo"
+  },
+  "qXXjycqhp10": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-24",
+   "is_one_off": false,
+   "queued_at": "2026-12-24T01:27:48Z",
+   "run_id": "2026-12-24-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-24",
+   "speaker": "Chris Finch",
+   "title": "Chris Finch Pregame Interview With Alan Horton | 12.23.26",
+   "top_quote": "You got to get back to what's been good to you, and that's been defense and connective offense and rebounding the ball and taking care of the ball in possession games. We haven't been doing that recently. Our defense has plummeted. We got to get back. It starts in transition and it ends in rebounding.",
+   "video_id": "qXXjycqhp10"
+  },
+  "twjEqMB4L8I": {
+   "channel": "New Orleans Pelicans",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-23",
+   "is_one_off": false,
+   "queued_at": "2026-12-24T01:27:48Z",
+   "run_id": "2026-12-24-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-24",
+   "speaker": "Jamahl Mosley",
+   "title": "LIVE: Pelicans vs. Thunder Pregame w/ Jamahl Mosley 12/23/2026",
+   "top_quote": "They still have Shai. I think he starts it and ends it. That's what he does. His ability to lead this group with how he's playing, what he causes on the floor, the gravity, the weight he carries, just being able to focus on him and how he creates for others. But then just the gravity of when he has the ball and when he doesn't, you've got to focus on that. The two bigs that they play at times, it creates a tough matchup for us to get in the paint.",
+   "video_id": "twjEqMB4L8I"
+  },
+  "zau67ltwlNM": {
+   "channel": "Chicago Bulls",
+   "clip_count": 12,
+   "content_type": "presser",
+   "date": "2026-12-24",
+   "is_one_off": false,
+   "queued_at": "2026-12-24T01:27:48Z",
+   "run_id": "2026-12-24-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-24",
+   "speaker": "Big Dave",
+   "title": "BULLS PREGAME: Can Josh Giddey & the Bulls Fight to Avoid a HEAT SWEEP?! | CHGO Bulls",
+   "top_quote": "Jalen Smith with a left calf strain for the third straight game Jalen Smith is out.",
+   "video_id": "zau67ltwlNM"
+  }
+ }
 }

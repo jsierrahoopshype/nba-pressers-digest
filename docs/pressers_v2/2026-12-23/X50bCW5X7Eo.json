@@ -1,0 +1,503 @@
+{
+  "video_title": "Is Cooper Flagg ALREADY the Best American Player in the NBA?",
+  "speakers_seen": [
+    "Cyro",
+    "Sam"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cyro",
+      "speakers": [
+        "Cyro",
+        "Sam"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Cooper Flagg's need to prove he can win games as a primary option",
+      "names_mentioned": [
+        "Cooper Flagg",
+        "Boobie Gibson"
+      ],
+      "excerpt": "He needs to find his Boobie Gibson and take him to the playoffs",
+      "text_blocks": [
+        {
+          "speaker": "Cyro",
+          "text": "Cooper hasn't shown that he can just say in the fourth, 'We're going to win this game because of me.' He needs to find his Boobie Gibson and take him to the playoffs where you're like, 'Holy crap, he's winning games with Boobie Gibson as his shooting guard.'"
+        },
+        {
+          "speaker": "Sam",
+          "text": "I agree, but he just started his second year. I think we should give it a little more time before we annoy him as the greatest American player."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Cyro argues that Cooper Flagg still needs to prove he can take over games in the fourth quarter before being considered the best American player in the NBA.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Cooper Flagg",
+          "Boobie Gibson"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Cyro discusses the necessity for Cooper Flagg to demonstrate his ability to win games as a primary option in the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Sam",
+      "speakers": [
+        "Sam",
+        "Cyro",
+        "Sam"
+      ],
+      "timestamp": "01:16",
+      "summary_phrase": "Jayson Tatum's established pedigree as an All-Star and champion",
+      "names_mentioned": [
+        "Jayson Tatum",
+        "Cooper Flagg"
+      ],
+      "excerpt": "Jayson Tatum has the pedigree of him being a two-way and he has the chip, the ring",
+      "text_blocks": [
+        {
+          "speaker": "Sam",
+          "text": "It's a little early right now to say he's better than Jayson Tatum. Jayson Tatum has the pedigree of him being a two-way and he has the chip, the ring, All-Star."
+        },
+        {
+          "speaker": "Cyro",
+          "text": "But you don't think what was a 40-point game from Cooper the other day, a triple-double?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "He just started his second year. I think we should give it a little more time before we annoy him as the greatest American player."
+        }
+      ],
+      "start_seconds": 76,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Sam notes that while Cooper Flagg is putting up impressive numbers, it is still too early to place him above Jayson Tatum, who has the pedigree of being a champion and All-Star.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Cooper Flagg",
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Sam compares Cooper Flagg's recent performance to the established pedigree and championship success of Jayson Tatum.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Sam",
+      "speakers": [
+        "Cyro",
+        "Sam"
+      ],
+      "timestamp": "02:01",
+      "summary_phrase": "Cooper Flagg's potential to be Team USA's best player by 2028",
+      "names_mentioned": [
+        "Cooper Flagg",
+        "Jayson Tatum"
+      ],
+      "excerpt": "In 2028 the Olympics, I think at that point he might be the best American player",
+      "text_blocks": [
+        {
+          "speaker": "Cyro",
+          "text": "Do you think there's a world where, in the four years and the pre-draft, everyone was saying he could be the next Jayson Tatum? I see there's a world now that he could be better than Jayson Tatum."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Oh for sure. If we have this conversation a year from now, I might say he's going to be the guy. In 2028 the Olympics, I think at that point he might be the best American player."
+        }
+      ],
+      "start_seconds": 121,
+      "end_seconds": 150,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Sam believes there is a world where Cooper Flagg could be better than Jayson Tatum, suggesting that by the 2028 Olympics, Flagg might be the best American player.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Cooper Flagg",
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Sam discusses the possibility of Cooper Flagg surpassing Jayson Tatum as the best American player by the 2028 Olympics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cyro",
+      "speakers": [
+        "Cyro",
+        "Sam"
+      ],
+      "timestamp": "02:33",
+      "summary_phrase": "The list of American players currently in the argument for best",
+      "names_mentioned": [
+        "Jayson Tatum",
+        "Tyrese Maxey",
+        "Bam Adebayo",
+        "Cooper Flagg"
+      ],
+      "excerpt": "The ones that should be in the argument is Tatum, Tyrese, and I love Bam",
+      "text_blocks": [
+        {
+          "speaker": "Cyro",
+          "text": "The ones that should be in the argument is Tatum, Tyrese, and I love Bam, but Bam is a finisher. He's playing great, but he's going to be in the Olympics."
+        },
+        {
+          "speaker": "Sam",
+          "text": "I know, but we're talking right now who's better. I think Cooper is better than Bam."
+        }
+      ],
+      "start_seconds": 153,
+      "end_seconds": 171,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Cyro argues that Cooper Flagg is currently playing better than Bam Adebayo, placing him in the conversation alongside Jayson Tatum and Tyrese Haliburton.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Jayson Tatum",
+          "Tyrese Haliburton",
+          "Bam Adebayo",
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "BOS",
+          "IND",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Cyro debates the current list of top American players and compares Cooper Flagg to Bam Adebayo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cyro",
+      "speakers": [
+        "Unidentified reporter",
+        "Sam",
+        "Cyro"
+      ],
+      "timestamp": "02:57",
+      "summary_phrase": "Winning as a necessary skill for elite NBA players",
+      "names_mentioned": [],
+      "excerpt": "Is winning a skill in itself? Yes. Will you be on a winning team, will do team win?",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Is winning a skill in itself?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Yes. Winning, but you're like just winning right, being able to be on a winning team, will do team win?"
+        },
+        {
+          "speaker": "Cyro",
+          "text": "Yes, it will. I mean if you're just some guy and your team wins a lot and you're just there, that doesn't really count."
+        }
+      ],
+      "start_seconds": 177,
+      "end_seconds": 196,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cyro discusses the nature of winning as a skill, noting that being on a winning team does not necessarily count as an individual achievement if you are just a role player.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [],
+        "topics": [],
+        "context": "Cyro reflects on whether the ability to win is an inherent skill for elite NBA players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Cyro",
+      "speakers": [
+        "Sam",
+        "Cyro"
+      ],
+      "timestamp": "04:19",
+      "summary_phrase": "Jason Kidd's trial by fire approach with Cooper Flagg's development",
+      "names_mentioned": [
+        "Jason Kidd",
+        "Cooper Flagg",
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "Jason Kidd just threw him out to play point guard. He did that with Giannis too",
+      "text_blocks": [
+        {
+          "speaker": "Sam",
+          "text": "Last year when his rookie year started, Jason Kidd just threw him out to play point guard. He did that with Giannis too in the beginning."
+        },
+        {
+          "speaker": "Cyro",
+          "text": "Yeah, but it was trial by fire. It wasn't the greatest, but I think it did expedite his playmaking."
+        }
+      ],
+      "start_seconds": 259,
+      "end_seconds": 276,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Cyro reflects on Jason Kidd's trial by fire approach to developing young players like Cooper Flagg, comparing it to how he handled Giannis Antetokounmpo early in his career.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Jason Kidd",
+          "Cooper Flagg",
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "DAL",
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Cyro discusses Jason Kidd's developmental approach with Cooper Flagg, drawing parallels to his early work with Giannis Antetokounmpo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Sam",
+      "speakers": [
+        "Cyro",
+        "Sam"
+      ],
+      "timestamp": "06:15",
+      "summary_phrase": "Potential roster changes for the Mavericks at the trade deadline",
+      "names_mentioned": [
+        "Kyrie Irving",
+        "P.J. Washington",
+        "Daniel Gafford",
+        "Dereck Lively II"
+      ],
+      "excerpt": "Will the team still be the same after the deadline though? That's the only thing",
+      "text_blocks": [
+        {
+          "speaker": "Cyro",
+          "text": "Will the team still be the same after the deadline though? That's the only thing that's in a like holding back, like is there going to be a drop off if there is a fire sale?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "I don't see them doing a complete fire sale, like getting rid of Kyrie, P.J. Washington. I think Lively or Gafford, one of them has to go at this point."
+        }
+      ],
+      "start_seconds": 375,
+      "end_seconds": 400,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 6,
+      "social_post": "Sam speculates on potential Mavericks roster moves, suggesting that either Dereck Lively II or Daniel Gafford might have to go at the trade deadline.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Dereck Lively II",
+          "Daniel Gafford"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Sam speculates on potential roster moves for the Mavericks ahead of the trade deadline.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Sam",
+      "speakers": [
+        "Cyro",
+        "Sam"
+      ],
+      "timestamp": "08:05",
+      "summary_phrase": "Jayson Tatum as the current pick for best American player",
+      "names_mentioned": [
+        "Jayson Tatum",
+        "Cooper Flagg"
+      ],
+      "excerpt": "I can't put him on number one at this point. It had to be Tatum",
+      "text_blocks": [
+        {
+          "speaker": "Cyro",
+          "text": "If we were just saying for right now, who would you say if you were at a one-on-one blacktop?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "I can't put him on number one at this point. It had to be Tatum. It had to be Tatum. Just quickly off the top of my head it has to be Tatum."
+        }
+      ],
+      "start_seconds": 485,
+      "end_seconds": 505,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "When asked who he would pick for a one-on-one game right now, Sam insists it still has to be Jayson Tatum over Cooper Flagg.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Sam identifies Jayson Tatum as the current best American player in a hypothetical one-on-one scenario.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Sam",
+      "speakers": [
+        "Sam",
+        "Cyro",
+        "Sam"
+      ],
+      "timestamp": "09:09",
+      "summary_phrase": "The need for a larger sample size to evaluate Cooper Flagg",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "Right now it's still like a sample size with Cooper. We need a long, we need more",
+      "text_blocks": [
+        {
+          "speaker": "Sam",
+          "text": "Right now it's still like a sample size with Cooper. We need a long, we need more than a second year."
+        },
+        {
+          "speaker": "Cyro",
+          "text": "We need more of a runway. We need more sample size."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Yes, we need more to see. Like if you go through a cold stretch, which he might, any player can go through cold stretch, those numbers will drop."
+        }
+      ],
+      "start_seconds": 549,
+      "end_seconds": 572,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Sam emphasizes the need for a larger sample size to evaluate Cooper Flagg, noting that any player can go through a cold stretch that would drop their current numbers.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Sam emphasizes the need for a larger sample size to properly evaluate Cooper Flagg's performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Cyro",
+      "speakers": [
+        "Cyro",
+        "Sam"
+      ],
+      "timestamp": "10:22",
+      "summary_phrase": "Comparing Cooper Flagg to the dominant playmaking of Giannis and LeBron",
+      "names_mentioned": [
+        "Giannis Antetokounmpo",
+        "Shaquille O'Neal",
+        "LeBron James",
+        "Cooper Flagg",
+        "Boobie Gibson"
+      ],
+      "excerpt": "He needs to find his Boobie Gibson and take him to the playoffs",
+      "text_blocks": [
+        {
+          "speaker": "Cyro",
+          "text": "Because Giannis is like the modern iteration of Shaq in the sense of physically being able to dominate a game and will his team to win. In that year they won the title, it's the one time since Shaq that I've seen a guy and LeBron that they literally just said, 'We're going to win this game because of me.' Cooper hasn't shown that he can just say in the fourth, 'We're going to win this game because of me.' He needs to find his Boobie Gibson and take him to the playoffs where you're like, 'Holy crap, he's winning games with Boobie Gibson as his shooting guard.'"
+        },
+        {
+          "speaker": "Sam",
+          "text": "I wouldn't be shocked if he did it, but I can see him doing that. We need to see it. I can't just say he is when we haven't seen it."
+        }
+      ],
+      "start_seconds": 622,
+      "end_seconds": 675,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Cyro compares the dominant playmaking of Giannis and LeBron to Cooper Flagg, reiterating that Flagg has not yet shown he can single-handedly will his team to win in the fourth quarter.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Shaquille O'Neal",
+          "LeBron James",
+          "Cooper Flagg",
+          "Boobie Gibson"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Cyro compares the dominant playmaking styles of Giannis Antetokounmpo and LeBron James to the current development of Cooper Flagg.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "X50bCW5X7Eo",
+  "url": "https://www.youtube.com/watch?v=X50bCW5X7Eo",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-23T20:52:50Z",
+  "duration_seconds": 681,
+  "processed_at": "2026-12-24T01:27:46Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

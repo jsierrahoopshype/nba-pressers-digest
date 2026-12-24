@@ -1,0 +1,467 @@
+{
+  "video_title": "BULLS PREGAME: Can Josh Giddey & the Bulls Fight to Avoid a HEAT SWEEP?! | CHGO Bulls",
+  "speakers_seen": [
+    "Big Dave",
+    "Will the Goat Gottlieb",
+    "Drew Stevens"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Big Dave",
+      "timestamp": "04:12",
+      "summary_phrase": "Jalen Smith out for third straight game with calf strain",
+      "names_mentioned": [
+        "Jalen Smith"
+      ],
+      "excerpt": "Jalen Smith with a left calf strain for the third straight game Jalen Smith is out.",
+      "quote": "Jalen Smith with a left calf strain for the third straight game Jalen Smith is out.",
+      "text_blocks": [],
+      "start_seconds": 252,
+      "end_seconds": 258,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "Jalen Smith remains out for the Bulls with a left calf strain. This marks his third straight game on the sidelines.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Smith"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Big Dave provides an injury update on Jalen Smith during a pregame show.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Big Dave",
+      "timestamp": "04:20",
+      "summary_phrase": "Noah Clowney ruled out with left hip contusion",
+      "names_mentioned": [
+        "Noah Clowney"
+      ],
+      "excerpt": "Noah Clowney, he was doubtful, he was downgraded from questionable, left hip contusion, he is also out.",
+      "quote": "Noah Clowney, he was doubtful, he was downgraded from questionable, left hip contusion, he is also out.",
+      "text_blocks": [],
+      "start_seconds": 260,
+      "end_seconds": 267,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "Noah Clowney has been ruled out for tonight's game against the Heat due to a left hip contusion.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Noah Clowney"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Big Dave reports that Noah Clowney has been ruled out for the upcoming game due to a hip contusion.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Big Dave",
+      "timestamp": "04:36",
+      "summary_phrase": "Patrick Williams ruled out with hamstring injury",
+      "names_mentioned": [
+        "Patrick Williams"
+      ],
+      "excerpt": "Patrick Williams, he popped up on the injury report, hamstring, he was downgraded to questionable, he is out.",
+      "quote": "Patrick Williams, he popped up on the injury report, hamstring, he was downgraded to questionable, he is out.",
+      "text_blocks": [],
+      "start_seconds": 276,
+      "end_seconds": 283,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "Patrick Williams is out for the Bulls tonight after being added to the injury report with a hamstring issue.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Patrick Williams"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Big Dave announces that Patrick Williams is out for the game due to a hamstring injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Big Dave",
+      "timestamp": "04:57",
+      "summary_phrase": "Caleb Wilson remains doubtful with right hand fracture",
+      "names_mentioned": [
+        "Caleb Wilson"
+      ],
+      "excerpt": "Caleb Wilson with his right hand fracture is now doubtful. That is an update, ladies and gentlemen.",
+      "quote": "Caleb Wilson with his right hand fracture is now doubtful. That is an update, ladies and gentlemen.",
+      "text_blocks": [],
+      "start_seconds": 297,
+      "end_seconds": 304,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "Caleb Wilson is now listed as doubtful for the Bulls as he continues to recover from a right hand fracture.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Caleb Wilson"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Big Dave provides an update on Caleb Wilson's status regarding his right hand fracture.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Drew Stevens",
+      "speakers": [
+        "Drew Stevens",
+        "Big Dave"
+      ],
+      "timestamp": "05:23",
+      "summary_phrase": "Caleb Wilson's injury status trending toward a return",
+      "names_mentioned": [
+        "Caleb Wilson"
+      ],
+      "excerpt": "Caleb Wilson yesterday was elevated from out to doubtful. Typically, the way you think about it is.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Drew Stevens",
+          "text": "Caleb Wilson yesterday was elevated from out to doubtful. Typically, the way you think about it is out, zero percent chance of playing, doubtful, 25 percent. So, going from zero to 25 percent is a positive sign that I think he is trending in the right direction."
+        },
+        {
+          "speaker": "Big Dave",
+          "text": "Absolutely. We have seen him for all of 10 games. There is so much that we have not seen yet in terms of just him on the court and him playing with certain individual players, whether it be Nick Claxton, Isaac Okoro, Noah Clowney. These are people that I want to see him on the court with."
+        }
+      ],
+      "start_seconds": 323,
+      "end_seconds": 363,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Caleb Wilson is trending in the right direction as he moves from out to doubtful on the injury report.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Caleb Wilson",
+          "Nick Claxton",
+          "Isaac Okoro",
+          "Noah Clowney"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Drew Stevens discusses Caleb Wilson's injury progression and his desire to see him play with specific teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Drew Stevens",
+      "timestamp": "09:05",
+      "summary_phrase": "Pelle Larsson and Noah Clowney's impact on Bulls defense",
+      "names_mentioned": [
+        "Pelle Larsson",
+        "Noah Clowney"
+      ],
+      "excerpt": "The other two guys that really did it for me were Pelle Larsson and Noah Clowney.",
+      "quote": "The other two guys that really did it for me were Pelle Larsson and Noah Clowney. Pat hit some huge threes, played really solid defense, and one of the things I am looking for tonight is who has any chance of filling that role of playing against Bam and Giannis and offering them some sort of resistance when it comes to the paint.",
+      "text_blocks": [],
+      "start_seconds": 545,
+      "end_seconds": 569,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "The Bulls are looking for answers on how to defend Bam Adebayo and Giannis Antetokounmpo in the paint tonight.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Pelle Larsson",
+          "Noah Clowney",
+          "Patrick Williams",
+          "Bam Adebayo",
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "CHI",
+          "MIA",
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Drew Stevens evaluates defensive options for the Bulls to contain opposing stars.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Drew Stevens",
+      "timestamp": "10:33",
+      "summary_phrase": "Lack of interior depth against Giannis and Bam",
+      "names_mentioned": [
+        "Giannis",
+        "Bam"
+      ],
+      "excerpt": "There is really not a lot of bodies that you can throw at a guy like Giannis or Bam.",
+      "quote": "There is really not a lot of bodies that you can throw at a guy like Giannis or Bam. Obviously, Claxton will be out there, I assume, to start. I haven't seen the starting lineup official yet, but I would imagine he is out there with Jalen Smith out. You can get by with him against a guy like Bam, but then, I mean, is Okoro going to start on Giannis? Is it going to be Modest? I think that is an area where they can really look to put some pressure on.",
+      "text_blocks": [],
+      "start_seconds": 633,
+      "end_seconds": 669,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "With Jalen Smith out, the Bulls face a major challenge matching up against the size and physicality of Giannis and Bam.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Bam Adebayo",
+          "Nick Claxton",
+          "Jalen Smith",
+          "Isaac Okoro"
+        ],
+        "teams": [
+          "CHI",
+          "MIA",
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Drew Stevens discusses the lack of interior defensive depth for the Bulls against high-level opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Drew Stevens",
+      "timestamp": "11:14",
+      "summary_phrase": "Noah Clowney's defensive role and development",
+      "names_mentioned": [
+        "Noah Clowney"
+      ],
+      "excerpt": "Noah, I mean, he has been fantastic. I like the progress that we have seen from him.",
+      "quote": "Noah, I mean, he has been fantastic. I like the progress that we have seen from him, but I view him as more of kind of a top-of-the-zone defender, which something they did last game, or as a guard defender, because he is just not big or strong enough right now to deal with somebody like a Giannis or a Bam. So, that is another kind of curveball that Thiago can go to, but again, it doesn't really answer the frontcourt question that I think is really going to be the whole puzzle for them tonight.",
+      "text_blocks": [],
+      "start_seconds": 674,
+      "end_seconds": 711,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Noah Clowney has been great but he is not big or strong enough right now to handle players like Giannis or Bam in the frontcourt.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Noah Clowney",
+          "Giannis Antetokounmpo",
+          "Bam Adebayo"
+        ],
+        "teams": [
+          "CHI",
+          "MIA",
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Drew Stevens analyzes the defensive limitations of Noah Clowney against physical frontcourt players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Drew Stevens",
+      "timestamp": "12:19",
+      "summary_phrase": "Teams avoiding tribute videos to maintain competitive edge",
+      "names_mentioned": [],
+      "excerpt": "I feel like a lot of teams just like want to not put themselves in a position where they look like they're being petty.",
+      "quote": "I feel like a lot of teams just like want to not put themselves in a position where they look like they're being petty. Like, you left, I'm not going to give you a tribute video or something. Like they just want to make sure, you know, there is no bar because that way they can't get themselves in trouble. Like you can't get in trouble for for doing a tribute video, you know, you can be like, all right, is that really necessary? I agree, but like, I don't know, I get why they didn't want to do that.",
+      "text_blocks": [],
+      "start_seconds": 739,
+      "end_seconds": 777,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Why do teams avoid tribute videos for former players? It seems like they just want to avoid being petty or getting themselves in trouble.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Drew Stevens shares his perspective on why NBA teams may choose not to produce tribute videos for former players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Drew Stevens",
+      "timestamp": "14:13",
+      "summary_phrase": "Bulls' field goal attempt advantage against the Heat",
+      "names_mentioned": [],
+      "excerpt": "The Bulls had 98 field goal attempts, Miami only 85. So that was how they stayed in the game.",
+      "quote": "The Bulls had 98 field goal attempts, Miami only 85. So that was how they stayed in the game in the way that they did and and what helped them get back when you're looking at Miami crushing them at the free throw line, Miami beating them on threes. It was because of the offensive rebounding. I think the pressure that Claxton puts on and we're just starting to see like him play with a little bit more freedom and and just understanding his role a little bit more.",
+      "text_blocks": [],
+      "start_seconds": 853,
+      "end_seconds": 887,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "The Bulls stayed competitive against the Heat by winning the battle on the offensive glass and generating 98 field goal attempts.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nick Claxton"
+        ],
+        "teams": [
+          "CHI",
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Drew Stevens breaks down the Bulls' offensive rebounding performance and Nick Claxton's role in the game against Miami.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Drew Stevens",
+      "timestamp": "18:45",
+      "summary_phrase": "Nic Claxton's evolution as a passing hub",
+      "names_mentioned": [
+        "Nic Claxton"
+      ],
+      "excerpt": "Last year in Brooklyn, the Nets were running a lot of their offense through Claxton, making him sort of this passing hub.",
+      "quote": "Last year in Brooklyn, the Nets were running a lot of their offense through Claxton, making him sort of this passing hub, more like Vucevic, kind of playing in the middle of the floor, making decisions with the ball, keeping it moving side-to-side, dribble hand-offs, get actions, and just diving to the rim with the ball. So, I think we could start to see a little bit more of that too, and I think the spacing is going to be a little bit more clunky, but I think that could also be an opportunity for them to get into some good second-side stuff which Thiago has really drawn up a lot of plays there.",
+      "text_blocks": [],
+      "start_seconds": 1125,
+      "end_seconds": 1169,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "The Bulls could look to use Nic Claxton as a passing hub in the middle of the floor to help generate more offense.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nick Claxton",
+          "Nikola Vucevic"
+        ],
+        "teams": [
+          "CHI",
+          "BKN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Drew Stevens discusses the potential for using Nick Claxton as a passing hub in the offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Drew Stevens",
+      "timestamp": "24:20",
+      "summary_phrase": "Heat's success in developing undrafted players",
+      "names_mentioned": [
+        "Pelle Larsson",
+        "Caleb Martin",
+        "Gabe Vincent"
+      ],
+      "excerpt": "The Heat started the season 3 and 6, and they lost their first four games.",
+      "quote": "The Heat started the season 3 and 6, and they lost their first four games. And then what Erik Spoelstra did, as he always does, is make an adjustment and he moved Pelle Larsson into the starting lineup against the Kings on November 8th, and that's kind of when they started taking off. So over that stretch, they played 16 games, and they've lost, what is it, one, two, three of them. So they've been playing a lot better with him in the starting lineup. He was a player that got one of those second-round extensions right before the season started. They signed him for four years, 60 million. They view him as kind of this like 3-and-D, more physical wing.",
+      "text_blocks": [],
+      "start_seconds": 1460,
+      "end_seconds": 1507,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "The Heat turned their season around after moving Pelle Larsson into the starting lineup on November 8th.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Erik Spoelstra",
+          "Pelle Larsson"
+        ],
+        "teams": [
+          "MIA",
+          "SAC"
+        ],
+        "topics": [
+          "contracts",
+          "coaching decisions"
+        ],
+        "context": "Drew Stevens discusses the impact of Pelle Larsson's insertion into the Heat starting lineup and his recent contract extension.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "zau67ltwlNM",
+  "url": "https://www.youtube.com/watch?v=zau67ltwlNM",
+  "channel_team": "Chicago Bulls",
+  "published": "2026-12-24T00:34:06Z",
+  "duration_seconds": 1849,
+  "processed_at": "2026-12-24T01:27:33Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

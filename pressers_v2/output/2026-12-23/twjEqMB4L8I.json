@@ -1,0 +1,206 @@
+{
+  "video_title": "LIVE: Pelicans vs. Thunder Pregame w/ Jamahl Mosley 12/23/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:56",
+      "summary_phrase": "Shai Gilgeous-Alexander's impact on the Thunder's offensive gravity",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "his ability to lead this group with how he's playing, what he causes on the floor",
+      "quote": "They still have Shai. I think he starts it and ends it. That's what he does. His ability to lead this group with how he's playing, what he causes on the floor, the gravity, the weight he carries, just being able to focus on him and how he creates for others. But then just the gravity of when he has the ball and when he doesn't, you've got to focus on that. The two bigs that they play at times, it creates a tough matchup for us to get in the paint.",
+      "text_blocks": [],
+      "start_seconds": 176,
+      "end_seconds": 211,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on the challenge of facing Shai Gilgeous-Alexander: He starts it and ends it. That is what he does. His ability to lead this group with how he is playing and the gravity he carries is something we have to focus on.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "NOP",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Pelicans head coach Jamahl Mosley discusses the offensive challenges posed by Shai Gilgeous-Alexander ahead of their game against the Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:28",
+      "summary_phrase": "Pelicans' offensive execution and pace against the Thunder",
+      "names_mentioned": [],
+      "excerpt": "our ability just to attack, attack, attack and get downhill and then share it and move it",
+      "quote": "I thought we played with a great pace, got downhill, were able to knock shots down. Defensively, I think we did a really good job in certain aspects of the game, certain parts of the game. But our ability just to attack, attack, attack and get downhill and then share it and move it and then, you know, we trusted our shots.",
+      "text_blocks": [],
+      "start_seconds": 208,
+      "end_seconds": 232,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the Pelicans offensive approach: I thought we played with a great pace, got downhill, and were able to knock shots down. We trusted our shots.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley reflects on the Pelicans' offensive execution and pace in their recent performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:55",
+      "summary_phrase": "Trusting the offensive process and shot selection",
+      "names_mentioned": [],
+      "excerpt": "being able to trust the the process. We go through the film and you say is this the right shot",
+      "quote": "Sometimes it does come down to that, and being able to trust the process. We go through the film and you say is this the right shot, is this the wrong shot, what does that look like, how could we have gotten a better one, have we crashed the glass the way we need to to give ourselves more opportunities? All of those pieces play a part, but the process of where a lot of the shots we got were right.",
+      "text_blocks": [],
+      "start_seconds": 235,
+      "end_seconds": 266,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on offensive shot selection: We go through the film and ask is this the right shot, is this the wrong shot, what does that look like, how could we have gotten a better one? It comes down to trusting the process.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the importance of trusting the offensive process and shot selection during film review.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:15",
+      "summary_phrase": "Replacing Zion Williamson's production by committee",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "you don't make up for what Zion brings to the table for us, but it's going to have to be done by committee",
+      "quote": "You don't make up for what Zion brings to the table for us, but it's going to have to be done by committee. Guys are going to have to try to how we get downhill, better screening, better angles, trusting the pass even more, stepping into our shots, but being able to move the basketball, move bodies. I think that's going to be very important that how we get in the paint versus their bigs.",
+      "text_blocks": [],
+      "start_seconds": 255,
+      "end_seconds": 284,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on life without Zion Williamson: You do not make up for what Zion brings to the table, but it is going to have to be done by committee. Guys are going to have to trust the pass and move bodies.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses how the team must compensate for the absence of Zion Williamson through a collective effort.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:55",
+      "summary_phrase": "Emulating Detroit's physical defensive pressure",
+      "names_mentioned": [],
+      "excerpt": "Detroit first of all is just as physical as you can be. And I think that was a big start of it",
+      "quote": "Detroit first of all is just as physical as you can be. And I think that was a big start of it. They were grabbing, holding, making it tough on Shai in certain areas, making the others have to feel the same pressure, that same heat, picking up full court, turning them over. I thought they did a great job there. So if we can duplicate that, I think that would be a very big time start for us to be able to do it without fouling, to be disciplined in how we guard.",
+      "text_blocks": [],
+      "start_seconds": 295,
+      "end_seconds": 331,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on the defensive blueprint against OKC: Detroit was as physical as you can be. They were grabbing, holding, and picking up full court. If we can duplicate that, it would be a big time start for us.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "NOP",
+          "DET",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley analyzes Detroit's defensive strategy against Shai Gilgeous-Alexander and how the Pelicans aim to replicate that physicality.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "05:31",
+      "summary_phrase": "Jeremiah Robinson-Earl's defensive growth and confidence",
+      "names_mentioned": [
+        "Jeremiah Robinson-Earl"
+      ],
+      "excerpt": "the head of the snake defensively, it starts with him and how he goes and picking up the basketball",
+      "quote": "Being able to challenge him, talk to him a little bit before the game, just saying this is what we need you to do night in and night out and who you can be and who you're capable of being. The head of the snake defensively, it starts with him and how he goes and picking up the basketball. The people behind him, we see that and that turns everybody else up. So him being able to do that on the defensive end creates the easy layups. Now you're watching the ball go through the basket and now that confidence continues to build.",
+      "text_blocks": [],
+      "start_seconds": 331,
+      "end_seconds": 371,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on the defensive growth of Jeremiah Robinson-Earl: He is the head of the snake defensively. It starts with him and how he goes. When he picks up the basketball, the people behind him see that and it turns everybody else up.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jeremiah Robinson-Earl"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley praises the defensive growth and confidence of Jeremiah Robinson-Earl.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "twjEqMB4L8I",
+  "url": "https://www.youtube.com/watch?v=twjEqMB4L8I",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-23T23:22:10Z",
+  "duration_seconds": 390,
+  "processed_at": "2026-12-24T01:27:39Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

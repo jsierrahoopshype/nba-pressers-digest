@@ -1,0 +1,269 @@
+{
+  "video_title": "Mitch Johnson on Spurs Being a Close Group On and Off the Court",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:02",
+      "summary_phrase": "Dylan Disu's experience with Spurs fans at Don Bosco",
+      "names_mentioned": [
+        "Dylan Disu"
+      ],
+      "excerpt": "It is just another example of how close this crew is and how much they celebrate each other.",
+      "quote": "Dylan Disu was really touched by the show of support he got last night at Don Bosco. It is just another example of how close this crew is and how much they celebrate each other. Obviously, it was a very cool experience for Dylan and a lot of family and friends from this way. So for him to bring his San Antonio crew with his crew back from Jersey, a very cool experience and show of support.",
+      "text_blocks": [],
+      "start_seconds": 2,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Mitch Johnson highlights the close bond of the Spurs roster, noting how the team rallied around Dylan Disu during his recent experience in New Jersey.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan Disu"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Spurs coach Mitch Johnson discusses the support Dylan Disu received from fans and teammates during a recent event.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:55",
+      "summary_phrase": "Spurs' internal discipline and focus on immediate tasks",
+      "names_mentioned": [],
+      "excerpt": "It is part of the discipline and maturity to be able to focus on the task at hand.",
+      "quote": "There are discussions throughout the season where, whether it is internal, external, circumstantial, it is natural human nature to be aware of something ahead. I think it is part of the discipline and maturity to be able to focus on the task at hand or what is right in front of you. So, I think we have always discussed what we are walking out of and what we are walking into and try to focus where our feet are.",
+      "text_blocks": [],
+      "start_seconds": 55,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the Spurs approach to the season: It is part of the discipline and maturity to be able to focus on the task at hand and focus where our feet are.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains the importance of maintaining focus on immediate tasks rather than looking ahead.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:04",
+      "summary_phrase": "The accelerated expectations for young NBA players",
+      "names_mentioned": [
+        "Dylan Disu"
+      ],
+      "excerpt": "It is a heck of an acceleration of expectations.",
+      "quote": "It is a lot in terms of what we ask and expect of them on the court. It is a lot in terms of what comes with that off the court. You go from two years ago in terms of Dylan was in high school, and now he is making a lot of money. He is expected to be a top player in this league, and it is a heck of an acceleration of expectations. Warranted, probably. He is that talented and a lot of these young men in this league are.",
+      "text_blocks": [],
+      "start_seconds": 124,
+      "end_seconds": 159,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Mitch Johnson discusses the rapid transition for young players in the NBA, noting it is a heck of an acceleration of expectations to go from high school to being a top player in the league in just two years.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan Disu"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the rapid transition and high expectations placed on young players like Dylan Disu.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:54",
+      "summary_phrase": "Young players becoming the CEOs of their families",
+      "names_mentioned": [
+        "Dylan Disu"
+      ],
+      "excerpt": "There are young men in this league that were literally in high school two years ago.",
+      "quote": "There are young men in this league that were literally in high school two years ago, three years ago, and now they are, in my words, the CEOs of their family. I am not sure that is a fair trajectory. I know where I was at when I was 20 years old, 21 years old. I think the support, the resources, the togetherness, even that Tom was alluding to, is really important for all these guys and whatever their journey and their own race may be.",
+      "text_blocks": [],
+      "start_seconds": 174,
+      "end_seconds": 207,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Mitch Johnson on the pressure facing young NBA players: There are guys who were in high school two years ago and are now the CEOs of their family. It is not a fair trajectory.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on the pressure young NBA players face when becoming the primary financial providers for their families.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:49",
+      "summary_phrase": "Victor Wembanyama's growth and maturity",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "Victor does a great job of being level-headed and understanding the perspective that it takes.",
+      "quote": "Victor is taking on so much over this past year. All moments shape us, especially ones that have a lasting impact. They can be used as information and source of reference and tools moving forward if used appropriately in my opinion. I think the biggest thing that at times can be an obstacle is the emotions attached with that. It can be exhilarating highs and it can be suffocating lows. And I think Victor does a great job of being level-headed and understanding the perspective that it takes on both sides of that spectrum.",
+      "text_blocks": [],
+      "start_seconds": 229,
+      "end_seconds": 265,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson praises Victor Wembanyama for his maturity, noting that the star does a great job of being level headed despite the exhilarating highs and suffocating lows of the NBA.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson praises Victor Wembanyama for his maturity and ability to remain level-headed amidst the highs and lows of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "05:31",
+      "summary_phrase": "Victor Wembanyama's ability to handle high expectations",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "He has allowed them to just kind of live right outside of his bubble.",
+      "quote": "He probably has had, in my words, unfair expectations because I do not know how he exceeds the expectations that have been bestowed upon him. And somehow they also feel fair. And he has just taken them in stride. He has allowed them to just kind of live right outside of his bubble and only really worry about his own expectations that he has for himself. And it has just been very fun and rewarding to be able to work with him because he is so authentic and genuine through all of that.",
+      "text_blocks": [],
+      "start_seconds": 331,
+      "end_seconds": 367,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Mitch Johnson on Victor Wembanyama: He has had unfair expectations because I do not know how he exceeds the expectations that have been bestowed upon him. And somehow they also feel fair.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses how Victor Wembanyama manages the immense and often unfair expectations placed upon him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mitch Johnson",
+      "timestamp": "06:51",
+      "summary_phrase": "Focusing on the immediate game over future emotions",
+      "names_mentioned": [],
+      "excerpt": "There is a job at hand. So there is, I am sure, again, I am comfortable with saying.",
+      "quote": "I am definitely not telling anyone, especially the players, what to or to not think about. It is just there is a job at hand. So there is, I am sure, again, I am comfortable with saying when we get to December 25th in Madison Square Garden, there will be feelings and emotions. I am not trying to make someone numb to that or to avoid that. That to me is unrealistic. But that does not also mean that what is most important right now is what is right in front of us.",
+      "text_blocks": [],
+      "start_seconds": 411,
+      "end_seconds": 447,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson acknowledges that playing at Madison Square Garden on Christmas will bring emotions for the team, but emphasizes that the focus must remain on the immediate task at hand.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson addresses how the team balances acknowledging future emotional games with focusing on the current schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Mitch Johnson",
+      "timestamp": "08:44",
+      "summary_phrase": "The time required to implement a new basketball system",
+      "names_mentioned": [
+        "Jordi Fernandez"
+      ],
+      "excerpt": "It takes time to implement your base, to continue to give feedback.",
+      "quote": "One thing that you have to be able to understand is when you have as many young players as Jordi is playing, it takes time to implement your base, to continue to give feedback, positive and learning moments, to then try to reach consistency for people to actually understand what is being asked of them and why. Not just individually, but now you have to be a collective unit and try to be connected. And so when you have younger players or players that are new to the program, to think that you are just going to say this is what we want to do and click your heels and snap your fingers, typically does not happen in this league.",
+      "text_blocks": [],
+      "start_seconds": 524,
+      "end_seconds": 570,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the challenges of coaching a young roster: To think that you are just going to say this is what we want to do and click your heels and snap your fingers, typically does not happen in this league.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson explains the time and patience required to implement a new system with a young roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "EH7-Gc0IIbk",
+  "url": "https://www.youtube.com/watch?v=EH7-Gc0IIbk",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-24T01:26:01Z",
+  "duration_seconds": 608,
+  "processed_at": "2026-12-24T01:27:27Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

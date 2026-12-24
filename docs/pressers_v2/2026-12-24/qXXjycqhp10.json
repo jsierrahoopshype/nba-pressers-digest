@@ -1,0 +1,274 @@
+{
+  "video_title": "Chris Finch Pregame Interview With Alan Horton | 12.23.26",
+  "speakers_seen": [
+    "Alan Horton",
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "speakers": [],
+      "timestamp": "00:17",
+      "summary_phrase": "Chris Finch on Timberwolves' need to return to defensive identity",
+      "names_mentioned": [],
+      "excerpt": "You got to get back to what's been good to you, and that's been defense",
+      "quote": "You got to get back to what's been good to you, and that's been defense and connective offense and rebounding the ball and taking care of the ball in possession games. We haven't been doing that recently. Our defense has plummeted. We got to get back. It starts in transition and it ends in rebounding.",
+      "verbatim_original_language": "",
+      "start_seconds": 17,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Chris Finch says the Timberwolves need to get back to their defensive identity after a recent slump. He says it starts in transition and ends in rebounding.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the team's need to improve their defensive identity and rebounding during a pregame interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "speakers": [],
+      "timestamp": "00:43",
+      "summary_phrase": "Chris Finch on Timberwolves' lack of physicality and defensive intensity",
+      "names_mentioned": [],
+      "excerpt": "Feels like we're playing like a toothless defense right now",
+      "quote": "I think it's correlated. I think we've lost a little bit of our physicality and a bit of our, it feels like we're playing like a toothless defense right now. We're out there, but we're not really impacting what's going on enough.",
+      "verbatim_original_language": "",
+      "start_seconds": 43,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Chris Finch on the current state of the Timberwolves defense: It feels like we are playing like a toothless defense right now. We are out there but we are not really impacting what is going on enough.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch explains his assessment of the team's lack of physicality and defensive intensity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "speakers": [],
+      "timestamp": "01:03",
+      "summary_phrase": "Chris Finch defines smart physicality for his team",
+      "names_mentioned": [],
+      "excerpt": "It's understanding where on the floor you can be physical, using your body rather than your hands",
+      "quote": "It's understanding where on the floor you can be physical, using your body rather than your hands and not fouling as a reaction to poor defense.",
+      "verbatim_original_language": "",
+      "start_seconds": 63,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch on what he wants to see from his team defensively: Using your body rather than your hands and not fouling as a reaction to poor defense.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch describes what he considers smart physicality for his players to avoid unnecessary fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "speakers": [],
+      "timestamp": "01:25",
+      "summary_phrase": "Chris Finch on missed layups and poor transition defense",
+      "names_mentioned": [],
+      "excerpt": "We missed some layups for sure that we needed to make just to give us enough breathing room",
+      "quote": "We missed some layups for sure that we needed to make just to give us enough breathing room. It's reminiscent of the SAC game if you ask me. We struggled to finish and they got loose in transition for a couple baskets and we weren't able to control the ball, control the rebounds.",
+      "verbatim_original_language": "",
+      "start_seconds": 85,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch says the team is struggling to finish at the rim and control the glass, noting that recent struggles are reminiscent of their game against Sacramento.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Chris Finch reflects on missed layups and transition defense issues in recent games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "speakers": [],
+      "timestamp": "01:56",
+      "summary_phrase": "Chris Finch on poor execution in fourth quarters",
+      "names_mentioned": [
+        "LaMelo"
+      ],
+      "excerpt": "Execution's been poor. We're not getting good enough shots",
+      "quote": "Execution's been poor. We're not getting good enough shots. We had been getting really good shots by executing and right now we're trying to create a lot of our own offense in the fourth and that hasn't been good to us a lot. Even though LaMelo had it going, when that dried up, we didn't have anything else.",
+      "verbatim_original_language": "",
+      "start_seconds": 116,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Chris Finch says Timberwolves fourth quarter execution has been poor because they are trying to create too much of their own offense rather than relying on team play.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the team's poor offensive execution in fourth quarters and reliance on LaMelo Ball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "speakers": [],
+      "timestamp": "02:24",
+      "summary_phrase": "Chris Finch on Jaden McDaniels' impact and injury absence",
+      "names_mentioned": [
+        "Jaden McDaniels",
+        "Rudy Gobert"
+      ],
+      "excerpt": "His energy changes the game a lot of times. He makes hustle plays",
+      "quote": "His energy changes the game a lot of times. He makes hustle plays. He's another rim protector. We now have to have another defensive look when Rudy goes off, which is something we've done in years past, but it still hasn't been as impactful as what we've been able to do when we have both those guys healthy.",
+      "verbatim_original_language": "",
+      "start_seconds": 144,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Chris Finch on the impact of Jaden McDaniels being out: His energy changes the game. We have to have another defensive look when Rudy goes off and it has not been as impactful as when we have both those guys healthy.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaden McDaniels",
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch explains the defensive impact of Jaden McDaniels and the difficulty of managing the rotation while he is injured.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Chris Finch",
+      "speakers": [],
+      "timestamp": "03:14",
+      "summary_phrase": "Chris Finch on defending the Bucks' high-volume three-point shooting",
+      "names_mentioned": [],
+      "excerpt": "These guys are committed to their style. They're going to take a high volume amount of threes",
+      "quote": "These guys are committed to their style. They're going to take a high volume amount of threes. You're going to have to guard it well. We're going to have to be near our guys, close out well, make them miss with a good contest and then get the rebound because a lot of times when you shoot that many threes, there are a lot of long rebounds.",
+      "verbatim_original_language": "",
+      "start_seconds": 194,
+      "end_seconds": 220,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch on the challenge of defending the Bucks: They are committed to their style and will take a high volume of threes. We have to close out well and secure the long rebounds.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Chris Finch outlines the defensive strategy required to defend the Milwaukee Bucks' high-volume three-point shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Chris Finch",
+      "speakers": [],
+      "timestamp": "03:45",
+      "summary_phrase": "Chris Finch on getting Anthony Edwards back on track",
+      "names_mentioned": [
+        "Anthony Edwards",
+        "LaMelo"
+      ],
+      "excerpt": "Just trying to keep him as fresh as possible and just activate him, telling him to be more aggressive",
+      "quote": "Just trying to keep him as fresh as possible and just activate him, telling him to be more aggressive. I think he's overthinking some things at the moment, particularly with LaMelo's return, maybe trying to balance that. We need Melo to set these guys up a little bit too.",
+      "verbatim_original_language": "",
+      "start_seconds": 225,
+      "end_seconds": 244,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Chris Finch says Anthony Edwards is overthinking things right now while trying to balance the floor with LaMelo back in the lineup. He wants Ant to be more aggressive.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anthony Edwards",
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses his efforts to help Anthony Edwards regain his aggression and balance his play with LaMelo Ball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "qXXjycqhp10",
+  "url": "https://www.youtube.com/watch?v=qXXjycqhp10",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-24T00:46:44Z",
+  "duration_seconds": 262,
+  "processed_at": "2026-12-24T01:27:24Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}
