@@ -1,0 +1,171 @@
+{
+  "video_title": "Kel'el Ware Postgame Media Availability | 12.23.26",
+  "speakers_seen": [
+    "Kel'el Ware"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kel'el Ware",
+      "timestamp": "00:04",
+      "summary_phrase": "Kel'el Ware on his aggressive play and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "I feel like just staying aggressive, and also giving credit to my teammates for being able to find me",
+      "quote": "I feel like just staying aggressive, and also giving credit to my teammates for being able to find me on some of the possessions. In the second half, just going to go challenge more shots, try to be more effective at the rim.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kel'el Ware on his focus for the second half: staying aggressive and trying to be more effective at the rim.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kel'el Ware discusses his aggressive play and the importance of his teammates finding him during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kel'el Ware",
+      "timestamp": "00:27",
+      "summary_phrase": "Kel'el Ware on improving team defensive execution and screen usage",
+      "names_mentioned": [],
+      "excerpt": "Probably setting up the defenders better to come off or just actually using the screen",
+      "quote": "There are always some situations or scenarios where you can do better. Probably setting up the defenders better to come off or just actually using the screen. There are different things, but it's kind of things where you just learn from and you go to the next.",
+      "text_blocks": [],
+      "start_seconds": 27,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Kel'el Ware says he is still working on the details of his game, specifically setting up defenders and using screens more effectively.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware reflects on areas for personal improvement regarding screen usage and offensive execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kel'el Ware",
+      "timestamp": "01:10",
+      "summary_phrase": "Kel'el Ware on defensive lapses and paint protection",
+      "names_mentioned": [
+        "Bones Hyland"
+      ],
+      "excerpt": "I feel like I could have done a better job in the paint, just stopping that presence down there",
+      "quote": "We are not going to make every shot. The other team is not going to make every shot either. But I feel like it's on me too, just to do a better job in the paint. Bones Hyland was making threes, so I feel like I could have done a better job in the paint, just stopping that presence down there, but I take the blame for that.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kel'el Ware takes the blame for defensive lapses against the perimeter: I feel like I could have done a better job in the paint, just stopping that presence down there.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bones Hyland"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware takes responsibility for defensive lapses in the paint while defending against Bones Hyland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kel'el Ware",
+      "timestamp": "01:36",
+      "summary_phrase": "Kel'el Ware on his approach to defending Rudy Gobert",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "Just get to my spots and get to the things that I've been able to do",
+      "quote": "I just see it as a regular defender. Just get to my spots and get to the things that I've been able to do that I've been working on. I'm tall as well, so just being able to stick to my game and continue to just play aggressive offensively.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "How does Kel'el Ware approach defending Rudy Gobert? He says he just sees him as a regular defender and focuses on sticking to his own game.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware explains his mindset and offensive approach when matched up against Rudy Gobert.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kel'el Ware",
+      "timestamp": "02:15",
+      "summary_phrase": "Kel'el Ware on his growth since his rookie season",
+      "names_mentioned": [],
+      "excerpt": "My rookie year was a lot of growing experiences and just being able to learn from it",
+      "quote": "My rookie year was a lot of growing experiences and just being able to learn from it and taking it on to the next, taking it on to the second year. Learn from things in my second year and try to take it into this year. I'm still learning things in my third year, so just still getting used to a lot of things.",
+      "text_blocks": [],
+      "start_seconds": 135,
+      "end_seconds": 160,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kel'el Ware on his development in his third season: I am still learning things and just still getting used to a lot of things.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware reflects on his professional growth and learning process from his rookie season to his third year.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "ro3a6tFuE1s",
+  "url": "https://www.youtube.com/watch?v=ro3a6tFuE1s",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-24T04:20:58Z",
+  "duration_seconds": 200,
+  "processed_at": "2026-12-24T04:27:57Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

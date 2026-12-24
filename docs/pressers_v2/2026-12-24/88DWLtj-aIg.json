@@ -1,0 +1,177 @@
+{
+  "video_title": "Taylor Jenkins Postgame Press Conference | 12.23.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:14",
+      "summary_phrase": "Taylor Jenkins criticizes team's interior defense against Timberwolves",
+      "names_mentioned": [],
+      "excerpt": "you can't give them 66 points in the paint and expect to win a ball game",
+      "quote": "I thought our defense was good. You hold a team to 104 points, and this is no disrespect to the Timberwolves, you can't give them 66 points in the paint and expect to win a ball game if you give up 66 points. They shot 24% is pretty even from free throw line and three-point line, and it was the paint. That's what really burned us at the end of the day. We were fortunate enough to get 50 plus against an elite shot-blocking, big, long defensive team. Obviously, if we make a few more threes, we feel a little bit different, but we can't give up 66 points in the paint.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says the Grizzlies cannot expect to win games when they give up 66 points in the paint. He pointed to the interior defense as the main reason for the loss to the Timberwolves.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the team's defensive performance and high points allowed in the paint during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:46",
+      "summary_phrase": "Taylor Jenkins identifies defensive lapses in transition and rim protection",
+      "names_mentioned": [
+        "Kel"
+      ],
+      "excerpt": "it's not just on Kel, it's our first line of defense, second line of defense",
+      "quote": "Transition D, we score and they go back and laid in immediately several times in the game. They got a lot of guys that drive to their right hand and we let them do it. We didn't initiate the bumps early enough. Not consistent with our shifts and then our rotations. They got so many layups at the rim and it's not just on Kel, it's our first line of defense, second line of defense, and then our third line of defense. And then when we did come, just a few of those second chance points. Gobert is a heck of an offensive rebounder. They had multiple guys rebound, 17 of them. Luckily we won the second chance points, but it was a lot of layups that we needed to take away better.",
+      "text_blocks": [],
+      "start_seconds": 46,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins broke down the defensive lapses against Minnesota, noting that the team failed to initiate early contact and struggled with rotations across all three levels of the defense.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIL",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins analyzes defensive failures in transition and rim protection against the Timberwolves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:32",
+      "summary_phrase": "Taylor Jenkins praises team's late-game execution and resilience",
+      "names_mentioned": [
+        "Gobert"
+      ],
+      "excerpt": "I love the resolve and the fight and the execution, the will to try to continue to come back",
+      "quote": "We haven't had a situation like that presented itself. Coaches called it out, guys executed. We had to adjust a couple things with different guys executing it. And then obviously under two, you have to do some things a little bit differently. And luckily we were able to come up with some rebounds. He made a few free throws there, but again, that hole was dug with a lot of earlier play on the defensive side. Third quarter in particular, they go on some runs. Late second quarter, some easy buckets in transition that we got to take back. So, obviously I love the resolve and the fight and the execution, the will to try to continue to come back, but hopefully we're not having to do creative things like that to win ball games.",
+      "text_blocks": [],
+      "start_seconds": 92,
+      "end_seconds": 144,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins praised his team for their late game execution and resolve, but admitted he hopes they stop having to dig themselves into holes that require creative solutions to win.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins reflects on the team's late-game execution and resilience during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "02:17",
+      "summary_phrase": "Taylor Jenkins commends Braden Berry's hustle and growth",
+      "names_mentioned": [
+        "Braden Berry"
+      ],
+      "excerpt": "I was glad to see him kind of make his mark there and just some impressed with the growth",
+      "quote": "It was great. A couple different situations, offensive rebounds, getting 50-50s, picking up full court, encouraging them to apply that pressure a little bit more. Getting his hands on balls, diving and getting 50-50 balls. We're trying to do that more as a team and it was awesome to see him do that, making his mark. We know he's a really good defensive rebounder, but there's other ways you can go get 50-50 balls that aren't rebound related. So I was glad to see him kind of make his mark there and just some impressed with the growth that the kid's showing.",
+      "text_blocks": [],
+      "start_seconds": 137,
+      "end_seconds": 176,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins highlighted Braden Berry for his hustle and growth, specifically praising his ability to dive for 50-50 balls and apply full court pressure.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Braden Berry"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins praises Braden Berry for his hustle and defensive growth during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "02:49",
+      "summary_phrase": "Taylor Jenkins discusses Kel's performance and continued development",
+      "names_mentioned": [
+        "Kel"
+      ],
+      "excerpt": "we're asking a lot of him defensively, obviously offensively, it's going to be hard to get the lobs",
+      "quote": "It's a challenge for sure. We're asking a lot of him defensively, obviously offensively, it's going to be hard to get the lobs, but him getting some switches, we started doing some pick and roll actions that got him maybe with a little bit size advantage inside, some tough finishes there. And then we'll get the three ball going. We'll get the three ball going, just find his rhythm. But I thought he did a good job screen setting, helping us with physical defense, trying to alleviate, if it's not there, getting to the next action. And then defensively just going to challenge him to continue to give us more and more and more. I just can't be on him, but impressed with another performance like that and he's got even more room to grow in my opinion.",
+      "text_blocks": [],
+      "start_seconds": 169,
+      "end_seconds": 222,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins discussed the ongoing development of Kel, noting that while he is being asked to do a lot, he still has significant room to grow on both ends of the floor.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kel"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the ongoing development and defensive challenges for Kel.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "88DWLtj-aIg",
+  "url": "https://www.youtube.com/watch?v=88DWLtj-aIg",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-24T04:16:16Z",
+  "duration_seconds": 237,
+  "processed_at": "2026-12-24T04:27:58Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

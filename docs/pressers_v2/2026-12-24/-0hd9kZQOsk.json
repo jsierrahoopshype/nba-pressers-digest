@@ -1,0 +1,173 @@
+{
+  "video_title": "Tuomas Iisalo Press Conference | Grizzlies vs. Raptors",
+  "speakers_seen": [
+    "Tuomas Iisalo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "01:09",
+      "summary_phrase": "Tuomas Iisalo on Cam Spencer's elite passing and vision",
+      "names_mentioned": [
+        "Cam Spencer",
+        "Isaiah"
+      ],
+      "excerpt": "He found Isaiah three times I think tonight.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Cam obviously really good performance by him tonight and the passing just continues to stand out. What makes him so good at finding the bigs?"
+        },
+        {
+          "speaker": "Tuomas Iisalo",
+          "text": "He found Isaiah three times I think tonight. He has kept adding to his passing package and to his skills. A lot of teams try to be more aggressive against him or at least step up, but he is very patient and I thought he did a really good job today of balancing it out. We didn't get really stuck in any actions, but we kept going to the next action and the next action and he knows that in this offense the ball is going to find him back."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Tuomas Iisalo"
+      ],
+      "reporter_split": true,
+      "start_seconds": 69,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo on Cam Spencer's playmaking: He has kept adding to his passing package and skills. He is very patient and does a really good job of balancing it out.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cam Spencer",
+          "Isaiah"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tuomas Iisalo discusses Cam Spencer's passing ability and his chemistry with teammates during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "02:28",
+      "summary_phrase": "Tuomas Iisalo on the contagious nature of team shooting rhythm",
+      "names_mentioned": [],
+      "excerpt": "Can it be contagious where that rhythm spreads throughout the roster in terms of guys feeling it?",
+      "quote": "It is a make-or-miss league. Some nights the shots don't fall, but on a night like tonight when it is falling, can it be contagious where that rhythm spreads throughout the roster in terms of guys feeling it and getting the shots that they want? I do think so. Because guys are making those shots, I felt like we also already have a high level of trust in each other, but even more so looking for each other and finding whoever is open. Just finding that guy is something we had a little struggle with for a few games, but I think we found a much better balance last two games.",
+      "text_blocks": [],
+      "start_seconds": 148,
+      "end_seconds": 191,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo on the team's shooting rhythm: It is a make or miss league. When shots are falling, it becomes contagious because guys have a high level of trust in each other.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo reflects on the team's shooting rhythm and the importance of trust in ball movement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "03:21",
+      "summary_phrase": "Tuomas Iisalo on sticking to rotation minutes despite hot play",
+      "names_mentioned": [],
+      "excerpt": "When everybody is doing it, it is simple, because also the next guy is able to step up.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "When a player is playing at a high level, how do you decide to stick to your rotational minutes versus taking a hot player out?"
+        },
+        {
+          "speaker": "Tuomas Iisalo",
+          "text": "When everybody is doing it, it is simple, because also the next guy is able to step up. Today wasn't such a difficult decision. We extended some of those runs just because guys were playing well and we had good combinations on the floor. Generally, that was one of the things we wanted to have on a second game, or them playing on a back-to-back, that we have always fresh legs and I think that is how we actually wore them down."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Tuomas Iisalo"
+      ],
+      "reporter_split": true,
+      "start_seconds": 201,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo on managing rotations during hot stretches: We extended some of those runs because guys were playing well. Having fresh legs was key to wearing them down.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tuomas Iisalo explains his philosophy on managing player rotations and extending minutes for players who are performing well.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "04:15",
+      "summary_phrase": "Tuomas Iisalo on the process behind high field goal percentage",
+      "names_mentioned": [
+        "Donovan Mitchell"
+      ],
+      "excerpt": "We gave them several opportunities to make mistakes defensively, starting with the transition.",
+      "quote": "From a process standpoint, what are some of the factors that served as a catalyst for one of the single highest effective field goal percentage games in NBA history? I would say just finding the open man. I don't think we had a ton of contested shots today or even if they were contested, they did not disrupt the rhythm of the shot, so the speed of the release or the height of the release. When the defense plays it like that, it is really just an illusion that there is somebody there if you are able to shoot your normal shot. Because those passes were on time, on target, we gave them several opportunities to make mistakes defensively, starting with the transition. We had also extremely strong defense again for long stretches of the game where we were able to force turnovers, get on the break, finish there.",
+      "text_blocks": [],
+      "start_seconds": 255,
+      "end_seconds": 312,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo on the team's high field goal percentage: It comes down to finding the open man. When passes are on time and on target, it makes the defense look like an illusion.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo analyzes the factors that contributed to the team's high field goal percentage against the Raptors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "-0hd9kZQOsk",
+  "url": "https://www.youtube.com/watch?v=-0hd9kZQOsk",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-24T04:03:11Z",
+  "duration_seconds": 457,
+  "processed_at": "2026-12-24T04:28:24Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

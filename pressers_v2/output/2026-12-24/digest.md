@@ -10,7 +10,17 @@ Big Dave: "**Patrick Williams**, he popped up on the injury report, hamstring, h
 
 From: [BULLS PREGAME: Can Josh Giddey & the Bulls Fight to Avoid a HEAT SWEEP?! \| CHGO Bulls](https://www.youtube.com/watch?v=zau67ltwlNM) · *Chicago Bulls*
 
-**2. Quin Snyder — "he's got to know that in those situations that you've got to keep your cool to stay." — Quin Snyder on Jalen Johnson's ejection and maintaining composure** [04:42](https://www.youtube.com/watch?v=q5eP65S8S3g&t=282s)
+**2. Ryan Rollins — "It is always tough to see somebody that gave me the opportunity leave." — Ryan Rollins on the departure of John Horst** [02:32](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=152s)
+
+Ryan Rollins: "Yes, I mean, it is always tough to see somebody that gave me the opportunity leave from where the opportunity was given. So I am forever grateful and thankful for that. But it is a business at the end of the day and like I said, I have nothing to do with it, no control over that, so it is what it is."
+
+[https://www.youtube.com/watch?v=GZLOyAOHZkU&t=152s](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=152s)
+
+From: [Ryan Rollins Postgame Media Availability \| 12.23.26](https://www.youtube.com/watch?v=GZLOyAOHZkU) · *Milwaukee Bucks*
+
+<small>[Clip it](presserclips://clip?v=GZLOyAOHZkU&t=152&q=5) · [Send to Slack](presserclips://clip?v=GZLOyAOHZkU&t=152&q=5&slack=1)</small>
+
+**3. Quin Snyder — "he's got to know that in those situations that you've got to keep your cool to stay." — Quin Snyder on Jalen Johnson's ejection and maintaining composure** [04:42](https://www.youtube.com/watch?v=q5eP65S8S3g&t=282s)
 
 Quin Snyder: "He lost his cool against New Orleans and tonight he was excited and was clapping. I didn't think he was taunting anybody and when we went down the other way there was a little altercation and he if you watch the tape, I don't think he was off the rails. He got kicked out not for only that play but for the previous play. You've got to assess it technical after the fact on the previous possession. He's got to know that in those situations that you've got to keep your cool to stay in the game."
 
@@ -20,7 +30,7 @@ From: [Hawks vs. Pistons Postgame Press Conference: Head Coach Quin Snyder](http
 
 <small>[Clip it](presserclips://clip?v=q5eP65S8S3g&t=282&q=5) · [Send to Slack](presserclips://clip?v=q5eP65S8S3g&t=282&q=5&slack=1)</small>
 
-**3. Jaren Jackson Jr. — "He grows every hour. He's that young, so about every hour I hear something new." — Jaren Jackson Jr. on his teammate's continued growth** [02:26](https://www.youtube.com/watch?v=olMNfuGM6H8&t=146s)
+**4. Jaren Jackson Jr. — "He grows every hour. He's that young, so about every hour I hear something new." — Jaren Jackson Jr. on his teammate's continued growth** [02:26](https://www.youtube.com/watch?v=olMNfuGM6H8&t=146s)
 
 Jaren Jackson Jr.: "He grows every hour. He's that young, so about every hour I hear something new. He had a nice fit today too. You're going to grow a lot in your early years for sure, and I told him that and he told me that he doesn't understand what that means, which is perfect."
 
@@ -30,7 +40,7 @@ From: [Jaren Jackson Jr. talks about getting a win on the road, playing well vs.
 
 <small>[Clip it](presserclips://clip?v=olMNfuGM6H8&t=146&q=7) · [Send to Slack](presserclips://clip?v=olMNfuGM6H8&t=146&q=7&slack=1)</small>
 
-**4. Jalen Suggs — "Losing him is tough. He was playing amazing defense. His presence was definitely felt down there." — Jalen Suggs on defensive adjustments without Goga Bitadze** [06:16](https://www.youtube.com/watch?v=Buif0yt8GdI&t=376s)
+**5. Jalen Suggs — "Losing him is tough. He was playing amazing defense. His presence was definitely felt down there." — Jalen Suggs on defensive adjustments without Goga Bitadze** [06:16](https://www.youtube.com/watch?v=Buif0yt8GdI&t=376s)
 
 Jalen Suggs: "Losing him is tough. He was playing amazing defense. His presence was definitely felt down there, so it makes a difference for sure. But there's no excuse to give up 129. We still got great defensive players, we got a great defensive scheme. We just got to do it, and we didn't, and it cost us the game."
 
@@ -40,7 +50,7 @@ From: [POSTGAME SOUND: CHARLOTTE HORNETS VS. ORLANDO MAGIC \| COACH SWEENEY, BAN
 
 <small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=376&q=7) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=376&q=7&slack=1)</small>
 
-**5. Luguentz Dort — "it's competition, obviously you can never go over the limit" — Luguentz Dort on managing competitive energy during physical games** [01:44](https://www.youtube.com/watch?v=nAR3ZLQL5d8&t=104s)
+**6. Luguentz Dort — "it's competition, obviously you can never go over the limit" — Luguentz Dort on managing competitive energy during physical games** [01:44](https://www.youtube.com/watch?v=nAR3ZLQL5d8&t=104s)
 
 Luguentz Dort: "It's competition, obviously you can never go over the limit and that's just on our side to take those type of decisions. But **Cade Cunningham** is a high competitive guy, he's out there playing really hard. If there's a little chip in his, it's going to happen sometimes. It's just competition, and he'll be okay and he'll be good to go for the next game."
 
@@ -50,7 +60,27 @@ From: [Hawks vs. Pistons Postgame Press Conference: Luguentz Dort](https://www.y
 
 <small>[Clip it](presserclips://clip?v=nAR3ZLQL5d8&t=104&q=4) · [Send to Slack](presserclips://clip?v=nAR3ZLQL5d8&t=104&q=4&slack=1)</small>
 
-**6. Drew Stevens — "The other two guys that really did it for me were Pelle Larsson and Noah Clowney." — Pelle Larsson and Noah Clowney's impact on Bulls defense** [09:05](https://www.youtube.com/watch?v=zau67ltwlNM&t=545s)
+**7. Kel'el Ware — "I feel like I could have done a better job in the paint, just stopping that presence down there" — Kel'el Ware on defensive lapses and paint protection** [01:10](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=70s)
+
+Kel'el Ware: "We are not going to make every shot. The other team is not going to make every shot either. But I feel like it's on me too, just to do a better job in the paint. **Bones Hyland** was making threes, so I feel like I could have done a better job in the paint, just stopping that presence down there, but I take the blame for that."
+
+[https://www.youtube.com/watch?v=ro3a6tFuE1s&t=70s](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=70s)
+
+From: [Kel'el Ware Postgame Media Availability \| 12.23.26](https://www.youtube.com/watch?v=ro3a6tFuE1s) · *Milwaukee Bucks*
+
+<small>[Clip it](presserclips://clip?v=ro3a6tFuE1s&t=70&q=3) · [Send to Slack](presserclips://clip?v=ro3a6tFuE1s&t=70&q=3&slack=1)</small>
+
+**8. Donovan Mitchell — "To see him find a way to make the offense easier for everybody is truly, truly impressive." — Donovan Mitchell on James Harden's historic assist milestone** [00:58](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=58s)
+
+Donovan Mitchell: "The best part about it is seeing how he's able to still do it at the age he's doing it. To see him find a way to make the offense easier for everybody is truly, truly impressive. It's different. Obviously, having played against him in his prime, y'all know what I mean, like when he was MVP and whatnot, to see that and to see him still be effective and still find ways to get guys involved is truly, truly impressive."
+
+[https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=58s](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=58s)
+
+From: [Cavs at Wizards \| Donovan Mitchell & Jarrett Allen Post Game \| 12.23.2026](https://www.youtube.com/watch?v=tPmwIVk5nVQ) · *Cleveland Cavaliers*
+
+<small>[Clip it](presserclips://clip?v=tPmwIVk5nVQ&t=58&q=2) · [Send to Slack](presserclips://clip?v=tPmwIVk5nVQ&t=58&q=2&slack=1)</small>
+
+**9. Drew Stevens — "The other two guys that really did it for me were Pelle Larsson and Noah Clowney." — Pelle Larsson and Noah Clowney's impact on Bulls defense** [09:05](https://www.youtube.com/watch?v=zau67ltwlNM&t=545s)
 
 Drew Stevens: "The other two guys that really did it for me were **Pelle Larsson** and **Noah Clowney**. Pat hit some huge threes, played really solid defense, and one of the things I am looking for tonight is who has any chance of filling that role of playing against Bam and Giannis and offering them some sort of resistance when it comes to the paint."
 
@@ -58,7 +88,17 @@ Drew Stevens: "The other two guys that really did it for me were **Pelle Larsson
 
 From: [BULLS PREGAME: Can Josh Giddey & the Bulls Fight to Avoid a HEAT SWEEP?! \| CHGO Bulls](https://www.youtube.com/watch?v=zau67ltwlNM) · *Chicago Bulls*
 
-**7. Jonathan Kuminga — "I just try to stay aggressive. I think it starts with the offensive rebound." — Jonathan Kuminga on his offensive rhythm and aggressive play** [00:39](https://www.youtube.com/watch?v=uIMPLT3W2xs&t=39s)
+**10. Jarrett Allen — "I think the message is that we're finding things that work for us, we're finding ways to win" — Jarrett Allen on the team's message heading into the break** [06:08](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=368s)
+
+Jarrett Allen: "I think the message is that we're finding things that work for us, we're finding ways to win the game, we're finding ways to get everybody involved, and that should be the thing that we should focus on going forward. I think we still need to work on our defensive effort in a lot of areas, but still on the offensive end, when we got that cleaned up, we look unstoppable."
+
+[https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=368s](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=368s)
+
+From: [Cavs at Wizards \| Donovan Mitchell & Jarrett Allen Post Game \| 12.23.2026](https://www.youtube.com/watch?v=tPmwIVk5nVQ) · *Cleveland Cavaliers*
+
+<small>[Clip it](presserclips://clip?v=tPmwIVk5nVQ&t=368&q=7) · [Send to Slack](presserclips://clip?v=tPmwIVk5nVQ&t=368&q=7&slack=1)</small>
+
+**11. Jonathan Kuminga — "I just try to stay aggressive. I think it starts with the offensive rebound." — Jonathan Kuminga on his offensive rhythm and aggressive play** [00:39](https://www.youtube.com/watch?v=uIMPLT3W2xs&t=39s)
 
 **Unidentified reporter:** "Offensively, you were able to mix it up in that first half, get inside, knock down some outside shots as well too. How much did mixing it up allow you to kind of get into a rhythm and a flow?"
 
@@ -70,7 +110,7 @@ From: [Jonathan Kuminga Postgame Interview After Win Against Milwaukee Bucks \| 
 
 <small>[Clip it](presserclips://clip?v=uIMPLT3W2xs&t=39&q=2) · [Send to Slack](presserclips://clip?v=uIMPLT3W2xs&t=39&q=2&slack=1)</small>
 
-**8. Cam Spencer — "He makes the game so easy for his teammates, just fun to play with." — Cam Spencer on the impact of Cam Boozer's playmaking abilities** [00:34](https://www.youtube.com/watch?v=wASHSH289jw&t=34s)
+**12. Cam Spencer — "He makes the game so easy for his teammates, just fun to play with." — Cam Spencer on the impact of Cam Boozer's playmaking abilities** [00:34](https://www.youtube.com/watch?v=wASHSH289jw&t=34s)
 
 **Unidentified reporter:** "You had a big assist night tonight. **Cam Boozer** again, a big assist night, the team has a big assist night. How much does Cam help with that area of this team and getting to where you guys want to be in that area?"
 
@@ -82,7 +122,7 @@ From: [Cam Spencer Walk-Off Interview \| Grizzlies vs. Raptors](https://www.yout
 
 <small>[Clip it](presserclips://clip?v=wASHSH289jw&t=34&q=3) · [Send to Slack](presserclips://clip?v=wASHSH289jw&t=34&q=3&slack=1)</small>
 
-**9. Keyonte George — "if you don't wake up to play in this building then what are you about?" — Keyonte George on the significance of winning at Madison Square Garden** [00:05](https://www.youtube.com/watch?v=LYCrygN4FNo&t=5s)
+**13. Keyonte George — "if you don't wake up to play in this building then what are you about?" — Keyonte George on the significance of winning at Madison Square Garden** [00:05](https://www.youtube.com/watch?v=LYCrygN4FNo&t=5s)
 
 Keyonte George: "It means a lot. When you go on these long road trips, you get together for a very long time. It feels like us versus the world. Obviously the trip hasn't went how we wanted to, but coming into a place like this, we were just telling ourselves, if you don't wake up to play in this building then what are you about? We understood that we have to leave it all on the floor for those 48 minutes and that's what we did tonight."
 
@@ -91,6 +131,50 @@ Keyonte George: "It means a lot. When you go on these long road trips, you get t
 From: [Keyonte talks about what this win means, playing at MSG vs. Knicks](https://www.youtube.com/watch?v=LYCrygN4FNo) · *Utah Jazz*
 
 <small>[Clip it](presserclips://clip?v=LYCrygN4FNo&t=5&q=1) · [Send to Slack](presserclips://clip?v=LYCrygN4FNo&t=5&q=1&slack=1)</small>
+
+---
+
+## Tuomas Iisalo Press Conference | Grizzlies vs. Raptors — *Memphis Grizzlies*
+
+Source: [https://www.youtube.com/watch?v=-0hd9kZQOsk](https://www.youtube.com/watch?v=-0hd9kZQOsk)
+
+_Speakers identified: Tuomas Iisalo_
+
+**1. Tuomas Iisalo — "He found Isaiah three times I think tonight." — Tuomas Iisalo on Cam Spencer's elite passing and vision** [01:09](https://www.youtube.com/watch?v=-0hd9kZQOsk&t=69s)
+
+**Unidentified reporter:** "Cam obviously really good performance by him tonight and the passing just continues to stand out. What makes him so good at finding the bigs?"
+
+**Tuomas Iisalo:** "He found **Isaiah** three times I think tonight. He has kept adding to his passing package and to his skills. A lot of teams try to be more aggressive against him or at least step up, but he is very patient and I thought he did a really good job today of balancing it out. We didn't get really stuck in any actions, but we kept going to the next action and the next action and he knows that in this offense the ball is going to find him back."
+
+[https://www.youtube.com/watch?v=-0hd9kZQOsk&t=69s](https://www.youtube.com/watch?v=-0hd9kZQOsk&t=69s)
+
+<small>[Clip it](presserclips://clip?v=-0hd9kZQOsk&t=69&q=1) · [Send to Slack](presserclips://clip?v=-0hd9kZQOsk&t=69&q=1&slack=1)</small>
+
+**2. Tuomas Iisalo — "Can it be contagious where that rhythm spreads throughout the roster in terms of guys feeling it?" — Tuomas Iisalo on the contagious nature of team shooting rhythm** [02:28](https://www.youtube.com/watch?v=-0hd9kZQOsk&t=148s)
+
+Tuomas Iisalo: "It is a make-or-miss league. Some nights the shots don't fall, but on a night like tonight when it is falling, can it be contagious where that rhythm spreads throughout the roster in terms of guys feeling it and getting the shots that they want? I do think so. Because guys are making those shots, I felt like we also already have a high level of trust in each other, but even more so looking for each other and finding whoever is open. Just finding that guy is something we had a little struggle with for a few games, but I think we found a much better balance last two games."
+
+[https://www.youtube.com/watch?v=-0hd9kZQOsk&t=148s](https://www.youtube.com/watch?v=-0hd9kZQOsk&t=148s)
+
+<small>[Clip it](presserclips://clip?v=-0hd9kZQOsk&t=148&q=2) · [Send to Slack](presserclips://clip?v=-0hd9kZQOsk&t=148&q=2&slack=1)</small>
+
+**3. Tuomas Iisalo — "When everybody is doing it, it is simple, because also the next guy is able to step up." — Tuomas Iisalo on sticking to rotation minutes despite hot play** [03:21](https://www.youtube.com/watch?v=-0hd9kZQOsk&t=201s)
+
+**Unidentified reporter:** "When a player is playing at a high level, how do you decide to stick to your rotational minutes versus taking a hot player out?"
+
+**Tuomas Iisalo:** "When everybody is doing it, it is simple, because also the next guy is able to step up. Today wasn't such a difficult decision. We extended some of those runs just because guys were playing well and we had good combinations on the floor. Generally, that was one of the things we wanted to have on a second game, or them playing on a back-to-back, that we have always fresh legs and I think that is how we actually wore them down."
+
+[https://www.youtube.com/watch?v=-0hd9kZQOsk&t=201s](https://www.youtube.com/watch?v=-0hd9kZQOsk&t=201s)
+
+<small>[Clip it](presserclips://clip?v=-0hd9kZQOsk&t=201&q=3) · [Send to Slack](presserclips://clip?v=-0hd9kZQOsk&t=201&q=3&slack=1)</small>
+
+**4. Tuomas Iisalo — "We gave them several opportunities to make mistakes defensively, starting with the transition." — Tuomas Iisalo on the process behind high field goal percentage** [04:15](https://www.youtube.com/watch?v=-0hd9kZQOsk&t=255s)
+
+Tuomas Iisalo: "From a process standpoint, what are some of the factors that served as a catalyst for one of the single highest effective field goal percentage games in NBA history? I would say just finding the open man. I don't think we had a ton of contested shots today or even if they were contested, they did not disrupt the rhythm of the shot, so the speed of the release or the height of the release. When the defense plays it like that, it is really just an illusion that there is somebody there if you are able to shoot your normal shot. Because those passes were on time, on target, we gave them several opportunities to make mistakes defensively, starting with the transition. We had also extremely strong defense again for long stretches of the game where we were able to force turnovers, get on the break, finish there."
+
+[https://www.youtube.com/watch?v=-0hd9kZQOsk&t=255s](https://www.youtube.com/watch?v=-0hd9kZQOsk&t=255s)
+
+<small>[Clip it](presserclips://clip?v=-0hd9kZQOsk&t=255&q=4) · [Send to Slack](presserclips://clip?v=-0hd9kZQOsk&t=255&q=4&slack=1)</small>
 
 ---
 
@@ -135,6 +219,54 @@ Mike Woodson: "Moving your feet and without reaching and and and fouling, I can'
 Mike Woodson: "I think he has held his own. I think the NBA is kind of a wake-up call. When you make it at this level and the position that he plays, every night he is going to be challenged. The way teams and the way we play when we switch in defensively, so he is going to be on a little bit of everybody. It just happens you get caught in the wrong place in transition sometimes as well, but that is the part of his game that we have got to get him up to speed. He is young, got a long way to go, managing the game, getting his teammates more involved. These are things that that position will demand on him as he grows as a player and I just can't help but think if he continues to work and he is very coachable, so I don't see that ever being a problem. He will learn those things and get better."
 
 [https://www.youtube.com/watch?v=58KzxJ-nbFY&t=360s](https://www.youtube.com/watch?v=58KzxJ-nbFY&t=360s)
+
+---
+
+## Taylor Jenkins Postgame Press Conference | 12.23.26 — *Milwaukee Bucks*
+
+Source: [https://www.youtube.com/watch?v=88DWLtj-aIg](https://www.youtube.com/watch?v=88DWLtj-aIg)
+
+_Speakers identified: Taylor Jenkins_
+
+**1. Taylor Jenkins — "you can't give them 66 points in the paint and expect to win a ball game" — Taylor Jenkins criticizes team's interior defense against Timberwolves** [00:14](https://www.youtube.com/watch?v=88DWLtj-aIg&t=14s)
+
+Taylor Jenkins: "I thought our defense was good. You hold a team to 104 points, and this is no disrespect to the Timberwolves, you can't give them 66 points in the paint and expect to win a ball game if you give up 66 points. They shot 24% is pretty even from free throw line and three-point line, and it was the paint. That's what really burned us at the end of the day. We were fortunate enough to get 50 plus against an elite shot-blocking, big, long defensive team. Obviously, if we make a few more threes, we feel a little bit different, but we can't give up 66 points in the paint."
+
+[https://www.youtube.com/watch?v=88DWLtj-aIg&t=14s](https://www.youtube.com/watch?v=88DWLtj-aIg&t=14s)
+
+<small>[Clip it](presserclips://clip?v=88DWLtj-aIg&t=14&q=1) · [Send to Slack](presserclips://clip?v=88DWLtj-aIg&t=14&q=1&slack=1)</small>
+
+**2. Taylor Jenkins — "it's not just on Kel, it's our first line of defense, second line of defense" — Taylor Jenkins identifies defensive lapses in transition and rim protection** [00:46](https://www.youtube.com/watch?v=88DWLtj-aIg&t=46s)
+
+Taylor Jenkins: "Transition D, we score and they go back and laid in immediately several times in the game. They got a lot of guys that drive to their right hand and we let them do it. We didn't initiate the bumps early enough. Not consistent with our shifts and then our rotations. They got so many layups at the rim and it's not just on **Kel**, it's our first line of defense, second line of defense, and then our third line of defense. And then when we did come, just a few of those second chance points. Gobert is a heck of an offensive rebounder. They had multiple guys rebound, 17 of them. Luckily we won the second chance points, but it was a lot of layups that we needed to take away better."
+
+[https://www.youtube.com/watch?v=88DWLtj-aIg&t=46s](https://www.youtube.com/watch?v=88DWLtj-aIg&t=46s)
+
+<small>[Clip it](presserclips://clip?v=88DWLtj-aIg&t=46&q=2) · [Send to Slack](presserclips://clip?v=88DWLtj-aIg&t=46&q=2&slack=1)</small>
+
+**3. Taylor Jenkins — "I love the resolve and the fight and the execution, the will to try to continue to come back" — Taylor Jenkins praises team's late-game execution and resilience** [01:32](https://www.youtube.com/watch?v=88DWLtj-aIg&t=92s)
+
+Taylor Jenkins: "We haven't had a situation like that presented itself. Coaches called it out, guys executed. We had to adjust a couple things with different guys executing it. And then obviously under two, you have to do some things a little bit differently. And luckily we were able to come up with some rebounds. He made a few free throws there, but again, that hole was dug with a lot of earlier play on the defensive side. Third quarter in particular, they go on some runs. Late second quarter, some easy buckets in transition that we got to take back. So, obviously I love the resolve and the fight and the execution, the will to try to continue to come back, but hopefully we're not having to do creative things like that to win ball games."
+
+[https://www.youtube.com/watch?v=88DWLtj-aIg&t=92s](https://www.youtube.com/watch?v=88DWLtj-aIg&t=92s)
+
+<small>[Clip it](presserclips://clip?v=88DWLtj-aIg&t=92&q=3) · [Send to Slack](presserclips://clip?v=88DWLtj-aIg&t=92&q=3&slack=1)</small>
+
+**4. Taylor Jenkins — "I was glad to see him kind of make his mark there and just some impressed with the growth" — Taylor Jenkins commends Braden Berry's hustle and growth** [02:17](https://www.youtube.com/watch?v=88DWLtj-aIg&t=137s)
+
+Taylor Jenkins: "It was great. A couple different situations, offensive rebounds, getting 50-50s, picking up full court, encouraging them to apply that pressure a little bit more. Getting his hands on balls, diving and getting 50-50 balls. We're trying to do that more as a team and it was awesome to see him do that, making his mark. We know he's a really good defensive rebounder, but there's other ways you can go get 50-50 balls that aren't rebound related. So I was glad to see him kind of make his mark there and just some impressed with the growth that the kid's showing."
+
+[https://www.youtube.com/watch?v=88DWLtj-aIg&t=137s](https://www.youtube.com/watch?v=88DWLtj-aIg&t=137s)
+
+<small>[Clip it](presserclips://clip?v=88DWLtj-aIg&t=137&q=4) · [Send to Slack](presserclips://clip?v=88DWLtj-aIg&t=137&q=4&slack=1)</small>
+
+**5. Taylor Jenkins — "we're asking a lot of him defensively, obviously offensively, it's going to be hard to get the lobs" — Taylor Jenkins discusses Kel's performance and continued development** [02:49](https://www.youtube.com/watch?v=88DWLtj-aIg&t=169s)
+
+Taylor Jenkins: "It's a challenge for sure. We're asking a lot of him defensively, obviously offensively, it's going to be hard to get the lobs, but him getting some switches, we started doing some pick and roll actions that got him maybe with a little bit size advantage inside, some tough finishes there. And then we'll get the three ball going. We'll get the three ball going, just find his rhythm. But I thought he did a good job screen setting, helping us with physical defense, trying to alleviate, if it's not there, getting to the next action. And then defensively just going to challenge him to continue to give us more and more and more. I just can't be on him, but impressed with another performance like that and he's got even more room to grow in my opinion."
+
+[https://www.youtube.com/watch?v=88DWLtj-aIg&t=169s](https://www.youtube.com/watch?v=88DWLtj-aIg&t=169s)
+
+<small>[Clip it](presserclips://clip?v=88DWLtj-aIg&t=169&q=5) · [Send to Slack](presserclips://clip?v=88DWLtj-aIg&t=169&q=5&slack=1)</small>
 
 ---
 
@@ -314,6 +446,70 @@ Mitch Johnson: "One thing that you have to be able to understand is when you hav
 
 ---
 
+## Ryan Rollins Postgame Media Availability | 12.23.26 — *Milwaukee Bucks*
+
+Source: [https://www.youtube.com/watch?v=GZLOyAOHZkU](https://www.youtube.com/watch?v=GZLOyAOHZkU)
+
+_Speakers identified: Ryan Rollins_
+
+**1. Ryan Rollins — "I think we could have done a better job in the end of the game." — Ryan Rollins on Milwaukee's late-game execution struggles** [00:06](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=6s)
+
+Ryan Rollins: "I think we could have done a better job in the end of the game. I think there was a few at the end where we kind of got Michigan screwed with the play call and the execution of it. I think we just got caught in between a little bit of playing fast and slowing down and getting to the actions. But for the most part, I think we could have done a better job at executing 100 percent. We still got good looks off the offensive boards and just tagging it. We just got us good looks, so."
+
+[https://www.youtube.com/watch?v=GZLOyAOHZkU&t=6s](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=6s)
+
+<small>[Clip it](presserclips://clip?v=GZLOyAOHZkU&t=6&q=1) · [Send to Slack](presserclips://clip?v=GZLOyAOHZkU&t=6&q=1&slack=1)</small>
+
+**2. Ryan Rollins — "The biggest thing is just being on the same page." — Ryan Rollins on team communication during player absences** [00:39](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=39s)
+
+Ryan Rollins: "It is communicating, but just being on the same page. I feel like we are communicating, but the biggest thing is just being on the same page. I feel like you can communicate different things, different people, and that kind of can get them messed up, but just staying on one accord of what we are trying to get at that moment. But this is just growing pains. I think we can do a better job of it and we are working through it."
+
+[https://www.youtube.com/watch?v=GZLOyAOHZkU&t=39s](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=39s)
+
+<small>[Clip it](presserclips://clip?v=GZLOyAOHZkU&t=39&q=2) · [Send to Slack](presserclips://clip?v=GZLOyAOHZkU&t=39&q=2&slack=1)</small>
+
+**3. Ryan Rollins — "I think I could have done a better job on the ball not letting them get downhill." — Ryan Rollins on defensive lapses and Rudy Gobert's impact** [01:14](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=74s)
+
+Ryan Rollins: "I mean, I will take the role for that one. I think I could have done a better job on the ball not letting them get downhill so easy. The guards itself, I think that is part of it, just hitting first and not letting them get a straight-line drive with head of steam. And then just the big man, whoever is in the mid, just coming over and trying to get that and then just trusting whoever is on the backside to get the crack back of **Rudy Gobert**. I think that was a big issue too. We kind of worried about him on the glass. He had like 15 or something rebounds, so we kind of worried about him a little bit just kind of took away from us trying to contest at the rim."
+
+[https://www.youtube.com/watch?v=GZLOyAOHZkU&t=74s](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=74s)
+
+<small>[Clip it](presserclips://clip?v=GZLOyAOHZkU&t=74&q=3) · [Send to Slack](presserclips://clip?v=GZLOyAOHZkU&t=74&q=3&slack=1)</small>
+
+**4. Ryan Rollins — "It is something we can control, which is the basketball part of it." — Ryan Rollins on maintaining focus amid external distractions** [01:58](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=118s)
+
+Ryan Rollins: "It is something we can control, which is the basketball part of it. So just going out there, like I said, trying to put a full 48 together and just keep growing and building as a team. All the other stuff, that is out of our control. And honestly, we have nothing to do with that in a way, so yeah."
+
+[https://www.youtube.com/watch?v=GZLOyAOHZkU&t=118s](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=118s)
+
+<small>[Clip it](presserclips://clip?v=GZLOyAOHZkU&t=118&q=4) · [Send to Slack](presserclips://clip?v=GZLOyAOHZkU&t=118&q=4&slack=1)</small>
+
+**5. Ryan Rollins — "It is always tough to see somebody that gave me the opportunity leave." — Ryan Rollins on the departure of John Horst** [02:32](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=152s)
+
+Ryan Rollins: "Yes, I mean, it is always tough to see somebody that gave me the opportunity leave from where the opportunity was given. So I am forever grateful and thankful for that. But it is a business at the end of the day and like I said, I have nothing to do with it, no control over that, so it is what it is."
+
+[https://www.youtube.com/watch?v=GZLOyAOHZkU&t=152s](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=152s)
+
+<small>[Clip it](presserclips://clip?v=GZLOyAOHZkU&t=152&q=5) · [Send to Slack](presserclips://clip?v=GZLOyAOHZkU&t=152&q=5&slack=1)</small>
+
+**6. Ryan Rollins — "He is always on the glass. He just has a knack for going to get the ball." — Ryan Rollins on the hustle and chemistry of teammate Braden** [02:53](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=173s)
+
+Ryan Rollins: "He is always on the glass. He just has a knack for going to get the ball. So he got some big ones tonight for us that turned into some points. Yeah, he got some big steals too. His hustle has always been great, his energy is there, you know, we are in a winning time and in those moments, that is where it shows the most and he is consistent with it. So I think that is a good trait for him to continue to grow with."
+
+[https://www.youtube.com/watch?v=GZLOyAOHZkU&t=173s](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=173s)
+
+<small>[Clip it](presserclips://clip?v=GZLOyAOHZkU&t=173&q=6) · [Send to Slack](presserclips://clip?v=GZLOyAOHZkU&t=173&q=6&slack=1)</small>
+
+**7. Ryan Rollins — "There is still a lot of ways and steps to improve on." — Ryan Rollins on improving chemistry and on-court execution** [03:19](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=199s)
+
+Ryan Rollins: "The communication part is growing as well, but I think there is still a lot of ways and steps to improve on. Just playing off each other a little bit better, I think we can do that better. Just understanding our spots, which way we like to go, getting off it early a little bit and not over-penetrating for ourselves and looking at the rotation of the offense based on the defense and just making the right play and not always just looking for our aggressiveness to get to where we got to go."
+
+[https://www.youtube.com/watch?v=GZLOyAOHZkU&t=199s](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=199s)
+
+<small>[Clip it](presserclips://clip?v=GZLOyAOHZkU&t=199&q=7) · [Send to Slack](presserclips://clip?v=GZLOyAOHZkU&t=199&q=7&slack=1)</small>
+
+---
+
 ## Keyonte talks about what this win means, playing at MSG vs. Knicks — *Utah Jazz*
 
 Source: [https://www.youtube.com/watch?v=LYCrygN4FNo](https://www.youtube.com/watch?v=LYCrygN4FNo)
@@ -335,6 +531,54 @@ Keyonte George: "Guys are coming back, understanding their spots. I feel like I 
 [https://www.youtube.com/watch?v=LYCrygN4FNo&t=41s](https://www.youtube.com/watch?v=LYCrygN4FNo&t=41s)
 
 <small>[Clip it](presserclips://clip?v=LYCrygN4FNo&t=41&q=2) · [Send to Slack](presserclips://clip?v=LYCrygN4FNo&t=41&q=2&slack=1)</small>
+
+---
+
+## Mitch Johnson on Looking Ahead and Focusing on Christmas Game vs. New York Knicks — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=Q9DaMrz-4TI](https://www.youtube.com/watch?v=Q9DaMrz-4TI)
+
+_Speakers identified: Mitch Johnson_
+
+**1. Mitch Johnson — "obviously didn't play to our standard in a lot of facets tonight." — Mitch Johnson on the team's sluggish start against the Nets** [00:32](https://www.youtube.com/watch?v=Q9DaMrz-4TI&t=32s)
+
+Mitch Johnson: "I think obviously didn't play to our standard in a lot of facets tonight. Give Brooklyn a lot of credit. They came out and really tried to establish physicality and playing really, really hard and it showed in the results and the score. Thought we did a really good job in the second quarter obviously getting ourselves back into the game. It felt like some days you just got to go to work and finish the day and that's a little bit what it felt like."
+
+[https://www.youtube.com/watch?v=Q9DaMrz-4TI&t=32s](https://www.youtube.com/watch?v=Q9DaMrz-4TI&t=32s)
+
+<small>[Clip it](presserclips://clip?v=Q9DaMrz-4TI&t=32&q=1) · [Send to Slack](presserclips://clip?v=Q9DaMrz-4TI&t=32&q=1&slack=1)</small>
+
+**2. Mitch Johnson — "I think for me, at least, I think I've taken a lot of emotion out of it." — Mitch Johnson on managing emotions and preparing for the Knicks** [01:17](https://www.youtube.com/watch?v=Q9DaMrz-4TI&t=77s)
+
+Mitch Johnson: "For me, at least, I think I've taken a lot of emotion out of it. Still have feelings regarding it. I think there's a difference between having feelings about something and emotions. And so I'm preparing to coach a basketball game and to play a very good team that we have history with, but December 25th will be about that game and we want to win that game. And whatever feelings and potential emotions people have, I want them to have it. I think that's part of what everyone has to go through and whatever their process or their way of dealing with things are, but at the end of the day we have a job, we have a goal and that's this team this year, this journey and we have to continue to play better consistently and more up to our standard and we have a heck of an opportunity on December 25th at Madison Square Garden against the defending NBA champions."
+
+[https://www.youtube.com/watch?v=Q9DaMrz-4TI&t=77s](https://www.youtube.com/watch?v=Q9DaMrz-4TI&t=77s)
+
+<small>[Clip it](presserclips://clip?v=Q9DaMrz-4TI&t=77&q=2) · [Send to Slack](presserclips://clip?v=Q9DaMrz-4TI&t=77&q=2&slack=1)</small>
+
+**3. Mitch Johnson — "I thought he's done a good job recently of understanding his role." — Mitch Johnson on Victor Wembanyama's physicality and role understanding** [02:17](https://www.youtube.com/watch?v=Q9DaMrz-4TI&t=137s)
+
+Mitch Johnson: "Just his physicality, simplicity. Felt like as silly as that sounds we just needed some very solid, fundamental, simple basketball tonight and he provided that. And I thought he's done a good job recently of understanding his role. And sometimes that has nothing to do with the basketball, it has nothing to do with the stat or something you can track in a box score, but there's a feeling to it. There's an execution piece to it that helps other four people on the court."
+
+[https://www.youtube.com/watch?v=Q9DaMrz-4TI&t=137s](https://www.youtube.com/watch?v=Q9DaMrz-4TI&t=137s)
+
+<small>[Clip it](presserclips://clip?v=Q9DaMrz-4TI&t=137&q=3) · [Send to Slack](presserclips://clip?v=Q9DaMrz-4TI&t=137&q=3&slack=1)</small>
+
+**4. Mitch Johnson — "one of his best attributes is his authenticity and how genuine he is to who he is" — Mitch Johnson on Victor Wembanyama's authenticity and handling celebrity** [03:09](https://www.youtube.com/watch?v=Q9DaMrz-4TI&t=189s)
+
+Mitch Johnson: "He's been highly viewed, sought after, expectations put on before I met him, so I think he has a lot of experience in dealing with it. And if not his best, one of his best attributes is his authenticity and how genuine he is to who he is and how grounded he is in who he believes he is and wants to be, and that's a pretty good guiding North Star through all this world that we live in."
+
+[https://www.youtube.com/watch?v=Q9DaMrz-4TI&t=189s](https://www.youtube.com/watch?v=Q9DaMrz-4TI&t=189s)
+
+<small>[Clip it](presserclips://clip?v=Q9DaMrz-4TI&t=189&q=4) · [Send to Slack](presserclips://clip?v=Q9DaMrz-4TI&t=189&q=4&slack=1)</small>
+
+**5. Mitch Johnson — "I got a front row seat to my opinion the best ever do it." — Mitch Johnson on his perspective as a coach** [04:16](https://www.youtube.com/watch?v=Q9DaMrz-4TI&t=256s)
+
+Mitch Johnson: "I got a front row seat to my opinion the best ever do it. I was raised in this game, I've been exposed through a lot of levels of this game, I love this game deeply and I believe I have a very strong sense in my mind of what I signed up for and everything that comes with it. And so there's a lot that I am very grateful, thankful and love about what comes with my job and there's the other side to it. And I'm not going to sit here and whine or complain or be ungrateful or unthankful when things don't go my way. I'm very appreciative of the organization I work for and all the people from the top to the bottom, from the whole family on down to people that work in our building."
+
+[https://www.youtube.com/watch?v=Q9DaMrz-4TI&t=256s](https://www.youtube.com/watch?v=Q9DaMrz-4TI&t=256s)
+
+<small>[Clip it](presserclips://clip?v=Q9DaMrz-4TI&t=256&q=5) · [Send to Slack](presserclips://clip?v=Q9DaMrz-4TI&t=256&q=5&slack=1)</small>
 
 ---
 
@@ -373,6 +617,94 @@ _Speakers identified: Unidentified speaker, Onyeka Okongwu_
 [https://www.youtube.com/watch?v=QmKWBcGD8ag&t=49s](https://www.youtube.com/watch?v=QmKWBcGD8ag&t=49s)
 
 <small>[Clip it](presserclips://clip?v=QmKWBcGD8ag&t=49&q=3) · [Send to Slack](presserclips://clip?v=QmKWBcGD8ag&t=49&q=3&slack=1)</small>
+
+---
+
+## LIVE: Pelicans vs. Thunder Postgame Interviews 12/23/2026 — *New Orleans Pelicans*
+
+Source: [https://www.youtube.com/watch?v=aY6OQZmBric](https://www.youtube.com/watch?v=aY6OQZmBric)
+
+_Speakers identified: Jamahl Mosley_
+
+**1. Jamahl Mosley — "they came up with two gigantic rebounds on the stretch that end up leading to a tough two" — Jamahl Mosley on the Thunder's rebounding and late-game execution** [11:39](https://www.youtube.com/watch?v=aY6OQZmBric&t=699s)
+
+Jamahl Mosley: "The rebounding down the stretch, they came up with two gigantic rebounds on the stretch that end up leading to a tough two and then a knockdown three on the back end after a timeout."
+
+[https://www.youtube.com/watch?v=aY6OQZmBric&t=699s](https://www.youtube.com/watch?v=aY6OQZmBric&t=699s)
+
+<small>[Clip it](presserclips://clip?v=aY6OQZmBric&t=699&q=1) · [Send to Slack](presserclips://clip?v=aY6OQZmBric&t=699&q=1&slack=1)</small>
+
+**2. Jamahl Mosley — "Bryce and Herb did such a great job on him, making it tough, 16 shots, end up with 20 points" — Jamahl Mosley on containing Shai Gilgeous-Alexander** [12:00](https://www.youtube.com/watch?v=aY6OQZmBric&t=720s)
+
+Jamahl Mosley: "Shai, I think **Bryce** and **Herb** did such a great job on him, making it tough, 16 shots, end up with 20 points. It's just those other pieces, you know, Mark Daigneault ends up with 25, and in the first half, them, and Kane had it going a little bit, so I think those were the pieces of those guys that got them and kept them in the game early."
+
+[https://www.youtube.com/watch?v=aY6OQZmBric&t=720s](https://www.youtube.com/watch?v=aY6OQZmBric&t=720s)
+
+<small>[Clip it](presserclips://clip?v=aY6OQZmBric&t=720&q=2) · [Send to Slack](presserclips://clip?v=aY6OQZmBric&t=720&q=2&slack=1)</small>
+
+**3. Jamahl Mosley — "we've got to just make sure that we tighten up on a lot of these details" — Jamahl Mosley on the team's need to improve defensive details** [12:25](https://www.youtube.com/watch?v=aY6OQZmBric&t=745s)
+
+Jamahl Mosley: "We have a job to do every night. Every time you step on the NBA floor you got to be ready to compete. Nobody likes losing, not even a little bit, not in the slightest. So we've got to just make sure that we tighten up on a lot of these details, make sure that we're continuing to improve on the things that we know we need to do and get better at night in and night out."
+
+[https://www.youtube.com/watch?v=aY6OQZmBric&t=745s](https://www.youtube.com/watch?v=aY6OQZmBric&t=745s)
+
+<small>[Clip it](presserclips://clip?v=aY6OQZmBric&t=745&q=3) · [Send to Slack](presserclips://clip?v=aY6OQZmBric&t=745&q=3&slack=1)</small>
+
+**4. Jamahl Mosley — "it's a team thing. We got to make sure it's done by committee defensively" — Jamahl Mosley on the team's defensive strategy against bigs** [13:00](https://www.youtube.com/watch?v=aY6OQZmBric&t=780s)
+
+Jamahl Mosley: "It's not always just on them. We talk about the rebounding and the post-ups. Being able to go, we double-teamed a few times, put us in rotation, but I think then **D.Q.** stepped in, did a pretty good job on them and then he got going a little bit. But it's a team thing. We got to make sure it's done by committee defensively and not just always on those bigs."
+
+[https://www.youtube.com/watch?v=aY6OQZmBric&t=780s](https://www.youtube.com/watch?v=aY6OQZmBric&t=780s)
+
+<small>[Clip it](presserclips://clip?v=aY6OQZmBric&t=780&q=4) · [Send to Slack](presserclips://clip?v=aY6OQZmBric&t=780&q=4&slack=1)</small>
+
+**5. Jamahl Mosley — "the top priority is finishing the possessions out" — Jamahl Mosley on the priority of finishing defensive possessions** [13:36](https://www.youtube.com/watch?v=aY6OQZmBric&t=816s)
+
+Jamahl Mosley: "We got to finish possessions. I think the most, the top priority is finishing the possessions out. So it's not a leak out, it's not a run out, it's like we finish the possession out, make sure we finish that, and then we get off on to the races. And he does do a great job of making sure he can get on the tip of the rim and we've got to make sure we find him early for some easy baskets."
+
+[https://www.youtube.com/watch?v=aY6OQZmBric&t=816s](https://www.youtube.com/watch?v=aY6OQZmBric&t=816s)
+
+<small>[Clip it](presserclips://clip?v=aY6OQZmBric&t=816&q=5) · [Send to Slack](presserclips://clip?v=aY6OQZmBric&t=816&q=5&slack=1)</small>
+
+**6. Jamahl Mosley — "he just was commanding the floor. He had a poise about him" — Jamahl Mosley on Jeremiah Robinson-Earl's recent performance** [13:58](https://www.youtube.com/watch?v=aY6OQZmBric&t=838s)
+
+Jamahl Mosley: "I ran him pretty, pretty long and he, he just was commanding the floor. He had a poise about him, was crawling in defensively. I thought he did some very good things there, you know, end up with one steal, but six assists, five rebounds, trying to share and distribute the basketball, playing with speed, getting downhill. I thought those were the great qualities of what he's doing, stepping into a shot with confidence, but also just continuing to try to get people involved in the game, which is big for him right now."
+
+[https://www.youtube.com/watch?v=aY6OQZmBric&t=838s](https://www.youtube.com/watch?v=aY6OQZmBric&t=838s)
+
+<small>[Clip it](presserclips://clip?v=aY6OQZmBric&t=838&q=6) · [Send to Slack](presserclips://clip?v=aY6OQZmBric&t=838&q=6&slack=1)</small>
+
+**7. Jamahl Mosley — "being able to continue to like blocking shots, he got a couple of those" — Jamahl Mosley on Jeremiah Robinson-Earl's role and development** [14:30](https://www.youtube.com/watch?v=aY6OQZmBric&t=870s)
+
+Jamahl Mosley: "I think he, he's been, he's been really good these past few games. I think just being able to continue to like blocking shots, he got a couple of those, sat down and guarded in the pick and roll, then guys didn't get by him. I think he just continues to do that, it's going to be big for us because that even on offense we use him as hub as a hub most times, so I think that's going to be big as well."
+
+[https://www.youtube.com/watch?v=aY6OQZmBric&t=870s](https://www.youtube.com/watch?v=aY6OQZmBric&t=870s)
+
+<small>[Clip it](presserclips://clip?v=aY6OQZmBric&t=870&q=7) · [Send to Slack](presserclips://clip?v=aY6OQZmBric&t=870&q=7&slack=1)</small>
+
+**8. Jamahl Mosley — "we actually told him to speed up to start the game" — Jamahl Mosley on Jeremiah Robinson-Earl's growth and patience** [15:00](https://www.youtube.com/watch?v=aY6OQZmBric&t=900s)
+
+Jamahl Mosley: "Part of it was, we actually told him to speed up to start the game because, you know, put the pressure on the defense, because, you know, them being on a back-to-back. But he did a good job of playing with a level of poise to get people involved, seeing with seeing certain things on the floor. I thought he was really good there. And so just constantly talking about the different pace, the different cadence that he plays with night in and night out."
+
+[https://www.youtube.com/watch?v=aY6OQZmBric&t=900s](https://www.youtube.com/watch?v=aY6OQZmBric&t=900s)
+
+<small>[Clip it](presserclips://clip?v=aY6OQZmBric&t=900&q=8) · [Send to Slack](presserclips://clip?v=aY6OQZmBric&t=900&q=8&slack=1)</small>
+
+**9. Jamahl Mosley — "a lot of it is individual film. Like he and I will go back and forth" — Jamahl Mosley on the importance of individual film study** [15:25](https://www.youtube.com/watch?v=aY6OQZmBric&t=925s)
+
+Jamahl Mosley: "A lot of it is individual film. Like he and I will go back and forth about things that he sees, that I see, talking during timeouts, talking during certain huddles at the free throw line, just being able to communicate those things with him, what he sees, what I see, what can work for the group, who hasn't gotten a shot, who what we need to do. He and he's continuing to grow in that regard of what what he needs to see on the floor and then communicating that with me as well."
+
+[https://www.youtube.com/watch?v=aY6OQZmBric&t=925s](https://www.youtube.com/watch?v=aY6OQZmBric&t=925s)
+
+<small>[Clip it](presserclips://clip?v=aY6OQZmBric&t=925&q=9) · [Send to Slack](presserclips://clip?v=aY6OQZmBric&t=925&q=9&slack=1)</small>
+
+**10. Jamahl Mosley — "you have to continue to talk about growth. Where are we getting better" — Jamahl Mosley on focusing on growth despite the record** [16:01](https://www.youtube.com/watch?v=aY6OQZmBric&t=961s)
+
+Jamahl Mosley: "That's part of you don't always want to say it, but part of the process. You know, and the record doesn't show, but you have to continue to talk about growth. Where are we getting better, where are the moments that we can continue to improve and how do we improve individually, but also as a collective. And the poise that he's shown in these games because of the film that you watch, the walk-throughs that you have, the details that you have, little small details of everything. You have to just continue to focus on that and as as you do those details better and right, now the results can start to come."
+
+[https://www.youtube.com/watch?v=aY6OQZmBric&t=961s](https://www.youtube.com/watch?v=aY6OQZmBric&t=961s)
+
+<small>[Clip it](presserclips://clip?v=aY6OQZmBric&t=961&q=10) · [Send to Slack](presserclips://clip?v=aY6OQZmBric&t=961&q=10&slack=1)</small>
 
 ---
 
@@ -718,6 +1050,54 @@ Chris Finch: "Just trying to keep him as fresh as possible and just activate him
 
 ---
 
+## Kel'el Ware Postgame Media Availability | 12.23.26 — *Milwaukee Bucks*
+
+Source: [https://www.youtube.com/watch?v=ro3a6tFuE1s](https://www.youtube.com/watch?v=ro3a6tFuE1s)
+
+_Speakers identified: Kel'el Ware_
+
+**1. Kel'el Ware — "I feel like just staying aggressive, and also giving credit to my teammates for being able to find me" — Kel'el Ware on his aggressive play and team chemistry** [00:04](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=4s)
+
+Kel'el Ware: "I feel like just staying aggressive, and also giving credit to my teammates for being able to find me on some of the possessions. In the second half, just going to go challenge more shots, try to be more effective at the rim."
+
+[https://www.youtube.com/watch?v=ro3a6tFuE1s&t=4s](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=4s)
+
+<small>[Clip it](presserclips://clip?v=ro3a6tFuE1s&t=4&q=1) · [Send to Slack](presserclips://clip?v=ro3a6tFuE1s&t=4&q=1&slack=1)</small>
+
+**2. Kel'el Ware — "Probably setting up the defenders better to come off or just actually using the screen" — Kel'el Ware on improving team defensive execution and screen usage** [00:27](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=27s)
+
+Kel'el Ware: "There are always some situations or scenarios where you can do better. Probably setting up the defenders better to come off or just actually using the screen. There are different things, but it's kind of things where you just learn from and you go to the next."
+
+[https://www.youtube.com/watch?v=ro3a6tFuE1s&t=27s](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=27s)
+
+<small>[Clip it](presserclips://clip?v=ro3a6tFuE1s&t=27&q=2) · [Send to Slack](presserclips://clip?v=ro3a6tFuE1s&t=27&q=2&slack=1)</small>
+
+**3. Kel'el Ware — "I feel like I could have done a better job in the paint, just stopping that presence down there" — Kel'el Ware on defensive lapses and paint protection** [01:10](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=70s)
+
+Kel'el Ware: "We are not going to make every shot. The other team is not going to make every shot either. But I feel like it's on me too, just to do a better job in the paint. **Bones Hyland** was making threes, so I feel like I could have done a better job in the paint, just stopping that presence down there, but I take the blame for that."
+
+[https://www.youtube.com/watch?v=ro3a6tFuE1s&t=70s](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=70s)
+
+<small>[Clip it](presserclips://clip?v=ro3a6tFuE1s&t=70&q=3) · [Send to Slack](presserclips://clip?v=ro3a6tFuE1s&t=70&q=3&slack=1)</small>
+
+**4. Kel'el Ware — "Just get to my spots and get to the things that I've been able to do" — Kel'el Ware on his approach to defending Rudy Gobert** [01:36](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=96s)
+
+Kel'el Ware: "I just see it as a regular defender. Just get to my spots and get to the things that I've been able to do that I've been working on. I'm tall as well, so just being able to stick to my game and continue to just play aggressive offensively."
+
+[https://www.youtube.com/watch?v=ro3a6tFuE1s&t=96s](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=96s)
+
+<small>[Clip it](presserclips://clip?v=ro3a6tFuE1s&t=96&q=4) · [Send to Slack](presserclips://clip?v=ro3a6tFuE1s&t=96&q=4&slack=1)</small>
+
+**5. Kel'el Ware — "My rookie year was a lot of growing experiences and just being able to learn from it" — Kel'el Ware on his growth since his rookie season** [02:15](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=135s)
+
+Kel'el Ware: "My rookie year was a lot of growing experiences and just being able to learn from it and taking it on to the next, taking it on to the second year. Learn from things in my second year and try to take it into this year. I'm still learning things in my third year, so just still getting used to a lot of things."
+
+[https://www.youtube.com/watch?v=ro3a6tFuE1s&t=135s](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=135s)
+
+<small>[Clip it](presserclips://clip?v=ro3a6tFuE1s&t=135&q=5) · [Send to Slack](presserclips://clip?v=ro3a6tFuE1s&t=135&q=5&slack=1)</small>
+
+---
+
 ## Will Hardy talks about Ace, individual player skill sets, physicality vs. Knicks — *Utah Jazz*
 
 Source: [https://www.youtube.com/watch?v=tEdi9vCHVMU](https://www.youtube.com/watch?v=tEdi9vCHVMU)
@@ -755,6 +1135,70 @@ Will Hardy: "I think our focus was really high. There have been moments where we
 [https://www.youtube.com/watch?v=tEdi9vCHVMU&t=168s](https://www.youtube.com/watch?v=tEdi9vCHVMU&t=168s)
 
 <small>[Clip it](presserclips://clip?v=tEdi9vCHVMU&t=168&q=4) · [Send to Slack](presserclips://clip?v=tEdi9vCHVMU&t=168&q=4&slack=1)</small>
+
+---
+
+## Cavs at Wizards | Donovan Mitchell & Jarrett Allen Post Game | 12.23.2026 — *Cleveland Cavaliers*
+
+Source: [https://www.youtube.com/watch?v=tPmwIVk5nVQ](https://www.youtube.com/watch?v=tPmwIVk5nVQ)
+
+_Speakers identified: Donovan Mitchell, Jarrett Allen_
+
+**1. Donovan Mitchell — "He was dominant. We knew from the beginning, his first two labs, starting the game off with a poster" — Donovan Mitchell on Jarrett Allen's dominant performance against the Wizards** [00:37](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=37s)
+
+Donovan Mitchell: "He was dominant. We knew from the beginning, his first two labs, starting the game off with a poster always helps, right? But on both sides of the ball, he's loud, he's communicative as he always is. For us, just kind of following his lead defensively, and he was a big spark for us."
+
+[https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=37s](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=37s)
+
+<small>[Clip it](presserclips://clip?v=tPmwIVk5nVQ&t=37&q=1) · [Send to Slack](presserclips://clip?v=tPmwIVk5nVQ&t=37&q=1&slack=1)</small>
+
+**2. Donovan Mitchell — "To see him find a way to make the offense easier for everybody is truly, truly impressive." — Donovan Mitchell on James Harden's historic assist milestone** [00:58](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=58s)
+
+Donovan Mitchell: "The best part about it is seeing how he's able to still do it at the age he's doing it. To see him find a way to make the offense easier for everybody is truly, truly impressive. It's different. Obviously, having played against him in his prime, y'all know what I mean, like when he was MVP and whatnot, to see that and to see him still be effective and still find ways to get guys involved is truly, truly impressive."
+
+[https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=58s](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=58s)
+
+<small>[Clip it](presserclips://clip?v=tPmwIVk5nVQ&t=58&q=2) · [Send to Slack](presserclips://clip?v=tPmwIVk5nVQ&t=58&q=2&slack=1)</small>
+
+**3. Donovan Mitchell — "The past three games, it's been just process-oriented and starting to, but the biggest thing is it tests your mental" — Donovan Mitchell on the team's recent process-oriented turnaround** [01:44](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=104s)
+
+Donovan Mitchell: "The past three games, it's been just process-oriented and starting to, but the biggest thing is it tests your mental of how many times are you going to keep doing the same thing the right way, even if it's not working, even though you know it's the right thing. How many times are you going to keep doing it? I think these three games are a testament to that. We're figuring things out."
+
+[https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=104s](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=104s)
+
+<small>[Clip it](presserclips://clip?v=tPmwIVk5nVQ&t=104&q=3) · [Send to Slack](presserclips://clip?v=tPmwIVk5nVQ&t=104&q=3&slack=1)</small>
+
+**4. Donovan Mitchell — "You can tell he's still figuring things out but in a positive way." — Donovan Mitchell on the development of Emoni Bates and George** [03:38](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=218s)
+
+Donovan Mitchell: "**Emoni Bates** and **Keshon George**, you can tell he's still figuring things out but in a positive way. I watched him and **Mickael Brown** go at it when they were against Brooklyn. You just watch him against take certain matchups. Tonight he took a James matchup then guarded me. So a lot of respect to him there. He's going to be really talented for a long time. And then **Keshon George**, he is really good. He's taking a step. He's the more surprising one because I didn't really know of him. I think the biggest thing that I respect about him is like three quarters he finds his way, then that fourth quarter he flips the switch. And that's something that when you have a **Trey Young**, when you have an **Anthony Davis**, you have a number one pick on your team, for him to have that role is impressive."
+
+[https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=218s](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=218s)
+
+<small>[Clip it](presserclips://clip?v=tPmwIVk5nVQ&t=218&q=4) · [Send to Slack](presserclips://clip?v=tPmwIVk5nVQ&t=218&q=4&slack=1)</small>
+
+**5. Jarrett Allen — "There's just a good vibe about this city. You go out, you see all the historical sites" — Jarrett Allen on the atmosphere and arena in Washington** [05:12](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=312s)
+
+Jarrett Allen: "There's just a good vibe about this city. You go out, you see all the historical sites, and then you see the new parts of DC as well. And I just like this arena. I think it's a very well-done arena."
+
+[https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=312s](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=312s)
+
+<small>[Clip it](presserclips://clip?v=tPmwIVk5nVQ&t=312&q=5) · [Send to Slack](presserclips://clip?v=tPmwIVk5nVQ&t=312&q=5&slack=1)</small>
+
+**6. Jarrett Allen — "It's an incredible legacy that he's leaving behind. Top player, Hall of Famer, he has all the accolades" — Jarrett Allen on James Harden's legacy and professionalism** [05:32](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=332s)
+
+Jarrett Allen: "It's an incredible legacy that he's leaving behind. Top player, Hall of Famer, he has all the accolades that any kid growing up would want. And kudos to him for being professional and doing it the right way."
+
+[https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=332s](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=332s)
+
+<small>[Clip it](presserclips://clip?v=tPmwIVk5nVQ&t=332&q=6) · [Send to Slack](presserclips://clip?v=tPmwIVk5nVQ&t=332&q=6&slack=1)</small>
+
+**7. Jarrett Allen — "I think the message is that we're finding things that work for us, we're finding ways to win" — Jarrett Allen on the team's message heading into the break** [06:08](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=368s)
+
+Jarrett Allen: "I think the message is that we're finding things that work for us, we're finding ways to win the game, we're finding ways to get everybody involved, and that should be the thing that we should focus on going forward. I think we still need to work on our defensive effort in a lot of areas, but still on the offensive end, when we got that cleaned up, we look unstoppable."
+
+[https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=368s](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=368s)
+
+<small>[Clip it](presserclips://clip?v=tPmwIVk5nVQ&t=368&q=7) · [Send to Slack](presserclips://clip?v=tPmwIVk5nVQ&t=368&q=7&slack=1)</small>
 
 ---
 
