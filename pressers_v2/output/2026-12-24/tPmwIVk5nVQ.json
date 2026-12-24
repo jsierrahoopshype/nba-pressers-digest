@@ -10,20 +10,19 @@
       "speaker": "Donovan Mitchell",
       "speakers": [],
       "timestamp": "00:37",
-      "summary_phrase": "Donovan Mitchell on Jarrett Allen's dominant performance against the Wizards",
+      "summary_phrase": "Donovan Mitchell praises Jarrett Allen's dominant performance and defensive communication",
       "names_mentioned": [
         "Jarrett Allen"
       ],
-      "excerpt": "He was dominant. We knew from the beginning, his first two labs, starting the game off with a poster",
-      "quote": "He was dominant. We knew from the beginning, his first two labs, starting the game off with a poster always helps, right? But on both sides of the ball, he's loud, he's communicative as he always is. For us, just kind of following his lead defensively, and he was a big spark for us.",
+      "excerpt": "He was dominant. On both sides of the ball, he's loud, he's communicative, as he always is.",
+      "quote": "He was dominant. We knew from the beginning, his first two lobs, starting the game off with a poster always helps. But on both sides of the ball, he's loud, he's communicative, as he always is. And I think for us, just kind of following his lead defensively and he was a big spark for us.",
       "verbatim_original_language": "",
-      "text_blocks": [],
       "start_seconds": 37,
-      "end_seconds": 58,
+      "end_seconds": 59,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 3,
-      "social_post": "Donovan Mitchell praised Jarrett Allen for his dominant performance against the Wizards saying he was a big spark for the team on both sides of the ball",
+      "social_score": 2,
+      "social_post": "Donovan Mitchell on Jarrett Allen after tonight's win: He was dominant. We knew from the beginning, his first two lobs, starting the game off with a poster always helps. He was a big spark for us.",
       "team": "Cleveland Cavaliers",
       "structured": {
         "speaker_role": "player",
@@ -31,13 +30,12 @@
           "Jarrett Allen"
         ],
         "teams": [
-          "CLE",
-          "WAS"
+          "CLE"
         ],
         "topics": [
           "teammates"
         ],
-        "context": "Donovan Mitchell discusses Jarrett Allen's performance following the Cavaliers' victory over the Wizards.",
+        "context": "Donovan Mitchell discusses Jarrett Allen's performance and defensive leadership following the Cavaliers' game against the Wizards.",
         "best": false,
         "prompt": "47544341"
       }
@@ -47,22 +45,21 @@
       "speaker": "Donovan Mitchell",
       "speakers": [],
       "timestamp": "00:58",
-      "summary_phrase": "Donovan Mitchell on James Harden's historic assist milestone",
+      "summary_phrase": "Donovan Mitchell on James Harden's historic career and playmaking ability",
       "names_mentioned": [
         "James Harden",
         "A. Thomas",
         "Laron James"
       ],
-      "excerpt": "To see him find a way to make the offense easier for everybody is truly, truly impressive.",
-      "quote": "The best part about it is seeing how he's able to still do it at the age he's doing it. To see him find a way to make the offense easier for everybody is truly, truly impressive. It's different. Obviously, having played against him in his prime, y'all know what I mean, like when he was MVP and whatnot, to see that and to see him still be effective and still find ways to get guys involved is truly, truly impressive.",
+      "excerpt": "To see him find a way to make the offense easier for everybody is truly impressive.",
+      "quote": "James Harden tonight passes A. Thomas, he moves into the top 10 all-time assists. Now he joins Laron James as just one of two players top 10 in assists and scoring. The best part about it is seeing how he's able to still do it at the age he's doing it. To see him find a way to make the offense easier for everybody is truly impressive. It's different, and obviously having played against him in his prime, to see that and to see him still be effective and still find ways to get guys involved is truly impressive.",
       "verbatim_original_language": "",
-      "text_blocks": [],
       "start_seconds": 58,
-      "end_seconds": 89,
+      "end_seconds": 96,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 5,
-      "social_post": "Donovan Mitchell on James Harden reaching a historic assist milestone saying it is truly impressive to see him still find ways to make the offense easier for everybody",
+      "social_post": "Donovan Mitchell on James Harden moving into the top 10 all-time assists: To see him find a way to make the offense easier for everybody is truly impressive. It is different, and to see him still be effective is truly impressive.",
       "team": "Cleveland Cavaliers",
       "structured": {
         "speaker_role": "player",
@@ -71,10 +68,10 @@
         ],
         "teams": [
           "CLE",
-          "LAC"
+          "WAS"
         ],
         "topics": [],
-        "context": "Donovan Mitchell shares his thoughts on James Harden reaching a career assist milestone.",
+        "context": "Donovan Mitchell comments on James Harden reaching a career milestone for all-time assists during the post-game media availability.",
         "best": false,
         "prompt": "47544341"
       }
@@ -82,20 +79,33 @@
     {
       "rank": 3,
       "speaker": "Donovan Mitchell",
-      "speakers": [],
+      "speakers": [
+        "Unidentified reporter",
+        "Donovan Mitchell"
+      ],
       "timestamp": "01:44",
-      "summary_phrase": "Donovan Mitchell on the team's recent process-oriented turnaround",
+      "summary_phrase": "Donovan Mitchell reflects on the team's recent process-oriented approach",
       "names_mentioned": [],
-      "excerpt": "The past three games, it's been just process-oriented and starting to, but the biggest thing is it tests your mental",
-      "quote": "The past three games, it's been just process-oriented and starting to, but the biggest thing is it tests your mental of how many times are you going to keep doing the same thing the right way, even if it's not working, even though you know it's the right thing. How many times are you going to keep doing it? I think these three games are a testament to that. We're figuring things out.",
+      "excerpt": "I think these three games are a testament to that.",
+      "quote": "",
       "verbatim_original_language": "",
-      "text_blocks": [],
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "It tests your mental of how many times you're going to keep doing the same thing the right way, even if it's not working, even though you know it's the right thing. How many times you're going to keep doing it?"
+        },
+        {
+          "speaker": "Donovan Mitchell",
+          "text": "I think these three games are a testament to that. We're figuring things out and unfortunately we have three days off, but we get a break and then get right back to it."
+        }
+      ],
+      "reporter_split": true,
       "start_seconds": 104,
       "end_seconds": 132,
       "speaker_confidence": "named",
-      "news_score": 5,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Donovan Mitchell says the Cavs recent success is a testament to their mental toughness and commitment to doing things the right way even when it is not working",
+      "social_post": "Donovan Mitchell on the Cavs recent process: It tests your mental of how many times you are going to keep doing the same thing the right way, even if it is not working. I think these three games are a testament to that.",
       "team": "Cleveland Cavaliers",
       "structured": {
         "speaker_role": "player",
@@ -104,7 +114,7 @@
           "CLE"
         ],
         "topics": [],
-        "context": "Donovan Mitchell reflects on the team's recent performance and commitment to their process.",
+        "context": "Donovan Mitchell reflects on the team's mental approach and process over the last three games.",
         "best": false,
         "prompt": "47544341"
       }
@@ -113,45 +123,36 @@
       "rank": 4,
       "speaker": "Donovan Mitchell",
       "speakers": [],
-      "timestamp": "03:38",
-      "summary_phrase": "Donovan Mitchell on the development of Emoni Bates and George",
+      "timestamp": "03:39",
+      "summary_phrase": "Donovan Mitchell on the development of AJ and Keishon George",
       "names_mentioned": [
-        "Emoni Bates",
-        "George",
-        "Mickael Brown",
-        "Keshon George",
-        "Trey Young",
-        "Anthony Davis"
+        "AJ",
+        "Keishon George",
+        "Michael Brown",
+        "James"
       ],
-      "excerpt": "You can tell he's still figuring things out but in a positive way.",
-      "quote": "Emoni Bates and Keshon George, you can tell he's still figuring things out but in a positive way. I watched him and Mickael Brown go at it when they were against Brooklyn. You just watch him against take certain matchups. Tonight he took a James matchup then guarded me. So a lot of respect to him there. He's going to be really talented for a long time. And then Keshon George, he is really good. He's taking a step. He's the more surprising one because I didn't really know of him. I think the biggest thing that I respect about him is like three quarters he finds his way, then that fourth quarter he flips the switch. And that's something that when you have a Trey Young, when you have an Anthony Davis, you have a number one pick on your team, for him to have that role is impressive.",
+      "excerpt": "Keishon George, he's really good. He's taking a step. He's the more surprising one.",
+      "quote": "AJ, I kind of knew, being from the New England area, I kind of knew of AJ. To see him be this is not shocking. I know he was always a competitor, athletic, wants to guard. He's still figuring things out but in a positive way. I watched him and Michael Brown go at it when they were against Brooklyn. Keishon George, he is really good. He's taking a step. He's the more surprising one because I didn't really know of him. I think the biggest thing that I respect about him is three quarters he finds his way, then that fourth quarter he flips the switch. When you have a Trey Young, when you have an Anthony Davis, you have a number one pick on your team, for him to have that role is impressive.",
       "verbatim_original_language": "",
-      "text_blocks": [],
-      "start_seconds": 218,
-      "end_seconds": 276,
+      "start_seconds": 219,
+      "end_seconds": 271,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 4,
-      "social_post": "Donovan Mitchell is impressed by rookie Keshon George saying he is the more surprising one because he flips the switch in the fourth quarter",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Donovan Mitchell on Keishon George: He is really good. He is taking a step. The biggest thing that I respect about him is three quarters he finds his way, then that fourth quarter he flips the switch.",
       "team": "Cleveland Cavaliers",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "Emoni Bates",
-          "Keshon George",
-          "Mickael Brown",
-          "Trey Young",
-          "Anthony Davis"
+          "AJ Dybantsa",
+          "Keishon George"
         ],
         "teams": [
           "CLE",
-          "BKN",
           "WAS"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Donovan Mitchell evaluates the development and play of younger players Emoni Bates and Keshon George.",
+        "topics": [],
+        "context": "Donovan Mitchell shares his thoughts on the development and play of younger players AJ and Keishon George.",
         "best": false,
         "prompt": "47544341"
       }
@@ -160,53 +161,21 @@
       "rank": 5,
       "speaker": "Jarrett Allen",
       "speakers": [],
-      "timestamp": "05:12",
-      "summary_phrase": "Jarrett Allen on the atmosphere and arena in Washington",
-      "names_mentioned": [],
-      "excerpt": "There's just a good vibe about this city. You go out, you see all the historical sites",
-      "quote": "There's just a good vibe about this city. You go out, you see all the historical sites, and then you see the new parts of DC as well. And I just like this arena. I think it's a very well-done arena.",
-      "verbatim_original_language": "",
-      "text_blocks": [],
-      "start_seconds": 312,
-      "end_seconds": 328,
-      "speaker_confidence": "named",
-      "news_score": 2,
-      "social_score": 3,
-      "social_post": "Jarrett Allen shares his thoughts on playing in Washington saying there is a good vibe about the city and he really likes the arena",
-      "team": "Cleveland Cavaliers",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "CLE",
-          "WAS"
-        ],
-        "topics": [],
-        "context": "Jarrett Allen shares his impressions of Washington D.C. and the Wizards' arena.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 6,
-      "speaker": "Jarrett Allen",
-      "speakers": [],
       "timestamp": "05:32",
-      "summary_phrase": "Jarrett Allen on James Harden's legacy and professionalism",
+      "summary_phrase": "Jarrett Allen on James Harden's historic milestone",
       "names_mentioned": [
         "James Harden",
-        "LeBron James"
+        "LeBron"
       ],
-      "excerpt": "It's an incredible legacy that he's leaving behind. Top player, Hall of Famer, he has all the accolades",
-      "quote": "It's an incredible legacy that he's leaving behind. Top player, Hall of Famer, he has all the accolades that any kid growing up would want. And kudos to him for being professional and doing it the right way.",
+      "excerpt": "It's an incredible legacy that he's leaving behind. Top player, Hall of Famer.",
+      "quote": "It's an incredible legacy that he's leaving behind. Top player, Hall of Famer. He has all the accolades that any kid growing up would want. Kudos to him for being professional and doing it the right way.",
       "verbatim_original_language": "",
-      "text_blocks": [],
       "start_seconds": 332,
-      "end_seconds": 347,
+      "end_seconds": 346,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 3,
-      "social_post": "Jarrett Allen on James Harden legacy saying it is an incredible career and giving him kudos for being professional and doing it the right way",
+      "social_post": "Jarrett Allen on James Harden reaching a historic milestone: It is an incredible legacy that he is leaving behind. Top player, Hall of Famer. Kudos to him for being professional and doing it the right way.",
       "team": "Cleveland Cavaliers",
       "structured": {
         "speaker_role": "player",
@@ -215,31 +184,30 @@
         ],
         "teams": [
           "CLE",
-          "LAC"
+          "WAS"
         ],
         "topics": [],
-        "context": "Jarrett Allen comments on the professional legacy of James Harden.",
+        "context": "Jarrett Allen offers his perspective on James Harden's career legacy after the veteran reached an assist milestone.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 7,
+      "rank": 6,
       "speaker": "Jarrett Allen",
       "speakers": [],
-      "timestamp": "06:08",
-      "summary_phrase": "Jarrett Allen on the team's message heading into the break",
+      "timestamp": "06:01",
+      "summary_phrase": "Jarrett Allen on the team's defensive focus heading into the break",
       "names_mentioned": [],
-      "excerpt": "I think the message is that we're finding things that work for us, we're finding ways to win",
-      "quote": "I think the message is that we're finding things that work for us, we're finding ways to win the game, we're finding ways to get everybody involved, and that should be the thing that we should focus on going forward. I think we still need to work on our defensive effort in a lot of areas, but still on the offensive end, when we got that cleaned up, we look unstoppable.",
+      "excerpt": "We still need to work on our defensive effort in a lot of areas.",
+      "quote": "I think the message is that we're finding things that work for us. We're finding ways to win the game, we're finding ways to get everybody involved, and that should be the thing that we should focus on going forward. I think we still need to work on our defensive effort in a lot of areas, but still on the offensive end when we got that cleaned up, we look unstoppable.",
       "verbatim_original_language": "",
-      "text_blocks": [],
-      "start_seconds": 368,
-      "end_seconds": 395,
+      "start_seconds": 361,
+      "end_seconds": 388,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Jarrett Allen says the Cavs are finding ways to win and when they get their defensive effort cleaned up they look unstoppable",
+      "social_post": "Jarrett Allen on the Cavs offense: I think we still need to work on our defensive effort in a lot of areas, but still on the offensive end when we got that cleaned up, we look unstoppable.",
       "team": "Cleveland Cavaliers",
       "structured": {
         "speaker_role": "player",
@@ -248,7 +216,36 @@
           "CLE"
         ],
         "topics": [],
-        "context": "Jarrett Allen discusses the team's focus and areas for improvement heading into the break.",
+        "context": "Jarrett Allen discusses the team's focus on defensive effort and offensive execution heading into the break.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jarrett Allen",
+      "speakers": [],
+      "timestamp": "06:40",
+      "summary_phrase": "Jarrett Allen on overcoming early season struggles through trust",
+      "names_mentioned": [],
+      "excerpt": "Just trusting each other. We know that we're better than we were at the beginning of the season.",
+      "quote": "Just trusting each other. We know that we're better than we were at the beginning of the season. I think with teams, if they don't stick together in the toughest moments, you can't make it at the best moments.",
+      "verbatim_original_language": "",
+      "start_seconds": 400,
+      "end_seconds": 415,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jarrett Allen on the team's growth: Just trusting each other. We know that we are better than we were at the beginning of the season. If they do not stick together in the toughest moments, you cannot make it at the best moments.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen explains the importance of team trust and cohesion in overcoming early season struggles.",
         "best": false,
         "prompt": "47544341"
       }
@@ -264,7 +261,7 @@
   "channel_team": "Cleveland Cavaliers",
   "published": "2026-12-24T04:03:40Z",
   "duration_seconds": 419,
-  "processed_at": "2026-12-24T04:28:13Z",
+  "processed_at": "2026-12-24T04:56:24Z",
   "run_id": "2026-12-24-overnight",
   "is_one_off": false
 }

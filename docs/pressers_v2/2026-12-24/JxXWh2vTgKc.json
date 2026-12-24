@@ -1,0 +1,109 @@
+{
+  "video_title": "Jamal Shead | Post Game at Grizzlies | December 23, 2026",
+  "speakers_seen": [
+    "Jamal Shead"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamal Shead",
+      "timestamp": "00:05",
+      "summary_phrase": "Jamal Shead on Memphis Grizzlies' length and depth",
+      "names_mentioned": [],
+      "excerpt": "I think their length and, you know, they're just they had a lot of bodies.",
+      "quote": "I think their length and, you know, they're just they had a lot of bodies. I think everybody that was on their injury report came back and, you know, ready to play and available. So they had their whole team and they were just very aggressive with us knowing that we're on a back-to-back and we're down a couple bodies, but also their length was a real factor tonight.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamal Shead credits the Grizzlies depth and length for the loss, noting that Memphis having their full roster available against a shorthanded Raptors team on a back to back made a real difference tonight.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "MEM"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jamal Shead discusses the challenges posed by the Memphis Grizzlies' depth and the return of their injured players during a post-game interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamal Shead",
+      "timestamp": "00:31",
+      "summary_phrase": "Jamal Shead assesses Raptors' performance against Memphis",
+      "names_mentioned": [],
+      "excerpt": "I think we did things good, did a lot of things bad.",
+      "quote": "I think we did things good, did a lot of things bad. We weren't necessarily ourselves, but when a team shoots that good from the field, it's hard to keep up with that. I think they had an amazing night, shout out to them. But I think that them making as many shots as they did and them pushing the pace and having fresh bodies, it kind of affected us tonight.",
+      "text_blocks": [],
+      "start_seconds": 31,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamal Shead on the Raptors loss to Memphis: We were not necessarily ourselves, but when a team shoots that good from the field it is hard to keep up with that.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Jamal Shead reflects on the Raptors' performance and the impact of the Grizzlies' high shooting percentage in their recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamal Shead",
+      "timestamp": "01:05",
+      "summary_phrase": "Jamal Shead on defensive improvements needed for Toronto",
+      "names_mentioned": [],
+      "excerpt": "Just on the defensive side, just staying in front of the ball a little better.",
+      "quote": "Just on the defensive side, just staying in front of the ball a little better and getting a lot more stops. I know that we did contest really well and they made some tough shots, but I feel like we could have just did a little bit more on defense, but you know, that's what comes with it. But I think for the most part, we tried to play really hard and we tried to stay in front of the ball and we tried to play our defense, it just didn't go our way tonight.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jamal Shead says the Raptors need to focus on staying in front of the ball and getting more stops defensively after struggling to contain the Grizzlies tonight.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jamal Shead identifies areas for defensive improvement following the Raptors' loss to the Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "JxXWh2vTgKc",
+  "url": "https://www.youtube.com/watch?v=JxXWh2vTgKc",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-24T04:37:55Z",
+  "duration_seconds": 88,
+  "processed_at": "2026-12-24T04:55:45Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

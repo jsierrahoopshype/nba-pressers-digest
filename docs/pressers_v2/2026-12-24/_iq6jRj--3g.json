@@ -1,0 +1,186 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Post Game at Grizzlies| December 23, 2026",
+  "speakers_seen": [
+    "Jamal Shead",
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamal Shead",
+      "timestamp": "00:00",
+      "summary_phrase": "Jamal Shead on Memphis Grizzlies' physical length and depth",
+      "names_mentioned": [],
+      "excerpt": "I think their length and, you know, they're just they had a lot of bodies.",
+      "quote": "I think their length and, you know, they're just they had a lot of bodies. I think everybody that was on their injury report came back and you know were ready to play and available so they had their whole team and they were just very aggressive with us knowing that we're on a back-to-back and we're kind of down a couple bodies but also their length was a real factor tonight.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamal Shead credits the Grizzlies depth and length for the Raptors loss tonight noting that their size was a real factor against a shorthanded Toronto squad on the second night of a back to back",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Jamal Shead discusses the challenges posed by the Memphis Grizzlies' physical length and depth during the post-game media availability.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "JxXWh2vTgKc",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamal Shead",
+      "timestamp": "01:05",
+      "summary_phrase": "Jamal Shead on defensive improvements needed after loss",
+      "names_mentioned": [],
+      "excerpt": "Just on the defensive side, just staying in front of the ball a little better.",
+      "quote": "Just on the defensive side, just staying in front of the ball a little better, getting getting a lot more stops. I know that we did contest really well and they made some tough shots, but I feel like we could have just did a little bit more on defense, but you know that's what comes with it. But I think that for the most part we tried to play really hard and we tried to stay in front of the ball and we tried to play our defense, it just didn't go our way tonight.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 102,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jamal Shead says the Raptors need to focus on staying in front of the ball and getting more stops defensively after tonight's loss to Memphis",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jamal Shead reflects on the team's defensive performance and the need for better execution after the loss to Memphis.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "JxXWh2vTgKc",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:33",
+      "summary_phrase": "Darko Rajakovic on Grizzlies' energy and shooting performance",
+      "names_mentioned": [],
+      "excerpt": "From the jump, from the start, they had more energy, they had more pop.",
+      "quote": "From the jump, from the start, they had more energy, they had more pop, they were dictating on both ends of the floor and early in the game they got really hot shooting from the three-point line and they stayed hot during the whole game, made 22 threes and with their size and ability to roll to the rim, they were like constantly presenting a threat at the rim and like we had to overhelp to protect the paint and just open up a lot of shots for for them tonight.",
+      "text_blocks": [],
+      "start_seconds": 93,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says the Grizzlies dictated the game from the start with their energy and shooting noting that Memphis made 22 threes and forced the Raptors to overhelp on defense",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic analyzes how the Memphis Grizzlies' energy and three-point shooting dictated the flow of the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "ENWsnB0HwiE",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:07",
+      "summary_phrase": "Darko Rajakovic on Grizzlies' physicality and transition defense",
+      "names_mentioned": [],
+      "excerpt": "They did a great job with their physicality. They're a physical team, they put hands on us.",
+      "quote": "They did a great job with their physicality. They're a physical team, they put hands on us and they slowed us down, they did not allow us to get in transition. You know, the game ended up, we had 18 turnovers, we scored only 17 points out of that and we had 19 turnovers but they scored 38 points. They were able to get out in transition and to make a lot of threes in those those possessions after after live ball turnovers.",
+      "text_blocks": [],
+      "start_seconds": 127,
+      "end_seconds": 159,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic points to the turnover battle as a key factor in tonight's loss noting that the Grizzlies scored 38 points off Toronto's 19 turnovers",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic explains how the Grizzlies' physicality and transition scoring off turnovers impacted the Raptors' performance.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "ENWsnB0HwiE",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:37",
+      "summary_phrase": "Darko Rajakovic on team needing rest and reset",
+      "names_mentioned": [],
+      "excerpt": "I think the most important thing right now is to disconnect for a moment over here.",
+      "quote": "I think the most important thing right now is to disconnect for a moment over here and to recharge. We need energy, we need guys to come back with super edge and to be ready for Orlando. We're heading in a small over here break for for Christmas before we play Orlando. Merry Christmas to everybody and we got to come back with a lot more edge and be ready for Orlando.",
+      "text_blocks": [],
+      "start_seconds": 157,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic says the Raptors need to disconnect and recharge over the Christmas break before returning with more edge for their upcoming game against Orlando",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic emphasizes the need for the team to rest and reset during the Christmas break before their next game against Orlando.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "ENWsnB0HwiE",
+        "rank": 3
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "_iq6jRj--3g",
+  "url": "https://www.youtube.com/watch?v=_iq6jRj--3g",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-24T04:51:40Z",
+  "duration_seconds": 194,
+  "processed_at": "2026-12-24T04:55:48Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

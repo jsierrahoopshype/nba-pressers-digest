@@ -1,0 +1,273 @@
+{
+  "video_title": "Dylan Harper on Preparing for Knicks Christmas Day Matchup",
+  "speakers_seen": [
+    "Dylan Harper",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dylan Harper",
+      "timestamp": "00:04",
+      "summary_phrase": "Dylan Harper on the team's poor start and lack of physicality",
+      "names_mentioned": [],
+      "excerpt": "I feel like we're taking shots in the beginning just to take shots.",
+      "quote": "I feel like we're taking shots in the beginning just to take shots. Obviously we miss shots and make shots. Our physicality wasn't there early. But at the end of the day, we can't start our games like that. All five of us who started felt responsible for that. It's a learning curve, but obviously we can't start like that again because us starting like that is not going to help us ever.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Dylan Harper on the Spurs poor start against the Knicks: Our physicality was not there early. All five of us who started felt responsible for that. We cannot start our games like that.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper discusses the team's poor start and lack of physicality during a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dylan Harper",
+      "timestamp": "00:45",
+      "summary_phrase": "Dylan Harper on the emotional weight of the recent loss",
+      "names_mentioned": [],
+      "excerpt": "That page is never going to be closed.",
+      "quote": "For me personally, that page is never going to be closed. I feel like that was a pretty big thing in my basketball life and my basketball journey. I'm definitely still not over it because I got to come back here all the time and hear it. So I'm definitely still not over it, and there's definitely still that competitive edge that I wish we would have pulled it out. But going into Friday, I think the whole team understands the assignment of what's in front of us.",
+      "text_blocks": [],
+      "start_seconds": 45,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Dylan Harper admits he is still not over a past tough loss: That page is never going to be closed. I feel like that was a pretty big thing in my basketball life and my basketball journey.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper reflects on the emotional impact of a recent loss and the team's focus on the upcoming game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dylan Harper",
+      "timestamp": "01:15",
+      "summary_phrase": "Dylan Harper on the development of teammate Taris",
+      "names_mentioned": [
+        "Taris"
+      ],
+      "excerpt": "He's just getting more comfortable. He's screening at a high level, rebounding at a high level.",
+      "quote": "He's just getting more comfortable. He's screening at a high level, rebounding at a high level, and he's just getting more comfortable with the sets and the team. The biggest thing for me is just to empower him to keep on going and play his game. He's going to make mistakes because we all make mistakes, we're not perfect, but just moving on to the next play.",
+      "text_blocks": [],
+      "start_seconds": 75,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dylan Harper on the development of teammate Taris: He is screening at a high level, rebounding at a high level, and he is just getting more comfortable with the sets and the team.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Taris"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dylan Harper comments on the development and comfort level of his teammate Taris.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dylan Harper",
+      "timestamp": "01:38",
+      "summary_phrase": "Dylan Harper on the significance of being home for the holidays",
+      "names_mentioned": [],
+      "excerpt": "We've been on the road non-stop, so being somewhere for a couple of days is cool.",
+      "quote": "We've been on the road non-stop, so being somewhere for a couple of days is cool. But also being home is an added plus to it. I probably wouldn't want to be anywhere else for the holidays.",
+      "text_blocks": [],
+      "start_seconds": 98,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Dylan Harper on being home for the holidays: We have been on the road non-stop, so being somewhere for a couple of days is cool. I probably would not want to be anywhere else for the holidays.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper shares his thoughts on being home for the holidays after a long road trip.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dylan Harper",
+      "timestamp": "02:03",
+      "summary_phrase": "Dylan Harper on his high school legacy and transition to the NBA",
+      "names_mentioned": [],
+      "excerpt": "That place holds a lot in my heart, obviously. I've been going there since I was eight years old.",
+      "quote": "That place holds a lot in my heart, obviously. I've been going there since I was eight years old. If I walk around a place, I have a memory of everywhere. I have at least one good memory and one bad memory. Getting my jersey retired at my high school is great, and that legacy is showing I never went to Bosco for any other reason other than I loved the school and I loved playing with my best friends.",
+      "text_blocks": [],
+      "start_seconds": 123,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Dylan Harper reflects on his high school legacy: Getting my jersey retired at my high school is great, and that legacy is showing I never went to Bosco for any other reason other than I loved the school.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper discusses his high school legacy and his emotional connection to his former school.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dylan Harper",
+      "timestamp": "02:58",
+      "summary_phrase": "Dylan Harper on feeling grown up in the NBA",
+      "names_mentioned": [],
+      "excerpt": "I feel like once I turn 21, I'm going to feel like an adult.",
+      "quote": "I'm still 20. I feel like once I turn 21, I'm going to feel like an adult. I can't really say, I'm still in the grand scheme of things a high teen, or flip the page, I'm a low 20 guy. I definitely don't feel like I've grown up. I feel like I'm just having fun and enjoying the process.",
+      "quote_text": "",
+      "text_blocks": [],
+      "start_seconds": 178,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Dylan Harper on adjusting to the NBA at age 20: I definitely do not feel like I have grown up. I feel like I am just having fun and enjoying the process.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper reflects on his age and his transition into adulthood while playing in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dylan Harper",
+      "timestamp": "03:30",
+      "summary_phrase": "Dylan Harper on facing the Knicks and his history with the organization",
+      "names_mentioned": [
+        "Carmelo Anthony",
+        "JR Smith"
+      ],
+      "excerpt": "The Knicks is a legendary organization. For me growing up, watching Carmelo Anthony and JR Smith.",
+      "quote": "The Knicks is a legendary organization. For me growing up, watching Carmelo Anthony and JR Smith, those people, playing in that stage was unbelievable. You can't hide from it, and one thing about me, I never shied away from that because you have to face it head-first in order to get past it and to move on. We're going to go into Friday with a little extra motivation.",
+      "text_blocks": [],
+      "start_seconds": 210,
+      "end_seconds": 236,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Dylan Harper on facing the Knicks: The Knicks is a legendary organization. You cannot hide from it, and one thing about me, I never shied away from that because you have to face it head-first in order to get past it.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Carmelo Anthony",
+          "JR Smith"
+        ],
+        "teams": [
+          "SAS",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Dylan Harper discusses his history with the Knicks organization and his memories of watching former players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Dylan Harper",
+      "timestamp": "04:28",
+      "summary_phrase": "Dylan Harper on the team's chemistry and growth",
+      "names_mentioned": [
+        "Tobias",
+        "Taris",
+        "Jacob",
+        "Carter"
+      ],
+      "excerpt": "We all have a chemistry and a bond that has grown tremendously since last summer.",
+      "quote": "We're all just growing. Obviously we have a couple injuries, but for the most part, for the guys that are playing, I feel like we all have a chemistry and a bond that has grown tremendously since last summer. With the add-ons of Tobias, Taris, Jacob, even Carter playing a lot more, it kind of gives us sort of that extra edge that we needed, and I feel like the chemistry is times ten.",
+      "text_blocks": [],
+      "start_seconds": 268,
+      "end_seconds": 296,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dylan Harper on the Spurs team chemistry: I feel like we all have a chemistry and a bond that has grown tremendously since last summer. It kind of gives us sort of that extra edge that we needed.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tobias",
+          "Taris",
+          "Jacob",
+          "Carter"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Dylan Harper discusses the team's chemistry and growth despite dealing with recent injuries.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "9xgHNlc6Oso",
+  "url": "https://www.youtube.com/watch?v=9xgHNlc6Oso",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-24T04:34:07Z",
+  "duration_seconds": 311,
+  "processed_at": "2026-12-24T04:56:02Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

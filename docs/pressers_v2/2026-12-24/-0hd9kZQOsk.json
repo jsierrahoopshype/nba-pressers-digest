@@ -7,22 +7,22 @@
     {
       "rank": 1,
       "speaker": "Tuomas Iisalo",
-      "timestamp": "01:09",
-      "summary_phrase": "Tuomas Iisalo on Cam Spencer's elite passing and vision",
+      "timestamp": "01:10",
+      "summary_phrase": "Tuomas Iisalo on Cam's passing and playmaking development",
       "names_mentioned": [
-        "Cam Spencer",
+        "Cam",
         "Isaiah"
       ],
-      "excerpt": "He found Isaiah three times I think tonight.",
+      "excerpt": "The passing just continues to stand out.",
       "quote": "",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
-          "text": "Cam obviously really good performance by him tonight and the passing just continues to stand out. What makes him so good at finding the bigs?"
+          "text": "Cam, obviously really good performance by him tonight."
         },
         {
           "speaker": "Tuomas Iisalo",
-          "text": "He found Isaiah three times I think tonight. He has kept adding to his passing package and to his skills. A lot of teams try to be more aggressive against him or at least step up, but he is very patient and I thought he did a really good job today of balancing it out. We didn't get really stuck in any actions, but we kept going to the next action and the next action and he knows that in this offense the ball is going to find him back."
+          "text": "The passing just continues to stand out. What makes him so good at finding the bigs? He has kept adding to his passing package and to his skills. A lot of teams try to be more aggressive against him, or at least step up, but he is very patient. I thought he did a really good job today of balancing it out. We didn't get really stuck in any actions, but we kept going to the next action. He knows that in this offense the ball is going to find him back. I thought he made great -- he is what we call aggressive and patient at the same time."
         }
       ],
       "speakers": [
@@ -30,26 +30,26 @@
         "Tuomas Iisalo"
       ],
       "reporter_split": true,
-      "start_seconds": 69,
-      "end_seconds": 113,
+      "start_seconds": 70,
+      "end_seconds": 115,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "Tuomas Iisalo on Cam Spencer's playmaking: He has kept adding to his passing package and skills. He is very patient and does a really good job of balancing it out.",
+      "social_post": "Tuomas Iisalo praises Cam for his development as a playmaker noting he is aggressive and patient at the same time while keeping the offense moving to the next action",
       "team": "Memphis Grizzlies",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
-          "Cam Spencer",
-          "Isaiah"
+          "Cam Spencer"
         ],
         "teams": [
-          "MEM"
+          "MEM",
+          "TOR"
         ],
         "topics": [
           "teammates"
         ],
-        "context": "Tuomas Iisalo discusses Cam Spencer's passing ability and his chemistry with teammates during the postgame press conference.",
+        "context": "Coach Tuomas Iisalo discusses the playmaking and passing development of Cam Spencer following the game against the Raptors.",
         "best": false,
         "prompt": "47544341"
       }
@@ -57,27 +57,30 @@
     {
       "rank": 2,
       "speaker": "Tuomas Iisalo",
-      "timestamp": "02:28",
-      "summary_phrase": "Tuomas Iisalo on the contagious nature of team shooting rhythm",
-      "names_mentioned": [],
-      "excerpt": "Can it be contagious where that rhythm spreads throughout the roster in terms of guys feeling it?",
-      "quote": "It is a make-or-miss league. Some nights the shots don't fall, but on a night like tonight when it is falling, can it be contagious where that rhythm spreads throughout the roster in terms of guys feeling it and getting the shots that they want? I do think so. Because guys are making those shots, I felt like we also already have a high level of trust in each other, but even more so looking for each other and finding whoever is open. Just finding that guy is something we had a little struggle with for a few games, but I think we found a much better balance last two games.",
+      "timestamp": "02:29",
+      "summary_phrase": "Tuomas Iisalo on team rhythm and trust in shooting",
+      "names_mentioned": [
+        "Jeremy"
+      ],
+      "excerpt": "because guys are making those shots, I felt like we also already have a high level of trust",
+      "quote": "Because guys are making those shots, I felt like we also already have a high level of trust in each other. But even more so, looking for each other and finding whoever is open. Just finding that guy, and that's something we had a little struggle with for a few games. But I think we found a much better balance the last two games, both in New Orleans where we weren't making those shots, but then today where we were making those shots. And then it obviously looks very difficult for the other team.",
       "text_blocks": [],
-      "start_seconds": 148,
-      "end_seconds": 191,
+      "start_seconds": 149,
+      "end_seconds": 185,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Tuomas Iisalo on the team's shooting rhythm: It is a make or miss league. When shots are falling, it becomes contagious because guys have a high level of trust in each other.",
+      "social_post": "Tuomas Iisalo says the team has found a much better balance in looking for the open man over the last two games which has made the offense look very difficult to defend",
       "team": "Memphis Grizzlies",
       "structured": {
         "speaker_role": "coach",
         "subjects": [],
         "teams": [
-          "MEM"
+          "MEM",
+          "NOP"
         ],
         "topics": [],
-        "context": "Tuomas Iisalo reflects on the team's shooting rhythm and the importance of trust in ball movement.",
+        "context": "Tuomas Iisalo reflects on the team's improved ball movement and trust in finding open teammates over the last two games.",
         "best": false,
         "prompt": "47544341"
       }
@@ -86,42 +89,29 @@
       "rank": 3,
       "speaker": "Tuomas Iisalo",
       "timestamp": "03:21",
-      "summary_phrase": "Tuomas Iisalo on sticking to rotation minutes despite hot play",
+      "summary_phrase": "Tuomas Iisalo on maintaining rotation minutes during high-level play",
       "names_mentioned": [],
-      "excerpt": "When everybody is doing it, it is simple, because also the next guy is able to step up.",
-      "quote": "",
-      "text_blocks": [
-        {
-          "speaker": "Unidentified reporter",
-          "text": "When a player is playing at a high level, how do you decide to stick to your rotational minutes versus taking a hot player out?"
-        },
-        {
-          "speaker": "Tuomas Iisalo",
-          "text": "When everybody is doing it, it is simple, because also the next guy is able to step up. Today wasn't such a difficult decision. We extended some of those runs just because guys were playing well and we had good combinations on the floor. Generally, that was one of the things we wanted to have on a second game, or them playing on a back-to-back, that we have always fresh legs and I think that is how we actually wore them down."
-        }
-      ],
-      "speakers": [
-        "Unidentified reporter",
-        "Tuomas Iisalo"
-      ],
-      "reporter_split": true,
+      "excerpt": "when everybody is doing it, it is simple, because also the next guy is able to step up",
+      "quote": "When everybody is doing it, it is simple, because also the next guy is able to step up. Today wasn't such a difficult decision. We extended some of those runs just because guys were -- we had good combinations on the floor. But generally, that was one of the things we wanted to have on a second game, or them playing on a back-to-back, that we have always fresh legs. And I think that's how we actually wore them down. Just everybody playing pretty in a similar way with similar effort, similar focus, and bringing it in. And then when you have everybody making shots, it's obviously a great feeling for the guys.",
+      "text_blocks": [],
       "start_seconds": 201,
-      "end_seconds": 242,
+      "end_seconds": 244,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Tuomas Iisalo on managing rotations during hot stretches: We extended some of those runs because guys were playing well. Having fresh legs was key to wearing them down.",
+      "social_post": "Tuomas Iisalo credits the team depth and ability to keep fresh legs on the floor for wearing down the opponent during their back to back",
       "team": "Memphis Grizzlies",
       "structured": {
         "speaker_role": "coach",
         "subjects": [],
         "teams": [
-          "MEM"
+          "MEM",
+          "TOR"
         ],
         "topics": [
           "coaching decisions"
         ],
-        "context": "Tuomas Iisalo explains his philosophy on managing player rotations and extending minutes for players who are performing well.",
+        "context": "Tuomas Iisalo explains his rotation strategy and the importance of maintaining fresh legs against the Raptors.",
         "best": false,
         "prompt": "47544341"
       }
@@ -130,28 +120,29 @@
       "rank": 4,
       "speaker": "Tuomas Iisalo",
       "timestamp": "04:15",
-      "summary_phrase": "Tuomas Iisalo on the process behind high field goal percentage",
+      "summary_phrase": "Tuomas Iisalo on process factors for high field goal percentage",
       "names_mentioned": [
         "Donovan Mitchell"
       ],
-      "excerpt": "We gave them several opportunities to make mistakes defensively, starting with the transition.",
-      "quote": "From a process standpoint, what are some of the factors that served as a catalyst for one of the single highest effective field goal percentage games in NBA history? I would say just finding the open man. I don't think we had a ton of contested shots today or even if they were contested, they did not disrupt the rhythm of the shot, so the speed of the release or the height of the release. When the defense plays it like that, it is really just an illusion that there is somebody there if you are able to shoot your normal shot. Because those passes were on time, on target, we gave them several opportunities to make mistakes defensively, starting with the transition. We had also extremely strong defense again for long stretches of the game where we were able to force turnovers, get on the break, finish there.",
+      "excerpt": "we gave them several opportunities to make mistakes defensively, starting with the transition",
+      "quote": "I would say just what I mentioned before, finding the open man. I don't think we had a ton of contested shots today. Or even if they were contested, they did not disrupt the rhythm of the shot, so the speed of the release or the height of the release. When the defense plays it like that, it's really just an illusion that there's somebody there. We gave them several opportunities to make mistakes defensively, starting with the transition. We had also extremely strong defense again for long stretches of the game where we were able to force turnovers, get on the break, finish there. I think we had 82% true shooting, which is pretty wild.",
       "text_blocks": [],
       "start_seconds": 255,
-      "end_seconds": 312,
+      "end_seconds": 300,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 2,
-      "social_post": "Tuomas Iisalo on the team's high field goal percentage: It comes down to finding the open man. When passes are on time and on target, it makes the defense look like an illusion.",
+      "social_post": "Tuomas Iisalo calls the team 82 percent true shooting performance pretty wild noting that the team did a great job of finding the open man and maintaining rhythm throughout the game",
       "team": "Memphis Grizzlies",
       "structured": {
         "speaker_role": "coach",
         "subjects": [],
         "teams": [
-          "MEM"
+          "MEM",
+          "TOR"
         ],
         "topics": [],
-        "context": "Tuomas Iisalo analyzes the factors that contributed to the team's high field goal percentage against the Raptors.",
+        "context": "Tuomas Iisalo analyzes the offensive process and defensive intensity that led to the team's high field goal percentage against the Raptors.",
         "best": false,
         "prompt": "47544341"
       }
@@ -167,7 +158,7 @@
   "channel_team": "Memphis Grizzlies",
   "published": "2026-12-24T04:03:11Z",
   "duration_seconds": 457,
-  "processed_at": "2026-12-24T04:28:24Z",
+  "processed_at": "2026-12-24T04:56:21Z",
   "run_id": "2026-12-24-overnight",
   "is_one_off": false
 }

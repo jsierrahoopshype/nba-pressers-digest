@@ -8,7 +8,7 @@
       "rank": 1,
       "speaker": "Jamahl Mosley",
       "timestamp": "11:39",
-      "summary_phrase": "Jamahl Mosley on the Thunder's rebounding and late-game execution",
+      "summary_phrase": "Jamahl Mosley on the Thunder's late-game rebounding and execution",
       "names_mentioned": [],
       "excerpt": "they came up with two gigantic rebounds on the stretch that end up leading to a tough two",
       "quote": "The rebounding down the stretch, they came up with two gigantic rebounds on the stretch that end up leading to a tough two and then a knockdown three on the back end after a timeout.",
@@ -17,8 +17,8 @@
       "end_seconds": 712,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 1,
-      "social_post": "Jamahl Mosley points to late game rebounding as the deciding factor in tonight's loss, noting the Thunder came up with two gigantic rebounds that led to crucial points.",
+      "social_score": 2,
+      "social_post": "Jamahl Mosley points to late game rebounding as the key factor in the loss to the Thunder noting they gave up two gigantic rebounds that led to crucial points down the stretch",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "coach",
@@ -28,7 +28,7 @@
           "OKC"
         ],
         "topics": [],
-        "context": "Head coach Jamahl Mosley discusses the Pelicans' late-game defensive execution against the Thunder.",
+        "context": "Jamahl Mosley discusses the Pelicans' late-game defensive execution and rebounding struggles against the Thunder.",
         "best": false,
         "prompt": "47544341"
       }
@@ -37,21 +37,21 @@
       "rank": 2,
       "speaker": "Jamahl Mosley",
       "timestamp": "12:00",
-      "summary_phrase": "Jamahl Mosley on containing Shai Gilgeous-Alexander",
+      "summary_phrase": "Defensive effort against Shai Gilgeous-Alexander and the Thunder",
       "names_mentioned": [
         "Shai Gilgeous-Alexander",
         "Bryce",
         "Herb"
       ],
       "excerpt": "Bryce and Herb did such a great job on him, making it tough, 16 shots, end up with 20 points",
-      "quote": "Shai, I think Bryce and Herb did such a great job on him, making it tough, 16 shots, end up with 20 points. It's just those other pieces, you know, Mark Daigneault ends up with 25, and in the first half, them, and Kane had it going a little bit, so I think those were the pieces of those guys that got them and kept them in the game early.",
+      "quote": "Shai, I think Bryce and Herb did such a great job on him, making it tough, 16 shots, end up with 20 points. It is just those other pieces. Mark Daigneault ends up with 25, and in the first half, Jalen Williams had it going a little bit, so I think those are the pieces of those guys that got them and kept them in the game early.",
       "text_blocks": [],
       "start_seconds": 720,
-      "end_seconds": 747,
+      "end_seconds": 746,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 2,
-      "social_post": "Jamahl Mosley credits Bryce and Herb for their defensive effort on Shai Gilgeous-Alexander, holding him to 20 points, but admits the team struggled to contain the rest of the Thunder roster.",
+      "social_score": 3,
+      "social_post": "Jamahl Mosley praised the defensive effort on Shai Gilgeous Alexander but noted that the team struggled to contain the other pieces of the Thunder roster in their loss",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "coach",
@@ -59,7 +59,8 @@
           "Shai Gilgeous-Alexander",
           "Bryce McGowens",
           "Herbert Jones",
-          "Mark Daigneault"
+          "Mark Daigneault",
+          "Jalen Williams"
         ],
         "teams": [
           "NOP",
@@ -75,17 +76,17 @@
       "rank": 3,
       "speaker": "Jamahl Mosley",
       "timestamp": "12:25",
-      "summary_phrase": "Jamahl Mosley on the team's need to improve defensive details",
+      "summary_phrase": "The team's need to improve on game-to-game details",
       "names_mentioned": [],
-      "excerpt": "we've got to just make sure that we tighten up on a lot of these details",
-      "quote": "We have a job to do every night. Every time you step on the NBA floor you got to be ready to compete. Nobody likes losing, not even a little bit, not in the slightest. So we've got to just make sure that we tighten up on a lot of these details, make sure that we're continuing to improve on the things that we know we need to do and get better at night in and night out.",
+      "excerpt": "we have a job to do every single night and every time you step on NBA floor",
+      "quote": "We have a job to do every single night and every time you step on NBA floor you got to be ready to compete. Nobody likes losing, not even a little bit, not in the slightest. So we have got to just make sure that we tighten up on a lot of these details and make sure that we are continuing to improve on the things that we know we need to do and get better at night in and night out.",
       "text_blocks": [],
       "start_seconds": 745,
-      "end_seconds": 775,
+      "end_seconds": 777,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 1,
-      "social_post": "Nobody likes losing, not even a little bit. Jamahl Mosley says the focus for the team moving forward is to tighten up on defensive details and compete every single night.",
+      "social_score": 2,
+      "social_post": "Nobody likes losing not even a little bit says Jamahl Mosley as he emphasizes the need for the team to tighten up on details and compete every single night",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "coach",
@@ -94,7 +95,7 @@
           "NOP"
         ],
         "topics": [],
-        "context": "Jamahl Mosley emphasizes the need for the team to improve defensive details following a loss.",
+        "context": "Jamahl Mosley emphasizes the need for the team to focus on details and consistency following a loss.",
         "best": false,
         "prompt": "47544341"
       }
@@ -103,28 +104,31 @@
       "rank": 4,
       "speaker": "Jamahl Mosley",
       "timestamp": "13:00",
-      "summary_phrase": "Jamahl Mosley on the team's defensive strategy against bigs",
+      "summary_phrase": "Defensive strategy against the Thunder's frontcourt",
       "names_mentioned": [
-        "D.Q."
+        "Dalen Terry"
       ],
-      "excerpt": "it's a team thing. We got to make sure it's done by committee defensively",
-      "quote": "It's not always just on them. We talk about the rebounding and the post-ups. Being able to go, we double-teamed a few times, put us in rotation, but I think then D.Q. stepped in, did a pretty good job on them and then he got going a little bit. But it's a team thing. We got to make sure it's done by committee defensively and not just always on those bigs.",
+      "excerpt": "it is a team thing, we got to make sure it is done by committee defensively",
+      "quote": "It is not always just on them. We talk about the rebounding and the post-ups. Being able to go, we double-teamed a few times, put us in rotation, but I think then Dalen Terry stepped in, did a pretty good job on them and then he got going a little bit, but it is a team thing. We got to make sure it is done by committee defensively and not just always on those bigs.",
       "text_blocks": [],
       "start_seconds": 780,
-      "end_seconds": 807,
+      "end_seconds": 809,
       "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 1,
-      "social_post": "Jamahl Mosley emphasizes that defensive success against bigs must be a team effort by committee rather than relying solely on individual matchups.",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley discusses the defensive rotation against the Thunder noting that rebounding and post defense must be a team effort by committee rather than just on the bigs",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "coach",
-        "subjects": [],
+        "subjects": [
+          "Dalen Terry"
+        ],
         "teams": [
-          "NOP"
+          "NOP",
+          "OKC"
         ],
         "topics": [],
-        "context": "Jamahl Mosley explains the team's defensive strategy regarding rebounding and post-up coverage.",
+        "context": "Jamahl Mosley explains the defensive strategy against the Thunder's frontcourt and highlights Dalen Terry's contribution.",
         "best": false,
         "prompt": "47544341"
       }
@@ -133,17 +137,17 @@
       "rank": 5,
       "speaker": "Jamahl Mosley",
       "timestamp": "13:36",
-      "summary_phrase": "Jamahl Mosley on the priority of finishing defensive possessions",
+      "summary_phrase": "The importance of finishing possessions defensively",
       "names_mentioned": [],
       "excerpt": "the top priority is finishing the possessions out",
-      "quote": "We got to finish possessions. I think the most, the top priority is finishing the possessions out. So it's not a leak out, it's not a run out, it's like we finish the possession out, make sure we finish that, and then we get off on to the races. And he does do a great job of making sure he can get on the tip of the rim and we've got to make sure we find him early for some easy baskets.",
+      "quote": "The top priority is finishing the possessions out. So it is not a leak out, it is not a run out, it is like we finish the possession out, make sure we finish that and then we get off on to the races. He does do a great job of making sure he can get on the tip of the rim and we have got to make sure we find him early for some easy baskets.",
       "text_blocks": [],
       "start_seconds": 816,
-      "end_seconds": 848,
+      "end_seconds": 845,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 1,
-      "social_post": "Finishing defensive possessions is the top priority for the team according to Jamahl Mosley, who wants to see better execution to prevent transition opportunities.",
+      "social_post": "Finishing possessions is the top priority for the team according to Jamahl Mosley who says they must stop the leak outs and find opponents early to prevent easy baskets",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "coach",
@@ -161,19 +165,19 @@
       "rank": 6,
       "speaker": "Jamahl Mosley",
       "timestamp": "13:58",
-      "summary_phrase": "Jamahl Mosley on Jeremiah Robinson-Earl's recent performance",
+      "summary_phrase": "Jeremiah Robinson-Earl's performance and poise",
       "names_mentioned": [
-        "Jeremiah"
+        "Jeremiah Robinson-Earl"
       ],
-      "excerpt": "he just was commanding the floor. He had a poise about him",
-      "quote": "I ran him pretty, pretty long and he, he just was commanding the floor. He had a poise about him, was crawling in defensively. I thought he did some very good things there, you know, end up with one steal, but six assists, five rebounds, trying to share and distribute the basketball, playing with speed, getting downhill. I thought those were the great qualities of what he's doing, stepping into a shot with confidence, but also just continuing to try to get people involved in the game, which is big for him right now.",
+      "excerpt": "he just was commanding the floor, he had a poise about him, was crawling in defensively",
+      "quote": "I ran him pretty long and he just was commanding the floor. He had a poise about him, was crawling in defensively. I thought he did some very good things there, end up with one steal, but six assists, five rebounds, trying to share and distribute the basketball, playing with speed, getting downhill. I thought those were the great qualities of what he is doing, stepping into a shot with confidence, but also just continuing to try to get people involved in the game, which is big for him right now.",
       "text_blocks": [],
       "start_seconds": 838,
-      "end_seconds": 874,
+      "end_seconds": 873,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 2,
-      "social_post": "Jamahl Mosley praises Jeremiah Robinson-Earl for his poise and playmaking tonight, highlighting his six assists and ability to distribute the basketball while playing with speed.",
+      "social_score": 3,
+      "social_post": "Jamahl Mosley highlights the poise of Jeremiah Robinson Earl who finished with six assists and five rebounds while commanding the floor and playing with speed",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "coach",
@@ -184,7 +188,7 @@
           "NOP"
         ],
         "topics": [],
-        "context": "Jamahl Mosley praises Jeremiah Robinson-Earl for his poise and playmaking performance in the game.",
+        "context": "Jamahl Mosley praises the poise and playmaking performance of Jeremiah Robinson-Earl.",
         "best": false,
         "prompt": "47544341"
       }
@@ -193,17 +197,19 @@
       "rank": 7,
       "speaker": "Jamahl Mosley",
       "timestamp": "14:30",
-      "summary_phrase": "Jamahl Mosley on Jeremiah Robinson-Earl's role and development",
-      "names_mentioned": [],
-      "excerpt": "being able to continue to like blocking shots, he got a couple of those",
-      "quote": "I think he, he's been, he's been really good these past few games. I think just being able to continue to like blocking shots, he got a couple of those, sat down and guarded in the pick and roll, then guys didn't get by him. I think he just continues to do that, it's going to be big for us because that even on offense we use him as hub as a hub most times, so I think that's going to be big as well.",
+      "summary_phrase": "Jeremiah Robinson-Earl's growth as a hub on offense",
+      "names_mentioned": [
+        "Jeremiah Robinson-Earl"
+      ],
+      "excerpt": "even on offense we use him as a hub as a hub most times",
+      "quote": "He has been really good these past few games. Being able to continue to like blocking shots, he got a couple of those, sat down and guarded in the pick and roll, guys did not get by him. I think he just continues to do that, it is going to be big for us because that even on offense we use him as a hub as a hub most times, so I think that is going to be big as well.",
       "text_blocks": [],
       "start_seconds": 870,
-      "end_seconds": 903,
+      "end_seconds": 901,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 2,
-      "social_post": "Jamahl Mosley says Jeremiah Robinson-Earl is becoming a vital hub for the offense, noting that his recent growth as a rim protector and pick and roll defender is a big positive for the team.",
+      "social_score": 3,
+      "social_post": "Jeremiah Robinson Earl is becoming a hub for the offense says Jamahl Mosley who praised his recent growth as a defender and playmaker in the pick and roll",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "coach",
@@ -214,7 +220,7 @@
           "NOP"
         ],
         "topics": [],
-        "context": "Jamahl Mosley discusses the development of Jeremiah Robinson-Earl and his role as an offensive hub.",
+        "context": "Jamahl Mosley discusses the growth of Jeremiah Robinson-Earl as an offensive hub and defensive presence.",
         "best": false,
         "prompt": "47544341"
       }
@@ -223,17 +229,19 @@
       "rank": 8,
       "speaker": "Jamahl Mosley",
       "timestamp": "15:00",
-      "summary_phrase": "Jamahl Mosley on Jeremiah Robinson-Earl's growth and patience",
-      "names_mentioned": [],
+      "summary_phrase": "Coaching Jeremiah Robinson-Earl on pace and patience",
+      "names_mentioned": [
+        "Jeremiah Robinson-Earl"
+      ],
       "excerpt": "we actually told him to speed up to start the game",
-      "quote": "Part of it was, we actually told him to speed up to start the game because, you know, put the pressure on the defense, because, you know, them being on a back-to-back. But he did a good job of playing with a level of poise to get people involved, seeing with seeing certain things on the floor. I thought he was really good there. And so just constantly talking about the different pace, the different cadence that he plays with night in and night out.",
+      "quote": "We actually told him to speed up to start the game because put the pressure on the defense, because them being on a back-to-back. But he did a good job of playing with a level of poise to get people involved, seeing certain things on the floor. I thought he was really good there and so just constantly talking about the different pace, the different cadence that he plays with night in and night out.",
       "text_blocks": [],
       "start_seconds": 900,
-      "end_seconds": 933,
+      "end_seconds": 929,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 1,
-      "social_post": "Jamahl Mosley discusses the importance of pace for Jeremiah Robinson-Earl, noting that the coaching staff encouraged him to speed up early to put pressure on the defense.",
+      "social_score": 2,
+      "social_post": "Jamahl Mosley explains the coaching instructions given to Jeremiah Robinson Earl regarding pace and cadence to put pressure on the defense",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "coach",
@@ -244,7 +252,7 @@
           "NOP"
         ],
         "topics": [],
-        "context": "Jamahl Mosley explains the instructions given to Jeremiah Robinson-Earl regarding pace and pressure.",
+        "context": "Jamahl Mosley explains the coaching instructions given to Jeremiah Robinson-Earl regarding pace and patience.",
         "best": false,
         "prompt": "47544341"
       }
@@ -253,17 +261,17 @@
       "rank": 9,
       "speaker": "Jamahl Mosley",
       "timestamp": "15:25",
-      "summary_phrase": "Jamahl Mosley on the importance of individual film study",
+      "summary_phrase": "The role of individual film study in player development",
       "names_mentioned": [],
-      "excerpt": "a lot of it is individual film. Like he and I will go back and forth",
-      "quote": "A lot of it is individual film. Like he and I will go back and forth about things that he sees, that I see, talking during timeouts, talking during certain huddles at the free throw line, just being able to communicate those things with him, what he sees, what I see, what can work for the group, who hasn't gotten a shot, who what we need to do. He and he's continuing to grow in that regard of what what he needs to see on the floor and then communicating that with me as well.",
+      "excerpt": "a lot of it is individual film, he and I will go back and forth",
+      "quote": "A lot of it is individual film. He and I will go back and forth about things that he sees, that I see, talking during timeouts, talking during certain huddles at the free throw line, just being able to communicate those things with him, what he sees, what I see, what can work for the group, who has not gotten a shot, what we need to do. He is continuing to grow in that regard of what he needs to see on the floor and then communicating that with me as well.",
       "text_blocks": [],
       "start_seconds": 925,
-      "end_seconds": 962,
+      "end_seconds": 960,
       "speaker_confidence": "named",
       "news_score": 3,
-      "social_score": 1,
-      "social_post": "Jamahl Mosley highlights the importance of individual film study and constant communication with players during games to help them grow their understanding of the floor.",
+      "social_score": 2,
+      "social_post": "Individual film study and constant communication during huddles are key to player development says Jamahl Mosley regarding his work with Jeremiah Robinson Earl",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "coach",
@@ -274,7 +282,7 @@
           "NOP"
         ],
         "topics": [],
-        "context": "Jamahl Mosley describes how he and Jeremiah Robinson-Earl use film study to improve communication.",
+        "context": "Jamahl Mosley describes the process of using film study and communication to develop Jeremiah Robinson-Earl.",
         "best": false,
         "prompt": "47544341"
       }
@@ -283,17 +291,17 @@
       "rank": 10,
       "speaker": "Jamahl Mosley",
       "timestamp": "16:01",
-      "summary_phrase": "Jamahl Mosley on focusing on growth despite the record",
+      "summary_phrase": "Focusing on the process and growth despite the record",
       "names_mentioned": [],
-      "excerpt": "you have to continue to talk about growth. Where are we getting better",
-      "quote": "That's part of you don't always want to say it, but part of the process. You know, and the record doesn't show, but you have to continue to talk about growth. Where are we getting better, where are the moments that we can continue to improve and how do we improve individually, but also as a collective. And the poise that he's shown in these games because of the film that you watch, the walk-throughs that you have, the details that you have, little small details of everything. You have to just continue to focus on that and as as you do those details better and right, now the results can start to come.",
+      "excerpt": "you have to continue to talk about growth, where are we getting better",
+      "quote": "You don't always want to say it, but part of the process, and the record doesn't show, but you have to continue to talk about growth. Where are we getting better? Where are the moments that we can continue to improve? And how do we improve individually, but also as a collective? The poise that he has shown in these games because of the film that you watch, the walk-throughs that you have, the details that you have, little small details of everything. You have to just continue to focus on that and as you do those details better and right, now the results can start to come.",
       "text_blocks": [],
       "start_seconds": 961,
-      "end_seconds": 1005,
+      "end_seconds": 1003,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 1,
-      "social_post": "Despite the record, Jamahl Mosley says the team must remain focused on the process and small details, believing that if they continue to improve, the results will eventually come.",
+      "social_score": 2,
+      "social_post": "Despite the record Jamahl Mosley says the team must continue to focus on the process and growth through small details to eventually see the results come",
       "team": "New Orleans Pelicans",
       "structured": {
         "speaker_role": "coach",
@@ -304,7 +312,7 @@
           "NOP"
         ],
         "topics": [],
-        "context": "Jamahl Mosley discusses the team's focus on growth and individual development despite their current record.",
+        "context": "Jamahl Mosley reflects on the team's developmental process and the growth shown by Jeremiah Robinson-Earl.",
         "best": false,
         "prompt": "47544341"
       }
@@ -320,7 +328,7 @@
   "channel_team": "New Orleans Pelicans",
   "published": "2026-12-24T04:05:29Z",
   "duration_seconds": 1066,
-  "processed_at": "2026-12-24T04:28:18Z",
+  "processed_at": "2026-12-24T04:56:21Z",
   "run_id": "2026-12-24-overnight",
   "is_one_off": false
 }

@@ -1,0 +1,108 @@
+{
+  "video_title": "Darko Rajakovic | Post Game at Grizzlies | December 23, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:06",
+      "summary_phrase": "Darko Rajakovic on Grizzlies' early energy and three-point shooting",
+      "names_mentioned": [],
+      "excerpt": "from the start they had more energy, they had more pop, they were dictating on both ends",
+      "quote": "From the start they had more energy, they had more pop, they were dictating on both ends of the floor and early in the game they got really hot shooting from the three-point line and they stayed hot during the whole game. They made 22 threes and with their size and ability to roll to the rim, they were constantly presenting a threat at the rim and we had to overhelp to protect the paint and just opened up a lot of shots for them tonight.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says the Grizzlies dictated the game from the start with their energy and shooting. They made 22 threes and forced the Raptors to overhelp, which opened up the floor for Memphis all night.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the Memphis Grizzlies' offensive performance and shooting success in a post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:40",
+      "summary_phrase": "Rajakovic on Grizzlies' physicality and defensive pressure",
+      "names_mentioned": [],
+      "excerpt": "they did a great job with their physicality. They're a physical team, they put hands on us",
+      "quote": "They did a great job with their physicality. They're a physical team, they put hands on us and they slowed us down. They did not allow us to get in transition. The game ended up, they had 18 turnovers, we scored only 17 points out of that and we had 19 turnovers but they scored 38 points. They were able to get out in transition and to make a lot of threes in those possessions after live ball turnovers.",
+      "text_blocks": [],
+      "start_seconds": 40,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic points to the turnover battle as a key factor in tonight loss. The Grizzlies scored 38 points off Toronto turnovers while the Raptors only managed 17 points off Memphis mistakes.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic analyzes the defensive pressure and transition scoring efficiency of the Memphis Grizzlies following a loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:09",
+      "summary_phrase": "Rajakovic on team needing to reset before Orlando game",
+      "names_mentioned": [],
+      "excerpt": "we need to disconnect for a moment over here and to recharge",
+      "quote": "I think the most important thing right now is to first of all to disconnect for a moment over here and to recharge. We need energy, we need our guys to come back with super edge and to be ready for Orlando. We're heading in a small break for Christmas before we play Orlando. Merry Christmas to everybody and we got to come back with a lot more energy and be ready for Orlando.",
+      "text_blocks": [],
+      "start_seconds": 69,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says the team needs to disconnect and recharge over the Christmas break. He emphasized that the Raptors must return with a lot more energy to be ready for their upcoming game against Orlando.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic speaks about the team needing to rest and recharge during the Christmas break before their upcoming game against Orlando.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "ENWsnB0HwiE",
+  "url": "https://www.youtube.com/watch?v=ENWsnB0HwiE",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-24T04:27:40Z",
+  "duration_seconds": 106,
+  "processed_at": "2026-12-24T04:55:57Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

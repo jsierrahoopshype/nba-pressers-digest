@@ -11,14 +11,14 @@
       "summary_phrase": "Ryan Rollins on Milwaukee's late-game execution struggles",
       "names_mentioned": [],
       "excerpt": "I think we could have done a better job in the end of the game.",
-      "quote": "I think we could have done a better job in the end of the game. I think there was a few at the end where we kind of got Michigan screwed with the play call and the execution of it. I think we just got caught in between a little bit of playing fast and slowing down and getting to the actions. But for the most part, I think we could have done a better job at executing 100 percent. We still got good looks off the offensive boards and just tagging it. We just got us good looks, so.",
+      "quote": "I think we could have done a better job in the end of the game. I think there was a few at the end where we kind of got Michigan screwed with the play call and the execution of it. I think we just got caught in between a little bit of playing fast and slowing down and getting to the actions, but for the most part, I think we could have done a better job at executing 100%. We still got good looks off the offensive boards and just tagging it, but we just got us good looks, so.",
       "text_blocks": [],
       "start_seconds": 6,
       "end_seconds": 44,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Ryan Rollins says the Bucks struggled with late game execution against the Timberwolves, noting the team got caught between playing fast and slowing down.",
+      "social_post": "Ryan Rollins says the Bucks struggled with late game execution against the Timberwolves, noting the team got caught between playing fast and slowing down for their sets.",
       "team": "Milwaukee Bucks",
       "structured": {
         "speaker_role": "player",
@@ -29,7 +29,7 @@
         "topics": [
           "coaching decisions"
         ],
-        "context": "Ryan Rollins discusses the team's late-game execution struggles following a loss.",
+        "context": "Ryan Rollins discusses the Milwaukee Bucks' late-game execution and play-calling struggles following a recent game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -38,17 +38,17 @@
       "rank": 2,
       "speaker": "Ryan Rollins",
       "timestamp": "00:39",
-      "summary_phrase": "Ryan Rollins on team communication during player absences",
+      "summary_phrase": "Ryan Rollins on team communication during roster shortages",
       "names_mentioned": [],
       "excerpt": "The biggest thing is just being on the same page.",
-      "quote": "It is communicating, but just being on the same page. I feel like we are communicating, but the biggest thing is just being on the same page. I feel like you can communicate different things, different people, and that kind of can get them messed up, but just staying on one accord of what we are trying to get at that moment. But this is just growing pains. I think we can do a better job of it and we are working through it.",
+      "quote": "It is communicating, but just being on the same page. I feel like we are communicating, but I think the biggest thing is just being on the same page. I feel like you can communicate different things, different people, and that kind of can get them messed up, but just staying on one accord of what we are trying to get at that moment. But this is just growing pains. I think we can do a better job of it and we are working through it.",
       "text_blocks": [],
       "start_seconds": 39,
-      "end_seconds": 71,
+      "end_seconds": 72,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Ryan Rollins on the current state of the Bucks: It is just growing pains. We are communicating, but the biggest thing is just being on the same page.",
+      "social_post": "Ryan Rollins on the Bucks current struggles with communication, calling the team's issues just growing pains as they try to get everyone on the same page.",
       "team": "Milwaukee Bucks",
       "structured": {
         "speaker_role": "player",
@@ -57,7 +57,7 @@
           "MIL"
         ],
         "topics": [],
-        "context": "Ryan Rollins explains the team's need to improve communication and consistency during a period of growth.",
+        "context": "Ryan Rollins addresses the team's need for better communication and consistency during a period of roster shortages.",
         "best": false,
         "prompt": "47544341"
       }
@@ -66,19 +66,19 @@
       "rank": 3,
       "speaker": "Ryan Rollins",
       "timestamp": "01:14",
-      "summary_phrase": "Ryan Rollins on defensive lapses and Rudy Gobert's impact",
+      "summary_phrase": "Ryan Rollins on defensive lapses and Rudy Gobert's rebounding",
       "names_mentioned": [
         "Rudy Gobert"
       ],
       "excerpt": "I think I could have done a better job on the ball not letting them get downhill.",
-      "quote": "I mean, I will take the role for that one. I think I could have done a better job on the ball not letting them get downhill so easy. The guards itself, I think that is part of it, just hitting first and not letting them get a straight-line drive with head of steam. And then just the big man, whoever is in the mid, just coming over and trying to get that and then just trusting whoever is on the backside to get the crack back of Rudy Gobert. I think that was a big issue too. We kind of worried about him on the glass. He had like 15 or something rebounds, so we kind of worried about him a little bit just kind of took away from us trying to contest at the rim.",
+      "quote": "I mean I will take the row for that one. I think I could have done a better job on the ball not letting them get downhill so easy, the guards itself. I think that is part of it, just hitting first and not letting them get a straight-line drive with head of steam. And then just the big man, whoever is in the mid, just coming over and trying to get that and then just trusting whoever is on the backside to get the crack back of Rudy Gobert. I think that was a big issue too. We kind of worried about him on the glass, he had like 15 or something rebounds, so we kind of worried about him a little bit which kind of took away from us trying to contest at the rim.",
       "text_blocks": [],
       "start_seconds": 74,
       "end_seconds": 127,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "Ryan Rollins takes accountability for defensive lapses against the Timberwolves, admitting he failed to keep guards out of the paint and struggled with the team's rotation plan for Rudy Gobert.",
+      "social_post": "Ryan Rollins admits the Bucks were so worried about Rudy Gobert on the glass that it took away from their ability to contest shots at the rim.",
       "team": "Milwaukee Bucks",
       "structured": {
         "speaker_role": "player",
@@ -90,7 +90,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Ryan Rollins reflects on defensive failures against the opposing team and the impact of Rudy Gobert's rebounding.",
+        "context": "Ryan Rollins reflects on defensive lapses and the difficulty of containing Rudy Gobert on the glass during the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -98,50 +98,20 @@
     {
       "rank": 4,
       "speaker": "Ryan Rollins",
-      "timestamp": "01:58",
-      "summary_phrase": "Ryan Rollins on maintaining focus amid external distractions",
-      "names_mentioned": [
-        "John Horst"
-      ],
-      "excerpt": "It is something we can control, which is the basketball part of it.",
-      "quote": "It is something we can control, which is the basketball part of it. So just going out there, like I said, trying to put a full 48 together and just keep growing and building as a team. All the other stuff, that is out of our control. And honestly, we have nothing to do with that in a way, so yeah.",
-      "text_blocks": [],
-      "start_seconds": 118,
-      "end_seconds": 141,
-      "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 2,
-      "social_post": "Ryan Rollins on the team focusing on basketball amid external noise: It is something we can control, which is the basketball part of it.",
-      "team": "Milwaukee Bucks",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "MIL"
-        ],
-        "topics": [],
-        "context": "Ryan Rollins comments on the team's focus on basketball despite external distractions.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 5,
-      "speaker": "Ryan Rollins",
-      "timestamp": "02:32",
-      "summary_phrase": "Ryan Rollins on the departure of John Horst",
+      "timestamp": "02:33",
+      "summary_phrase": "Ryan Rollins on the team's reaction to John Horst's departure",
       "names_mentioned": [
         "John Horst"
       ],
       "excerpt": "It is always tough to see somebody that gave me the opportunity leave.",
-      "quote": "Yes, I mean, it is always tough to see somebody that gave me the opportunity leave from where the opportunity was given. So I am forever grateful and thankful for that. But it is a business at the end of the day and like I said, I have nothing to do with it, no control over that, so it is what it is.",
+      "quote": "Yes, I mean it is always tough to see somebody that gave me the opportunity leave from where the opportunity was given. So I am forever grateful and thankful for that. But it is a business at the end of the day and like I said, I have nothing to do with it, no control over that, so it is what it is.",
       "text_blocks": [],
-      "start_seconds": 152,
-      "end_seconds": 176,
+      "start_seconds": 153,
+      "end_seconds": 177,
       "speaker_confidence": "named",
       "news_score": 8,
-      "social_score": 4,
-      "social_post": "Ryan Rollins reflects on the departure of John Horst: It is always tough to see somebody that gave me the opportunity leave. It is a business at the end of the day.",
+      "social_score": 5,
+      "social_post": "Ryan Rollins on the departure of John Horst: It is always tough to see somebody who gave me an opportunity leave, but it is a business at the end of the day.",
       "team": "Milwaukee Bucks",
       "structured": {
         "speaker_role": "player",
@@ -152,33 +122,33 @@
           "MIL"
         ],
         "topics": [],
-        "context": "Ryan Rollins reacts to the departure of executive John Horst from the Milwaukee Bucks organization.",
+        "context": "Ryan Rollins shares his reaction to the departure of general manager John Horst.",
         "best": true,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 6,
+      "rank": 5,
       "speaker": "Ryan Rollins",
-      "timestamp": "02:53",
-      "summary_phrase": "Ryan Rollins on the hustle and chemistry of teammate Braden",
+      "timestamp": "02:54",
+      "summary_phrase": "Ryan Rollins on Braden's hustle and developing chemistry",
       "names_mentioned": [
         "Braden"
       ],
       "excerpt": "He is always on the glass. He just has a knack for going to get the ball.",
-      "quote": "He is always on the glass. He just has a knack for going to get the ball. So he got some big ones tonight for us that turned into some points. Yeah, he got some big steals too. His hustle has always been great, his energy is there, you know, we are in a winning time and in those moments, that is where it shows the most and he is consistent with it. So I think that is a good trait for him to continue to grow with.",
+      "quote": "He is always on the glass. He just has a knack for going to get the ball. So he got some big ones tonight for us that turned into some points. Yeah, he got some big steals too. His hustle has always been great, his energy is there, you know, when we are in a winning time and in those moments, that is where it shows the most and he is consistent with it. So I think that is a good trait for him to continue to grow with.",
       "text_blocks": [],
-      "start_seconds": 173,
-      "end_seconds": 207,
+      "start_seconds": 174,
+      "end_seconds": 208,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 3,
-      "social_post": "Ryan Rollins praises the hustle of teammate Braden: He is always on the glass. He just has a knack for going to get the ball.",
+      "social_post": "Ryan Rollins praises the hustle and energy of his teammate, noting that his knack for crashing the glass and coming up with big plays is a trait he needs to continue to grow with.",
       "team": "Milwaukee Bucks",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "Braden"
+          "Braden Smith"
         ],
         "teams": [
           "MIL"
@@ -186,35 +156,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Ryan Rollins praises the hustle and energy displayed by his teammate Braden during the game.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 7,
-      "speaker": "Ryan Rollins",
-      "timestamp": "03:19",
-      "summary_phrase": "Ryan Rollins on improving chemistry and on-court execution",
-      "names_mentioned": [],
-      "excerpt": "There is still a lot of ways and steps to improve on.",
-      "quote": "The communication part is growing as well, but I think there is still a lot of ways and steps to improve on. Just playing off each other a little bit better, I think we can do that better. Just understanding our spots, which way we like to go, getting off it early a little bit and not over-penetrating for ourselves and looking at the rotation of the offense based on the defense and just making the right play and not always just looking for our aggressiveness to get to where we got to go.",
-      "text_blocks": [],
-      "start_seconds": 199,
-      "end_seconds": 235,
-      "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 2,
-      "social_post": "Ryan Rollins on areas for improvement: Just playing off each other a little bit better, I think we can do that better. Just understanding our spots.",
-      "team": "Milwaukee Bucks",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "MIL"
-        ],
-        "topics": [],
-        "context": "Ryan Rollins discusses the need for better team chemistry and improved offensive decision-making.",
+        "context": "Ryan Rollins praises the hustle and energy displayed by his teammate Braden Smith during the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -230,7 +172,7 @@
   "channel_team": "Milwaukee Bucks",
   "published": "2026-12-24T04:14:00Z",
   "duration_seconds": 256,
-  "processed_at": "2026-12-24T04:28:00Z",
+  "processed_at": "2026-12-24T04:56:10Z",
   "run_id": "2026-12-24-overnight",
   "is_one_off": false
 }
