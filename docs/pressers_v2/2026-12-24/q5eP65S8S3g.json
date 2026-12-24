@@ -1,0 +1,200 @@
+{
+  "video_title": "Hawks vs. Pistons Postgame Press Conference: Head Coach Quin Snyder",
+  "speakers_seen": [
+    "Quin Snyder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:15",
+      "summary_phrase": "Quin Snyder on the team's willingness to take open shots",
+      "names_mentioned": [],
+      "excerpt": "some of it is guys being willing to take take shots and trying to get open shots.",
+      "quote": "I think some of it is guys being willing to take take shots and trying to get open shots. That said, there's just some nights where whether they're contested or whatever the case, they're going in and we've had a few on the other side of that. So, happy that we've continued to shoot the ball. I think that's the biggest takeaway for us is that you can't make them if you're not willing to take them.",
+      "text_blocks": [],
+      "start_seconds": 15,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quin Snyder on the Hawks offensive approach tonight: You cannot make shots if you are not willing to take them.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Quin Snyder discusses the team's offensive philosophy regarding shot selection and willingness to shoot.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Quin Snyder",
+      "timestamp": "01:09",
+      "summary_phrase": "Quin Snyder on defensive improvements and offensive efficiency",
+      "names_mentioned": [],
+      "excerpt": "we haven't been as good defensively as we've needed to be and that's impacted exponentially.",
+      "quote": "Some of how we started, we haven't been as good defensively as we've needed to be and that's impacted exponentially if you're not making shots. I think we did and we were able to do both tonight. I thought we were solid and a lot of it we took care of the ball too.",
+      "text_blocks": [],
+      "start_seconds": 69,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quin Snyder notes that the Hawks defensive struggles have been compounded by poor shooting nights: We were able to do both tonight.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder evaluates the team's defensive performance and ball security during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Quin Snyder",
+      "timestamp": "01:49",
+      "summary_phrase": "Quin Snyder on the importance of offensive ball movement",
+      "names_mentioned": [],
+      "excerpt": "it's a point of emphasis for us every game, something that we feel like is important.",
+      "quote": "It's a point of emphasis for us every game, something that we feel like is important for our team to be efficient offensively. I think even more against Detroit because of the job they do in help situations and they continue to play. If you move the ball, you've got a lot better chance of either being open and taking a shot or even when you do drive the ball, not having the paint be as crowded.",
+      "text_blocks": [],
+      "start_seconds": 109,
+      "end_seconds": 139,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quin Snyder emphasizes ball movement as the key to offensive efficiency against the Pistons defense.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Quin Snyder explains the importance of offensive ball movement to counter Detroit's defensive help schemes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Quin Snyder",
+      "timestamp": "03:02",
+      "summary_phrase": "Quin Snyder on Jalen Johnson's aggressive play and shot selection",
+      "names_mentioned": [
+        "Jalen Johnson"
+      ],
+      "excerpt": "the process of him staying aggressive but also taking efficient shots and discerning what that looks like.",
+      "quote": "The shots that he got tonight, the couple times he had a shot fake and a little escape dribble, he was working on that this morning. I think his the the process of him staying aggressive but also taking efficient shots and discerning what that looks like. It's true for a lot of our guys, but I think him coming into a new situation, I've told him I want you to be aggressive and I want you to make plays. He's done a great job of really focusing on areas where he can be most successful doing that.",
+      "text_blocks": [],
+      "start_seconds": 182,
+      "end_seconds": 220,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Quin Snyder on Jalen Johnson: I want him to be aggressive and make plays, but he is learning to discern what efficient shot selection looks like.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Johnson"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder comments on Jalen Johnson's development regarding shot selection and maintaining aggression.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Quin Snyder",
+      "timestamp": "04:42",
+      "summary_phrase": "Quin Snyder on Jalen Johnson's ejection and maintaining composure",
+      "names_mentioned": [
+        "Jalen Johnson"
+      ],
+      "excerpt": "he's got to know that in those situations that you've got to keep your cool to stay.",
+      "quote": "He lost his cool against New Orleans and tonight he was excited and was clapping. I didn't think he was taunting anybody and when we went down the other way there was a little altercation and he if you watch the tape, I don't think he was off the rails. He got kicked out not for only that play but for the previous play. You've got to assess it technical after the fact on the previous possession. He's got to know that in those situations that you've got to keep your cool to stay in the game.",
+      "text_blocks": [],
+      "start_seconds": 282,
+      "end_seconds": 319,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "Quin Snyder on Jalen Johnson getting ejected: He has to know that in those situations you have to keep your cool to stay in the game.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Johnson"
+        ],
+        "teams": [
+          "ATL",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Quin Snyder addresses Jalen Johnson's ejection and the need for the player to maintain composure during games.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Quin Snyder",
+      "timestamp": "06:42",
+      "summary_phrase": "Quin Snyder on the team's ongoing identity development",
+      "names_mentioned": [],
+      "excerpt": "the more you play a certain way, it kind of reinforces some things.",
+      "quote": "The more you play a certain way, it kind of reinforces some things and the more you you don't and you feel the results of that, I think there becomes more clarity on the way that this particular group functions and how we need to play to have a chance to be the most successful team that we can be. I don't think we're there by any means, but our ability to string together periods of time where we're efficient offensively and we're really competitive defensively, that's the formula for us.",
+      "text_blocks": [],
+      "start_seconds": 402,
+      "end_seconds": 437,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quin Snyder on the Hawks identity: We are not there by any means, but stringing together efficient offense and competitive defense is the formula for us.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder reflects on the team's ongoing process of developing their identity and playing style.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "q5eP65S8S3g",
+  "url": "https://www.youtube.com/watch?v=q5eP65S8S3g",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-24T03:05:28Z",
+  "duration_seconds": 489,
+  "processed_at": "2026-12-24T03:11:30Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

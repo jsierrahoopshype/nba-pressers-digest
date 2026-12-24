@@ -1,0 +1,394 @@
+{
+  "video_title": "POSTGAME SOUND: CHARLOTTE HORNETS VS. ORLANDO MAGIC | COACH SWEENEY, BANE, & SUGGS",
+  "speakers_seen": [
+    "Coach Sweeney",
+    "Jalen Suggs"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:12",
+      "summary_phrase": "Coach Sweeney on defensive struggles against Charlotte Hornets",
+      "names_mentioned": [],
+      "excerpt": "I thought the on-ball defense tonight wasn't where we needed it to be.",
+      "quote": "I thought the on-ball defense tonight wasn't where we needed it to be. Early on, guys who needed a rhythm to get going, got that rhythm. And then after that, guys got where they wanted with the basketball, so then it presented a shell defense issue for us where we got into some rotations that we couldn't quite get to. But more than anything, the on-ball defense, whether it was in pick-and-rolls or in isolations, you name it, we need to be better there.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Sweeney says the Magic defensive struggles against Charlotte came down to poor on ball defense which forced the team into rotations they could not recover from.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "CHA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Sweeney discusses the defensive failures and lack of on-ball pressure against the Charlotte Hornets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:47",
+      "summary_phrase": "Coach Sweeney on offensive execution and decision-making",
+      "names_mentioned": [
+        "Cok Brenner"
+      ],
+      "excerpt": "We've got to do a great job of making great decisions, especially with Cok Brenner at the rim.",
+      "quote": "I thought we got into the paint at times pretty well. We did a good job getting it to six a couple times, had a couple of tough turnovers there in the fourth quarter where we were working our way back into the game. But more than anything, we've got to do a great job of making great decisions, especially with Cok Brenner at the rim. I thought we did it at times, and other times we could have done better.",
+      "text_blocks": [],
+      "start_seconds": 47,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney notes that while the Magic found success getting into the paint tonight they were hurt by costly turnovers in the fourth quarter.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney evaluates the team's offensive decision-making and execution at the rim during the loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:48",
+      "summary_phrase": "Coach Sweeney on defensive discipline against Charlotte's perimeter players",
+      "names_mentioned": [
+        "Reed",
+        "Miller"
+      ],
+      "excerpt": "Reed got going, got where he wanted a little bit too much, got to his dominant hand.",
+      "quote": "Tonight it was more about covering the three-point line and guarding the ball. Reed got going, got where he wanted a little bit too much, got to his dominant hand. Miller got to his dominant hand a little bit too much. When he did get going to the weak hand, I thought we did a good job of getting there at times, but then we fouled them too much on that. So, a number of things that we can clean up, especially those dominant hand drives.",
+      "text_blocks": [],
+      "start_seconds": 108,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Sweeney says the team needs to clean up their defensive discipline specifically regarding dominant hand drives and fouling.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nick Richards",
+          "Brandon Miller"
+        ],
+        "teams": [
+          "ORL",
+          "CHA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Sweeney explains the team's failure to contain the dominant hand drives of specific Charlotte players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jalen Suggs",
+      "timestamp": "03:49",
+      "summary_phrase": "Jalen Suggs on defensive breakdowns and transition defense",
+      "names_mentioned": [],
+      "excerpt": "They were getting drives, forcing rotations, forcing closeouts.",
+      "quote": "They were getting drives, forcing rotations, forcing closeouts. They were making the extra swing-swing, and even when they didn't, they were knocking down those contested ones. Overall, I think a lot of it started in giving them drives and lanes to the basket and forcing us to chase them around in half-court. Felt like we were chasing them the whole game, and that's a group effort that's on everyone who stepped on the floor.",
+      "text_blocks": [],
+      "start_seconds": 229,
+      "end_seconds": 257,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jalen Suggs says the Magic felt like they were chasing Charlotte all night because they allowed too many drives and lanes to the basket.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs analyzes the defensive breakdowns and transition defense that allowed Charlotte to score effectively.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jalen Suggs",
+      "timestamp": "04:33",
+      "summary_phrase": "Jalen Suggs on fourth-quarter turnovers and defensive stops",
+      "names_mentioned": [],
+      "excerpt": "The turnovers are less than ideal, but we gave up a bucket every time down the floor.",
+      "quote": "The turnovers are less than ideal, but we gave up a bucket every time down the floor. Even if we were scoring, it wouldn't have mattered because they were already up six, eight, and we couldn't get a stop. So, that's the basis of the whole night.",
+      "text_blocks": [],
+      "start_seconds": 273,
+      "end_seconds": 291,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jalen Suggs says the Magic could not overcome their turnovers because they were unable to get defensive stops when they needed them most.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs explains that the team's inability to get defensive stops rendered their offensive efforts ineffective.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jalen Suggs",
+      "timestamp": "05:44",
+      "summary_phrase": "Jalen Suggs on defensive intensity and foul management",
+      "names_mentioned": [],
+      "excerpt": "Sometimes that's out of your control. I thought we did a pretty decent job guarding without fouling.",
+      "quote": "Sometimes that's out of your control. I thought we did a pretty decent job guarding without fouling for the most part to be honest. About six or eight of those came at the end of the game when it was already over, so I'm not really thinking too much of that to be honest. We just have to play better defense.",
+      "text_blocks": [],
+      "start_seconds": 344,
+      "end_seconds": 367,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jalen Suggs says he is not reading too much into the late game foul count and believes the team simply has to play better defense.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs comments on the team's foul management and defensive performance during the game against Charlotte.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jalen Suggs",
+      "timestamp": "06:16",
+      "summary_phrase": "Jalen Suggs on defensive adjustments without Goga Bitadze",
+      "names_mentioned": [
+        "Goga"
+      ],
+      "excerpt": "Losing him is tough. He was playing amazing defense. His presence was definitely felt down there.",
+      "quote": "Losing him is tough. He was playing amazing defense. His presence was definitely felt down there, so it makes a difference for sure. But there's no excuse to give up 129. We still got great defensive players, we got a great defensive scheme. We just got to do it, and we didn't, and it cost us the game.",
+      "text_blocks": [],
+      "start_seconds": 376,
+      "end_seconds": 398,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jalen Suggs admits losing Goga Bitadze is tough for the defense but says there is no excuse for giving up 129 points.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Goga Bitadze"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jalen Suggs discusses the impact of Goga Bitadze being sidelined on the team's defensive performance.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jalen Suggs",
+      "timestamp": "07:01",
+      "summary_phrase": "Jalen Suggs on defensive rotation and ball pressure",
+      "names_mentioned": [],
+      "excerpt": "I think it started on the ball for us. We wasn't able to keep it in front.",
+      "quote": "I think it started on the ball for us. We wasn't able to keep it in front. Felt like we was in rotations all night, and that's what they want. You know, they are a drive-kick-swing team. They got multiple guys they can make shots, and they did that tonight.",
+      "text_blocks": [],
+      "start_seconds": 421,
+      "end_seconds": 440,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jalen Suggs says the Magic were stuck in rotations all night because they could not keep Charlotte out of the paint.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs attributes the defensive struggles to a failure to contain the ball and excessive rotations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jalen Suggs",
+      "timestamp": "07:34",
+      "summary_phrase": "Jalen Suggs on personal defensive accountability",
+      "names_mentioned": [],
+      "excerpt": "I think that was my fault, guarding the ball, knowing tendencies, personnel, not fouling.",
+      "quote": "I think that was my fault, guarding the ball, knowing tendencies, personnel, not fouling, just being more aggressive on the defensive end, not allowing them to dictate what they wanted to do.",
+      "text_blocks": [],
+      "start_seconds": 454,
+      "end_seconds": 466,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jalen Suggs takes personal accountability for the defensive performance saying he needs to know personnel better and be more aggressive.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs takes personal accountability for his defensive performance and failure to execute the game plan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jalen Suggs",
+      "timestamp": "08:19",
+      "summary_phrase": "Jalen Suggs on team ball security and defensive identity",
+      "names_mentioned": [],
+      "excerpt": "The way we've been taking care of the balls been a lot better.",
+      "quote": "The way we've been taking care of the balls been a lot better. We had some costly turnovers down the stretch, but 28 assists, 13 turnovers is pretty good. You know, if we can live somewhere around there, I think we'll be fine on offense, but tonight it wasn't our offense, it was defensive side of ball. We didn't play to our identity.",
+      "text_blocks": [],
+      "start_seconds": 499,
+      "end_seconds": 523,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jalen Suggs says the Magic did not play to their defensive identity tonight despite a solid offensive showing.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs reflects on the team's offensive ball security and failure to maintain their defensive identity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Jalen Suggs",
+      "timestamp": "09:03",
+      "summary_phrase": "Jalen Suggs on defending Dennis Schroder and Grant Williams",
+      "names_mentioned": [
+        "Dennis Schroder",
+        "Grant Williams"
+      ],
+      "excerpt": "Dennis Schroder loves to get to that right hand and got to it consistently all night long.",
+      "quote": "Dennis Schroder loves to get to that right hand and got to it consistently all night long. And Grant Williams made some shots. That happens I guess, but Dennis, we got to do a better job of dictating to him and not letting him do what he wants to do on the court.",
+      "text_blocks": [],
+      "start_seconds": 543,
+      "end_seconds": 563,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jalen Suggs says the Magic failed to dictate terms to Dennis Schroder who consistently got to his right hand all night.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dennis Schroder",
+          "Grant Williams"
+        ],
+        "teams": [
+          "ORL",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs discusses the defensive challenges posed by Dennis Schroder and Grant Williams.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Jalen Suggs",
+      "timestamp": "09:53",
+      "summary_phrase": "Jalen Suggs on maintaining defensive intensity",
+      "names_mentioned": [
+        "Jalen Suggs",
+        "AB"
+      ],
+      "excerpt": "I thought Jalen Suggs and AB did a great job of pressuring the ball.",
+      "quote": "I thought Jalen Suggs and AB did a great job of pressuring the ball, and that kind of turned the tide of the game a little bit. So yeah, kudos to them.",
+      "text_blocks": [],
+      "start_seconds": 593,
+      "end_seconds": 605,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jalen Suggs credits himself and Anthony Black for their ball pressure at times during the game.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Anthony Black"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Suggs praises the ball pressure applied by himself and Anthony Black during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "Buif0yt8GdI",
+  "url": "https://www.youtube.com/watch?v=Buif0yt8GdI",
+  "channel_team": "Orlando Magic",
+  "published": "2026-12-24T03:03:25Z",
+  "duration_seconds": 618,
+  "processed_at": "2026-12-24T03:11:41Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

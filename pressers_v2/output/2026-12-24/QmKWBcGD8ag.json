@@ -1,0 +1,142 @@
+{
+  "video_title": "Hawks vs. Pistons Postgame Press Conference: Onyeka Okongwu",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Onyeka Okongwu"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "",
+      "speakers": [
+        "Unidentified reporter",
+        "Onyeka Okongwu"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Onyeka Okongwu on the importance of Atlanta's fast start",
+      "names_mentioned": [],
+      "excerpt": "just to be able to start off strong and build off that momentum was really good for us",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You guys pretty much had control of the game for most of the night. How important was that fast start for you all?"
+        },
+        {
+          "speaker": "Onyeka Okongwu",
+          "text": "It was very good for us. We have had some slow first quarters this year, so just to be able to start off strong and build off that momentum was really good for us. As you see, we went wire-to-wire tonight. We just kept playing hard and it started off with a good first quarter."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 30,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Onyeka Okongwu says the Hawks fast start was key to their win tonight. He noted the team has struggled with slow first quarters this season and emphasized the importance of building early momentum.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Onyeka Okongwu discusses the importance of the team's strong first quarter performance in their win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "",
+      "speakers": [
+        "Unidentified reporter",
+        "Onyeka Okongwu"
+      ],
+      "timestamp": "00:24",
+      "summary_phrase": "Onyeka Okongwu on maintaining confidence when shots are falling",
+      "names_mentioned": [],
+      "excerpt": "just staying confident, trusting the work, and just building each other up",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "When shots are falling for you guys like they were falling, what is the conversation? You guys like, okay, we got to keep it going. How do you sustain it through four quarters?"
+        },
+        {
+          "speaker": "Onyeka Okongwu",
+          "text": "Just staying confident, trusting the work, and just building each other up, boosting each other up. All night, we were efficient from the field, three-point line. It was just a good all-around game."
+        }
+      ],
+      "start_seconds": 24,
+      "end_seconds": 49,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Onyeka Okongwu on maintaining offensive efficiency throughout the game: It is about staying confident, trusting the work, and just building each other up.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Onyeka Okongwu explains how the team maintains confidence and efficiency throughout the game when their shots are falling.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "",
+      "speakers": [
+        "Unidentified speaker",
+        "Onyeka Okongwu"
+      ],
+      "timestamp": "00:49",
+      "summary_phrase": "Onyeka Okongwu on his growing confidence in three-point shooting",
+      "names_mentioned": [],
+      "excerpt": "I'm very confident taking the shots, even if they've been not falling",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You were three for five from three today. You always say that if they're going to give it to you, you're going to take them. When you start talking about your three-point development over the years, how much more comfortable have you become with just letting it fly versus thinking about it?"
+        },
+        {
+          "speaker": "Onyeka Okongwu",
+          "text": "I think that's basically a part of my game now. I'm very confident taking the shots, even if they've been not falling. I trust the work that I put in, in my entire life, so I'm always going to keep taking them."
+        }
+      ],
+      "start_seconds": 49,
+      "end_seconds": 80,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Onyeka Okongwu is feeling more comfortable than ever shooting from deep. He says shooting threes is now a part of his game and he will keep letting it fly because he trusts the work he has put in.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Onyeka Okongwu discusses his increased comfort level and confidence in taking three-point shots during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "QmKWBcGD8ag",
+  "url": "https://www.youtube.com/watch?v=QmKWBcGD8ag",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-24T03:04:23Z",
+  "duration_seconds": 80,
+  "processed_at": "2026-12-24T03:11:22Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

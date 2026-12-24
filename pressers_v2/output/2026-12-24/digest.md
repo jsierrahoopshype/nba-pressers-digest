@@ -10,21 +10,33 @@ Big Dave: "**Patrick Williams**, he popped up on the injury report, hamstring, h
 
 From: [BULLS PREGAME: Can Josh Giddey & the Bulls Fight to Avoid a HEAT SWEEP?! \| CHGO Bulls](https://www.youtube.com/watch?v=zau67ltwlNM) · *Chicago Bulls*
 
-**2. Drew Stevens — "The other two guys that really did it for me were Pelle Larsson and Noah Clowney." — Pelle Larsson and Noah Clowney's impact on Bulls defense** [09:05](https://www.youtube.com/watch?v=zau67ltwlNM&t=545s)
+**2. Quin Snyder — "he's got to know that in those situations that you've got to keep your cool to stay." — Quin Snyder on Jalen Johnson's ejection and maintaining composure** [04:42](https://www.youtube.com/watch?v=q5eP65S8S3g&t=282s)
+
+Quin Snyder: "He lost his cool against New Orleans and tonight he was excited and was clapping. I didn't think he was taunting anybody and when we went down the other way there was a little altercation and he if you watch the tape, I don't think he was off the rails. He got kicked out not for only that play but for the previous play. You've got to assess it technical after the fact on the previous possession. He's got to know that in those situations that you've got to keep your cool to stay in the game."
+
+[https://www.youtube.com/watch?v=q5eP65S8S3g&t=282s](https://www.youtube.com/watch?v=q5eP65S8S3g&t=282s)
+
+From: [Hawks vs. Pistons Postgame Press Conference: Head Coach Quin Snyder](https://www.youtube.com/watch?v=q5eP65S8S3g) · *Atlanta Hawks*
+
+<small>[Clip it](presserclips://clip?v=q5eP65S8S3g&t=282&q=5) · [Send to Slack](presserclips://clip?v=q5eP65S8S3g&t=282&q=5&slack=1)</small>
+
+**3. Jalen Suggs — "Losing him is tough. He was playing amazing defense. His presence was definitely felt down there." — Jalen Suggs on defensive adjustments without Goga Bitadze** [06:16](https://www.youtube.com/watch?v=Buif0yt8GdI&t=376s)
+
+Jalen Suggs: "Losing him is tough. He was playing amazing defense. His presence was definitely felt down there, so it makes a difference for sure. But there's no excuse to give up 129. We still got great defensive players, we got a great defensive scheme. We just got to do it, and we didn't, and it cost us the game."
+
+[https://www.youtube.com/watch?v=Buif0yt8GdI&t=376s](https://www.youtube.com/watch?v=Buif0yt8GdI&t=376s)
+
+From: [POSTGAME SOUND: CHARLOTTE HORNETS VS. ORLANDO MAGIC \| COACH SWEENEY, BANE, & SUGGS](https://www.youtube.com/watch?v=Buif0yt8GdI) · *Orlando Magic*
+
+<small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=376&q=7) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=376&q=7&slack=1)</small>
+
+**4. Drew Stevens — "The other two guys that really did it for me were Pelle Larsson and Noah Clowney." — Pelle Larsson and Noah Clowney's impact on Bulls defense** [09:05](https://www.youtube.com/watch?v=zau67ltwlNM&t=545s)
 
 Drew Stevens: "The other two guys that really did it for me were **Pelle Larsson** and **Noah Clowney**. Pat hit some huge threes, played really solid defense, and one of the things I am looking for tonight is who has any chance of filling that role of playing against Bam and Giannis and offering them some sort of resistance when it comes to the paint."
 
 [https://www.youtube.com/watch?v=zau67ltwlNM&t=545s](https://www.youtube.com/watch?v=zau67ltwlNM&t=545s)
 
 From: [BULLS PREGAME: Can Josh Giddey & the Bulls Fight to Avoid a HEAT SWEEP?! \| CHGO Bulls](https://www.youtube.com/watch?v=zau67ltwlNM) · *Chicago Bulls*
-
-**3. Mike Woodson — "Keegan is a big piece to the puzzle and my theme has always been as a coach, when key guys go down is the next man up." — Mike Woodson on Keegan Murray's injury recovery process** [00:36](https://www.youtube.com/watch?v=58KzxJ-nbFY&t=36s)
-
-Mike Woodson: "Keegan is a big piece to the puzzle and my theme has always been as a coach, when key guys go down is the next man up. Keegan has had his struggles with injuries here in the last year or so and we just got to be patient. He has got to nurse himself back along with the trainers and get him back to us. It is all we can do is wait until he gets back, but until then, someone else has got to step up and play."
-
-[https://www.youtube.com/watch?v=58KzxJ-nbFY&t=36s](https://www.youtube.com/watch?v=58KzxJ-nbFY&t=36s)
-
-From: [Mike Woodson shares empathy for Kings forward Keegan Murray \| NBC Sports California](https://www.youtube.com/watch?v=58KzxJ-nbFY) · *Sacramento Kings*
 
 ---
 
@@ -69,6 +81,110 @@ Mike Woodson: "Moving your feet and without reaching and and and fouling, I can'
 Mike Woodson: "I think he has held his own. I think the NBA is kind of a wake-up call. When you make it at this level and the position that he plays, every night he is going to be challenged. The way teams and the way we play when we switch in defensively, so he is going to be on a little bit of everybody. It just happens you get caught in the wrong place in transition sometimes as well, but that is the part of his game that we have got to get him up to speed. He is young, got a long way to go, managing the game, getting his teammates more involved. These are things that that position will demand on him as he grows as a player and I just can't help but think if he continues to work and he is very coachable, so I don't see that ever being a problem. He will learn those things and get better."
 
 [https://www.youtube.com/watch?v=58KzxJ-nbFY&t=360s](https://www.youtube.com/watch?v=58KzxJ-nbFY&t=360s)
+
+---
+
+## POSTGAME SOUND: CHARLOTTE HORNETS VS. ORLANDO MAGIC | COACH SWEENEY, BANE, & SUGGS — *Orlando Magic*
+
+Source: [https://www.youtube.com/watch?v=Buif0yt8GdI](https://www.youtube.com/watch?v=Buif0yt8GdI)
+
+_Speakers identified: Coach Sweeney, Jalen Suggs_
+
+**1. Coach Sweeney — "I thought the on-ball defense tonight wasn't where we needed it to be." — Coach Sweeney on defensive struggles against Charlotte Hornets** [00:12](https://www.youtube.com/watch?v=Buif0yt8GdI&t=12s)
+
+Coach Sweeney: "I thought the on-ball defense tonight wasn't where we needed it to be. Early on, guys who needed a rhythm to get going, got that rhythm. And then after that, guys got where they wanted with the basketball, so then it presented a shell defense issue for us where we got into some rotations that we couldn't quite get to. But more than anything, the on-ball defense, whether it was in pick-and-rolls or in isolations, you name it, we need to be better there."
+
+[https://www.youtube.com/watch?v=Buif0yt8GdI&t=12s](https://www.youtube.com/watch?v=Buif0yt8GdI&t=12s)
+
+<small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=12&q=1) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=12&q=1&slack=1)</small>
+
+**2. Coach Sweeney — "We've got to do a great job of making great decisions, especially with Cok Brenner at the rim." — Coach Sweeney on offensive execution and decision-making** [00:47](https://www.youtube.com/watch?v=Buif0yt8GdI&t=47s)
+
+Coach Sweeney: "I thought we got into the paint at times pretty well. We did a good job getting it to six a couple times, had a couple of tough turnovers there in the fourth quarter where we were working our way back into the game. But more than anything, we've got to do a great job of making great decisions, especially with **Cok Brenner** at the rim. I thought we did it at times, and other times we could have done better."
+
+[https://www.youtube.com/watch?v=Buif0yt8GdI&t=47s](https://www.youtube.com/watch?v=Buif0yt8GdI&t=47s)
+
+<small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=47&q=2) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=47&q=2&slack=1)</small>
+
+**3. Coach Sweeney — "Reed got going, got where he wanted a little bit too much, got to his dominant hand." — Coach Sweeney on defensive discipline against Charlotte's perimeter players** [01:48](https://www.youtube.com/watch?v=Buif0yt8GdI&t=108s)
+
+Coach Sweeney: "Tonight it was more about covering the three-point line and guarding the ball. **Reed** got going, got where he wanted a little bit too much, got to his dominant hand. **Miller** got to his dominant hand a little bit too much. When he did get going to the weak hand, I thought we did a good job of getting there at times, but then we fouled them too much on that. So, a number of things that we can clean up, especially those dominant hand drives."
+
+[https://www.youtube.com/watch?v=Buif0yt8GdI&t=108s](https://www.youtube.com/watch?v=Buif0yt8GdI&t=108s)
+
+<small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=108&q=3) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=108&q=3&slack=1)</small>
+
+**4. Jalen Suggs — "They were getting drives, forcing rotations, forcing closeouts." — Jalen Suggs on defensive breakdowns and transition defense** [03:49](https://www.youtube.com/watch?v=Buif0yt8GdI&t=229s)
+
+Jalen Suggs: "They were getting drives, forcing rotations, forcing closeouts. They were making the extra swing-swing, and even when they didn't, they were knocking down those contested ones. Overall, I think a lot of it started in giving them drives and lanes to the basket and forcing us to chase them around in half-court. Felt like we were chasing them the whole game, and that's a group effort that's on everyone who stepped on the floor."
+
+[https://www.youtube.com/watch?v=Buif0yt8GdI&t=229s](https://www.youtube.com/watch?v=Buif0yt8GdI&t=229s)
+
+<small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=229&q=4) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=229&q=4&slack=1)</small>
+
+**5. Jalen Suggs — "The turnovers are less than ideal, but we gave up a bucket every time down the floor." — Jalen Suggs on fourth-quarter turnovers and defensive stops** [04:33](https://www.youtube.com/watch?v=Buif0yt8GdI&t=273s)
+
+Jalen Suggs: "The turnovers are less than ideal, but we gave up a bucket every time down the floor. Even if we were scoring, it wouldn't have mattered because they were already up six, eight, and we couldn't get a stop. So, that's the basis of the whole night."
+
+[https://www.youtube.com/watch?v=Buif0yt8GdI&t=273s](https://www.youtube.com/watch?v=Buif0yt8GdI&t=273s)
+
+<small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=273&q=5) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=273&q=5&slack=1)</small>
+
+**6. Jalen Suggs — "Sometimes that's out of your control. I thought we did a pretty decent job guarding without fouling." — Jalen Suggs on defensive intensity and foul management** [05:44](https://www.youtube.com/watch?v=Buif0yt8GdI&t=344s)
+
+Jalen Suggs: "Sometimes that's out of your control. I thought we did a pretty decent job guarding without fouling for the most part to be honest. About six or eight of those came at the end of the game when it was already over, so I'm not really thinking too much of that to be honest. We just have to play better defense."
+
+[https://www.youtube.com/watch?v=Buif0yt8GdI&t=344s](https://www.youtube.com/watch?v=Buif0yt8GdI&t=344s)
+
+<small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=344&q=6) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=344&q=6&slack=1)</small>
+
+**7. Jalen Suggs — "Losing him is tough. He was playing amazing defense. His presence was definitely felt down there." — Jalen Suggs on defensive adjustments without Goga Bitadze** [06:16](https://www.youtube.com/watch?v=Buif0yt8GdI&t=376s)
+
+Jalen Suggs: "Losing him is tough. He was playing amazing defense. His presence was definitely felt down there, so it makes a difference for sure. But there's no excuse to give up 129. We still got great defensive players, we got a great defensive scheme. We just got to do it, and we didn't, and it cost us the game."
+
+[https://www.youtube.com/watch?v=Buif0yt8GdI&t=376s](https://www.youtube.com/watch?v=Buif0yt8GdI&t=376s)
+
+<small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=376&q=7) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=376&q=7&slack=1)</small>
+
+**8. Jalen Suggs — "I think it started on the ball for us. We wasn't able to keep it in front." — Jalen Suggs on defensive rotation and ball pressure** [07:01](https://www.youtube.com/watch?v=Buif0yt8GdI&t=421s)
+
+Jalen Suggs: "I think it started on the ball for us. We wasn't able to keep it in front. Felt like we was in rotations all night, and that's what they want. You know, they are a drive-kick-swing team. They got multiple guys they can make shots, and they did that tonight."
+
+[https://www.youtube.com/watch?v=Buif0yt8GdI&t=421s](https://www.youtube.com/watch?v=Buif0yt8GdI&t=421s)
+
+<small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=421&q=8) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=421&q=8&slack=1)</small>
+
+**9. Jalen Suggs — "I think that was my fault, guarding the ball, knowing tendencies, personnel, not fouling." — Jalen Suggs on personal defensive accountability** [07:34](https://www.youtube.com/watch?v=Buif0yt8GdI&t=454s)
+
+Jalen Suggs: "I think that was my fault, guarding the ball, knowing tendencies, personnel, not fouling, just being more aggressive on the defensive end, not allowing them to dictate what they wanted to do."
+
+[https://www.youtube.com/watch?v=Buif0yt8GdI&t=454s](https://www.youtube.com/watch?v=Buif0yt8GdI&t=454s)
+
+<small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=454&q=9) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=454&q=9&slack=1)</small>
+
+**10. Jalen Suggs — "The way we've been taking care of the balls been a lot better." — Jalen Suggs on team ball security and defensive identity** [08:19](https://www.youtube.com/watch?v=Buif0yt8GdI&t=499s)
+
+Jalen Suggs: "The way we've been taking care of the balls been a lot better. We had some costly turnovers down the stretch, but 28 assists, 13 turnovers is pretty good. You know, if we can live somewhere around there, I think we'll be fine on offense, but tonight it wasn't our offense, it was defensive side of ball. We didn't play to our identity."
+
+[https://www.youtube.com/watch?v=Buif0yt8GdI&t=499s](https://www.youtube.com/watch?v=Buif0yt8GdI&t=499s)
+
+<small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=499&q=10) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=499&q=10&slack=1)</small>
+
+**11. Jalen Suggs — "Dennis Schroder loves to get to that right hand and got to it consistently all night long." — Jalen Suggs on defending Dennis Schroder and Grant Williams** [09:03](https://www.youtube.com/watch?v=Buif0yt8GdI&t=543s)
+
+Jalen Suggs: "**Dennis Schroder** loves to get to that right hand and got to it consistently all night long. And **Grant Williams** made some shots. That happens I guess, but Dennis, we got to do a better job of dictating to him and not letting him do what he wants to do on the court."
+
+[https://www.youtube.com/watch?v=Buif0yt8GdI&t=543s](https://www.youtube.com/watch?v=Buif0yt8GdI&t=543s)
+
+<small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=543&q=11) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=543&q=11&slack=1)</small>
+
+**12. Jalen Suggs — "I thought Jalen Suggs and AB did a great job of pressuring the ball." — Jalen Suggs on maintaining defensive intensity** [09:53](https://www.youtube.com/watch?v=Buif0yt8GdI&t=593s)
+
+Jalen Suggs: "I thought **Jalen Suggs** and **AB** did a great job of pressuring the ball, and that kind of turned the tide of the game a little bit. So yeah, kudos to them."
+
+[https://www.youtube.com/watch?v=Buif0yt8GdI&t=593s](https://www.youtube.com/watch?v=Buif0yt8GdI&t=593s)
+
+<small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=593&q=12) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=593&q=12&slack=1)</small>
 
 ---
 
@@ -144,6 +260,100 @@ Mitch Johnson: "One thing that you have to be able to understand is when you hav
 
 ---
 
+## Hawks vs. Pistons Postgame Press Conference: Onyeka Okongwu — *Atlanta Hawks*
+
+Source: [https://www.youtube.com/watch?v=QmKWBcGD8ag](https://www.youtube.com/watch?v=QmKWBcGD8ag)
+
+_Speakers identified: Unidentified speaker, Onyeka Okongwu_
+
+**1. "just to be able to start off strong and build off that momentum was really good for us" — Onyeka Okongwu on the importance of Atlanta's fast start** [00:00](https://www.youtube.com/watch?v=QmKWBcGD8ag&t=0s)
+
+**Unidentified reporter:** "You guys pretty much had control of the game for most of the night. How important was that fast start for you all?"
+
+**Onyeka Okongwu:** "It was very good for us. We have had some slow first quarters this year, so just to be able to start off strong and build off that momentum was really good for us. As you see, we went wire-to-wire tonight. We just kept playing hard and it started off with a good first quarter."
+
+[https://www.youtube.com/watch?v=QmKWBcGD8ag&t=0s](https://www.youtube.com/watch?v=QmKWBcGD8ag&t=0s)
+
+<small>[Clip it](presserclips://clip?v=QmKWBcGD8ag&t=0&q=1) · [Send to Slack](presserclips://clip?v=QmKWBcGD8ag&t=0&q=1&slack=1)</small>
+
+**2. "just staying confident, trusting the work, and just building each other up" — Onyeka Okongwu on maintaining confidence when shots are falling** [00:24](https://www.youtube.com/watch?v=QmKWBcGD8ag&t=24s)
+
+**Unidentified reporter:** "When shots are falling for you guys like they were falling, what is the conversation? You guys like, okay, we got to keep it going. How do you sustain it through four quarters?"
+
+**Onyeka Okongwu:** "Just staying confident, trusting the work, and just building each other up, boosting each other up. All night, we were efficient from the field, three-point line. It was just a good all-around game."
+
+[https://www.youtube.com/watch?v=QmKWBcGD8ag&t=24s](https://www.youtube.com/watch?v=QmKWBcGD8ag&t=24s)
+
+<small>[Clip it](presserclips://clip?v=QmKWBcGD8ag&t=24&q=2) · [Send to Slack](presserclips://clip?v=QmKWBcGD8ag&t=24&q=2&slack=1)</small>
+
+**3. "I'm very confident taking the shots, even if they've been not falling" — Onyeka Okongwu on his growing confidence in three-point shooting** [00:49](https://www.youtube.com/watch?v=QmKWBcGD8ag&t=49s)
+
+**Unidentified speaker:** "You were three for five from three today. You always say that if they're going to give it to you, you're going to take them. When you start talking about your three-point development over the years, how much more comfortable have you become with just letting it fly versus thinking about it?"
+
+**Onyeka Okongwu:** "I think that's basically a part of my game now. I'm very confident taking the shots, even if they've been not falling. I trust the work that I put in, in my entire life, so I'm always going to keep taking them."
+
+[https://www.youtube.com/watch?v=QmKWBcGD8ag&t=49s](https://www.youtube.com/watch?v=QmKWBcGD8ag&t=49s)
+
+<small>[Clip it](presserclips://clip?v=QmKWBcGD8ag&t=49&q=3) · [Send to Slack](presserclips://clip?v=QmKWBcGD8ag&t=49&q=3&slack=1)</small>
+
+---
+
+## Hawks vs. Pistons Postgame Press Conference: Head Coach Quin Snyder — *Atlanta Hawks*
+
+Source: [https://www.youtube.com/watch?v=q5eP65S8S3g](https://www.youtube.com/watch?v=q5eP65S8S3g)
+
+_Speakers identified: Quin Snyder_
+
+**1. Quin Snyder — "some of it is guys being willing to take take shots and trying to get open shots." — Quin Snyder on the team's willingness to take open shots** [00:15](https://www.youtube.com/watch?v=q5eP65S8S3g&t=15s)
+
+Quin Snyder: "I think some of it is guys being willing to take take shots and trying to get open shots. That said, there's just some nights where whether they're contested or whatever the case, they're going in and we've had a few on the other side of that. So, happy that we've continued to shoot the ball. I think that's the biggest takeaway for us is that you can't make them if you're not willing to take them."
+
+[https://www.youtube.com/watch?v=q5eP65S8S3g&t=15s](https://www.youtube.com/watch?v=q5eP65S8S3g&t=15s)
+
+<small>[Clip it](presserclips://clip?v=q5eP65S8S3g&t=15&q=1) · [Send to Slack](presserclips://clip?v=q5eP65S8S3g&t=15&q=1&slack=1)</small>
+
+**2. Quin Snyder — "we haven't been as good defensively as we've needed to be and that's impacted exponentially." — Quin Snyder on defensive improvements and offensive efficiency** [01:09](https://www.youtube.com/watch?v=q5eP65S8S3g&t=69s)
+
+Quin Snyder: "Some of how we started, we haven't been as good defensively as we've needed to be and that's impacted exponentially if you're not making shots. I think we did and we were able to do both tonight. I thought we were solid and a lot of it we took care of the ball too."
+
+[https://www.youtube.com/watch?v=q5eP65S8S3g&t=69s](https://www.youtube.com/watch?v=q5eP65S8S3g&t=69s)
+
+<small>[Clip it](presserclips://clip?v=q5eP65S8S3g&t=69&q=2) · [Send to Slack](presserclips://clip?v=q5eP65S8S3g&t=69&q=2&slack=1)</small>
+
+**3. Quin Snyder — "it's a point of emphasis for us every game, something that we feel like is important." — Quin Snyder on the importance of offensive ball movement** [01:49](https://www.youtube.com/watch?v=q5eP65S8S3g&t=109s)
+
+Quin Snyder: "It's a point of emphasis for us every game, something that we feel like is important for our team to be efficient offensively. I think even more against Detroit because of the job they do in help situations and they continue to play. If you move the ball, you've got a lot better chance of either being open and taking a shot or even when you do drive the ball, not having the paint be as crowded."
+
+[https://www.youtube.com/watch?v=q5eP65S8S3g&t=109s](https://www.youtube.com/watch?v=q5eP65S8S3g&t=109s)
+
+<small>[Clip it](presserclips://clip?v=q5eP65S8S3g&t=109&q=3) · [Send to Slack](presserclips://clip?v=q5eP65S8S3g&t=109&q=3&slack=1)</small>
+
+**4. Quin Snyder — "the process of him staying aggressive but also taking efficient shots and discerning what that looks like." — Quin Snyder on Jalen Johnson's aggressive play and shot selection** [03:02](https://www.youtube.com/watch?v=q5eP65S8S3g&t=182s)
+
+Quin Snyder: "The shots that he got tonight, the couple times he had a shot fake and a little escape dribble, he was working on that this morning. I think his the the process of him staying aggressive but also taking efficient shots and discerning what that looks like. It's true for a lot of our guys, but I think him coming into a new situation, I've told him I want you to be aggressive and I want you to make plays. He's done a great job of really focusing on areas where he can be most successful doing that."
+
+[https://www.youtube.com/watch?v=q5eP65S8S3g&t=182s](https://www.youtube.com/watch?v=q5eP65S8S3g&t=182s)
+
+<small>[Clip it](presserclips://clip?v=q5eP65S8S3g&t=182&q=4) · [Send to Slack](presserclips://clip?v=q5eP65S8S3g&t=182&q=4&slack=1)</small>
+
+**5. Quin Snyder — "he's got to know that in those situations that you've got to keep your cool to stay." — Quin Snyder on Jalen Johnson's ejection and maintaining composure** [04:42](https://www.youtube.com/watch?v=q5eP65S8S3g&t=282s)
+
+Quin Snyder: "He lost his cool against New Orleans and tonight he was excited and was clapping. I didn't think he was taunting anybody and when we went down the other way there was a little altercation and he if you watch the tape, I don't think he was off the rails. He got kicked out not for only that play but for the previous play. You've got to assess it technical after the fact on the previous possession. He's got to know that in those situations that you've got to keep your cool to stay in the game."
+
+[https://www.youtube.com/watch?v=q5eP65S8S3g&t=282s](https://www.youtube.com/watch?v=q5eP65S8S3g&t=282s)
+
+<small>[Clip it](presserclips://clip?v=q5eP65S8S3g&t=282&q=5) · [Send to Slack](presserclips://clip?v=q5eP65S8S3g&t=282&q=5&slack=1)</small>
+
+**6. Quin Snyder — "the more you play a certain way, it kind of reinforces some things." — Quin Snyder on the team's ongoing identity development** [06:42](https://www.youtube.com/watch?v=q5eP65S8S3g&t=402s)
+
+Quin Snyder: "The more you play a certain way, it kind of reinforces some things and the more you you don't and you feel the results of that, I think there becomes more clarity on the way that this particular group functions and how we need to play to have a chance to be the most successful team that we can be. I don't think we're there by any means, but our ability to string together periods of time where we're efficient offensively and we're really competitive defensively, that's the formula for us."
+
+[https://www.youtube.com/watch?v=q5eP65S8S3g&t=402s](https://www.youtube.com/watch?v=q5eP65S8S3g&t=402s)
+
+<small>[Clip it](presserclips://clip?v=q5eP65S8S3g&t=402&q=6) · [Send to Slack](presserclips://clip?v=q5eP65S8S3g&t=402&q=6&slack=1)</small>
+
+---
+
 ## Chris Finch Pregame Interview With Alan Horton | 12.23.26 — *Minnesota Timberwolves*
 
 Source: [https://www.youtube.com/watch?v=qXXjycqhp10](https://www.youtube.com/watch?v=qXXjycqhp10)
@@ -213,6 +423,78 @@ Chris Finch: "Just trying to keep him as fresh as possible and just activate him
 [https://www.youtube.com/watch?v=qXXjycqhp10&t=225s](https://www.youtube.com/watch?v=qXXjycqhp10&t=225s)
 
 <small>[Clip it](presserclips://clip?v=qXXjycqhp10&t=225&q=8) · [Send to Slack](presserclips://clip?v=qXXjycqhp10&t=225&q=8&slack=1)</small>
+
+---
+
+## Cavs at Wizards | Kenny Atkinson Post Game | 12.23.2026 — *Cleveland Cavaliers*
+
+Source: [https://www.youtube.com/watch?v=xtcfspKt4mQ](https://www.youtube.com/watch?v=xtcfspKt4mQ)
+
+_Speakers identified: Kenny Atkinson_
+
+**1. Kenny Atkinson — "Defense has improved. Feel like we are more active defensively, causing a lot of havoc out there." — Kenny Atkinson on the Cavaliers' recent defensive improvement** [00:03](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=3s)
+
+Kenny Atkinson: "Defense has improved. Feel like we are more active defensively, causing a lot of havoc out there. Having Evan Mobley back helps with that."
+
+[https://www.youtube.com/watch?v=xtcfspKt4mQ&t=3s](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=3s)
+
+<small>[Clip it](presserclips://clip?v=xtcfspKt4mQ&t=3&q=1) · [Send to Slack](presserclips://clip?v=xtcfspKt4mQ&t=3&q=1&slack=1)</small>
+
+**2. Kenny Atkinson — "We doubled down on our rim protection. Now you got him and Jarrett Allen going to the rim." — Kenny Atkinson on Evan Mobley and Jarrett Allen's rim protection** [00:20](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=20s)
+
+Kenny Atkinson: "We doubled down on our rim protection. Now you got him and **Jarrett Allen** going to the rim. They hit threes tonight, we got to live with something. They were hot from three, but we got to keep going and protecting the rim. That's what our strength is, that's what **Evan Mobley**, **Jarrett Allen**, and Tristan Thompson do."
+
+[https://www.youtube.com/watch?v=xtcfspKt4mQ&t=20s](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=20s)
+
+<small>[Clip it](presserclips://clip?v=xtcfspKt4mQ&t=20&q=2) · [Send to Slack](presserclips://clip?v=xtcfspKt4mQ&t=20&q=2&slack=1)</small>
+
+**3. Kenny Atkinson — "I could not be more pleased with how they are passing the ball." — Kenny Atkinson praises the passing chemistry between James and Donovan** [00:46](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=46s)
+
+Kenny Atkinson: "I could not be more pleased with how they are passing the ball. If we make, we miss, they just keep making the right plays. Ironic, **James** gets into the top 10 of all-time assists, past one of my favorite players, Isaiah Thomas. That is pretty incredible, great feat, but I think **Donovan** is a way underrated passer. He sees the court, he really distributed well tonight."
+
+[https://www.youtube.com/watch?v=xtcfspKt4mQ&t=46s](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=46s)
+
+<small>[Clip it](presserclips://clip?v=xtcfspKt4mQ&t=46&q=3) · [Send to Slack](presserclips://clip?v=xtcfspKt4mQ&t=46&q=3&slack=1)</small>
+
+**4. Kenny Atkinson — "I think we have caught our rhythm. I think the defense is starting to turn." — Kenny Atkinson on the Cavaliers finding their rhythm** [01:21](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=81s)
+
+Kenny Atkinson: "I think we have caught our rhythm. I think the defense is starting to turn. That is the thing that pleases me the most."
+
+[https://www.youtube.com/watch?v=xtcfspKt4mQ&t=81s](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=81s)
+
+<small>[Clip it](presserclips://clip?v=xtcfspKt4mQ&t=81&q=4) · [Send to Slack](presserclips://clip?v=xtcfspKt4mQ&t=81&q=4&slack=1)</small>
+
+**5. Kenny Atkinson — "Tristan Thompson is playing really well. CP made some big plays on the offensive end." — Kenny Atkinson on bench contributions from Tristan Thompson and others** [01:46](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=106s)
+
+Kenny Atkinson: "**Tristan Thompson** is playing really well. CP made some big plays on the offensive end. He had that baseline dunk when we were struggling a little. So really good. Then **Malik** hits that, we are really struggling, I think James throws a dart to him and he hits that big three. So I think we have found some combinations that are working."
+
+[https://www.youtube.com/watch?v=xtcfspKt4mQ&t=106s](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=106s)
+
+<small>[Clip it](presserclips://clip?v=xtcfspKt4mQ&t=106&q=5) · [Send to Slack](presserclips://clip?v=xtcfspKt4mQ&t=106&q=5&slack=1)</small>
+
+**6. Kenny Atkinson — "The key is we got him involved early. When he starts getting it in the pocket early." — Kenny Atkinson on Jared Allen's impact and early involvement** [02:30](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=150s)
+
+Kenny Atkinson: "The key is we got him involved early. When he starts getting it in the pocket early, we start finding him in the half roll, everything kind of flows from there. Then he tweaked his ankle and did not know if he was going to come back. He is a gamer. I asked him, he goes, I am in. I felt like his last stint there really helped us having him back."
+
+[https://www.youtube.com/watch?v=xtcfspKt4mQ&t=150s](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=150s)
+
+<small>[Clip it](presserclips://clip?v=xtcfspKt4mQ&t=150&q=6) · [Send to Slack](presserclips://clip?v=xtcfspKt4mQ&t=150&q=6&slack=1)</small>
+
+**7. Kenny Atkinson — "It gives me goosebumps, you saying that, to be even in the same arena." — Kenny Atkinson on James Harden's historic passing and scoring ability** [03:15](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=195s)
+
+Kenny Atkinson: "It gives me goosebumps, you saying that, to be even in the same arena, to be able to coach him. I just hope everybody appreciates this guy, with how great this guy is. I love that he is top 10 in assists now because he is a great, great passer. Sometimes because he is such a great scorer, that is the first thing people go to. This guy is a great all-around player. And then to me, the icing on the cake was how well he played tonight. He went on that run, hit those threes, that kind of closed the game tonight. So doing all that and then having a great game to boot, beautiful way to go into Christmas."
+
+[https://www.youtube.com/watch?v=xtcfspKt4mQ&t=195s](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=195s)
+
+<small>[Clip it](presserclips://clip?v=xtcfspKt4mQ&t=195&q=7) · [Send to Slack](presserclips://clip?v=xtcfspKt4mQ&t=195&q=7&slack=1)</small>
+
+**8. Kenny Atkinson — "I feel like everybody thinks score, James scores. I think it should be more appreciated." — Kenny Atkinson on the lack of appreciation for James Harden's passing** [03:57](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=237s)
+
+Kenny Atkinson: "I feel like everybody thinks score, James scores. I think it should be more appreciated. So great that he is in the top 10, like **LeBron James** is, right? Those guys, the great ones make others better, and James is in that category."
+
+[https://www.youtube.com/watch?v=xtcfspKt4mQ&t=237s](https://www.youtube.com/watch?v=xtcfspKt4mQ&t=237s)
+
+<small>[Clip it](presserclips://clip?v=xtcfspKt4mQ&t=237&q=8) · [Send to Slack](presserclips://clip?v=xtcfspKt4mQ&t=237&q=8&slack=1)</small>
 
 ---
 

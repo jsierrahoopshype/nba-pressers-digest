@@ -1,0 +1,288 @@
+{
+  "video_title": "Cavs at Wizards | Kenny Atkinson Post Game | 12.23.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:03",
+      "summary_phrase": "Kenny Atkinson on the Cavaliers' recent defensive improvement",
+      "names_mentioned": [],
+      "excerpt": "Defense has improved. Feel like we are more active defensively, causing a lot of havoc out there.",
+      "quote": "Defense has improved. Feel like we are more active defensively, causing a lot of havoc out there. Having Evan Mobley back helps with that.",
+      "verbatim_original_language": "",
+      "start_seconds": 3,
+      "end_seconds": 12,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson credits the Cavaliers recent defensive improvement to increased activity and the return of Evan Mobley to the lineup.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kenny Atkinson discusses the Cavaliers' defensive improvement following a game against the Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:20",
+      "summary_phrase": "Kenny Atkinson on Evan Mobley and Jarrett Allen's rim protection",
+      "names_mentioned": [
+        "Evan Mobley",
+        "Jarrett Allen"
+      ],
+      "excerpt": "We doubled down on our rim protection. Now you got him and Jarrett Allen going to the rim.",
+      "quote": "We doubled down on our rim protection. Now you got him and Jarrett Allen going to the rim. They hit threes tonight, we got to live with something. They were hot from three, but we got to keep going and protecting the rim. That's what our strength is, that's what Evan Mobley, Jarrett Allen, and Tristan Thompson do.",
+      "verbatim_original_language": "",
+      "start_seconds": 20,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavs are doubling down on rim protection with Evan Mobley and Jarrett Allen, even if it means giving up some threes.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley",
+          "Jarrett Allen",
+          "Tristan Thompson"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson explains the team's defensive strategy regarding rim protection and the contributions of his big men.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:46",
+      "summary_phrase": "Kenny Atkinson praises the passing chemistry between James and Donovan",
+      "names_mentioned": [
+        "James",
+        "Donovan"
+      ],
+      "excerpt": "I could not be more pleased with how they are passing the ball.",
+      "quote": "I could not be more pleased with how they are passing the ball. If we make, we miss, they just keep making the right plays. Ironic, James gets into the top 10 of all-time assists, past one of my favorite players, Isaiah Thomas. That is pretty incredible, great feat, but I think Donovan is a way underrated passer. He sees the court, he really distributed well tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 46,
+      "end_seconds": 72,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson says he is pleased with the passing chemistry between James and Donovan, noting that Donovan Mitchell is a way underrated passer.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "James Harden",
+          "Donovan Mitchell",
+          "Isaiah Thomas"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson praises the passing chemistry between his players and comments on James Harden reaching a career milestone.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:21",
+      "summary_phrase": "Kenny Atkinson on the Cavaliers finding their rhythm",
+      "names_mentioned": [],
+      "excerpt": "I think we have caught our rhythm. I think the defense is starting to turn.",
+      "quote": "I think we have caught our rhythm. I think the defense is starting to turn. That is the thing that pleases me the most.",
+      "verbatim_original_language": "",
+      "start_seconds": 81,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson believes the Cavaliers have finally caught their rhythm, specifically pointing to the team's defensive turnaround.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson reflects on the team finding their rhythm and defensive identity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:46",
+      "summary_phrase": "Kenny Atkinson on bench contributions from Tristan Thompson and others",
+      "names_mentioned": [
+        "Tristan Thompson",
+        "Malik"
+      ],
+      "excerpt": "Tristan Thompson is playing really well. CP made some big plays on the offensive end.",
+      "quote": "Tristan Thompson is playing really well. CP made some big plays on the offensive end. He had that baseline dunk when we were struggling a little. So really good. Then Malik hits that, we are really struggling, I think James throws a dart to him and he hits that big three. So I think we have found some combinations that are working.",
+      "verbatim_original_language": "",
+      "start_seconds": 106,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson praises the bench contributions of Tristan Thompson and others, noting that the team has found some combinations that are working.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tristan Thompson",
+          "James Harden"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kenny Atkinson highlights the contributions of bench players during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:30",
+      "summary_phrase": "Kenny Atkinson on Jared Allen's impact and early involvement",
+      "names_mentioned": [
+        "Jared Allen"
+      ],
+      "excerpt": "The key is we got him involved early. When he starts getting it in the pocket early.",
+      "quote": "The key is we got him involved early. When he starts getting it in the pocket early, we start finding him in the half roll, everything kind of flows from there. Then he tweaked his ankle and did not know if he was going to come back. He is a gamer. I asked him, he goes, I am in. I felt like his last stint there really helped us having him back.",
+      "verbatim_original_language": "",
+      "start_seconds": 150,
+      "end_seconds": 178,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson calls Jarrett Allen a gamer after he returned to the game following an ankle tweak, noting that getting him involved early is key to the offense.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jarrett Allen"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Kenny Atkinson discusses Jarrett Allen's performance and his ability to return to the game after tweaking his ankle.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:15",
+      "summary_phrase": "Kenny Atkinson on James Harden's historic passing and scoring ability",
+      "names_mentioned": [
+        "James Harden",
+        "LeBron James"
+      ],
+      "excerpt": "It gives me goosebumps, you saying that, to be even in the same arena.",
+      "quote": "It gives me goosebumps, you saying that, to be even in the same arena, to be able to coach him. I just hope everybody appreciates this guy, with how great this guy is. I love that he is top 10 in assists now because he is a great, great passer. Sometimes because he is such a great scorer, that is the first thing people go to. This guy is a great all-around player. And then to me, the icing on the cake was how well he played tonight. He went on that run, hit those threes, that kind of closed the game tonight. So doing all that and then having a great game to boot, beautiful way to go into Christmas.",
+      "verbatim_original_language": "",
+      "start_seconds": 195,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Kenny Atkinson says he hopes people appreciate how great James Harden is after he moved into the top 10 all-time in assists. He says it gives him goosebumps to coach him.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "James Harden"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson expresses his appreciation for coaching James Harden and his historic passing achievement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:57",
+      "summary_phrase": "Kenny Atkinson on the lack of appreciation for James Harden's passing",
+      "names_mentioned": [
+        "James Harden",
+        "LeBron James"
+      ],
+      "excerpt": "I feel like everybody thinks score, James scores. I think it should be more appreciated.",
+      "quote": "I feel like everybody thinks score, James scores. I think it should be more appreciated. So great that he is in the top 10, like LeBron James is, right? Those guys, the great ones make others better, and James is in that category.",
+      "verbatim_original_language": "",
+      "start_seconds": 237,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson says James Harden's passing should be more appreciated, adding that the great ones make others better and James is in that category.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "James Harden",
+          "LeBron James"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson comments on the lack of appreciation for James Harden's passing ability compared to his scoring.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "xtcfspKt4mQ",
+  "url": "https://www.youtube.com/watch?v=xtcfspKt4mQ",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-24T03:07:21Z",
+  "duration_seconds": 261,
+  "processed_at": "2026-12-24T03:11:29Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}
