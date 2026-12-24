@@ -1,0 +1,663 @@
+{
+  "video_title": "Postgame Interviews | Dec. 23, 2026 | LA Clippers",
+  "speakers_seen": [
+    "Tyronn Lue",
+    "Kobe Brown",
+    "Aaron Gordon"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:08",
+      "summary_phrase": "Darius Garland's return helps the Clippers play with pace",
+      "names_mentioned": [
+        "Darius Garland"
+      ],
+      "excerpt": "It helps a lot. His ability to play with pace, getting to the paint, make plays for other guys.",
+      "quote": "It helps a lot. His ability to play with pace, getting to the paint, make plays for other guys. I think his pace is very important.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 18,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tyronn Lue on the return of Darius Garland: His ability to play with pace and get to the paint is very important for the Clippers offense.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tyronn Lue discusses how the return of Darius Garland impacts the team's offensive pace.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:27",
+      "summary_phrase": "Clippers must improve after emotional loss to Golden State",
+      "names_mentioned": [
+        "Anthony Davis",
+        "Kevin Durant",
+        "Dejounte Murray",
+        "Rui Hachimura"
+      ],
+      "excerpt": "It was an emotional loss. We got to be better, you know, as well.",
+      "quote": "It was an emotional loss. We got to be better, you know, as well. And they understood that. They haven't lost their passion for the game, they haven't lost the energy, the energy to do it right every single time. So we'll see how it goes tonight.",
+      "text_blocks": [],
+      "start_seconds": 27,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyronn Lue says the team is working to maintain their passion and energy despite a string of emotional losses.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue reflects on the team's emotional loss to the Golden State Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyronn Lue",
+      "timestamp": "01:14",
+      "summary_phrase": "Clippers must maintain focus and discipline against Warriors",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "Yes, it's very important, or you're going to get embarrassed. We're going to get embarrassed if you don't talk.",
+      "quote": "Yes, it's very important, or you're going to get embarrassed. We're going to get embarrassed if you don't talk early, loud, and continuous, talk your actions, and understand how they play and understand what our rules are defensively. If you make a mistake, they're going to make you pay, so we got to be locked in and be disciplined.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tyronn Lue on the defensive intensity needed against the Warriors: If you do not talk early and stay disciplined they are going to make you pay.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue emphasizes the need for defensive discipline and communication when playing against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyronn Lue",
+      "timestamp": "01:47",
+      "summary_phrase": "Veterans teaching young players how to handle losing",
+      "names_mentioned": [],
+      "excerpt": "Teaching the young guys how to handle losing and being professional about it.",
+      "quote": "Teaching the young guys how to handle losing and being professional about it, being able to still come out of that hole by playing hard, competing every single night. Don't let it dictate who you are because you don't want to have losing habits. You don't want to be a loser. You want to do things the right way.",
+      "text_blocks": [],
+      "start_seconds": 107,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tyronn Lue on the importance of veteran leadership: Teaching young guys how to handle losing is vital so they do not develop losing habits.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue explains the role of veterans in teaching young players how to handle losing professionally.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tyronn Lue",
+      "timestamp": "02:40",
+      "summary_phrase": "Steve Kerr and Doc Rivers provide mentorship during tough stretches",
+      "names_mentioned": [
+        "Steve Kerr",
+        "Doc Rivers"
+      ],
+      "excerpt": "Steve always reaches out and checks on me and see how things are going. Doc checked on me.",
+      "quote": "Steve always reaches out and checks on me and see how things are going. Doc checked on me yesterday. It's part of the business. You can't win every year. We understand that, but to go through a time like this, it's something that you got to go through on your own.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 180,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Tyronn Lue reveals that Steve Kerr and Doc Rivers have been checking in on him during the Clippers recent struggles: It is part of the business.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Steve Kerr",
+          "Doc Rivers"
+        ],
+        "teams": [
+          "LAC",
+          "GSW",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue mentions receiving support from fellow coaches Steve Kerr and Doc Rivers during a difficult stretch.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tyronn Lue",
+      "timestamp": "04:13",
+      "summary_phrase": "Clippers' struggles stem from failing to close out games",
+      "names_mentioned": [
+        "Jimmy Butler"
+      ],
+      "excerpt": "It's become extra tough because we had a chance to win 10 or 11 of those games.",
+      "quote": "It's become extra tough because we had a chance to win 10 or 11 of those games. When you have 20-point leads or 15-point leads going into the fourth quarter, up two against Miami and lose it, things like that, that's what kind of trickles in your mind like, what if we could have won those games?",
+      "text_blocks": [],
+      "start_seconds": 253,
+      "end_seconds": 275,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Tyronn Lue admits the team is struggling with the mental toll of blowing multiple double-digit leads this season: It trickles in your mind.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue discusses the mental toll of the team's inability to close out games after holding significant leads.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Tyronn Lue",
+      "timestamp": "05:07",
+      "summary_phrase": "Stephen Curry's work ethic and development as a defender",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Jayson Tatum",
+        "Jaylen Brown"
+      ],
+      "excerpt": "He really took the challenge to guard Tatum one-on-one and Jaylen Brown.",
+      "quote": "He really took the challenge to guard Tatum one-on-one and Jaylen Brown. They might have scored, but just to have the fight to be able to do that, where before in the past he couldn't do it because he was so slight. And I think just working on his body, working on his build, taking that one-on-one challenge defensively to be better, and now you see who he is today.",
+      "text_blocks": [],
+      "start_seconds": 307,
+      "end_seconds": 334,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Tyronn Lue praises Stephen Curry for his development as a defender: He really took the challenge to guard Tatum and Brown one-on-one.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry",
+          "Jayson Tatum",
+          "Jaylen Brown"
+        ],
+        "teams": [
+          "LAC",
+          "GSW",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue praises Stephen Curry for his defensive development and willingness to guard top players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Kobe Brown",
+      "timestamp": "06:24",
+      "summary_phrase": "Clippers' win helps move past recent team struggles",
+      "names_mentioned": [],
+      "excerpt": "It's big time. It kind of takes the monkey off the back a little bit.",
+      "quote": "It's big time. It kind of takes the monkey off the back a little bit, just with everything that's happened in the last week, and especially after the last game, it was sour in everybody's mouth. Everybody in this arena felt a little sour, so to bounce back like that and have a good team win, missing a couple guys, missing big players, for everybody to contribute and come out and get a win, it meant a lot.",
+      "text_blocks": [],
+      "start_seconds": 384,
+      "end_seconds": 414,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kobe Brown says the recent win was a huge relief for the locker room: It kind of takes the monkey off the back a little bit.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Kobe Brown describes the relief of securing a win after a difficult week for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Kobe Brown",
+      "timestamp": "06:47",
+      "summary_phrase": "Stephen Curry's impact on the game and teammates",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "He's a hell of a player. It takes all five guys to defend him.",
+      "quote": "He's a hell of a player. It takes all five guys to defend him. It takes the coaches yelling from the sideline, it takes everybody in the arena. But just to get that win, especially a clutch win where we had to fight to the very end, it meant a lot to this team and showed us how to win.",
+      "text_blocks": [],
+      "start_seconds": 407,
+      "end_seconds": 430,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kobe Brown on defending Stephen Curry: He is a hell of a player. It takes all five guys to defend him.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "LAC",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Kobe Brown discusses the collective effort required to defend Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Kobe Brown",
+      "timestamp": "07:30",
+      "summary_phrase": "Defending Stephen Curry requires a delicate physical balance",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "It's a fine balance because you have to stay physical with him but can't be too physical.",
+      "quote": "It's a fine balance because you have to stay physical with him but can't be too physical with him at all times. You know, you can't let him shoot, but you can't jump and let him drive to the basket or draw a foul. So, you know, it's a fine line and being physical and being smart. It's definitely a difficult task.",
+      "text_blocks": [],
+      "start_seconds": 450,
+      "end_seconds": 474,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kobe Brown on the difficulty of guarding Stephen Curry: It is a fine line between being physical and being smart.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "LAC",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Kobe Brown explains the difficulty of balancing physical defense on Stephen Curry without committing fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Kobe Brown",
+      "timestamp": "08:18",
+      "summary_phrase": "Executing shots in clutch moments builds team confidence",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "You don't get to shoot many of those shots in the game, shots that you work on.",
+      "quote": "You don't get to shoot many of those shots in the game, shots that you work on but don't really get to shoot them in the game. So, you know, just a moment to practice what you work on and let it fly, especially shot clock going down, no pressure on the shot, let it fly.",
+      "text_blocks": [],
+      "start_seconds": 498,
+      "end_seconds": 520,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kobe Brown on hitting clutch shots: It is just a moment to practice what you work on and let it fly.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Kobe Brown talks about the confidence gained from executing shots in high-pressure clutch situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Aaron Gordon",
+      "timestamp": "08:42",
+      "summary_phrase": "Aaron Gordon embraces role as floor general and extension of Tyronn Lue",
+      "names_mentioned": [
+        "Tyronn Lue",
+        "Darius Garland"
+      ],
+      "excerpt": "I like that position of being the floor general, getting everybody involved, settling the game down.",
+      "quote": "I like that position of being the floor general, getting everybody involved, settling the game down when it needs to be settled down, being an extension of Tyronn Lue on offense and Darius Garland on defense. So, I like the floor general position, but we need Darius Garland. I know his ankle gave out on him a little bit, but that lineup that we put out there was nice to play with.",
+      "text_blocks": [],
+      "start_seconds": 522,
+      "end_seconds": 550,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Aaron Gordon on his role: I like being the floor general and an extension of Tyronn Lue on the floor.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyronn Lue",
+          "Darius Garland"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Aaron Gordon discusses his role as a floor general and the importance of Darius Garland's presence.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Aaron Gordon",
+      "timestamp": "09:24",
+      "summary_phrase": "Aaron Gordon values the talent and potential of the Clippers' roster",
+      "names_mentioned": [],
+      "excerpt": "There's talent in this room. A lot of talent in this room.",
+      "quote": "There's talent in this room. A lot of talent in this room. We're finding the right way and going about the game with a high IQ. I think we can accomplish more wins. First of many, I believe.",
+      "text_blocks": [],
+      "start_seconds": 564,
+      "end_seconds": 579,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Aaron Gordon remains optimistic about the Clippers roster: There is a lot of talent in this room.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Aaron Gordon expresses optimism about the talent and potential of the current roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Aaron Gordon",
+      "timestamp": "10:13",
+      "summary_phrase": "Aaron Gordon emphasizes the importance of joy in winning",
+      "names_mentioned": [],
+      "excerpt": "Just hoop. Go out there and hoop, have fun, play your game, play with each other.",
+      "quote": "Just hoop. Go out there and hoop, have fun, play your game, play with each other, play hard but smart, and win. It's fun to win, so that brings joy. Win or lose, go out there and just enjoy this, enjoy each other, enjoy expressing yourself through the game of basketball.",
+      "text_blocks": [],
+      "start_seconds": 613,
+      "end_seconds": 633,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Aaron Gordon on the team mindset: Just hoop. Go out there and have fun, play your game, and win.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Aaron Gordon emphasizes the importance of enjoying the game and playing with joy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Aaron Gordon",
+      "timestamp": "10:36",
+      "summary_phrase": "Aaron Gordon addresses the need to prevent third-quarter collapses",
+      "names_mentioned": [],
+      "excerpt": "I wasn't understanding why, and I'm not going to read too much into it, honestly.",
+      "quote": "I wasn't understanding why, and I'm not going to read too much into it, honestly. So let's just go from here.",
+      "text_blocks": [],
+      "start_seconds": 636,
+      "end_seconds": 644,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Aaron Gordon on the team's third-quarter struggles: I am not going to read too much into it, honestly.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Aaron Gordon declines to overanalyze the team's recent third-quarter struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Aaron Gordon",
+      "timestamp": "10:52",
+      "summary_phrase": "Aaron Gordon praises Stephen Curry as a legendary player",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "He's a sick dude. Stephen Curry is a sick dude, man. He's arguably the GOAT.",
+      "quote": "He's a sick dude. Stephen Curry is a sick dude, man. He's arguably the GOAT. He makes spectacular plays when spectacular plays are needed to be made, and he's done it a lot in the battles that we've had. He's just so good and so fun to play against.",
+      "text_blocks": [],
+      "start_seconds": 652,
+      "end_seconds": 671,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 9,
+      "social_post": "Aaron Gordon on Stephen Curry: He is a sick dude. He is arguably the GOAT.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "LAC",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Aaron Gordon shares his high regard for Stephen Curry's skill and impact on the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Kobe Brown",
+      "timestamp": "11:34",
+      "summary_phrase": "Kobe Brown's confidence grows with increased NBA playing time",
+      "names_mentioned": [
+        "Darius Garland"
+      ],
+      "excerpt": "I feel like it's going up, just getting more reps, just being out there for more time.",
+      "quote": "I feel like it's going up, just getting more reps, just being out there for more time. I feel more comfortable doing certain stuff. And I feel like it's that, like having vets that have been in the league for so long, believing in me and encouraging me to do what I do is very helping in that regard. But yeah, I feel like every game it just grows.",
+      "text_blocks": [],
+      "start_seconds": 694,
+      "end_seconds": 721,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kobe Brown says his confidence is growing with more playing time and the support of his veteran teammates.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Kobe Brown discusses how increased playing time and veteran mentorship have boosted his confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Kobe Brown",
+      "timestamp": "12:12",
+      "summary_phrase": "Kobe Brown likes the versatility of the Clippers' larger lineup",
+      "names_mentioned": [
+        "Yannick",
+        "Brandon",
+        "Aaron"
+      ],
+      "excerpt": "I like it. I feel like a lineup with size, just to be able to try to clear.",
+      "quote": "I like it. I feel like a lineup with size, just to be able to try to clear the glass better and stuff like that. And also we're versatile players, so it's not like you just got tall guys out there. Like we have big guys that can do stuff, like obviously BI, AG, like we can move, we can dribble. So I feel like it's a fun lineup and I feel like the more time we're on the floor together, the better it will be.",
+      "text_blocks": [],
+      "start_seconds": 732,
+      "end_seconds": 765,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kobe Brown likes the versatility of the Clippers' larger lineup: We have big guys that can move and dribble.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Kobe Brown highlights the benefits of the team's larger, more versatile lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Kobe Brown",
+      "timestamp": "12:50",
+      "summary_phrase": "Kobe Brown learns from defending elite players like Nikola Jokic",
+      "names_mentioned": [
+        "Nikola Jokic",
+        "Draymond Green"
+      ],
+      "excerpt": "Just how smart they are, like how well they know the game and timing.",
+      "quote": "Just how smart they are, like how well they know the game and timing and like certain tricks. Like Jokic especially, like just how he maybe catches the ball on weights, like sees the court, sees how the help is moving, that makes him move. That's just really impressive to see. And then Draymond just how he's always looking for whatever they need in the moment, like how he hunts Steph, like trying to get him open shots and stuff. I feel like it's really, really impressive to see.",
+      "text_blocks": [],
+      "start_seconds": 770,
+      "end_seconds": 804,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Kobe Brown on learning from stars like Nikola Jokic: It is really impressive to see how they know the game and use certain tricks.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic",
+          "Draymond Green",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "LAC",
+          "DEN",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Kobe Brown reflects on the basketball IQ and tactical skills he has observed from elite players like Nikola Jokic and Draymond Green.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 20,
+      "speaker": "Kobe Brown",
+      "timestamp": "13:32",
+      "summary_phrase": "Kobe Brown appreciates the mentorship of veteran teammates",
+      "names_mentioned": [
+        "Max"
+      ],
+      "excerpt": "Max has always been encouraging me since I've been a Clipper, like giving me advice.",
+      "quote": "I feel like Max has always been encouraging me since I've been a Clipper, like giving me advice, especially like with confidence and stuff. So I feel like it's great having guys like that that are willingly like open to trying to help you and then grow.",
+      "text_blocks": [],
+      "start_seconds": 812,
+      "end_seconds": 830,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Kobe Brown credits his veteran teammates for helping him grow: It is great having guys that are open to helping you.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kobe Brown appreciates the ongoing encouragement and advice provided by his veteran teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "SKbCQlrcWYU",
+  "url": "https://www.youtube.com/watch?v=SKbCQlrcWYU",
+  "channel_team": "LA Clippers",
+  "published": "2026-12-24T08:21:08Z",
+  "duration_seconds": 851,
+  "processed_at": "2026-12-24T08:25:01Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

@@ -30,7 +30,17 @@ From: [Derik Queen \| Pelicans vs. Thunder Postgame Interview 12/23/26](https://
 
 <small>[Clip it](presserclips://clip?v=3TD1gV0stzw&t=154&q=7) · [Send to Slack](presserclips://clip?v=3TD1gV0stzw&t=154&q=7&slack=1)</small>
 
-**4. Ryan Rollins — "It is always tough to see somebody that gave me the opportunity leave." — Ryan Rollins on the team's reaction to John Horst's departure** [02:33](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=153s)
+**4. Aaron Gordon — "He's a sick dude. Stephen Curry is a sick dude, man. He's arguably the GOAT." — Aaron Gordon praises Stephen Curry as a legendary player** [10:52](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=652s)
+
+Aaron Gordon: "He's a sick dude. **Stephen Curry** is a sick dude, man. He's arguably the GOAT. He makes spectacular plays when spectacular plays are needed to be made, and he's done it a lot in the battles that we've had. He's just so good and so fun to play against."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=652s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=652s)
+
+From: [Postgame Interviews \| Dec. 23, 2026 \| LA Clippers](https://www.youtube.com/watch?v=SKbCQlrcWYU) · *LA Clippers*
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=652&q=16) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=652&q=16&slack=1)</small>
+
+**5. Ryan Rollins — "It is always tough to see somebody that gave me the opportunity leave." — Ryan Rollins on the team's reaction to John Horst's departure** [02:33](https://www.youtube.com/watch?v=GZLOyAOHZkU&t=153s)
 
 Ryan Rollins: "Yes, I mean it is always tough to see somebody that gave me the opportunity leave from where the opportunity was given. So I am forever grateful and thankful for that. But it is a business at the end of the day and like I said, I have nothing to do with it, no control over that, so it is what it is."
 
@@ -40,7 +50,7 @@ From: [Ryan Rollins Postgame Media Availability \| 12.23.26](https://www.youtube
 
 <small>[Clip it](presserclips://clip?v=GZLOyAOHZkU&t=153&q=4) · [Send to Slack](presserclips://clip?v=GZLOyAOHZkU&t=153&q=4&slack=1)</small>
 
-**5. Victor Wembanyama — "It's a real escape, you know. I don't do it that often anymore somehow." — Victor Wembanyama on his passion for drawing** [03:40](https://www.youtube.com/watch?v=UCVIDnx6vyM&t=220s)
+**6. Victor Wembanyama — "It's a real escape, you know. I don't do it that often anymore somehow." — Victor Wembanyama on his passion for drawing** [03:40](https://www.youtube.com/watch?v=UCVIDnx6vyM&t=220s)
 
 Victor Wembanyama: "It goes back as far as I can remember, so I don't know how it became, but I've definitely been influenced by my family and my mom because it's a skill she masters as well. And what it does for me, I think it's a real escape, you know. I don't do it that often anymore somehow, but it's for me it's very similar to building Legos. It's like you put piece by piece little detail to little details and then you step back and you've done something something whole, you know, just by putting like little pen stroke after pen stroke. And after a thousand of these, you get something great."
 
@@ -50,7 +60,7 @@ From: [Victor Wembanyama on Spurs Focusing on Christmas Day Game in New York](ht
 
 <small>[Clip it](presserclips://clip?v=UCVIDnx6vyM&t=220&q=5) · [Send to Slack](presserclips://clip?v=UCVIDnx6vyM&t=220&q=5&slack=1)</small>
 
-**6. Collin Sexton — "I think it's a tough thing to see him go down, but especially our guy, the head of the snake." — Collin Sexton on the team's need to regroup after Luka's injury** [15:16](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=916s)
+**7. Collin Sexton — "I think it's a tough thing to see him go down, but especially our guy, the head of the snake." — Collin Sexton on the team's need to regroup after Luka's injury** [15:16](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=916s)
 
 Collin Sexton: "I think it's pretty tough. I think we have to just recenter ourselves, like reset. I think it's a tough thing to see him go down, but especially our guy, the head of the snake. So, I think we all have to just step up. Depending on if he plays next game or not, we all have to fill some shoes and just continue to rally around him as he comes back. I know it's not going to be easy, for sure, so hopefully tomorrow he's good to go."
 
@@ -58,7 +68,7 @@ Collin Sexton: "I think it's pretty tough. I think we have to just recenter ours
 
 From: [Lakers vs Nuggets \| Postgame Interviews x Highlights: December 23, 2026](https://www.youtube.com/watch?v=_Cgl-pQWYpU) · *Los Angeles Lakers*
 
-**7. Mike Woodson — "I told Zack during that moment and I told him after the game, it was a five-point game." — Mike Woodson clarifies final play decision** [04:47](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=287s)
+**8. Mike Woodson — "I told Zack during that moment and I told him after the game, it was a five-point game." — Mike Woodson clarifies final play decision** [04:47](https://www.youtube.com/watch?v=k-UwSZd6Bwo&t=287s)
 
 **Unidentified speaker:** "Towards the end of the game, the last play there, it looks like there was some kind of miscommunication on that last play. Looks like you and **Zack** kind of might have had an interaction?"
 
@@ -68,7 +78,7 @@ From: [Lakers vs Nuggets \| Postgame Interviews x Highlights: December 23, 2026]
 
 From: [Mike Woodson declines comment on officiating in Kings’ loss \| NBC Sports California](https://www.youtube.com/watch?v=k-UwSZd6Bwo) · *Sacramento Kings*
 
-**8. Quin Snyder — "he's got to know that in those situations that you've got to keep your cool to stay." — Quin Snyder on Jalen Johnson's ejection and maintaining composure** [04:42](https://www.youtube.com/watch?v=q5eP65S8S3g&t=282s)
+**9. Quin Snyder — "he's got to know that in those situations that you've got to keep your cool to stay." — Quin Snyder on Jalen Johnson's ejection and maintaining composure** [04:42](https://www.youtube.com/watch?v=q5eP65S8S3g&t=282s)
 
 Quin Snyder: "He lost his cool against New Orleans and tonight he was excited and was clapping. I didn't think he was taunting anybody and when we went down the other way there was a little altercation and he if you watch the tape, I don't think he was off the rails. He got kicked out not for only that play but for the previous play. You've got to assess it technical after the fact on the previous possession. He's got to know that in those situations that you've got to keep your cool to stay in the game."
 
@@ -78,7 +88,7 @@ From: [Hawks vs. Pistons Postgame Press Conference: Head Coach Quin Snyder](http
 
 <small>[Clip it](presserclips://clip?v=q5eP65S8S3g&t=282&q=5) · [Send to Slack](presserclips://clip?v=q5eP65S8S3g&t=282&q=5&slack=1)</small>
 
-**9. Dylan Harper — "That page is never going to be closed." — Dylan Harper on the emotional weight of the recent loss** [00:45](https://www.youtube.com/watch?v=9xgHNlc6Oso&t=45s)
+**10. Dylan Harper — "That page is never going to be closed." — Dylan Harper on the emotional weight of the recent loss** [00:45](https://www.youtube.com/watch?v=9xgHNlc6Oso&t=45s)
 
 Dylan Harper: "For me personally, that page is never going to be closed. I feel like that was a pretty big thing in my basketball life and my basketball journey. I'm definitely still not over it because I got to come back here all the time and hear it. So I'm definitely still not over it, and there's definitely still that competitive edge that I wish we would have pulled it out. But going into Friday, I think the whole team understands the assignment of what's in front of us."
 
@@ -88,7 +98,7 @@ From: [Dylan Harper on Preparing for Knicks Christmas Day Matchup](https://www.y
 
 <small>[Clip it](presserclips://clip?v=9xgHNlc6Oso&t=45&q=2) · [Send to Slack](presserclips://clip?v=9xgHNlc6Oso&t=45&q=2&slack=1)</small>
 
-**10. Caleb Martin — "I'm very grateful and fortunate to have a guy like him that's picking up the game" — Caleb Martin on playing with a 6'10" playmaker** [00:46](https://www.youtube.com/watch?v=J-yIDc8EP00&t=46s)
+**11. Caleb Martin — "I'm very grateful and fortunate to have a guy like him that's picking up the game" — Caleb Martin on playing with a 6'10" playmaker** [00:46](https://www.youtube.com/watch?v=J-yIDc8EP00&t=46s)
 
 **Unidentified reporter:** "You had a great 15 assists tonight, and just a couple games ago you had 13. What is it like to play alongside a 6'10" guy with playmaking ability like that?"
 
@@ -98,7 +108,7 @@ From: [Dylan Harper on Preparing for Knicks Christmas Day Matchup](https://www.y
 
 From: [Caleb Martin Postgame After 26 Points \| Mavericks vs. Kings](https://www.youtube.com/watch?v=J-yIDc8EP00) · *Dallas Mavericks*
 
-**11. Cooper Flagg — "I'm worried about my teammates, my organization, coaches, front office, what they think." — Cooper Flagg on ignoring media rankings and focusing on team** [04:17](https://www.youtube.com/watch?v=Vy-qx5X_UCg&t=257s)
+**12. Cooper Flagg — "I'm worried about my teammates, my organization, coaches, front office, what they think." — Cooper Flagg on ignoring media rankings and focusing on team** [04:17](https://www.youtube.com/watch?v=Vy-qx5X_UCg&t=257s)
 
 Cooper Flagg: "I don't really care. I'm just playing, trying to get better every single day and whatever the media, whatever the people want to say, they can say it and I'm worried about my teammates, my organization, coaches, front office, what they think and other than that, just keep it pushing and keep getting better."
 
@@ -106,7 +116,17 @@ Cooper Flagg: "I don't really care. I'm just playing, trying to get better every
 
 From: [Cooper Flagg Postgame After 39 Points, 15 Assists \| Mavericks vs. Kings](https://www.youtube.com/watch?v=Vy-qx5X_UCg) · *Dallas Mavericks*
 
-**12. Jaren Jackson Jr. — "He grows every hour. He's that young, so about every hour I hear something new." — Jaren Jackson Jr. on his teammate's continued growth** [02:26](https://www.youtube.com/watch?v=olMNfuGM6H8&t=146s)
+**13. Nikola Jokić — "he's a really good shooter, he's a really good cutter, he's athletic" — Nikola Jokić on maximizing Derek Jones Jr.'s potential** [12:01](https://www.youtube.com/watch?v=dWeZsms7Vss&t=721s)
+
+Nikola Jokić: "Definitely, he's a really good shooter, he's a really good cutter, he's athletic, but his defensive capabilities are really on the high level. And, you know, to be honest, sometimes it's up to him, you know, sometimes you need to sacrifice. I always tell I always tell that to you guys or whatever, in some nights you're going to score 20, in some nights you're going to score four, five, six, and you need to be satisfied, especially if the team is winning."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=721s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=721s)
+
+From: [Full Denver Nuggets Postgame Media Availability vs. LAL🎙](https://www.youtube.com/watch?v=dWeZsms7Vss) · *Denver Nuggets*
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=721&q=13) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=721&q=13&slack=1)</small>
+
+**14. Jaren Jackson Jr. — "He grows every hour. He's that young, so about every hour I hear something new." — Jaren Jackson Jr. on his teammate's continued growth** [02:26](https://www.youtube.com/watch?v=olMNfuGM6H8&t=146s)
 
 Jaren Jackson Jr.: "He grows every hour. He's that young, so about every hour I hear something new. He had a nice fit today too. You're going to grow a lot in your early years for sure, and I told him that and he told me that he doesn't understand what that means, which is perfect."
 
@@ -116,7 +136,7 @@ From: [Jaren Jackson Jr. talks about getting a win on the road, playing well vs.
 
 <small>[Clip it](presserclips://clip?v=olMNfuGM6H8&t=146&q=7) · [Send to Slack](presserclips://clip?v=olMNfuGM6H8&t=146&q=7&slack=1)</small>
 
-**13. Jalen Suggs — "Losing him is tough. He was playing amazing defense. His presence was definitely felt down there." — Jalen Suggs on defensive adjustments without Goga Bitadze** [06:16](https://www.youtube.com/watch?v=Buif0yt8GdI&t=376s)
+**15. Jalen Suggs — "Losing him is tough. He was playing amazing defense. His presence was definitely felt down there." — Jalen Suggs on defensive adjustments without Goga Bitadze** [06:16](https://www.youtube.com/watch?v=Buif0yt8GdI&t=376s)
 
 Jalen Suggs: "Losing him is tough. He was playing amazing defense. His presence was definitely felt down there, so it makes a difference for sure. But there's no excuse to give up 129. We still got great defensive players, we got a great defensive scheme. We just got to do it, and we didn't, and it cost us the game."
 
@@ -126,7 +146,7 @@ From: [POSTGAME SOUND: CHARLOTTE HORNETS VS. ORLANDO MAGIC \| COACH SWEENEY, BAN
 
 <small>[Clip it](presserclips://clip?v=Buif0yt8GdI&t=376&q=7) · [Send to Slack](presserclips://clip?v=Buif0yt8GdI&t=376&q=7&slack=1)</small>
 
-**14. Luguentz Dort — "it's competition, obviously you can never go over the limit" — Luguentz Dort on managing competitive energy during physical games** [01:44](https://www.youtube.com/watch?v=nAR3ZLQL5d8&t=104s)
+**16. Luguentz Dort — "it's competition, obviously you can never go over the limit" — Luguentz Dort on managing competitive energy during physical games** [01:44](https://www.youtube.com/watch?v=nAR3ZLQL5d8&t=104s)
 
 Luguentz Dort: "It's competition, obviously you can never go over the limit and that's just on our side to take those type of decisions. But **Cade Cunningham** is a high competitive guy, he's out there playing really hard. If there's a little chip in his, it's going to happen sometimes. It's just competition, and he'll be okay and he'll be good to go for the next game."
 
@@ -136,7 +156,7 @@ From: [Hawks vs. Pistons Postgame Press Conference: Luguentz Dort](https://www.y
 
 <small>[Clip it](presserclips://clip?v=nAR3ZLQL5d8&t=104&q=4) · [Send to Slack](presserclips://clip?v=nAR3ZLQL5d8&t=104&q=4&slack=1)</small>
 
-**15. Domantas Sabonis — "every other quarter, we're in the game, that first quarter went away and it puts us in a bad spot" — Domantas Sabonis on the Kings' poor first quarter performance** [00:00](https://www.youtube.com/watch?v=D83HKBRKn2E&t=0s)
+**17. Domantas Sabonis — "every other quarter, we're in the game, that first quarter went away and it puts us in a bad spot" — Domantas Sabonis on the Kings' poor first quarter performance** [00:00](https://www.youtube.com/watch?v=D83HKBRKn2E&t=0s)
 
 Domantas Sabonis: "If you look at them, every other quarter, we're in the game, that first quarter went away and it puts us in a bad spot all game."
 
@@ -144,7 +164,17 @@ Domantas Sabonis: "If you look at them, every other quarter, we're in the game, 
 
 From: [Domantas Sabonis blames Kings’ first quarter for loss to Mavs \| NBC Sports California](https://www.youtube.com/watch?v=D83HKBRKn2E) · *Sacramento Kings*
 
-**16. Kel'el Ware — "I feel like I could have done a better job in the paint, just stopping that presence down there" — Kel'el Ware on defensive lapses and paint protection** [01:10](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=70s)
+**18. Jamal Murray — "AG was such a big part of us and he would talk so much" — Jamal Murray on the impact of new teammates on team energy** [08:43](https://www.youtube.com/watch?v=dWeZsms7Vss&t=523s)
+
+Jamal Murray: "Yeah, we have to. You know, **AG** was such a big part of us and he would talk so much, and you know, he was a lot of us, you know what I'm saying? So to have these guys and have, you know, **KD** talk as much as he does, helps us a lot."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=523s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=523s)
+
+From: [Full Denver Nuggets Postgame Media Availability vs. LAL🎙](https://www.youtube.com/watch?v=dWeZsms7Vss) · *Denver Nuggets*
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=523&q=10) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=523&q=10&slack=1)</small>
+
+**19. Kel'el Ware — "I feel like I could have done a better job in the paint, just stopping that presence down there" — Kel'el Ware on defensive lapses and paint protection** [01:10](https://www.youtube.com/watch?v=ro3a6tFuE1s&t=70s)
 
 Kel'el Ware: "We are not going to make every shot. The other team is not going to make every shot either. I feel like it is on me too, just to do a better job in the paint. They had **Bones Hyland**, he was making threes, so I feel like I could have done a better job in the paint, just stopping that presence down there, but I take the blame for that."
 
@@ -154,7 +184,7 @@ From: [Kel'el Ware Postgame Media Availability \| 12.23.26](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=ro3a6tFuE1s&t=70&q=3) · [Send to Slack](presserclips://clip?v=ro3a6tFuE1s&t=70&q=3&slack=1)</small>
 
-**17. Donovan Mitchell — "To see him find a way to make the offense easier for everybody is truly impressive." — Donovan Mitchell on James Harden's historic career and playmaking ability** [00:58](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=58s)
+**20. Donovan Mitchell — "To see him find a way to make the offense easier for everybody is truly impressive." — Donovan Mitchell on James Harden's historic career and playmaking ability** [00:58](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=58s)
 
 Donovan Mitchell: "**James Harden** tonight passes **A. Thomas**, he moves into the top 10 all-time assists. Now he joins **Laron James** as just one of two players top 10 in assists and scoring. The best part about it is seeing how he's able to still do it at the age he's doing it. To see him find a way to make the offense easier for everybody is truly impressive. It's different, and obviously having played against him in his prime, to see that and to see him still be effective and still find ways to get guys involved is truly impressive."
 
@@ -164,7 +194,7 @@ From: [Cavs at Wizards \| Donovan Mitchell & Jarrett Allen Post Game \| 12.23.20
 
 <small>[Clip it](presserclips://clip?v=tPmwIVk5nVQ&t=58&q=2) · [Send to Slack](presserclips://clip?v=tPmwIVk5nVQ&t=58&q=2&slack=1)</small>
 
-**18. Drew Stevens — "The other two guys that really did it for me were Pelle Larsson and Noah Clowney." — Pelle Larsson and Noah Clowney's impact on Bulls defense** [09:05](https://www.youtube.com/watch?v=zau67ltwlNM&t=545s)
+**21. Drew Stevens — "The other two guys that really did it for me were Pelle Larsson and Noah Clowney." — Pelle Larsson and Noah Clowney's impact on Bulls defense** [09:05](https://www.youtube.com/watch?v=zau67ltwlNM&t=545s)
 
 Drew Stevens: "The other two guys that really did it for me were **Pelle Larsson** and **Noah Clowney**. Pat hit some huge threes, played really solid defense, and one of the things I am looking for tonight is who has any chance of filling that role of playing against Bam and Giannis and offering them some sort of resistance when it comes to the paint."
 
@@ -172,7 +202,7 @@ Drew Stevens: "The other two guys that really did it for me were **Pelle Larsson
 
 From: [BULLS PREGAME: Can Josh Giddey & the Bulls Fight to Avoid a HEAT SWEEP?! \| CHGO Bulls](https://www.youtube.com/watch?v=zau67ltwlNM) · *Chicago Bulls*
 
-**19. Pascal Siakam — "I think we are getting better. Long way to go, but everyone is playing within themselves." — Pascal Siakam on building team identity and defensive consistency** [13:15](https://www.youtube.com/watch?v=t8sLW-mqWVA&t=795s)
+**22. Pascal Siakam — "I think we are getting better. Long way to go, but everyone is playing within themselves." — Pascal Siakam on building team identity and defensive consistency** [13:15](https://www.youtube.com/watch?v=t8sLW-mqWVA&t=795s)
 
 Pascal Siakam: "I think we are getting better. Long way to go, but everyone is playing within themselves. We started to understand each other a little bit, and I think the more we buckle down on defense, I think that is going to help us have a greater opportunity to win games, which that is what we want to do right now. I have belief in our team that we can win a lot of games even with Ty out."
 
@@ -182,7 +212,7 @@ From: [Rick Carlisle, Obi Toppin, Andrew Nembhard & Pascal Siakam On Big Win Ove
 
 <small>[Clip it](presserclips://clip?v=t8sLW-mqWVA&t=795&q=8) · [Send to Slack](presserclips://clip?v=t8sLW-mqWVA&t=795&q=8&slack=1)</small>
 
-**20. Luka Doncic — "he's having an incredible first year and it's really cool to see" — Luka Doncic on Dereck Lively II's growth and impact** [09:07](https://www.youtube.com/watch?v=0Xw1LWkI11M&t=547s)
+**23. Luka Doncic — "he's having an incredible first year and it's really cool to see" — Luka Doncic on Dereck Lively II's growth and impact** [09:07](https://www.youtube.com/watch?v=0Xw1LWkI11M&t=547s)
 
 Luka Doncic: "He's having an incredible first year and it's really cool to see and be able to battle it out and compete with somebody like that. I mean, we played against each other in high school, so it's really cool just to see that translate and be able to compete at the highest level. It's something that's really cool and you know, a lot of props to him, he's a great player and the impact is really hard to do and just to see him come out and do it every single night is pretty cool."
 
@@ -190,7 +220,17 @@ Luka Doncic: "He's having an incredible first year and it's really cool to see a
 
 From: [Full Mavericks Postgame vs. Kings \| Dusty May, Cooper Flagg & Caleb Martin](https://www.youtube.com/watch?v=0Xw1LWkI11M) · *Dallas Mavericks*
 
-**21. Bilal Coulibaly — "I think I've always tried to do that. Sometimes it just doesn't happen." — Bilal Coulibaly on his commitment to playing hard** [12:06](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=726s)
+**24. Kobe Brown — "It's big time. It kind of takes the monkey off the back a little bit." — Clippers' win helps move past recent team struggles** [06:24](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=384s)
+
+Kobe Brown: "It's big time. It kind of takes the monkey off the back a little bit, just with everything that's happened in the last week, and especially after the last game, it was sour in everybody's mouth. Everybody in this arena felt a little sour, so to bounce back like that and have a good team win, missing a couple guys, missing big players, for everybody to contribute and come out and get a win, it meant a lot."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=384s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=384s)
+
+From: [Postgame Interviews \| Dec. 23, 2026 \| LA Clippers](https://www.youtube.com/watch?v=SKbCQlrcWYU) · *LA Clippers*
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=384&q=8) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=384&q=8&slack=1)</small>
+
+**25. Bilal Coulibaly — "I think I've always tried to do that. Sometimes it just doesn't happen." — Bilal Coulibaly on his commitment to playing hard** [12:06](https://www.youtube.com/watch?v=ZVEx5PjpbUc&t=726s)
 
 Bilal Coulibaly: "I think I've always tried to do that. Sometimes it just doesn't happen. You don't have the chance to dive on the loose balls, stuff like that. But whenever it happens, I will do it. So yeah, that's something that's just in me, I'll do it."
 
@@ -200,7 +240,7 @@ From: [Media Availability: Coach Caporn, Kyshawn George, and Bilal Coulibaly \| 
 
 <small>[Clip it](presserclips://clip?v=ZVEx5PjpbUc&t=726&q=8) · [Send to Slack](presserclips://clip?v=ZVEx5PjpbUc&t=726&q=8&slack=1)</small>
 
-**22. Obi Toppin — "Everybody was sticking together and fighting until the end." — Obi Toppin on the team's collective effort to overcome a deficit** [07:50](https://www.youtube.com/watch?v=t8sLW-mqWVA&t=470s)
+**26. Obi Toppin — "Everybody was sticking together and fighting until the end." — Obi Toppin on the team's collective effort to overcome a deficit** [07:50](https://www.youtube.com/watch?v=t8sLW-mqWVA&t=470s)
 
 Obi Toppin: "Everybody was sticking together and fighting until the end. **TJ** was carrying the whole damn game. Everybody was sticking together, even down to the coach. Rick made sure everybody was together, the players made sure everybody was together, and we fought as brothers all the way until the end."
 
@@ -210,7 +250,7 @@ From: [Rick Carlisle, Obi Toppin, Andrew Nembhard & Pascal Siakam On Big Win Ove
 
 <small>[Clip it](presserclips://clip?v=t8sLW-mqWVA&t=470&q=4) · [Send to Slack](presserclips://clip?v=t8sLW-mqWVA&t=470&q=4&slack=1)</small>
 
-**23. Jarrett Allen — "We still need to work on our defensive effort in a lot of areas." — Jarrett Allen on the team's defensive focus heading into the break** [06:01](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=361s)
+**27. Jarrett Allen — "We still need to work on our defensive effort in a lot of areas." — Jarrett Allen on the team's defensive focus heading into the break** [06:01](https://www.youtube.com/watch?v=tPmwIVk5nVQ&t=361s)
 
 Jarrett Allen: "I think the message is that we're finding things that work for us. We're finding ways to win the game, we're finding ways to get everybody involved, and that should be the thing that we should focus on going forward. I think we still need to work on our defensive effort in a lot of areas, but still on the offensive end when we got that cleaned up, we look unstoppable."
 
@@ -220,7 +260,7 @@ From: [Cavs at Wizards \| Donovan Mitchell & Jarrett Allen Post Game \| 12.23.20
 
 <small>[Clip it](presserclips://clip?v=tPmwIVk5nVQ&t=361&q=6) · [Send to Slack](presserclips://clip?v=tPmwIVk5nVQ&t=361&q=6&slack=1)</small>
 
-**24. Jonathan Kuminga — "I just try to stay aggressive. I think it starts with the offensive rebound." — Jonathan Kuminga on his offensive rhythm and aggressive play** [00:39](https://www.youtube.com/watch?v=uIMPLT3W2xs&t=39s)
+**28. Jonathan Kuminga — "I just try to stay aggressive. I think it starts with the offensive rebound." — Jonathan Kuminga on his offensive rhythm and aggressive play** [00:39](https://www.youtube.com/watch?v=uIMPLT3W2xs&t=39s)
 
 **Unidentified reporter:** "Offensively, you were able to mix it up in that first half, get inside, knock down some outside shots as well too. How much did mixing it up allow you to kind of get into a rhythm and a flow?"
 
@@ -232,7 +272,7 @@ From: [Jonathan Kuminga Postgame Interview After Win Against Milwaukee Bucks \| 
 
 <small>[Clip it](presserclips://clip?v=uIMPLT3W2xs&t=39&q=2) · [Send to Slack](presserclips://clip?v=uIMPLT3W2xs&t=39&q=2&slack=1)</small>
 
-**25. Cam Spencer — "He makes the game so easy for his teammates, just fun to play with." — Cam Spencer on the impact of Cam Boozer's playmaking abilities** [00:34](https://www.youtube.com/watch?v=wASHSH289jw&t=34s)
+**29. Cam Spencer — "He makes the game so easy for his teammates, just fun to play with." — Cam Spencer on the impact of Cam Boozer's playmaking abilities** [00:34](https://www.youtube.com/watch?v=wASHSH289jw&t=34s)
 
 **Unidentified reporter:** "You had a big assist night tonight. **Cam Boozer** again, a big assist night, the team has a big assist night. How much does Cam help with that area of this team and getting to where you guys want to be in that area?"
 
@@ -501,26 +541,6 @@ Taylor Jenkins: "It's a challenge for sure. We're asking a lot of him defensivel
 [https://www.youtube.com/watch?v=88DWLtj-aIg&t=169s](https://www.youtube.com/watch?v=88DWLtj-aIg&t=169s)
 
 <small>[Clip it](presserclips://clip?v=88DWLtj-aIg&t=169&q=5) · [Send to Slack](presserclips://clip?v=88DWLtj-aIg&t=169&q=5&slack=1)</small>
-
----
-
-## Mike Woodson, Domantas Sabonis recap Kings’ loss to Mavericks | NBC Sports California — *Sacramento Kings*
-
-Source: [https://www.youtube.com/watch?v=8qQtma-2p0g](https://www.youtube.com/watch?v=8qQtma-2p0g)
-
-_Speakers identified: Mike Woodson, Domantas Sabonis_
-
-**8. Domantas Sabonis — "Flag one there 23 times, you know, so that's most of them, you know, but yeah, they were being aggressive." — Domantas Sabonis on the opponent's free throw frequency** [07:43](https://www.youtube.com/watch?v=8qQtma-2p0g&t=463s)
-
-Domantas Sabonis: "Flag one there 23 times, you know, so that's most of them, you know, but yeah, they were being aggressive, you know. Once the game goes like that and one player is getting fouls like that, you know, it's it's I think we all had some foul trouble, you know, guys were switching in and out, you know, trying to get it right, you know, and we were just trying to stop them from getting downhill."
-
-[https://www.youtube.com/watch?v=8qQtma-2p0g&t=463s](https://www.youtube.com/watch?v=8qQtma-2p0g&t=463s)
-
-**9. Domantas Sabonis — "I feel like we're competing at a high level, you know, close to 48 minutes every game." — Domantas Sabonis on team competitiveness and home games** [08:33](https://www.youtube.com/watch?v=8qQtma-2p0g&t=513s)
-
-Domantas Sabonis: "I feel like we're competing at a high level, you know, close to 48 minutes every game and I think everyone sees, you know, we're trending in the right direction, you know, and we just got to get over the hump and get a win."
-
-[https://www.youtube.com/watch?v=8qQtma-2p0g&t=513s](https://www.youtube.com/watch?v=8qQtma-2p0g&t=513s)
 
 ---
 
@@ -1118,6 +1138,174 @@ _Speakers identified: Unidentified speaker, Onyeka Okongwu_
 
 ---
 
+## Postgame Interviews | Dec. 23, 2026 | LA Clippers — *LA Clippers*
+
+Source: [https://www.youtube.com/watch?v=SKbCQlrcWYU](https://www.youtube.com/watch?v=SKbCQlrcWYU)
+
+_Speakers identified: Tyronn Lue, Kobe Brown, Aaron Gordon_
+
+**1. Tyronn Lue — "It helps a lot. His ability to play with pace, getting to the paint, make plays for other guys." — Darius Garland's return helps the Clippers play with pace** [00:08](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=8s)
+
+Tyronn Lue: "It helps a lot. His ability to play with pace, getting to the paint, make plays for other guys. I think his pace is very important."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=8s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=8s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=8&q=1) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=8&q=1&slack=1)</small>
+
+**2. Tyronn Lue — "It was an emotional loss. We got to be better, you know, as well." — Clippers must improve after emotional loss to Golden State** [00:27](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=27s)
+
+Tyronn Lue: "It was an emotional loss. We got to be better, you know, as well. And they understood that. They haven't lost their passion for the game, they haven't lost the energy, the energy to do it right every single time. So we'll see how it goes tonight."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=27s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=27s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=27&q=2) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=27&q=2&slack=1)</small>
+
+**3. Tyronn Lue — "Yes, it's very important, or you're going to get embarrassed. We're going to get embarrassed if you don't talk." — Clippers must maintain focus and discipline against Warriors** [01:14](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=74s)
+
+Tyronn Lue: "Yes, it's very important, or you're going to get embarrassed. We're going to get embarrassed if you don't talk early, loud, and continuous, talk your actions, and understand how they play and understand what our rules are defensively. If you make a mistake, they're going to make you pay, so we got to be locked in and be disciplined."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=74s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=74s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=74&q=3) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=74&q=3&slack=1)</small>
+
+**4. Tyronn Lue — "Teaching the young guys how to handle losing and being professional about it." — Veterans teaching young players how to handle losing** [01:47](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=107s)
+
+Tyronn Lue: "Teaching the young guys how to handle losing and being professional about it, being able to still come out of that hole by playing hard, competing every single night. Don't let it dictate who you are because you don't want to have losing habits. You don't want to be a loser. You want to do things the right way."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=107s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=107s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=107&q=4) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=107&q=4&slack=1)</small>
+
+**5. Tyronn Lue — "Steve always reaches out and checks on me and see how things are going. Doc checked on me." — Steve Kerr and Doc Rivers provide mentorship during tough stretches** [02:40](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=160s)
+
+Tyronn Lue: "Steve always reaches out and checks on me and see how things are going. Doc checked on me yesterday. It's part of the business. You can't win every year. We understand that, but to go through a time like this, it's something that you got to go through on your own."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=160s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=160s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=160&q=5) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=160&q=5&slack=1)</small>
+
+**6. Tyronn Lue — "It's become extra tough because we had a chance to win 10 or 11 of those games." — Clippers' struggles stem from failing to close out games** [04:13](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=253s)
+
+Tyronn Lue: "It's become extra tough because we had a chance to win 10 or 11 of those games. When you have 20-point leads or 15-point leads going into the fourth quarter, up two against Miami and lose it, things like that, that's what kind of trickles in your mind like, what if we could have won those games?"
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=253s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=253s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=253&q=6) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=253&q=6&slack=1)</small>
+
+**7. Tyronn Lue — "He really took the challenge to guard Tatum one-on-one and Jaylen Brown." — Stephen Curry's work ethic and development as a defender** [05:07](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=307s)
+
+Tyronn Lue: "He really took the challenge to guard Tatum one-on-one and **Jaylen Brown**. They might have scored, but just to have the fight to be able to do that, where before in the past he couldn't do it because he was so slight. And I think just working on his body, working on his build, taking that one-on-one challenge defensively to be better, and now you see who he is today."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=307s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=307s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=307&q=7) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=307&q=7&slack=1)</small>
+
+**8. Kobe Brown — "It's big time. It kind of takes the monkey off the back a little bit." — Clippers' win helps move past recent team struggles** [06:24](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=384s)
+
+Kobe Brown: "It's big time. It kind of takes the monkey off the back a little bit, just with everything that's happened in the last week, and especially after the last game, it was sour in everybody's mouth. Everybody in this arena felt a little sour, so to bounce back like that and have a good team win, missing a couple guys, missing big players, for everybody to contribute and come out and get a win, it meant a lot."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=384s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=384s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=384&q=8) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=384&q=8&slack=1)</small>
+
+**9. Kobe Brown — "He's a hell of a player. It takes all five guys to defend him." — Stephen Curry's impact on the game and teammates** [06:47](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=407s)
+
+Kobe Brown: "He's a hell of a player. It takes all five guys to defend him. It takes the coaches yelling from the sideline, it takes everybody in the arena. But just to get that win, especially a clutch win where we had to fight to the very end, it meant a lot to this team and showed us how to win."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=407s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=407s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=407&q=9) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=407&q=9&slack=1)</small>
+
+**10. Kobe Brown — "It's a fine balance because you have to stay physical with him but can't be too physical." — Defending Stephen Curry requires a delicate physical balance** [07:30](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=450s)
+
+Kobe Brown: "It's a fine balance because you have to stay physical with him but can't be too physical with him at all times. You know, you can't let him shoot, but you can't jump and let him drive to the basket or draw a foul. So, you know, it's a fine line and being physical and being smart. It's definitely a difficult task."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=450s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=450s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=450&q=10) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=450&q=10&slack=1)</small>
+
+**11. Kobe Brown — "You don't get to shoot many of those shots in the game, shots that you work on." — Executing shots in clutch moments builds team confidence** [08:18](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=498s)
+
+Kobe Brown: "You don't get to shoot many of those shots in the game, shots that you work on but don't really get to shoot them in the game. So, you know, just a moment to practice what you work on and let it fly, especially shot clock going down, no pressure on the shot, let it fly."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=498s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=498s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=498&q=11) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=498&q=11&slack=1)</small>
+
+**12. Aaron Gordon — "I like that position of being the floor general, getting everybody involved, settling the game down." — Aaron Gordon embraces role as floor general and extension of Tyronn Lue** [08:42](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=522s)
+
+Aaron Gordon: "I like that position of being the floor general, getting everybody involved, settling the game down when it needs to be settled down, being an extension of **Tyronn Lue** on offense and **Darius Garland** on defense. So, I like the floor general position, but we need **Darius Garland**. I know his ankle gave out on him a little bit, but that lineup that we put out there was nice to play with."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=522s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=522s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=522&q=12) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=522&q=12&slack=1)</small>
+
+**13. Aaron Gordon — "There's talent in this room. A lot of talent in this room." — Aaron Gordon values the talent and potential of the Clippers' roster** [09:24](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=564s)
+
+Aaron Gordon: "There's talent in this room. A lot of talent in this room. We're finding the right way and going about the game with a high IQ. I think we can accomplish more wins. First of many, I believe."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=564s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=564s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=564&q=13) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=564&q=13&slack=1)</small>
+
+**14. Aaron Gordon — "Just hoop. Go out there and hoop, have fun, play your game, play with each other." — Aaron Gordon emphasizes the importance of joy in winning** [10:13](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=613s)
+
+Aaron Gordon: "Just hoop. Go out there and hoop, have fun, play your game, play with each other, play hard but smart, and win. It's fun to win, so that brings joy. Win or lose, go out there and just enjoy this, enjoy each other, enjoy expressing yourself through the game of basketball."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=613s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=613s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=613&q=14) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=613&q=14&slack=1)</small>
+
+**15. Aaron Gordon — "I wasn't understanding why, and I'm not going to read too much into it, honestly." — Aaron Gordon addresses the need to prevent third-quarter collapses** [10:36](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=636s)
+
+Aaron Gordon: "I wasn't understanding why, and I'm not going to read too much into it, honestly. So let's just go from here."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=636s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=636s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=636&q=15) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=636&q=15&slack=1)</small>
+
+**16. Aaron Gordon — "He's a sick dude. Stephen Curry is a sick dude, man. He's arguably the GOAT." — Aaron Gordon praises Stephen Curry as a legendary player** [10:52](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=652s)
+
+Aaron Gordon: "He's a sick dude. **Stephen Curry** is a sick dude, man. He's arguably the GOAT. He makes spectacular plays when spectacular plays are needed to be made, and he's done it a lot in the battles that we've had. He's just so good and so fun to play against."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=652s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=652s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=652&q=16) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=652&q=16&slack=1)</small>
+
+**17. Kobe Brown — "I feel like it's going up, just getting more reps, just being out there for more time." — Kobe Brown's confidence grows with increased NBA playing time** [11:34](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=694s)
+
+Kobe Brown: "I feel like it's going up, just getting more reps, just being out there for more time. I feel more comfortable doing certain stuff. And I feel like it's that, like having vets that have been in the league for so long, believing in me and encouraging me to do what I do is very helping in that regard. But yeah, I feel like every game it just grows."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=694s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=694s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=694&q=17) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=694&q=17&slack=1)</small>
+
+**18. Kobe Brown — "I like it. I feel like a lineup with size, just to be able to try to clear." — Kobe Brown likes the versatility of the Clippers' larger lineup** [12:12](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=732s)
+
+Kobe Brown: "I like it. I feel like a lineup with size, just to be able to try to clear the glass better and stuff like that. And also we're versatile players, so it's not like you just got tall guys out there. Like we have big guys that can do stuff, like obviously BI, AG, like we can move, we can dribble. So I feel like it's a fun lineup and I feel like the more time we're on the floor together, the better it will be."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=732s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=732s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=732&q=18) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=732&q=18&slack=1)</small>
+
+**19. Kobe Brown — "Just how smart they are, like how well they know the game and timing." — Kobe Brown learns from defending elite players like Nikola Jokic** [12:50](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=770s)
+
+Kobe Brown: "Just how smart they are, like how well they know the game and timing and like certain tricks. Like Jokic especially, like just how he maybe catches the ball on weights, like sees the court, sees how the help is moving, that makes him move. That's just really impressive to see. And then Draymond just how he's always looking for whatever they need in the moment, like how he hunts Steph, like trying to get him open shots and stuff. I feel like it's really, really impressive to see."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=770s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=770s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=770&q=19) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=770&q=19&slack=1)</small>
+
+**20. Kobe Brown — "Max has always been encouraging me since I've been a Clipper, like giving me advice." — Kobe Brown appreciates the mentorship of veteran teammates** [13:32](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=812s)
+
+Kobe Brown: "I feel like **Max** has always been encouraging me since I've been a Clipper, like giving me advice, especially like with confidence and stuff. So I feel like it's great having guys like that that are willingly like open to trying to help you and then grow."
+
+[https://www.youtube.com/watch?v=SKbCQlrcWYU&t=812s](https://www.youtube.com/watch?v=SKbCQlrcWYU&t=812s)
+
+<small>[Clip it](presserclips://clip?v=SKbCQlrcWYU&t=812&q=20) · [Send to Slack](presserclips://clip?v=SKbCQlrcWYU&t=812&q=20&slack=1)</small>
+
+---
+
 ## Victor Wembanyama on Spurs Focusing on Christmas Day Game in New York — *San Antonio Spurs*
 
 Source: [https://www.youtube.com/watch?v=UCVIDnx6vyM](https://www.youtube.com/watch?v=UCVIDnx6vyM)
@@ -1537,6 +1725,174 @@ Jamahl Mosley: "You don't always want to say it, but part of the process, and th
 [https://www.youtube.com/watch?v=aY6OQZmBric&t=961s](https://www.youtube.com/watch?v=aY6OQZmBric&t=961s)
 
 <small>[Clip it](presserclips://clip?v=aY6OQZmBric&t=961&q=10) · [Send to Slack](presserclips://clip?v=aY6OQZmBric&t=961&q=10&slack=1)</small>
+
+---
+
+## Full Denver Nuggets Postgame Media Availability vs. LAL🎙 — *Denver Nuggets*
+
+Source: [https://www.youtube.com/watch?v=dWeZsms7Vss](https://www.youtube.com/watch?v=dWeZsms7Vss)
+
+_Speakers identified: Coach Adelman, Jamal Murray, Nikola Jokić, Christian Braun_
+
+**1. Coach Adelman — "we were much more took our time, were patient, attacked room on to attack" — Coach Adelman on the Nuggets' improved offensive execution against zone defense** [00:07](https://www.youtube.com/watch?v=dWeZsms7Vss&t=7s)
+
+Coach Adelman: "I just like that we talked about it. It was somewhat embarrassing for us because we've seen the cross-match for seven years. We got out of sorts in that game in Denver. I thought tonight we were much more, took our time, were patient, attacked room on to attack. For **Kessler**, he was in a lot of different spots, obviously a very good player, but trying to use some of the things, he's back in drop coverage to get **Jamal** loose, get him looks, and just make sure we're attacking that side of the floor. I just thought we were in a hurry to do nothing the other day in Denver and I thought today we actually took our time, executed properly."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=7s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=7s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=7&q=1) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=7&q=1&slack=1)</small>
+
+**2. Coach Adelman — "you got to give Christian and Derek a lot of credit, they've kind of changed the identity" — Coach Adelman credits Christian Braun and Peyton Watson for changing the team's defensive identity** [00:49](https://www.youtube.com/watch?v=dWeZsms7Vss&t=49s)
+
+Coach Adelman: "You got to give **Christian** and **Derek** a lot of credit. They've kind of changed the identity of who we are. I'd say 50% of the game, we're still an offensive team with our two best players being extremely high-level offensive players, but to be able to do both is a big deal. We knew that when we got these guys in, they'd bring a different thing to our team."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=49s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=49s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=49&q=2) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=49&q=2&slack=1)</small>
+
+**3. Coach Adelman — "he's one of those guys that goes in there with two hands at the highest point" — Coach Adelman on why Julian Strawther is a valuable contributor** [01:43](https://www.youtube.com/watch?v=dWeZsms7Vss&t=103s)
+
+Coach Adelman: "His team defense and then, you know, sometimes his rebound totals aren't high, but he's one of those guys that goes in there with two hands at the highest point. He can find a way to make a ball a 50/50 as opposed to just losing the possession. And then, you know, that's the thing is complementing offensive players with defensive players is how the NBA works. And if you can do that, it creates a bench and it creates a starting five that makes sense."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=103s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=103s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=103&q=3) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=103&q=3&slack=1)</small>
+
+**4. Coach Adelman — "these two is the first time where it really felt like we dominated games" — Coach Adelman on the team's growth and feeling of dominance** [02:31](https://www.youtube.com/watch?v=dWeZsms7Vss&t=151s)
+
+Coach Adelman: "This has been such an up and down season for us at the start. There's moments where it felt like we were turning the corner and then we'd have a really tough week. But I do think these two games remind me, early in the year we beat **Boston** and **Houston** at home and they were kind of grind out games. And these two is the first time where it really felt like we dominated games. And again, you can't dominate these games unless you play defense."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=151s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=151s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=151&q=4) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=151&q=4&slack=1)</small>
+
+**5. Coach Adelman — "he's just in a great place, off the court, on the court" — Coach Adelman praises Jamal Murray's efficiency and growth** [03:09](https://www.youtube.com/watch?v=dWeZsms7Vss&t=189s)
+
+Coach Adelman: "I said don't foul. He was not he's not wrong. I took him out with two in the first quarter and he was staring me down good. But no, he's been so consistent this year. The efficiency has been outrageous and I keep saying this the last couple years, he's just in a great place, off the court, on the court. And yeah, the shooting stroke right now, 50/40/90 is crazy to talk about, it's too early in the season, but even talking about that in our game with the types of shots he takes is it's really impressive."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=189s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=189s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=189&q=5) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=189&q=5&slack=1)</small>
+
+**6. Coach Adelman — "it's going to be different because he's playing with our main people" — Coach Adelman on the challenges of integrating Julian Strawther into the rotation** [05:35](https://www.youtube.com/watch?v=dWeZsms7Vss&t=335s)
+
+Coach Adelman: "I think for **Rui**, it's going to be different because he's playing with our main people. And I think with **Derek** and **Chris**, they just there's going to be themselves. They're going to fly around and play. **Chris** will have some on the ball responsibilities, get Jamal off the ball, but **Derek**'s been doing what he's been doing for a long time. But I think with **Rui**, that's the guy I got to be patient with because that's tough. You're filling in a spot that's been held by **Milsap**, **Jeremy Grant**, **Aaron Gordon**. And for all those guys, there was a growth period and it'll take some time, but he's got the right personality for it."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=335s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=335s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=335&q=6) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=335&q=6&slack=1)</small>
+
+**7. Coach Adelman — "they're a tremendous team and they give you all kinds of problems" — Coach Adelman on the importance of beating the Lakers** [06:34](https://www.youtube.com/watch?v=dWeZsms7Vss&t=394s)
+
+Coach Adelman: "They're a tremendous team and they give you all kinds of problems. And I said it before the game, they have so many guys that I think people just kind of bypassed that they signed in the off-season that have played at an extremely high level, that I don't I just don't think people thought it would come together like this. That being said, it's fun tonight, we'll celebrate tonight, but I promise you, man, all wins are the same."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=394s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=394s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=394&q=7) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=394&q=7&slack=1)</small>
+
+**8. Jamal Murray — "it was a good win, good win, I don't really think too much of it" — Jamal Murray on the significance of beating the Lakers** [07:19](https://www.youtube.com/watch?v=dWeZsms7Vss&t=439s)
+
+Jamal Murray: "It was a good win, good win. I don't really think too much of it."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=439s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=439s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=439&q=8) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=439&q=8&slack=1)</small>
+
+**9. Jamal Murray — "that's the mode you try to get yourself into every game" — Jamal Murray on his mindset when he is playing well** [07:46](https://www.youtube.com/watch?v=dWeZsms7Vss&t=466s)
+
+Jamal Murray: "I mean, yeah, it feels good. That's the mode you try to get yourself into every game, so I'm glad to have that feeling early on."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=466s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=466s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=466&q=9) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=466&q=9&slack=1)</small>
+
+**10. Jamal Murray — "AG was such a big part of us and he would talk so much" — Jamal Murray on the impact of new teammates on team energy** [08:43](https://www.youtube.com/watch?v=dWeZsms7Vss&t=523s)
+
+Jamal Murray: "Yeah, we have to. You know, **AG** was such a big part of us and he would talk so much, and you know, he was a lot of us, you know what I'm saying? So to have these guys and have, you know, **KD** talk as much as he does, helps us a lot."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=523s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=523s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=523&q=10) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=523&q=10&slack=1)</small>
+
+**11. Jamal Murray — "it's fun to be up in the game and not be fighting, fighting 20 points" — Jamal Murray on the luxury of having consecutive blowout wins** [09:21](https://www.youtube.com/watch?v=dWeZsms7Vss&t=561s)
+
+Jamal Murray: "Like I said, it feels good. It feels good. And we're doing a lot of our work early, and yeah, it's just it's fun to be up in the game and not be fighting, fighting 20 points like we were, so I mean, it's it's been great."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=561s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=561s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=561&q=11) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=561&q=11&slack=1)</small>
+
+**12. Nikola Jokić — "he's bringing the energy on and off the court, he's keeping the guys alive" — Nikola Jokić on Chris Braun's personality and energy** [11:23](https://www.youtube.com/watch?v=dWeZsms7Vss&t=683s)
+
+Nikola Jokić: "I think it's great, you know, you know, he's bringing the energy on and off the court, you know, he's keeping the guys alive, is it making any sense? And it's great, you should do that. And I think that's going to kind of open other guys up, too."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=683s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=683s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=683&q=12) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=683&q=12&slack=1)</small>
+
+**13. Nikola Jokić — "he's a really good shooter, he's a really good cutter, he's athletic" — Nikola Jokić on maximizing Derek Jones Jr.'s potential** [12:01](https://www.youtube.com/watch?v=dWeZsms7Vss&t=721s)
+
+Nikola Jokić: "Definitely, he's a really good shooter, he's a really good cutter, he's athletic, but his defensive capabilities are really on the high level. And, you know, to be honest, sometimes it's up to him, you know, sometimes you need to sacrifice. I always tell I always tell that to you guys or whatever, in some nights you're going to score 20, in some nights you're going to score four, five, six, and you need to be satisfied, especially if the team is winning."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=721s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=721s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=721&q=13) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=721&q=13&slack=1)</small>
+
+**14. Nikola Jokić — "just be who you are and I think the team and you're going to be probably adjusting" — Nikola Jokić on the challenge of integrating new players mid-season** [13:04](https://www.youtube.com/watch?v=dWeZsms7Vss&t=784s)
+
+Nikola Jokić: "Just be who you are and I think the team and you're going to be probably adjusting to the team and team is going to adjust to you. But the focus and the the determination, the the focus needs to be winning the game, you know. Like I said, the sacrificing is one part of it and do what you need to do to win the game. And that's going to get you more playing time, this and that, so we need to we need to get to know each other on the run."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=784s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=784s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=784&q=14) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=784&q=14&slack=1)</small>
+
+**15. Nikola Jokić — "we have more length, more pressure, the guys are playing on the right the right way" — Nikola Jokić on the team's depth and defensive pressure** [13:53](https://www.youtube.com/watch?v=dWeZsms7Vss&t=833s)
+
+Nikola Jokić: "You know, I'm out there, I'm trying to I don't I don't think it that way, but definitely, we have more length, more pressure, the guys are playing on the right the right way, and it feels good right now."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=833s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=833s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=833&q=15) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=833&q=15&slack=1)</small>
+
+**16. Nikola Jokić — "if that game is giving me, I'm going to take it, I don't really think about it" — Nikola Jokić on the satisfaction of winning with high assist totals** [14:31](https://www.youtube.com/watch?v=dWeZsms7Vss&t=871s)
+
+Nikola Jokić: "If that game is giving me, I'm going to take it, I don't really think about it. So, but I'm happy that I'm marrying them against you."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=871s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=871s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=871&q=16) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=871&q=16&slack=1)</small>
+
+**17. Nikola Jokić — "that's what we needed, we need to speed up our opponents, just to push them out" — Nikola Jokić on the team's improved pace and transition offense** [16:43](https://www.youtube.com/watch?v=dWeZsms7Vss&t=1003s)
+
+Nikola Jokić: "That's what we needed, we need to speed up our opponents, just to push them out of the spot, to be aggressive. Even if you make a mistake, be aggressive, and make a aggressive mistake and someone else is going to be there for you. So it's I like to say disruptive, we're playing disruptive basketball last couple games and I think it's going to help us a lot."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=1003s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=1003s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=1003&q=17) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=1003&q=17&slack=1)</small>
+
+**18. Christian Braun — "whenever we're getting steals and getting our hands on the ball, kind of flying around" — Christian Braun on how new teammates have increased the team's pace** [18:39](https://www.youtube.com/watch?v=dWeZsms7Vss&t=1119s)
+
+Christian Braun: "Whenever we're getting steals and getting our hands on the ball, kind of flying around, I think that just naturally makes you play faster on offense, get on transition, and you know, I think we can execute even better in transition. But those guys are really helping, you know, get hands on balls and fly around on defense, then obviously you play faster from there."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=1119s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=1119s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=1119&q=18) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=1119&q=18&slack=1)</small>
+
+**19. Christian Braun — "a lot of it's really easy once you figure out, you know, what we're looking for" — Christian Braun on the team's quick offensive learning curve** [19:29](https://www.youtube.com/watch?v=dWeZsms7Vss&t=1169s)
+
+Christian Braun: "To be honest, not long. I think some of the sets, I mean, that's going to take them a second to, you know, get the calls and those things. But a lot of it's really easy once you figure out, you know, what we're looking for and I think those guys have a good understanding of what we're looking for. We played against them a ton, so I mean they know where the ball gets to at the end of the clock and those things. And once they figure that out, there's only a couple spots you can be with us."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=1169s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=1169s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=1169&q=19) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=1169&q=19&slack=1)</small>
+
+**20. Christian Braun — "I kind of got to help them, you know, learn, you know, our terminology" — Christian Braun on learning from Chris and Derek** [21:40](https://www.youtube.com/watch?v=dWeZsms7Vss&t=1300s)
+
+Christian Braun: "I kind of got to help them, you know, learn, you know, our terminology and the places to be for us. But at the same time, I mean, **Chris** is tipping the ball from behind on guys, these things seem to that, you know, I haven't seen as much and obviously his hands are so active, the way he guards bigger guys, the way he guards, you know, guards and chases over screens, fight through screens. He's just been really good and I'm going to learn a ton from both of them."
+
+[https://www.youtube.com/watch?v=dWeZsms7Vss&t=1300s](https://www.youtube.com/watch?v=dWeZsms7Vss&t=1300s)
+
+<small>[Clip it](presserclips://clip?v=dWeZsms7Vss&t=1300&q=20) · [Send to Slack](presserclips://clip?v=dWeZsms7Vss&t=1300&q=20&slack=1)</small>
 
 ---
 
