@@ -1,0 +1,298 @@
+{
+  "video_title": "“The Work [Donte] Has Put In Is Inspirational.” | Chris Finch Practice Sound | 12.24.26",
+  "speakers_seen": [
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "timestamp": "00:05",
+      "summary_phrase": "Donte DiVincenzo's return to the lineup is imminent",
+      "names_mentioned": [
+        "Donte"
+      ],
+      "excerpt": "one final hurdle to clear, so it's still not made completely available, but it is fun to think about.",
+      "quote": "One final hurdle to clear, so it's still not made completely available, but it is fun to think about. But just in general, the work he's put in has been inspirational and it's been fun to watch him work over the last couple months in particular as he really gets his basketball appetite back and you can see him enjoying all the work that has paid off.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Chris Finch says Donte DiVincenzo is nearing a return to the lineup. Finch praised the work DiVincenzo put in during his recovery, calling it inspirational.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch provides an update on Donte DiVincenzo's injury status and his progress toward returning to the lineup.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "00:42",
+      "summary_phrase": "Donte DiVincenzo's dedication to his rehab process",
+      "names_mentioned": [
+        "Donte",
+        "Aaron",
+        "Noot"
+      ],
+      "excerpt": "he's got a small team here inside the building that's been dedicated to him.",
+      "quote": "That's a testament to him, to Aaron, to Noot. He's got a small team here inside the building that's been dedicated to him and any resource he needs as well. A lot of other people have helped along the way, but those guys have done incredible work being in here through vacation, through off days, you name it.",
+      "text_blocks": [],
+      "start_seconds": 42,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch credits the Timberwolves training staff for their work with Donte DiVincenzo during his rehab process.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch praises the medical and support staff for their work during Donte DiVincenzo's rehabilitation process.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "01:21",
+      "summary_phrase": "Chris Finch describes Donte DiVincenzo's leadership style",
+      "names_mentioned": [
+        "Donte",
+        "Melo",
+        "Ant"
+      ],
+      "excerpt": "he's incredibly tough-minded. He's not capable of, regardless of what's going on in the game, he's always going to make the right play.",
+      "quote": "His leadership style is, first of all, things I'm going to say are going to be specific to him, they're not relative to the other two guys. His leadership style is he's incredibly tough-minded. He's not capable of, regardless of what's going on in the game, he's always going to make the right play, do the right thing. He's just a lead-by-example guy more than anything else. But he plays with a lot of fiery emotion and that bleeds into the spirit of the team.",
+      "text_blocks": [],
+      "start_seconds": 81,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Chris Finch on Donte DiVincenzo: He is incredibly tough minded and always makes the right play. He is a lead by example guy who plays with a lot of fiery emotion.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch describes the leadership style and competitive nature of Donte DiVincenzo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "02:15",
+      "summary_phrase": "Donte DiVincenzo's competitive nature during his recovery",
+      "names_mentioned": [
+        "Donte"
+      ],
+      "excerpt": "always has a bit of a chip on his shoulder and always out to prove people wrong.",
+      "quote": "It aligns very well. He always has a bit of a chip on his shoulder and always out to prove people wrong and always out to, super competitive in everything he does. So it doesn't surprise me that he attacked this whole process in the same manner.",
+      "text_blocks": [],
+      "start_seconds": 135,
+      "end_seconds": 153,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Chris Finch says Donte DiVincenzo attacked his rehab with the same chip on his shoulder that he brings to the court.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses how Donte DiVincenzo's competitive personality helped him handle the recovery process.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "02:44",
+      "summary_phrase": "Donte DiVincenzo's impact as a starter last season",
+      "names_mentioned": [
+        "Donte"
+      ],
+      "excerpt": "when we moved Donte into the starting lineup, it was all done with the intention of getting a better Donte.",
+      "quote": "When we moved Donte into the starting lineup, it was all done with the intention of getting a better Donte. And we did. He's a starter-caliber player, there's no doubt about it. We came off the bench for us the year before, was great in that role, but we needed him to be a better starter and then he played all 82 and then in the playoffs, he had stepped it up. If you look at the whole continuum, it speaks to everything about who he is and what we needed him to be.",
+      "text_blocks": [],
+      "start_seconds": 164,
+      "end_seconds": 200,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch reflects on Donte DiVincenzo's growth as a starter, noting that the team needed him to be better and he delivered throughout the season and playoffs.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Chris Finch reflects on the decision to move Donte DiVincenzo into the starting lineup and his subsequent performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "03:48",
+      "summary_phrase": "Donte DiVincenzo's role as a blueprint for other players",
+      "names_mentioned": [
+        "Bones",
+        "Donte"
+      ],
+      "excerpt": "he accepted his role the year before after the trade. We had a pretty deep team.",
+      "quote": "Yeah, absolutely. He accepted his role the year before after the trade. We had a pretty deep team. We often felt we had seven or eight starters on that team and he made the right sacrifices and kind of then fit in as the perfect piece the following year and then given the opportunity to grow or play at his best basketball basically was at the right time.",
+      "text_blocks": [],
+      "start_seconds": 228,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch discusses how Donte DiVincenzo embraced his role on a deep Timberwolves roster, calling him the perfect piece for the team.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch discusses how Donte DiVincenzo adapted to his role within the team following a trade.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Chris Finch",
+      "timestamp": "04:23",
+      "summary_phrase": "The value of veteran teammates during injury rehabilitation",
+      "names_mentioned": [
+        "Donte",
+        "Tatum",
+        "Brown"
+      ],
+      "excerpt": "it's the confidence that you need that you're doing the right things that they're going to pay off.",
+      "quote": "I think going through the process of rehab, having been through it myself, the physical piece is kind of just the path you're on. You put the work in and things get better and sometimes they plateau. It's the confidence that you need that you're doing the right things that they're going to pay off because it's not a get better 1% better every day type thing. Sometimes you'll go for a long period of time and you feel no change or you don't feel significantly better and sometimes you might even feel worse and you lose your confidence about what's coming next. So I think being able to speak to those guys helped really kind of fuel his confidence through some tougher times, just helping him navigate the ups and downs of it.",
+      "text_blocks": [],
+      "start_seconds": 263,
+      "end_seconds": 315,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Chris Finch shares insight on the mental toll of rehab, noting that veteran teammates helped Donte DiVincenzo navigate the ups and downs of his recovery.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch explains the psychological challenges of injury rehabilitation and the importance of support for Donte DiVincenzo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Chris Finch",
+      "timestamp": "05:23",
+      "summary_phrase": "Donte DiVincenzo's recovery is independent of team performance",
+      "names_mentioned": [
+        "Donte"
+      ],
+      "excerpt": "I think he's excited to get back regardless of what the team is doing.",
+      "quote": "I don't think it's impacted it. I think he's excited to get back regardless of what the team is doing. I think they're kind of separate entities. And I think as we get more guys healthy, there's going to be adjustment periods to everything that we do here. So finding opportunities for them to play, lineup combinations change, all that kind of stuff. So we're going to have to rework through some stuff along the way.",
+      "text_blocks": [],
+      "start_seconds": 323,
+      "end_seconds": 352,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch says the team will have to rework lineup combinations as injured players return to the court.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Chris Finch addresses how Donte DiVincenzo's return will impact future team lineup combinations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "KR2UYnAhDgE",
+  "url": "https://www.youtube.com/watch?v=KR2UYnAhDgE",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-24T21:57:56Z",
+  "duration_seconds": 364,
+  "processed_at": "2026-12-25T01:25:25Z",
+  "run_id": "2026-12-25-overnight",
+  "is_one_off": false
+}

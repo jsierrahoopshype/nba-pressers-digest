@@ -1,0 +1,310 @@
+{
+  "video_title": "“We Did A Great Job On The Boards.” | Rudy Gobert Practice Sound | 12.24.26",
+  "speakers_seen": [
+    "Rudy Gobert"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rudy Gobert",
+      "timestamp": "00:03",
+      "summary_phrase": "Rudy Gobert on the Timberwolves' defensive performance",
+      "names_mentioned": [],
+      "excerpt": "I feel like I set the tone for the team on both ends and gave us a chance.",
+      "quote": "I feel like I set the tone for the team on both ends and gave us a chance to win the game.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 11,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rudy Gobert on his recent performance: I feel like I set the tone for the team on both ends and gave us a chance to win the game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert discusses his individual performance and his role in setting the tone for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rudy Gobert",
+      "timestamp": "00:27",
+      "summary_phrase": "Rudy Gobert on his increased offensive decisiveness",
+      "names_mentioned": [],
+      "excerpt": "I just felt like I was a little more decisive and more poised down there.",
+      "quote": "I just felt like I was a little more decisive and more poised down there. Some games you get more opportunities than others, but I feel like it was definitely one of my better games in terms of my aggressiveness, whether it's on the boards, finishing, or creating for my teammates.",
+      "text_blocks": [],
+      "start_seconds": 27,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Rudy Gobert says he felt more poised and aggressive in his latest outing: I just felt like I was a little more decisive and more poised down there.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert reflects on his offensive aggressiveness and decision-making during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rudy Gobert",
+      "timestamp": "00:57",
+      "summary_phrase": "Rudy Gobert on his free-throw shooting mindset",
+      "names_mentioned": [],
+      "excerpt": "At this point, my percentage is not really my concern, it's just helping the team win.",
+      "quote": "At this point, my percentage is not really my concern, it's just helping the team win. It's not really pressure; it's just that I think I overthink it a little bit. Obviously, free throws, just like everything in life, every skill, when you start overthinking, you can get in your own way.",
+      "text_blocks": [],
+      "start_seconds": 57,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Rudy Gobert on his free throw struggles: It is not really pressure, it is just that I think I overthink it a little bit. When you start overthinking, you can get in your own way.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert explains his mental approach to shooting free throws and avoiding overthinking.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rudy Gobert",
+      "timestamp": "01:30",
+      "summary_phrase": "Rudy Gobert on his daily free-throw practice routine",
+      "names_mentioned": [],
+      "excerpt": "I practice them every day. It's a big part of my game.",
+      "quote": "I practice them every day. It's a big part of my game. I know I get to the line a lot, so I practice them every day, and I feel great in practice. Now it's just repeating that in the game, repeating that like I've done for most of my career, just being in the game and not get down.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Rudy Gobert says he is putting in the work at the line: I practice them every day. It is a big part of my game. Now it is just repeating that in the game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert describes his daily practice routine for improving his free-throw shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rudy Gobert",
+      "timestamp": "02:07",
+      "summary_phrase": "Rudy Gobert on the Timberwolves' disciplined defensive effort",
+      "names_mentioned": [],
+      "excerpt": "We did a great job not fouling, which is just being smart and being mentally focused.",
+      "quote": "We did a great job not fouling, which is just being smart and being mentally focused on not reaching when we don't need to and make them finish over contested shots.",
+      "text_blocks": [],
+      "start_seconds": 127,
+      "end_seconds": 139,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rudy Gobert credits the team for better defensive discipline: We did a great job not fouling, which is just being smart and being mentally focused on not reaching when we do not need to.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert comments on the team's improved defensive discipline regarding avoiding unnecessary fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Rudy Gobert",
+      "timestamp": "02:49",
+      "summary_phrase": "Rudy Gobert on avoiding unnecessary fouls against elite players",
+      "names_mentioned": [
+        "Nikola Jokic",
+        "Stephen Curry"
+      ],
+      "excerpt": "The problem in the last few games is that we fouled everybody.",
+      "quote": "The problem in the last few games is that we fouled everybody. We don't just foul those really good crafty guys; we were undisciplined and fouling, giving guys, bailing them out with fouls that we don't need to commit. So it's just mental discipline, mental focus. That's all it is.",
+      "text_blocks": [],
+      "start_seconds": 169,
+      "end_seconds": 188,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Rudy Gobert on the Timberwolves recent defensive lapses: We were undisciplined and fouling, giving guys, bailing them out with fouls that we do not need to commit. It is just mental discipline.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert discusses the need for mental focus to stop bailing out opponents with unnecessary fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Rudy Gobert",
+      "timestamp": "03:34",
+      "summary_phrase": "Rudy Gobert on maintaining defensive intensity throughout the game",
+      "names_mentioned": [],
+      "excerpt": "I feel like our mindset was there, and it was different than the previous games.",
+      "quote": "I feel like our mindset was there, and it was different than the previous games where we really weren't there at the beginning of the game. Even though they scored a little too much early, I liked our mindset, and we felt that we carried over throughout the game.",
+      "text_blocks": [],
+      "start_seconds": 214,
+      "end_seconds": 233,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Rudy Gobert on the team's defensive mindset: I felt like our mindset was there, and it was different than the previous games where we really were not there at the beginning of the game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert evaluates the team's defensive mindset throughout the duration of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Rudy Gobert",
+      "timestamp": "04:15",
+      "summary_phrase": "Rudy Gobert on the importance of readiness and team hunger",
+      "names_mentioned": [],
+      "excerpt": "It's just readiness, being ready in the starts before the games.",
+      "quote": "It's just readiness, being ready in the starts before the games. Being mentally ready and coming out as a team and playing like we're hungry, not playing like we're just happy to be where we are, standing-wise. We're not happy with where we are, so just being hungry in every single minute.",
+      "text_blocks": [],
+      "start_seconds": 255,
+      "end_seconds": 275,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Rudy Gobert on the team's need for urgency: We are not happy with where we are, so just being hungry in every single minute.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert emphasizes the importance of maintaining hunger and mental readiness for every game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Rudy Gobert",
+      "timestamp": "05:23",
+      "summary_phrase": "Rudy Gobert on the value of having family present",
+      "names_mentioned": [],
+      "excerpt": "It's amazing. It's not something that, for Minnesota, it's the first time ever.",
+      "quote": "It's amazing. It's not something that, for Minnesota, it's the first time ever, so that's pretty cool. For myself, I think it's only been one time that we played in Utah on Christmas Day. It's cool, especially for me, my family comes from France, so it's hard to get everybody together with the kids and stuff. So now we've got everybody here, so that's amazing.",
+      "text_blocks": [],
+      "start_seconds": 323,
+      "end_seconds": 348,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Rudy Gobert shares what it means to have his family in Minnesota for the holidays: It is amazing. It is hard to get everybody together with the kids and stuff. So now we have got everybody here, so that is amazing.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert shares his thoughts on having his family visit him in Minnesota for the holidays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Rudy Gobert",
+      "timestamp": "05:52",
+      "summary_phrase": "Rudy Gobert on Dante Cunningham's potential return",
+      "names_mentioned": [
+        "Dante Cunningham"
+      ],
+      "excerpt": "It would be my best Christmas gift to have Dante back for Christmas.",
+      "quote": "It would be my best Christmas gift to have Dante back for Christmas. I don't know what's going on in the training room, but it's good to know that he's going to be back very soon. He's a competitor, he just plays hard. He plays hard on both ends, and it's contagious.",
+      "text_blocks": [],
+      "start_seconds": 352,
+      "end_seconds": 372,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Rudy Gobert says getting Dante Cunningham back would be his best Christmas gift: It would be my best Christmas gift to have Dante back for Christmas. He is a competitor, he just plays hard. It is contagious.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dante Cunningham"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rudy Gobert expresses his desire to see Dante Cunningham return from injury soon.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "diapjX-3Cfk",
+  "url": "https://www.youtube.com/watch?v=diapjX-3Cfk",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-24T21:57:54Z",
+  "duration_seconds": 409,
+  "processed_at": "2026-12-25T01:25:29Z",
+  "run_id": "2026-12-25-overnight",
+  "is_one_off": false
+}

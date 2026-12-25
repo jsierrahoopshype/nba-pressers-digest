@@ -3342,5 +3342,38 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "KR2UYnAhDgE": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-24",
+   "is_one_off": false,
+   "queued_at": "2026-12-25T01:25:38Z",
+   "run_id": "2026-12-25-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-25",
+   "speaker": "Chris Finch",
+   "title": "“The Work [Donte] Has Put In Is Inspirational.” | Chris Finch Practice Sound | 12.24.26",
+   "top_quote": "One final hurdle to clear, so it's still not made completely available, but it is fun to think about. But just in general, the work he's put in has been inspirational and it's been fun to watch him work over the last couple months in particular as he really gets his basketball appetite back and you can see him enjoying all the work that has paid off.",
+   "video_id": "KR2UYnAhDgE"
+  },
+  "diapjX-3Cfk": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 10,
+   "content_type": "presser",
+   "date": "2026-12-24",
+   "is_one_off": false,
+   "queued_at": "2026-12-25T01:25:38Z",
+   "run_id": "2026-12-25-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-25",
+   "speaker": "Rudy Gobert",
+   "title": "“We Did A Great Job On The Boards.” | Rudy Gobert Practice Sound | 12.24.26",
+   "top_quote": "I feel like I set the tone for the team on both ends and gave us a chance to win the game.",
+   "video_id": "diapjX-3Cfk"
+  }
+ }
 }

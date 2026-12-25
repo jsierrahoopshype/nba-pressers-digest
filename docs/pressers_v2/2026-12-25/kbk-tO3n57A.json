@@ -1,0 +1,205 @@
+{
+  "video_title": "Ian Begley shares how Knicks-KAT reached contract extension on Christmas Eve",
+  "speakers_seen": [
+    "Ian Begley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ian Begley",
+      "timestamp": "00:00",
+      "summary_phrase": "Karl-Anthony Towns extension signals Knicks' confidence in current roster",
+      "names_mentioned": [
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "This Knicks extension with Karl-Anthony Towns is a clear indication that the franchise believes in this group.",
+      "quote": "This Knicks extension with Karl-Anthony Towns is a clear indication that the franchise believes in this group. According to people in touch with the team, after the extension was signed, they feel like this group can handle whatever is going on now. They went through a 2-9 stretch last year and ended up champions. They feel the East is wide open and they feel like these guys are championship players and these guys are championship coaches and they are sticking by the group. They feel strongly about that. That is one thing that this Karl-Anthony Towns extension indicates.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Ian Begley reports the Knicks front office is doubling down on their current roster following the Karl-Anthony Towns extension, believing this group remains championship-caliber despite recent struggles.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Ian Begley explains that the Knicks extended Karl-Anthony Towns to signal their continued belief in the current roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ian Begley",
+      "timestamp": "01:03",
+      "summary_phrase": "Karl-Anthony Towns extension provides Knicks with second-apron flexibility",
+      "names_mentioned": [
+        "James Dolan",
+        "Josh Hart",
+        "Miles McBride",
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "It gives the Knicks flexibility under that second apron.",
+      "quote": "It gives the Knicks flexibility under that second apron. Knicks owner James Dolan not wanting to go above that second apron, at least that is what he had said publicly after the Knicks won the title. And so now, the Knicks have a little room to play with under that second apron, whether it is a Josh Hart extension, Miles McBride, probably a little tougher to do, but they do have some wiggle room there. And so Towns gave them that by taking this big hometown discount.",
+      "verbatim_original_language": "",
+      "start_seconds": 63,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "The Karl-Anthony Towns extension provides the Knicks with critical financial flexibility under the second apron, which Ian Begley notes was a priority for James Dolan after the team's championship run.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns",
+          "James Dolan",
+          "Josh Hart",
+          "Miles McBride"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Ian Begley discusses how Karl-Anthony Towns taking a hometown discount provides the Knicks with financial flexibility under the second apron.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ian Begley",
+      "timestamp": "01:32",
+      "summary_phrase": "Karl-Anthony Towns took a hometown discount to remain with Knicks",
+      "names_mentioned": [
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "Towns could have gotten much more money per year if he had gotten to free agency.",
+      "quote": "Towns could have gotten much more money per year if he had gotten to free agency this summer because he was playing at an MVP level. And that is how the Knicks felt too. They had a guy playing at an all-NBA level, MVP level. They wanted to get this done. Towns wanted to be here. So here it is, the first domino at least in these extensions.",
+      "verbatim_original_language": "",
+      "start_seconds": 92,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 5,
+      "social_post": "Karl-Anthony Towns took a hometown discount to stay with the Knicks, passing up a potential payday in free agency to secure his future in New York while playing at an MVP level.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Ian Begley notes that Karl-Anthony Towns accepted a hometown discount despite playing at an MVP level.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ian Begley",
+      "timestamp": "02:30",
+      "summary_phrase": "Knicks' extension signals commitment despite recent struggles",
+      "names_mentioned": [
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "This is a clear sign that they believe in this group.",
+      "quote": "This is a clear sign that they believe in this group. That is the word coming out of there according to people in touch with the team in the aftermath of this Towns extension. Knicks struggling right now, they have lost nine of 12 heading into Christmas Day against San Antonio. I was talking last night about how I thought the extension stuff did seep into that locker room a bit and I thought that was a factor into what you were seeing on the floor in addition to those trade rumors. And so now maybe with this signal and with this extension getting done, maybe some of that stuff is less impactful.",
+      "verbatim_original_language": "",
+      "start_seconds": 150,
+      "end_seconds": 193,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ian Begley suggests that the uncertainty surrounding contract extensions and trade rumors may have impacted the Knicks locker room during their recent 9-12 slump.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK",
+          "SAS"
+        ],
+        "topics": [
+          "contracts",
+          "trades"
+        ],
+        "context": "Ian Begley discusses how the Karl-Anthony Towns extension might alleviate locker room distractions caused by recent losses and trade rumors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ian Begley",
+      "timestamp": "03:14",
+      "summary_phrase": "Jalen Brunson's past extension set precedent for Knicks' roster building",
+      "names_mentioned": [
+        "Jalen Brunson",
+        "Mikal Bridges",
+        "OG Anunoby",
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "Obviously Captain Jalen Brunson did it a few years ago with his extension, taking less.",
+      "quote": "Obviously Captain Jalen Brunson did it a few years ago with his extension, taking less, which allowed the Knicks to be aggressive in going after Mikal Bridges, paying him and paying OG Anunoby and others. And so this is kind of a continuation of that. Towns had said he always wanted to be in New York, that was never in question. It was just a matter of negotiations resuming and so it happened and here they are ahead of this Christmas Day game, a big Christmas present for Knicks fans out there worried about this team right now.",
+      "verbatim_original_language": "",
+      "start_seconds": 194,
+      "end_seconds": 232,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Karl-Anthony Towns following Jalen Brunson's lead by taking less money continues the Knicks trend of roster building that allowed the team to acquire players like Mikal Bridges and OG Anunoby.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Jalen Brunson",
+          "Mikal Bridges",
+          "OG Anunoby",
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Ian Begley compares Karl-Anthony Towns' extension to Jalen Brunson's previous deal, which allowed the Knicks to build their current roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "content_type": "podcast",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "kbk-tO3n57A",
+  "url": "https://www.youtube.com/watch?v=kbk-tO3n57A",
+  "channel_team": "New York Knicks",
+  "published": "2026-12-25T00:59:32Z",
+  "duration_seconds": 338,
+  "processed_at": "2026-12-25T01:25:25Z",
+  "run_id": "2026-12-25-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
