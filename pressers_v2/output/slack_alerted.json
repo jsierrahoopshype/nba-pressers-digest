@@ -217,6 +217,12 @@
    "run_id": "2026-12-16T2210Z-14utc",
    "slot_date": "2026-12-16"
   },
+  "5OCAIFPBTGs": {
+   "at": "2026-12-25T20:19:04Z",
+   "quote": "they are obviously their ability to have multiple guys handle in transition they have three or four guys that can make quick outlet passes and get downhill on you try to spread you and drive you get t",
+   "run_id": "2026-12-25T2018Z-20utc",
+   "slot_date": "2026-12-25"
+  },
   "5Wd0pTT0pTs": {
    "at": "2026-12-12T07:04:38Z",
    "quote": "i think they played really physical they tried to keep us out the paint they didn t go under as much as they did in our first matchup they switched up the coverages they were real physical with vic on",
@@ -771,6 +777,12 @@
    "quote": "like i said after the miami game we got to look at everything we got to try different stuff so that was one of the things we did",
    "run_id": "2026-12-13T0536Z-14utc",
    "slot_date": "2026-12-12"
+  },
+  "G3aIN9eHJ1U": {
+   "at": "2026-12-25T20:19:04Z",
+   "quote": "a little bit of contrasting styles in terms of how we want to attack the rim they re the best in the league at protecting the paint and protecting the rim on the other side of the floor obviously they",
+   "run_id": "2026-12-25T2018Z-20utc",
+   "slot_date": "2026-12-25"
   },
   "G4MsbDw0o3s": {
    "at": "2026-12-17T09:15:05Z",
@@ -1717,6 +1729,12 @@
    "quote": "it means a lot quite frankly i haven t really won anything so this means a lot to have a goal and set forward and put everything i have put everything into the pot and see it pay off i ve been through",
    "run_id": "2026-12-12T0703Z-14utc",
    "slot_date": "2026-12-11"
+  },
+  "_gd7CVrscrg": {
+   "at": "2026-12-25T20:19:04Z",
+   "quote": "play on the control limit turnovers play off to the paint control the pace pretty much being a playmaker and play good defense",
+   "run_id": "2026-12-25T2018Z-20utc",
+   "slot_date": "2026-12-25"
   },
   "_hx-s9_WhCc": {
    "at": "2026-12-20T09:08:13Z",
@@ -2906,6 +2924,12 @@
    "run_id": "2026-12-15T1458Z-20utc",
    "slot_date": "2026-12-14"
   },
+  "yXO5lHrIfDw": {
+   "at": "2026-12-25T20:19:04Z",
+   "quote": "last time we re in this building we lost the finals game so that means if you were here that night there will be memories of that for sure we re playing the defending champs on christmas day in madiso",
+   "run_id": "2026-12-25T2018Z-20utc",
+   "slot_date": "2026-12-25"
+  },
   "yi1SBCTZllA": {
    "at": "2026-12-17T09:15:05Z",
    "quote": "coach you got d angelo russell back in the last game against utah a win your thoughts on his performance 29 points 7 assists shot the ball well i imagine you re very pleased with what you saw and it f",
@@ -2967,70 +2991,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "5OCAIFPBTGs": {
-   "channel": "Boston Celtics",
-   "clip_count": 3,
-   "content_type": "presser",
-   "date": "2026-12-25",
-   "is_one_off": false,
-   "queued_at": "2026-12-25T20:19:04Z",
-   "run_id": "2026-12-25T2018Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-25",
-   "speaker": "Joe Mazzulla",
-   "title": "Joe Mazzulla Explains Why Heat Are Such a DIFFICULT Matchup | Celtics vs Heat Pregame",
-   "top_quote": "They are obviously their ability to have multiple guys handle in transition. They have three or four guys that can make quick outlet passes and get downhill on you, try to spread you and drive you, get to the free throw line. And obviously, Klay Thompson is playing at a high level and their shot-making has been good too. So, offensively, it's really all about matchups, trying to keep them off balance and keep them out of transition. And then defensively, they have multiple rim protectors and a lot of physicality. So, obviously a great team and will be a tough test.",
-   "video_id": "5OCAIFPBTGs"
-  },
-  "G3aIN9eHJ1U": {
-   "channel": "Boston Celtics",
-   "clip_count": 3,
-   "content_type": "presser",
-   "date": "2026-12-25",
-   "is_one_off": false,
-   "queued_at": "2026-12-25T20:19:04Z",
-   "run_id": "2026-12-25T2018Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-25",
-   "speaker": "Erik Spoelstra",
-   "title": "Erik Spoelstra Raves About Joe Mazzulla | Celtics vs Heat Pregame",
-   "top_quote": "A little bit of contrasting styles in terms of how we want to attack the rim. They're the best in the league at protecting the paint and protecting the rim. On the other side of the floor, obviously, they do a terrific job of spreading you out and creating the game where they can generate a lot of threes. It can go quickly in their favor if you're not really on top of what you need to do.",
-   "video_id": "G3aIN9eHJ1U"
-  },
-  "_gd7CVrscrg": {
-   "channel": "HoopsHype",
-   "clip_count": 9,
-   "content_type": "presser",
-   "date": "2026-12-25",
-   "is_one_off": false,
-   "queued_at": "2026-12-25T20:19:04Z",
-   "run_id": "2026-12-25T2018Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-25",
-   "speaker": "Ben Saraf",
-   "title": "Ben Saraf 12/21/26 G League Showcase",
-   "top_quote": "Play on the control, limit turnovers, play off to the paint, control the pace, pretty much being a playmaker and play good defense.",
-   "video_id": "_gd7CVrscrg"
-  },
-  "yXO5lHrIfDw": {
-   "channel": "San Antonio Spurs",
-   "clip_count": 6,
-   "content_type": "presser",
-   "date": "2026-12-25",
-   "is_one_off": false,
-   "queued_at": "2026-12-25T20:19:04Z",
-   "run_id": "2026-12-25T2018Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-25",
-   "speaker": "Mitch Johnson",
-   "title": "Mitch Johnson on the Excitement Around Playing on Christmas Day",
-   "top_quote": "Last time we're in this building we lost the Finals game, so that means if you were here that night there will be memories of that for sure. We're playing the defending champs on Christmas Day in Madison Square Garden. That's a heavy statement in itself. Again, we've played in a handful of these in the last year and a half as a group, or most of this group this year, and I think we will approach it as we have in many ways in terms of a lot of excitement, aggressiveness, and confidence, and hopefully we can put some composure and poise and execution on top of it.",
-   "video_id": "yXO5lHrIfDw"
-  }
- }
+ "pending": {}
 }
