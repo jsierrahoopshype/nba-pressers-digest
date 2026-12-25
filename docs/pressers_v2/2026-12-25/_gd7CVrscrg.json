@@ -1,0 +1,319 @@
+{
+  "video_title": "Ben Saraf 12/21/26 G League Showcase",
+  "speakers_seen": [
+    "Ben Saraf"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ben Saraf",
+      "timestamp": "00:31",
+      "summary_phrase": "Ben Saraf on his role with the Brooklyn Nets",
+      "names_mentioned": [],
+      "excerpt": "play on the control, limit turnovers, play off to the paint, control the pace, pretty much being a playmaker",
+      "quote": "Play on the control, limit turnovers, play off to the paint, control the pace, pretty much being a playmaker and play good defense.",
+      "verbatim_original_language": "",
+      "start_seconds": 31,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ben Saraf on his role with the Brooklyn Nets: Play on the control, limit turnovers, play off to the paint, control the pace, pretty much being a playmaker and play good defense.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Ben Saraf describes his responsibilities and playing style while competing in the G League Showcase.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ben Saraf",
+      "timestamp": "01:57",
+      "summary_phrase": "Ben Saraf on learning from coach Jordi Fernandez",
+      "names_mentioned": [
+        "Jordi Fernandez"
+      ],
+      "excerpt": "the pace of the game is also European, so he kind of taught me how to control the pace",
+      "quote": "The pace of the game is also European, so he kind of taught me how to control the pace. There is a lot of stuff. I think the playing off to is something that came from him, so it helps me a lot.",
+      "verbatim_original_language": "",
+      "start_seconds": 117,
+      "end_seconds": 134,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ben Saraf credits coach Jordi Fernandez for helping him adjust to the pace of the game, noting that the European style of play is a major influence on his development.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jordi Fernandez"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ben Saraf discusses how head coach Jordi Fernandez has influenced his ability to control the pace of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ben Saraf",
+      "timestamp": "02:28",
+      "summary_phrase": "Ben Saraf on his defensive development",
+      "names_mentioned": [
+        "Jordi Fernandez"
+      ],
+      "excerpt": "the main focus from Jordi right now is the off the ball defense",
+      "quote": "The main focus from Jordi right now is the off the ball defense. I feel like on the ball I am doing a pretty good job. I feel like I can stay in front of the offensive player. I feel like the off ball awareness is my next step.",
+      "verbatim_original_language": "",
+      "start_seconds": 148,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ben Saraf says his main focus right now is improving his off the ball defense, noting that while he can stay in front of his man, his off ball awareness is the next step in his development.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jordi Fernandez"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ben Saraf explains that Jordi Fernandez is currently emphasizing his off-ball defensive awareness.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ben Saraf",
+      "timestamp": "03:55",
+      "summary_phrase": "Ben Saraf on his toughest matchup against Donovan Mitchell",
+      "names_mentioned": [
+        "Donovan Mitchell"
+      ],
+      "excerpt": "maybe Donovan Mitchell, just how shifty he is, how strong he is",
+      "quote": "Maybe Donovan Mitchell, just how shifty he is, how strong he is. I think it was one of our first games, so it was the first really big strong guard that I need to face against, so there is a memory that I have from the first year.",
+      "verbatim_original_language": "",
+      "start_seconds": 235,
+      "end_seconds": 253,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "Ben Saraf names Donovan Mitchell as his toughest matchup, citing how shifty and strong the guard is. Saraf says facing him early in his career was a memorable experience.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Donovan Mitchell"
+        ],
+        "teams": [
+          "BKN",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Ben Saraf identifies Donovan Mitchell as the toughest guard he has faced since joining the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ben Saraf",
+      "timestamp": "04:34",
+      "summary_phrase": "Ben Saraf on his transition from Ulm to the G League",
+      "names_mentioned": [],
+      "excerpt": "it was the first time I am living home, so just how to be without my family",
+      "quote": "It was the first time I am living home, so just how to be without my family, how to take care of myself, how to cook, all different type of stuff. And on the court, I think it was the highest level I played before I came here, so playing EuroCup against grown men and really learn from great coaches over there, it was great.",
+      "verbatim_original_language": "",
+      "start_seconds": 274,
+      "end_seconds": 299,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ben Saraf reflects on his move to the G League, noting that the biggest adjustment was living away from his family for the first time while handling the high level of competition.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Ben Saraf reflects on his personal and professional transition from playing in Europe to the G League.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ben Saraf",
+      "timestamp": "05:03",
+      "summary_phrase": "Ben Saraf on his friendship with Deni Avdija",
+      "names_mentioned": [
+        "Deni Avdija"
+      ],
+      "excerpt": "we are good friends. Today they are playing against Brooklyn, so but usually after every game we playing against",
+      "quote": "We are good friends. Today they are playing against Brooklyn, so but usually after every game we playing against each other, we going to grab something to eat, and every once in a while we texting. He is a great guy.",
+      "verbatim_original_language": "",
+      "start_seconds": 303,
+      "end_seconds": 319,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Ben Saraf discusses his friendship with fellow Israeli Deni Avdija, noting that they stay in touch and grab food whenever they play against each other.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Deni Avdija"
+        ],
+        "teams": [
+          "BKN",
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ben Saraf discusses his friendship and relationship with fellow player Deni Avdija.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Ben Saraf",
+      "timestamp": "05:20",
+      "summary_phrase": "Ben Saraf on the recovery advice from Deni Avdija",
+      "names_mentioned": [
+        "Deni Avdija"
+      ],
+      "excerpt": "the recovery part, he was talking to me about it a lot about how to take care of my body",
+      "quote": "The recovery part, he was talking to me about it a lot about how to take care of my body. I mean there is so many games and traveling, as I said, so how to really adjust to your body and really recover after every game.",
+      "verbatim_original_language": "",
+      "start_seconds": 320,
+      "end_seconds": 338,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ben Saraf says Deni Avdija has been a mentor regarding recovery, teaching him how to take care of his body during the grind of a long season with constant travel.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Deni Avdija"
+        ],
+        "teams": [
+          "BKN",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Ben Saraf shares the advice he received from Deni Avdija regarding body maintenance and recovery during the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Ben Saraf",
+      "timestamp": "06:06",
+      "summary_phrase": "Ben Saraf on his all-time starting five",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Kobe Bryant",
+        "Michael Jordan",
+        "LeBron James",
+        "Shaquille O'Neal"
+      ],
+      "excerpt": "Steph at the one, Kobe, MJ, LeBron, and Shaq",
+      "quote": "Steph at the one, Kobe, MJ, LeBron, and Shaq.",
+      "verbatim_original_language": "",
+      "start_seconds": 366,
+      "end_seconds": 371,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Ben Saraf reveals his all time starting five: Steph Curry, Kobe Bryant, Michael Jordan, LeBron James, and Shaquille O'Neal.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry",
+          "Kobe Bryant",
+          "Michael Jordan",
+          "LeBron James",
+          "Shaquille O'Neal"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Ben Saraf lists his personal all-time starting five players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Ben Saraf",
+      "timestamp": "06:20",
+      "summary_phrase": "Ben Saraf on why LeBron James is his GOAT",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "just doing whatever he does at 41, 42, it is insane",
+      "quote": "Just doing whatever he does at 41, 42, it is insane. Like nobody ever done it before. The amount of years he is dominating the game, it is crazy.",
+      "verbatim_original_language": "",
+      "start_seconds": 380,
+      "end_seconds": 391,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Ben Saraf explains why LeBron James is his GOAT: Just doing whatever he does at 41, 42, it is insane. Like nobody ever done it before. The amount of years he is dominating the game, it is crazy.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LeBron James"
+        ],
+        "teams": [
+          "BKN",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Ben Saraf explains why he considers LeBron James the greatest player of all time based on his longevity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "_gd7CVrscrg",
+  "url": "https://www.youtube.com/watch?v=_gd7CVrscrg",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-25T20:09:28Z",
+  "duration_seconds": 437,
+  "processed_at": "2026-12-25T20:18:57Z",
+  "run_id": "2026-12-25T2018Z-20utc",
+  "is_one_off": false
+}

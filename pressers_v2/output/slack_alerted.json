@@ -646,12 +646,6 @@
    "run_id": "2026-12-24-overnight",
    "slot_date": "2026-12-24"
   },
-  "D88sdCnVNqs": {
-   "at": "2026-12-11T16:30:37Z",
-   "quote": "no resistance defensively the entire game they basically got whatever they wanted in the paint perimeter wise from the beginning of the game we got to stop talking and just go out there and do it it i",
-   "run_id": "2026-12-11-overnight",
-   "slot_date": "2026-12-11"
-  },
   "DCLVZnNC5bg": {
    "at": "2026-12-23T09:10:48Z",
    "quote": "i thought we did a good job as a team and that s the first time a lot of us have seen that at this level but cooper flagg did a good job credit to him in using his gravity he was setting screens for u",
@@ -1633,12 +1627,6 @@
    "quote": "he s been doing this for close to 15 years now but when you see giannis at this point in his career still going down the lane and sending two guys flying even though you re locked in at that moment th",
    "run_id": "2026-12-21T2202Z-14utc",
    "slot_date": "2026-12-21"
-  },
-  "YIj75RFjfM0": {
-   "at": "2026-12-11T16:30:37Z",
-   "quote": "it s aggressiveness he s making shots he s gotten off to some really hot starts this year and more often than not when that happens we re going to ride him that quarter i love the guys sharing the bal",
-   "run_id": "2026-12-11-overnight",
-   "slot_date": "2026-12-11"
   },
   "YKg9n4Xamtc": {
    "at": "2026-12-17T09:15:05Z",
@@ -2979,5 +2967,70 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "5OCAIFPBTGs": {
+   "channel": "Boston Celtics",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-25",
+   "is_one_off": false,
+   "queued_at": "2026-12-25T20:19:04Z",
+   "run_id": "2026-12-25T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-25",
+   "speaker": "Joe Mazzulla",
+   "title": "Joe Mazzulla Explains Why Heat Are Such a DIFFICULT Matchup | Celtics vs Heat Pregame",
+   "top_quote": "They are obviously their ability to have multiple guys handle in transition. They have three or four guys that can make quick outlet passes and get downhill on you, try to spread you and drive you, get to the free throw line. And obviously, Klay Thompson is playing at a high level and their shot-making has been good too. So, offensively, it's really all about matchups, trying to keep them off balance and keep them out of transition. And then defensively, they have multiple rim protectors and a lot of physicality. So, obviously a great team and will be a tough test.",
+   "video_id": "5OCAIFPBTGs"
+  },
+  "G3aIN9eHJ1U": {
+   "channel": "Boston Celtics",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-25",
+   "is_one_off": false,
+   "queued_at": "2026-12-25T20:19:04Z",
+   "run_id": "2026-12-25T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-25",
+   "speaker": "Erik Spoelstra",
+   "title": "Erik Spoelstra Raves About Joe Mazzulla | Celtics vs Heat Pregame",
+   "top_quote": "A little bit of contrasting styles in terms of how we want to attack the rim. They're the best in the league at protecting the paint and protecting the rim. On the other side of the floor, obviously, they do a terrific job of spreading you out and creating the game where they can generate a lot of threes. It can go quickly in their favor if you're not really on top of what you need to do.",
+   "video_id": "G3aIN9eHJ1U"
+  },
+  "_gd7CVrscrg": {
+   "channel": "HoopsHype",
+   "clip_count": 9,
+   "content_type": "presser",
+   "date": "2026-12-25",
+   "is_one_off": false,
+   "queued_at": "2026-12-25T20:19:04Z",
+   "run_id": "2026-12-25T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-25",
+   "speaker": "Ben Saraf",
+   "title": "Ben Saraf 12/21/26 G League Showcase",
+   "top_quote": "Play on the control, limit turnovers, play off to the paint, control the pace, pretty much being a playmaker and play good defense.",
+   "video_id": "_gd7CVrscrg"
+  },
+  "yXO5lHrIfDw": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-25",
+   "is_one_off": false,
+   "queued_at": "2026-12-25T20:19:04Z",
+   "run_id": "2026-12-25T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-25",
+   "speaker": "Mitch Johnson",
+   "title": "Mitch Johnson on the Excitement Around Playing on Christmas Day",
+   "top_quote": "Last time we're in this building we lost the Finals game, so that means if you were here that night there will be memories of that for sure. We're playing the defending champs on Christmas Day in Madison Square Garden. That's a heavy statement in itself. Again, we've played in a handful of these in the last year and a half as a group, or most of this group this year, and I think we will approach it as we have in many ways in terms of a lot of excitement, aggressiveness, and confidence, and hopefully we can put some composure and poise and execution on top of it.",
+   "video_id": "yXO5lHrIfDw"
+  }
+ }
 }

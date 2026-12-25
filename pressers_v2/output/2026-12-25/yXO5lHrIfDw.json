@@ -1,0 +1,211 @@
+{
+  "video_title": "Mitch Johnson on the Excitement Around Playing on Christmas Day",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:32",
+      "summary_phrase": "Mitch Johnson on the significance of playing at Madison Square Garden",
+      "names_mentioned": [],
+      "excerpt": "We're playing the defending champs on Christmas Day in Madison Square Garden. That's a heavy statement.",
+      "quote": "Last time we're in this building we lost the Finals game, so that means if you were here that night there will be memories of that for sure. We're playing the defending champs on Christmas Day in Madison Square Garden. That's a heavy statement in itself. Again, we've played in a handful of these in the last year and a half as a group, or most of this group this year, and I think we will approach it as we have in many ways in terms of a lot of excitement, aggressiveness, and confidence, and hopefully we can put some composure and poise and execution on top of it.",
+      "verbatim_original_language": "",
+      "start_seconds": 32,
+      "end_seconds": 74,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Mitch Johnson says playing the defending champs at Madison Square Garden on Christmas Day is a heavy statement in itself and the team will approach it with excitement and confidence.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Spurs coach Mitch Johnson discusses the significance of playing the defending champions at Madison Square Garden on Christmas Day.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:22",
+      "summary_phrase": "Mitch Johnson on Jalen Brunson's leadership and character",
+      "names_mentioned": [
+        "Jalen Brunson"
+      ],
+      "excerpt": "Jalen Brunson is an absolute class act on and off the court, as a teammate, as a leader.",
+      "quote": "It doesn't surprise me just in terms of everything that I've ever heard and more than even that what I've seen from Jalen Brunson. He's an absolute class act on and off the court, as a teammate, as a leader. I've seen him lose games and in series. I've obviously coached him at the All-Star game, the silliest that still sounds sometimes coming out of my mouth. But he would be A-plus in terms of the player and if you could put A-plus-plus on top of that as a human being. So happy for all his success, well deserved and earned to say the least, and I'm not surprised by any of it.",
+      "verbatim_original_language": "",
+      "start_seconds": 142,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Mitch Johnson calls Jalen Brunson an A plus plus human being and says he is not surprised by his success because he is an absolute class act on and off the court.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "SAS",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson shares his high opinion of Jalen Brunson as both a player and a person.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "04:16",
+      "summary_phrase": "Mitch Johnson on the development of Tyrese Reed",
+      "names_mentioned": [
+        "Tyrese Reed"
+      ],
+      "excerpt": "Love Tyrese Reed, has a tremendous amount of physicality, will do whatever you say.",
+      "quote": "Love Tyrese Reed, has a tremendous amount of physicality, will do whatever you say. Obviously he's been coached hard from Coach Hurley and just really fun to see him grow in terms of kind of finding his footing and understanding what his anchor is in this league in terms of just screening, rebounding, physicality, and finding his own identity.",
+      "verbatim_original_language": "",
+      "start_seconds": 256,
+      "end_seconds": 279,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson praises Tyrese Reed for his physicality and growth as he continues to find his identity in the league through screening and rebounding.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyrese Reed"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the development and physical play style of Tyrese Reed.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "06:57",
+      "summary_phrase": "Mitch Johnson on the challenges of defending elite players",
+      "names_mentioned": [],
+      "excerpt": "When you play great players like him, there are times where you have to make decisions.",
+      "quote": "When you play great players like him, there are times where you have to make decisions on necessarily maybe not how we're going to stop this guy because production is production when you start talking about great players, but how you want them to score, or we'll take away this but that means we may open up that. And so when you start talking about his efficiency and his ability to take advantage of different matchups or mismatches in some regard, then those are tough decisions we have to make and at times you may have to live with some of the blowback from those decisions.",
+      "verbatim_original_language": "",
+      "start_seconds": 417,
+      "end_seconds": 458,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Mitch Johnson on defending elite players: You have to make decisions on how you want them to score because you cannot stop them entirely and you have to live with the blowback.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson explains the strategic challenges and decision-making process when defending elite players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "07:54",
+      "summary_phrase": "Mitch Johnson on Chris Paul's reaction to the Christmas game",
+      "names_mentioned": [
+        "Chris Paul"
+      ],
+      "excerpt": "I remember when we found out we were playing here two years ago and I was with Chris Paul.",
+      "quote": "I remember when we found out we were playing here two years ago and I was with Chris Paul, who at that time had basically done everything that this league has ever seen, and he was almost emotionally moved when he found out we were playing here on Christmas. It was one of the bucket list items for some guy that has experienced every single thing in this league, and so I'll never forget that and I'll never take that for granted. To be here twice in three years is pretty incredible, and I do believe that Madison Square Garden is unlike any other basketball arena I've been in in my experience, and it's a heck of an environment, especially when you have Christmas Day.",
+      "verbatim_original_language": "",
+      "start_seconds": 474,
+      "end_seconds": 522,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Mitch Johnson recalls Chris Paul being emotionally moved when he found out they were playing at Madison Square Garden on Christmas Day calling it a bucket list item for a veteran who has seen everything.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Chris Paul"
+        ],
+        "teams": [
+          "SAS",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson recalls Chris Paul's emotional reaction to playing a Christmas Day game at Madison Square Garden.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "08:47",
+      "summary_phrase": "Mitch Johnson on OG Anunoby's versatility and role",
+      "names_mentioned": [
+        "OG Anunoby"
+      ],
+      "excerpt": "OG Anunoby is a guy that can guard every position, every matchup on the floor.",
+      "quote": "OG Anunoby is a guy that can guard every position, every matchup on the floor. He does a little bit of everything for them. At a lot of times I feel like just kind of fills in the gaps or blanks. If they're not scoring that night, he may be more aggressive offensively. He may take a few more field goal attempts. If a few of his teammates have it going, he may be more guarding the best players and rebounding and the floor spacing and letting those guys be super aggressive and play off them and a whole lot of things in between. But when you have a veteran player who is one at the level he has in multiple programs and understand how important a role is and then has the capacity to play different roles, it's very valuable.",
+      "verbatim_original_language": "",
+      "start_seconds": 527,
+      "end_seconds": 581,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson calls OG Anunoby a valuable veteran who can guard every position and fill in the gaps for his team depending on what they need on any given night.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "OG Anunoby"
+        ],
+        "teams": [
+          "SAS",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson praises the versatility and role-playing ability of OG Anunoby.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "yXO5lHrIfDw",
+  "url": "https://www.youtube.com/watch?v=yXO5lHrIfDw",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-25T16:12:00Z",
+  "duration_seconds": 628,
+  "processed_at": "2026-12-25T20:19:04Z",
+  "run_id": "2026-12-25T2018Z-20utc",
+  "is_one_off": false
+}

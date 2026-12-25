@@ -1,0 +1,111 @@
+{
+  "video_title": "Joe Mazzulla Explains Why Heat Are Such a DIFFICULT Matchup | Celtics vs Heat Pregame",
+  "speakers_seen": [
+    "Joe Mazzulla"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "00:03",
+      "summary_phrase": "Joe Mazzulla on the Miami Heat's transition and playmaking threats",
+      "names_mentioned": [
+        "Klay Thompson"
+      ],
+      "excerpt": "their ability to have multiple guys handle in transition",
+      "quote": "They are obviously their ability to have multiple guys handle in transition. They have three or four guys that can make quick outlet passes and get downhill on you, try to spread you and drive you, get to the free throw line. And obviously, Klay Thompson is playing at a high level and their shot-making has been good too. So, offensively, it's really all about matchups, trying to keep them off balance and keep them out of transition. And then defensively, they have multiple rim protectors and a lot of physicality. So, obviously a great team and will be a tough test.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla says the Heat are a difficult matchup because they have multiple guys who can handle the ball in transition and get downhill to the free throw line",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla discusses the offensive and defensive challenges the Miami Heat present to the Celtics ahead of their game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "00:49",
+      "summary_phrase": "Joe Mazzulla on the importance of facing unique challenges",
+      "names_mentioned": [],
+      "excerpt": "they're all going to expose yourself to yourself on where you're at, where you're good",
+      "quote": "This is a challenge, the next game will be a challenge, the next game will be a challenge, and the next 50 will be a challenge. They're all going to expose yourself to yourself on where you're at, where you're good, where you need to get better. So, I'd say we got around 50 and hopefully more of those challenges. And tonight presents a different level of challenges based on the team that they are, but so is every single game the rest of the year. We just have to be able to be ready to give the game and the environment what it needs.",
+      "text_blocks": [],
+      "start_seconds": 49,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla on the remainder of the Celtics schedule: Every game is going to expose yourself to yourself on where you are at and where you need to get better",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla explains his philosophy on viewing every upcoming game as a necessary challenge for the team's development.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "01:39",
+      "summary_phrase": "Joe Mazzulla on the versatility of the Heat's big men",
+      "names_mentioned": [],
+      "excerpt": "I think it's just more about the versatility that they have",
+      "quote": "I think it's just more about the versatility that they have. They both can dribble, they both can initiate offense, they can attack downhill, they can post up and they can pass. So, I think the unique is just how versatile both of them are.",
+      "text_blocks": [],
+      "start_seconds": 99,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla highlights the versatility of the Heat big men noting that they can both dribble initiate offense and attack downhill",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla describes the versatility of the Miami Heat's big men and their ability to initiate offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "5OCAIFPBTGs",
+  "url": "https://www.youtube.com/watch?v=5OCAIFPBTGs",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-25T18:26:14Z",
+  "duration_seconds": 115,
+  "processed_at": "2026-12-25T20:18:50Z",
+  "run_id": "2026-12-25T2018Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

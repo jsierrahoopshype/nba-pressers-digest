@@ -1,0 +1,120 @@
+{
+  "video_title": "Erik Spoelstra Raves About Joe Mazzulla | Celtics vs Heat Pregame",
+  "speakers_seen": [
+    "Erik Spoelstra"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "00:53",
+      "summary_phrase": "Erik Spoelstra on the tactical challenge of facing the Celtics",
+      "names_mentioned": [],
+      "excerpt": "They're the best in the league at protecting the paint and protecting the rim.",
+      "quote": "A little bit of contrasting styles in terms of how we want to attack the rim. They're the best in the league at protecting the paint and protecting the rim. On the other side of the floor, obviously, they do a terrific job of spreading you out and creating the game where they can generate a lot of threes. It can go quickly in their favor if you're not really on top of what you need to do.",
+      "verbatim_original_language": "",
+      "start_seconds": 53,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Erik Spoelstra on the challenge of facing the Celtics: They do a terrific job of spreading you out and generating threes. It can go quickly in their favor if you are not on top of what you need to do.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses the tactical challenges of playing against the Boston Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "02:41",
+      "summary_phrase": "Erik Spoelstra on Giannis Antetokounmpo's impact and cultural fit",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "He's been a great cultural fit with us just how serious he takes competition.",
+      "quote": "He's been a great cultural fit with us just how serious he takes competition and everything matters to him. He competes at a high level physically as we know. It's an aggressive physical style of play, but also with his mind, he sees the whole game and that's also important. He also wants his teammates to do well, so it's a great balance.",
+      "verbatim_original_language": "",
+      "start_seconds": 161,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Erik Spoelstra on the impact of Giannis Antetokounmpo: He has been a great cultural fit because of how serious he takes competition. He sees the whole game and wants his teammates to do well.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MIA",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra praises Giannis Antetokounmpo for his competitive nature and cultural fit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "04:43",
+      "summary_phrase": "Erik Spoelstra on the growth of Joe Mazzulla as a coach",
+      "names_mentioned": [
+        "Joe Mazzulla"
+      ],
+      "excerpt": "Joe has proven time and again he just continues to evolve and grow in this craft.",
+      "quote": "Joe has proven time and again he just continues to evolve and grow in this craft of coaching. I love all the influx of new innovation that's happening with the league. Different coaches from different backgrounds, whether it be from overseas, from college, or from the TV booth. It's all elevating this profession and it's invigorating. I feel as invigorated as I ever have as a coach and that's because you're getting pushed from the competition.",
+      "verbatim_original_language": "",
+      "start_seconds": 283,
+      "end_seconds": 312,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Erik Spoelstra on Joe Mazzulla: Joe has proven time and again he just continues to evolve and grow in this craft of coaching. It is all elevating this profession and it is invigorating.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Joe Mazzulla"
+        ],
+        "teams": [
+          "BOS",
+          "MIA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Erik Spoelstra shares his thoughts on the professional growth and evolution of Joe Mazzulla as a head coach.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "G3aIN9eHJ1U",
+  "url": "https://www.youtube.com/watch?v=G3aIN9eHJ1U",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-25T18:16:03Z",
+  "duration_seconds": 372,
+  "processed_at": "2026-12-25T20:18:51Z",
+  "run_id": "2026-12-25T2018Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
