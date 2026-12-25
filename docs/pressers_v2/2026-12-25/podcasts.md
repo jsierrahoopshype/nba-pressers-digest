@@ -2,7 +2,15 @@
 
 # Best of the best
 
-**1. Ian Begley — "It gives the Knicks flexibility under that second apron." — Karl-Anthony Towns extension provides Knicks with second-apron flexibility** [01:03](https://www.youtube.com/watch?v=kbk-tO3n57A&t=63s)
+**1. Ian Begley — "It's a $220 million deal over four years, as ESPN first reported. It does have a player option." — Karl-Anthony Towns' contract details and the Knicks' financial flexibility** [00:34](https://www.youtube.com/watch?v=SIDMWWNmH3M&t=34s)
+
+Ian Begley: "It's a $220 million deal over four years, as ESPN first reported. It does have a player option in year four. We were saying all along that there wasn't a big gap between where Towns was and where the Knicks were, and clearly it got closed here. It gives the Knicks flexibility under that second apron. Knicks owner **James Dolan** not wanting to go above that second apron, at least that's what he had said publicly after the Knicks won the title. Now the Knicks have a little room to play with under that second apron, whether it's a **Josh Hart** extension or **Miles McBride**, probably a little tougher to do, but they do have some wiggle room there."
+
+[https://www.youtube.com/watch?v=SIDMWWNmH3M&t=34s](https://www.youtube.com/watch?v=SIDMWWNmH3M&t=34s)
+
+From: [Ian Begley with the scoop on KAT’s extension with Knicks](https://www.youtube.com/watch?v=SIDMWWNmH3M) · *New York Knicks*
+
+**2. Ian Begley — "It gives the Knicks flexibility under that second apron." — Karl-Anthony Towns extension provides Knicks with second-apron flexibility** [01:03](https://www.youtube.com/watch?v=kbk-tO3n57A&t=63s)
 
 Ian Begley: "It gives the Knicks flexibility under that second apron. Knicks owner **James Dolan** not wanting to go above that second apron, at least that is what he had said publicly after the Knicks won the title. And so now, the Knicks have a little room to play with under that second apron, whether it is a **Josh Hart** extension, **Miles McBride**, probably a little tougher to do, but they do have some wiggle room there. And so Towns gave them that by taking this big hometown discount."
 
@@ -10,7 +18,7 @@ Ian Begley: "It gives the Knicks flexibility under that second apron. Knicks own
 
 From: [Ian Begley shares how Knicks-KAT reached contract extension on Christmas Eve](https://www.youtube.com/watch?v=kbk-tO3n57A) · *New York Knicks*
 
-**2. Ian Begley — "Towns could have gotten much more money per year if he had gotten to free agency." — Karl-Anthony Towns took a hometown discount to remain with Knicks** [01:32](https://www.youtube.com/watch?v=kbk-tO3n57A&t=92s)
+**3. Ian Begley — "Towns could have gotten much more money per year if he had gotten to free agency." — Karl-Anthony Towns took a hometown discount to remain with Knicks** [01:32](https://www.youtube.com/watch?v=kbk-tO3n57A&t=92s)
 
 Ian Begley: "Towns could have gotten much more money per year if he had gotten to free agency this summer because he was playing at an MVP level. And that is how the Knicks felt too. They had a guy playing at an all-NBA level, MVP level. They wanted to get this done. Towns wanted to be here. So here it is, the first domino at least in these extensions."
 
@@ -18,13 +26,25 @@ Ian Begley: "Towns could have gotten much more money per year if he had gotten t
 
 From: [Ian Begley shares how Knicks-KAT reached contract extension on Christmas Eve](https://www.youtube.com/watch?v=kbk-tO3n57A) · *New York Knicks*
 
-**3. Ian Begley — "This Knicks extension with Karl-Anthony Towns is a clear indication that the franchise believes in this group." — Karl-Anthony Towns extension signals Knicks' confidence in current roster** [00:00](https://www.youtube.com/watch?v=kbk-tO3n57A&t=0s)
+---
 
-Ian Begley: "This Knicks extension with **Karl-Anthony Towns** is a clear indication that the franchise believes in this group. According to people in touch with the team, after the extension was signed, they feel like this group can handle whatever is going on now. They went through a 2-9 stretch last year and ended up champions. They feel the East is wide open and they feel like these guys are championship players and these guys are championship coaches and they are sticking by the group. They feel strongly about that. That is one thing that this **Karl-Anthony Towns** extension indicates."
+## Ian Begley with the scoop on KAT’s extension with Knicks — *New York Knicks*
 
-[https://www.youtube.com/watch?v=kbk-tO3n57A&t=0s](https://www.youtube.com/watch?v=kbk-tO3n57A&t=0s)
+Source: [https://www.youtube.com/watch?v=SIDMWWNmH3M](https://www.youtube.com/watch?v=SIDMWWNmH3M)
 
-From: [Ian Begley shares how Knicks-KAT reached contract extension on Christmas Eve](https://www.youtube.com/watch?v=kbk-tO3n57A) · *New York Knicks*
+_Speakers identified: Ian Begley_
+
+**1. Ian Begley — "This Knicks extension with Karl-Anthony Towns is a clear indication that the franchise believes in this group." — Karl-Anthony Towns' extension signals the Knicks' confidence in their current roster** [00:00](https://www.youtube.com/watch?v=SIDMWWNmH3M&t=0s)
+
+Ian Begley: "This Knicks extension with **Karl-Anthony Towns** is a clear indication that the franchise believes in this group. According to people in touch with the team after the extension was signed, they feel like this group can handle whatever is going on now. They went through a two and nine stretch last year and ended up champions. They feel the East is wide open and they feel like these guys are championship players and these guys are championship coaches and they are sticking by the group."
+
+[https://www.youtube.com/watch?v=SIDMWWNmH3M&t=0s](https://www.youtube.com/watch?v=SIDMWWNmH3M&t=0s)
+
+**2. Ian Begley — "It's a $220 million deal over four years, as ESPN first reported. It does have a player option." — Karl-Anthony Towns' contract details and the Knicks' financial flexibility** [00:34](https://www.youtube.com/watch?v=SIDMWWNmH3M&t=34s)
+
+Ian Begley: "It's a $220 million deal over four years, as ESPN first reported. It does have a player option in year four. We were saying all along that there wasn't a big gap between where Towns was and where the Knicks were, and clearly it got closed here. It gives the Knicks flexibility under that second apron. Knicks owner **James Dolan** not wanting to go above that second apron, at least that's what he had said publicly after the Knicks won the title. Now the Knicks have a little room to play with under that second apron, whether it's a **Josh Hart** extension or **Miles McBride**, probably a little tougher to do, but they do have some wiggle room there."
+
+[https://www.youtube.com/watch?v=SIDMWWNmH3M&t=34s](https://www.youtube.com/watch?v=SIDMWWNmH3M&t=34s)
 
 ---
 

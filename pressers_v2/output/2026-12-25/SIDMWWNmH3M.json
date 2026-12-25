@@ -1,0 +1,95 @@
+{
+  "video_title": "Ian Begley with the scoop on KAT’s extension with Knicks",
+  "speakers_seen": [
+    "Ian Begley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ian Begley",
+      "timestamp": "00:00",
+      "summary_phrase": "Karl-Anthony Towns' extension signals the Knicks' confidence in their current roster",
+      "names_mentioned": [
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "This Knicks extension with Karl-Anthony Towns is a clear indication that the franchise believes in this group.",
+      "quote": "This Knicks extension with Karl-Anthony Towns is a clear indication that the franchise believes in this group. According to people in touch with the team after the extension was signed, they feel like this group can handle whatever is going on now. They went through a two and nine stretch last year and ended up champions. They feel the East is wide open and they feel like these guys are championship players and these guys are championship coaches and they are sticking by the group.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Ian Begley reports that the Knicks front office remains fully confident in their current core following the Karl Anthony Towns extension, believing this group has the championship DNA to navigate any mid season struggles.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Ian Begley discusses the Knicks' confidence in their roster following the contract extension of Karl-Anthony Towns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ian Begley",
+      "timestamp": "00:34",
+      "summary_phrase": "Karl-Anthony Towns' contract details and the Knicks' financial flexibility",
+      "names_mentioned": [
+        "Karl-Anthony Towns",
+        "James Dolan",
+        "Josh Hart",
+        "Miles McBride"
+      ],
+      "excerpt": "It's a $220 million deal over four years, as ESPN first reported. It does have a player option.",
+      "quote": "It's a $220 million deal over four years, as ESPN first reported. It does have a player option in year four. We were saying all along that there wasn't a big gap between where Towns was and where the Knicks were, and clearly it got closed here. It gives the Knicks flexibility under that second apron. Knicks owner James Dolan not wanting to go above that second apron, at least that's what he had said publicly after the Knicks won the title. Now the Knicks have a little room to play with under that second apron, whether it's a Josh Hart extension or Miles McBride, probably a little tougher to do, but they do have some wiggle room there.",
+      "text_blocks": [],
+      "start_seconds": 34,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "The Karl Anthony Towns extension is a 220 million dollar deal over four years with a player option. Ian Begley notes this move provides the Knicks with crucial financial flexibility to stay under the second apron.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns",
+          "James Dolan",
+          "Josh Hart",
+          "Miles McBride"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Ian Begley provides details on the financial structure of Karl-Anthony Towns' new contract and its impact on the Knicks' salary cap flexibility.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "content_type": "podcast",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "SIDMWWNmH3M",
+  "url": "https://www.youtube.com/watch?v=SIDMWWNmH3M",
+  "channel_team": "New York Knicks",
+  "published": "2026-12-25T02:46:30Z",
+  "duration_seconds": 127,
+  "processed_at": "2026-12-25T03:08:19Z",
+  "run_id": "2026-12-25-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
