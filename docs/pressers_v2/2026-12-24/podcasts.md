@@ -4,7 +4,17 @@
 
 # Best of the best
 
-**1. LeBron James — "It's literally one game of 82 of a long marathon season." — LeBron's perspective on the marathon nature of the NBA season** [01:15](https://www.youtube.com/watch?v=MlerEyI_ztE&t=75s)
+**1. Shams Charania — "Donte DiVincenzo, 244 days between his Achilles tear in late April and him making his season debut." — Donte DiVincenzo's return to action for the Timberwolves** [03:34](https://www.youtube.com/watch?v=CAbzMczPRdw&t=214s)
+
+Shams Charania: "I'm not Santa Claus like **Danny Green** and you guys in the studio, but there is good news. **Donte DiVincenzo**, 244 days between his Achilles tear in late April and him making his season debut and return to action against the Oklahoma City Thunder on Christmas Day. It's the fifth quickest return in NBA history. Over the last six to seven weeks, **Donte DiVincenzo** has been doing five-on-fives, he's been ramping up to finally getting to full practices. I had one team source tell me multiple times throughout the process, **Donte DiVincenzo** is an absolute maniac for how he has handled his rehab process. So he is back on Friday."
+
+[https://www.youtube.com/watch?v=CAbzMczPRdw&t=214s](https://www.youtube.com/watch?v=CAbzMczPRdw&t=214s)
+
+From: [DEBATING BEST Christmas Day Game 🤔 + Shams' injury update on Ant-Man, Donte DiVincenzo \| NBA Today](https://www.youtube.com/watch?v=CAbzMczPRdw) · *NBA on ESPN*
+
+<small>[Clip it](presserclips://clip?v=CAbzMczPRdw&t=214&q=3) · [Send to Slack](presserclips://clip?v=CAbzMczPRdw&t=214&q=3&slack=1)</small>
+
+**2. LeBron James — "It's literally one game of 82 of a long marathon season." — LeBron's perspective on the marathon nature of the NBA season** [01:15](https://www.youtube.com/watch?v=MlerEyI_ztE&t=75s)
 
 LeBron James: "I'm not going to put too much into it. It's literally one game of 82 of a long marathon season. I'm not going to put too much into it besides seeing how we can match up versus a damn good team with damn good players. And if I see **Bronny**, I'll probably take my Christmas gift back from him that I gave him that morning. I'm going to give it to him in the morning, I'm going to leave home and then I'm going to snatch it back like I'm the Grinch that day. To have my family there, my wife and kids, and **Bronny** get to come home for Christmas break, my mama be there, it'll be like a little family get-together."
 
@@ -14,7 +24,7 @@ From: [LeBron Opens Up About Luka Doncic and the Lakers](https://www.youtube.com
 
 <small>[Clip it](presserclips://clip?v=MlerEyI_ztE&t=75&q=2) · [Send to Slack](presserclips://clip?v=MlerEyI_ztE&t=75&q=2&slack=1)</small>
 
-**2. Michael Porter Jr. — "I used to be able to walk on the court and just have fun and be free." — Michael Porter Jr. on losing the joy of basketball due to injuries** [12:54](https://www.youtube.com/watch?v=RuJKNS-Go6g&t=774s)
+**3. Michael Porter Jr. — "I used to be able to walk on the court and just have fun and be free." — Michael Porter Jr. on losing the joy of basketball due to injuries** [12:54](https://www.youtube.com/watch?v=RuJKNS-Go6g&t=774s)
 
 Michael Porter Jr.: "I used to be able to walk on the court and just have fun and be free and know I'm a dominant and just lose myself in the competition and just be the best. And know I'm the best. And then after the injuries, it was like, man, I'm having to think about things on the court that I don't want to think about. I'm having to take care of my body way more than everybody else and definitely, to this day, lost some of the pure funness and like the joy of basketball. I had to reinvent everything after some of those injuries. So finding the joy and finding like the gratefulness in the small things has been a process for me because man, there's been some like dark, like depressing days."
 
@@ -24,7 +34,7 @@ From: [The Mental Health Battles We Don’t See \| Method Man, Jeremy Lin, Micha
 
 <small>[Clip it](presserclips://clip?v=RuJKNS-Go6g&t=774&q=6) · [Send to Slack](presserclips://clip?v=RuJKNS-Go6g&t=774&q=6&slack=1)</small>
 
-**3. Brian Windhorst — "if you want the real thing that a Knicks fan is going to ask for for Christmas" — Jalen Brunson's wrist injury is the main concern for Knicks fans** [03:46](https://www.youtube.com/watch?v=hA2078vp7_M&t=226s)
+**4. Brian Windhorst — "if you want the real thing that a Knicks fan is going to ask for for Christmas" — Jalen Brunson's wrist injury is the main concern for Knicks fans** [03:46](https://www.youtube.com/watch?v=hA2078vp7_M&t=226s)
 
 Brian Windhorst: "**Jalen Brunson** got an injection in his wrist earlier this week. That is, to be honest with you, more than the festive season, and I am sure that's all going to be, you know, there's just be a lot of people at the Garden, as there are every year in Santa hats and all that kind of stuff. But if you want the real thing that a Knicks fan is going to ask for for Christmas, it's that **Jalen Brunson**'s left wrist is operational, whether it's on December 25th or more appropriately on April 25th, MacMahon."
 
@@ -34,7 +44,7 @@ From: [What Every NBA Team Playing On Christmas Day NEEDS Most \| Hoop Collectiv
 
 <small>[Clip it](presserclips://clip?v=hA2078vp7_M&t=226&q=4) · [Send to Slack](presserclips://clip?v=hA2078vp7_M&t=226&q=4&slack=1)</small>
 
-**4. DeMarcus Cousins — "When you see a guy that misses so much time playing basketball, regardless of what the issue is, and we see him continue to get extended, get paid, and then we have to sit here and settle with the likes of the Carmelo Anthonys, the Russell Westbrooks, the Chris Pauls." — DeMarcus Cousins on the NBA's issue with player injuries and contracts** [01:43](https://www.youtube.com/watch?v=jV8M5pV44KA&t=103s)
+**5. DeMarcus Cousins — "When you see a guy that misses so much time playing basketball, regardless of what the issue is, and we see him continue to get extended, get paid, and then we have to sit here and settle with the likes of the Carmelo Anthonys, the Russell Westbrooks, the Chris Pauls." — DeMarcus Cousins on the NBA's issue with player injuries and contracts** [01:43](https://www.youtube.com/watch?v=jV8M5pV44KA&t=103s)
 
 DeMarcus Cousins: "This is one of my issues with the NBA. This is no knock to Kawhi, you're well respected amongst your peers, obviously. I'm a huge fan. But when you see a guy that misses so much time playing basketball, regardless of what the issue is, and we see him continue to get extended, get paid, and then we have to sit here and settle with the likes of the **Carmelo Anthony**s, the **Russell Westbrook**s, the **Chris Paul**s, the guys that still to the end of their career had a chip on their shoulder and wanted to go out there and prove something, give it their all, go play every game they can. And we watch these guys get pushed out, and then we watch a guy get rewarded, it doesn't sit well with me."
 
@@ -43,16 +53,6 @@ DeMarcus Cousins: "This is one of my issues with the NBA. This is no knock to Ka
 From: [Are the Raptors COOKED without Kawhi Leonard???](https://www.youtube.com/watch?v=jV8M5pV44KA) · *Run It Back*
 
 <small>[Clip it](presserclips://clip?v=jV8M5pV44KA&t=103&q=2) · [Send to Slack](presserclips://clip?v=jV8M5pV44KA&t=103&q=2&slack=1)</small>
-
-**5. Bam Adebayo — "I'm going to start Victor. I'm a versatile guy, so I got to bench Draymond. I got to cut Rudy." — Bam Adebayo's 'Start, Bench, Cut' choices for defensive players** [18:40](https://www.youtube.com/watch?v=BaK6ngRA0H8&t=1120s)
-
-Bam Adebayo: "I'm going to start Victor. I'm a versatile guy, so I got to bench Draymond. I got to cut Rudy."
-
-[https://www.youtube.com/watch?v=BaK6ngRA0H8&t=1120s](https://www.youtube.com/watch?v=BaK6ngRA0H8&t=1120s)
-
-From: [Bam Adebayo Joins The Richard Show \| Season 3 Premiere Presented by State Farm](https://www.youtube.com/watch?v=BaK6ngRA0H8) · *The Richard Show*
-
-<small>[Clip it](presserclips://clip?v=BaK6ngRA0H8&t=1120&q=8) · [Send to Slack](presserclips://clip?v=BaK6ngRA0H8&t=1120&q=8&slack=1)</small>
 
 ---
 
@@ -139,6 +139,48 @@ Bam Adebayo: "I got to start Shaq. I got to start Shaq. Anybody named the Diesel
 [https://www.youtube.com/watch?v=BaK6ngRA0H8&t=1160s](https://www.youtube.com/watch?v=BaK6ngRA0H8&t=1160s)
 
 <small>[Clip it](presserclips://clip?v=BaK6ngRA0H8&t=1160&q=9) · [Send to Slack](presserclips://clip?v=BaK6ngRA0H8&t=1160&q=9&slack=1)</small>
+
+---
+
+## DEBATING BEST Christmas Day Game 🤔 + Shams' injury update on Ant-Man, Donte DiVincenzo | NBA Today — *NBA on ESPN*
+
+Source: [https://www.youtube.com/watch?v=CAbzMczPRdw](https://www.youtube.com/watch?v=CAbzMczPRdw)
+
+_Speakers identified: Dave McMenamin, Malika Andrews, Kendrick Perkins, Danny Green, Chiney Ogwumike, Shams Charania_
+
+**1. Kendrick Perkins — "when LeBron plays one of his former teams, he's out for blood." — LeBron James' return to Los Angeles against the 76ers** [00:36](https://www.youtube.com/watch?v=CAbzMczPRdw&t=36s)
+
+**Kendrick Perkins:** "It is **LeBron James** returning back to LA, somewhat felt disrespected because the Lakers didn't really give him a farewell. One thing I know about LeBron, he would never say this publicly, but when LeBron plays one of his former teams, he's out for blood. We also know that on Christmas Day, LeBron treats it like it's the NBA Finals. LeBron loves attention and he's going to be ready to perform under the bright lights in the Crypto.com Arena, and the 76ers have been horrible, they need a win."
+
+**Danny Green:** "I'm going to disagree here with Perk. I'm going with the San Antonio Spurs and Knicks matchup. Even though the Knicks are not playing their best basketball, a Finals rematch is what everybody wants to see. I think San Antonio gets their revenge, they get to prove that they are championship ready. Wembanyama is playing at a high level, he knows that he has to be closer to the basket. He can't fade away, shoot from three, and be out on the perimeter trying to be a guard. These other guys are more experienced now, they got a year under their belt, they got Tobias Harris back. So I think this team is deeper, they're ready to play, and they're also ready to show the world that they're ready for a championship this year."
+
+[https://www.youtube.com/watch?v=CAbzMczPRdw&t=36s](https://www.youtube.com/watch?v=CAbzMczPRdw&t=36s)
+
+<small>[Clip it](presserclips://clip?v=CAbzMczPRdw&t=36&q=1) · [Send to Slack](presserclips://clip?v=CAbzMczPRdw&t=36&q=1&slack=1)</small>
+
+**2. Chiney Ogwumike — "Anytime there's a moment or even a big shot, he's sort of risen to the occasion." — Jason Tatum's performance and leadership for the Boston Celtics** [02:06](https://www.youtube.com/watch?v=CAbzMczPRdw&t=126s)
+
+Chiney Ogwumike: "We have a matchup of **Jason Tatum** who has been a bright spot. A lot of people were like, where would this team go without **Jaylen Brown**? They are right now at the top of the list. And also hello **Giannis Antetokounmpo**, hello **Bam Adebayo**. Great Christmas for you Bam and company, we love it. But this matchup between these two, it won't be silent. This game will be loud, the performance will be loud, because this is an open Eastern Conference and Giannis, nobody can stop him. Bam, very talented. And then JT, anytime there's a moment or even a big shot, he's sort of risen to the occasion. He's answer the call. So while everyone's focused on the West Coast, which we love here in Los Angeles, don't be too silent on the East and those two teams."
+
+[https://www.youtube.com/watch?v=CAbzMczPRdw&t=126s](https://www.youtube.com/watch?v=CAbzMczPRdw&t=126s)
+
+<small>[Clip it](presserclips://clip?v=CAbzMczPRdw&t=126&q=2) · [Send to Slack](presserclips://clip?v=CAbzMczPRdw&t=126&q=2&slack=1)</small>
+
+**3. Shams Charania — "Donte DiVincenzo, 244 days between his Achilles tear in late April and him making his season debut." — Donte DiVincenzo's return to action for the Timberwolves** [03:34](https://www.youtube.com/watch?v=CAbzMczPRdw&t=214s)
+
+Shams Charania: "I'm not Santa Claus like **Danny Green** and you guys in the studio, but there is good news. **Donte DiVincenzo**, 244 days between his Achilles tear in late April and him making his season debut and return to action against the Oklahoma City Thunder on Christmas Day. It's the fifth quickest return in NBA history. Over the last six to seven weeks, **Donte DiVincenzo** has been doing five-on-fives, he's been ramping up to finally getting to full practices. I had one team source tell me multiple times throughout the process, **Donte DiVincenzo** is an absolute maniac for how he has handled his rehab process. So he is back on Friday."
+
+[https://www.youtube.com/watch?v=CAbzMczPRdw&t=214s](https://www.youtube.com/watch?v=CAbzMczPRdw&t=214s)
+
+<small>[Clip it](presserclips://clip?v=CAbzMczPRdw&t=214&q=3) · [Send to Slack](presserclips://clip?v=CAbzMczPRdw&t=214&q=3&slack=1)</small>
+
+**4. Shams Charania — "Anthony Edwards is on his comeback trail as well. I'm told he has started on-court workouts." — Anthony Edwards' recovery timeline from knee surgery** [04:15](https://www.youtube.com/watch?v=CAbzMczPRdw&t=255s)
+
+Shams Charania: "He is not the only player that's about to be back. **Anthony Edwards** is on his comeback trail as well. I'm told he has started on-court workouts. He is targeting mid-to-late January to make his return to action from that procedure on his knee in late October. But the Timberwolves being 21-10, having the fourth seed in the Western Conference, has given them an ability to be patient with **Anthony Edwards**' rehab, but he is, from my understanding, making progress on his return in January as well."
+
+[https://www.youtube.com/watch?v=CAbzMczPRdw&t=255s](https://www.youtube.com/watch?v=CAbzMczPRdw&t=255s)
+
+<small>[Clip it](presserclips://clip?v=CAbzMczPRdw&t=255&q=4) · [Send to Slack](presserclips://clip?v=CAbzMczPRdw&t=255&q=4&slack=1)</small>
 
 ---
 
