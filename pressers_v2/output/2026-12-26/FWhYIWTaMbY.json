@@ -8,19 +8,19 @@
       "rank": 1,
       "speaker": "Ayo Dosunmu",
       "timestamp": "00:10",
-      "summary_phrase": "Ayo Dosunmu on Donte DiVincenzo's return from injury",
+      "summary_phrase": "Ayo Dosunmu on Donte DiVincenzo's return and recovery process",
       "names_mentioned": [
         "Donte DiVincenzo"
       ],
       "excerpt": "Seeing anyone who put their blood, sweat, and tears into this game, it was a surreal feeling.",
-      "quote": "It was a surreal feeling, you know. Seeing anyone who put their blood, sweat, and tears into this game, and the magnitude of the game, and how big the game was. Just seeing him fight each and every day from rehab, from the summer to the off-season, just putting in work, putting in work. I know those days are tough and it can become lonely just being by yourself each and every day. It challenges your mental, but he did a great job of staying with it and it showed tonight, and I was very happy for him.",
+      "quote": "It was a surreal feeling. Seeing anyone who put their blood, sweat, and tears into this game, and the magnitude of the game, and how big the game was, just seeing him fight each and every day from rehab, from the summer to the off-season, just putting in work, putting in work. I know those days are tough and it can become lonely, just being by yourself each and every day. It challenges your mental, but he did a great job of staying with it, and it showed tonight. I was very happy for him.",
       "text_blocks": [],
       "start_seconds": 10,
-      "end_seconds": 48,
+      "end_seconds": 47,
       "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 4,
-      "social_post": "Ayo Dosunmu on Donte DiVincenzo returning from injury: It was a surreal feeling. Seeing him fight each and every day from rehab, I was very happy for him.",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Ayo Dosunmu on Donte DiVincenzo returning from injury: It was a surreal feeling seeing him fight each and every day from rehab. I was very happy for him.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -34,40 +34,28 @@
           "injuries",
           "teammates"
         ],
-        "context": "Ayo Dosunmu discusses Donte DiVincenzo returning to the lineup after an eight-month injury recovery.",
+        "context": "Ayo Dosunmu discusses Donte DiVincenzo returning to the court after an eight-month injury recovery.",
         "best": true,
         "prompt": "47544341"
       }
     },
     {
       "rank": 2,
-      "speakers": [
-        "Unidentified reporter",
-        "Ayo Dosunmu"
-      ],
-      "timestamp": "00:48",
       "speaker": "Ayo Dosunmu",
-      "summary_phrase": "Ayo Dosunmu on the energy boost from Donte DiVincenzo",
+      "timestamp": "00:51",
+      "summary_phrase": "Ayo Dosunmu on the positive energy Donte DiVincenzo brings",
       "names_mentioned": [
         "Donte DiVincenzo"
       ],
       "excerpt": "I'm a man who believes in energy. You get what you put out.",
-      "text_blocks": [
-        {
-          "speaker": "Unidentified reporter",
-          "text": "Can you guys get a boost from him just being back out there?"
-        },
-        {
-          "speaker": "Ayo Dosunmu",
-          "text": "For sure. I think there's a positive energy. I'm a man who believes in energy. You get what you put out, and I think Donte puts out a lot of great energy and it definitely gave us a boost today. It's a bummer we could not get the win, but he did a great job of just talking, leading. I know he was excited to be out there, so yes, he's huge for us."
-        }
-      ],
-      "start_seconds": 48,
-      "end_seconds": 81,
+      "quote": "For sure. I think there's a positive energy. I'm a man who believes in energy. You get what you put out, and I think Donte puts out a lot of great energy, and it definitely gave us a boost today. It's a bummer we could not get the win, but he did a great job of just talking, leading. I know he was excited to be out there, so yes, he's huge for us.",
+      "text_blocks": [],
+      "start_seconds": 51,
+      "end_seconds": 79,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "Ayo Dosunmu says Donte DiVincenzo provided a major energy boost in his return: I am a man who believes in energy. You get what you put out, and I think Donte puts out a lot of great energy.",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Ayo Dosunmu says Donte DiVincenzo brings a positive energy to the team that provides a boost even when the results are not there.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -80,7 +68,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Ayo Dosunmu explains the positive energy and leadership Donte DiVincenzo provided in his first game back.",
+        "context": "Ayo Dosunmu explains the positive impact of Donte DiVincenzo's energy and leadership on the team.",
         "best": false,
         "prompt": "47544341"
       }
@@ -88,18 +76,18 @@
     {
       "rank": 3,
       "speaker": "Ayo Dosunmu",
-      "timestamp": "01:13",
-      "summary_phrase": "Ayo Dosunmu on the team's need to play smarter basketball",
+      "timestamp": "01:21",
+      "summary_phrase": "Ayo Dosunmu on the team's need for extra effort",
       "names_mentioned": [],
       "excerpt": "We have to do a better job of just doing what it takes to win.",
-      "quote": "We have to do a better job of just doing what it takes to win, and sometimes you have to do extra. We just came off a three-game losing streak. We have not been playing our best basketball, so we might have to do a little bit more. We might have to dive on the loose ball, we might have to box out a little bit harder, put in a little more work on the offensive end to help get better results.",
+      "quote": "We have to do a better job of just doing what it takes to win, and sometimes you may have to do extra. Especially if we just came off a three-game losing streak, we have not been playing our best basketball. So we might have to do a little bit more. We might have to dive on the loose ball, we might have to box out a little bit harder, put in a little more work on the offensive end to help get better results.",
       "text_blocks": [],
-      "start_seconds": 73,
-      "end_seconds": 105,
+      "start_seconds": 81,
+      "end_seconds": 114,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 2,
-      "social_post": "Ayo Dosunmu says the team needs to do more to break their losing streak: We might have to dive on the loose ball, we might have to box out a little bit harder, put in a little more work on the offensive end to help get better results.",
+      "social_post": "Ayo Dosunmu says the team needs to do more to break their losing streak: We might have to dive on the loose ball and box out a little bit harder to get better results.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -108,7 +96,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Ayo Dosunmu reflects on the team's recent losing streak and the need for more effort to secure wins.",
+        "context": "Ayo Dosunmu reflects on the team's recent losing streak and the need for increased effort to secure wins.",
         "best": false,
         "prompt": "47544341"
       }
@@ -116,18 +104,18 @@
     {
       "rank": 4,
       "speaker": "Ayo Dosunmu",
-      "timestamp": "02:02",
-      "summary_phrase": "Ayo Dosunmu on the team's missing offensive spark",
+      "timestamp": "02:05",
+      "summary_phrase": "Ayo Dosunmu on the team's offensive struggles",
       "names_mentioned": [],
-      "excerpt": "We are missing that pop. Having the ball moving from side to side, everyone is involved.",
-      "quote": "We are missing that pop. Having the ball moving from side to side, everyone is involved, everyone is touching it, getting multiple paint drives, kick-out threes. That is fun basketball, that is very fun basketball, and it is hard to guard. I just think that sometimes we do not stick with that. We showcase it for maybe 24, 26, 28 minutes, but to win a basketball game you have to play the whole game.",
+      "excerpt": "We are missing that pop. Having the ball moving, having the ball moving from side to side.",
+      "quote": "We are missing that pop. Having the ball moving, having the ball moving from side to side, everyone is involved, everyone is touching it, getting multiple paint drives, kick-out threes. That's fun basketball, and that's hard to guard. I just think that sometimes we don't stick with that. We showcase it for maybe 24, 26, 28 minutes, but to win a basketball game you have to play the whole game.",
       "text_blocks": [],
-      "start_seconds": 122,
-      "end_seconds": 150,
+      "start_seconds": 125,
+      "end_seconds": 152,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Ayo Dosunmu on the team's offensive struggles: We are missing that pop. We showcase it for maybe 24, 26, 28 minutes, but to win a basketball game you have to play the whole game.",
+      "social_post": "Ayo Dosunmu on the team offensive struggles: We are missing that pop. We showcase it for 26 minutes but to win a basketball game you have to play the whole game.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -136,7 +124,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Ayo Dosunmu describes the team's struggle to maintain consistent ball movement and offensive flow throughout entire games.",
+        "context": "Ayo Dosunmu analyzes the team's offensive inconsistencies and the need to maintain ball movement for the entire game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -144,18 +132,18 @@
     {
       "rank": 5,
       "speaker": "Ayo Dosunmu",
-      "timestamp": "02:49",
-      "summary_phrase": "Ayo Dosunmu on the team's recent foul trouble",
+      "timestamp": "02:56",
+      "summary_phrase": "Ayo Dosunmu on the need for smarter defensive play",
       "names_mentioned": [],
-      "excerpt": "I think it is us being smarter. We want to play physical, we want to be aggressive.",
-      "quote": "I think it is us being smarter. We want to play physical, we want to be aggressive, we want to foul above the three-point line as we call it, but at the same time we have to play smart. It has been unfortunate that most of the games we have been playing against known floppers, or however you want to put it, and we have to do a better job of being smarter. We cannot allow that to dictate the game.",
+      "excerpt": "We want to play physical, we want to be aggressive, but at the same time we have to play smart.",
+      "quote": "We want to play physical, we want to be aggressive, we want to foul above the three-point line as we call it, but at the same time we have to play smart. It's been unfortunate that most of the games we have been playing against known floppers, or however you want to put it, and we have to do a better job of being smarter. We can't allow that to dictate the game.",
       "text_blocks": [],
-      "start_seconds": 169,
-      "end_seconds": 200,
+      "start_seconds": 176,
+      "end_seconds": 204,
       "speaker_confidence": "named",
       "news_score": 7,
       "social_score": 8,
-      "social_post": "Ayo Dosunmu calls out opponents for flopping: We have been playing against known floppers, or however you want to put it, and we have to do a better job of being smarter. We cannot allow that to dictate the game.",
+      "social_post": "Ayo Dosunmu calls out opponents for flopping: It is unfortunate that most of the games we have been playing against known floppers and we have to do a better job of being smarter.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -164,7 +152,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Ayo Dosunmu addresses the team's need to play smarter defense and avoid unnecessary fouls.",
+        "context": "Ayo Dosunmu discusses the need for the team to play more intelligently on defense to avoid unnecessary fouls.",
         "best": false,
         "prompt": "47544341"
       }
@@ -172,18 +160,18 @@
     {
       "rank": 6,
       "speaker": "Ayo Dosunmu",
-      "timestamp": "04:24",
-      "summary_phrase": "Ayo Dosunmu on the team's defensive physicality",
+      "timestamp": "03:58",
+      "summary_phrase": "Ayo Dosunmu on balancing hard play with smart play",
       "names_mentioned": [],
-      "excerpt": "Fouling too much, I don't think that's really hurting us.",
-      "quote": "Fouling too much, I don't think that's really hurting us. That's hurting us from being the elite team that we have always been so far this season, and that's also putting us in positions where we are in foul trouble or we are giving up easy baskets. I think anytime a team gets to the free-throw line a lot, it gets a lot of looks at the line, it puts them in rhythm and it slows the game down also.",
+      "excerpt": "You can play hard but also play smart.",
+      "quote": "It's about just being smarter. You can play hard but also play smart. Like a football team, you could want to get a sack so bad, but when a quarterback throws the ball, you can't hit him, or you will get a 15-yard penalty. And I think right now we just get a lot of penalties. We are just not fundamentally sound within the possessions. The effort is there, but we have to just put the brains behind it also.",
       "text_blocks": [],
-      "start_seconds": 264,
-      "end_seconds": 295,
+      "start_seconds": 238,
+      "end_seconds": 269,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 2,
-      "social_post": "Ayo Dosunmu on the team's foul trouble: Anytime a team gets to the free throw line a lot, it gets a lot of looks at the line, it puts them in rhythm and it slows the game down also.",
+      "social_score": 3,
+      "social_post": "Ayo Dosunmu compares the team defensive discipline to football: We get a lot of penalties. The effort is there but we have to put the brains behind it also.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -192,7 +180,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Ayo Dosunmu discusses how excessive fouling is preventing the team from reaching their potential as an elite defensive unit.",
+        "context": "Ayo Dosunmu compares the team's defensive discipline issues to football penalties while emphasizing the need for smarter play.",
         "best": false,
         "prompt": "47544341"
       }
@@ -200,20 +188,48 @@
     {
       "rank": 7,
       "speaker": "Ayo Dosunmu",
-      "timestamp": "05:52",
-      "summary_phrase": "Ayo Dosunmu on Donte DiVincenzo's leadership and voice",
+      "timestamp": "04:24",
+      "summary_phrase": "Ayo Dosunmu on the team's defensive consistency",
+      "names_mentioned": [],
+      "excerpt": "That's hurting us from being the elite team that we have always been so far this season.",
+      "quote": "Yes, but no. I think it's there physically, but like I said, fouling too much, I don't think that's really hurting us. That's hurting us from being the elite team that we have always been so far this season, and that's also putting us in positions where we are in foul trouble or we are giving up easy baskets. I think anytime a team gets to the free-throw line a lot, it puts them in rhythm and it slows the game down.",
+      "text_blocks": [],
+      "start_seconds": 264,
+      "end_seconds": 296,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ayo Dosunmu says the team is hurting their own chances by fouling too much and letting opponents get into a rhythm at the free throw line.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Ayo Dosunmu explains how excessive fouling is preventing the team from maintaining their status as an elite defensive unit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Ayo Dosunmu",
+      "timestamp": "05:56",
+      "summary_phrase": "Ayo Dosunmu on Donte DiVincenzo's leadership",
       "names_mentioned": [
         "Donte DiVincenzo"
       ],
-      "excerpt": "Seeing him out there makes it joyful, because sometimes as humans we can get complacent.",
-      "quote": "Very important. Seeing him out there wanting to compete, seeing him out there wanting to win, seeing him out there just makes it joyful, because sometimes as humans we can get complacent, or we can become ungrateful, but just thinking that tomorrow is just given, like it's supposed to happen, and the reality is not. Donte went from playing in the playoffs, and I know before he had his injury, he didn't expect that to happen. So he was going through his normal day and then boom, the game took his game away that he loved eight months. So seeing him, it gives me a sense of just being grateful and understanding that this is the game that we love.",
+      "excerpt": "Seeing him out there just makes it joyful.",
+      "quote": "Very important. Seeing him out there wanting to compete, seeing him out there wanting to win, seeing him out there just makes it joyful because sometimes as humans we can get complacent or we can become ungrateful, but just thinking that tomorrow is just given, like it's supposed to happen, and the reality is not. Donte went from playing in the playoffs, I know before he had his injury, he did not expect that to happen. So he was going through his normal day and then boom, the game took his game away that he loved eight months. So seeing him, it gives me a sense of just being grateful and understanding that it's the game that we love.",
       "text_blocks": [],
-      "start_seconds": 352,
-      "end_seconds": 398,
+      "start_seconds": 356,
+      "end_seconds": 402,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 5,
-      "social_post": "Ayo Dosunmu on the perspective Donte DiVincenzo brings: Seeing him out there makes it joyful. It gives me a sense of just being grateful and understanding that this is the game that we love.",
+      "social_score": 6,
+      "social_post": "Ayo Dosunmu on the perspective Donte DiVincenzo brings: Seeing him out there makes it joyful. It gives me a sense of being grateful and understanding that it is the game that we love.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -224,9 +240,10 @@
           "MIN"
         ],
         "topics": [
+          "injuries",
           "teammates"
         ],
-        "context": "Ayo Dosunmu shares how watching Donte DiVincenzo return from a long injury reminds him to be grateful for the game.",
+        "context": "Ayo Dosunmu reflects on how Donte DiVincenzo's return from injury serves as a reminder to be grateful for the opportunity to play.",
         "best": false,
         "prompt": "47544341"
       }
@@ -242,7 +259,7 @@
   "channel_team": "Minnesota Timberwolves",
   "published": "2026-12-26T05:15:30Z",
   "duration_seconds": 409,
-  "processed_at": "2026-12-26T05:25:59Z",
+  "processed_at": "2026-12-26T05:43:42Z",
   "run_id": "2026-12-26-overnight",
   "is_one_off": false
 }

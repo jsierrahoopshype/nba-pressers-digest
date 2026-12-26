@@ -10,19 +10,19 @@ LeBron James: "It felt like practice. We had some match up in practice that he w
 
 From: [Lakers vs Sixers \| Postgame Interviews x Highlights: December 25, 2026](https://www.youtube.com/watch?v=6s9zMxSdWFs) · *Los Angeles Lakers*
 
-**2. Ayo Dosunmu — "I think it is us being smarter. We want to play physical, we want to be aggressive." — Ayo Dosunmu on the team's recent foul trouble** [02:49](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=169s)
+**2. Ayo Dosunmu — "We want to play physical, we want to be aggressive, but at the same time we have to play smart." — Ayo Dosunmu on the need for smarter defensive play** [02:56](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=176s)
 
-Ayo Dosunmu: "I think it is us being smarter. We want to play physical, we want to be aggressive, we want to foul above the three-point line as we call it, but at the same time we have to play smart. It has been unfortunate that most of the games we have been playing against known floppers, or however you want to put it, and we have to do a better job of being smarter. We cannot allow that to dictate the game."
+Ayo Dosunmu: "We want to play physical, we want to be aggressive, we want to foul above the three-point line as we call it, but at the same time we have to play smart. It's been unfortunate that most of the games we have been playing against known floppers, or however you want to put it, and we have to do a better job of being smarter. We can't allow that to dictate the game."
 
-[https://www.youtube.com/watch?v=FWhYIWTaMbY&t=169s](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=169s)
+[https://www.youtube.com/watch?v=FWhYIWTaMbY&t=176s](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=176s)
 
 From: [“I Was Super Happy To Have Donte Back.” \| Ayo Dosunmu Postgame Sound \| 12.21.26](https://www.youtube.com/watch?v=FWhYIWTaMbY) · *Minnesota Timberwolves*
 
-<small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=169&q=5) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=169&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=176&q=5) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=176&q=5&slack=1)</small>
 
-**3. Donte Divincenzo — "I wanted to cry. All the hard work, dark days, but there's always something special with the fans." — Donte Divincenzo on the emotional return to the court** [00:07](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=7s)
+**3. Donte Divincenzo — "I wanted to cry. All the hard work, dark days, but it's always something special with the fans." — Donte Divincenzo on the emotional return to the court** [00:07](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=7s)
 
-Donte Divincenzo: "I wanted to cry. All the hard work, dark days, but there's always something special with the fans. It just meant a lot just to hear them. Even as I was walking to the court, they started. I'm forever grateful for the love that I get from them."
+Donte Divincenzo: "I wanted to cry. All the hard work, dark days, but it's always something special with the fans. It just meant a lot just to hear them. Even as I was walking to the court, they started. I'm forever grateful for the love that I get from them."
 
 [https://www.youtube.com/watch?v=MXgDi0AEiqU&t=7s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=7s)
 
@@ -38,19 +38,29 @@ JJ Redick: "We have our rules and three times they just dribbled the ball down t
 
 From: [Lakers vs Sixers \| Postgame Interviews x Highlights: December 25, 2026](https://www.youtube.com/watch?v=6s9zMxSdWFs) · *Los Angeles Lakers*
 
-**5. Shai Gilgeous-Alexander — "the way we were accustomed to winning has just changed and we have to use this experience" — Shai Gilgeous-Alexander on the team's adaptation to roster changes** [00:13](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=13s)
+**5. Shai Gilgeous-Alexander — "the way we were accustomed to winning has just changed and we have to use this experience" — Shai Gilgeous-Alexander on adapting to team roster changes** [00:11](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=11s)
 
-Shai Gilgeous-Alexander: "I don't think it's more so tonight. I think just as the season as a whole, with the group changing so drastically, the way we were accustomed to winning has just changed and we have to use this experience to figure out how to win in other ways. And I think that's all we're doing. This group is just figuring out how to play with each other, what buttons to push, what plays to run with the personnel. And yeah, we're getting better because we're just using this experience the right way and continuing to accept the new challenge."
+Shai Gilgeous-Alexander: "I don't think it's more so tonight. I think just as the season as a whole, with the group changing so drastically, the way we were accustomed to winning has just changed and we have to use this experience to figure out how to win in other ways. And I think that's all we're doing. This group is just figuring out how to play with each other, what buttons to push, what plays to run with the personnel, and yeah, we're getting better because we're just using this experience the right way and continuing to accept the new challenge."
 
-[https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=13s](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=13s)
+[https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=11s](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=11s)
 
 From: [Shai Gilgeous-Alexander on Staying Present \| Postgame Media \| December 25, 2026](https://www.youtube.com/watch?v=3yrrCyS7LOQ) · *Oklahoma City Thunder*
 
-<small>[Clip it](presserclips://clip?v=3yrrCyS7LOQ&t=13&q=1) · [Send to Slack](presserclips://clip?v=3yrrCyS7LOQ&t=13&q=1&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=3yrrCyS7LOQ&t=11&q=1) · [Send to Slack](presserclips://clip?v=3yrrCyS7LOQ&t=11&q=1&slack=1)</small>
 
-**6. Jaden McDaniels — "We are a good enough team to where we could win 10 out of the next 12 games." — Jaden McDaniels on the Timberwolves' ability to bounce back** [00:55](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=55s)
+**6. Jared McCain — "Shout out to Coach Scheyer for letting him come at Duke to give him a little break." — Jared McCain on the importance of family support** [03:30](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=210s)
 
-Jaden McDaniels: "I know it's a long season, stuff like this happens. We are a good enough team to where we could win 10 out of the next 12 games, so I'm not really tripping for real."
+Jared McCain: "It's awesome to have my brother here. Shout out to **Coach Scheyer** for letting him come at Duke to give him a little break. It's really cool. My brother doesn't get to travel as much and see me play as much, so to be able to have a good game and win and have him see it live is one of the most special moments of my life, for real, because he's been there my whole life."
+
+[https://www.youtube.com/watch?v=_zVFmVlYSIc&t=210s](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=210s)
+
+From: [Jared McCain on Surrendering to the Process \| Postgame Media \| December 25, 2026](https://www.youtube.com/watch?v=_zVFmVlYSIc) · *Oklahoma City Thunder*
+
+<small>[Clip it](presserclips://clip?v=_zVFmVlYSIc&t=210&q=5) · [Send to Slack](presserclips://clip?v=_zVFmVlYSIc&t=210&q=5&slack=1)</small>
+
+**7. Jaden McDaniels — "We are a good enough team to where we could win ten out of the next twelve." — Jaden McDaniels remains confident in Timberwolves' playoff potential** [00:55](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=55s)
+
+Jaden McDaniels: "I know it's a long season. Stuff like this happens. We are a good enough team to where we could win ten out of the next twelve games, so I am not really tripping for real."
 
 [https://www.youtube.com/watch?v=rwu0FvMDwO8&t=55s](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=55s)
 
@@ -66,61 +76,45 @@ Source: [https://www.youtube.com/watch?v=3yrrCyS7LOQ](https://www.youtube.com/wa
 
 _Speakers identified: Shai Gilgeous-Alexander_
 
-**1. Shai Gilgeous-Alexander — "the way we were accustomed to winning has just changed and we have to use this experience" — Shai Gilgeous-Alexander on the team's adaptation to roster changes** [00:13](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=13s)
+**1. Shai Gilgeous-Alexander — "the way we were accustomed to winning has just changed and we have to use this experience" — Shai Gilgeous-Alexander on adapting to team roster changes** [00:11](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=11s)
 
-Shai Gilgeous-Alexander: "I don't think it's more so tonight. I think just as the season as a whole, with the group changing so drastically, the way we were accustomed to winning has just changed and we have to use this experience to figure out how to win in other ways. And I think that's all we're doing. This group is just figuring out how to play with each other, what buttons to push, what plays to run with the personnel. And yeah, we're getting better because we're just using this experience the right way and continuing to accept the new challenge."
+Shai Gilgeous-Alexander: "I don't think it's more so tonight. I think just as the season as a whole, with the group changing so drastically, the way we were accustomed to winning has just changed and we have to use this experience to figure out how to win in other ways. And I think that's all we're doing. This group is just figuring out how to play with each other, what buttons to push, what plays to run with the personnel, and yeah, we're getting better because we're just using this experience the right way and continuing to accept the new challenge."
 
-[https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=13s](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=13s)
+[https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=11s](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=11s)
 
-<small>[Clip it](presserclips://clip?v=3yrrCyS7LOQ&t=13&q=1) · [Send to Slack](presserclips://clip?v=3yrrCyS7LOQ&t=13&q=1&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=3yrrCyS7LOQ&t=11&q=1) · [Send to Slack](presserclips://clip?v=3yrrCyS7LOQ&t=11&q=1&slack=1)</small>
 
-**2. Shai Gilgeous-Alexander — "we've done a good job of just rolling with the punches and staying present" — Shai Gilgeous-Alexander on the team's resilience and staying present** [01:48](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=108s)
+**2. Shai Gilgeous-Alexander — "Isaiah Hartenstein used to be a real three-point threat when he was younger" — Shai Gilgeous-Alexander on Isaiah Hartenstein's development as a shooter** [02:20](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=140s)
 
-Shai Gilgeous-Alexander: "We've done a good job of just rolling with the punches and staying present. Having belief in ourselves, obviously, but not making no excuses, just staying present and going out there and trying to do our job each and every one of us. And we've been getting better as of recent because of it."
-
-[https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=108s](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=108s)
-
-<small>[Clip it](presserclips://clip?v=3yrrCyS7LOQ&t=108&q=2) · [Send to Slack](presserclips://clip?v=3yrrCyS7LOQ&t=108&q=2&slack=1)</small>
-
-**3. Shai Gilgeous-Alexander — "I don't know if you guys know but Heart used to be a real three-point threat" — Shai Gilgeous-Alexander on Luguentz Dort's development as a shooter** [02:20](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=140s)
-
-Shai Gilgeous-Alexander: "I don't know if you guys know but Heart used to be a real three-point threat when he was younger. I think he had back surgery and put on muscle so it kind of changed his touch a little bit. But he's worked at it. He gets some shots and he steps into it with confidence and he's been making them. He's just working hard, nothing new, nothing that I didn't expect. He has a pretty good-looking shot. It was never ugly, you know, it was bound to go in."
+Shai Gilgeous-Alexander: "I don't know if you guys know, but **Isaiah Hartenstein** used to be a real three-point threat when he was younger. I think he had back surgery and put on muscle so it kind of changed his touch a little bit. But he's worked at it. He gets some shots and he steps into it with confidence and he's been making them. He's just working hard, nothing new, nothing that I didn't expect. He has a pretty good-looking shot, it was never ugly, you know. It was bound to go in."
 
 [https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=140s](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=140s)
 
-<small>[Clip it](presserclips://clip?v=3yrrCyS7LOQ&t=140&q=3) · [Send to Slack](presserclips://clip?v=3yrrCyS7LOQ&t=140&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=3yrrCyS7LOQ&t=140&q=2) · [Send to Slack](presserclips://clip?v=3yrrCyS7LOQ&t=140&q=2&slack=1)</small>
 
-**4. Shai Gilgeous-Alexander — "he's always a threat because he's so free-flowing and free-playing" — Shai Gilgeous-Alexander on LaMelo Ball's dynamic offensive impact** [03:13](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=193s)
+**3. Shai Gilgeous-Alexander — "he's always a threat because he's so free-flowing and free-playing" — Shai Gilgeous-Alexander on LaMelo Ball's offensive impact** [02:57](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=177s)
 
-Shai Gilgeous-Alexander: "He's pretty dynamic. He's always a threat because he's so free-flowing and free-playing that there's no restraints to what he can do on the court. So you always have to be on your toes when you're guarding him. And guys like that are always tough to cover and then it just is a domino effect for the rest of the group. They've done a good job of remaining who they are, obviously with Ant getting injured. They've done a good job this year of playing the right way. They're a good team regardless, they've been to the conference finals a bunch of times in the past years. They know how to win ball games and they're showing it."
+Shai Gilgeous-Alexander: "He's pretty dynamic. When he's on the court, he's always a threat because he's so free-flowing and free-playing that there's no restraints to what he can do on the court. So you always have to be on your toes when you're guarding him. And guys like that are always tough to cover and then it just is a domino effect for the rest of the group."
 
-[https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=193s](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=193s)
+[https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=177s](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=177s)
 
-<small>[Clip it](presserclips://clip?v=3yrrCyS7LOQ&t=193&q=4) · [Send to Slack](presserclips://clip?v=3yrrCyS7LOQ&t=193&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=3yrrCyS7LOQ&t=177&q=3) · [Send to Slack](presserclips://clip?v=3yrrCyS7LOQ&t=177&q=3&slack=1)</small>
 
-**5. Shai Gilgeous-Alexander — "I just told him that congrats on the speedy recovery and happy to have him back" — Shai Gilgeous-Alexander on Dante's return and recovery** [04:03](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=243s)
+**4. Shai Gilgeous-Alexander — "adding a guy with that capability from three changes things a little bit differently" — Shai Gilgeous-Alexander on Dante DiVincenzo's return** [04:03](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=243s)
 
-Shai Gilgeous-Alexander: "He's a really good shooter so that wasn't a scout obviously. The total game plan didn't change much, but obviously adding a guy with that capability from three changes things a little bit different. And then I was just, at the end of the game I just told him that congrats on the speedy recovery and happy to have him back out there. Injuries like that never are fun and yeah, they're unfortunate, but he's done a good job of getting back and played pretty well tonight."
+Shai Gilgeous-Alexander: "He's a really good shooter so that wasn't a scout obviously. The total game plan didn't change much, but obviously adding a guy with that capability from three changes things a little bit differently. And then I was just at the end of the game I just told him that congrats on the speedy recovery and happy to have him back out there. Injuries like that are never fun and they're unfortunate, but he's done a good job of getting back and played pretty well tonight."
 
 [https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=243s](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=243s)
 
-<small>[Clip it](presserclips://clip?v=3yrrCyS7LOQ&t=243&q=5) · [Send to Slack](presserclips://clip?v=3yrrCyS7LOQ&t=243&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=3yrrCyS7LOQ&t=243&q=4) · [Send to Slack](presserclips://clip?v=3yrrCyS7LOQ&t=243&q=4&slack=1)</small>
 
-**6. Shai Gilgeous-Alexander — "me being authentic to myself and how I use them, how I play in them" — Shai Gilgeous-Alexander on his new Nike shoe line** [04:44](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=284s)
+**5. Shai Gilgeous-Alexander — "me being authentic to myself and how I use them, how I play in them" — Shai Gilgeous-Alexander on his new Nike shoe line** [04:44](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=284s)
 
 Shai Gilgeous-Alexander: "A lot of what you guys already got with the one, just me being authentic to myself and how I use them, how I play in them, the colors I use, where they show up, when they show up. But yeah, they felt really good out there and I'm excited about the path forward."
 
 [https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=284s](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=284s)
 
-<small>[Clip it](presserclips://clip?v=3yrrCyS7LOQ&t=284&q=6) · [Send to Slack](presserclips://clip?v=3yrrCyS7LOQ&t=284&q=6&slack=1)</small>
-
-**7. Shai Gilgeous-Alexander — "no matter what, don't make excuses for ourselves" — Shai Gilgeous-Alexander on the team's refusal to make excuses** [05:37](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=337s)
-
-Shai Gilgeous-Alexander: "We just, no matter what, don't make excuses for ourselves. At the end of the day, we're still a team full of NBA players and a team full of NBA players should be able to go out there and compete at a high level. And you compete at a high level and the game comes down to a few plays, you can go get some. We just take it a step at a time, stay present in the moment and big thing is don't make excuses for ourselves."
-
-[https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=337s](https://www.youtube.com/watch?v=3yrrCyS7LOQ&t=337s)
-
-<small>[Clip it](presserclips://clip?v=3yrrCyS7LOQ&t=337&q=7) · [Send to Slack](presserclips://clip?v=3yrrCyS7LOQ&t=337&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=3yrrCyS7LOQ&t=284&q=5) · [Send to Slack](presserclips://clip?v=3yrrCyS7LOQ&t=284&q=5&slack=1)</small>
 
 ---
 
@@ -272,63 +266,69 @@ Source: [https://www.youtube.com/watch?v=FWhYIWTaMbY](https://www.youtube.com/wa
 
 _Speakers identified: Ayo Dosunmu_
 
-**1. Ayo Dosunmu — "Seeing anyone who put their blood, sweat, and tears into this game, it was a surreal feeling." — Ayo Dosunmu on Donte DiVincenzo's return from injury** [00:10](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=10s)
+**1. Ayo Dosunmu — "Seeing anyone who put their blood, sweat, and tears into this game, it was a surreal feeling." — Ayo Dosunmu on Donte DiVincenzo's return and recovery process** [00:10](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=10s)
 
-Ayo Dosunmu: "It was a surreal feeling, you know. Seeing anyone who put their blood, sweat, and tears into this game, and the magnitude of the game, and how big the game was. Just seeing him fight each and every day from rehab, from the summer to the off-season, just putting in work, putting in work. I know those days are tough and it can become lonely just being by yourself each and every day. It challenges your mental, but he did a great job of staying with it and it showed tonight, and I was very happy for him."
+Ayo Dosunmu: "It was a surreal feeling. Seeing anyone who put their blood, sweat, and tears into this game, and the magnitude of the game, and how big the game was, just seeing him fight each and every day from rehab, from the summer to the off-season, just putting in work, putting in work. I know those days are tough and it can become lonely, just being by yourself each and every day. It challenges your mental, but he did a great job of staying with it, and it showed tonight. I was very happy for him."
 
 [https://www.youtube.com/watch?v=FWhYIWTaMbY&t=10s](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=10s)
 
 <small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=10&q=1) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=10&q=1&slack=1)</small>
 
-**2. Ayo Dosunmu — "I'm a man who believes in energy. You get what you put out." — Ayo Dosunmu on the energy boost from Donte DiVincenzo** [00:48](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=48s)
+**2. Ayo Dosunmu — "I'm a man who believes in energy. You get what you put out." — Ayo Dosunmu on the positive energy Donte DiVincenzo brings** [00:51](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=51s)
 
-**Unidentified reporter:** "Can you guys get a boost from him just being back out there?"
+Ayo Dosunmu: "For sure. I think there's a positive energy. I'm a man who believes in energy. You get what you put out, and I think Donte puts out a lot of great energy, and it definitely gave us a boost today. It's a bummer we could not get the win, but he did a great job of just talking, leading. I know he was excited to be out there, so yes, he's huge for us."
 
-**Ayo Dosunmu:** "For sure. I think there's a positive energy. I'm a man who believes in energy. You get what you put out, and I think Donte puts out a lot of great energy and it definitely gave us a boost today. It's a bummer we could not get the win, but he did a great job of just talking, leading. I know he was excited to be out there, so yes, he's huge for us."
+[https://www.youtube.com/watch?v=FWhYIWTaMbY&t=51s](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=51s)
 
-[https://www.youtube.com/watch?v=FWhYIWTaMbY&t=48s](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=48s)
+<small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=51&q=2) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=51&q=2&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=48&q=2) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=48&q=2&slack=1)</small>
+**3. Ayo Dosunmu — "We have to do a better job of just doing what it takes to win." — Ayo Dosunmu on the team's need for extra effort** [01:21](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=81s)
 
-**3. Ayo Dosunmu — "We have to do a better job of just doing what it takes to win." — Ayo Dosunmu on the team's need to play smarter basketball** [01:13](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=73s)
+Ayo Dosunmu: "We have to do a better job of just doing what it takes to win, and sometimes you may have to do extra. Especially if we just came off a three-game losing streak, we have not been playing our best basketball. So we might have to do a little bit more. We might have to dive on the loose ball, we might have to box out a little bit harder, put in a little more work on the offensive end to help get better results."
 
-Ayo Dosunmu: "We have to do a better job of just doing what it takes to win, and sometimes you have to do extra. We just came off a three-game losing streak. We have not been playing our best basketball, so we might have to do a little bit more. We might have to dive on the loose ball, we might have to box out a little bit harder, put in a little more work on the offensive end to help get better results."
+[https://www.youtube.com/watch?v=FWhYIWTaMbY&t=81s](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=81s)
 
-[https://www.youtube.com/watch?v=FWhYIWTaMbY&t=73s](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=73s)
+<small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=81&q=3) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=81&q=3&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=73&q=3) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=73&q=3&slack=1)</small>
+**4. Ayo Dosunmu — "We are missing that pop. Having the ball moving, having the ball moving from side to side." — Ayo Dosunmu on the team's offensive struggles** [02:05](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=125s)
 
-**4. Ayo Dosunmu — "We are missing that pop. Having the ball moving from side to side, everyone is involved." — Ayo Dosunmu on the team's missing offensive spark** [02:02](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=122s)
+Ayo Dosunmu: "We are missing that pop. Having the ball moving, having the ball moving from side to side, everyone is involved, everyone is touching it, getting multiple paint drives, kick-out threes. That's fun basketball, and that's hard to guard. I just think that sometimes we don't stick with that. We showcase it for maybe 24, 26, 28 minutes, but to win a basketball game you have to play the whole game."
 
-Ayo Dosunmu: "We are missing that pop. Having the ball moving from side to side, everyone is involved, everyone is touching it, getting multiple paint drives, kick-out threes. That is fun basketball, that is very fun basketball, and it is hard to guard. I just think that sometimes we do not stick with that. We showcase it for maybe 24, 26, 28 minutes, but to win a basketball game you have to play the whole game."
+[https://www.youtube.com/watch?v=FWhYIWTaMbY&t=125s](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=125s)
 
-[https://www.youtube.com/watch?v=FWhYIWTaMbY&t=122s](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=122s)
+<small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=125&q=4) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=125&q=4&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=122&q=4) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=122&q=4&slack=1)</small>
+**5. Ayo Dosunmu — "We want to play physical, we want to be aggressive, but at the same time we have to play smart." — Ayo Dosunmu on the need for smarter defensive play** [02:56](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=176s)
 
-**5. Ayo Dosunmu — "I think it is us being smarter. We want to play physical, we want to be aggressive." — Ayo Dosunmu on the team's recent foul trouble** [02:49](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=169s)
+Ayo Dosunmu: "We want to play physical, we want to be aggressive, we want to foul above the three-point line as we call it, but at the same time we have to play smart. It's been unfortunate that most of the games we have been playing against known floppers, or however you want to put it, and we have to do a better job of being smarter. We can't allow that to dictate the game."
 
-Ayo Dosunmu: "I think it is us being smarter. We want to play physical, we want to be aggressive, we want to foul above the three-point line as we call it, but at the same time we have to play smart. It has been unfortunate that most of the games we have been playing against known floppers, or however you want to put it, and we have to do a better job of being smarter. We cannot allow that to dictate the game."
+[https://www.youtube.com/watch?v=FWhYIWTaMbY&t=176s](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=176s)
 
-[https://www.youtube.com/watch?v=FWhYIWTaMbY&t=169s](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=169s)
+<small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=176&q=5) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=176&q=5&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=169&q=5) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=169&q=5&slack=1)</small>
+**6. Ayo Dosunmu — "You can play hard but also play smart." — Ayo Dosunmu on balancing hard play with smart play** [03:58](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=238s)
 
-**6. Ayo Dosunmu — "Fouling too much, I don't think that's really hurting us." — Ayo Dosunmu on the team's defensive physicality** [04:24](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=264s)
+Ayo Dosunmu: "It's about just being smarter. You can play hard but also play smart. Like a football team, you could want to get a sack so bad, but when a quarterback throws the ball, you can't hit him, or you will get a 15-yard penalty. And I think right now we just get a lot of penalties. We are just not fundamentally sound within the possessions. The effort is there, but we have to just put the brains behind it also."
 
-Ayo Dosunmu: "Fouling too much, I don't think that's really hurting us. That's hurting us from being the elite team that we have always been so far this season, and that's also putting us in positions where we are in foul trouble or we are giving up easy baskets. I think anytime a team gets to the free-throw line a lot, it gets a lot of looks at the line, it puts them in rhythm and it slows the game down also."
+[https://www.youtube.com/watch?v=FWhYIWTaMbY&t=238s](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=238s)
+
+<small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=238&q=6) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=238&q=6&slack=1)</small>
+
+**7. Ayo Dosunmu — "That's hurting us from being the elite team that we have always been so far this season." — Ayo Dosunmu on the team's defensive consistency** [04:24](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=264s)
+
+Ayo Dosunmu: "Yes, but no. I think it's there physically, but like I said, fouling too much, I don't think that's really hurting us. That's hurting us from being the elite team that we have always been so far this season, and that's also putting us in positions where we are in foul trouble or we are giving up easy baskets. I think anytime a team gets to the free-throw line a lot, it puts them in rhythm and it slows the game down."
 
 [https://www.youtube.com/watch?v=FWhYIWTaMbY&t=264s](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=264s)
 
-<small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=264&q=6) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=264&q=6&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=264&q=7) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=264&q=7&slack=1)</small>
 
-**7. Ayo Dosunmu — "Seeing him out there makes it joyful, because sometimes as humans we can get complacent." — Ayo Dosunmu on Donte DiVincenzo's leadership and voice** [05:52](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=352s)
+**8. Ayo Dosunmu — "Seeing him out there just makes it joyful." — Ayo Dosunmu on Donte DiVincenzo's leadership** [05:56](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=356s)
 
-Ayo Dosunmu: "Very important. Seeing him out there wanting to compete, seeing him out there wanting to win, seeing him out there just makes it joyful, because sometimes as humans we can get complacent, or we can become ungrateful, but just thinking that tomorrow is just given, like it's supposed to happen, and the reality is not. Donte went from playing in the playoffs, and I know before he had his injury, he didn't expect that to happen. So he was going through his normal day and then boom, the game took his game away that he loved eight months. So seeing him, it gives me a sense of just being grateful and understanding that this is the game that we love."
+Ayo Dosunmu: "Very important. Seeing him out there wanting to compete, seeing him out there wanting to win, seeing him out there just makes it joyful because sometimes as humans we can get complacent or we can become ungrateful, but just thinking that tomorrow is just given, like it's supposed to happen, and the reality is not. Donte went from playing in the playoffs, I know before he had his injury, he did not expect that to happen. So he was going through his normal day and then boom, the game took his game away that he loved eight months. So seeing him, it gives me a sense of just being grateful and understanding that it's the game that we love."
 
-[https://www.youtube.com/watch?v=FWhYIWTaMbY&t=352s](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=352s)
+[https://www.youtube.com/watch?v=FWhYIWTaMbY&t=356s](https://www.youtube.com/watch?v=FWhYIWTaMbY&t=356s)
 
-<small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=352&q=7) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=352&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=FWhYIWTaMbY&t=356&q=8) · [Send to Slack](presserclips://clip?v=FWhYIWTaMbY&t=356&q=8&slack=1)</small>
 
 ---
 
@@ -336,79 +336,79 @@ Ayo Dosunmu: "Very important. Seeing him out there wanting to compete, seeing hi
 
 Source: [https://www.youtube.com/watch?v=MXgDi0AEiqU](https://www.youtube.com/watch?v=MXgDi0AEiqU)
 
-_Speakers identified: Donte Divincenzo, Unidentified speaker_
+_Speakers identified: Donte Divincenzo, Unidentified reporter_
 
-**1. Donte Divincenzo — "I wanted to cry. All the hard work, dark days, but there's always something special with the fans." — Donte Divincenzo on the emotional return to the court** [00:07](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=7s)
+**1. Donte Divincenzo — "I wanted to cry. All the hard work, dark days, but it's always something special with the fans." — Donte Divincenzo on the emotional return to the court** [00:07](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=7s)
 
-Donte Divincenzo: "I wanted to cry. All the hard work, dark days, but there's always something special with the fans. It just meant a lot just to hear them. Even as I was walking to the court, they started. I'm forever grateful for the love that I get from them."
+Donte Divincenzo: "I wanted to cry. All the hard work, dark days, but it's always something special with the fans. It just meant a lot just to hear them. Even as I was walking to the court, they started. I'm forever grateful for the love that I get from them."
 
 [https://www.youtube.com/watch?v=MXgDi0AEiqU&t=7s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=7s)
 
 <small>[Clip it](presserclips://clip?v=MXgDi0AEiqU&t=7&q=1) · [Send to Slack](presserclips://clip?v=MXgDi0AEiqU&t=7&q=1&slack=1)</small>
 
-**2. Donte Divincenzo — "I think I've been ready, but it's just the last couple weeks of fine tuning stuff." — Donte Divincenzo on his physical and mental preparation** [00:38](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=38s)
+**2. Donte Divincenzo — "There's only so much you can fine-tune until you get into a game and get your rhythm." — Donte Divincenzo on fine-tuning his game during rehab** [00:38](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=38s)
 
-Donte Divincenzo: "I think I've been ready, but it's just the last couple weeks of fine tuning stuff. There's only so much you can fine tune until you get into a game and get your game under you and get your game rhythm under you. I felt like I was ready for a little while now, but at the same time, that helps when you feel ready for a little bit, because then you can feel that calmness. You're not so anxious, you're not just trying to rush out there."
+Donte Divincenzo: "I think I've been ready, but it's just the last couple weeks of fine-tuning stuff. There's only so much you can fine-tune until you get into a game and get your rhythm under you. I felt like I was ready for a little while now, but at the same time, that helps when you feel ready for a little bit because then you can feel that calmness."
 
 [https://www.youtube.com/watch?v=MXgDi0AEiqU&t=38s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=38s)
 
 <small>[Clip it](presserclips://clip?v=MXgDi0AEiqU&t=38&q=2) · [Send to Slack](presserclips://clip?v=MXgDi0AEiqU&t=38&q=2&slack=1)</small>
 
-**3. Donte Divincenzo — "That first one left my hands and I was like, oh, that's going in." — Donte Divincenzo on his physical feeling during his return** [01:25](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=85s)
+**3. Donte Divincenzo — "Just keep making winning plays. We have a hell of a team." — Donte Divincenzo on his role in the Timberwolves' rotation** [02:13](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=133s)
 
-Donte Divincenzo: "That first one left my hands and I was like, oh, that's going in. I didn't know what celebration to do. I didn't know anything. I was just out there. And then towards the end of that first round, I started to feel like I was settling in a little bit. And then when I went back out second half, it just felt normal. Hitting the pocket and relocating and stuff like that just felt like a little bit of my normal self, which is going to take time, but I hold myself to a high expectation."
+Donte Divincenzo: "Just keep making winning plays. We have a hell of a team. Guys have been out all year and we are where we are right now. So, just encouraging everybody and just making simple winning plays and letting these guys flourish wherever their spots are."
 
-[https://www.youtube.com/watch?v=MXgDi0AEiqU&t=85s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=85s)
+[https://www.youtube.com/watch?v=MXgDi0AEiqU&t=133s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=133s)
 
-<small>[Clip it](presserclips://clip?v=MXgDi0AEiqU&t=85&q=3) · [Send to Slack](presserclips://clip?v=MXgDi0AEiqU&t=85&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=MXgDi0AEiqU&t=133&q=3) · [Send to Slack](presserclips://clip?v=MXgDi0AEiqU&t=133&q=3&slack=1)</small>
 
-**4. Donte Divincenzo — Donte Divincenzo on his role in the Timberwolves' current grind** [02:05](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=125s)
+**4. Donte Divincenzo — "It's all kind of new, but even just seeing Rudy in the pocket, seeing Trey in the pocket." — Donte Divincenzo on building chemistry with teammates** [02:30](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=150s)
 
-Donte Divincenzo: "Just keep making winning plays. We have a hell of a team. Guys have been out all year and we are where we are right now. Just encouraging everybody and just making simple winning plays and letting these guys flourish wherever their spots are. And just getting familiar like we got **Karl-Anthony Towns** to trade them on. I didn't play much with **Karl-Anthony Towns**. So just getting that under my belt. And I haven't played with **Rudy Gobert** at all. I played with **Trey** and Sack when we weren't even winning. So it's all kind of new."
+Donte Divincenzo: "We got Kyle to trade for, and I didn't play much with Kyle. So, just getting that under my belt. And I haven't played with Melo at all. I played with Trey and Sack when we weren't even winning. So, it's all kind of new. But even just seeing Rudy in the pocket, seeing Trey in the pocket, it's so much fun to be out there with those guys."
 
-[https://www.youtube.com/watch?v=MXgDi0AEiqU&t=125s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=125s)
+[https://www.youtube.com/watch?v=MXgDi0AEiqU&t=150s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=150s)
 
-<small>[Clip it](presserclips://clip?v=MXgDi0AEiqU&t=125&q=4) · [Send to Slack](presserclips://clip?v=MXgDi0AEiqU&t=125&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=MXgDi0AEiqU&t=150&q=4) · [Send to Slack](presserclips://clip?v=MXgDi0AEiqU&t=150&q=4&slack=1)</small>
 
-**5. Donte Divincenzo — "I kind of look at this whole year as I'm still on rehab." — Donte Divincenzo on managing his recovery throughout the season** [03:19](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=199s)
+**5. Donte Divincenzo — "I look at this whole year as I'm still on rehab, and that's how I'm approaching the year." — Donte Divincenzo on managing his recovery throughout the season** [03:19](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=199s)
 
-Donte Divincenzo: "I kind of look at this whole year as I'm still on rehab. And that's kind of how I'm approaching the entire year. Don't get too down on myself when I want to play and medical or coach says, hey, this is where we're at right now and it's a build up and I understand the long-term plan. But that's just the competitor in me and I guess I have trusted these guys the entire process and they got me here at this day. So I'm going to continue to trust in what they think and what they believe."
+Donte Divincenzo: "I look at this whole year as I'm still on rehab, and that's how I'm approaching the year. Don't get too down on myself when I want to play and the medical or coach says, hey, this is where we're at right now and it's a build-up. I understand the long-term plan, but that's just the competitor in me."
 
 [https://www.youtube.com/watch?v=MXgDi0AEiqU&t=199s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=199s)
 
 <small>[Clip it](presserclips://clip?v=MXgDi0AEiqU&t=199&q=5) · [Send to Slack](presserclips://clip?v=MXgDi0AEiqU&t=199&q=5&slack=1)</small>
 
-**6. Donte Divincenzo — "I was always looking at All-Star break. That was kind of where I was looking." — Donte Divincenzo on his mindset during his injury recovery** [04:52](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=292s)
+**6. Donte Divincenzo — "I was talking to JT today and he was like, the hardest thing is behind you." — Donte Divincenzo on his mindset during the recovery process** [05:01](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=301s)
 
-Donte Divincenzo: "I was always looking at All-Star break. That was kind of where I was looking. And then as I started progressing the strength stuff, I didn't know how I was going to react when I got on the court. And then probably two or three weeks went by where I didn't feel anything at all, no soreness, nothing. And when I talked to you at your podcast, that was when I kind of was like, oh, Christmas is definitely feasible. And I circled it, told medical, this is what I'm circling, but we can move it."
+Donte Divincenzo: "I was always looking at All-Star break. That was where I was looking. And then as I started progressing the strength stuff, I didn't know how I was going to react when I got on the court. And when I talked to you at your podcast, that was when I was like, Christmas is definitely feasible. I was talking to JT today and he was like, the hardest thing is behind you. It's a new journey, a new battle."
 
-[https://www.youtube.com/watch?v=MXgDi0AEiqU&t=292s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=292s)
+[https://www.youtube.com/watch?v=MXgDi0AEiqU&t=301s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=301s)
 
-<small>[Clip it](presserclips://clip?v=MXgDi0AEiqU&t=292&q=6) · [Send to Slack](presserclips://clip?v=MXgDi0AEiqU&t=292&q=6&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=MXgDi0AEiqU&t=301&q=6) · [Send to Slack](presserclips://clip?v=MXgDi0AEiqU&t=301&q=6&slack=1)</small>
 
-**7. Donte Divincenzo — "First of all, his energy is contagious." — Donte Divincenzo on Rudy Gobert's impact on the team** [06:12](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=372s)
+**7. Donte Divincenzo — "There's not many times where he's making the wrong read. So, it's amazing to play with him." — Donte Divincenzo on the impact of playing with Rudy Gobert** [06:20](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=380s)
 
-Donte Divincenzo: "First of all, his energy is contagious. And I think we've talked about that all year. Everybody's talked about that. But in terms of the basketball, just the first time being out there, finding wins to be aggressive and when to pass. It's the first time watching it tonight. There's not many times where he's making the wrong read. So it's amazing to play with him. I know playing against him for all these years sucked. So I'm glad to be on the court with him."
+Donte Divincenzo: "First of all, his energy is contagious. In terms of the basketball, the first time being out there, finding when to be aggressive and when to pass. There's not many times where he's making the wrong read. So, it's amazing to play with him. I know playing against him for all these years sucked, so I'm glad to be on the court with him."
 
-[https://www.youtube.com/watch?v=MXgDi0AEiqU&t=372s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=372s)
+[https://www.youtube.com/watch?v=MXgDi0AEiqU&t=380s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=380s)
 
-<small>[Clip it](presserclips://clip?v=MXgDi0AEiqU&t=372&q=7) · [Send to Slack](presserclips://clip?v=MXgDi0AEiqU&t=372&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=MXgDi0AEiqU&t=380&q=7) · [Send to Slack](presserclips://clip?v=MXgDi0AEiqU&t=380&q=7&slack=1)</small>
 
-**8. Donte Divincenzo — "I was intentional of going into the day of saying, today I'm going to jump into the big." — Donte Divincenzo on his intentional approach to recovery** [07:34](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=454s)
+**8. Donte Divincenzo — "I was intentional of going into the day of saying, today I'm going to jump into the big." — Donte Divincenzo on his intentional approach to injury recovery** [07:35](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=455s)
 
-Donte Divincenzo: "I was intentional of going into the day of saying, today I'm going to jump into the big every time and try to finish. Just to work on awkward landings and stuff like that. And a couple days I would come in and off a DHO was trying to get as low as possible in a live action and just being intentional every single day. So doing it in a game is just going to build the confidence because I know what's there."
+Donte Divincenzo: "I was intentional of going into the day of saying, today I'm going to jump into the big every time and try to finish. Just to work on awkward landings and stuff like that. And a couple days I would come in and off of DHOs trying to get as low as possible in a live action, and just being intentional every single day."
 
-[https://www.youtube.com/watch?v=MXgDi0AEiqU&t=454s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=454s)
+[https://www.youtube.com/watch?v=MXgDi0AEiqU&t=455s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=455s)
 
-<small>[Clip it](presserclips://clip?v=MXgDi0AEiqU&t=454&q=8) · [Send to Slack](presserclips://clip?v=MXgDi0AEiqU&t=454&q=8&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=MXgDi0AEiqU&t=455&q=8) · [Send to Slack](presserclips://clip?v=MXgDi0AEiqU&t=455&q=8&slack=1)</small>
 
-**9. Donte Divincenzo — "That's a brother to me, all summer long, playing video games, talking to each other in FaceTime." — Donte Divincenzo on his close relationship with Jaden McDaniels** [09:38](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=578s)
+**9. Donte Divincenzo — "That's a brother to me, all summer long, playing video games, talking to each other in FaceTime." — Donte Divincenzo on his close relationship with Jaden McDaniels** [09:50](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=590s)
 
-Donte Divincenzo: "That's a brother to me, all summer long, playing video games, talking to each other in FaceTime, kids playing together. That's someone that when I first got here, I did not know I was going to be this close with. And super close with him, super thankful for him. And you know, a little bit of like when you go through rehab, you're always trying to search for motivation, inspiration, and he was a big part of that of coming in every day just trying to show him like, it's weird, we go through rehab, you're like, I'm going to be back, I'm going to be back for me. But like, going through it, like I just worked out with him all last year, so I was like, bro, I'm coming back. Don't worry about it, I'm coming back. And it kept me going, thinking about like trying to help him when I get back."
+Donte Divincenzo: "I watched the announcements and he was excited, smiling and laughing. But that's a brother to me, all summer long, playing video games, talking to each other in FaceTime, kids playing together. That's someone that when I first got here, I did not know I was going to be this close with, and super close with, super thankful for him."
 
-[https://www.youtube.com/watch?v=MXgDi0AEiqU&t=578s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=578s)
+[https://www.youtube.com/watch?v=MXgDi0AEiqU&t=590s](https://www.youtube.com/watch?v=MXgDi0AEiqU&t=590s)
 
-<small>[Clip it](presserclips://clip?v=MXgDi0AEiqU&t=578&q=9) · [Send to Slack](presserclips://clip?v=MXgDi0AEiqU&t=578&q=9&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=MXgDi0AEiqU&t=590&q=9) · [Send to Slack](presserclips://clip?v=MXgDi0AEiqU&t=590&q=9&slack=1)</small>
 
 ---
 
@@ -447,6 +447,86 @@ _Speakers identified: P.J. Carlesimo, Sean Dorcellus_
 [https://www.youtube.com/watch?v=W6aHPjv3TKQ&t=137s](https://www.youtube.com/watch?v=W6aHPjv3TKQ&t=137s)
 
 <small>[Clip it](presserclips://clip?v=W6aHPjv3TKQ&t=137&q=3) · [Send to Slack](presserclips://clip?v=W6aHPjv3TKQ&t=137&q=3&slack=1)</small>
+
+---
+
+## Jared McCain on Surrendering to the Process | Postgame Media | December 25, 2026 — *Oklahoma City Thunder*
+
+Source: [https://www.youtube.com/watch?v=_zVFmVlYSIc](https://www.youtube.com/watch?v=_zVFmVlYSIc)
+
+_Speakers identified: Jared McCain_
+
+**1. Jared McCain — "I'm just thanking God that I'm even in this position and trying to be as present as possible." — Jared McCain on his mindset during high-pressure Christmas games** [00:11](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=11s)
+
+Jared McCain: "It's really surreal. Being out there, even starting the game, I was just looking around and taking it all in. I'm just thanking God that I'm even in this position and trying to be as present as possible out there, especially in this beginning of the game. It's rowdy, it gets crazy out there, so it was honestly just a blessing to play the game and I'm very grateful that I was able to be out there."
+
+[https://www.youtube.com/watch?v=_zVFmVlYSIc&t=11s](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=11s)
+
+<small>[Clip it](presserclips://clip?v=_zVFmVlYSIc&t=11&q=1) · [Send to Slack](presserclips://clip?v=_zVFmVlYSIc&t=11&q=1&slack=1)</small>
+
+**2. Jared McCain — "The leaders of our group, AC, Shai, K-Rich, they do a great job of making sure we're calm." — Jared McCain on the team's composure during late-game pressure** [00:44](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=44s)
+
+Jared McCain: "I think we do a good job of being able to stay poised in those situations. The leaders of our group, **AC**, **Shai**, **K-Rich**, they do a great job of making sure we're calm in those situations and they're going to go on runs. Good teams are going to have runs and we just got to weather the storm. We talk about that a lot and I think we did a good job of that tonight."
+
+[https://www.youtube.com/watch?v=_zVFmVlYSIc&t=44s](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=44s)
+
+<small>[Clip it](presserclips://clip?v=_zVFmVlYSIc&t=44&q=2) · [Send to Slack](presserclips://clip?v=_zVFmVlYSIc&t=44&q=2&slack=1)</small>
+
+**3. Jared McCain — "Learning from Shai to surrender to the process and surrender to the results is what I've been trying to do." — Jared McCain on learning to surrender to the process** [01:21](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=81s)
+
+Jared McCain: "Being able to almost get my career high, especially on Christmas, is something that I'll look back on for the rest of my life. Being able to, learning from **Shai**, to surrender to the process and surrender to the results is what I've been trying to do. On Christmas, being able to do that is pretty cool because obviously you want to play good, you want to win, and being able to just go out there and surrender to it is huge for us and huge for our team."
+
+[https://www.youtube.com/watch?v=_zVFmVlYSIc&t=81s](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=81s)
+
+<small>[Clip it](presserclips://clip?v=_zVFmVlYSIc&t=81&q=3) · [Send to Slack](presserclips://clip?v=_zVFmVlYSIc&t=81&q=3&slack=1)</small>
+
+**4. Jared McCain — "We've gone through a lot of adversity and we are the only people that can change it." — Jared McCain on the team's resilience through adversity** [02:15](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=135s)
+
+Jared McCain: "We've gone through a lot of adversity and we are the only people that can change it. We're the only people that can go out there and just compete. It's been a struggle for us, everybody's seen it, and trying to weather that storm like I said is huge for our whole team, for people who don't get the chance to play as much, going out there and just giving them confidence. Whenever everybody's out there playing confident, we're a great well-rounded team and I think we can go out there and win every single game."
+
+[https://www.youtube.com/watch?v=_zVFmVlYSIc&t=135s](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=135s)
+
+<small>[Clip it](presserclips://clip?v=_zVFmVlYSIc&t=135&q=4) · [Send to Slack](presserclips://clip?v=_zVFmVlYSIc&t=135&q=4&slack=1)</small>
+
+**5. Jared McCain — "Shout out to Coach Scheyer for letting him come at Duke to give him a little break." — Jared McCain on the importance of family support** [03:30](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=210s)
+
+Jared McCain: "It's awesome to have my brother here. Shout out to **Coach Scheyer** for letting him come at Duke to give him a little break. It's really cool. My brother doesn't get to travel as much and see me play as much, so to be able to have a good game and win and have him see it live is one of the most special moments of my life, for real, because he's been there my whole life."
+
+[https://www.youtube.com/watch?v=_zVFmVlYSIc&t=210s](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=210s)
+
+<small>[Clip it](presserclips://clip?v=_zVFmVlYSIc&t=210&q=5) · [Send to Slack](presserclips://clip?v=_zVFmVlYSIc&t=210&q=5&slack=1)</small>
+
+**6. Jared McCain — "Ever since high school, I've developed a love for the mind part of basketball, of sports in general." — Jared McCain on developing a process-oriented mindset** [04:14](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=254s)
+
+Jared McCain: "Ever since high school, I've developed a love for the mind part of basketball, of sports in general. I read a part of the inner game in tennis before every game and I think having that process mind allows you to not waver in your confidence, to not waver in whatever you're doing in life in general. When you're able to do that, you're able to surrender to whatever is going to happen and just go out there and compete."
+
+[https://www.youtube.com/watch?v=_zVFmVlYSIc&t=254s](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=254s)
+
+<small>[Clip it](presserclips://clip?v=_zVFmVlYSIc&t=254&q=6) · [Send to Slack](presserclips://clip?v=_zVFmVlYSIc&t=254&q=6&slack=1)</small>
+
+**7. Jared McCain — "Shout out to Hartenstein, man, just shooting with confidence. We trust him and it's going in." — Jared McCain on trusting teammates like Hartenstein** [05:43](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=343s)
+
+Jared McCain: "Shout out to **Hartenstein**, man, just shooting with confidence. We trust him and it's going in. I think the last, his first two shots, I kicked out to him and I'm expecting him to do it between the legs and then he shoots it and I'm like, hey, that's going in. Shout out to **Hartenstein**, man, that was like a game winner for us tonight."
+
+[https://www.youtube.com/watch?v=_zVFmVlYSIc&t=343s](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=343s)
+
+<small>[Clip it](presserclips://clip?v=_zVFmVlYSIc&t=343&q=7) · [Send to Slack](presserclips://clip?v=_zVFmVlYSIc&t=343&q=7&slack=1)</small>
+
+**8. Jared McCain — "Any time two good teams are going out there competing, it's going to get chippy and physical." — Jared McCain on the competitive nature of the Western Conference** [06:29](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=389s)
+
+Jared McCain: "Any time two good teams are going out there competing, it's going to get chippy, it's going to get physical, and there's a lot of good teams in the West. No matter who we're going up against, I don't think we look at it as a rivalry, but just we know it's going to be a good team, good organization, good team, and great players, so you got to go out there and compete every night."
+
+[https://www.youtube.com/watch?v=_zVFmVlYSIc&t=389s](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=389s)
+
+<small>[Clip it](presserclips://clip?v=_zVFmVlYSIc&t=389&q=8) · [Send to Slack](presserclips://clip?v=_zVFmVlYSIc&t=389&q=8&slack=1)</small>
+
+**9. Jared McCain — "There's going to be adversity in life, it's guaranteed. I always try and look at how can you respond." — Jared McCain on responding to adversity and injuries** [07:13](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=433s)
+
+Jared McCain: "Shout out to **Dante** for coming back, that's really cool to see and he played well. There's going to be adversity in life, it's guaranteed. Something's going to happen, you're going to go through some lows, but I always try and look at how can you respond. I write this in my journal every day, just no regrets. If I'm going to lose this game, if I'm going to be in the G League, I'm going to have no regret with it. I'm going to go out there and still compete the same way, I'm going to do my routine the same way, and just work hard the same way."
+
+[https://www.youtube.com/watch?v=_zVFmVlYSIc&t=433s](https://www.youtube.com/watch?v=_zVFmVlYSIc&t=433s)
+
+<small>[Clip it](presserclips://clip?v=_zVFmVlYSIc&t=433&q=9) · [Send to Slack](presserclips://clip?v=_zVFmVlYSIc&t=433&q=9&slack=1)</small>
 
 ---
 
@@ -504,57 +584,57 @@ Source: [https://www.youtube.com/watch?v=rwu0FvMDwO8](https://www.youtube.com/wa
 
 _Speakers identified: Jaden McDaniels_
 
-**1. Jaden McDaniels — "It was great to have Donte out there, you know. We all been watching him put his work in." — Jaden McDaniels on the impact of Donte DiVincenzo's return** [00:03](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=3s)
+**1. Jaden McDaniels — "It was great to have Donte out there. We all been watching him put his work in." — Jaden McDaniels on the impact of Donte DiVincenzo's return** [00:03](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=3s)
 
-Jaden McDaniels: "It was great to have Donte out there, you know. We all been watching him put his work in, and we just know that we missed Donte throughout the season. It was just exciting to have him on the floor running out there with us."
+Jaden McDaniels: "It was great to have Donte out there. We all been watching him put his work in, and we just know that we missed Donte throughout the season. It was just exciting to have him on the floor, running out there with him."
 
 [https://www.youtube.com/watch?v=rwu0FvMDwO8&t=3s](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=3s)
 
 <small>[Clip it](presserclips://clip?v=rwu0FvMDwO8&t=3&q=1) · [Send to Slack](presserclips://clip?v=rwu0FvMDwO8&t=3&q=1&slack=1)</small>
 
-**2. Jaden McDaniels — "He was putting in work three days after he got hurt, so you could tell that he was anxious." — Jaden McDaniels on Donte DiVincenzo's dedication during injury** [00:20](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=20s)
+**2. Jaden McDaniels — "He was putting in work three days after he got hurt. You could tell he was anxious." — Jaden McDaniels on Donte DiVincenzo's dedication during injury recovery** [00:21](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=21s)
 
-Jaden McDaniels: "He was putting in work three days after he got hurt, so you could tell that he was anxious and wanted to come help us, and I think he did great tonight."
+Jaden McDaniels: "He loves the sport of basketball, he loves playing, and like I said, he was putting in work three days after he got hurt. So you could tell that he was anxious and wanted to come help us, and I think he did great tonight."
 
-[https://www.youtube.com/watch?v=rwu0FvMDwO8&t=20s](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=20s)
+[https://www.youtube.com/watch?v=rwu0FvMDwO8&t=21s](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=21s)
 
-<small>[Clip it](presserclips://clip?v=rwu0FvMDwO8&t=20&q=2) · [Send to Slack](presserclips://clip?v=rwu0FvMDwO8&t=20&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=rwu0FvMDwO8&t=21&q=2) · [Send to Slack](presserclips://clip?v=rwu0FvMDwO8&t=21&q=2&slack=1)</small>
 
-**3. Jaden McDaniels — "We are a good enough team to where we could win 10 out of the next 12 games." — Jaden McDaniels on the Timberwolves' ability to bounce back** [00:55](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=55s)
+**3. Jaden McDaniels — "We are a good enough team to where we could win ten out of the next twelve." — Jaden McDaniels remains confident in Timberwolves' playoff potential** [00:55](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=55s)
 
-Jaden McDaniels: "I know it's a long season, stuff like this happens. We are a good enough team to where we could win 10 out of the next 12 games, so I'm not really tripping for real."
+Jaden McDaniels: "I know it's a long season. Stuff like this happens. We are a good enough team to where we could win ten out of the next twelve games, so I am not really tripping for real."
 
 [https://www.youtube.com/watch?v=rwu0FvMDwO8&t=55s](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=55s)
 
 <small>[Clip it](presserclips://clip?v=rwu0FvMDwO8&t=55&q=3) · [Send to Slack](presserclips://clip?v=rwu0FvMDwO8&t=55&q=3&slack=1)</small>
 
-**4. Jaden McDaniels — "We haven't been fully healthy since the third game in the season, so it's nothing new." — Jaden McDaniels on managing team health throughout the season** [01:15](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=75s)
+**4. Jaden McDaniels — "We haven't been fully healthy since the third game in the season, so it's nothing new." — Jaden McDaniels on the team's ongoing health and rotation challenges** [01:15](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=75s)
 
-Jaden McDaniels: "We haven't been fully healthy since the third game in the season, so it's nothing new. I feel like we're adjusted to it. It doesn't matter who goes down that night, I feel like we got to go play and go try to win."
+Jaden McDaniels: "We haven't been fully healthy since the third game in the season, so it's nothing new. I feel like we are adjusted to it. It doesn't matter who goes down that night, I feel like we have to go play and go try to win."
 
 [https://www.youtube.com/watch?v=rwu0FvMDwO8&t=75s](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=75s)
 
 <small>[Clip it](presserclips://clip?v=rwu0FvMDwO8&t=75&q=4) · [Send to Slack](presserclips://clip?v=rwu0FvMDwO8&t=75&q=4&slack=1)</small>
 
-**5. Jaden McDaniels — "We just got to get our defensive intensity back and staying as one and then defensive rebounding." — Jaden McDaniels on the need for improved defensive intensity** [01:41](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=101s)
+**5. Jaden McDaniels — "I take pride in my defense. It probably hasn't been up to par." — Jaden McDaniels identifies defensive intensity as the primary area for improvement** [01:41](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=101s)
 
-Jaden McDaniels: "We just got to get our defensive intensity back and staying as one and then defensive rebounding. We were giving teams too many opportunities after we stop them."
+Jaden McDaniels: "I take pride in my defense. It probably hasn't been up to par, but we just got to get our defensive intensity back and stay as one, and then defensive rebounding. We are giving teams too many opportunities after we stop them."
 
 [https://www.youtube.com/watch?v=rwu0FvMDwO8&t=101s](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=101s)
 
 <small>[Clip it](presserclips://clip?v=rwu0FvMDwO8&t=101&q=5) · [Send to Slack](presserclips://clip?v=rwu0FvMDwO8&t=101&q=5&slack=1)</small>
 
-**6. Jaden McDaniels — "It's going to open up a lot of space for us. Donte can shoot from anywhere on the court." — Jaden McDaniels on how Donte DiVincenzo opens up the offense** [02:04](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=124s)
+**6. Jaden McDaniels — "It's going to open up a lot of space for us. Donte can shoot from anywhere." — Jaden McDaniels on how Donte DiVincenzo's gravity opens up the offense** [02:04](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=124s)
 
-Jaden McDaniels: "It's going to open up a lot of space for us. Donte can shoot from anywhere on the court. If he's next to you in that gap, you're going to have enough space to drive, and if they help, they're going to leave a great shooter open."
+Jaden McDaniels: "It's going to open up a lot of space for us. Donte can shoot from anywhere on the half court. If he is next to you in that gap, you are going to have enough space to drive, and if they help, they are going to leave a great shooter open. He just helps us out; his gravity carries a lot."
 
 [https://www.youtube.com/watch?v=rwu0FvMDwO8&t=124s](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=124s)
 
 <small>[Clip it](presserclips://clip?v=rwu0FvMDwO8&t=124&q=6) · [Send to Slack](presserclips://clip?v=rwu0FvMDwO8&t=124&q=6&slack=1)</small>
 
-**7. Jaden McDaniels — "I feel like we just got to start the game on defense more physical." — Jaden McDaniels on the need for more physical defense** [03:47](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=227s)
+**7. Jaden McDaniels — "I feel like we just got to start the game on defense more physical." — Jaden McDaniels on the need for increased physical defensive play** [03:47](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=227s)
 
-Jaden McDaniels: "I feel like we just got to start the game on defense more physical, so then throughout the game we're able to be more physical throughout the game and they might not call certain fouls, but we just got to be smarter sometimes."
+Jaden McDaniels: "I feel like we just got to start the game on defense more physical, so then throughout the game we are able to be more physical and they might not call certain fouls. We just got to be smarter sometimes, like we be fouling jump shooters or reckless fouls when we don't need to."
 
 [https://www.youtube.com/watch?v=rwu0FvMDwO8&t=227s](https://www.youtube.com/watch?v=rwu0FvMDwO8&t=227s)
 
@@ -568,58 +648,74 @@ Source: [https://www.youtube.com/watch?v=x_EXyJOXYvg](https://www.youtube.com/wa
 
 _Speakers identified: Chris Finch_
 
-**1. Chris Finch — "Lack of discipline. We have this habit now where we're just fouling the other team into the game." — Chris Finch on the team's lack of discipline in fourth quarter** [00:00](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=0s)
+**1. Chris Finch — "We have this habit now where we're just fouling the other team into the game." — Chris Finch on the team's lack of fourth-quarter discipline** [00:00](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=0s)
 
-Chris Finch: "It's just the inability to get stops in the fourth quarter. They were just waiting. It started by fouling, so that was probably the biggest thing. And then they got some fouls when they weren't in the bonus, shooting fouls. We fouled four jump shooters tonight, so that's a lack of discipline. We have this habit now where we're just fouling the other team into the game. We've done it against Phoenix, we've done it against the Lakers, and we've got to get back to not fouling. We've been really good, but all of a sudden we're in this phase of fouling a lot."
+Chris Finch: "It's just the inability to get stops in the fourth quarter. They were just waiting. It started by fouling. That was probably the biggest thing. And then they got some fouls when they weren't in the bonus, shooting fouls. We fouled four jump shooters tonight, so that's a lack of discipline. We have this habit now where we're just fouling the other team into the game. We've done it against Phoenix, we've done it against the Lakers, and we've got to get back to not fouling. We've been really good, but all of a sudden we're in this phase of fouling a lot."
 
 [https://www.youtube.com/watch?v=x_EXyJOXYvg&t=0s](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=0s)
 
 <small>[Clip it](presserclips://clip?v=x_EXyJOXYvg&t=0&q=1) · [Send to Slack](presserclips://clip?v=x_EXyJOXYvg&t=0&q=1&slack=1)</small>
 
-**2. Chris Finch — "He got stripped in the paint a bunch of time. We've got to be better around that." — Chris Finch evaluates Rudy Gobert's performance and defensive struggles** [00:40](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=40s)
+**2. Chris Finch — "He got stripped in the paint a bunch of times." — Chris Finch on Rudy Gobert's struggles against the paint defense** [00:40](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=40s)
 
-Chris Finch: "He got stripped in the paint a bunch of time. And then they blew up some DHOs with him. We've got to be better around that for sure. But I thought turnovers were high, of course. We made a lot of self-defeating plays. Jaden gets a great offensive rebound and just throws it out of bounds. He has great hustle, but those simple plays you've got to make, or you can't make that one."
+Chris Finch: "He got stripped in the paint a bunch of times. And then they blew up some DHOs with him. We've got to be better around that for sure. Turnovers were high, of course. We made a lot of self-defeating plays. Jaden gets a great offensive rebound and just throws it out of bounds. It's great hustle, but those simple plays you've got to make, or you can't make that one."
 
 [https://www.youtube.com/watch?v=x_EXyJOXYvg&t=40s](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=40s)
 
 <small>[Clip it](presserclips://clip?v=x_EXyJOXYvg&t=40&q=2) · [Send to Slack](presserclips://clip?v=x_EXyJOXYvg&t=40&q=2&slack=1)</small>
 
-**3. Chris Finch — "I thought LaMelo got by him a bunch, you know, we just didn't finish in the paint." — Chris Finch on the impact of the Caruso-LaMelo Ball matchup** [01:16](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=76s)
+**3. Chris Finch — "I thought LaMelo got by him a bunch, you know, we just didn't finish at the paint." — Chris Finch on the impact of the Caruso-LaMelo matchup** [01:17](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=77s)
 
-Chris Finch: "I thought **LaMelo** got by him a bunch, you know, we just didn't finish in the paint. We were 23-for-48 in the paint, with 25 missed shots. We had more missed shots in the paint than we actually made, and we got there almost 50 times. Our finishing was not good. So, you know, **Caruso** is a great defender and checking fights you all the time, but I thought **LaMelo** had done a good job of getting to the heart of the defense, we just couldn't finish the play."
+Chris Finch: "I thought **LaMelo** got by him a bunch, you know, we just didn't finish at the paint. We were 23-for-48 in the paint, had 25 missed shots. We had more missed shots in the paint than we actually made. We got there almost 50 times. Our finishing was not good. So, you know, **Caruso** is a great defender and checking fights you all the time, but I thought **LaMelo** had done a good job of getting to the heart of the defense, we just couldn't finish the play."
 
-[https://www.youtube.com/watch?v=x_EXyJOXYvg&t=76s](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=76s)
+[https://www.youtube.com/watch?v=x_EXyJOXYvg&t=77s](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=77s)
 
-<small>[Clip it](presserclips://clip?v=x_EXyJOXYvg&t=76&q=3) · [Send to Slack](presserclips://clip?v=x_EXyJOXYvg&t=76&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=x_EXyJOXYvg&t=77&q=3) · [Send to Slack](presserclips://clip?v=x_EXyJOXYvg&t=77&q=3&slack=1)</small>
 
-**4. Chris Finch — "Dante was amazing. It was a typical Dante game. He did everything." — Chris Finch praises Dante DiVincenzo's debut and future role** [02:45](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=165s)
+**4. Chris Finch — "Those layups are live-ball turnovers." — Chris Finch on the connection between missed layups and turnovers** [01:58](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=118s)
 
-Chris Finch: "**Dante** was amazing. It was a typical **Dante** game. He did everything. He looked great, found an early rhythm. As his role going forward, obviously, he's still in kind of reintegration mode, so there's going to be some games where he's not going to play, he'll have to rest in back-to-backs, and stay on a minutes restriction and all that kind of stuff. His role will be dependent on that first and foremost. Whether it's 10 minutes or 30 minutes, **Dante** is going to give you everything he has."
+Chris Finch: "They're deflating. You miss a layup and you get clean looks for the most part. We had one in the first half. We were in control of the game, all the momentum in the world, and **Zion** misses a layup point-blank. Those layups are live-ball turnovers. Everybody's running out the other way. In that regard, they're tough because if you miss a layup, the number of times that ends up being a three at the other end is pretty remarkable."
 
-[https://www.youtube.com/watch?v=x_EXyJOXYvg&t=165s](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=165s)
+[https://www.youtube.com/watch?v=x_EXyJOXYvg&t=118s](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=118s)
 
-<small>[Clip it](presserclips://clip?v=x_EXyJOXYvg&t=165&q=4) · [Send to Slack](presserclips://clip?v=x_EXyJOXYvg&t=165&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=x_EXyJOXYvg&t=118&q=4) · [Send to Slack](presserclips://clip?v=x_EXyJOXYvg&t=118&q=4&slack=1)</small>
 
-**5. Chris Finch — "It's just crazy to me that Jaden McDaniels never goes to the free throw line." — Chris Finch on Jaden McDaniels' aggression and free throw struggles** [03:36](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=216s)
+**5. Chris Finch — "Dante was amazing. It was a typical Dante game." — Chris Finch on Dante DiVincenzo's debut and role** [02:46](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=166s)
 
-Chris Finch: "It was good to see him aggressive. It's just crazy to me that **Jaden McDaniels** never goes to the free throw line. Every night after night I see zero free throw attempts for **Jaden McDaniels**. He gets to the paint a lot and plays through contact, but he was good."
+Chris Finch: "**Dante** was amazing. It was a typical **Dante** game. He did everything. He looked great, found an early rhythm. As his role going forward, obviously he's still in kind of reintegration mode, so there's going to be some games where he's not going to play, he'll have to rest in back-to-backs, and stay on a minutes restriction and all that kind of stuff. His role will be dependent on that first and foremost. Whether it's 10 minutes or 30 minutes, **Dante** is going to give you everything he has."
+
+[https://www.youtube.com/watch?v=x_EXyJOXYvg&t=166s](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=166s)
+
+<small>[Clip it](presserclips://clip?v=x_EXyJOXYvg&t=166&q=5) · [Send to Slack](presserclips://clip?v=x_EXyJOXYvg&t=166&q=5&slack=1)</small>
+
+**6. Chris Finch — "It was good to see him aggressive." — Chris Finch on Jaden McDaniels' aggressive play** [03:36](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=216s)
+
+Chris Finch: "It was good to see him aggressive. It's just crazy to me that **Jaden McDaniels** never goes to the free-throw line. Never goes to the free-throw line. Every night after night I see zero free-throw attempts for **Jaden McDaniels**. He gets to the paint a lot and plays through contact, but he was good."
 
 [https://www.youtube.com/watch?v=x_EXyJOXYvg&t=216s](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=216s)
 
-<small>[Clip it](presserclips://clip?v=x_EXyJOXYvg&t=216&q=5) · [Send to Slack](presserclips://clip?v=x_EXyJOXYvg&t=216&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=x_EXyJOXYvg&t=216&q=6) · [Send to Slack](presserclips://clip?v=x_EXyJOXYvg&t=216&q=6&slack=1)</small>
 
-**6. Chris Finch — "The way he attacked it is the way that he attacks everything with incredible purpose and drive." — Chris Finch on LaMelo Ball's recovery from his Achilles injury** [04:32](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=272s)
+**7. Chris Finch — "The way he attacked it is the way that he attacks everything." — Chris Finch on Dante DiVincenzo's recovery from injury** [04:33](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=273s)
 
-Chris Finch: "The way he attacked it is the way that he attacks everything with incredible purpose and drive. Relentless, determined. If he had a bad day or a bad week, he always bounced back and had a stronger run after that. He rode those waves of emotion extremely well. I think it was encouraging from the players that had been through the process before that were giving him the confidence that things were always going to be better if he kept working."
+Chris Finch: "The way he attacked it is the way that he attacks everything, with incredible purpose and drive. Relentless, determined. If he had a bad day or a bad week, he always bounced back and had a stronger run after that. He rode those waves of emotion extremely well, and I think it was encouraging for the players that have been through the process before that were giving him the confidence that things were always going to be better if he kept working."
 
-[https://www.youtube.com/watch?v=x_EXyJOXYvg&t=272s](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=272s)
+[https://www.youtube.com/watch?v=x_EXyJOXYvg&t=273s](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=273s)
 
-<small>[Clip it](presserclips://clip?v=x_EXyJOXYvg&t=272&q=6) · [Send to Slack](presserclips://clip?v=x_EXyJOXYvg&t=272&q=6&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=x_EXyJOXYvg&t=273&q=7) · [Send to Slack](presserclips://clip?v=x_EXyJOXYvg&t=273&q=7&slack=1)</small>
 
-**7. Chris Finch — "He's played so much winning basketball, that's who he is as a player." — Chris Finch on the value of Dante DiVincenzo's communication** [06:17](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=377s)
+**8. Chris Finch — "Our physicality has not been appropriate to the game." — Chris Finch on the team's recurring discipline issues** [05:29](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=329s)
 
-Chris Finch: "He's played so much winning basketball, that's who he is as a player. He's very focused, he's always on to the next play, he's always getting guys to understand, get on the same page. That type of thing is invaluable. It's just great to have him back in all the ways. Not having had him for so long, sometimes you forget all those little things that he actually does do."
+Chris Finch: "There's a combination of things out there. You're playing guys who get a heavy whistle, so you're trying to give them, and then our physicality has not been appropriate to the game. But most of the fouls that I'm talking about are just silly, like fouling a jump shooter or reaching across the body. We had a guy going downhill to his right hand, he starts to take a runner, and we foul. That's just not very smart basketball."
 
-[https://www.youtube.com/watch?v=x_EXyJOXYvg&t=377s](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=377s)
+[https://www.youtube.com/watch?v=x_EXyJOXYvg&t=329s](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=329s)
 
-<small>[Clip it](presserclips://clip?v=x_EXyJOXYvg&t=377&q=7) · [Send to Slack](presserclips://clip?v=x_EXyJOXYvg&t=377&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=x_EXyJOXYvg&t=329&q=8) · [Send to Slack](presserclips://clip?v=x_EXyJOXYvg&t=329&q=8&slack=1)</small>
+
+**9. Chris Finch — "He's played so much winning basketball, that's who he is as a player." — Chris Finch on Dante DiVincenzo's communication on the court** [06:18](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=378s)
+
+Chris Finch: "He's played so much winning basketball, that's who he is as a player. He's very focused, he's always on to the next play, he's always getting guys to understand, get on the same page. So, yeah, that type of thing is invaluable. I'm not saying we missed it because I think our guys communicate pretty well, but it's just great to have him back in all the ways. Not having had him for so long, sometimes you forget all those little things that he actually does do."
+
+[https://www.youtube.com/watch?v=x_EXyJOXYvg&t=378s](https://www.youtube.com/watch?v=x_EXyJOXYvg&t=378s)
+
+<small>[Clip it](presserclips://clip?v=x_EXyJOXYvg&t=378&q=9) · [Send to Slack](presserclips://clip?v=x_EXyJOXYvg&t=378&q=9&slack=1)</small>

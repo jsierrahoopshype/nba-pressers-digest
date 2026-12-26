@@ -1,0 +1,301 @@
+{
+  "video_title": "Jared McCain on Surrendering to the Process | Postgame Media | December 25, 2026",
+  "speakers_seen": [
+    "Jared McCain"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jared McCain",
+      "timestamp": "00:11",
+      "summary_phrase": "Jared McCain on his mindset during high-pressure Christmas games",
+      "names_mentioned": [],
+      "excerpt": "I'm just thanking God that I'm even in this position and trying to be as present as possible.",
+      "quote": "It's really surreal. Being out there, even starting the game, I was just looking around and taking it all in. I'm just thanking God that I'm even in this position and trying to be as present as possible out there, especially in this beginning of the game. It's rowdy, it gets crazy out there, so it was honestly just a blessing to play the game and I'm very grateful that I was able to be out there.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Jared McCain on his first Christmas game experience: It is really surreal. I was just looking around and taking it all in. I am just thanking God that I am even in this position and trying to be as present as possible.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain reflects on his experience playing in his first Christmas Day game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jared McCain",
+      "timestamp": "00:44",
+      "summary_phrase": "Jared McCain on the team's composure during late-game pressure",
+      "names_mentioned": [
+        "AC",
+        "Shai",
+        "K-Rich"
+      ],
+      "excerpt": "The leaders of our group, AC, Shai, K-Rich, they do a great job of making sure we're calm.",
+      "quote": "I think we do a good job of being able to stay poised in those situations. The leaders of our group, AC, Shai, K-Rich, they do a great job of making sure we're calm in those situations and they're going to go on runs. Good teams are going to have runs and we just got to weather the storm. We talk about that a lot and I think we did a good job of that tonight.",
+      "text_blocks": [],
+      "start_seconds": 44,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jared McCain credits Shai Gilgeous-Alexander and other Thunder leaders for keeping the team poised during high-pressure runs: They do a great job of making sure we are calm in those situations and we just have to weather the storm.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Alex Caruso",
+          "Shai Gilgeous-Alexander",
+          "Josh Richardson"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jared McCain discusses how veteran teammates help the team maintain composure during high-pressure game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jared McCain",
+      "timestamp": "01:21",
+      "summary_phrase": "Jared McCain on learning to surrender to the process",
+      "names_mentioned": [
+        "Shai"
+      ],
+      "excerpt": "Learning from Shai to surrender to the process and surrender to the results is what I've been trying to do.",
+      "quote": "Being able to almost get my career high, especially on Christmas, is something that I'll look back on for the rest of my life. Being able to, learning from Shai, to surrender to the process and surrender to the results is what I've been trying to do. On Christmas, being able to do that is pretty cool because obviously you want to play good, you want to win, and being able to just go out there and surrender to it is huge for us and huge for our team.",
+      "text_blocks": [],
+      "start_seconds": 81,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jared McCain on his mindset after a near career-high performance: Learning from Shai to surrender to the process and surrender to the results is what I have been trying to do. It is huge for us and huge for our team.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain explains how he is learning to adopt a process-oriented mindset from teammate Shai Gilgeous-Alexander.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jared McCain",
+      "timestamp": "02:15",
+      "summary_phrase": "Jared McCain on the team's resilience through adversity",
+      "names_mentioned": [],
+      "excerpt": "We've gone through a lot of adversity and we are the only people that can change it.",
+      "quote": "We've gone through a lot of adversity and we are the only people that can change it. We're the only people that can go out there and just compete. It's been a struggle for us, everybody's seen it, and trying to weather that storm like I said is huge for our whole team, for people who don't get the chance to play as much, going out there and just giving them confidence. Whenever everybody's out there playing confident, we're a great well-rounded team and I think we can go out there and win every single game.",
+      "text_blocks": [],
+      "start_seconds": 135,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jared McCain on the Thunder working through recent struggles: We have gone through a lot of adversity and we are the only people that can change it. Whenever everybody is out there playing confident, we are a great well-rounded team.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain talks about the team's need to remain resilient and confident while navigating a difficult stretch of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jared McCain",
+      "timestamp": "03:30",
+      "summary_phrase": "Jared McCain on the importance of family support",
+      "names_mentioned": [
+        "Coach Scheyer"
+      ],
+      "excerpt": "Shout out to Coach Scheyer for letting him come at Duke to give him a little break.",
+      "quote": "It's awesome to have my brother here. Shout out to Coach Scheyer for letting him come at Duke to give him a little break. It's really cool. My brother doesn't get to travel as much and see me play as much, so to be able to have a good game and win and have him see it live is one of the most special moments of my life, for real, because he's been there my whole life.",
+      "text_blocks": [],
+      "start_seconds": 210,
+      "end_seconds": 240,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Jared McCain shares a special moment after his Christmas performance: Having my brother see it live is one of the most special moments of my life, for real, because he has been there my whole life.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain expresses gratitude for having his brother in attendance at the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jared McCain",
+      "timestamp": "04:14",
+      "summary_phrase": "Jared McCain on developing a process-oriented mindset",
+      "names_mentioned": [],
+      "excerpt": "Ever since high school, I've developed a love for the mind part of basketball, of sports in general.",
+      "quote": "Ever since high school, I've developed a love for the mind part of basketball, of sports in general. I read a part of the inner game in tennis before every game and I think having that process mind allows you to not waver in your confidence, to not waver in whatever you're doing in life in general. When you're able to do that, you're able to surrender to whatever is going to happen and just go out there and compete.",
+      "text_blocks": [],
+      "start_seconds": 254,
+      "end_seconds": 285,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jared McCain on his mental preparation: I read a part of the inner game in tennis before every game. Having that process mind allows you to not waver in your confidence and just go out there and compete.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain describes his mental approach to basketball and how he maintains confidence through a process-oriented mindset.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jared McCain",
+      "timestamp": "05:43",
+      "summary_phrase": "Jared McCain on trusting teammates like Hartenstein",
+      "names_mentioned": [
+        "Hartenstein"
+      ],
+      "excerpt": "Shout out to Hartenstein, man, just shooting with confidence. We trust him and it's going in.",
+      "quote": "Shout out to Hartenstein, man, just shooting with confidence. We trust him and it's going in. I think the last, his first two shots, I kicked out to him and I'm expecting him to do it between the legs and then he shoots it and I'm like, hey, that's going in. Shout out to Hartenstein, man, that was like a game winner for us tonight.",
+      "text_blocks": [],
+      "start_seconds": 343,
+      "end_seconds": 368,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jared McCain on Isaiah Hartenstein stepping up: Shout out to Hartenstein, man, just shooting with confidence. We trust him and it is going in. That was like a game winner for us tonight.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Isaiah Hartenstein"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jared McCain praises Isaiah Hartenstein for his confidence and performance during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jared McCain",
+      "timestamp": "06:29",
+      "summary_phrase": "Jared McCain on the competitive nature of the Western Conference",
+      "names_mentioned": [],
+      "excerpt": "Any time two good teams are going out there competing, it's going to get chippy and physical.",
+      "quote": "Any time two good teams are going out there competing, it's going to get chippy, it's going to get physical, and there's a lot of good teams in the West. No matter who we're going up against, I don't think we look at it as a rivalry, but just we know it's going to be a good team, good organization, good team, and great players, so you got to go out there and compete every night.",
+      "text_blocks": [],
+      "start_seconds": 389,
+      "end_seconds": 418,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jared McCain on the intensity of the Western Conference: Any time two good teams are going out there competing, it is going to get chippy, it is going to get physical. You have to go out there and compete every night.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain discusses the high level of competition and physicality within the Western Conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jared McCain",
+      "timestamp": "07:13",
+      "summary_phrase": "Jared McCain on responding to adversity and injuries",
+      "names_mentioned": [
+        "Dante"
+      ],
+      "excerpt": "There's going to be adversity in life, it's guaranteed. I always try and look at how can you respond.",
+      "quote": "Shout out to Dante for coming back, that's really cool to see and he played well. There's going to be adversity in life, it's guaranteed. Something's going to happen, you're going to go through some lows, but I always try and look at how can you respond. I write this in my journal every day, just no regrets. If I'm going to lose this game, if I'm going to be in the G League, I'm going to have no regret with it. I'm going to go out there and still compete the same way, I'm going to do my routine the same way, and just work hard the same way.",
+      "text_blocks": [],
+      "start_seconds": 433,
+      "end_seconds": 475,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Jared McCain on his daily journal practice: I write this in my journal every day, just no regrets. If I am going to lose this game, if I am going to be in the G League, I am going to have no regret with it.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dante"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jared McCain comments on Dante returning from injury and his personal philosophy on handling adversity.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "_zVFmVlYSIc",
+  "url": "https://www.youtube.com/watch?v=_zVFmVlYSIc",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-26T05:37:06Z",
+  "duration_seconds": 501,
+  "processed_at": "2026-12-26T05:43:31Z",
+  "run_id": "2026-12-26-overnight",
+  "is_one_off": false
+}
