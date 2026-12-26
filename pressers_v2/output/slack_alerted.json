@@ -2992,6 +2992,22 @@
   }
  },
  "pending": {
+  "6s9zMxSdWFs": {
+   "channel": "Los Angeles Lakers",
+   "clip_count": 15,
+   "content_type": "presser",
+   "date": "2026-12-26",
+   "is_one_off": false,
+   "queued_at": "2026-12-26T04:51:57Z",
+   "run_id": "2026-12-26-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-26",
+   "speaker": "JJ Redick",
+   "title": "Lakers vs Sixers | Postgame Interviews x Highlights: December 25, 2026",
+   "top_quote": "You're not going to keep a 15-point lead against good basketball teams. In the first quarter when you shoot 60-some percent, it's unsustainable. We have to be able to guard. The transition really hurt us. We had them for 42 transition points, we had seven. Turnovers led to that. There was a lot of limbo tonight. The things we were doing offensively in the first half, we started the third quarter doing that and then it turned into a lot of ISO. We didn't make the simple reads, simple plays and got ourselves into some tough situations.",
+   "video_id": "6s9zMxSdWFs"
+  },
   "7nVSaPDAjCc": {
    "channel": "Minnesota Timberwolves",
    "clip_count": 4,
@@ -3087,6 +3103,22 @@
    "title": "Derrick White Reacts to Celtics MASSIVE Victory Over the Heat | Celtics vs Heat Postgame",
    "top_quote": "Everybody talks about building a wall and showing bodies. It starts with individual defense who is on him. I think Jaylen Brown did a good job and then all of us have to show a crowd because anytime you see any space he usually has to ramp in transition. So try to show him as many bodies as we can and fly around after that.",
    "video_id": "Z0CxlTm-Woo"
+  },
+  "riwMRwGnnnI": {
+   "channel": "Oklahoma City Thunder",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-26",
+   "is_one_off": false,
+   "queued_at": "2026-12-26T04:51:57Z",
+   "run_id": "2026-12-26-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-26",
+   "speaker": "Mark Daigneault",
+   "title": "Coach Daigneault on Shifting Momentum | Postgame Media | December 25, 2026",
+   "top_quote": "When they cut it to four with over three minutes to go, the momentum of the game shifted to them. I thought the guys did a good job of just stacking good possessions on both ends and closing the game out. It's a great one.",
+   "video_id": "riwMRwGnnnI"
   },
   "y6PccB-kRVo": {
    "channel": "Boston Celtics",

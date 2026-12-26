@@ -1,0 +1,177 @@
+{
+  "video_title": "Coach Daigneault on Shifting Momentum | Postgame Media | December 25, 2026",
+  "speakers_seen": [
+    "Mark Daigneault"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mark Daigneault",
+      "timestamp": "00:06",
+      "summary_phrase": "Mark Daigneault on OKC's late-game execution and defensive poise",
+      "names_mentioned": [],
+      "excerpt": "I thought the guys did a good job of just stacking good possessions on both ends and closing the game out.",
+      "quote": "When they cut it to four with over three minutes to go, the momentum of the game shifted to them. I thought the guys did a good job of just stacking good possessions on both ends and closing the game out. It's a great one.",
+      "verbatim_original_language": "",
+      "start_seconds": 6,
+      "end_seconds": 23,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on the Thunder closing out the win after the lead was cut to four: The guys did a good job of stacking good possessions on both ends and closing the game out.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Head coach Mark Daigneault discusses the team's late-game execution following a victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mark Daigneault",
+      "timestamp": "00:46",
+      "summary_phrase": "Mark Daigneault on Jared McCain's impact during the closing stretch",
+      "names_mentioned": [
+        "Jared McCain"
+      ],
+      "excerpt": "Jared was huge in that stretch, the bigs were huge in that stretch.",
+      "quote": "Jared was huge in that stretch, the bigs were huge in that stretch. When you win a game like that and you control the second half, that's the stretch of the game that you look back on and say that's the reason probably we won the game.",
+      "verbatim_original_language": "",
+      "start_seconds": 46,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mark Daigneault credits Jared McCain and the bigs for their impact during the closing stretch of the game: When you win a game like that and you control the second half, that is the stretch you look back on.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jared McCain"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault praises Jared McCain for his contributions during the closing stretch of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mark Daigneault",
+      "timestamp": "01:00",
+      "summary_phrase": "Mark Daigneault on Shai Gilgeous-Alexander's defensive performance",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "He was just locked in tonight on both ends. He was outstanding.",
+      "quote": "He was just locked in tonight on both ends. He was outstanding. It was a big-time performance that very few players can have, and he's one of them. He had great tempo on offense, he controlled the whole game, great shot-making obviously, and then on the defensive end, he was really, really tight with his coverages, was good in the shell, and was a playmaker on that end of the floor.",
+      "verbatim_original_language": "",
+      "start_seconds": 60,
+      "end_seconds": 87,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Mark Daigneault on Shai Gilgeous Alexander: It was a big time performance that very few players can have and he is one of them. He was really tight with his coverages and was a playmaker on that end of the floor.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault evaluates Shai Gilgeous-Alexander's performance on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mark Daigneault",
+      "timestamp": "01:47",
+      "summary_phrase": "Mark Daigneault on Jalen Williams' development as a three-point shooter",
+      "names_mentioned": [
+        "Jalen Williams"
+      ],
+      "excerpt": "He's worked really hard on the three-point shot, really since he's been here.",
+      "quote": "He's worked really hard on the three-point shot, really since he's been here. He had a hard time making them and he had a hard time finding a groove there, but he's put hours in on the three-point shooting. He's seen a couple go in now and he's in a nice rhythm and it changes our spacing. It certainly helps when he's out there with a guy, especially in the corners. If you have to honor him there, it only gives us more options. Credit to him and all the work he's put in; I'm happy for him.",
+      "verbatim_original_language": "",
+      "start_seconds": 107,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on Jalen Williams finding his rhythm from three: He has put hours in on the three point shooting. It changes our spacing and it certainly helps when he is out there with a guy.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Williams"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault discusses Jalen Williams' improvement as a three-point shooter and the impact on team spacing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mark Daigneault",
+      "timestamp": "02:29",
+      "summary_phrase": "Mark Daigneault on Jalen Williams' confidence and consistent aggression",
+      "names_mentioned": [
+        "Jalen Williams"
+      ],
+      "excerpt": "Just great consistency, persistence, and aggression. It's really hard to stay confident when the shot's not going in.",
+      "quote": "Just great consistency, persistence, and aggression. It's really hard to stay confident when the shot's not going in like that for that long of a stretch, and he didn't waver at all. He did not flinch. He shot the same shots every single game, he maintained the same aggression, which takes great confidence and faith that it'll turn, and it has. Now he's in a great groove, obviously it changes the game for us when he gets it going like that, and he was huge for us tonight, especially in that second quarter.",
+      "verbatim_original_language": "",
+      "start_seconds": 149,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mark Daigneault praises Jalen Williams for his persistence while his shot was struggling: It is really hard to stay confident when the shot is not going in for that long of a stretch and he did not waver at all.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Williams"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault comments on Jalen Williams' mental toughness and consistent aggression despite previous shooting struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "riwMRwGnnnI",
+  "url": "https://www.youtube.com/watch?v=riwMRwGnnnI",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-26T04:32:53Z",
+  "duration_seconds": 203,
+  "processed_at": "2026-12-26T04:51:40Z",
+  "run_id": "2026-12-26-overnight",
+  "is_one_off": false
+}

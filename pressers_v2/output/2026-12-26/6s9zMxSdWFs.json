@@ -1,0 +1,502 @@
+{
+  "video_title": "Lakers vs Sixers | Postgame Interviews x Highlights: December 25, 2026",
+  "speakers_seen": [
+    "JJ Redick",
+    "Austin Reaves",
+    "LeBron James"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "JJ Redick",
+      "timestamp": "00:03",
+      "summary_phrase": "JJ Redick on Lakers' defensive struggles and transition defense",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "you're not going to keep a 15-point lead against good basketball teams",
+      "quote": "You're not going to keep a 15-point lead against good basketball teams. In the first quarter when you shoot 60-some percent, it's unsustainable. We have to be able to guard. The transition really hurt us. We had them for 42 transition points, we had seven. Turnovers led to that. There was a lot of limbo tonight. The things we were doing offensively in the first half, we started the third quarter doing that and then it turned into a lot of ISO. We didn't make the simple reads, simple plays and got ourselves into some tough situations.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "JJ Redick on the Lakers loss: You cannot keep a 15 point lead against good teams when you stop making simple reads and turn into an ISO heavy offense. It is unsustainable.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses the team's defensive struggles and poor transition play following the loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "01:14",
+      "summary_phrase": "JJ Redick on Lakers' transition defense and accountability",
+      "names_mentioned": [],
+      "excerpt": "as a coach that's embarrassing and that falls on me",
+      "quote": "We have our rules and three times they just dribbled the ball down the court and nobody stopped the ball and they went in for a layup or a dunk. As a coach that's embarrassing and that falls on me. We have to be better.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "JJ Redick on the Lakers transition defense: We have our rules and three times they just dribbled the ball down the court and nobody stopped them. As a coach that is embarrassing and that falls on me.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick takes responsibility for the team's failure to execute defensive rules in transition.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "JJ Redick",
+      "timestamp": "01:52",
+      "summary_phrase": "JJ Redick on Austin Reaves' turnover management",
+      "names_mentioned": [
+        "Austin Reaves"
+      ],
+      "excerpt": "playing in traffic and not making the simple pass",
+      "quote": "Playing in traffic and not making the simple pass. Austin hasn't had many high-turnover games since returning over the last month and change. He had six tonight. It's playing in traffic and not making the simple pass.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JJ Redick on Austin Reaves turnover issues: It is playing in traffic and not making the simple pass. He had six tonight.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Austin Reaves"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick critiques Austin Reaves for his high turnover count and poor decision-making in traffic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "JJ Redick",
+      "timestamp": "03:27",
+      "summary_phrase": "JJ Redick on Bronny James' development and trust",
+      "names_mentioned": [
+        "Bronny James",
+        "LeBron James"
+      ],
+      "excerpt": "now you're building trust with what we have",
+      "quote": "I'm cool to see Bronny guard LeBron. Bronny the last two games has played well in those minutes he's gotten. That's why I don't look at those minutes as garbage minutes. It's okay, now you're building trust with what we have. He certainly built enough trust last year to be in the playoff rotation and be in the rotation for a number of games. We're going to look at that.",
+      "text_blocks": [],
+      "start_seconds": 207,
+      "end_seconds": 234,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "JJ Redick on Bronny James: I am cool to see Bronny guard LeBron. He has played well in the minutes he has gotten. I do not look at those as garbage minutes. He is building trust.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bronny James",
+          "LeBron James"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick discusses Bronny James' recent performance and his potential role in the rotation.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "JJ Redick",
+      "timestamp": "05:01",
+      "summary_phrase": "JJ Redick on evaluating player performance and rotation adjustments",
+      "names_mentioned": [],
+      "excerpt": "you certainly can see some trends now of who's playing well who's not playing well",
+      "quote": "For the most part every guy has gotten opportunities but you certainly can see some trends now of who's playing well who's not playing well and maybe have to make some adjustments there and give different guys a chance to play.",
+      "text_blocks": [],
+      "start_seconds": 301,
+      "end_seconds": 317,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "JJ Redick says he may make rotation adjustments soon: You can see some trends now of who is playing well and who is not playing well and maybe have to make some adjustments there.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick mentions that he may make rotation adjustments based on recent player performance trends.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Austin Reaves",
+      "timestamp": "05:29",
+      "summary_phrase": "Austin Reaves on Lakers' poor transition defense",
+      "names_mentioned": [],
+      "excerpt": "we didn't do a good job in transition defense",
+      "quote": "We didn't do a good job in transition defense. We didn't do a great job communicating. We didn't have everybody on the same page.",
+      "text_blocks": [],
+      "start_seconds": 329,
+      "end_seconds": 338,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Austin Reaves on the Lakers defensive struggles: We did not do a good job in transition defense. We did not do a great job communicating. We did not have everybody on the same page.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves reflects on the team's lack of communication and poor transition defense during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Austin Reaves",
+      "timestamp": "05:55",
+      "summary_phrase": "Austin Reaves on Lakers' recent struggles",
+      "names_mentioned": [],
+      "excerpt": "we're getting our tail kicked",
+      "quote": "We're getting our tail kicked. We got to do a better job in transition. We got to do a better job being organized on the offensive end, playing advantage-based basketball, taking care of the ball. It's embarrassing how we played these past two games.",
+      "text_blocks": [],
+      "start_seconds": 355,
+      "end_seconds": 372,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Austin Reaves on the Lakers recent form: We are getting our tail kicked. It is embarrassing how we played these past two games.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves expresses frustration with the team's performance over the last two games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Austin Reaves",
+      "timestamp": "06:37",
+      "summary_phrase": "Austin Reaves on playing without Luka Doncic",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "Luka is probably the biggest part of our offense so when he's not playing it definitely hurts",
+      "quote": "Luka is probably the biggest part of our offense so when he's not playing it definitely hurts a little bit. But we've played without him and we've played great basketball. We didn't lose tonight because of that. We just didn't play good ball. We got punked a little bit.",
+      "text_blocks": [],
+      "start_seconds": 397,
+      "end_seconds": 416,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Austin Reaves on playing without Luka Doncic: Luka is probably the biggest part of our offense so when he is not playing it definitely hurts a little bit. We got punked a little bit.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves addresses the impact of playing without Luka Doncic during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "LeBron James",
+      "timestamp": "10:41",
+      "summary_phrase": "LeBron James on his experience in a new locker room",
+      "names_mentioned": [],
+      "excerpt": "warming up on the other side coming out of a different tunnel for warmups",
+      "quote": "Warming up on the other side, coming out of a different tunnel for warmups. It felt a little different and then just seeing all the people that I spent a lot of time with over the course of the time I was here. Obviously once the game got going, the main thing is the main thing and that's trying to handle business.",
+      "text_blocks": [],
+      "start_seconds": 641,
+      "end_seconds": 665,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "LeBron James on returning to his old arena: Warming up on the other side and coming out of a different tunnel felt a little different.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "LeBron James describes the experience of returning to play at the arena where he previously spent time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "LeBron James",
+      "timestamp": "11:19",
+      "summary_phrase": "LeBron James on Lakers' defensive execution and rebounding",
+      "names_mentioned": [
+        "Austin Reaves"
+      ],
+      "excerpt": "we got to rebound the ball and when we rebound the ball we get pretty good",
+      "quote": "I think we executed our game plan defensively. Besides the first quarter, I thought we did a great job of trying to rebound the ball and when we rebound the ball we get pretty good with our athleticism and our speed. Austin Reaves is a big fucker so we were just trying to keep him off the glass as much as possible. And then once we clean glass then we're just trying to get on the run.",
+      "text_blocks": [],
+      "start_seconds": 679,
+      "end_seconds": 709,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "LeBron James on Austin Reaves: Austin Reaves is a big fucker so we were just trying to keep him off the glass as much as possible.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Austin Reaves"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "LeBron James discusses the team's defensive execution and rebounding efforts against the opposing team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "LeBron James",
+      "timestamp": "11:48",
+      "summary_phrase": "LeBron James on matching up with Bronny James",
+      "names_mentioned": [
+        "Bronny James",
+        "Malika Andrews"
+      ],
+      "excerpt": "it was pretty special to have the moment with us on the floor",
+      "quote": "It felt like practice. We had some match up in practice that he was able to win and I was able to win a couple possessions. Tonight he won that possession. It's pretty special like I said. Set for the game with Malika Andrews, just to have the moment with us on the floor with his mom, his grandmother, his sister, his brother in the stands, and us celebrating Christmas together. Obviously the basketball which y'all saw tonight on the court is cool, but that's extra credit.",
+      "text_blocks": [],
+      "start_seconds": 708,
+      "end_seconds": 741,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 9,
+      "social_post": "LeBron James on matching up with Bronny: It felt like practice. We had some matchups in practice that he was able to win and I was able to win a couple possessions. Tonight he won that possession.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bronny James"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "LeBron James shares his thoughts on matching up against his son, Bronny James, during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "LeBron James",
+      "timestamp": "13:27",
+      "summary_phrase": "LeBron James on playing one-on-one with Bronny James",
+      "names_mentioned": [
+        "Bronny James"
+      ],
+      "excerpt": "we haven't played one-on-one like for real for real since like when I was in Miami",
+      "quote": "We haven't played one-on-one like for real for real since like when I was in Miami playing for the Heat. The game got postponed because I dunked the ball and shattered the glass. That's the truth.",
+      "text_blocks": [],
+      "start_seconds": 807,
+      "end_seconds": 821,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 9,
+      "social_post": "LeBron James on playing one on one with Bronny: We have not played one on one for real since I was in Miami. The game got postponed because I dunked the ball and shattered the glass. That is the truth.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bronny James"
+        ],
+        "teams": [
+          "LAL",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "LeBron James recalls the last time he played one-on-one while reflecting on his matchup with Bronny James.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "LeBron James",
+      "timestamp": "13:56",
+      "summary_phrase": "LeBron James on Lakers' defensive identity",
+      "names_mentioned": [],
+      "excerpt": "when we're in a rhythm and when we're playing well early in the season it started with our defense",
+      "quote": "When we're in a rhythm and when we're playing well early in the season it started with our defense. And I said that at every game, it has to start with our defense. But the defense doesn't matter if we don't rebound. We have to be scrappy. We have to get on there and rebound because when we do rebound it results in us having the ability to get 34 fast break points. We're very, very good when we're able to clean glass and turn it into the other way.",
+      "text_blocks": [],
+      "start_seconds": 836,
+      "end_seconds": 871,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "LeBron James on Lakers identity: It has to start with our defense. But the defense does not matter if we do not rebound. We have to be scrappy.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "LeBron James emphasizes the importance of defensive intensity and rebounding to the team's success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "LeBron James",
+      "timestamp": "14:45",
+      "summary_phrase": "LeBron James on his legacy and Lakers history",
+      "names_mentioned": [
+        "Wilt Chamberlain",
+        "Jerry West",
+        "Elgin Baylor",
+        "Shaq",
+        "Kobe Bryant",
+        "Magic Johnson",
+        "Kareem Abdul-Jabbar"
+      ],
+      "excerpt": "winning a championship is why I came here",
+      "quote": "Winning a championship is why I came here. And the guys that I dealt with, the coaching staff I dealt with, and being a part of the Laker history is some of the winning a championship. You know it's all the greats. You can go all the way back to Wilt, Jerry West, Elgin Baylor, and all those guys. Shaq and Kobe and Magic and Worthy and Kareem. It's just like the history of what they was doing and then they had that time period in the 10s where it was like what the hell is going on with the Laker organization. To be able to come here and kind of bring it back and us be relevant in the basketball scheme is special.",
+      "text_blocks": [],
+      "start_seconds": 885,
+      "end_seconds": 933,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "LeBron James on his Lakers tenure: To be able to come here and kind of bring it back and us be relevant in the basketball scheme is special.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Wilt Chamberlain",
+          "Jerry West",
+          "Elgin Baylor",
+          "Shaquille O'Neal",
+          "Kobe Bryant",
+          "Magic Johnson",
+          "James Worthy",
+          "Kareem Abdul-Jabbar"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "LeBron James reflects on his legacy and the history of the Lakers organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "LeBron James",
+      "timestamp": "15:39",
+      "summary_phrase": "LeBron James on handling criticism and public perception",
+      "names_mentioned": [
+        "Donovan Mitchell"
+      ],
+      "excerpt": "I show up to work every day one of the first ones to get there",
+      "quote": "It is what it is. I think for me it's been going on for so long as far as the criticism and the hate. You mention LeBron's name then that's going to be a headline whatever the case may be. I'm a professional. I show up to work every day one of the first ones to get there, one of the last ones to leave. I ain't never into shit. You ain't never got to worry about me doing some stuff off the court that's not professional. So I don't know.",
+      "text_blocks": [],
+      "start_seconds": 939,
+      "end_seconds": 974,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "LeBron James on criticism: You mention LeBron's name then that is going to be a headline whatever the case may be. I am a professional. I show up to work every day. I ain't never into shit.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "LeBron James responds to a question about how he handles criticism and public perception.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "6s9zMxSdWFs",
+  "url": "https://www.youtube.com/watch?v=6s9zMxSdWFs",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-26T04:14:27Z",
+  "duration_seconds": 1234,
+  "processed_at": "2026-12-26T04:51:57Z",
+  "run_id": "2026-12-26-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
