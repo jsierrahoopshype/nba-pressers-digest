@@ -1,0 +1,184 @@
+{
+  "video_title": "Jordi Fernández Postgame Press Conference vs. San Antonio",
+  "speakers_seen": [
+    "Jordi Fernández"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordi Fernández",
+      "timestamp": "00:00",
+      "summary_phrase": "Jordi Fernández on Brooklyn's resilience and second-half performance",
+      "names_mentioned": [],
+      "excerpt": "I'm very proud of the group. We defended together, we were physical.",
+      "quote": "I'm very proud of the group. That's a very good team out there. We struggled in that second quarter, eight turnovers for 12 points, and then we had six turnovers for the second half, won the half by four points, had opportunities. I'm just proud of the group. It was not perfect, we missed shots, we missed open shots, I don't care that those were very, very good shots. We defended, we defended together, we were physical. Once again, the free-throw disparity, it's pretty impressive, this is just a fact, and we're going to move on and we're going to keep fighting.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordi Fernandez says he is proud of the Nets resilience after a tough second quarter against the Spurs and emphasizes that the team will continue to fight despite the free throw disparity.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez reflects on the team performance and resilience following the game against the San Antonio Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordi Fernández",
+      "timestamp": "02:02",
+      "summary_phrase": "Jordi Fernández on Victor Wembanyama's free-throw disparity",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "It's not always good when you're calling a physical game and there's a sink and that player embellishes.",
+      "quote": "Obviously a superstar and he gets to the free-throw line, but I think that it's not always good when you're calling a physical game and there's a sink and that player embellishes. It's the language that's been used, so I'm using the language, and he goes to the free-throw line. If you think that two players should weigh more, were more by more free throws than my team, it's hard to believe. We're going to keep working, we're going to keep playing hard.",
+      "verbatim_original_language": "",
+      "start_seconds": 122,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 8,
+      "social_post": "Jordi Fernandez calls out Victor Wembanyama for embellishing contact, saying it is hard to believe the disparity in free throws between the two teams.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "BKN",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez expresses frustration regarding the free-throw disparity and officiating involving Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordi Fernández",
+      "timestamp": "03:01",
+      "summary_phrase": "Jordi Fernández on Dennis Schröder's energy and performance",
+      "names_mentioned": [
+        "Dennis Schröder"
+      ],
+      "excerpt": "I thought that Dennis picked up a quick two fouls and we needed shooting right there.",
+      "quote": "I thought that Dennis picked up a quick two fouls and we needed shooting right there, and I thought it was instant, he went in with energy and made shots. Very proud of him and the way he's playing. It's a little bit right now of like, play hard, play well, we have plenty of guys doing that. You got to be selfless if your teammate plays well, be happy for him, and if you play well, you'll play. Many guys that I haven't played as much or didn't play and they may be able to play soon.",
+      "verbatim_original_language": "",
+      "start_seconds": 181,
+      "end_seconds": 219,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jordi Fernandez praises Dennis Schroder for his instant energy off the bench and reiterates that he wants a selfless team where guys stay ready for their opportunity.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dennis Schröder"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jordi Fernandez praises the energy and performance of Dennis Schroder off the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordi Fernández",
+      "timestamp": "03:43",
+      "summary_phrase": "Jordi Fernández on Mikal Bridges' learning experience against physical defense",
+      "names_mentioned": [
+        "Mikal Bridges"
+      ],
+      "excerpt": "I think it was a learning night for him because that was real NBA physicality.",
+      "quote": "I think it was a learning night for him because that was real NBA physicality. Those defenders are great and his setups need to be better, and how he plays pick and roll, how he manages the game, how he needs to find shots for some of his teammates, taking care of the ball. I'm happy with how he competed, but I'm going to keep demanding more. More is more ball security, more playmaking for your teammates, more physicality on defense, all those things, because I know he's more than capable of doing it.",
+      "verbatim_original_language": "",
+      "start_seconds": 223,
+      "end_seconds": 259,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jordi Fernandez says Mikal Bridges had a learning night against real NBA physicality and notes that he will continue to demand more from him in terms of ball security and playmaking.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mikal Bridges"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez discusses the challenges Mikal Bridges faced against physical defense and areas for his improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordi Fernández",
+      "timestamp": "05:08",
+      "summary_phrase": "Jordi Fernández on Mikal Bridges' versatility and impact",
+      "names_mentioned": [
+        "Mikal Bridges"
+      ],
+      "excerpt": "I trust Mikal and I think that he can make an impact against whoever.",
+      "quote": "I trust Mikal and I think that he can make an impact against whoever. If Wembanyama is down the floor, Mikal can make the pull-up. If Wembanyama is down the floor, Mikal can touch the paint and spray for his teammates. He's a good finisher at the rim. Some of those is like taking off too early, like in transition, he's just probably too excited to score and a defender was there. Those are the ones we watch, we study with him, and we're going to keep cleaning up the little things.",
+      "verbatim_original_language": "",
+      "start_seconds": 308,
+      "end_seconds": 343,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordi Fernandez expresses his trust in Mikal Bridges and says the coaching staff is working with him to clean up his decision making in transition.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mikal Bridges",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "BKN",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez explains his trust in Mikal Bridges and how he can impact the game against players like Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "XFq0rlKQ7ZM",
+  "url": "https://www.youtube.com/watch?v=XFq0rlKQ7ZM",
+  "channel_team": "Brooklyn Nets",
+  "published": "2026-12-26T17:52:17Z",
+  "duration_seconds": 351,
+  "processed_at": "2026-12-26T20:18:33Z",
+  "run_id": "2026-12-26T2018Z-20utc",
+  "is_one_off": false,
+  "third_party": true
+}

@@ -1,0 +1,173 @@
+{
+  "video_title": "Erik Spoelstra: Jayson Tatum is a HANDFUL | Celtics vs Heat Post Game",
+  "speakers_seen": [
+    "Erik Spoelstra"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "00:03",
+      "summary_phrase": "Erik Spoelstra on the Celtics' early offensive dominance",
+      "names_mentioned": [],
+      "excerpt": "the play that set the tone right off the bat was an offensive rebound crash from the corner",
+      "quote": "The play that set the tone right off the bat was an offensive rebound crash from the corner that we talked about from one of their perimeter players that led to a three. From that point, they just dominated their game over our game. That's what it came down to. The airspace threes where all the different ways that we didn't get them off the line. The nine made threes and five offensive rebounds in the first quarter, that set the tone for the entire game.",
+      "verbatim_original_language": "",
+      "start_seconds": 3,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Erik Spoelstra says the Celtics set the tone early in the first quarter with their offensive rebounding and three point shooting. He noted that from that point on they just dominated their game over ours.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses the Miami Heat's defensive struggles against the Boston Celtics in their post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "00:46",
+      "summary_phrase": "Erik Spoelstra on the team's need for greater defensive grit",
+      "names_mentioned": [],
+      "excerpt": "we have to collectively have a mentality where we're doing the things that are necessary to win",
+      "quote": "It doesn't feel great, that's for sure, and we have to take it to heart. Yes, it's two games out of a long season, but these are also signs that we have to collectively have a mentality where we're doing the things that are necessary to put ourselves in a position to win, and certainly showing a lot more grit when a team goes on a run, not to let it get to the point that it's gotten to the last two games.",
+      "verbatim_original_language": "",
+      "start_seconds": 46,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Erik Spoelstra admits the team needs to show more grit after a tough start to the season. He says they have to take these early losses to heart and improve their mentality when the opponent goes on a run.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra reflects on the team's defensive mentality and the need for more grit following a loss to the Boston Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "01:49",
+      "summary_phrase": "Erik Spoelstra on the team's lack of physical defensive presence",
+      "names_mentioned": [],
+      "excerpt": "establish a level of physicality. That's who we are",
+      "quote": "Establish a level of physicality. That's who we are, and when we've been at our best, we've talked about our level of physicality and the ground and pound on both sides of the court. We did not have that tonight. They established themselves physically over us, offensive reboundings, but all the 50-50s, the bobbles, the loose balls, the ball slipping out of our hands more than a half dozen times, probably double digits during the course of the game. You're not going to beat a good team with that kind of carelessness.",
+      "verbatim_original_language": "",
+      "start_seconds": 109,
+      "end_seconds": 144,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Spoelstra says the Heat lacked their signature physicality against Boston. He pointed to double digit loose ball errors and a lack of ground and pound effort as the main reasons they could not compete.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra explains the lack of physical presence and ball security from the Miami Heat during their game against the Boston Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "02:40",
+      "summary_phrase": "Erik Spoelstra on the difficulty of defending the Celtics' swarming defense",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "they swarm. So it's one thing to be able to get by your defender, but there will be",
+      "quote": "They swarm. So it's one thing to be able to get by your defender, but there will be likely two other defenders swarming, and they do it in a unique way where you're used to having open driving angles, they'll bring the third defender and rotate behind that, and that's why you can't miss moments. Your spacing has to be great, but you also are going to have to be okay making the pass, and we were sticky with the ball tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 160,
+      "end_seconds": 192,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Erik Spoelstra breaks down the Celtics defensive scheme saying they swarm in a unique way that forces you to make the extra pass. He admitted the Heat were too sticky with the ball tonight.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra analyzes the defensive pressure applied by the Boston Celtics and the resulting offensive challenges for the Miami Heat.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "03:21",
+      "summary_phrase": "Erik Spoelstra on the challenge of containing Jayson Tatum",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "we couldn't get him off his spots. And then once he got his threes going",
+      "quote": "We couldn't get him off his spots. And then once he got his threes going, then he got every other part of his game going. He is a handful when he's shooting the ball like that, then when he's shooting his mid-range like that. But the things that you definitely have to take away are the airspace ones. He had a rocker step three on us, he had a missed assignment on another one. But they do what they do well, they totally earned this. There's no other way to say it. They pounded us with their game and we have to be a lot better.",
+      "verbatim_original_language": "",
+      "start_seconds": 201,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Erik Spoelstra on Jayson Tatum after the loss. He says Tatum is a handful when he gets his shot going and that the Heat failed to get him off his spots or take away the open looks.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "MIA",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses the difficulty of defending Jayson Tatum after a loss to the Boston Celtics.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "OzCdzamY2GE",
+  "url": "https://www.youtube.com/watch?v=OzCdzamY2GE",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-26T17:56:44Z",
+  "duration_seconds": 255,
+  "processed_at": "2026-12-26T20:18:31Z",
+  "run_id": "2026-12-26T2018Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

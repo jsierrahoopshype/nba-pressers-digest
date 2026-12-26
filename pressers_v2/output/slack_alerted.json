@@ -2991,5 +2991,38 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "OzCdzamY2GE": {
+   "channel": "Boston Celtics",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-26",
+   "is_one_off": false,
+   "queued_at": "2026-12-26T20:18:34Z",
+   "run_id": "2026-12-26T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-26",
+   "speaker": "Erik Spoelstra",
+   "title": "Erik Spoelstra: Jayson Tatum is a HANDFUL | Celtics vs Heat Post Game",
+   "top_quote": "The play that set the tone right off the bat was an offensive rebound crash from the corner that we talked about from one of their perimeter players that led to a three. From that point, they just dominated their game over our game. That's what it came down to. The airspace threes where all the different ways that we didn't get them off the line. The nine made threes and five offensive rebounds in the first quarter, that set the tone for the entire game.",
+   "video_id": "OzCdzamY2GE"
+  },
+  "XFq0rlKQ7ZM": {
+   "channel": "Brooklyn Nets",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-26",
+   "is_one_off": false,
+   "queued_at": "2026-12-26T20:18:34Z",
+   "run_id": "2026-12-26T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-26",
+   "speaker": "Jordi Fernández",
+   "title": "Jordi Fernández Postgame Press Conference vs. San Antonio",
+   "top_quote": "I'm very proud of the group. That's a very good team out there. We struggled in that second quarter, eight turnovers for 12 points, and then we had six turnovers for the second half, won the half by four points, had opportunities. I'm just proud of the group. It was not perfect, we missed shots, we missed open shots, I don't care that those were very, very good shots. We defended, we defended together, we were physical. Once again, the free-throw disparity, it's pretty impressive, this is just a fact, and we're going to move on and we're going to keep fighting.",
+   "video_id": "XFq0rlKQ7ZM"
+  }
+ }
 }
