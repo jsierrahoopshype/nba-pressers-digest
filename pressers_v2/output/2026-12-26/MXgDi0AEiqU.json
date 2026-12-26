@@ -1,0 +1,300 @@
+{
+  "video_title": "“I Felt Emotional Getting Back On The Court.” | Donte Divincenzo Postgame Sound | 12.25.26",
+  "speakers_seen": [
+    "Donte Divincenzo",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Donte Divincenzo",
+      "timestamp": "00:07",
+      "summary_phrase": "Donte Divincenzo on the emotional return to the court",
+      "names_mentioned": [],
+      "excerpt": "I wanted to cry. All the hard work, dark days, but there's always something special with the fans.",
+      "quote": "I wanted to cry. All the hard work, dark days, but there's always something special with the fans. It just meant a lot just to hear them. Even as I was walking to the court, they started. I'm forever grateful for the love that I get from them.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 8,
+      "social_post": "Donte Divincenzo on his return to the court: I wanted to cry. All the hard work, dark days, but there is always something special with the fans. It just meant a lot just to hear them.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Donte Divincenzo reflects on his emotions while returning to the court after a period of injury recovery.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Donte Divincenzo",
+      "timestamp": "00:38",
+      "summary_phrase": "Donte Divincenzo on his physical and mental preparation",
+      "names_mentioned": [],
+      "excerpt": "I think I've been ready, but it's just the last couple weeks of fine tuning stuff.",
+      "quote": "I think I've been ready, but it's just the last couple weeks of fine tuning stuff. There's only so much you can fine tune until you get into a game and get your game under you and get your game rhythm under you. I felt like I was ready for a little while now, but at the same time, that helps when you feel ready for a little bit, because then you can feel that calmness. You're not so anxious, you're not just trying to rush out there.",
+      "text_blocks": [],
+      "start_seconds": 38,
+      "end_seconds": 72,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Donte Divincenzo says he felt ready to play for a while but needed game rhythm to settle in: I felt like I was ready for a little while now, but at the same time, that helps when you feel ready for a little bit, because then you can feel that calmness.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Donte Divincenzo discusses his mental and physical preparation leading up to his return to game action.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Donte Divincenzo",
+      "timestamp": "01:25",
+      "summary_phrase": "Donte Divincenzo on his physical feeling during his return",
+      "names_mentioned": [],
+      "excerpt": "That first one left my hands and I was like, oh, that's going in.",
+      "quote": "That first one left my hands and I was like, oh, that's going in. I didn't know what celebration to do. I didn't know anything. I was just out there. And then towards the end of that first round, I started to feel like I was settling in a little bit. And then when I went back out second half, it just felt normal. Hitting the pocket and relocating and stuff like that just felt like a little bit of my normal self, which is going to take time, but I hold myself to a high expectation.",
+      "text_blocks": [],
+      "start_seconds": 85,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Donte Divincenzo on his first shot back: That first one left my hands and I was like, oh, that is going in. I did not know what celebration to do. I was just out there.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Donte Divincenzo describes how he felt during his first game back and the process of settling into his rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Donte Divincenzo",
+      "timestamp": "02:05",
+      "summary_phrase": "Donte Divincenzo on his role in the Timberwolves' current grind",
+      "names_mentioned": [
+        "Karl-Anthony Towns",
+        "Rudy Gobert",
+        "Trey"
+      ],
+      "quote": "Just keep making winning plays. We have a hell of a team. Guys have been out all year and we are where we are right now. Just encouraging everybody and just making simple winning plays and letting these guys flourish wherever their spots are. And just getting familiar like we got Karl-Anthony Towns to trade them on. I didn't play much with Karl-Anthony Towns. So just getting that under my belt. And I haven't played with Rudy Gobert at all. I played with Trey and Sack when we weren't even winning. So it's all kind of new.",
+      "text_blocks": [],
+      "start_seconds": 125,
+      "end_seconds": 162,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Donte Divincenzo on adjusting to his new teammates: I have not played with Rudy Gobert at all. I played with Trey and Sack when we were not even winning. So it is all kind of new.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Karl-Anthony Towns",
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Donte Divincenzo discusses the challenge of building chemistry with teammates like Karl-Anthony Towns and Rudy Gobert.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Donte Divincenzo",
+      "timestamp": "03:19",
+      "summary_phrase": "Donte Divincenzo on managing his recovery throughout the season",
+      "names_mentioned": [],
+      "excerpt": "I kind of look at this whole year as I'm still on rehab.",
+      "quote": "I kind of look at this whole year as I'm still on rehab. And that's kind of how I'm approaching the entire year. Don't get too down on myself when I want to play and medical or coach says, hey, this is where we're at right now and it's a build up and I understand the long-term plan. But that's just the competitor in me and I guess I have trusted these guys the entire process and they got me here at this day. So I'm going to continue to trust in what they think and what they believe.",
+      "text_blocks": [],
+      "start_seconds": 199,
+      "end_seconds": 237,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Donte Divincenzo on his long term recovery: I kind of look at this whole year as I am still on rehab. And that is kind of how I am approaching the entire year.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Donte Divincenzo explains his approach to managing his ongoing recovery throughout the remainder of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Donte Divincenzo",
+      "timestamp": "04:52",
+      "summary_phrase": "Donte Divincenzo on his mindset during his injury recovery",
+      "names_mentioned": [],
+      "excerpt": "I was always looking at All-Star break. That was kind of where I was looking.",
+      "quote": "I was always looking at All-Star break. That was kind of where I was looking. And then as I started progressing the strength stuff, I didn't know how I was going to react when I got on the court. And then probably two or three weeks went by where I didn't feel anything at all, no soreness, nothing. And when I talked to you at your podcast, that was when I kind of was like, oh, Christmas is definitely feasible. And I circled it, told medical, this is what I'm circling, but we can move it.",
+      "text_blocks": [],
+      "start_seconds": 292,
+      "end_seconds": 329,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Donte Divincenzo on targeting his return date: I was always looking at All-Star break. And then as I started progressing the strength stuff, I did not know how I was going to react when I got on the court.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Donte Divincenzo details the timeline he set for his return and how he communicated his progress to the medical staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Donte Divincenzo",
+      "timestamp": "06:12",
+      "summary_phrase": "Donte Divincenzo on Rudy Gobert's impact on the team",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "First of all, his energy is contagious.",
+      "quote": "First of all, his energy is contagious. And I think we've talked about that all year. Everybody's talked about that. But in terms of the basketball, just the first time being out there, finding wins to be aggressive and when to pass. It's the first time watching it tonight. There's not many times where he's making the wrong read. So it's amazing to play with him. I know playing against him for all these years sucked. So I'm glad to be on the court with him.",
+      "text_blocks": [],
+      "start_seconds": 372,
+      "end_seconds": 405,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Donte Divincenzo on playing with Rudy Gobert: It is amazing to play with him. I know playing against him for all these years sucked. So I am glad to be on the court with him.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Donte Divincenzo shares his thoughts on playing alongside Rudy Gobert for the first time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Donte Divincenzo",
+      "timestamp": "07:34",
+      "summary_phrase": "Donte Divincenzo on his intentional approach to recovery",
+      "names_mentioned": [],
+      "excerpt": "I was intentional of going into the day of saying, today I'm going to jump into the big.",
+      "quote": "I was intentional of going into the day of saying, today I'm going to jump into the big every time and try to finish. Just to work on awkward landings and stuff like that. And a couple days I would come in and off a DHO was trying to get as low as possible in a live action and just being intentional every single day. So doing it in a game is just going to build the confidence because I know what's there.",
+      "text_blocks": [],
+      "start_seconds": 454,
+      "end_seconds": 486,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Donte Divincenzo on his rehab process: I was intentional of going into the day of saying, today I am going to jump into the big every time and try to finish. Just to work on awkward landings.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Donte Divincenzo explains the specific drills and intentional movements he practiced during rehab to build confidence for game action.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Donte Divincenzo",
+      "timestamp": "09:38",
+      "summary_phrase": "Donte Divincenzo on his close relationship with Jaden McDaniels",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "That's a brother to me, all summer long, playing video games, talking to each other in FaceTime.",
+      "quote": "That's a brother to me, all summer long, playing video games, talking to each other in FaceTime, kids playing together. That's someone that when I first got here, I did not know I was going to be this close with. And super close with him, super thankful for him. And you know, a little bit of like when you go through rehab, you're always trying to search for motivation, inspiration, and he was a big part of that of coming in every day just trying to show him like, it's weird, we go through rehab, you're like, I'm going to be back, I'm going to be back for me. But like, going through it, like I just worked out with him all last year, so I was like, bro, I'm coming back. Don't worry about it, I'm coming back. And it kept me going, thinking about like trying to help him when I get back.",
+      "text_blocks": [],
+      "start_seconds": 578,
+      "end_seconds": 638,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 8,
+      "social_post": "Donte Divincenzo on his bond with Jaden McDaniels: That is a brother to me, all summer long, playing video games, talking to each other in FaceTime, kids playing together. That is someone that when I first got here, I did not know I was going to be this close with.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Donte Divincenzo discusses his close personal relationship with teammate Jaden McDaniels and how it helped him during his rehab.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "MXgDi0AEiqU",
+  "url": "https://www.youtube.com/watch?v=MXgDi0AEiqU",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-26T05:24:34Z",
+  "duration_seconds": 650,
+  "processed_at": "2026-12-26T05:25:47Z",
+  "run_id": "2026-12-26-overnight",
+  "is_one_off": false
+}

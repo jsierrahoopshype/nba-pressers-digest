@@ -1,0 +1,234 @@
+{
+  "video_title": "Shai Gilgeous-Alexander on Staying Present | Postgame Media | December 25, 2026",
+  "speakers_seen": [
+    "Shai Gilgeous-Alexander"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "00:13",
+      "summary_phrase": "Shai Gilgeous-Alexander on the team's adaptation to roster changes",
+      "names_mentioned": [],
+      "excerpt": "the way we were accustomed to winning has just changed and we have to use this experience",
+      "quote": "I don't think it's more so tonight. I think just as the season as a whole, with the group changing so drastically, the way we were accustomed to winning has just changed and we have to use this experience to figure out how to win in other ways. And I think that's all we're doing. This group is just figuring out how to play with each other, what buttons to push, what plays to run with the personnel. And yeah, we're getting better because we're just using this experience the right way and continuing to accept the new challenge.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on the Thunder adjusting to roster changes: The way we were accustomed to winning has changed and we have to use this experience to figure out how to win in other ways.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander discusses how the Thunder are adapting to roster changes throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "01:48",
+      "summary_phrase": "Shai Gilgeous-Alexander on the team's resilience and staying present",
+      "names_mentioned": [],
+      "excerpt": "we've done a good job of just rolling with the punches and staying present",
+      "quote": "We've done a good job of just rolling with the punches and staying present. Having belief in ourselves, obviously, but not making no excuses, just staying present and going out there and trying to do our job each and every one of us. And we've been getting better as of recent because of it.",
+      "text_blocks": [],
+      "start_seconds": 108,
+      "end_seconds": 129,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on the Thunder mindset: We have done a good job of rolling with the punches and staying present. Not making any excuses and just going out there and trying to do our job.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander explains the team's mindset of staying present and avoiding excuses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "02:20",
+      "summary_phrase": "Shai Gilgeous-Alexander on Luguentz Dort's development as a shooter",
+      "names_mentioned": [
+        "Luguentz Dort"
+      ],
+      "excerpt": "I don't know if you guys know but Heart used to be a real three-point threat",
+      "quote": "I don't know if you guys know but Heart used to be a real three-point threat when he was younger. I think he had back surgery and put on muscle so it kind of changed his touch a little bit. But he's worked at it. He gets some shots and he steps into it with confidence and he's been making them. He's just working hard, nothing new, nothing that I didn't expect. He has a pretty good-looking shot. It was never ugly, you know, it was bound to go in.",
+      "text_blocks": [],
+      "start_seconds": 140,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Shai Gilgeous-Alexander on Luguentz Dort: He used to be a real three-point threat when he was younger. I think he had back surgery and put on muscle so it changed his touch a little bit, but he has worked at it and he is making them.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luguentz Dort"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Shai Gilgeous-Alexander discusses the shooting development and work ethic of his teammate Luguentz Dort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "03:13",
+      "summary_phrase": "Shai Gilgeous-Alexander on LaMelo Ball's dynamic offensive impact",
+      "names_mentioned": [
+        "LaMelo Ball"
+      ],
+      "excerpt": "he's always a threat because he's so free-flowing and free-playing",
+      "quote": "He's pretty dynamic. He's always a threat because he's so free-flowing and free-playing that there's no restraints to what he can do on the court. So you always have to be on your toes when you're guarding him. And guys like that are always tough to cover and then it just is a domino effect for the rest of the group. They've done a good job of remaining who they are, obviously with Ant getting injured. They've done a good job this year of playing the right way. They're a good team regardless, they've been to the conference finals a bunch of times in the past years. They know how to win ball games and they're showing it.",
+      "text_blocks": [],
+      "start_seconds": 193,
+      "end_seconds": 238,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Shai Gilgeous-Alexander on guarding LaMelo Ball: He is pretty dynamic. He is always a threat because he is so free-flowing and free-playing that there are no restraints to what he can do on the court.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "OKC",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander describes the offensive challenges posed by LaMelo Ball and the opposing team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "04:03",
+      "summary_phrase": "Shai Gilgeous-Alexander on Dante's return and recovery",
+      "names_mentioned": [
+        "Dante"
+      ],
+      "excerpt": "I just told him that congrats on the speedy recovery and happy to have him back",
+      "quote": "He's a really good shooter so that wasn't a scout obviously. The total game plan didn't change much, but obviously adding a guy with that capability from three changes things a little bit different. And then I was just, at the end of the game I just told him that congrats on the speedy recovery and happy to have him back out there. Injuries like that never are fun and yeah, they're unfortunate, but he's done a good job of getting back and played pretty well tonight.",
+      "text_blocks": [],
+      "start_seconds": 243,
+      "end_seconds": 276,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Shai Gilgeous-Alexander on facing a player returning from injury: I just told him congrats on the speedy recovery and happy to have him back out there. Injuries like that are never fun and they are unfortunate.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dante"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Shai Gilgeous-Alexander comments on the return of a teammate from injury following the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "04:44",
+      "summary_phrase": "Shai Gilgeous-Alexander on his new Nike shoe line",
+      "names_mentioned": [],
+      "excerpt": "me being authentic to myself and how I use them, how I play in them",
+      "quote": "A lot of what you guys already got with the one, just me being authentic to myself and how I use them, how I play in them, the colors I use, where they show up, when they show up. But yeah, they felt really good out there and I'm excited about the path forward.",
+      "text_blocks": [],
+      "start_seconds": 284,
+      "end_seconds": 305,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Shai Gilgeous-Alexander on his new Nike shoe line: A lot of what you guys already got with the one, just me being authentic to myself and how I use them, how I play in them, the colors I use.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander shares his thoughts on his new Nike shoe line.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "05:37",
+      "summary_phrase": "Shai Gilgeous-Alexander on the team's refusal to make excuses",
+      "names_mentioned": [],
+      "excerpt": "no matter what, don't make excuses for ourselves",
+      "quote": "We just, no matter what, don't make excuses for ourselves. At the end of the day, we're still a team full of NBA players and a team full of NBA players should be able to go out there and compete at a high level. And you compete at a high level and the game comes down to a few plays, you can go get some. We just take it a step at a time, stay present in the moment and big thing is don't make excuses for ourselves.",
+      "text_blocks": [],
+      "start_seconds": 337,
+      "end_seconds": 371,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander: No matter what, we do not make excuses for ourselves. At the end of the day, we are still a team full of NBA players and a team full of NBA players should be able to go out there and compete at a high level.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander reiterates the team's commitment to competing and not making excuses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "3yrrCyS7LOQ",
+  "url": "https://www.youtube.com/watch?v=3yrrCyS7LOQ",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-26T05:24:02Z",
+  "duration_seconds": 382,
+  "processed_at": "2026-12-26T05:25:42Z",
+  "run_id": "2026-12-26-overnight",
+  "is_one_off": false
+}

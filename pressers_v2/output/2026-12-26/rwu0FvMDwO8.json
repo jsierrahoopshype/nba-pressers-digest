@@ -1,0 +1,237 @@
+{
+  "video_title": "“It Was Good To Have My Brother [Donte] Back.” | Jaden McDaniels Postgame Sound | 12.25.26",
+  "speakers_seen": [
+    "Jaden McDaniels"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "00:03",
+      "summary_phrase": "Jaden McDaniels on the impact of Donte DiVincenzo's return",
+      "names_mentioned": [
+        "Donte DiVincenzo"
+      ],
+      "excerpt": "It was great to have Donte out there, you know. We all been watching him put his work in.",
+      "quote": "It was great to have Donte out there, you know. We all been watching him put his work in, and we just know that we missed Donte throughout the season. It was just exciting to have him on the floor running out there with us.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 20,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jaden McDaniels says it was great to have Donte DiVincenzo back on the floor after his injury. He noted the team has missed his presence throughout the season.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaden McDaniels discusses the return of teammate Donte DiVincenzo to the Timberwolves lineup after an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "00:20",
+      "summary_phrase": "Jaden McDaniels on Donte DiVincenzo's dedication during injury",
+      "names_mentioned": [
+        "Donte DiVincenzo"
+      ],
+      "excerpt": "He was putting in work three days after he got hurt, so you could tell that he was anxious.",
+      "quote": "He was putting in work three days after he got hurt, so you could tell that he was anxious and wanted to come help us, and I think he did great tonight.",
+      "text_blocks": [],
+      "start_seconds": 20,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jaden McDaniels praised Donte DiVincenzo for his work ethic, noting he was back in the gym just three days after his injury because he was anxious to help the team.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jaden McDaniels comments on the work ethic Donte DiVincenzo displayed while recovering from his injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "00:55",
+      "summary_phrase": "Jaden McDaniels on the Timberwolves' ability to bounce back",
+      "names_mentioned": [],
+      "excerpt": "We are a good enough team to where we could win 10 out of the next 12 games.",
+      "quote": "I know it's a long season, stuff like this happens. We are a good enough team to where we could win 10 out of the next 12 games, so I'm not really tripping for real.",
+      "text_blocks": [],
+      "start_seconds": 55,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jaden McDaniels is not worried about the Timberwolves' recent struggles, saying the team is good enough to win 10 out of the next 12 games.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels expresses confidence in the team's ability to win games despite a long season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "01:15",
+      "summary_phrase": "Jaden McDaniels on managing team health throughout the season",
+      "names_mentioned": [],
+      "excerpt": "We haven't been fully healthy since the third game in the season, so it's nothing new.",
+      "quote": "We haven't been fully healthy since the third game in the season, so it's nothing new. I feel like we're adjusted to it. It doesn't matter who goes down that night, I feel like we got to go play and go try to win.",
+      "text_blocks": [],
+      "start_seconds": 75,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jaden McDaniels on the Timberwolves' injury woes: We have not been fully healthy since the third game of the season, so it is nothing new. We just have to go play and try to win.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jaden McDaniels discusses how the team has adjusted to dealing with various injuries throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "01:41",
+      "summary_phrase": "Jaden McDaniels on the need for improved defensive intensity",
+      "names_mentioned": [],
+      "excerpt": "We just got to get our defensive intensity back and staying as one and then defensive rebounding.",
+      "quote": "We just got to get our defensive intensity back and staying as one and then defensive rebounding. We were giving teams too many opportunities after we stop them.",
+      "text_blocks": [],
+      "start_seconds": 101,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jaden McDaniels says the Timberwolves need to improve their defensive intensity and focus on defensive rebounding to stop giving opponents extra opportunities.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels identifies defensive intensity and rebounding as areas the team needs to improve.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "02:04",
+      "summary_phrase": "Jaden McDaniels on how Donte DiVincenzo opens up the offense",
+      "names_mentioned": [
+        "Donte DiVincenzo"
+      ],
+      "excerpt": "It's going to open up a lot of space for us. Donte can shoot from anywhere on the court.",
+      "quote": "It's going to open up a lot of space for us. Donte can shoot from anywhere on the court. If he's next to you in that gap, you're going to have enough space to drive, and if they help, they're going to leave a great shooter open.",
+      "text_blocks": [],
+      "start_seconds": 124,
+      "end_seconds": 142,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jaden McDaniels believes Donte DiVincenzo will open up the offense, noting that his ability to shoot from anywhere creates more space for teammates to drive.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaden McDaniels explains how Donte DiVincenzo's shooting ability creates more offensive space for his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "03:47",
+      "summary_phrase": "Jaden McDaniels on the need for more physical defense",
+      "names_mentioned": [],
+      "excerpt": "I feel like we just got to start the game on defense more physical.",
+      "quote": "I feel like we just got to start the game on defense more physical, so then throughout the game we're able to be more physical throughout the game and they might not call certain fouls, but we just got to be smarter sometimes.",
+      "text_blocks": [],
+      "start_seconds": 227,
+      "end_seconds": 244,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jaden McDaniels says the Timberwolves need to start games with more physical defense and play smarter to avoid unnecessary fouls.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels discusses the need for the Timberwolves to play with more physical defense and better decision-making.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "rwu0FvMDwO8",
+  "url": "https://www.youtube.com/watch?v=rwu0FvMDwO8",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-26T05:20:42Z",
+  "duration_seconds": 267,
+  "processed_at": "2026-12-26T05:25:42Z",
+  "run_id": "2026-12-26-overnight",
+  "is_one_off": false
+}

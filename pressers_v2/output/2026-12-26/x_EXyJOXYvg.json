@@ -1,0 +1,252 @@
+{
+  "video_title": "“Lack Of Discipline Has Been A Bad Habit For Us.” | Chris Finch Postgame Sound | 12.25.26",
+  "speakers_seen": [
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "timestamp": "00:00",
+      "summary_phrase": "Chris Finch on the team's lack of discipline in fourth quarter",
+      "names_mentioned": [],
+      "excerpt": "Lack of discipline. We have this habit now where we're just fouling the other team into the game.",
+      "quote": "It's just the inability to get stops in the fourth quarter. They were just waiting. It started by fouling, so that was probably the biggest thing. And then they got some fouls when they weren't in the bonus, shooting fouls. We fouled four jump shooters tonight, so that's a lack of discipline. We have this habit now where we're just fouling the other team into the game. We've done it against Phoenix, we've done it against the Lakers, and we've got to get back to not fouling. We've been really good, but all of a sudden we're in this phase of fouling a lot.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Chris Finch says the Timberwolves are struggling with a lack of discipline late in games. He noted the team has developed a bad habit of fouling jump shooters which is allowing opponents to get back into games.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "PHX",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the team's recurring struggles with fouling and lack of discipline during the fourth quarter of recent games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "00:40",
+      "summary_phrase": "Chris Finch evaluates Rudy Gobert's performance and defensive struggles",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "He got stripped in the paint a bunch of time. We've got to be better around that.",
+      "quote": "He got stripped in the paint a bunch of time. And then they blew up some DHOs with him. We've got to be better around that for sure. But I thought turnovers were high, of course. We made a lot of self-defeating plays. Jaden gets a great offensive rebound and just throws it out of bounds. He has great hustle, but those simple plays you've got to make, or you can't make that one.",
+      "verbatim_original_language": "",
+      "start_seconds": 40,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch on the Timberwolves offensive struggles tonight: We made a lot of self defeating plays. He specifically pointed to turnovers and missed opportunities in the paint as key factors in the loss.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rudy Gobert",
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch evaluates the team's turnovers and specific defensive struggles involving Rudy Gobert and Jaden McDaniels.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "01:16",
+      "summary_phrase": "Chris Finch on the impact of the Caruso-LaMelo Ball matchup",
+      "names_mentioned": [
+        "Caruso",
+        "LaMelo"
+      ],
+      "excerpt": "I thought LaMelo got by him a bunch, you know, we just didn't finish in the paint.",
+      "quote": "I thought LaMelo got by him a bunch, you know, we just didn't finish in the paint. We were 23-for-48 in the paint, with 25 missed shots. We had more missed shots in the paint than we actually made, and we got there almost 50 times. Our finishing was not good. So, you know, Caruso is a great defender and checking fights you all the time, but I thought LaMelo had done a good job of getting to the heart of the defense, we just couldn't finish the play.",
+      "verbatim_original_language": "",
+      "start_seconds": 76,
+      "end_seconds": 110,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch says the team struggled to finish in the paint despite getting there often. He noted they missed 25 shots in the paint while acknowledging the defensive pressure from Alex Caruso.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "LaMelo Ball",
+          "Alex Caruso"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch analyzes the matchup between LaMelo Ball and Alex Caruso while noting the team's inability to finish shots in the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "02:45",
+      "summary_phrase": "Chris Finch praises Dante DiVincenzo's debut and future role",
+      "names_mentioned": [
+        "Dante"
+      ],
+      "excerpt": "Dante was amazing. It was a typical Dante game. He did everything.",
+      "quote": "Dante was amazing. It was a typical Dante game. He did everything. He looked great, found an early rhythm. As his role going forward, obviously, he's still in kind of reintegration mode, so there's going to be some games where he's not going to play, he'll have to rest in back-to-backs, and stay on a minutes restriction and all that kind of stuff. His role will be dependent on that first and foremost. Whether it's 10 minutes or 30 minutes, Dante is going to give you everything he has.",
+      "verbatim_original_language": "",
+      "start_seconds": 165,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch praised Dante DiVincenzo after his debut saying he was amazing. Finch noted that DiVincenzo will remain on a minutes restriction and may sit out back to back games as he continues his reintegration.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Chris Finch discusses Donte DiVincenzo's performance in his debut and explains the plan for his role and minutes restriction moving forward.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "03:36",
+      "summary_phrase": "Chris Finch on Jaden McDaniels' aggression and free throw struggles",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "It's just crazy to me that Jaden McDaniels never goes to the free throw line.",
+      "quote": "It was good to see him aggressive. It's just crazy to me that Jaden McDaniels never goes to the free throw line. Every night after night I see zero free throw attempts for Jaden McDaniels. He gets to the paint a lot and plays through contact, but he was good.",
+      "verbatim_original_language": "",
+      "start_seconds": 216,
+      "end_seconds": 235,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch is confused by the lack of free throw calls for Jaden McDaniels. He says it is crazy that McDaniels never goes to the line despite playing through contact and getting to the paint consistently.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch comments on Jaden McDaniels' aggressive play style and his observation that the player rarely earns free throw attempts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "04:32",
+      "summary_phrase": "Chris Finch on LaMelo Ball's recovery from his Achilles injury",
+      "names_mentioned": [
+        "Dante"
+      ],
+      "excerpt": "The way he attacked it is the way that he attacks everything with incredible purpose and drive.",
+      "quote": "The way he attacked it is the way that he attacks everything with incredible purpose and drive. Relentless, determined. If he had a bad day or a bad week, he always bounced back and had a stronger run after that. He rode those waves of emotion extremely well. I think it was encouraging from the players that had been through the process before that were giving him the confidence that things were always going to be better if he kept working.",
+      "verbatim_original_language": "",
+      "start_seconds": 272,
+      "end_seconds": 303,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Chris Finch praised LaMelo Ball for his recovery from an Achilles injury. He described Ball as relentless and determined throughout the process of getting back on the court.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch reflects on LaMelo Ball's mindset and recovery process while dealing with his Achilles injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Chris Finch",
+      "timestamp": "06:17",
+      "summary_phrase": "Chris Finch on the value of Dante DiVincenzo's communication",
+      "names_mentioned": [
+        "Dante"
+      ],
+      "excerpt": "He's played so much winning basketball, that's who he is as a player.",
+      "quote": "He's played so much winning basketball, that's who he is as a player. He's very focused, he's always on to the next play, he's always getting guys to understand, get on the same page. That type of thing is invaluable. It's just great to have him back in all the ways. Not having had him for so long, sometimes you forget all those little things that he actually does do.",
+      "verbatim_original_language": "",
+      "start_seconds": 377,
+      "end_seconds": 404,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Chris Finch says the communication Dante DiVincenzo brings to the floor is invaluable. He noted that having him back reminds the team of all the little things he does to contribute to winning basketball.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch highlights the value of Donte DiVincenzo's communication and experience on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "x_EXyJOXYvg",
+  "url": "https://www.youtube.com/watch?v=x_EXyJOXYvg",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-26T05:06:01Z",
+  "duration_seconds": 430,
+  "processed_at": "2026-12-26T05:26:00Z",
+  "run_id": "2026-12-26-overnight",
+  "is_one_off": false
+}
