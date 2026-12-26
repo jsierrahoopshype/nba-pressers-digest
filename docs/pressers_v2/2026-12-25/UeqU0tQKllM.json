@@ -1,0 +1,210 @@
+{
+  "video_title": "Mitch Johnson on Spurs Continuing to Grow Together as a Team After Christmas Win vs. Knicks",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:03",
+      "summary_phrase": "Victor Wembanyama's production and impact on the Spurs' offense",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "He's getting to a level where his production supersedes some times, at least my feelings or opinions on how he plays.",
+      "quote": "I don't think so actually. I thought he made some shots. I know his box score, he's getting to a level where his production supersedes some times, at least my feelings or opinions on how he plays. But I thought it was a really ugly win, and I mean that in a complimentary way. To shoot 33% from the field and 27% from three, 24 points in the paint, and you win at Madison Square Garden against a team like that, there's some stuff when you peel back the layers that are some really growth opportunities that we met today.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mitch Johnson calls the Spurs win over the Knicks an ugly win in a complimentary way, noting the team found a way to succeed at Madison Square Garden despite shooting only 33 percent from the field.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses Victor Wembanyama's performance and the team's victory over the New York Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:16",
+      "summary_phrase": "Victor Wembanyama's improved fitness and ability to handle physical play",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I think his fitness has improved, so that allows him to play through some of the physicality.",
+      "quote": "I think his fitness has improved, so that allows him to play through some of the physicality. Obviously, every team since he's entered this league has somewhat of a similar approach in terms of trying to be physical with him. And I think his ability now to play in different spots of the floor and allow his pace to be his tempo instead of trying to rush at times, he's not perfect obviously, but he's really grown in that area. It makes it really tough to play as physical as you want with him and try to contest the way that you have to try to contest at his height point without contact.",
+      "text_blocks": [],
+      "start_seconds": 76,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Mitch Johnson says Victor Wembanyama has shown significant growth in his fitness and tempo, making it increasingly difficult for opposing teams to disrupt him with physical play.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains how Victor Wembanyama has improved his fitness and ability to handle physical play from opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:06",
+      "summary_phrase": "Spurs' ongoing development in closing games and playing with leads",
+      "names_mentioned": [],
+      "excerpt": "It's been a part of the journey before it even after up until that point just in terms of us continuing to learn how to close games.",
+      "quote": "There's an obvious correlation that you refer to. I think it's been a part of the journey before it even after up until that point just in terms of us continuing to learn how to close games, us continuing to learn how to play with leads, us continuing to learn what it takes to play more consistently and more together through 48 minutes. We have a hell of a lot of talent on that team and we have a lot of guys that can make plays, and we have to continue to just understand what that means individually and collectively from the group while also understanding what the game calls upon and that's a lot.",
+      "text_blocks": [],
+      "start_seconds": 126,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says the Spurs are still in the process of learning how to close games and play with leads, emphasizing the need for the group to understand what the game calls for over 48 minutes.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on the Spurs' ongoing development in learning how to close games and play consistently.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:44",
+      "summary_phrase": "Victor Wembanyama's mental toughness and commitment to team expectations",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I think that word willingness is probably at the top of the list of anything.",
+      "quote": "I think that word willingness is probably at the top of the list of anything. He's never shied away from anything, and that's come with success, that's come with failure, that's come with opinions, that's come with criticism, that's come with praise, and it's just going to be more of all that moving forward for him. And it doesn't bother him at all because he's only really preoccupied with his own expectations and the team. And so, I'm not surprised by that at all and I think it's just something that shows his mental toughness.",
+      "text_blocks": [],
+      "start_seconds": 224,
+      "end_seconds": 261,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Mitch Johnson praises Victor Wembanyama for his mental toughness, noting that the star is not bothered by outside criticism because he is only preoccupied with his own expectations and the team.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson comments on Victor Wembanyama's mental toughness and his focus on team expectations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "06:29",
+      "summary_phrase": "Using failure as a catalyst for growth and urgency",
+      "names_mentioned": [],
+      "excerpt": "Failure can push you to have an urgency to improve, an urgency to want to be better.",
+      "quote": "Failure can push you to have an urgency to improve, an urgency to want to be better, an urgency to attack the next opportunity. And the next opportunity we had was in October and we weren't ready for that opportunity either. We started off the year not as sharp as we were and not as sharp as we are now, and we had to get our chin tapped a couple times to kind of lock in and settle in on the season. So again, we talked about it before the game, it's a long season and I think every team goes through a couple stretches where you get a little frustrated with yourselves.",
+      "text_blocks": [],
+      "start_seconds": 389,
+      "end_seconds": 432,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Mitch Johnson says the Spurs had to get their chin tapped a couple times early in the season to lock in and find the urgency needed to improve.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses how early season struggles and failures have helped the team develop a sense of urgency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "07:38",
+      "summary_phrase": "Spurs' focus on execution and fundamentals during the season",
+      "names_mentioned": [
+        "Tobias Harris",
+        "Jakob Poeltl",
+        "Terrence Ross"
+      ],
+      "excerpt": "There's a lot of cleanup and a lot of improvement to be had.",
+      "quote": "The good of it is you're finding ways to win, you're finding ways to push through, you're continuing to hopefully grow in terms of when circumstances or things aren't going your way. And then there's a lot of cleanup and a lot of improvement to be had, whether that's you got execution that's sloppy or fundamentals that need to be sharper or you're introducing new people to lineups and combinations that maybe don't have the reps and the experience and execution, whether it's Tobias Harris or Jakob Poeltl and Terrence Ross. So time will help, we got to keep putting our energy in the right places and just keep riding the current in the season.",
+      "text_blocks": [],
+      "start_seconds": 458,
+      "end_seconds": 501,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says the Spurs are focusing on cleaning up sloppy execution and sharpening fundamentals as they continue to integrate new players into their lineups.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tobias Harris",
+          "Jakob Poeltl",
+          "Terrence Ross"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson talks about the team's need for better execution and fundamentals while integrating new players into the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "UeqU0tQKllM",
+  "url": "https://www.youtube.com/watch?v=UeqU0tQKllM",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-25T21:08:08Z",
+  "duration_seconds": 501,
+  "processed_at": "2026-12-26T01:25:42Z",
+  "run_id": "2026-12-26-overnight",
+  "is_one_off": false
+}

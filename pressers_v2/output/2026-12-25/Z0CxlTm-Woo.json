@@ -1,0 +1,210 @@
+{
+  "video_title": "Derrick White Reacts to Celtics MASSIVE Victory Over the Heat | Celtics vs Heat Postgame",
+  "speakers_seen": [
+    "Derrick White"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Derrick White",
+      "timestamp": "00:34",
+      "summary_phrase": "Derrick White on defensive strategy for slowing down Giannis Antetokounmpo",
+      "names_mentioned": [
+        "Giannis Antetokounmpo",
+        "Jaylen Brown"
+      ],
+      "excerpt": "starts with individual defense who is on him. I think Jaylen Brown did a good job",
+      "quote": "Everybody talks about building a wall and showing bodies. It starts with individual defense who is on him. I think Jaylen Brown did a good job and then all of us have to show a crowd because anytime you see any space he usually has to ramp in transition. So try to show him as many bodies as we can and fly around after that.",
+      "verbatim_original_language": "",
+      "start_seconds": 34,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Derrick White on the defensive plan for Giannis Antetokounmpo: It starts with individual defense, but we have to show a crowd and fly around. We try to show him as many bodies as we can.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Jaylen Brown"
+        ],
+        "teams": [
+          "BOS",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Derrick White explains the defensive strategy the Celtics used to contain Giannis Antetokounmpo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Derrick White",
+      "timestamp": "01:04",
+      "summary_phrase": "Derrick White on Jordan Walsh's impact since rejoining the rotation",
+      "names_mentioned": [
+        "Jordan Walsh"
+      ],
+      "excerpt": "defensively he competes, he gets a tough matchup every night and we really love that",
+      "quote": "It's been great. Obviously defensively he competes, he gets a tough matchup every night and we really love that opportunity. So he does that and then offensively he's been amazing, shooting with confidence, rebounding and just connects us in different ways. He's been really good.",
+      "verbatim_original_language": "",
+      "start_seconds": 64,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Derrick White on Jordan Walsh: He competes defensively and takes tough matchups every night. Offensively he has been amazing, shooting with confidence and rebounding. He connects us in different ways.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jordan Walsh"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Derrick White discusses the recent contributions and impact of teammate Jordan Walsh.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Derrick White",
+      "timestamp": "01:38",
+      "summary_phrase": "Derrick White on the team's depth and versatility in winning games",
+      "names_mentioned": [],
+      "excerpt": "it's been different guys, different units, different groups that have stepped up and made winning plays",
+      "quote": "If you look at all the 12 wins, we could have won differently. It's been different guys, different units, different groups that have stepped up and made winning plays, changed the momentum, changed how the game is going. I think that's a credit to our depth, credit to our guys just trying to find different ways to win.",
+      "verbatim_original_language": "",
+      "start_seconds": 98,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Derrick White on the Celtics depth: If you look at all the 12 wins, we won differently. It has been different guys and different units stepping up to make winning plays. That is a credit to our depth.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Derrick White reflects on the Celtics' depth and their ability to win games in various ways.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Derrick White",
+      "timestamp": "02:07",
+      "summary_phrase": "Derrick White on the experience of playing on Christmas Day",
+      "names_mentioned": [],
+      "excerpt": "kind of brings you back to your childhood. I remember opening presents and then games on",
+      "quote": "It's great. It kind of brings you back to your childhood. I remember opening presents and then games on at 10:00 a.m. and watching basketball all day. To be a part of that will always be special and for me to bring my family around and have them around it even makes it better.",
+      "verbatim_original_language": "",
+      "start_seconds": 127,
+      "end_seconds": 148,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Derrick White on playing on Christmas: It brings you back to your childhood. I remember watching basketball all day. To be a part of that will always be special and having my family around makes it even better.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Derrick White shares his thoughts on the significance of playing in an NBA Christmas Day game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Derrick White",
+      "timestamp": "02:38",
+      "summary_phrase": "Derrick White on having his son involved in pregame warmups",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "my oldest loves basketball, that's all he does at the house is watching basketball highlights",
+      "quote": "Both my kids, just having them there, going through the tunnel and seeing Santa, little things like that is always special. My oldest loves basketball, that's all he does at the house is watching basketball highlights, usually Jayson Tatum's. My highlights don't get on that much but he loves basketball so for him to be on the court and it happened perfectly for me to give him a high five, it's really just about him and having those experiences and trying to give him as many experiences as I can and enjoy it with him.",
+      "verbatim_original_language": "",
+      "start_seconds": 158,
+      "end_seconds": 195,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "Derrick White says his son loves basketball but mostly watches Jayson Tatum highlights. My highlights do not get on that much but it is special to have him on the court and share these experiences with him.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Derrick White talks about the experience of having his children present during pregame warmups.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Derrick White",
+      "timestamp": "03:29",
+      "summary_phrase": "Derrick White on the team's defensive effort in the paint",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "every person we put on the floor can do a little bit different things that is unique",
+      "quote": "I think it just takes all of us. Every person we put on the floor can do a little bit different things that is unique and makes it difficult for them to get to the paint. I think we did a good job of just showing that crowd and also flying around. If someone got beat, if something got messed up, we had someone's back. When you kind of do that, it makes it difficult to get to the paint and score at the rim.",
+      "verbatim_original_language": "",
+      "start_seconds": 209,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Derrick White on the team defensive effort: It takes all of us. Every person on the floor does unique things to make it difficult to get to the paint. If someone gets beat, we have someone back.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Derrick White describes the team's collective defensive effort to protect the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "Z0CxlTm-Woo",
+  "url": "https://www.youtube.com/watch?v=Z0CxlTm-Woo",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-25T23:02:20Z",
+  "duration_seconds": 256,
+  "processed_at": "2026-12-26T01:25:23Z",
+  "run_id": "2026-12-26-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

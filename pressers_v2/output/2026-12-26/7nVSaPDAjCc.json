@@ -1,0 +1,192 @@
+{
+  "video_title": "Chris Finch Christmas Day Pregame Interview With Alan Horton | 12.25.26",
+  "speakers_seen": [
+    "Alan Horton",
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Alan Horton",
+      "speakers": [
+        "Alan Horton",
+        "Chris Finch"
+      ],
+      "timestamp": "00:50",
+      "summary_phrase": "Dante DiVincenzo's return to the lineup after injury recovery",
+      "names_mentioned": [
+        "Dante DiVincenzo"
+      ],
+      "excerpt": "That vibe will be special when he hits the floor tonight.",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "How about things you got in store getting a player back here tonight in Dante DiVincenzo? That vibe will be special when he hits the floor tonight. What are your thoughts? It's been eight months, it's only been 244 days and he just makes a miraculous recovery from that injury to get himself back to playing in an NBA game."
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "Best gift ever really that you could hope for is a player's health and getting him back and what he means to this team and what we've seen him go through in the last eight months or whatever it might be now. Knowing the work he's put in and the team around him's been so dedicated and he's looked great for a long time and it's going to be a nice moment when he gets in that game."
+        }
+      ],
+      "start_seconds": 50,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch says getting Dante DiVincenzo back on the floor after his eight month recovery is the best gift the team could hope for. He has looked great and is ready to return to action tonight.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Alan Horton asks Chris Finch about the return of Donte DiVincenzo to the lineup after his long-term injury recovery.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "speakers": [],
+      "timestamp": "01:41",
+      "summary_phrase": "Dante DiVincenzo's readiness and recovery progress after injury",
+      "names_mentioned": [
+        "Dante DiVincenzo"
+      ],
+      "excerpt": "He's met all of his metrics so far and all the milestones and mileposts that he needs.",
+      "quote": "We're not going to do anything that's going to put any of our players at risk, particularly with an injury like this. At some point you're going to come back and there's nothing left for you to prove in the rehab process. Once you come back, you're still in a rehab process, but that changes because it also has a recovery element to it. He's met all of his metrics so far and all the milestones and mileposts that he needs.",
+      "verbatim_original_language": "",
+      "start_seconds": 101,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Chris Finch on Dante DiVincenzo returning from injury: He has met all of his metrics and milestones. The team will not do anything to put him at risk as he transitions from the rehab process to game recovery.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch explains the medical process and caution taken regarding Donte DiVincenzo returning to play after his injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "speakers": [],
+      "timestamp": "03:13",
+      "summary_phrase": "Defensive strategy against Shai Gilgeous-Alexander and the Thunder",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "He's putting up 35 a game right now so he knows he's got to do more.",
+      "quote": "He's a great player and he's putting up 35 a game right now so he knows he's got to do more, carry more of the load. Taking care of him is one job, but you also have to make sure that nobody steps up with a career night to support him.",
+      "verbatim_original_language": "",
+      "start_seconds": 193,
+      "end_seconds": 213,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch on defending Shai Gilgeous-Alexander: He is a great player putting up 35 a game. The challenge is taking care of him while ensuring nobody else on the Thunder steps up with a career night.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "MIN",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the defensive strategy required to contain Shai Gilgeous-Alexander and the Oklahoma City Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Alan Horton",
+      "speakers": [
+        "Unidentified reporter",
+        "Chris Finch"
+      ],
+      "timestamp": "03:53",
+      "summary_phrase": "Adjusting to a smaller lineup without Jalen Williams",
+      "names_mentioned": [
+        "Yoan Barin-J",
+        "Jonathan Kuminga",
+        "Treylin Lyles",
+        "Mara",
+        "Hartenstein"
+      ],
+      "excerpt": "The dangerous part about being a little bit smaller tonight is that they play the double bigs.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You play a few games now without Yoan Barin-J, but no Jonathan Kuminga tonight. That leaves you a little bit smaller up front. How do you kind of counter that and is Treylin Lyles your starting power forward tonight?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "We're not sure on our starting options just quite yet. The dangerous part about being a little bit smaller tonight is that they play the double bigs. They'll play Mara and Hartenstein together for about 12 to 15 minutes a night. We're going to have to make sure that we have a rotation that is ready for that when it happens."
+        }
+      ],
+      "start_seconds": 233,
+      "end_seconds": 271,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch on facing the Thunder without Jonathan Kuminga: The dangerous part about being smaller is that they play double bigs with Mara and Hartenstein. We have to make sure our rotation is ready for that.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Yoan Barin-J",
+          "Jonathan Kuminga",
+          "Treylin Lyles",
+          "Mara",
+          "Isaiah Hartenstein"
+        ],
+        "teams": [
+          "MIN",
+          "OKC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Chris Finch addresses how the team will adjust their rotation and starting lineup to handle the opponent's size.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "7nVSaPDAjCc",
+  "url": "https://www.youtube.com/watch?v=7nVSaPDAjCc",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-26T00:23:46Z",
+  "duration_seconds": 279,
+  "processed_at": "2026-12-26T01:25:21Z",
+  "run_id": "2026-12-26-overnight",
+  "is_one_off": false
+}
