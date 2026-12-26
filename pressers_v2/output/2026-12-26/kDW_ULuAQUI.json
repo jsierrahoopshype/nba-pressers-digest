@@ -1,0 +1,534 @@
+{
+  "video_title": "Full Denver Nuggets Postgame Media Availability vs. GSW🎙",
+  "speakers_seen": [
+    "Coach Adelman",
+    "Jamal Murray",
+    "Nikola Jokic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Adelman",
+      "timestamp": "00:05",
+      "summary_phrase": "Coach Adelman on the defensive impact of rotating key players",
+      "names_mentioned": [
+        "Jamal Murray",
+        "Christian Braun",
+        "Peyton Watson",
+        "DJ"
+      ],
+      "excerpt": "being able to rotate Christian Braun and Peyton Watson and DJ allows you to keep that pressure up",
+      "quote": "I just thought it was a bunch of guys complimenting Jamal Murray. Christian Braun is really good offensively, but those guys defensively, that's what won us the game again throughout this whole week. Just getting into people and being able to rotate Christian Braun and Peyton Watson and DJ allows you to keep that pressure up. You also give them a break as opposed to sometimes I felt like Christian Braun this year I'd ride him into a 35-minute game. When you're guarding Hall of Fame players, that's a long time to be doing that activity. It was good to see all three guys compliment each other and they all bring different looks.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Coach Adelman on the Nuggets defensive rotation strategy: When you are guarding Hall of Fame players that is a long time to be doing that activity. It was good to see all three guys compliment each other and they all bring different looks.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamal Murray",
+          "Christian Braun",
+          "Peyton Watson"
+        ],
+        "teams": [
+          "DEN",
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Adelman discusses his strategy of rotating players to maintain defensive pressure against Golden State.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Adelman",
+      "timestamp": "00:59",
+      "summary_phrase": "Coach Adelman on maximizing player efficiency through balanced minutes",
+      "names_mentioned": [
+        "Christian Braun",
+        "Peyton Watson"
+      ],
+      "excerpt": "it just allows you to maximize themselves with the minutes they have",
+      "quote": "I think it just allows you to maximize themselves with the minutes they have. They don't have to, and also, if you're struggling, being able to take a break as opposed to me keeping you out there hoping that it's going to turn, it's like just getting a breath of fresh air and then you get back in, you find your rhythm. But yeah, I just think us giving in to the fact that I may only play five minutes here, but I'm going to give everything I got for that five, has lent itself to three really good wins.",
+      "text_blocks": [],
+      "start_seconds": 59,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Coach Adelman on managing bench minutes: I just think us giving in to the fact that I may only play five minutes here but I am going to give everything I got for that five has lent itself to three really good wins.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Adelman explains how managing player minutes helps maximize performance and rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Adelman",
+      "timestamp": "02:20",
+      "summary_phrase": "Coach Adelman on the importance of the possession game against Golden State",
+      "names_mentioned": [
+        "Nikola Jokic",
+        "DJ",
+        "Stephen Curry"
+      ],
+      "excerpt": "the possession game in the NBA is huge and shout out again, Christian Braun four steals",
+      "quote": "I would say neither team really. They had 16, we had 19, but Nikola Jokic had eight obviously. I think the eight too was cool to see because a lot of other guys, excuse me, six, a lot of other guys just making plays, keeping balls alive for him. And then DJ, he flies in there from the corners, man. Six for a guy that plays the three that I slid to the four tonight. It's one of those games where the first two times we played these guys, it felt like they had the ball the whole game. And so at least tonight we matched it. We're plus three in total shots taken. It doesn't seem like a big thing, but it is in games like this, especially against a guy like Stephen Curry. It's just more seconds off the clock, the ball's not in his hand, and more chances for us to get the ball to 27 is pretty good and 15. So the possession game in the NBA is huge and shout out again, Christian Braun four steals, 16 as a team. It's a cool trend right now, just the aggressiveness throughout the whole week.",
+      "text_blocks": [],
+      "start_seconds": 140,
+      "end_seconds": 216,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Coach Adelman on the importance of the possession game against Golden State: It is just more seconds off the clock the ball is not in his hand and more chances for us to get the ball to 27 is pretty good and 15.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nikola Jokic",
+          "Stephen Curry",
+          "Christian Braun"
+        ],
+        "teams": [
+          "DEN",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Coach Adelman analyzes the importance of the possession battle and defensive effort in the win against Golden State.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Coach Adelman",
+      "timestamp": "03:27",
+      "summary_phrase": "Coach Adelman on the team's defensive adjustments and energy",
+      "names_mentioned": [],
+      "excerpt": "it allows us to really put the energy into the defensive end",
+      "quote": "Just playing differently. We have different players. It allows us to really put the energy into the defensive end and that allows our best offensive players to do what they do best. And they're stepping it up too on that end, but we want those guys to play in space with energy as opposed to having the responsibility of everything at once. So it's cool to see these other people step up, be okay with their role. If their shots come to them great, if they find transition baskets great, but it's all through a team concept and the most important thing is getting stops on the other end.",
+      "text_blocks": [],
+      "start_seconds": 207,
+      "end_seconds": 249,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Adelman on the team defensive identity: We want those guys to play in space with energy as opposed to having the responsibility of everything at once. It is cool to see these other people step up be okay with their role.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Coach Adelman describes the team's shift toward a defensive-first identity to support their offensive stars.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Coach Adelman",
+      "timestamp": "04:15",
+      "summary_phrase": "Coach Adelman on the defensive impact of Christian Braun and team aggression",
+      "names_mentioned": [
+        "Christian Braun",
+        "Stephen Curry"
+      ],
+      "excerpt": "having Christian Braun and Christian Braun and DJ all do it in these games makes everybody else feel",
+      "quote": "I think so. And I think the underrated thing is when you watch the sport, you're watching the ball. And so you're watching Christian Braun and Stephen Curry, but it allows the other four guys behind Christian Braun to be up the line even more. Even if you're not necessarily known as a defender, advantage basketball works and being two steps up the floor allows a guy to react and read quicker. So the point of attack stuff in the NBA is so important on the defensive end. And just having Christian Braun and Christian Braun and DJ all do it in these games makes everybody else feel like they can live on that other side of aggressiveness as opposed to being conservative and trying to stick to a game plan.",
+      "text_blocks": [],
+      "start_seconds": 255,
+      "end_seconds": 305,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Adelman on defensive aggression: Having Christian Braun and DJ all do it in these games makes everybody else feel like they can live on that other side of aggressiveness as opposed to being conservative.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Christian Braun",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "DEN",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Coach Adelman explains how aggressive point-of-attack defense creates advantages for the rest of the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Coach Adelman",
+      "timestamp": "05:33",
+      "summary_phrase": "Coach Adelman on Julian Strawther's potential as a bench scorer",
+      "names_mentioned": [
+        "Julian Strawther",
+        "Jamal Murray",
+        "Nikola Jokic",
+        "Pajimski"
+      ],
+      "excerpt": "the more simplistic he plays the better off he is",
+      "quote": "You're right. I mean Julian Strawther has the ability. I think the more simplistic he plays the better off he is. He's one of those guys that long stride, long dribble, he can make a play. He doesn't have to do much to find the paint. We haven't had a lot of guys like that over the course of I'd say four years. And then not to mention your point, he's you can run ATOs for him, he can space the floor on the weak side. But it's best, Pajimski's this way too, where Julian Strawther can make threes, but he also can attack closeouts. And to be able to be a two-point scorer on top of a kind of microwave three-point opportunist, it gives us a guy to run basketball through. And not to mention him complimenting the defensive players that are out there. I feel like everybody feels like they have a responsibility together and when your role is very defined out there, you're always going to play better.",
+      "text_blocks": [],
+      "start_seconds": 333,
+      "end_seconds": 399,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Coach Adelman on Julian Strawther: He can make threes but he also can attack closeouts. To be able to be a two point scorer on top of a microwave three point opportunist it gives us a guy to run basketball through.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Julian Strawther"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Coach Adelman evaluates Julian Strawther's development as a versatile offensive threat.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamal Murray",
+      "timestamp": "06:44",
+      "summary_phrase": "Jamal Murray on the team's consistency and bench performance",
+      "names_mentioned": [],
+      "excerpt": "it's good to get a win on the road in front of the away crowds",
+      "quote": "I mean just a win's a win. It's good to get a win on the road in front of the away crowds and stuff like that, especially on a night like this. So, you know, it was good. It's been fun to watch them just to see them growing the court and and expand his role out there. So, you know, kudos to them and just staying ready, staying with it.",
+      "text_blocks": [],
+      "start_seconds": 404,
+      "end_seconds": 431,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamal Murray on the Nuggets road win: It is good to get a win on the road in front of the away crowds and stuff like that. It has been fun to watch them just to see them growing the court and expand his role out there.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Jamal Murray reflects on the importance of securing a road win and the growth of his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jamal Murray",
+      "timestamp": "07:22",
+      "summary_phrase": "Jamal Murray on the intensity and defensive impact of the new additions",
+      "names_mentioned": [],
+      "excerpt": "they've been amazing, just the intensity that they play with",
+      "quote": "They've been amazing. Just the intensity that they play with, the aggressive they play with on defense, and you know the energy they bring. It's a big spark off the bench for us. They do a lot of the dirty work, a lot of the hard work, you know, picking up and being to the ball, playing physical defense, and they communicate. I think that's a big one, them communicating on the court and talking things out also really helps. So I mean they've they've been great. It's been amazing to watch and it's even been more fun to be out there and you know play with them.",
+      "text_blocks": [],
+      "start_seconds": 442,
+      "end_seconds": 484,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamal Murray on the bench energy: They do a lot of the dirty work a lot of the hard work picking up and being to the ball playing physical defense and they communicate. It has been amazing to watch.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamal Murray praises the defensive intensity and communication brought by the team's bench players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Nikola Jokic",
+      "timestamp": "11:04",
+      "summary_phrase": "Nikola Jokic on the energy and toughness of the new additions",
+      "names_mentioned": [],
+      "excerpt": "they just bring really good energy, really good toughness, physicality, disruption",
+      "quote": "I think they just bring really good energy, really good toughness, physicality, disruption. They're just there, getting the rebounds, getting the steals, getting into people. And they make us, we do the same thing. So it's definitely a great addition for us.",
+      "text_blocks": [],
+      "start_seconds": 664,
+      "end_seconds": 680,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Nikola Jokic on the new additions: They just bring really good energy really good toughness physicality disruption. They are just there getting the rebounds getting the steals getting into people.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nikola Jokic comments on the energy and toughness provided by the team's new additions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Nikola Jokic",
+      "timestamp": "12:01",
+      "summary_phrase": "Nikola Jokic on his record for most games played as a Nugget",
+      "names_mentioned": [
+        "Alex English"
+      ],
+      "excerpt": "it means a lot to be honest, I think it's a great accomplishment",
+      "quote": "It means a lot to be honest. I think it's a great accomplishment, and hopefully I can be this, hopefully I can make a record that nobody can ever break it. Let's say that, that maybe can be a goal.",
+      "text_blocks": [],
+      "start_seconds": 721,
+      "end_seconds": 736,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "Nikola Jokic on his Nuggets games played record: It is a great accomplishment and hopefully I can make a record that nobody can ever break it. Let us say that that maybe can be a goal.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic discusses the significance of setting the franchise record for games played as a Nugget.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Nikola Jokic",
+      "timestamp": "13:00",
+      "summary_phrase": "Nikola Jokic on the coach's role in managing player minutes",
+      "names_mentioned": [
+        "Cam",
+        "Christian"
+      ],
+      "excerpt": "I don't think that, I think that's a coach's problem",
+      "quote": "I don't think that, I think that's a coach's problem. For me, whoever is out there should give 100% and just to try to do your best in your role and whatever you are doing, just try to do your best and earn your minutes and be happy about it.",
+      "text_blocks": [],
+      "start_seconds": 780,
+      "end_seconds": 799,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nikola Jokic on managing minutes: I do not think that I think that is a coach problem. For me whoever is out there should give 100 percent and just to try to do your best in your role.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Nikola Jokic shares his philosophy on player roles and earning minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Nikola Jokic",
+      "timestamp": "13:22",
+      "summary_phrase": "Nikola Jokic on Cam's recent performance and growth",
+      "names_mentioned": [
+        "Cam"
+      ],
+      "excerpt": "I think he's good, but still sometimes you miss and make shots",
+      "quote": "I mean, you know, I think he's good, but still sometimes you miss and make shots that people, people say that, but I think he got a couple of rebounds today, so I think that helped us too. Maybe that, maybe that can be something new in his game, but you know, some addition to his package.",
+      "text_blocks": [],
+      "start_seconds": 802,
+      "end_seconds": 824,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nikola Jokic on Cam: I think he is good but still sometimes you miss and make shots that people say that but I think he got a couple of rebounds today so I think that helped us too.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic discusses the recent performance and rebounding contributions of a teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Nikola Jokic",
+      "timestamp": "13:50",
+      "summary_phrase": "Nikola Jokic on the situation with DeMar DeRozan",
+      "names_mentioned": [
+        "DeMar DeRozan"
+      ],
+      "excerpt": "I'm sad, but you know, that's his decision",
+      "quote": "No, I did not. No, I did not. It happens, you know. I'm sad, but you know, that's his decision.",
+      "text_blocks": [],
+      "start_seconds": 830,
+      "end_seconds": 838,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Nikola Jokic on DeMar DeRozan: It happens you know. I am sad but you know that is his decision.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "DeMar DeRozan"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic briefly addresses a question regarding DeMar DeRozan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Nikola Jokic",
+      "timestamp": "14:45",
+      "summary_phrase": "Nikola Jokic on Julian Strawther's recovery and progress",
+      "names_mentioned": [
+        "Julian Strawther"
+      ],
+      "excerpt": "he had a really tough injury, after that injury you kind of need a little bit more time",
+      "quote": "Yes, you know, he had a really tough injury. After that injury you kind of need a little bit more time to get, not going, just to get comfortable, just to, you know, even when you are driving, you still going to think about, should I land, should I how, should I jump with one or two? And he looks a little bit more comfortable and you know, he's attacking the paint, he's attacking the closeouts, and he's aggressive, he's shooting the ball and I think he's playing really good.",
+      "text_blocks": [],
+      "start_seconds": 885,
+      "end_seconds": 920,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Nikola Jokic on Julian Strawther: He had a really tough injury. He looks a little bit more comfortable and you know he is attacking the paint he is attacking the closeouts and he is aggressive.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Julian Strawther"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Nikola Jokic observes Julian Strawther's recovery and improved comfort on the court following a previous injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Nikola Jokic",
+      "timestamp": "15:32",
+      "summary_phrase": "Nikola Jokic on his emotional leadership style",
+      "names_mentioned": [],
+      "excerpt": "I'm the guy who is emotional, I'm the guy who is going to yell, scream, swear",
+      "quote": "But I told them, I told them before, you know, I'm the guy who is emotional, I'm the guy who is going to yell, scream, swear, whatever, you know, but it's coming from the good heart, you know. And people who play with me a long time, they know that, and I think they don't even care anymore, you know. If I yell, they're just going to listen, you know. But that's that's that's how I process the game and you know, it's emotional game.",
+      "text_blocks": [],
+      "start_seconds": 932,
+      "end_seconds": 965,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 9,
+      "social_post": "Nikola Jokic on his leadership style: I am the guy who is emotional I am the guy who is going to yell scream swear whatever but it is coming from the good heart. If I yell they are just going to listen.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic explains his emotional leadership style and how his teammates respond to it.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Nikola Jokic",
+      "timestamp": "16:08",
+      "summary_phrase": "Nikola Jokic on the team's physical and athletic identity",
+      "names_mentioned": [],
+      "excerpt": "we look a little bit more athletic, we look a little bit more physical",
+      "quote": "Yes, we look a little bit more athletic, we look a little bit more physical and you know, they they play a lot of good minutes, a lot of playoff minutes and seems like you can see why they're that good, you know. They're still a little bit more adapting adaptation phase, but I think they're going to be good.",
+      "text_blocks": [],
+      "start_seconds": 968,
+      "end_seconds": 991,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Nikola Jokic on the team identity: We look a little bit more athletic we look a little bit more physical and you know they play a lot of good minutes and seems like you can see why they are that good.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic assesses the team's evolving physical and athletic identity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "kDW_ULuAQUI",
+  "url": "https://www.youtube.com/watch?v=kDW_ULuAQUI",
+  "channel_team": "Denver Nuggets",
+  "published": "2026-12-26T07:59:30Z",
+  "duration_seconds": 1035,
+  "processed_at": "2026-12-26T08:18:47Z",
+  "run_id": "2026-12-26-overnight",
+  "is_one_off": false
+}
