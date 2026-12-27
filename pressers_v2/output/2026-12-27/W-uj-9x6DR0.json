@@ -13,11 +13,12 @@
         "Taylor Hendricks"
       ],
       "timestamp": "00:05",
-      "summary_phrase": "Taylor Hendricks on his defensive versatility and matchup success",
+      "summary_phrase": "Taylor Hendricks on his performance against Cedric Henderson",
       "names_mentioned": [
-        "Cedric Ceballos"
+        "Taylor Hendricks",
+        "Cedric Henderson"
       ],
-      "excerpt": "A lot of teams they think they can switch when I'm at the five, but if they put somebody like Cedric Ceballos on me, it's barbecue chicken.",
+      "excerpt": "A lot of teams they think they can switch when I'm at the five, but if they put somebody like Cedric Henderson on me, it's barbecue chicken.",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
@@ -25,7 +26,7 @@
         },
         {
           "speaker": "Taylor Hendricks",
-          "text": "It was great for me. A lot of teams they think they can switch when I'm at the five, but if they put somebody like Cedric Ceballos on me, it's barbecue chicken."
+          "text": "It was great for me. A lot of teams they think they can switch when I'm at the five, but if they put somebody like Cedric Henderson on me, it's barbecue chicken."
         }
       ],
       "start_seconds": 5,
@@ -33,20 +34,20 @@
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 9,
-      "social_post": "Taylor Hendricks on his defensive versatility and switching onto smaller defenders: If they put somebody like Cedric Ceballos on me it is barbecue chicken.",
+      "social_post": "Taylor Hendricks on his fourth quarter matchup against Cedric Henderson: If teams think they can switch when I am at the five and put someone like him on me it is barbecue chicken.",
       "team": "Memphis Grizzlies",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "Cedric Ceballos"
+          "Cedric Henderson"
         ],
         "teams": [
           "MEM",
           "LAC"
         ],
         "topics": [],
-        "context": "Taylor Hendricks discusses his ability to exploit defensive mismatches during a postgame interview.",
-        "best": false,
+        "context": "Taylor Hendricks explains his aggressive offensive approach when matched up against Cedric Henderson in the fourth quarter.",
+        "best": true,
         "prompt": "47544341"
       }
     },
@@ -54,9 +55,9 @@
       "rank": 2,
       "speaker": "Taylor Hendricks",
       "timestamp": "00:44",
-      "summary_phrase": "Taylor Hendricks on the Grizzlies' defensive pressure and intensity",
+      "summary_phrase": "Taylor Hendricks on the key to Memphis's defensive intensity",
       "names_mentioned": [],
-      "excerpt": "Trying to let them have no room to breathe when they're bringing up the ball.",
+      "excerpt": "Just really picking up the pressure, trying to let them have no room to breathe when they're bringing up the ball.",
       "quote": "Just really picking up the pressure, trying to let them have no room to breathe when they're bringing up the ball. We're trying to get in their actions, trying to deny everything, just trying to make it hard for them and that helps us out.",
       "verbatim_original_language": "",
       "start_seconds": 44,
@@ -64,7 +65,7 @@
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Taylor Hendricks on the Grizzlies defensive intensity: We are trying to let them have no room to breathe when they are bringing up the ball and trying to deny everything.",
+      "social_post": "Taylor Hendricks on the Grizzlies defensive strategy: We are trying to get in their actions and deny everything to make it hard for them.",
       "team": "Memphis Grizzlies",
       "structured": {
         "speaker_role": "player",
@@ -73,7 +74,7 @@
           "MEM"
         ],
         "topics": [],
-        "context": "Taylor Hendricks explains the defensive strategy the Grizzlies used to pressure their opponents.",
+        "context": "Taylor Hendricks describes the team's defensive strategy of applying full-court pressure to disrupt the opponent.",
         "best": false,
         "prompt": "47544341"
       }
@@ -85,14 +86,14 @@
       "summary_phrase": "Taylor Hendricks on the synergy between offense and defense",
       "names_mentioned": [],
       "excerpt": "I would say they're igniting each other.",
-      "quote": "I would say they're igniting each other, for sure.",
+      "quote": "I would say they're igniting each other for sure.",
       "verbatim_original_language": "",
       "start_seconds": 67,
       "end_seconds": 72,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 2,
-      "social_post": "Taylor Hendricks on the synergy between the Grizzlies offense and defense: I would say they are igniting each other for sure.",
+      "social_post": "Taylor Hendricks says the Grizzlies offense and defense are igniting each other right now.",
       "team": "Memphis Grizzlies",
       "structured": {
         "speaker_role": "player",
@@ -101,7 +102,7 @@
           "MEM"
         ],
         "topics": [],
-        "context": "Taylor Hendricks describes how the team's offensive and defensive performances are connected.",
+        "context": "Taylor Hendricks comments on how the team's offensive and defensive performances are fueling each other.",
         "best": false,
         "prompt": "47544341"
       }
@@ -112,15 +113,15 @@
       "timestamp": "01:21",
       "summary_phrase": "Taylor Hendricks on maintaining defensive intensity against the Lakers",
       "names_mentioned": [],
-      "excerpt": "Keep up the same thing, defensive effort.",
+      "excerpt": "Keep up the same thing, defensive effort. Our legs might be a little bit dead on the back-to-back.",
       "quote": "Keep up the same thing, defensive effort. Our legs might be a little bit dead on the back-to-back, but that doesn't take away our dog mentality.",
       "verbatim_original_language": "",
       "start_seconds": 81,
       "end_seconds": 91,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 3,
-      "social_post": "Taylor Hendricks on maintaining intensity on a back to back: Our legs might be a little bit dead but that does not take away our dog mentality.",
+      "social_score": 5,
+      "social_post": "Taylor Hendricks on the upcoming game against the Lakers: Our legs might be a little bit dead on the back to back but that does not take away our dog mentality.",
       "team": "Memphis Grizzlies",
       "structured": {
         "speaker_role": "player",
@@ -130,7 +131,7 @@
           "LAL"
         ],
         "topics": [],
-        "context": "Taylor Hendricks discusses the importance of maintaining defensive intensity despite playing on a back-to-back schedule.",
+        "context": "Taylor Hendricks discusses maintaining defensive intensity despite fatigue during a back-to-back schedule.",
         "best": false,
         "prompt": "47544341"
       }
@@ -146,7 +147,7 @@
   "channel_team": "Memphis Grizzlies",
   "published": "2026-12-27T06:02:31Z",
   "duration_seconds": 95,
-  "processed_at": "2026-12-27T06:32:44Z",
+  "processed_at": "2026-12-27T06:36:42Z",
   "run_id": "2026-12-27-overnight",
   "is_one_off": false
 }
