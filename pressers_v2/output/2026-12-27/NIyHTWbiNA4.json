@@ -1,0 +1,194 @@
+{
+  "video_title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs  Bulls   12.26.26 #NBA",
+  "speakers_seen": [
+    "J.B. Bickerstaff"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:05",
+      "summary_phrase": "J.B. Bickerstaff praises team's defensive effort in fourth quarter",
+      "names_mentioned": [],
+      "excerpt": "I thought we did a great job defensively, especially in that fourth quarter.",
+      "quote": "I thought we did a great job defensively, especially in that fourth quarter. I thought we got stops when needed. So many different lineups that we are playing at this point, new lineups tonight that we hadn't played together before, but for them to just figure it out on the fly, committed to the system, everybody playing their part, playing their role, I thought it was great all around.",
+      "verbatim_original_language": "",
+      "start_seconds": 5,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff credited the Pistons defensive effort in the fourth quarter and the ability of his new lineups to figure things out on the fly",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff discusses the team's defensive performance during the fourth quarter of the game against the Chicago Bulls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:38",
+      "summary_phrase": "J.B. Bickerstaff on player's ability to carry the offensive load",
+      "names_mentioned": [],
+      "excerpt": "he's proven that he can help carry the load.",
+      "quote": "He's a well-rounded basketball player. With a lot of the firepower that we have missing right now, he's proven that he can help carry the load. And the way that he does it, it's not easy. He works for it. He's moving constantly, playing through contact, making tough shots, but he knows we need it. And tonight was just another one of those nights where he just came through for us on both ends of the floor.",
+      "verbatim_original_language": "",
+      "start_seconds": 38,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "JB Bickerstaff praised his player for stepping up offensively while the team is missing firepower saying he is a well rounded player who works for everything he gets",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "J.B. Bickerstaff praises an unnamed player for carrying the offensive load while other teammates are sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:11",
+      "summary_phrase": "J.B. Bickerstaff evaluates player's aggressive play and decision making",
+      "names_mentioned": [],
+      "excerpt": "he picked his spots well. He saw the opportunities, read the defense well, got to his spot.",
+      "quote": "He picked his spots well. He saw the opportunities, read the defense well, got to his spot, was really aggressive. I loved him on the boards also. I thought he did a great job crashing. Even though if he didn't get it all the time, he was crashing the offensive boards, helping us finish possessions defensively, and took the challenge. I loved his energy.",
+      "verbatim_original_language": "",
+      "start_seconds": 71,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on his players aggressive play tonight saying he loved his energy and his willingness to crash the boards even when he did not come up with the ball",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff evaluates an unnamed player's aggressive play and rebounding effort during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:35",
+      "summary_phrase": "J.B. Bickerstaff commends player's impact on boards and playmaking",
+      "names_mentioned": [],
+      "excerpt": "he gave us a great spark, communicated on the defensive end of the floor, facilitated for us.",
+      "quote": "He was great also, coming in, dominating the boards, especially in that first half. I thought he gave us a great spark, communicated on the defensive end of the floor, facilitated for us. We put the ball in his hands some. He was able to play the throwing chase game, the pick and roll game, and I thought he was effective on both ends.",
+      "verbatim_original_language": "",
+      "start_seconds": 95,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff highlighted the impact of his bench player who provided a spark by dominating the boards and facilitating the offense in the first half",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff commends an unnamed player for his impact on the boards and his playmaking ability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "02:06",
+      "summary_phrase": "J.B. Bickerstaff identifies key to reducing team turnovers",
+      "names_mentioned": [],
+      "excerpt": "Throwing the ball to the open man. It's that simple.",
+      "quote": "Throwing the ball to the open man. It's that simple.",
+      "verbatim_original_language": "",
+      "start_seconds": 126,
+      "end_seconds": 131,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "JB Bickerstaff kept it simple when asked how the team can reduce turnovers saying it is just about throwing the ball to the open man",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff answers a question regarding how the team can reduce their number of turnovers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "02:17",
+      "summary_phrase": "J.B. Bickerstaff discusses officiating on dangerous plays",
+      "names_mentioned": [],
+      "excerpt": "those plays have to be looked at and ref the same way.",
+      "quote": "Those plays have to be looked at and ref the same way. If I shoot a jump hook and I land on somebody's foot, it's the same thing as shooting a three-pointer and I land on somebody's foot. So I think those plays have to be monitored because they are dangerous plays. I can't tell you, he was ruled out because the pain that he was in, but I can't give you a timeline yet.",
+      "verbatim_original_language": "",
+      "start_seconds": 137,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "JB Bickerstaff called for more consistency from officials on dangerous plays after a player was ruled out due to landing on a defenders foot saying those plays have to be monitored",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "J.B. Bickerstaff discusses officiating regarding dangerous landing spots and notes an unnamed player is out due to pain.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "NIyHTWbiNA4",
+  "url": "https://www.youtube.com/watch?v=NIyHTWbiNA4",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-27T16:19:26Z",
+  "duration_seconds": 166,
+  "processed_at": "2026-12-27T20:19:05Z",
+  "run_id": "2026-12-27T2018Z-20utc",
+  "is_one_off": false
+}

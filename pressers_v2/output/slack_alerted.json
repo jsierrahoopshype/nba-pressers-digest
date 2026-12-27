@@ -1098,12 +1098,6 @@
    "run_id": "2026-12-16-overnight",
    "slot_date": "2026-12-16"
   },
-  "NY5oDAY1qKM": {
-   "at": "2026-12-13T14:31:20Z",
-   "quote": "i think it accomplishes nothing in the short term because neither one of these teams is close to winning and neither one of these moves help the team win if i had to say who the winner of this trade i",
-   "run_id": "2026-12-13-overnight",
-   "slot_date": "2026-12-13"
-  },
   "NZUx4xN3OPc": {
    "at": "2026-12-19T09:54:29Z",
    "quote": "vamos a aclarar eso porque creo ahí que hay quien es rafa no raga supuestamente fue drafteado hay que aclarar eso no porque piensen que yo soy el segundo el fue el primero pero creo que el fue lo draf",
@@ -1273,12 +1267,6 @@
    "quote": "it s not too difficult i ve been through it before and it s that time of the season where we get to take care of our bodies we re just going through different kinds of challenges but it s not the wors",
    "run_id": "2026-12-17-overnight",
    "slot_date": "2026-12-17"
-  },
-  "S4kjsj9GdsA": {
-   "at": "2026-12-13T14:31:20Z",
-   "quote": "we just watched film during the halftime and see what we could do better obviously we knew we cut down the turnovers we win the game so it s just coming out being aggressive and just taking care of th",
-   "run_id": "2026-12-13-overnight",
-   "slot_date": "2026-12-13"
   },
   "S5W40JOVI5s": {
    "at": "2026-12-14T09:18:30Z",
@@ -2355,12 +2343,6 @@
    "run_id": "2026-12-15T1124Z-14utc",
    "slot_date": "2026-12-14"
   },
-  "nsGbU4g9Ufg": {
-   "at": "2026-12-13T14:31:20Z",
-   "quote": "i feel like it s definitely brought me more easier buckets or just better spacing and better reads for me to make all the stuff we are doing with me handling it was here or there give or take but i fe",
-   "run_id": "2026-12-13-overnight",
-   "slot_date": "2026-12-13"
-  },
   "o6ndXaCd9lE": {
    "at": "2026-12-19T09:54:29Z",
    "quote": "i got a therapist talk to my therapist about it and pretty much just everybody even darko was talking to the team about having a little bit more fun everybody obviously you have to be serious and take",
@@ -2908,5 +2890,70 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {}
+ "pending": {
+  "IPyoH026z2s": {
+   "channel": "Boston Celtics",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-27",
+   "is_one_off": false,
+   "queued_at": "2026-12-27T20:19:12Z",
+   "run_id": "2026-12-27T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-27",
+   "speaker": "Baylor Scheierman",
+   "title": "Baylor Scheierman Talks About BEST MONTH of NBA Career | Celtics Practice",
+   "top_quote": "I think just our connectedness on both sides of the ball, offensively and defensively. It goes hand in hand and I'd say that's probably the biggest thing that sticks out in terms of just overall success of us the last 12 games or 11 games, whatever it's been.",
+   "video_id": "IPyoH026z2s"
+  },
+  "NIyHTWbiNA4": {
+   "channel": "Detroit Pistons",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-27",
+   "is_one_off": false,
+   "queued_at": "2026-12-27T20:19:12Z",
+   "run_id": "2026-12-27T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-27",
+   "speaker": "J.B. Bickerstaff",
+   "title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs  Bulls   12.26.26 #NBA",
+   "top_quote": "I thought we did a great job defensively, especially in that fourth quarter. I thought we got stops when needed. So many different lineups that we are playing at this point, new lineups tonight that we hadn't played together before, but for them to just figure it out on the fly, committed to the system, everybody playing their part, playing their role, I thought it was great all around.",
+   "video_id": "NIyHTWbiNA4"
+  },
+  "WSM76oRZ9MI": {
+   "channel": "LA Clippers",
+   "clip_count": 15,
+   "content_type": "presser",
+   "date": "2026-12-27",
+   "is_one_off": false,
+   "queued_at": "2026-12-27T20:19:12Z",
+   "run_id": "2026-12-27T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-27",
+   "speaker": "Tyronn Lue",
+   "title": "Postgame Interviews | Dec. 26, 2026 | LA Clippers",
+   "top_quote": "Just the athleticism. Having a rim roller like Giannis Antetokounmpo, then Isaiah Jackson can do it too as well, but also help us with our rebounding, which has been an Achilles heel for us. It has been pretty tough for us rebounding the basketball, so I think just more size on the floor will help with that.",
+   "video_id": "WSM76oRZ9MI"
+  },
+  "jRB-0ZfAm9I": {
+   "channel": "Detroit Pistons",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-27",
+   "is_one_off": false,
+   "queued_at": "2026-12-27T20:19:12Z",
+   "run_id": "2026-12-27T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-27",
+   "speaker": "Ron Holland II",
+   "title": "Post Game Press Conference l Ron Holland l Pistons vs  Bulls 12.26.26 #NBA",
+   "top_quote": "I am trying to go out there and be me. I kind of been feeling a little down after these games just coming up short and feel like I haven't been giving my team the best effort, the best effort I could give. I got these last two days, Christmas and Christmas Eve, to kind of watch myself on film, film study, and just think about some things and just try to go out there and just be me.",
+   "video_id": "jRB-0ZfAm9I"
+  }
+ }
 }

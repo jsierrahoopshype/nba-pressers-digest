@@ -1,0 +1,500 @@
+{
+  "video_title": "Postgame Interviews | Dec. 26, 2026 | LA Clippers",
+  "speakers_seen": [
+    "Tyronn Lue",
+    "Aaron Gordon",
+    "Darius Garland",
+    "Coby Sanders"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:19",
+      "summary_phrase": "Tyronn Lue explains the benefits of a big lineup",
+      "names_mentioned": [
+        "Giannis Antetokounmpo",
+        "Isaiah Jackson"
+      ],
+      "excerpt": "I think just more size on the floor will help with that.",
+      "quote": "Just the athleticism. Having a rim roller like Giannis Antetokounmpo, then Isaiah Jackson can do it too as well, but also help us with our rebounding, which has been an Achilles heel for us. It has been pretty tough for us rebounding the basketball, so I think just more size on the floor will help with that.",
+      "text_blocks": [],
+      "start_seconds": 19,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tyronn Lue says the Clippers are moving to a bigger lineup to address their rebounding struggles, calling it an Achilles heel for the team.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Isaiah Jackson"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tyronn Lue explains the strategic benefits of utilizing a larger lineup to improve the team's rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:58",
+      "summary_phrase": "Tyronn Lue discusses Isaiah Jackson's development as a rookie",
+      "names_mentioned": [
+        "Isaiah Jackson"
+      ],
+      "excerpt": "He is smart, he understands the game, he understands now how teams are trying to play him.",
+      "quote": "He is smart, he understands the game, he understands now how teams are trying to play him, to try to pressure him, be physical with him. So it is a few things he has to do better. When he is not drawing fouls, being able to live with the mid-range game or a floater instead of getting too deep.",
+      "text_blocks": [],
+      "start_seconds": 58,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyronn Lue on rookie Isaiah Jackson: he needs to learn to live with the mid-range game or a floater when he is not drawing fouls.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Isaiah Jackson"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue discusses areas where rookie Isaiah Jackson needs to improve his offensive decision-making.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyronn Lue",
+      "timestamp": "02:37",
+      "summary_phrase": "Tyronn Lue on Aaron Gordon's role as a facilitator",
+      "names_mentioned": [
+        "Aaron Gordon",
+        "Darius Garland"
+      ],
+      "excerpt": "If he is going to do it, it has to be his pace.",
+      "quote": "If he is going to do it, it has to be his pace. He cannot walk the ball up, he cannot over-dribble. We have to get to the next action, swing the ball, get to the second side. It is his first time doing it, so you cannot really expect him to be great, but just keep showing him clips, showing him film. We have to play with a better pace when he is on the ball.",
+      "text_blocks": [],
+      "start_seconds": 157,
+      "end_seconds": 187,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tyronn Lue wants Aaron Gordon to play with better pace as a facilitator: he cannot walk the ball up or over-dribble.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tyronn Lue outlines the necessary adjustments for Aaron Gordon while he takes on new playmaking responsibilities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyronn Lue",
+      "timestamp": "03:51",
+      "summary_phrase": "Tyronn Lue evaluates Coby Sanders' second unit impact",
+      "names_mentioned": [
+        "Coby Sanders"
+      ],
+      "excerpt": "Defensively, being able to guard the best player every single night.",
+      "quote": "One is his shooting ability. Two, he has to do a better job running in transition, getting out early, being able to advance it to him, he can attack early. But defensively, being able to guard the best player every single night, whether it is a point guard, whether it is a three, four, taking that challenge defensively every single night is huge for us.",
+      "text_blocks": [],
+      "start_seconds": 231,
+      "end_seconds": 256,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyronn Lue on Coby Sanders: his defensive versatility is huge for us because he can guard the best player every single night.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Coby Sanders"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue evaluates the specific offensive and defensive expectations for Coby Sanders within the second unit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tyronn Lue",
+      "timestamp": "04:17",
+      "summary_phrase": "Tyronn Lue on Aaron Gordon's evolution as a player",
+      "names_mentioned": [
+        "Aaron Gordon"
+      ],
+      "excerpt": "He has been able to do both, shoot the ball at a high clip but also be defensive-minded.",
+      "quote": "One of the ultimate three-point shooters at 7-1, 7-2, but also when you get guys that size that shoot the basketball well, they usually don't protect the rim. He has been able to do both, shoot the ball at a high clip but also be defensive-minded, to be able to block shots, playing in a deep drop. He keeps adding to his career because he keeps doing more and more and more.",
+      "text_blocks": [],
+      "start_seconds": 257,
+      "end_seconds": 285,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyronn Lue praises the evolution of Aaron Gordon, noting that it is rare to find a player that size who can shoot at a high clip and protect the rim.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue praises Aaron Gordon for his unique combination of perimeter shooting and rim protection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tyronn Lue",
+      "timestamp": "06:17",
+      "summary_phrase": "Tyronn Lue attributes Isaiah Jackson's struggles to physical recovery",
+      "names_mentioned": [
+        "Isaiah Jackson"
+      ],
+      "excerpt": "I think more physically, not saying that he is hurting one way or another, but just the mental part.",
+      "quote": "I think more physically, not saying that he is hurting one way or another, but just the mental part. When you come off a surgery like that, it can be mental to you, finally do something like, oh, I can still do this, or explode, and you didn't think you can do it. Things like that. So I think just him earning and gaining that trust back in being healthy 100 percent is going to take some time.",
+      "text_blocks": [],
+      "start_seconds": 377,
+      "end_seconds": 407,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tyronn Lue says Isaiah Jackson is still working through the mental hurdle of trusting his body after surgery.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Isaiah Jackson"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tyronn Lue discusses the mental recovery process for Isaiah Jackson as he returns from surgery.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Tyronn Lue",
+      "timestamp": "07:10",
+      "summary_phrase": "Tyronn Lue compares Cedric Howard to Kawhi Leonard",
+      "names_mentioned": [
+        "Cedric Howard",
+        "Kawhi Leonard"
+      ],
+      "excerpt": "His ability to defend is one, like Kawhi, and two, I think expanding his three-point shot.",
+      "quote": "His ability to defend is one, like Kawhi, and two, I think expanding his three-point shot. This year, shooting that at a really high clip, and then just having the confidence as a player to shoot it the way he is shooting it and he really believes in it. That is what you want from a young player, to just continue to keep growing year to year.",
+      "text_blocks": [],
+      "start_seconds": 430,
+      "end_seconds": 456,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Tyronn Lue compares Cedric Howard to Kawhi Leonard, citing his defensive ability and his growth as a three-point shooter.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cedric Howard",
+          "Kawhi Leonard"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue compares the defensive potential and shooting confidence of Cedric Howard to Kawhi Leonard.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Aaron Gordon",
+      "timestamp": "07:53",
+      "summary_phrase": "Aaron Gordon on the team's need for more energy",
+      "names_mentioned": [],
+      "excerpt": "I think we need to come out with a bit more energy, a bit more urgency, and battle.",
+      "quote": "There were a lot of fires that we needed to put out that we didn't, and let the game get away from us early, far back to 16. I think we need to come out with a bit more energy, a bit more urgency, and battle.",
+      "text_blocks": [],
+      "start_seconds": 473,
+      "end_seconds": 491,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Aaron Gordon says the Clippers need to come out with more energy and urgency after letting the game get away early.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Aaron Gordon reflects on the team's lack of energy and urgency during a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Aaron Gordon",
+      "timestamp": "08:21",
+      "summary_phrase": "Aaron Gordon on Isaiah Jackson's return to the lineup",
+      "names_mentioned": [
+        "Isaiah Jackson"
+      ],
+      "excerpt": "We got Isaiah back, so Isaiah is going to take a lot more of the ball handling responsibility.",
+      "quote": "I like it, but we got Isaiah back, so Isaiah is going to take a lot more of the ball handling responsibility.",
+      "text_blocks": [],
+      "start_seconds": 501,
+      "end_seconds": 509,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Aaron Gordon notes that Isaiah Jackson will take on more ball handling responsibilities now that he is back in the lineup.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Isaiah Jackson"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Aaron Gordon notes that the return of Isaiah Jackson will shift ball-handling duties within the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Aaron Gordon",
+      "timestamp": "09:02",
+      "summary_phrase": "Aaron Gordon on maintaining team chemistry through losses",
+      "names_mentioned": [],
+      "excerpt": "If losses do pile up, when losses have piled up for this squad, it is to stay together.",
+      "quote": "Camaraderie, staying together. Togetherness is especially if losses do pile up, when losses have piled up for this squad, it is to stay together in the locker room and figure out a way through it. I told the young fella, regardless of the numbers, regardless of results, regardless of the circumstances, take care of your mind, take care of your body, and take care of your game.",
+      "text_blocks": [],
+      "start_seconds": 542,
+      "end_seconds": 568,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Aaron Gordon on maintaining team chemistry during a losing streak: stay together in the locker room and take care of your mind and body.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Aaron Gordon discusses the importance of maintaining team chemistry and mental health during a losing streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Darius Garland",
+      "timestamp": "09:54",
+      "summary_phrase": "Darius Garland on his versatility in different roles",
+      "names_mentioned": [],
+      "excerpt": "I think that is one of my greatest assets, just being able to fill any hole.",
+      "quote": "I think that is one of my greatest assets, just being able to fill any hole. To try to be a guy that can fill any role, be there when my number is called, and play the game I love.",
+      "text_blocks": [],
+      "start_seconds": 594,
+      "end_seconds": 609,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Darius Garland says his greatest asset is his ability to fill any role when his number is called.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Darius Garland describes his willingness to adapt to any role the team requires of him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Darius Garland",
+      "timestamp": "10:20",
+      "summary_phrase": "Darius Garland on why Memphis is difficult to defend",
+      "names_mentioned": [],
+      "excerpt": "All five guys at all times are able to score.",
+      "quote": "All five guys at all times are able to score. They know what they are doing at all times, everybody has their own role, and they run a similar thing every play. It is not like a hard scout to necessarily do, but they drill it so often that they are really good at what they do.",
+      "text_blocks": [],
+      "start_seconds": 620,
+      "end_seconds": 642,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darius Garland on the Memphis offense: it is not a hard scout, but they drill it so often that they are really good at what they do.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Darius Garland analyzes why the Memphis Grizzlies are a difficult team to defend.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Darius Garland",
+      "timestamp": "11:12",
+      "summary_phrase": "Darius Garland on the team's learning process",
+      "names_mentioned": [],
+      "excerpt": "I think we are just all learning together, just us being young and not knowing how to win.",
+      "quote": "I think we are just all learning together, just us being young and not knowing how to win in the NBA yet, we are all learning and all learning together, leaning on each other to find little things, and the vets we do have, we lean on heavily now.",
+      "text_blocks": [],
+      "start_seconds": 672,
+      "end_seconds": 691,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darius Garland admits the young Clippers are still learning how to win in the NBA and are leaning heavily on their veterans.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darius Garland speaks on the collective learning process of the young roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Coby Sanders",
+      "timestamp": "11:44",
+      "summary_phrase": "Coby Sanders on his physical recovery process",
+      "names_mentioned": [],
+      "excerpt": "Every game I take as an opportunity to get better.",
+      "quote": "I am just pushing every day. Every game I take as an opportunity to get better. Obviously, I knew it won't be perfect in the beginning, but game after game, I got to push as hard as I can, and every game will come easier.",
+      "text_blocks": [],
+      "start_seconds": 704,
+      "end_seconds": 721,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coby Sanders on his recovery process: I am just pushing every day and taking every game as an opportunity to get better.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Coby Sanders discusses his ongoing physical recovery and his approach to getting better each game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Coby Sanders",
+      "timestamp": "12:01",
+      "summary_phrase": "Coby Sanders on the benefits of the team's big lineup",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "It brings a lot of size on the court, a lot of rebounding dominance and aggression.",
+      "quote": "I like this big lineup we have, because it brings a lot of size on the court, a lot of rebounding dominance and aggression on the rim.",
+      "text_blocks": [],
+      "start_seconds": 721,
+      "end_seconds": 731,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Coby Sanders says he likes the big lineup because it brings size, rebounding dominance, and aggression to the rim.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coby Sanders shares his positive perspective on the benefits of the team's current big lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "WSM76oRZ9MI",
+  "url": "https://www.youtube.com/watch?v=WSM76oRZ9MI",
+  "channel_team": "LA Clippers",
+  "published": "2026-12-27T17:15:32Z",
+  "duration_seconds": 736,
+  "processed_at": "2026-12-27T20:19:10Z",
+  "run_id": "2026-12-27T2018Z-20utc",
+  "is_one_off": false
+}

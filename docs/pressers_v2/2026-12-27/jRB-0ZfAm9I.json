@@ -1,0 +1,171 @@
+{
+  "video_title": "Post Game Press Conference l Ron Holland l Pistons vs  Bulls 12.26.26 #NBA",
+  "speakers_seen": [
+    "Ron Holland II"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ron Holland II",
+      "timestamp": "00:00",
+      "summary_phrase": "Ron Holland on his recent performance and self-improvement",
+      "names_mentioned": [],
+      "excerpt": "I kind of been feeling a little down after these games just coming up short",
+      "quote": "I am trying to go out there and be me. I kind of been feeling a little down after these games just coming up short and feel like I haven't been giving my team the best effort, the best effort I could give. I got these last two days, Christmas and Christmas Eve, to kind of watch myself on film, film study, and just think about some things and just try to go out there and just be me.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Ron Holland II admits he has been feeling down after recent losses and used the holiday break to study film and refocus on his game.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Ron Holland II discusses his recent performance and his efforts to improve after recent losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ron Holland II",
+      "timestamp": "00:30",
+      "summary_phrase": "Ron Holland on team readiness and coach J.B. Bickerstaff",
+      "names_mentioned": [
+        "J.B. Bickerstaff"
+      ],
+      "excerpt": "Coach JB definitely does a good job of letting us know that everybody opportunity will come",
+      "quote": "I think everybody on the bench, everybody on the team is ready to go at all times. Coach JB definitely does a good job of letting us know that everybody opportunity will come. So they help us stay prepared and stay ready for the moment and when our jersey number is called, we are out there ready.",
+      "text_blocks": [],
+      "start_seconds": 30,
+      "end_seconds": 52,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ron Holland II says JB Bickerstaff does a good job keeping the Pistons bench ready for when their number is called.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "J.B. Bickerstaff"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ron Holland II explains how head coach J.B. Bickerstaff keeps the bench players prepared for their opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ron Holland II",
+      "timestamp": "00:58",
+      "summary_phrase": "Ron Holland on reducing turnovers and film study",
+      "names_mentioned": [],
+      "excerpt": "Watching myself on film the game is definitely slowing down for me",
+      "quote": "This is what I am here for, learning curves. Watching myself on film the game is definitely slowing down for me. I definitely want to be in at the end of the game because of the kind of player that I am. I believe me cutting my turnovers down because of the film study and me slowing down definitely helps out.",
+      "text_blocks": [],
+      "start_seconds": 58,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ron Holland II says the game is slowing down for him as he focuses on film study to cut down his turnovers.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Ron Holland II reflects on how film study is helping him reduce turnovers and improve his game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ron Holland II",
+      "timestamp": "01:24",
+      "summary_phrase": "Ron Holland on his defensive aggression and foul trouble",
+      "names_mentioned": [],
+      "excerpt": "I think I am definitely more solid on the defensive end",
+      "quote": "I think I am definitely more solid on the defensive end. I feel like it came down these past few years, I can tend to get really aggressive and that causes fouls. If I am fouling and I am not on the floor, I am not helping my team out. I feel like I am better when I am on the floor, so it is all just film for me, just going back watching film and everything starting to slow down for me.",
+      "text_blocks": [],
+      "start_seconds": 84,
+      "end_seconds": 116,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ron Holland II says he is working to stay aggressive on defense without getting into foul trouble.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Ron Holland II discusses his defensive approach and the need to avoid foul trouble to stay on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ron Holland II",
+      "timestamp": "01:54",
+      "summary_phrase": "Ron Holland on his transition dunk and playing fast",
+      "names_mentioned": [
+        "DJ"
+      ],
+      "excerpt": "It felt really good me getting out in transition, DJ with the headman pass",
+      "quote": "It felt really good me getting out in transition, DJ with the headman pass. It is one thing we have been talking about is playing up the floor, playing fast. DJ seen me and I went and did what I did.",
+      "text_blocks": [],
+      "start_seconds": 114,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Ron Holland II on his transition dunk against the Bulls and the team focus on playing fast.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "DJ"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Ron Holland II describes a transition dunk following a pass from his teammate DJ.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "jRB-0ZfAm9I",
+  "url": "https://www.youtube.com/watch?v=jRB-0ZfAm9I",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-27T16:21:03Z",
+  "duration_seconds": 128,
+  "processed_at": "2026-12-27T20:18:55Z",
+  "run_id": "2026-12-27T2018Z-20utc",
+  "is_one_off": false
+}

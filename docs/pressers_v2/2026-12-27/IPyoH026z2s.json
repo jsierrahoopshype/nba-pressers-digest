@@ -1,0 +1,300 @@
+{
+  "video_title": "Baylor Scheierman Talks About BEST MONTH of NBA Career | Celtics Practice",
+  "speakers_seen": [
+    "Baylor Scheierman",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Baylor Scheierman",
+      "timestamp": "00:00",
+      "summary_phrase": "Baylor Scheierman on Celtics' recent success and team connectivity",
+      "names_mentioned": [],
+      "excerpt": "I think just our connectedness on both sides of the ball, offensively and defensively.",
+      "quote": "I think just our connectedness on both sides of the ball, offensively and defensively. It goes hand in hand and I'd say that's probably the biggest thing that sticks out in terms of just overall success of us the last 12 games or 11 games, whatever it's been.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 18,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Baylor Scheierman credits the Celtics recent success to the teams connectedness on both sides of the ball during their current winning streak.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Baylor Scheierman discusses the reasons behind the Boston Celtics recent success during a practice media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Baylor Scheierman",
+      "speakers": [
+        "Unidentified reporter",
+        "Baylor Scheierman"
+      ],
+      "timestamp": "00:21",
+      "summary_phrase": "Maintaining offensive flow and pace with Jayson Tatum",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "continuing to defensively be connected and then offensively try to play with pace",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "During this streak, the net rating is actually a tiny bit higher when Jayson Tatum leads the floor. How are you guys been able to keep that flow going whether he is on or off?"
+        },
+        {
+          "speaker": "Baylor Scheierman",
+          "text": "Yeah, I think it's just continuing to defensively be connected and then offensively try to play with pace, try to get the defense moving. Obviously, we have a lot of guys that we have a lot of confidence in that can make a lot of plays and I think just sharing the ball and whoever has the ball makes the right play."
+        }
+      ],
+      "start_seconds": 21,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Baylor Scheierman on maintaining offensive flow with Jayson Tatum on or off the floor: We try to play with pace and get the defense moving. We have a lot of guys we have confidence in that can make plays.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Baylor Scheierman explains how the Celtics maintain offensive flow and pace when Jayson Tatum is on or off the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Baylor Scheierman",
+      "speakers": [
+        "Unidentified reporter",
+        "Baylor Scheierman"
+      ],
+      "timestamp": "00:51",
+      "summary_phrase": "Celtics' culture and consistency despite roster changes",
+      "names_mentioned": [
+        "Jason",
+        "Jaylen",
+        "Brad",
+        "Joe"
+      ],
+      "excerpt": "it's just the culture that's set from Brad to Joe",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Last year, obviously, Jason is not here, it's Jaylen-centric, and then this year Jason is back and playing. You have so many different guys coming in and out, you guys continue to be good. How are you guys able to not miss a beat?"
+        },
+        {
+          "speaker": "Baylor Scheierman",
+          "text": "Yeah, I think it's just the culture that's set from Brad to Joe. It's just the standard, the standard as Joe always says. Regardless of who is in or out, we have the principles of how we are trying to play and we just leave it at that."
+        }
+      ],
+      "start_seconds": 51,
+      "end_seconds": 86,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Baylor Scheierman on how the Celtics maintain their standard despite roster changes: It is just the culture set from Brad to Joe. Regardless of who is in or out we have the principles of how we are trying to play.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brad Stevens",
+          "Joe Mazzulla"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Baylor Scheierman credits the team culture established by Brad Stevens and Joe Mazzulla for the Celtics ability to maintain consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Baylor Scheierman",
+      "timestamp": "01:23",
+      "summary_phrase": "Baylor Scheierman on the team's free-flowing offensive approach",
+      "names_mentioned": [
+        "Joe"
+      ],
+      "excerpt": "we have a lot of smart and talented players that understand what we are trying to do",
+      "quote": "It's been pretty free-flowing. I think we obviously have an understanding of how we want to play and we have a lot of smart and talented players that understand what we are trying to do and I think that just allows us to be able to go out there and play free-flowing.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Baylor Scheierman describes the Celtics offensive approach as free flowing due to the high basketball IQ of the roster.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Baylor Scheierman describes the team's offensive approach as free-flowing due to the high basketball IQ of the roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Baylor Scheierman",
+      "timestamp": "01:46",
+      "summary_phrase": "Scheierman's focus on impacting winning at a high level",
+      "names_mentioned": [],
+      "excerpt": "I'm just trying to take advantage of the opportunities that I get",
+      "quote": "Honestly, I'm just trying to take advantage of the opportunities that I get, regardless of how it goes for me. Some nights it looks a little different and honestly I'm just trying to impact winning at a high level and whatever that looks like game to game might be different, but that's all I'm focused on.",
+      "text_blocks": [],
+      "start_seconds": 106,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Baylor Scheierman on his role as a rookie: I am just trying to take advantage of the opportunities that I get and impact winning at a high level.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Baylor Scheierman discusses his personal mindset regarding his role and focus on impacting winning games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Baylor Scheierman",
+      "timestamp": "02:16",
+      "summary_phrase": "Scheierman's mindset on winning and professional development",
+      "names_mentioned": [],
+      "excerpt": "my mindset was just try to win the game at all costs and impact winning at a high level",
+      "quote": "That's just how I've always been to be honest. Even when I knew I would be playing in college or something, my mindset was just try to win the game at all costs and impact winning at a high level and I think that's just helped me as I've transitioned into this level that I'm at now. All I really care about is winning and impacting winning.",
+      "text_blocks": [],
+      "start_seconds": 136,
+      "end_seconds": 162,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Baylor Scheierman says his mindset has not changed since college: All I really care about is winning and impacting winning.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Baylor Scheierman reflects on his career-long mindset of prioritizing winning above individual statistics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Baylor Scheierman",
+      "timestamp": "02:52",
+      "summary_phrase": "Joe Mazzulla's feedback on impacting winning",
+      "names_mentioned": [
+        "Joe"
+      ],
+      "excerpt": "Joe's feedback is just keep impact winning honestly.",
+      "quote": "Joe's feedback is just keep impact winning honestly. That's about it. Me and Joe don't really talk a whole lot. When it is, it's just about how we don't really care about a whole lot of things and that's really about it. So it's really just impact winning.",
+      "text_blocks": [],
+      "start_seconds": 172,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Baylor Scheierman on his relationship with Joe Mazzulla: Me and Joe do not really talk a whole lot. When it is it is just about how we do not really care about a whole lot of things.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Mazzulla"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Baylor Scheierman shares the nature of his communication with head coach Joe Mazzulla regarding his role on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Baylor Scheierman",
+      "timestamp": "03:12",
+      "summary_phrase": "Baylor Scheierman on Jayson Tatum's elite leadership",
+      "names_mentioned": [
+        "Jason"
+      ],
+      "excerpt": "he's been elite. I think he's been elite obviously with his game, but then also just his leadership",
+      "quote": "He's been elite. I think he's been elite obviously with his game, but then also just his leadership and continuing to instill confidence into everybody that steps on the court and that's huge for us and we're going to need him to continue to do that for us to be able to go where we need to go.",
+      "text_blocks": [],
+      "start_seconds": 192,
+      "end_seconds": 214,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Baylor Scheierman on Jayson Tatum: He has been elite. His leadership and continuing to instill confidence into everybody that steps on the court is huge for us.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Baylor Scheierman praises Jayson Tatum for his elite play and leadership qualities during the current season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "IPyoH026z2s",
+  "url": "https://www.youtube.com/watch?v=IPyoH026z2s",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-27T16:56:04Z",
+  "duration_seconds": 219,
+  "processed_at": "2026-12-27T20:19:01Z",
+  "run_id": "2026-12-27T2018Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
