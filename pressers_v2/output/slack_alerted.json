@@ -875,6 +875,12 @@
    "run_id": "2026-12-17-overnight",
    "slot_date": "2026-12-17"
   },
+  "IPyoH026z2s": {
+   "at": "2026-12-27T20:19:12Z",
+   "quote": "i think just our connectedness on both sides of the ball offensively and defensively it goes hand in hand and i d say that s probably the biggest thing that sticks out in terms of just overall success",
+   "run_id": "2026-12-27T2018Z-20utc",
+   "slot_date": "2026-12-27"
+  },
   "I_8GoWTcXE8": {
    "at": "2026-12-19T09:54:29Z",
    "quote": "i think for the most part that we got to a lot of what we wanted offensively we could have mastered our physicality a little bit just a little bit more but other than that we got a ton of good looks m",
@@ -1079,6 +1085,12 @@
    "quote": "i wanted to cry all the hard work dark days but it s always something special with the fans it just meant a lot just to hear them even as i was walking to the court they started i m forever grateful f",
    "run_id": "2026-12-26-overnight",
    "slot_date": "2026-12-26"
+  },
+  "NIyHTWbiNA4": {
+   "at": "2026-12-27T20:19:12Z",
+   "quote": "i thought we did a great job defensively especially in that fourth quarter i thought we got stops when needed so many different lineups that we are playing at this point new lineups tonight that we ha",
+   "run_id": "2026-12-27T2018Z-20utc",
+   "slot_date": "2026-12-27"
   },
   "NQxFVVWSBxA": {
    "at": "2026-12-22T09:55:59Z",
@@ -1465,6 +1477,12 @@
    "quote": "i think they hit seven threes in the second quarter kentavious caldwell pope and jalen johnson got loose there and then we followed the shooter as well jalen johnson on one of them so i think that was",
    "run_id": "2026-12-20-overnight",
    "slot_date": "2026-12-20"
+  },
+  "WSM76oRZ9MI": {
+   "at": "2026-12-27T20:19:12Z",
+   "quote": "just the athleticism having a rim roller like giannis antetokounmpo then isaiah jackson can do it too as well but also help us with our rebounding which has been an achilles heel for us it has been pr",
+   "run_id": "2026-12-27T2018Z-20utc",
+   "slot_date": "2026-12-27"
   },
   "WVkBC6ihBGc": {
    "at": "2026-12-15T11:27:50Z",
@@ -2130,6 +2148,12 @@
    "quote": "talking about this era is not as good as they are but the era you talking about couldn t even dribble left handed couldn t dribble left handed couldn t make a left hand layup i m sorry i m sorry but i",
    "run_id": "2026-12-15T1124Z-14utc",
    "slot_date": "2026-12-14"
+  },
+  "jRB-0ZfAm9I": {
+   "at": "2026-12-27T20:19:12Z",
+   "quote": "i am trying to go out there and be me i kind of been feeling a little down after these games just coming up short and feel like i haven t been giving my team the best effort the best effort i could gi",
+   "run_id": "2026-12-27T2018Z-20utc",
+   "slot_date": "2026-12-27"
   },
   "jdc9ULOdJqA": {
    "at": "2026-12-20T18:20:01Z",
@@ -2890,70 +2914,5 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {
-  "IPyoH026z2s": {
-   "channel": "Boston Celtics",
-   "clip_count": 8,
-   "content_type": "presser",
-   "date": "2026-12-27",
-   "is_one_off": false,
-   "queued_at": "2026-12-27T20:19:12Z",
-   "run_id": "2026-12-27T2018Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-27",
-   "speaker": "Baylor Scheierman",
-   "title": "Baylor Scheierman Talks About BEST MONTH of NBA Career | Celtics Practice",
-   "top_quote": "I think just our connectedness on both sides of the ball, offensively and defensively. It goes hand in hand and I'd say that's probably the biggest thing that sticks out in terms of just overall success of us the last 12 games or 11 games, whatever it's been.",
-   "video_id": "IPyoH026z2s"
-  },
-  "NIyHTWbiNA4": {
-   "channel": "Detroit Pistons",
-   "clip_count": 6,
-   "content_type": "presser",
-   "date": "2026-12-27",
-   "is_one_off": false,
-   "queued_at": "2026-12-27T20:19:12Z",
-   "run_id": "2026-12-27T2018Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-27",
-   "speaker": "J.B. Bickerstaff",
-   "title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs  Bulls   12.26.26 #NBA",
-   "top_quote": "I thought we did a great job defensively, especially in that fourth quarter. I thought we got stops when needed. So many different lineups that we are playing at this point, new lineups tonight that we hadn't played together before, but for them to just figure it out on the fly, committed to the system, everybody playing their part, playing their role, I thought it was great all around.",
-   "video_id": "NIyHTWbiNA4"
-  },
-  "WSM76oRZ9MI": {
-   "channel": "LA Clippers",
-   "clip_count": 15,
-   "content_type": "presser",
-   "date": "2026-12-27",
-   "is_one_off": false,
-   "queued_at": "2026-12-27T20:19:12Z",
-   "run_id": "2026-12-27T2018Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-27",
-   "speaker": "Tyronn Lue",
-   "title": "Postgame Interviews | Dec. 26, 2026 | LA Clippers",
-   "top_quote": "Just the athleticism. Having a rim roller like Giannis Antetokounmpo, then Isaiah Jackson can do it too as well, but also help us with our rebounding, which has been an Achilles heel for us. It has been pretty tough for us rebounding the basketball, so I think just more size on the floor will help with that.",
-   "video_id": "WSM76oRZ9MI"
-  },
-  "jRB-0ZfAm9I": {
-   "channel": "Detroit Pistons",
-   "clip_count": 5,
-   "content_type": "presser",
-   "date": "2026-12-27",
-   "is_one_off": false,
-   "queued_at": "2026-12-27T20:19:12Z",
-   "run_id": "2026-12-27T2018Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-27",
-   "speaker": "Ron Holland II",
-   "title": "Post Game Press Conference l Ron Holland l Pistons vs  Bulls 12.26.26 #NBA",
-   "top_quote": "I am trying to go out there and be me. I kind of been feeling a little down after these games just coming up short and feel like I haven't been giving my team the best effort, the best effort I could give. I got these last two days, Christmas and Christmas Eve, to kind of watch myself on film, film study, and just think about some things and just try to go out there and just be me.",
-   "video_id": "jRB-0ZfAm9I"
-  }
- }
+ "pending": {}
 }
