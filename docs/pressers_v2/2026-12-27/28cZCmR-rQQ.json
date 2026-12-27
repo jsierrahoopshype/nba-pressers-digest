@@ -1,0 +1,266 @@
+{
+  "video_title": "Rick Carlisle, Johnny Furphy and Aaron Nesmith Discuss Win Over Jazz | Postgame Media Availability",
+  "speakers_seen": [
+    "Rick Carlisle",
+    "Johnny Furphy",
+    "Aaron Nesmith"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:23",
+      "summary_phrase": "Pascal Siakam's late-game impact against Utah",
+      "names_mentioned": [
+        "Pascal Siakam",
+        "Markkanen"
+      ],
+      "excerpt": "Pascal made a great showing on a ball screen and a contest of Markkanen.",
+      "quote": "There were some very important plays at the very end of the game. Pascal made a great showing on a ball screen and a contest of Markkanen. Obi got the rebound, that was a huge play. And then the Obi three in the corner was a big play, and there were others throughout.",
+      "start_seconds": 23,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rick Carlisle highlights the late game execution against Utah noting Pascal Siakam's defensive effort and Obi Toppin's clutch corner three as the difference makers in the win.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Pascal Siakam",
+          "Lauri Markkanen",
+          "Obi Toppin"
+        ],
+        "teams": [
+          "IND",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle discusses key plays made by Pascal Siakam and Obi Toppin during the final moments of the game against the Utah Jazz.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "01:34",
+      "summary_phrase": "Pascal Siakam's high-level competitive performance",
+      "names_mentioned": [
+        "Siakam",
+        "Zubac"
+      ],
+      "excerpt": "Siakam continues to compete at a really, really high level.",
+      "quote": "Siakam continues to compete at a really, really high level. He didn't have a great shooting night, but his all-around game was terrific. Zubac's 14 and 14, he was a force tonight. We had a lot of guys who played well.",
+      "start_seconds": 94,
+      "end_seconds": 110,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Rick Carlisle praises Pascal Siakam for his all around impact despite a tough shooting night saying he continues to compete at a really high level.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Pascal Siakam",
+          "Ivica Zubac"
+        ],
+        "teams": [
+          "IND",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle evaluates Pascal Siakam's overall performance and impact despite his shooting struggles in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rick Carlisle",
+      "timestamp": "02:29",
+      "summary_phrase": "Team mindset and the difficulty of winning on the road",
+      "names_mentioned": [],
+      "excerpt": "It's just a situation right now where it's so bunched up that you lose a game.",
+      "quote": "I thought the team's mindset was good. We had a walk-through at the hotel this morning and talked about this building and the difficulty and where we are in the standings. We don't talk too much about the standings, but it's just a situation right now where it's so bunched up that you lose a game, you may not just drop a spot, you may drop out of the whole thing.",
+      "start_seconds": 149,
+      "end_seconds": 176,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Rick Carlisle on the tight Eastern Conference standings saying the situation is so bunched up right now that one loss can cause a team to drop out of the mix entirely.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle reflects on the team's mindset and the importance of the current standings during a postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rick Carlisle",
+      "timestamp": "03:45",
+      "summary_phrase": "Denver's strong play and Nikola Jokic's triple-double record",
+      "names_mentioned": [
+        "Murray",
+        "Jokic"
+      ],
+      "excerpt": "I don't think Murray gets enough credit for how great he is and Jokic.",
+      "quote": "Denver is playing well. I watched them on TV last night against Golden State. They have two great, great players. I don't think Murray gets enough credit for how great he is and Jokic. He'll be the all-time triple-double leader before it's all said and done. They've changed their team a little bit and they're playing very, very well.",
+      "start_seconds": 225,
+      "end_seconds": 248,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Rick Carlisle believes Nikola Jokic will be the all time triple double leader by the time his career is over and adds that Jamal Murray does not get enough credit for how great he is.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamal Murray",
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "IND",
+          "DEN",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle shares his thoughts on the Denver Nuggets' recent performance and the skill level of Jamal Murray and Nikola Jokic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Johnny Furphy",
+      "timestamp": "04:54",
+      "summary_phrase": "Johnny Furphy's focus on bringing energy off the bench",
+      "names_mentioned": [],
+      "excerpt": "I'm just trying to come in and bring as much energy as I can.",
+      "quote": "I'm just trying to come in and bring as much energy as I can. Rebound, run, that's what I did.",
+      "start_seconds": 294,
+      "end_seconds": 302,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Johnny Furphy on his role off the bench for the Pacers saying he is just trying to come in and bring as much energy as he can by rebounding and running.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Johnny Furphy describes his approach to contributing energy off the bench for the Pacers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Aaron Nesmith",
+      "timestamp": "05:49",
+      "summary_phrase": "Emphasis on strong starts and balanced scoring",
+      "names_mentioned": [],
+      "excerpt": "We talked about having better starts and that was our emphasis going into today.",
+      "quote": "We talked about having better starts and that was our emphasis going into today. We got off to that good start.",
+      "start_seconds": 349,
+      "end_seconds": 357,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Aaron Nesmith says the Pacers made it a specific point of emphasis to have better starts to their games and they were able to execute that against Utah.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Aaron Nesmith explains the team's focus on improving their starts to games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Aaron Nesmith",
+      "timestamp": "06:09",
+      "summary_phrase": "The team's balanced scoring and collective play",
+      "names_mentioned": [],
+      "excerpt": "We're playing together, we're playing five-man basketball on both sides of the floor.",
+      "quote": "We're playing together, we're playing five-man basketball on both sides of the floor. It feels good and these wins are starting to show the brand of basketball that we're playing.",
+      "start_seconds": 369,
+      "end_seconds": 381,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Aaron Nesmith credits the recent string of wins to the team playing five man basketball on both sides of the floor and playing together.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Aaron Nesmith discusses the team's collective play and the style of basketball they are currently executing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Aaron Nesmith",
+      "timestamp": "06:46",
+      "summary_phrase": "Pascal Siakam's playmaking and handling double teams",
+      "names_mentioned": [
+        "Pascal"
+      ],
+      "excerpt": "Teams are double teaming him every time he's getting the ball.",
+      "quote": "Teams are double teaming him every time he's getting the ball, so he's just making the right reads and playing proper good basketball.",
+      "start_seconds": 406,
+      "end_seconds": 415,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Aaron Nesmith notes that teams are double teaming Pascal Siakam every time he touches the ball but says he is making the right reads and playing proper good basketball.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Pascal Siakam"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Aaron Nesmith comments on how Pascal Siakam is handling double teams and making the right reads on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "28cZCmR-rQQ",
+  "url": "https://www.youtube.com/watch?v=28cZCmR-rQQ",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-12-27T01:54:27Z",
+  "duration_seconds": 437,
+  "processed_at": "2026-12-27T02:18:30Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false
+}

@@ -3004,6 +3004,22 @@
   }
  },
  "pending": {
+  "28cZCmR-rQQ": {
+   "channel": "Indiana Pacers",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-27",
+   "is_one_off": false,
+   "queued_at": "2026-12-27T02:18:30Z",
+   "run_id": "2026-12-27-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-27",
+   "speaker": "Rick Carlisle",
+   "title": "Rick Carlisle, Johnny Furphy and Aaron Nesmith Discuss Win Over Jazz | Postgame Media Availability",
+   "top_quote": "There were some very important plays at the very end of the game. Pascal made a great showing on a ball screen and a contest of Markkanen. Obi got the rebound, that was a huge play. And then the Obi three in the corner was a big play, and there were others throughout.",
+   "video_id": "28cZCmR-rQQ"
+  },
   "Bl-15OqxtTQ": {
    "channel": "Phoenix Suns",
    "clip_count": 3,
@@ -3051,6 +3067,22 @@
    "title": "Hawks vs. Hornets Postgame Press Conference: Onyeka Okongwu",
    "top_quote": "The plan was for me to catch the ball and make a play. I felt great all night, so I was going to be aggressive. But I saw it on tape, and I apologized to Kingston. I didn't even look at him; he was wide open. Naz, or whoever it was, made a good play on the ball. That's one of the ones that I really want back, but it doesn't matter if we win tomorrow night, so on to the next one.",
    "video_id": "GyzltVE26Yc"
+  },
+  "HZMJfFgqn_U": {
+   "channel": "New Orleans Pelicans",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-27",
+   "is_one_off": false,
+   "queued_at": "2026-12-27T02:18:30Z",
+   "run_id": "2026-12-27-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-27",
+   "speaker": "Jamahl Mosley",
+   "title": "LIVE: Pelicans vs. Nets Postgame Interviews 12/26/2026",
+   "top_quote": "They made 16 of them and they had been shooting more. That's a big key of what they've done since the trade, but it was the small margins in that third quarter, offensive rebounding, the empty possessions. We got to continue to improve those things there as the game goes on.",
+   "video_id": "HZMJfFgqn_U"
   },
   "f12BXEGGBBM": {
    "channel": "Charlotte Hornets",
