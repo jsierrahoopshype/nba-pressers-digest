@@ -34,6 +34,10 @@
         "context": "Head coach Jamahl Mosley discusses the team's defensive struggles against the Nets' three-point shooting and offensive rebounding.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "ym4bG6sPGJU",
+        "rank": 1
       }
     },
     {
@@ -69,6 +73,10 @@
         "context": "Head coach Jamahl Mosley praises the defensive effort and rebounding performance of Yves Missi off the bench.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "ym4bG6sPGJU",
+        "rank": 2
       }
     },
     {
@@ -102,6 +110,10 @@
         "context": "Head coach Jamahl Mosley explains how small mistakes throughout the game impact the team's ability to close out games.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "ym4bG6sPGJU",
+        "rank": 3
       }
     },
     {
@@ -137,6 +149,10 @@
         "context": "Head coach Jamahl Mosley evaluates Zion Williamson's performance and his impact on the floor during the postgame press conference.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "ym4bG6sPGJU",
+        "rank": 4
       }
     }
   ],
