@@ -9,19 +9,19 @@
       "rank": 1,
       "speaker": "Adam Caporn",
       "timestamp": "00:26",
-      "summary_phrase": "Adam Caporn on Alex Sarr's consistent shooting and impact",
+      "summary_phrase": "Adam Caporn praises Alex Sarr's consistent shooting and defensive impact",
       "names_mentioned": [
         "Alex Sarr"
       ],
-      "excerpt": "His shooting has been really consistent for a long period of time now, and that is a game-changer.",
-      "quote": "I thought Alex played a tremendous game. His shooting has been really consistent for a long period of time now, and that is a game-changer. A guy that can block shots and shoot threes and facilitate and be disruptive the way Alex can is a special player. I really believe in Alex, happy for him tonight. He is going to get stronger and that is going to improve his rebounding and finishing, but he is already battling in there and does so many really good things that are hard to do.",
+      "excerpt": "A guy that can block shots and shoot threes and facilitate and be disruptive, Alex is a special player.",
+      "quote": "I thought Alex played a tremendous game. His shooting has been really consistent for a long period of time now, and that is a game-changer. A guy that can block shots and shoot threes and facilitate and be disruptive, Alex is a special player. I really believe in Alex, happy for him tonight. He is going to get stronger and that is going to improve his rebounding and finishing, but he is already battling in there and does so many really good things that are hard to do.",
       "text_blocks": [],
       "start_seconds": 26,
-      "end_seconds": 61,
+      "end_seconds": 60,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "Coach Adam Caporn on Alex Sarr: A guy that can block shots and shoot threes and facilitate and be disruptive the way Alex can is a special player.",
+      "social_post": "Adam Caporn on Alex Sarr: A guy that can block shots and shoot threes and facilitate and be disruptive, Alex is a special player. I really believe in Alex.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "coach",
@@ -32,7 +32,7 @@
           "WAS"
         ],
         "topics": [],
-        "context": "Coach Adam Caporn discusses Alex Sarr's performance and development after a recent game.",
+        "context": "Coach Adam Caporn discusses the recent performance and development of Alex Sarr during a media availability session.",
         "best": false,
         "prompt": "47544341"
       }
@@ -40,20 +40,20 @@
     {
       "rank": 2,
       "speaker": "Adam Caporn",
-      "timestamp": "00:59",
-      "summary_phrase": "Adam Caporn on John Dokunmu's performance and confidence",
+      "timestamp": "01:09",
+      "summary_phrase": "Adam Caporn on John Dokunmu's performance and G League development",
       "names_mentioned": [
         "John Dokunmu"
       ],
-      "excerpt": "Watching John Dokunmu work and seeing him in the G League showcase, I just like what he can do.",
-      "quote": "When Bilal got those early fouls, it just felt like with their two downhill scorers it is what the game called for. Watching John Dokunmu work and seeing him in the G League showcase, I just like what he can do in that space and other parts of his game. He seems to have a real confidence and poise. I felt really confident, Bilal got those fouls, using John Dokunmu some minutes and then he did well and we stuck with him. I am really proud of him and he just seems so ready for that moment.",
+      "excerpt": "Just watching John Dokunmu work and seeing him in the G League showcase, I just like what he can do.",
+      "quote": "When Bilal got those early fouls, it just felt like with their two downhill scorers, it is what the game called for. Just watching John Dokunmu work and seeing him in the G League showcase, I just like what he can do in that space and other parts of his game. He seems to have a real confidence and poise. I felt really confident, Bilal got those fouls, using John Dokunmu some minutes and then he did well and we stuck with him. Really proud of him and he just seems so ready for that moment.",
       "text_blocks": [],
-      "start_seconds": 59,
-      "end_seconds": 96,
+      "start_seconds": 69,
+      "end_seconds": 106,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Adam Caporn on John Dokunmu stepping up after Bilal Coulibaly foul trouble: He seems to have a real confidence and poise. I am really proud of him and he just seems so ready for that moment.",
+      "social_post": "Coach Caporn on John Dokunmu: I just like what he can do in that space and other parts of his game. He seems to have a real confidence and poise.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "coach",
@@ -67,39 +67,37 @@
         "topics": [
           "coaching decisions"
         ],
-        "context": "Coach Adam Caporn explains his decision to play John Dokunmu after Bilal Coulibaly got into foul trouble.",
-        "best": true,
+        "context": "Coach Adam Caporn explains his decision to play John Dokunmu after Bilal Coulibaly got into early foul trouble.",
+        "best": false,
         "prompt": "47544341"
       }
     },
     {
       "rank": 3,
       "speaker": "Adam Caporn",
-      "timestamp": "01:42",
-      "summary_phrase": "Adam Caporn on the development of the Wizards' young core",
-      "names_mentioned": [
-        "Will Riley",
-        "Alex Sarr",
-        "John Dokunmu"
-      ],
-      "excerpt": "I love the brand we played. Every team makes mistakes, but the special things they are doing are awesome.",
-      "quote": "I love the brand we played. Every team makes mistakes, but the special things they are doing are awesome. Those three to play really well tonight, get us a win, I am really happy for them. They all work, they are all smart, studious, professional players. They are going to keep getting better.",
+      "timestamp": "02:18",
+      "summary_phrase": "Adam Caporn on his coaching approach with young players",
+      "names_mentioned": [],
+      "excerpt": "They let me coach them and I love that about them, I am really appreciative.",
+      "quote": "They let me coach them and I love that about them, I am really appreciative and I tell them that. One of the things that you cannot teach is the poise and confidence that John Dokunmu has and those three have that. They are smart and they are really special qualities as well as their significant talent. I get on them a lot is the answer, but they let me.",
       "text_blocks": [],
-      "start_seconds": 102,
-      "end_seconds": 122,
+      "start_seconds": 138,
+      "end_seconds": 165,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 2,
-      "social_post": "Adam Caporn on the Wizards young core: They all work, they are all smart, studious, professional players. They are going to keep getting better.",
+      "social_score": 3,
+      "social_post": "Adam Caporn on his young core: They let me coach them and I love that about them. One of the things that you cannot teach is the poise and confidence that John Dokunmu has.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "coach",
-        "subjects": [],
+        "subjects": [
+          "John Dokunmu"
+        ],
         "teams": [
           "WAS"
         ],
         "topics": [],
-        "context": "Coach Adam Caporn praises the professional development and work ethic of the team's young core.",
+        "context": "Coach Adam Caporn discusses the poise and confidence displayed by young players like John Dokunmu.",
         "best": false,
         "prompt": "47544341"
       }
@@ -108,19 +106,19 @@
       "rank": 4,
       "speaker": "Adam Caporn",
       "timestamp": "02:52",
-      "summary_phrase": "Adam Caporn on Will Riley's defensive versatility and competitiveness",
+      "summary_phrase": "Adam Caporn on Will Riley's energy and defensive versatility",
       "names_mentioned": [
         "Will Riley"
       ],
-      "excerpt": "He is doing it at both ends and his energy, rebounding, when we were struggling with a couple things.",
-      "quote": "He is doing it at both ends and his energy, rebounding, when we were struggling with a couple things defensively, we put him on a point of attack player for some periods of the game. That is a long way that he has come in 12 months to be able to do that. I love his competitiveness. A guy like he wants tough moments, he wants difficult games, he wants the responsibility.",
+      "excerpt": "He is doing it at both ends and his energy, rebounding, when we were struggling with a couple of things.",
+      "quote": "He is doing it at both ends and his energy, rebounding, when we were struggling with a couple of things defensively, we put him on a point of attack player for some periods of the game. That is a long way that he has come in 12 months to be able to do that. I love his competitiveness. A guy like he wants tough moments, he wants difficult games, he wants the responsibility.",
       "text_blocks": [],
       "start_seconds": 172,
       "end_seconds": 200,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 2,
-      "social_post": "Adam Caporn on Will Riley: I love his competitiveness. A guy like he wants tough moments, he wants difficult games, he wants the responsibility.",
+      "social_score": 3,
+      "social_post": "Coach Caporn on Will Riley: That is a long way that he has come in 12 months to be able to do that. I love his competitiveness. A guy like he wants tough moments.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "coach",
@@ -131,7 +129,7 @@
           "WAS"
         ],
         "topics": [],
-        "context": "Coach Adam Caporn highlights the defensive growth and competitiveness of Will Riley.",
+        "context": "Coach Adam Caporn praises the defensive versatility and competitiveness shown by Will Riley.",
         "best": false,
         "prompt": "47544341"
       }
@@ -139,20 +137,20 @@
     {
       "rank": 5,
       "speaker": "Adam Caporn",
-      "timestamp": "03:21",
-      "summary_phrase": "Adam Caporn on Alex Sarr's rim protection and defensive impact",
+      "timestamp": "03:22",
+      "summary_phrase": "Adam Caporn on Alex Sarr's defensive rim protection",
       "names_mentioned": [
         "Alex Sarr"
       ],
-      "excerpt": "His rim protection is one of the best in the league, and not just the block shot numbers.",
-      "quote": "His rim protection is one of the best in the league, and not just the block shot numbers, his field goal percentage defense around the rim is very, very high. I thought last game our defense wasn't great, but Alex did such a good job deterring shots at the rim with his activity and he is really reading the game well.",
+      "excerpt": "His rim protection is one of the best in the league and not just the block shot numbers.",
+      "quote": "His rim protection is one of the best in the league and not just the block shot numbers, his field goal percentage defense around the rim is very, very high. I thought last game our defense wasn't great, but Alex did such a good job deterring shots at the rim with his activity and he is really reading the game well. I encourage him to go for the blocks, but his second effort, tipping ball, basketballs out to other people I thought was really good.",
       "text_blocks": [],
-      "start_seconds": 201,
-      "end_seconds": 224,
+      "start_seconds": 202,
+      "end_seconds": 235,
       "speaker_confidence": "named",
       "news_score": 6,
-      "social_score": 2,
-      "social_post": "Adam Caporn on Alex Sarr: His rim protection is one of the best in the league, and not just the block shot numbers, his field goal percentage defense around the rim is very, very high.",
+      "social_score": 3,
+      "social_post": "Adam Caporn on Alex Sarr: His rim protection is one of the best in the league and not just the block shot numbers, his field goal percentage defense around the rim is very, very high.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "coach",
@@ -163,7 +161,7 @@
           "WAS"
         ],
         "topics": [],
-        "context": "Coach Adam Caporn evaluates Alex Sarr's defensive impact and rim protection skills.",
+        "context": "Coach Adam Caporn highlights the rim protection and defensive impact of Alex Sarr.",
         "best": false,
         "prompt": "47544341"
       }
@@ -171,20 +169,55 @@
     {
       "rank": 6,
       "speaker": "Adam Caporn",
+      "timestamp": "04:03",
+      "summary_phrase": "Adam Caporn on late-game execution and cross-matching",
+      "names_mentioned": [
+        "Drew Holiday"
+      ],
+      "excerpt": "Their cross-matching confuses us a little bit at times and we will get better at dealing with that.",
+      "quote": "Besides Drew Holiday just being an absolute menace at the end of that game, I think their cross-matching confuses us a little bit at times and we will get better at dealing with that. I thought we did a good job of it in the flow of the game, but late there, their combination of disruption and cross-matching make it a little more difficult. Area for us to improve, but I thought we were much more organized offensively across the course of the game.",
+      "text_blocks": [],
+      "start_seconds": 243,
+      "end_seconds": 275,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Adam Caporn on late game struggles: Their combination of disruption and cross-matching make it a little more difficult. Area for us to improve.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Drew Holiday"
+        ],
+        "teams": [
+          "WAS",
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Adam Caporn analyzes the team's struggles against late-game defensive cross-matching and the play of Drew Holiday.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Adam Caporn",
       "timestamp": "05:04",
-      "summary_phrase": "Adam Caporn on Trey Young's role in developing young players",
+      "summary_phrase": "Adam Caporn on Trey Young's role in young player development",
       "names_mentioned": [
         "Trey Young"
       ],
-      "excerpt": "He is playing as a true point guard, he is getting scoring passes, hockey assists, the extra kickouts.",
-      "quote": "He is being critical and he is playing as a true point guard. Trey does create a lot of that. We know that and he is not just getting assists and being an efficient player, he is getting scoring passes, hockey assists, the extra kickouts, and enable Alex to hit those threes and he is doing it all with a great attitude supporting his team. His line is I just want to win, whatever we need.",
+      "excerpt": "He is playing as a true point guard and Trey does create a lot of that.",
+      "quote": "He is being critical and he is playing as a true point guard. Trey does create a lot of that. We know that and he is not just getting assists and being an efficient player, he is getting scoring passes, hockey assists, the extra kick-outs, enabled Alex to hit those threes and he is doing it all with a great attitude supporting his team and his line is I just want to win whatever we need.",
       "text_blocks": [],
       "start_seconds": 304,
       "end_seconds": 333,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 5,
       "social_score": 3,
-      "social_post": "Adam Caporn on Trey Young: He is playing as a true point guard. He is not just getting assists and being an efficient player, he is getting scoring passes, hockey assists, the extra kickouts.",
+      "social_post": "Adam Caporn on Trey Young: He is playing as a true point guard. He is not just getting assists and being an efficient player, he is getting scoring passes, hockey assists, the extra kick-outs.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "coach",
@@ -196,28 +229,62 @@
           "WAS"
         ],
         "topics": [],
-        "context": "Coach Adam Caporn discusses Trey Young's playmaking role and his impact on Alex Sarr.",
+        "context": "Coach Adam Caporn discusses the role of Trey Young as a point guard and his impact on teammates.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "speaker": "Alex Sarr",
-      "timestamp": "06:45",
-      "summary_phrase": "Alex Sarr on his recent shooting improvement and practice habits",
+      "timestamp": "05:56",
+      "summary_phrase": "Alex Sarr on team performance without Anthony Davis and Keyonte George",
       "names_mentioned": [
-        "Alex Sarr"
+        "Anthony Davis",
+        "Keyonte George"
       ],
-      "excerpt": "I would say just getting some shots up before practice, after practice, that is really all it is.",
-      "quote": "I would say just getting some shots up before practice, after practice, that is really all it is. You know, getting shots up in the warmups, just getting used to shooting the ball different ways, you know, with a closeout, out of pick and roll, out of pick and pop.",
+      "excerpt": "I think we got hot early, built a lead, and then we kept getting stops throughout the games.",
+      "quote": "I think we got hot early, built a lead, and then we kept getting stops throughout the games. Obviously we let them get closer than we would have wanted, but the stops helped us get back that lead at the end of the game.",
       "text_blocks": [],
-      "start_seconds": 405,
-      "end_seconds": 424,
+      "start_seconds": 356,
+      "end_seconds": 373,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 2,
-      "social_post": "Alex Sarr on his shooting improvement: Getting shots up before practice, after practice, that is really all it is. Getting used to shooting the ball different ways, with a closeout, out of pick and roll, out of pick and pop.",
+      "social_post": "Alex Sarr on the team win: I think we got hot early, built a lead, and then we kept getting stops throughout the games. Obviously we let them get closer than we would have wanted.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Anthony Davis",
+          "Keyonte George"
+        ],
+        "teams": [
+          "WAS",
+          "LAL",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Alex Sarr reflects on the team's performance in a game played without Anthony Davis and Keyonte George.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Alex Sarr",
+      "timestamp": "06:21",
+      "summary_phrase": "Alex Sarr on the impact of playing as the lone big",
+      "names_mentioned": [],
+      "excerpt": "I feel like we have times during the first 30 games where we always have one big out there.",
+      "quote": "I feel like we have times during the first 30 games where we always have one big out there, so the whole team is used to that. Just us being with four guards and one big, so you know it has been working pretty well for us.",
+      "text_blocks": [],
+      "start_seconds": 381,
+      "end_seconds": 399,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Alex Sarr on playing as the lone big: We have times during the first 30 games where we always have one big out there, so the whole team is used to that. It has been working pretty well for us.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "player",
@@ -226,28 +293,56 @@
           "WAS"
         ],
         "topics": [],
-        "context": "Alex Sarr explains the practice habits that have led to his recent improvement in shooting.",
+        "context": "Alex Sarr discusses the team's comfort level playing with a lineup featuring one big man.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 8,
+      "rank": 10,
+      "speaker": "Alex Sarr",
+      "timestamp": "06:45",
+      "summary_phrase": "Alex Sarr on his recent shooting success",
+      "names_mentioned": [],
+      "excerpt": "I would say just getting some shots up before practice, after practice, that is really all it is.",
+      "quote": "I would say just getting some shots up before practice, after practice, that is really all it is. You know getting shots up in the warm-ups, just getting used to shooting the ball different ways, you know with a close-out, out of pick and roll, out of pick and pop I meant, so yeah.",
+      "text_blocks": [],
+      "start_seconds": 405,
+      "end_seconds": 426,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Alex Sarr on his shooting success: Just getting some shots up before practice, after practice, that is really all it is. Getting used to shooting the ball different ways.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Alex Sarr explains the routine he uses to improve his shooting consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
       "speaker": "Alex Sarr",
       "timestamp": "07:17",
-      "summary_phrase": "Alex Sarr on Will Riley's recent growth under Adam Caporn",
+      "summary_phrase": "Alex Sarr on Will Riley's development under Adam Caporn",
       "names_mentioned": [
         "Will Riley",
         "Adam Caporn"
       ],
-      "excerpt": "It is great to see. We have seen a lot of it last year at the end of the season.",
-      "quote": "It is great to see. We have seen a lot of it last year at the end of the season. We know how good he is, you know, when he is aggressive like that, no one can can really stop him getting downhill, so it is very exciting to see. I am excited for him and that is a very good game to to build off of.",
+      "excerpt": "It is great to see, we have seen a lot of it last year at the end of the season.",
+      "quote": "It is great to see, we have seen a lot of it last year at the end of the season. You know we know how good he is, you know when he is aggressive like that, no one can can really stop him getting downhill, so it is very exciting to see, I am excited for him and that is a a very good game to to build off of.",
       "text_blocks": [],
       "start_seconds": 437,
-      "end_seconds": 463,
+      "end_seconds": 464,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 2,
+      "social_score": 3,
       "social_post": "Alex Sarr on Will Riley: When he is aggressive like that, no one can really stop him getting downhill, so it is very exciting to see.",
       "team": "Washington Wizards",
       "structured": {
@@ -259,33 +354,26 @@
           "WAS"
         ],
         "topics": [],
-        "context": "Alex Sarr comments on the growth and aggressive play of his teammate Will Riley.",
+        "context": "Alex Sarr comments on the aggressive play and development of teammate Will Riley.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 9,
+      "rank": 12,
       "speaker": "Alex Sarr",
-      "timestamp": "08:12",
-      "summary_phrase": "Alex Sarr on the development of the Wizards' young core",
-      "names_mentioned": [
-        "Alex Sarr",
-        "Trey Young",
-        "John Dokunmu",
-        "Will Riley",
-        "Trey Johnson",
-        "Bub"
-      ],
-      "excerpt": "I think we have obviously a very talented young core, you know, each with our own abilities.",
-      "quote": "I think we have obviously a very talented young core, you know, each with our own abilities. I feel like everyone is hard-working, everyone works on their crafts. The coaching staff does a good job, I would say pointing out the things that you know, make you you know, efficient in your role, but also makes the team the team win at the end of the day, which is the most important thing and I feel like that carry over is is very good with the Wizards.",
+      "timestamp": "07:44",
+      "summary_phrase": "Alex Sarr on his defensive performance and rim protection",
+      "names_mentioned": [],
+      "excerpt": "I feel like I was early in the spots, the guards was doing a good job sending.",
+      "quote": "I feel like I was early in the spots, the guards was doing a good job sending our opponents to their weak hand and and walling up, giving giving me a a chance to go and get it, so you know that that was good.",
       "text_blocks": [],
-      "start_seconds": 492,
-      "end_seconds": 525,
+      "start_seconds": 464,
+      "end_seconds": 481,
       "speaker_confidence": "named",
-      "news_score": 3,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Alex Sarr on the Wizards young core: I think we have obviously a very talented young core, each with our own abilities. I feel like everyone is hard-working, everyone works on their crafts.",
+      "social_post": "Alex Sarr on his defense: I feel like I was early in the spots, the guards was doing a good job sending our opponents to their weak hand and walling up, giving me a chance to go and get it.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "player",
@@ -294,7 +382,39 @@
           "WAS"
         ],
         "topics": [],
-        "context": "Alex Sarr discusses the work ethic of the young Wizards core and the coaching staff's influence.",
+        "context": "Alex Sarr describes his defensive positioning and how his teammates help him protect the rim.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Alex Sarr",
+      "timestamp": "08:12",
+      "summary_phrase": "Alex Sarr on the Wizards' young core development",
+      "names_mentioned": [
+        "Adam Caporn",
+        "Trey Johnson",
+        "Bub"
+      ],
+      "excerpt": "I think we have obviously a very talented young core, you know each with our own abilities.",
+      "quote": "I think we have obviously a very talented young core, you know each with our own abilities. I feel like everyone is hardworking, everyone works on their crafts. The coaching staff does a good job, I would say pointing out the things that you know make you you know efficient in your role but also makes the team the team win at the end of the day which is the most important thing and I feel like that carry over is is very good with the Wizards.",
+      "text_blocks": [],
+      "start_seconds": 492,
+      "end_seconds": 525,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Alex Sarr on the Wizards core: I think we have obviously a very talented young core. I feel like everyone is hardworking, everyone works on their crafts.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Alex Sarr discusses the development of the Wizards' young core and the coaching staff's influence.",
         "best": false,
         "prompt": "47544341"
       }
@@ -310,7 +430,7 @@
   "channel_team": "Washington Wizards",
   "published": "2026-12-27T03:19:49Z",
   "duration_seconds": 550,
-  "processed_at": "2026-12-27T03:29:19Z",
+  "processed_at": "2026-12-27T04:01:47Z",
   "run_id": "2026-12-27-overnight",
   "is_one_off": false
 }

@@ -22,7 +22,17 @@ From: [Dennis Schröder Talks About Resiliency in Win vs. Hawks \| 12/26/2026](h
 
 <small>[Clip it](presserclips://clip?v=f12BXEGGBBM&t=19&q=2) · [Send to Slack](presserclips://clip?v=f12BXEGGBBM&t=19&q=2&slack=1)</small>
 
-**3. Aaron Nesmith — "Teams are double teaming him every time he's getting the ball." — Pascal Siakam's playmaking and handling double teams** [06:46](https://www.youtube.com/watch?v=28cZCmR-rQQ&t=406s)
+**3. RJ Barrett — "I think it shows you that you're in a good direction. We played a lot better today" — RJ Barrett on the frustration of losing despite competitive effort** [01:49](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=109s)
+
+RJ Barrett: "Definitely frustrating, but I think it shows you that you're in a good direction. We played a lot better today than our last game. But at the end of the day, man, that's it's annoying. We're up 13 in the second, I have a stupid foul, then we're up 10. You know, those three points, I know it doesn't might not seem like much to people watching, but those three points give them a little confidence going into the break. And then they come out in the third and start like like they did. So, although you can say it's frustrating, but we put ourselves in more than good enough position to win this game, so we got to just be able to close that out."
+
+[https://www.youtube.com/watch?v=IIHW9kjIdx4&t=109s](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=109s)
+
+From: [RJ Barrett \| Post Game at Magic \| December 26, 2026](https://www.youtube.com/watch?v=IIHW9kjIdx4) · *Toronto Raptors*
+
+<small>[Clip it](presserclips://clip?v=IIHW9kjIdx4&t=109&q=3) · [Send to Slack](presserclips://clip?v=IIHW9kjIdx4&t=109&q=3&slack=1)</small>
+
+**4. Aaron Nesmith — "Teams are double teaming him every time he's getting the ball." — Pascal Siakam's playmaking and handling double teams** [06:46](https://www.youtube.com/watch?v=28cZCmR-rQQ&t=406s)
 
 Aaron Nesmith: "Teams are double teaming him every time he's getting the ball, so he's just making the right reads and playing proper good basketball."
 
@@ -32,15 +42,35 @@ From: [Rick Carlisle, Johnny Furphy and Aaron Nesmith Discuss Win Over Jazz \| P
 
 <small>[Clip it](presserclips://clip?v=28cZCmR-rQQ&t=406&q=8) · [Send to Slack](presserclips://clip?v=28cZCmR-rQQ&t=406&q=8&slack=1)</small>
 
-**4. Alex Sarr — "It is great to see. We have seen a lot of it last year at the end of the season." — Alex Sarr on Will Riley's recent growth under Adam Caporn** [07:17](https://www.youtube.com/watch?v=drZTOSVNATA&t=437s)
+**5. Jamal Cain — "we know we are a defensive team, the size and the length we have" — Jamal Cain emphasizes the team's defensive identity and length** [06:21](https://www.youtube.com/watch?v=A5Qf0LDY470&t=381s)
 
-Alex Sarr: "It is great to see. We have seen a lot of it last year at the end of the season. We know how good he is, you know, when he is aggressive like that, no one can can really stop him getting downhill, so it is very exciting to see. I am excited for him and that is a very good game to to build off of."
+Jamal Cain: "We know we are a defensive team, the size and the length we have, like guys like **Anthony Black** that can disrupt the ball, speed guys up, that is something we pride ourselves on and that is something we talked about before the game started. We knew we had a slow start in the first half, but second half told the rest of the story, man. We picked up our energy and we counted on one another, we believed in what we can do and that was the outcome."
 
-[https://www.youtube.com/watch?v=drZTOSVNATA&t=437s](https://www.youtube.com/watch?v=drZTOSVNATA&t=437s)
+[https://www.youtube.com/watch?v=A5Qf0LDY470&t=381s](https://www.youtube.com/watch?v=A5Qf0LDY470&t=381s)
+
+From: [POSTGAME SOUND: TORONTO RAPTORS VS. ORLANDO MAGIC \| COACH SWEENEY, JAMAL CAIN & ANTHONY BLACK](https://www.youtube.com/watch?v=A5Qf0LDY470) · *Orlando Magic*
+
+<small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=381&q=10) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=381&q=10&slack=1)</small>
+
+**6. Anthony Black — "since I have been here, defense has kind of been what we hung our hats on" — Anthony Black on the team's defensive identity and transition play** [07:05](https://www.youtube.com/watch?v=A5Qf0LDY470&t=425s)
+
+Anthony Black: "Since I have been here, defense has kind of been what we hung our hats on, no matter who is in, who is out. I think today is just a good example of that, just because of the runs that allows us to make. We are a good transition team, we shoot the ball pretty well from the three, so when we get stops and we are able to run and create easy looks, I think that is how you build momentum throughout a game."
+
+[https://www.youtube.com/watch?v=A5Qf0LDY470&t=425s](https://www.youtube.com/watch?v=A5Qf0LDY470&t=425s)
+
+From: [POSTGAME SOUND: TORONTO RAPTORS VS. ORLANDO MAGIC \| COACH SWEENEY, JAMAL CAIN & ANTHONY BLACK](https://www.youtube.com/watch?v=A5Qf0LDY470) · *Orlando Magic*
+
+<small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=425&q=11) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=425&q=11&slack=1)</small>
+
+**7. Alex Sarr — "I feel like we have times during the first 30 games where we always have one big out there." — Alex Sarr on the impact of playing as the lone big** [06:21](https://www.youtube.com/watch?v=drZTOSVNATA&t=381s)
+
+Alex Sarr: "I feel like we have times during the first 30 games where we always have one big out there, so the whole team is used to that. Just us being with four guards and one big, so you know it has been working pretty well for us."
+
+[https://www.youtube.com/watch?v=drZTOSVNATA&t=381s](https://www.youtube.com/watch?v=drZTOSVNATA&t=381s)
 
 From: [Media Availability: Coach Caporn and Alex Sarr \| 12.26.26](https://www.youtube.com/watch?v=drZTOSVNATA) · *Washington Wizards*
 
-<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=437&q=8) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=437&q=8&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=381&q=9) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=381&q=9&slack=1)</small>
 
 ---
 
@@ -116,6 +146,112 @@ Aaron Nesmith: "Teams are double teaming him every time he's getting the ball, s
 
 ---
 
+## POSTGAME SOUND: TORONTO RAPTORS VS. ORLANDO MAGIC | COACH SWEENEY, JAMAL CAIN & ANTHONY BLACK — *Orlando Magic*
+
+Source: [https://www.youtube.com/watch?v=A5Qf0LDY470](https://www.youtube.com/watch?v=A5Qf0LDY470)
+
+_Speakers identified: Coach Sweeney, Jamal Cain, Anthony Black_
+
+**1. Coach Sweeney — "to hold those guys to 31 second half points thought was tremendous" — Coach Sweeney praises Orlando's defensive effort and Wendell Carter Jr.'s impact** [00:13](https://www.youtube.com/watch?v=A5Qf0LDY470&t=13s)
+
+Coach Sweeney: "To hold those guys to 31 second half points thought was tremendous. At the end of the game, when we needed stops, you could see **Wendell Carter Jr.** really coming through for us at the rim. Pick and roll defense, spectacular there to get those stops down the stretch, come up with rebounds. Throughout the game, I thought we did a really good job, much better job than the other day, dominant hand, guarding guys and understanding their tendencies."
+
+[https://www.youtube.com/watch?v=A5Qf0LDY470&t=13s](https://www.youtube.com/watch?v=A5Qf0LDY470&t=13s)
+
+<small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=13&q=1) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=13&q=1&slack=1)</small>
+
+**2. Coach Sweeney — "thought we did a great job on Quickley throughout the course of the night" — Coach Sweeney highlights Immanuel Quickley's defensive impact and scoring** [00:39](https://www.youtube.com/watch?v=A5Qf0LDY470&t=39s)
+
+Coach Sweeney: "I thought we did a great job on **Immanuel Quickley** throughout the course of the night. He has been a big plus for them, done a good job scoring the basketball. To make him work like that and make it tough on him, I thought was great. But across the board, guys did a great job."
+
+[https://www.youtube.com/watch?v=A5Qf0LDY470&t=39s](https://www.youtube.com/watch?v=A5Qf0LDY470&t=39s)
+
+<small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=39&q=2) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=39&q=2&slack=1)</small>
+
+**3. Coach Sweeney — "the way Jamal Cain played defensively in the second half changed the game for us" — Coach Sweeney credits Jamal Cain's defensive performance for changing the game** [00:51](https://www.youtube.com/watch?v=A5Qf0LDY470&t=51s)
+
+Coach Sweeney: "Probably as much as anything, the way **Jamal Cain** played defensively in the second half changed the game for us. His rebounding, his ability to guard the basketball, the effort plays that he made was big time and really pleased to see how well he played, being ready to go for us."
+
+[https://www.youtube.com/watch?v=A5Qf0LDY470&t=51s](https://www.youtube.com/watch?v=A5Qf0LDY470&t=51s)
+
+<small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=51&q=3) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=51&q=3&slack=1)</small>
+
+**4. Coach Sweeney — "you see him coming back each night shooting, working extra with Mufon, working extra with the coaches" — Coach Sweeney discusses Jamal Cain's preparation and readiness** [01:16](https://www.youtube.com/watch?v=A5Qf0LDY470&t=76s)
+
+Coach Sweeney: "We talk a lot about putting your energy in the right places and I think he has done that and helped stay ready. You see him coming back each night shooting, working extra with Mufon, working extra with the coaches, doing a great job preparing himself regardless of the minutes. And so when the opportunity came, he was ready for it and capitalized on it and couldn't speak higher of how he played and how much he gave the team tonight."
+
+[https://www.youtube.com/watch?v=A5Qf0LDY470&t=76s](https://www.youtube.com/watch?v=A5Qf0LDY470&t=76s)
+
+<small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=76&q=4) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=76&q=4&slack=1)</small>
+
+**5. Coach Sweeney — "he did a great job in the second half, put the ball in his hands a lot" — Coach Sweeney evaluates Anthony Black's resilience after a slow start** [01:45](https://www.youtube.com/watch?v=A5Qf0LDY470&t=105s)
+
+Coach Sweeney: "He did a great job in the second half, put the ball in his hands a lot, especially from that mid to late third quarter on and made some plays for us. Did a great job of getting downhill at times. These guys pressure a ton and you have got to be able to withstand that pressure and then ultimately attack and respond to it and I thought as the game went on, he did a better job of that."
+
+[https://www.youtube.com/watch?v=A5Qf0LDY470&t=105s](https://www.youtube.com/watch?v=A5Qf0LDY470&t=105s)
+
+<small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=105&q=5) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=105&q=5&slack=1)</small>
+
+**6. Coach Sweeney — "guys like Desmond Bane with how he is leading the team, his numbers speak for themselves" — Coach Sweeney praises Desmond Bane's leadership and communication** [02:55](https://www.youtube.com/watch?v=A5Qf0LDY470&t=175s)
+
+Coach Sweeney: "Guys like **Desmond Bane** with how he is leading the team, his numbers speak for themselves, but his ability to lead the team, his ability to communicate and I thought he was a catalyst for us throughout the course of the game, keeping our attention to the right things, being strong in the details and then regardless of what took place, when we put our energy in the right place, you see good results most of the time."
+
+[https://www.youtube.com/watch?v=A5Qf0LDY470&t=175s](https://www.youtube.com/watch?v=A5Qf0LDY470&t=175s)
+
+<small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=175&q=6) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=175&q=6&slack=1)</small>
+
+**7. Jamal Cain — "I know at the beginning of the game, coach was talking about bringing energy in every which way" — Jamal Cain on bringing energy and spark to the game** [03:47](https://www.youtube.com/watch?v=A5Qf0LDY470&t=227s)
+
+Jamal Cain: "I know at the beginning of the game, coach was talking about bringing energy in every which way. So that is what I was trying to bring to the game. I seen we was lacking in that and I know that is what I can bring so I just tried to add a spark."
+
+[https://www.youtube.com/watch?v=A5Qf0LDY470&t=227s](https://www.youtube.com/watch?v=A5Qf0LDY470&t=227s)
+
+<small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=227&q=7) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=227&q=7&slack=1)</small>
+
+**8. "my teammates do a good job with giving me confidence and keeping my head on straight" — Jamal Cain and Anthony Black discuss team support and staying ready** [04:23](https://www.youtube.com/watch?v=A5Qf0LDY470&t=263s)
+
+**Jamal Cain:** "My teammates do a good job with giving me confidence and keeping my head on straight because it is difficult to sit for so long and then your number is called upon, but I give my credits to my teammates, man. They did a great job of holding me down."
+
+**Anthony Black:** "I think we just turned up our pressure and we came out with a lot more energy. I think we had good energy in the first half, but there was a couple of plays that we made that weren't us and after we corrected that, it just led to defensive pressure, stops and then executing on the offensive end."
+
+[https://www.youtube.com/watch?v=A5Qf0LDY470&t=263s](https://www.youtube.com/watch?v=A5Qf0LDY470&t=263s)
+
+<small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=263&q=8) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=263&q=8&slack=1)</small>
+
+**9. Anthony Black — "I feel like I just drove with better intent in the second half" — Anthony Black on staying focused and driving with better intent** [05:37](https://www.youtube.com/watch?v=A5Qf0LDY470&t=337s)
+
+Anthony Black: "I am just trying to stay with it. It has been a difficult stretch of basketball I would say, but my teammates are doing a good job in still in confidence in me, telling me to keep playing. I feel like I just drove with better intent in the second half and I just kept playing. I feel like I had a lot of turns, but I just tried to keep into the paint and just try to have confidence going to the rim."
+
+[https://www.youtube.com/watch?v=A5Qf0LDY470&t=337s](https://www.youtube.com/watch?v=A5Qf0LDY470&t=337s)
+
+<small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=337&q=9) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=337&q=9&slack=1)</small>
+
+**10. Jamal Cain — "we know we are a defensive team, the size and the length we have" — Jamal Cain emphasizes the team's defensive identity and length** [06:21](https://www.youtube.com/watch?v=A5Qf0LDY470&t=381s)
+
+Jamal Cain: "We know we are a defensive team, the size and the length we have, like guys like **Anthony Black** that can disrupt the ball, speed guys up, that is something we pride ourselves on and that is something we talked about before the game started. We knew we had a slow start in the first half, but second half told the rest of the story, man. We picked up our energy and we counted on one another, we believed in what we can do and that was the outcome."
+
+[https://www.youtube.com/watch?v=A5Qf0LDY470&t=381s](https://www.youtube.com/watch?v=A5Qf0LDY470&t=381s)
+
+<small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=381&q=10) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=381&q=10&slack=1)</small>
+
+**11. Anthony Black — "since I have been here, defense has kind of been what we hung our hats on" — Anthony Black on the team's defensive identity and transition play** [07:05](https://www.youtube.com/watch?v=A5Qf0LDY470&t=425s)
+
+Anthony Black: "Since I have been here, defense has kind of been what we hung our hats on, no matter who is in, who is out. I think today is just a good example of that, just because of the runs that allows us to make. We are a good transition team, we shoot the ball pretty well from the three, so when we get stops and we are able to run and create easy looks, I think that is how you build momentum throughout a game."
+
+[https://www.youtube.com/watch?v=A5Qf0LDY470&t=425s](https://www.youtube.com/watch?v=A5Qf0LDY470&t=425s)
+
+<small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=425&q=11) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=425&q=11&slack=1)</small>
+
+**12. Jamal Cain — "you never know when it is your night, stay ready and just compete at the highest level" — Jamal Cain on staying ready and maintaining a positive mindset** [07:48](https://www.youtube.com/watch?v=A5Qf0LDY470&t=468s)
+
+Jamal Cain: "It just means you never know when it is your night, stay ready and just compete at the highest level. Like I said again, my teammates, they gave me confidence, but just stay ready because you just never know. If you have the right mindset, you have the right energy, you give out positive energy to your teammates even if things not going your way, then the basketball gods will reward you."
+
+[https://www.youtube.com/watch?v=A5Qf0LDY470&t=468s](https://www.youtube.com/watch?v=A5Qf0LDY470&t=468s)
+
+<small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=468&q=12) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=468&q=12&slack=1)</small>
+
+---
+
 ## Dusty May & Jordan Ott | Full Mavericks vs. Suns Pregame Press Conferences — *Dallas Mavericks*
 
 Source: [https://www.youtube.com/watch?v=BtXekVbyDM0](https://www.youtube.com/watch?v=BtXekVbyDM0)
@@ -166,83 +302,187 @@ Jordan Ott: "With the Valley, his ability to play through him offensively, he's 
 
 ---
 
+## RJ Barrett | Post Game at Magic | December 26, 2026 — *Toronto Raptors*
+
+Source: [https://www.youtube.com/watch?v=IIHW9kjIdx4](https://www.youtube.com/watch?v=IIHW9kjIdx4)
+
+_Speakers identified: RJ Barrett_
+
+**1. RJ Barrett — "the third quarter definitely shifted the momentum back to back in their favor" — RJ Barrett on the Raptors' momentum shift in the third quarter** [00:19](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=19s)
+
+RJ Barrett: "They just think they picked it up. Honestly, what we did to them in the second quarter, they just ended up doing to us in the third quarter. Kind of got them back some momentum. And then, I mean, at the end of the game it was still a game, but the third quarter definitely shifted the momentum back to back in their favor."
+
+[https://www.youtube.com/watch?v=IIHW9kjIdx4&t=19s](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=19s)
+
+<small>[Clip it](presserclips://clip?v=IIHW9kjIdx4&t=19&q=1) · [Send to Slack](presserclips://clip?v=IIHW9kjIdx4&t=19&q=1&slack=1)</small>
+
+**2. RJ Barrett — "We only made four. It's basketball. I feel like basketball happens like that sometimes." — RJ Barrett on the Raptors' struggles from the three-point line** [00:56](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=56s)
+
+RJ Barrett: "We only made four. I don't know. It's basketball. I feel like basketball happens like that sometimes. Sometimes you come in and make 12, 15 of them. Sometimes you make four. So, what can you do to still win the game when you're not shooting the ball well? Stuff like rebounding. Rebounding really hurt us today. Because honestly, I think we played good defense a lot of the time. We played good defense a lot of the time, and then once they, if they keep getting second, third chance at it, it's going to be tough."
+
+[https://www.youtube.com/watch?v=IIHW9kjIdx4&t=56s](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=56s)
+
+<small>[Clip it](presserclips://clip?v=IIHW9kjIdx4&t=56&q=2) · [Send to Slack](presserclips://clip?v=IIHW9kjIdx4&t=56&q=2&slack=1)</small>
+
+**3. RJ Barrett — "I think it shows you that you're in a good direction. We played a lot better today" — RJ Barrett on the frustration of losing despite competitive effort** [01:49](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=109s)
+
+RJ Barrett: "Definitely frustrating, but I think it shows you that you're in a good direction. We played a lot better today than our last game. But at the end of the day, man, that's it's annoying. We're up 13 in the second, I have a stupid foul, then we're up 10. You know, those three points, I know it doesn't might not seem like much to people watching, but those three points give them a little confidence going into the break. And then they come out in the third and start like like they did. So, although you can say it's frustrating, but we put ourselves in more than good enough position to win this game, so we got to just be able to close that out."
+
+[https://www.youtube.com/watch?v=IIHW9kjIdx4&t=109s](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=109s)
+
+<small>[Clip it](presserclips://clip?v=IIHW9kjIdx4&t=109&q=3) · [Send to Slack](presserclips://clip?v=IIHW9kjIdx4&t=109&q=3&slack=1)</small>
+
+**4. RJ Barrett — "Even when he can't play, he's still helping us out there, using his voice, his leadership" — RJ Barrett on Scottie Barnes' leadership from the bench** [03:15](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=195s)
+
+RJ Barrett: "Team. It's team. And even when he can't play, he's still helping us out there, using his voice, his leadership. So, that's a huge part of it for us. Especially in that first quarter when we started off a little slow, he was talking to us a lot and helped us get back in the game."
+
+[https://www.youtube.com/watch?v=IIHW9kjIdx4&t=195s](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=195s)
+
+<small>[Clip it](presserclips://clip?v=IIHW9kjIdx4&t=195&q=4) · [Send to Slack](presserclips://clip?v=IIHW9kjIdx4&t=195&q=4&slack=1)</small>
+
+**5. RJ Barrett — "Found some success last two games, just slowing down, trying to make the right plays" — RJ Barrett on adjusting to defensive pressure and slowing down** [03:52](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=232s)
+
+RJ Barrett: "Found some success last two games, just slowing down, trying to make the right plays time and time again. It's difficult sometimes, but just trying to find the right play to make over and over and over again."
+
+[https://www.youtube.com/watch?v=IIHW9kjIdx4&t=232s](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=232s)
+
+<small>[Clip it](presserclips://clip?v=IIHW9kjIdx4&t=232&q=5) · [Send to Slack](presserclips://clip?v=IIHW9kjIdx4&t=232&q=5&slack=1)</small>
+
+---
+
+## Toronto Raptors Full Media Availability | Post Game at Magic | December 26, 2026 — *Toronto Raptors*
+
+Source: [https://www.youtube.com/watch?v=Xbb2UW6SxyU](https://www.youtube.com/watch?v=Xbb2UW6SxyU)
+
+_Speakers identified: Darko Rajakovic, RJ Barrett_
+
+**11. RJ Barrett — "credit my bigs sending me a lot of screens" — RJ Barrett on his personal flow and team chemistry** [06:36](https://www.youtube.com/watch?v=Xbb2UW6SxyU&t=396s)
+
+RJ Barrett: "I had a good flow tonight. Credit my bigs sending me a lot of screens, but yeah, was in a good flow tonight. Just trying to play basketball, trying to make the right plays best I can."
+
+[https://www.youtube.com/watch?v=Xbb2UW6SxyU&t=396s](https://www.youtube.com/watch?v=Xbb2UW6SxyU&t=396s)
+
+<small>[Clip it](presserclips://clip?v=Xbb2UW6SxyU&t=396&q=11) · [Send to Slack](presserclips://clip?v=Xbb2UW6SxyU&t=396&q=11&slack=1)</small>
+
+**14. RJ Barrett — "we got to start the game out better, hold the lead, and rebound" — RJ Barrett on takeaways for the next game against New Orleans** [08:06](https://www.youtube.com/watch?v=Xbb2UW6SxyU&t=486s)
+
+RJ Barrett: "I think it will be a good game. We got to start the game out better, hold the lead, and rebound. We do those things, whether we make shots or not, we'll be in a position to win the game."
+
+[https://www.youtube.com/watch?v=Xbb2UW6SxyU&t=486s](https://www.youtube.com/watch?v=Xbb2UW6SxyU&t=486s)
+
+<small>[Clip it](presserclips://clip?v=Xbb2UW6SxyU&t=486&q=14) · [Send to Slack](presserclips://clip?v=Xbb2UW6SxyU&t=486&q=14&slack=1)</small>
+
+---
+
 ## Media Availability: Coach Caporn and Alex Sarr | 12.26.26 — *Washington Wizards*
 
 Source: [https://www.youtube.com/watch?v=drZTOSVNATA](https://www.youtube.com/watch?v=drZTOSVNATA)
 
 _Speakers identified: Adam Caporn, Alex Sarr_
 
-**1. Adam Caporn — "His shooting has been really consistent for a long period of time now, and that is a game-changer." — Adam Caporn on Alex Sarr's consistent shooting and impact** [00:26](https://www.youtube.com/watch?v=drZTOSVNATA&t=26s)
+**1. Adam Caporn — "A guy that can block shots and shoot threes and facilitate and be disruptive, Alex is a special player." — Adam Caporn praises Alex Sarr's consistent shooting and defensive impact** [00:26](https://www.youtube.com/watch?v=drZTOSVNATA&t=26s)
 
-Adam Caporn: "I thought Alex played a tremendous game. His shooting has been really consistent for a long period of time now, and that is a game-changer. A guy that can block shots and shoot threes and facilitate and be disruptive the way Alex can is a special player. I really believe in Alex, happy for him tonight. He is going to get stronger and that is going to improve his rebounding and finishing, but he is already battling in there and does so many really good things that are hard to do."
+Adam Caporn: "I thought Alex played a tremendous game. His shooting has been really consistent for a long period of time now, and that is a game-changer. A guy that can block shots and shoot threes and facilitate and be disruptive, Alex is a special player. I really believe in Alex, happy for him tonight. He is going to get stronger and that is going to improve his rebounding and finishing, but he is already battling in there and does so many really good things that are hard to do."
 
 [https://www.youtube.com/watch?v=drZTOSVNATA&t=26s](https://www.youtube.com/watch?v=drZTOSVNATA&t=26s)
 
 <small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=26&q=1) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=26&q=1&slack=1)</small>
 
-**2. Adam Caporn — "Watching John Dokunmu work and seeing him in the G League showcase, I just like what he can do." — Adam Caporn on John Dokunmu's performance and confidence** [00:59](https://www.youtube.com/watch?v=drZTOSVNATA&t=59s)
+**2. Adam Caporn — "Just watching John Dokunmu work and seeing him in the G League showcase, I just like what he can do." — Adam Caporn on John Dokunmu's performance and G League development** [01:09](https://www.youtube.com/watch?v=drZTOSVNATA&t=69s)
 
-Adam Caporn: "When Bilal got those early fouls, it just felt like with their two downhill scorers it is what the game called for. Watching **John Dokunmu** work and seeing him in the G League showcase, I just like what he can do in that space and other parts of his game. He seems to have a real confidence and poise. I felt really confident, Bilal got those fouls, using **John Dokunmu** some minutes and then he did well and we stuck with him. I am really proud of him and he just seems so ready for that moment."
+Adam Caporn: "When Bilal got those early fouls, it just felt like with their two downhill scorers, it is what the game called for. Just watching **John Dokunmu** work and seeing him in the G League showcase, I just like what he can do in that space and other parts of his game. He seems to have a real confidence and poise. I felt really confident, Bilal got those fouls, using **John Dokunmu** some minutes and then he did well and we stuck with him. Really proud of him and he just seems so ready for that moment."
 
-[https://www.youtube.com/watch?v=drZTOSVNATA&t=59s](https://www.youtube.com/watch?v=drZTOSVNATA&t=59s)
+[https://www.youtube.com/watch?v=drZTOSVNATA&t=69s](https://www.youtube.com/watch?v=drZTOSVNATA&t=69s)
 
-<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=59&q=2) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=59&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=69&q=2) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=69&q=2&slack=1)</small>
 
-**3. Adam Caporn — "I love the brand we played. Every team makes mistakes, but the special things they are doing are awesome." — Adam Caporn on the development of the Wizards' young core** [01:42](https://www.youtube.com/watch?v=drZTOSVNATA&t=102s)
+**3. Adam Caporn — "They let me coach them and I love that about them, I am really appreciative." — Adam Caporn on his coaching approach with young players** [02:18](https://www.youtube.com/watch?v=drZTOSVNATA&t=138s)
 
-Adam Caporn: "I love the brand we played. Every team makes mistakes, but the special things they are doing are awesome. Those three to play really well tonight, get us a win, I am really happy for them. They all work, they are all smart, studious, professional players. They are going to keep getting better."
+Adam Caporn: "They let me coach them and I love that about them, I am really appreciative and I tell them that. One of the things that you cannot teach is the poise and confidence that John Dokunmu has and those three have that. They are smart and they are really special qualities as well as their significant talent. I get on them a lot is the answer, but they let me."
 
-[https://www.youtube.com/watch?v=drZTOSVNATA&t=102s](https://www.youtube.com/watch?v=drZTOSVNATA&t=102s)
+[https://www.youtube.com/watch?v=drZTOSVNATA&t=138s](https://www.youtube.com/watch?v=drZTOSVNATA&t=138s)
 
-<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=102&q=3) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=102&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=138&q=3) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=138&q=3&slack=1)</small>
 
-**4. Adam Caporn — "He is doing it at both ends and his energy, rebounding, when we were struggling with a couple things." — Adam Caporn on Will Riley's defensive versatility and competitiveness** [02:52](https://www.youtube.com/watch?v=drZTOSVNATA&t=172s)
+**4. Adam Caporn — "He is doing it at both ends and his energy, rebounding, when we were struggling with a couple of things." — Adam Caporn on Will Riley's energy and defensive versatility** [02:52](https://www.youtube.com/watch?v=drZTOSVNATA&t=172s)
 
-Adam Caporn: "He is doing it at both ends and his energy, rebounding, when we were struggling with a couple things defensively, we put him on a point of attack player for some periods of the game. That is a long way that he has come in 12 months to be able to do that. I love his competitiveness. A guy like he wants tough moments, he wants difficult games, he wants the responsibility."
+Adam Caporn: "He is doing it at both ends and his energy, rebounding, when we were struggling with a couple of things defensively, we put him on a point of attack player for some periods of the game. That is a long way that he has come in 12 months to be able to do that. I love his competitiveness. A guy like he wants tough moments, he wants difficult games, he wants the responsibility."
 
 [https://www.youtube.com/watch?v=drZTOSVNATA&t=172s](https://www.youtube.com/watch?v=drZTOSVNATA&t=172s)
 
 <small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=172&q=4) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=172&q=4&slack=1)</small>
 
-**5. Adam Caporn — "His rim protection is one of the best in the league, and not just the block shot numbers." — Adam Caporn on Alex Sarr's rim protection and defensive impact** [03:21](https://www.youtube.com/watch?v=drZTOSVNATA&t=201s)
+**5. Adam Caporn — "His rim protection is one of the best in the league and not just the block shot numbers." — Adam Caporn on Alex Sarr's defensive rim protection** [03:22](https://www.youtube.com/watch?v=drZTOSVNATA&t=202s)
 
-Adam Caporn: "His rim protection is one of the best in the league, and not just the block shot numbers, his field goal percentage defense around the rim is very, very high. I thought last game our defense wasn't great, but Alex did such a good job deterring shots at the rim with his activity and he is really reading the game well."
+Adam Caporn: "His rim protection is one of the best in the league and not just the block shot numbers, his field goal percentage defense around the rim is very, very high. I thought last game our defense wasn't great, but Alex did such a good job deterring shots at the rim with his activity and he is really reading the game well. I encourage him to go for the blocks, but his second effort, tipping ball, basketballs out to other people I thought was really good."
 
-[https://www.youtube.com/watch?v=drZTOSVNATA&t=201s](https://www.youtube.com/watch?v=drZTOSVNATA&t=201s)
+[https://www.youtube.com/watch?v=drZTOSVNATA&t=202s](https://www.youtube.com/watch?v=drZTOSVNATA&t=202s)
 
-<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=201&q=5) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=201&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=202&q=5) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=202&q=5&slack=1)</small>
 
-**6. Adam Caporn — "He is playing as a true point guard, he is getting scoring passes, hockey assists, the extra kickouts." — Adam Caporn on Trey Young's role in developing young players** [05:04](https://www.youtube.com/watch?v=drZTOSVNATA&t=304s)
+**6. Adam Caporn — "Their cross-matching confuses us a little bit at times and we will get better at dealing with that." — Adam Caporn on late-game execution and cross-matching** [04:03](https://www.youtube.com/watch?v=drZTOSVNATA&t=243s)
 
-Adam Caporn: "He is being critical and he is playing as a true point guard. Trey does create a lot of that. We know that and he is not just getting assists and being an efficient player, he is getting scoring passes, hockey assists, the extra kickouts, and enable Alex to hit those threes and he is doing it all with a great attitude supporting his team. His line is I just want to win, whatever we need."
+Adam Caporn: "Besides **Drew Holiday** just being an absolute menace at the end of that game, I think their cross-matching confuses us a little bit at times and we will get better at dealing with that. I thought we did a good job of it in the flow of the game, but late there, their combination of disruption and cross-matching make it a little more difficult. Area for us to improve, but I thought we were much more organized offensively across the course of the game."
+
+[https://www.youtube.com/watch?v=drZTOSVNATA&t=243s](https://www.youtube.com/watch?v=drZTOSVNATA&t=243s)
+
+<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=243&q=6) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=243&q=6&slack=1)</small>
+
+**7. Adam Caporn — "He is playing as a true point guard and Trey does create a lot of that." — Adam Caporn on Trey Young's role in young player development** [05:04](https://www.youtube.com/watch?v=drZTOSVNATA&t=304s)
+
+Adam Caporn: "He is being critical and he is playing as a true point guard. Trey does create a lot of that. We know that and he is not just getting assists and being an efficient player, he is getting scoring passes, hockey assists, the extra kick-outs, enabled Alex to hit those threes and he is doing it all with a great attitude supporting his team and his line is I just want to win whatever we need."
 
 [https://www.youtube.com/watch?v=drZTOSVNATA&t=304s](https://www.youtube.com/watch?v=drZTOSVNATA&t=304s)
 
-<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=304&q=6) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=304&q=6&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=304&q=7) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=304&q=7&slack=1)</small>
 
-**7. Alex Sarr — "I would say just getting some shots up before practice, after practice, that is really all it is." — Alex Sarr on his recent shooting improvement and practice habits** [06:45](https://www.youtube.com/watch?v=drZTOSVNATA&t=405s)
+**8. Alex Sarr — "I think we got hot early, built a lead, and then we kept getting stops throughout the games." — Alex Sarr on team performance without Anthony Davis and Keyonte George** [05:56](https://www.youtube.com/watch?v=drZTOSVNATA&t=356s)
 
-Alex Sarr: "I would say just getting some shots up before practice, after practice, that is really all it is. You know, getting shots up in the warmups, just getting used to shooting the ball different ways, you know, with a closeout, out of pick and roll, out of pick and pop."
+Alex Sarr: "I think we got hot early, built a lead, and then we kept getting stops throughout the games. Obviously we let them get closer than we would have wanted, but the stops helped us get back that lead at the end of the game."
+
+[https://www.youtube.com/watch?v=drZTOSVNATA&t=356s](https://www.youtube.com/watch?v=drZTOSVNATA&t=356s)
+
+<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=356&q=8) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=356&q=8&slack=1)</small>
+
+**9. Alex Sarr — "I feel like we have times during the first 30 games where we always have one big out there." — Alex Sarr on the impact of playing as the lone big** [06:21](https://www.youtube.com/watch?v=drZTOSVNATA&t=381s)
+
+Alex Sarr: "I feel like we have times during the first 30 games where we always have one big out there, so the whole team is used to that. Just us being with four guards and one big, so you know it has been working pretty well for us."
+
+[https://www.youtube.com/watch?v=drZTOSVNATA&t=381s](https://www.youtube.com/watch?v=drZTOSVNATA&t=381s)
+
+<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=381&q=9) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=381&q=9&slack=1)</small>
+
+**10. Alex Sarr — "I would say just getting some shots up before practice, after practice, that is really all it is." — Alex Sarr on his recent shooting success** [06:45](https://www.youtube.com/watch?v=drZTOSVNATA&t=405s)
+
+Alex Sarr: "I would say just getting some shots up before practice, after practice, that is really all it is. You know getting shots up in the warm-ups, just getting used to shooting the ball different ways, you know with a close-out, out of pick and roll, out of pick and pop I meant, so yeah."
 
 [https://www.youtube.com/watch?v=drZTOSVNATA&t=405s](https://www.youtube.com/watch?v=drZTOSVNATA&t=405s)
 
-<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=405&q=7) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=405&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=405&q=10) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=405&q=10&slack=1)</small>
 
-**8. Alex Sarr — "It is great to see. We have seen a lot of it last year at the end of the season." — Alex Sarr on Will Riley's recent growth under Adam Caporn** [07:17](https://www.youtube.com/watch?v=drZTOSVNATA&t=437s)
+**11. Alex Sarr — "It is great to see, we have seen a lot of it last year at the end of the season." — Alex Sarr on Will Riley's development under Adam Caporn** [07:17](https://www.youtube.com/watch?v=drZTOSVNATA&t=437s)
 
-Alex Sarr: "It is great to see. We have seen a lot of it last year at the end of the season. We know how good he is, you know, when he is aggressive like that, no one can can really stop him getting downhill, so it is very exciting to see. I am excited for him and that is a very good game to to build off of."
+Alex Sarr: "It is great to see, we have seen a lot of it last year at the end of the season. You know we know how good he is, you know when he is aggressive like that, no one can can really stop him getting downhill, so it is very exciting to see, I am excited for him and that is a a very good game to to build off of."
 
 [https://www.youtube.com/watch?v=drZTOSVNATA&t=437s](https://www.youtube.com/watch?v=drZTOSVNATA&t=437s)
 
-<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=437&q=8) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=437&q=8&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=437&q=11) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=437&q=11&slack=1)</small>
 
-**9. Alex Sarr — "I think we have obviously a very talented young core, you know, each with our own abilities." — Alex Sarr on the development of the Wizards' young core** [08:12](https://www.youtube.com/watch?v=drZTOSVNATA&t=492s)
+**12. Alex Sarr — "I feel like I was early in the spots, the guards was doing a good job sending." — Alex Sarr on his defensive performance and rim protection** [07:44](https://www.youtube.com/watch?v=drZTOSVNATA&t=464s)
 
-Alex Sarr: "I think we have obviously a very talented young core, you know, each with our own abilities. I feel like everyone is hard-working, everyone works on their crafts. The coaching staff does a good job, I would say pointing out the things that you know, make you you know, efficient in your role, but also makes the team the team win at the end of the day, which is the most important thing and I feel like that carry over is is very good with the Wizards."
+Alex Sarr: "I feel like I was early in the spots, the guards was doing a good job sending our opponents to their weak hand and and walling up, giving giving me a a chance to go and get it, so you know that that was good."
+
+[https://www.youtube.com/watch?v=drZTOSVNATA&t=464s](https://www.youtube.com/watch?v=drZTOSVNATA&t=464s)
+
+<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=464&q=12) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=464&q=12&slack=1)</small>
+
+**13. Alex Sarr — "I think we have obviously a very talented young core, you know each with our own abilities." — Alex Sarr on the Wizards' young core development** [08:12](https://www.youtube.com/watch?v=drZTOSVNATA&t=492s)
+
+Alex Sarr: "I think we have obviously a very talented young core, you know each with our own abilities. I feel like everyone is hardworking, everyone works on their crafts. The coaching staff does a good job, I would say pointing out the things that you know make you you know efficient in your role but also makes the team the team win at the end of the day which is the most important thing and I feel like that carry over is is very good with the Wizards."
 
 [https://www.youtube.com/watch?v=drZTOSVNATA&t=492s](https://www.youtube.com/watch?v=drZTOSVNATA&t=492s)
 
-<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=492&q=9) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=492&q=9&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=492&q=13) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=492&q=13&slack=1)</small>
 
 ---
 
@@ -299,6 +539,70 @@ Dennis Schröder: "He's a shooter, man. In the shootaround we work on it, and we
 [https://www.youtube.com/watch?v=f12BXEGGBBM&t=152s](https://www.youtube.com/watch?v=f12BXEGGBBM&t=152s)
 
 <small>[Clip it](presserclips://clip?v=f12BXEGGBBM&t=152&q=6) · [Send to Slack](presserclips://clip?v=f12BXEGGBBM&t=152&q=6&slack=1)</small>
+
+---
+
+## Darko Rajakovic | Post Game at Magic | December 26, 2026 — *Toronto Raptors*
+
+Source: [https://www.youtube.com/watch?v=qMPsCYf4nps](https://www.youtube.com/watch?v=qMPsCYf4nps)
+
+_Speakers identified: Darko Rajakovic_
+
+**1. Darko Rajakovic — "The problem was physicality, especially in the first quarter when they had seven offensive rebounds." — Darko Rajakovic on Raptors' defensive struggles and rebounding issues** [00:02](https://www.youtube.com/watch?v=qMPsCYf4nps&t=2s)
+
+Darko Rajakovic: "The problem was physicality, especially in the first quarter when they had seven offensive rebounds. They did a really good job creating second-chance opportunities. We did not do a good job there. We woke up in the second quarter, did a much better job there. I thought that our physicality was really good guarding outside, guarding their guards, but not good enough and it came down to rebounding."
+
+[https://www.youtube.com/watch?v=qMPsCYf4nps&t=2s](https://www.youtube.com/watch?v=qMPsCYf4nps&t=2s)
+
+<small>[Clip it](presserclips://clip?v=qMPsCYf4nps&t=2&q=1) · [Send to Slack](presserclips://clip?v=qMPsCYf4nps&t=2&q=1&slack=1)</small>
+
+**2. Darko Rajakovic — "We took 31 threes. I believe that all of those shots were good shots." — Darko Rajakovic on missed shots and competitive spirit** [00:33](https://www.youtube.com/watch?v=qMPsCYf4nps&t=33s)
+
+Darko Rajakovic: "We were creating good looks, we just did not make shots. We took 31 threes. I believe that all of those shots were good shots, but we went four for 31. That is going to be really hard to win the game. But competitive spirit was there, energy was there, guys were competing, trying to do everything to win, but a couple of decisions that we had fouling their three-point shooters, that costed us greatly."
+
+[https://www.youtube.com/watch?v=qMPsCYf4nps&t=33s](https://www.youtube.com/watch?v=qMPsCYf4nps&t=33s)
+
+<small>[Clip it](presserclips://clip?v=qMPsCYf4nps&t=33&q=2) · [Send to Slack](presserclips://clip?v=qMPsCYf4nps&t=33&q=2&slack=1)</small>
+
+**3. Darko Rajakovic — "He is at his best when he plays defense and when he rebounds the ball." — Darko Rajakovic on what makes RJ Barrett effective** [01:13](https://www.youtube.com/watch?v=qMPsCYf4nps&t=73s)
+
+Darko Rajakovic: "He is at his best when he plays defense and when he rebounds the ball and when he is helping his team on both ends of the floor. When he does that, he is making our team better."
+
+[https://www.youtube.com/watch?v=qMPsCYf4nps&t=73s](https://www.youtube.com/watch?v=qMPsCYf4nps&t=73s)
+
+<small>[Clip it](presserclips://clip?v=qMPsCYf4nps&t=73&q=3) · [Send to Slack](presserclips://clip?v=qMPsCYf4nps&t=73&q=3&slack=1)</small>
+
+**4. Darko Rajakovic — "We created 23 turnovers. We did not necessarily convert those. We scored only 25 points." — Darko Rajakovic on defensive effort and turnover conversion** [01:28](https://www.youtube.com/watch?v=qMPsCYf4nps&t=88s)
+
+Darko Rajakovic: "We created 23 turnovers. We did not necessarily convert those. We scored only 25 points out of their 23 turnovers. So I thought that part was pretty good there and we protected the paint pretty well as well. They got only 28 points in the paint. As I said, the problem was us not taking care of the ball, some easy shots that we missed tonight and we just did not have enough to close the game."
+
+[https://www.youtube.com/watch?v=qMPsCYf4nps&t=88s](https://www.youtube.com/watch?v=qMPsCYf4nps&t=88s)
+
+<small>[Clip it](presserclips://clip?v=qMPsCYf4nps&t=88&q=4) · [Send to Slack](presserclips://clip?v=qMPsCYf4nps&t=88&q=4&slack=1)</small>
+
+**5. Darko Rajakovic — "We are really focusing on one game at a time, we are really focusing on the process." — Darko Rajakovic on team development and roster experimentation** [02:11](https://www.youtube.com/watch?v=qMPsCYf4nps&t=131s)
+
+Darko Rajakovic: "We are really focusing on one game at a time, we are really focusing on the process of developing the roster that we have. We had a lot of different lineups out there and just trying to figure out how guys can play off of each other and create some momentum and continuity."
+
+[https://www.youtube.com/watch?v=qMPsCYf4nps&t=131s](https://www.youtube.com/watch?v=qMPsCYf4nps&t=131s)
+
+<small>[Clip it](presserclips://clip?v=qMPsCYf4nps&t=131&q=5) · [Send to Slack](presserclips://clip?v=qMPsCYf4nps&t=131&q=5&slack=1)</small>
+
+**6. Darko Rajakovic — "His development on both ends of floor should really help us when we have our full roster back." — Darko Rajakovic on the future impact of Scottie Barnes and Kawhi Leonard** [02:48](https://www.youtube.com/watch?v=qMPsCYf4nps&t=168s)
+
+Darko Rajakovic: "His development on both ends of floor should really help us when we have our full roster back and playing. I think it is going to really help us. We want him to be aggressive. I think he is going to complement other guys. The way he is competing on defensive end, blocking shots, creating steals, I think it is going to really help our defense when you have **Kawhi**, when you have Scottie out there."
+
+[https://www.youtube.com/watch?v=qMPsCYf4nps&t=168s](https://www.youtube.com/watch?v=qMPsCYf4nps&t=168s)
+
+<small>[Clip it](presserclips://clip?v=qMPsCYf4nps&t=168&q=6) · [Send to Slack](presserclips://clip?v=qMPsCYf4nps&t=168&q=6&slack=1)</small>
+
+**7. Darko Rajakovic — "I can see that definitely to continue to happen with IQ and with CMB being in those pick-and-rolls." — Darko Rajakovic on the pick-and-roll chemistry between IQ and CMB** [03:38](https://www.youtube.com/watch?v=qMPsCYf4nps&t=218s)
+
+Darko Rajakovic: "I can see that definitely to continue to happen with **IQ** and with **CMB** being in those pick-and-rolls. They are sharing the court quite a bit now, especially because **Yak** missed some games so they were in the same unit starting there. So that is going to continue something for us to develop."
+
+[https://www.youtube.com/watch?v=qMPsCYf4nps&t=218s](https://www.youtube.com/watch?v=qMPsCYf4nps&t=218s)
+
+<small>[Clip it](presserclips://clip?v=qMPsCYf4nps&t=218&q=7) · [Send to Slack](presserclips://clip?v=qMPsCYf4nps&t=218&q=7&slack=1)</small>
 
 ---
 

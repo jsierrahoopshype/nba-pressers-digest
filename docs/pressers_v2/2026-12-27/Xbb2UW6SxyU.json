@@ -1,0 +1,503 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Post Game at Magic | December 26, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic",
+    "RJ Barrett"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:01",
+      "summary_phrase": "Darko Rajakovic on Toronto's rebounding struggles against Orlando",
+      "names_mentioned": [],
+      "excerpt": "the problem was physicality, especially in the first quarter when they had seven offensive rebounds",
+      "quote": "The problem was physicality, especially in the first quarter when they had seven offensive rebounds. They did a really good job creating second-chance opportunities. We did not do a good job there. We woke up in the second quarter, did a much better job there. I thought that our physicality was really good guarding outside, guarding their guards, but not good enough and it came down to rebounding.",
+      "text_blocks": [],
+      "start_seconds": 1,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic points to physicality and rebounding as the primary issues in the loss to Orlando. The Raptors struggled to contain second chance opportunities early on.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Head coach Darko Rajakovic discusses the team's rebounding struggles and lack of physicality in the first quarter against the Orlando Magic.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qMPsCYf4nps",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:33",
+      "summary_phrase": "Darko Rajakovic on Toronto's poor shooting performance",
+      "names_mentioned": [],
+      "excerpt": "we were creating good looks, we just did not make shots",
+      "quote": "We were creating good looks, we just did not make shots. We took 31 threes. I believe that all of those shots were good shots, but we went 4 for 31. That is going to be really, really hard to win the game. But competitive spirit was there, energy was there, guys were competing, trying to do everything to win, but a couple of decisions that we had fouling their three-point shooters, that cost us greatly.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on the Raptors shooting 4 for 31 from three: It is going to be really hard to win the game when you shoot like that.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic reflects on the team's poor three-point shooting performance and costly fouls during the loss to Orlando.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qMPsCYf4nps",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:13",
+      "summary_phrase": "Darko Rajakovic on RJ Barrett's defensive impact",
+      "names_mentioned": [
+        "RJ Barrett"
+      ],
+      "excerpt": "he is at his best when he plays defense and when he rebounds the ball",
+      "quote": "RJ Barrett is at his best when he plays defense and when he rebounds the ball and when he is helping his team on both ends of the floor. When he does that, he is making our team better.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on RJ Barrett: He is at his best when he plays defense and rebounds. When he does that he is making our team better.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic explains the importance of RJ Barrett's defensive and rebounding contributions to the team's success.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qMPsCYf4nps",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:28",
+      "summary_phrase": "Darko Rajakovic on Toronto's defensive effort and turnovers",
+      "names_mentioned": [],
+      "excerpt": "we created 23 turnovers, we did not necessarily convert those",
+      "quote": "We created 23 turnovers. We did not necessarily convert those; we scored only 25 points out of their 23 turnovers. So I thought that part was pretty good there and we protected the paint pretty well as well. They got only 28 points in the paint. As I said, the problem was us not taking care of the ball, some easy shots that we missed tonight, and we just did not have enough to close the game.",
+      "text_blocks": [],
+      "start_seconds": 88,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic notes that while the Raptors forced 23 turnovers against the Magic they only converted them into 25 points.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic analyzes the team's defensive performance and inability to capitalize on turnovers against the Magic.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qMPsCYf4nps",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:12",
+      "summary_phrase": "Darko Rajakovic on the team's development process",
+      "names_mentioned": [],
+      "excerpt": "we are really focusing on one game at a time, we are really focusing on the process",
+      "quote": "We are really focusing on one game at a time. We are really focusing on the process of developing the roster that we have. We had a lot of different lineups out there and just trying to figure out how guys can play off of each other and create some momentum and continuity.",
+      "text_blocks": [],
+      "start_seconds": 132,
+      "end_seconds": 152,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Darko Rajakovic on the Raptors current focus: We are really focusing on one game at a time and the process of developing the roster.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the team's ongoing development process and the need to experiment with different lineups.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qMPsCYf4nps",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:48",
+      "summary_phrase": "Darko Rajakovic on the development of Scottie Barnes and Immanuel Quickley",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Immanuel Quickley",
+        "Kawhi Leonard"
+      ],
+      "excerpt": "his development on both ends of the floor should really help us when we have our full roster",
+      "quote": "His development on both ends of the floor should really help us when we have our full roster back and playing. I think it is going to really help us. We want him to be aggressive. I think he is going to complement other guys. The way he is competing on defensive end, blocking shots, creating steals, I think it is going to really help our defense when you have Kawhi Leonard, when you have Scottie Barnes out there. And offensively, he is continuing to expand his offensive game as well with drives, with rolls, with a couple of shots there. I think he is going to complement those guys really well.",
+      "text_blocks": [],
+      "start_seconds": 168,
+      "end_seconds": 211,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic discusses the future defensive potential of the team once the full roster is back: It is going to really help our defense when you have Kawhi Leonard and Scottie Barnes out there.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Immanuel Quickley",
+          "Kawhi Leonard"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic discusses how the development of Immanuel Quickley will complement Scottie Barnes and Kawhi Leonard once the roster is healthy.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qMPsCYf4nps",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "03:38",
+      "summary_phrase": "Darko Rajakovic on the chemistry between Immanuel Quickley and Chris Boucher",
+      "names_mentioned": [
+        "Immanuel Quickley",
+        "Chris Boucher",
+        "Pascal Siakam"
+      ],
+      "excerpt": "they are sharing the court quite a bit now",
+      "quote": "I can see that definitely continue to happen with Immanuel Quickley and with Chris Boucher being in those pick and rolls. They are sharing the court quite a bit now, especially because Pascal Siakam missed some games, so they were in the same unit starting there. So that is going to continue to be something for us to develop.",
+      "text_blocks": [],
+      "start_seconds": 218,
+      "end_seconds": 241,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says the team will continue to develop the pick and roll chemistry between Immanuel Quickley and Chris Boucher.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Immanuel Quickley",
+          "Chris Boucher",
+          "Pascal Siakam"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic notes the developing chemistry between Immanuel Quickley and Chris Boucher while Pascal Siakam has been sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qMPsCYf4nps",
+        "rank": 7
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "RJ Barrett",
+      "timestamp": "04:15",
+      "summary_phrase": "RJ Barrett on the momentum shift in the third quarter",
+      "names_mentioned": [],
+      "excerpt": "what we did to them in the second quarter, they just ended up doing to us",
+      "quote": "Honestly, what we did to them in the second quarter, they just ended up doing to us in the third quarter. It kind of got them back some momentum, and then, I mean, at the end of the game it was still a game, but the third quarter definitely shifted the momentum back to back in their favor.",
+      "text_blocks": [],
+      "start_seconds": 255,
+      "end_seconds": 277,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "RJ Barrett on the third quarter momentum shift against Orlando: What we did to them in the second quarter they just ended up doing to us in the third.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "RJ Barrett explains how the momentum shifted in favor of the Magic during the third quarter of the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "IIHW9kjIdx4",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "RJ Barrett",
+      "timestamp": "04:38",
+      "summary_phrase": "RJ Barrett on the team's shooting struggles from the perimeter",
+      "names_mentioned": [
+        "Darko Rajakovic"
+      ],
+      "excerpt": "sometimes you come in and make 12, 15 of them, sometimes you make four",
+      "quote": "I don't know. It's basketball. I feel like basketball happens like that sometimes. Sometimes you come in and make 12, 15 of them, sometimes you make four. So, what can you do to continue to still win the game when you're not shooting the ball well? Stuff like rebounding. Rebounding really hurt us today. So, because honestly, I think we played good defense a lot of. We played good defense a lot of the time, and then once they, you know, if they keep getting second, third chance at it, you know, it's going to be tough.",
+      "text_blocks": [],
+      "start_seconds": 278,
+      "end_seconds": 315,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "RJ Barrett on the team's shooting struggles: Sometimes you come in and make 15 of them, sometimes you make four. You have to find ways to win when you are not shooting well.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "RJ Barrett discusses the team's shooting struggles and the importance of rebounding when shots are not falling.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "IIHW9kjIdx4",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "RJ Barrett",
+      "timestamp": "05:46",
+      "summary_phrase": "RJ Barrett on the frustration of losing a close game",
+      "names_mentioned": [],
+      "excerpt": "we put ourselves in more than good enough position to win this game",
+      "quote": "Definitely frustrated, but I think it shows you that you're in a good direction. We played a lot better today than our last game, but at the end of the day, man, that's it's annoying. We're up 13 in the second, I have a stupid foul, then we're up 10, you know. Those three points that, I know it doesn't, it might not seem like much, people watching them, like those three points give them a little confidence going into the break. And then, you know, they come out in the third and start like like they did. So, although you can say it's frustrating, but we put ourselves in more than good enough position to win this game, so we got to just be able to close that out.",
+      "text_blocks": [],
+      "start_seconds": 346,
+      "end_seconds": 396,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "RJ Barrett admits frustration after the loss: We put ourselves in more than good enough position to win this game, so we have to just be able to close that out.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "RJ Barrett expresses frustration over losing a close game and identifies specific mistakes that allowed Orlando to gain confidence.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "IIHW9kjIdx4",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "RJ Barrett",
+      "timestamp": "06:36",
+      "summary_phrase": "RJ Barrett on his personal flow and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "credit my bigs sending me a lot of screens",
+      "quote": "I had a good flow tonight. Credit my bigs sending me a lot of screens, but yeah, was in a good flow tonight. Just trying to play basketball, trying to make the right plays best I can.",
+      "text_blocks": [],
+      "start_seconds": 396,
+      "end_seconds": 410,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "RJ Barrett on his performance: I had a good flow tonight. Credit my bigs sending me a lot of screens.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "RJ Barrett credits his teammates for setting screens that helped him find a good flow during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "RJ Barrett",
+      "timestamp": "06:54",
+      "summary_phrase": "RJ Barrett on Scottie Barnes' leadership from the bench",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "even when he can't play, he's still helping us out there using his voice",
+      "quote": "It's team. And even when he can't play, he's still helping us out there using his voice, his leadership. So, that's a huge part of it for us, especially in that first quarter when we started off a little slow, he was talking to us a lot and helped us get back in the game.",
+      "text_blocks": [],
+      "start_seconds": 414,
+      "end_seconds": 435,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "RJ Barrett on Scottie Barnes: Even when he cannot play he is still helping us out there using his voice and his leadership.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "RJ Barrett praises Scottie Barnes for providing leadership and vocal support from the bench despite being unable to play.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "IIHW9kjIdx4",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "RJ Barrett",
+      "timestamp": "07:30",
+      "summary_phrase": "RJ Barrett on adjusting to teams focusing on his drives",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "found some success last two games just slowing down, trying to make the right plays",
+      "quote": "Found some success last two games just slowing down, trying to make the right plays time and time again. It's difficult sometimes, but just trying to find the right play to make over and over and over again.",
+      "text_blocks": [],
+      "start_seconds": 450,
+      "end_seconds": 465,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "RJ Barrett on adjusting his game: I have found some success the last two games just slowing down and trying to make the right plays time and time again.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "RJ Barrett discusses his personal adjustment to opposing defenses focusing on his drives to the basket.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "IIHW9kjIdx4",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "RJ Barrett",
+      "timestamp": "08:06",
+      "summary_phrase": "RJ Barrett on takeaways for the next game against New Orleans",
+      "names_mentioned": [],
+      "excerpt": "we got to start the game out better, hold the lead, and rebound",
+      "quote": "I think it will be a good game. We got to start the game out better, hold the lead, and rebound. We do those things, whether we make shots or not, we'll be in a position to win the game.",
+      "text_blocks": [],
+      "start_seconds": 486,
+      "end_seconds": 501,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "RJ Barrett on the upcoming game against New Orleans: We have to start the game out better, hold the lead, and rebound.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "RJ Barrett outlines the keys to success for the upcoming game against the New Orleans Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "Xbb2UW6SxyU",
+  "url": "https://www.youtube.com/watch?v=Xbb2UW6SxyU",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-27T03:59:35Z",
+  "duration_seconds": 511,
+  "processed_at": "2026-12-27T04:01:36Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false
+}

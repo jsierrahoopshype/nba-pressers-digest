@@ -1,0 +1,239 @@
+{
+  "video_title": "Darko Rajakovic | Post Game at Magic | December 26, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:02",
+      "summary_phrase": "Darko Rajakovic on Raptors' defensive struggles and rebounding issues",
+      "names_mentioned": [],
+      "excerpt": "The problem was physicality, especially in the first quarter when they had seven offensive rebounds.",
+      "quote": "The problem was physicality, especially in the first quarter when they had seven offensive rebounds. They did a really good job creating second-chance opportunities. We did not do a good job there. We woke up in the second quarter, did a much better job there. I thought that our physicality was really good guarding outside, guarding their guards, but not good enough and it came down to rebounding.",
+      "verbatim_original_language": "",
+      "start_seconds": 2,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says the Raptors loss to the Magic came down to physicality and rebounding. The team gave up seven offensive rebounds in the first quarter and struggled to contain second chance opportunities.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the team's defensive struggles and rebounding issues following a loss to the Orlando Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:33",
+      "summary_phrase": "Darko Rajakovic on missed shots and competitive spirit",
+      "names_mentioned": [],
+      "excerpt": "We took 31 threes. I believe that all of those shots were good shots.",
+      "quote": "We were creating good looks, we just did not make shots. We took 31 threes. I believe that all of those shots were good shots, but we went four for 31. That is going to be really hard to win the game. But competitive spirit was there, energy was there, guys were competing, trying to do everything to win, but a couple of decisions that we had fouling their three-point shooters, that costed us greatly.",
+      "verbatim_original_language": "",
+      "start_seconds": 33,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "The Raptors shot just 4 for 31 from three tonight. Darko Rajakovic says the team was creating good looks but simply could not make shots, noting that fouling three point shooters also cost them the game.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic reflects on the team's poor three-point shooting performance and costly fouls in the game against Orlando.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:13",
+      "summary_phrase": "Darko Rajakovic on what makes RJ Barrett effective",
+      "names_mentioned": [
+        "RJ Barrett"
+      ],
+      "excerpt": "He is at his best when he plays defense and when he rebounds the ball.",
+      "quote": "He is at his best when he plays defense and when he rebounds the ball and when he is helping his team on both ends of the floor. When he does that, he is making our team better.",
+      "verbatim_original_language": "",
+      "start_seconds": 73,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on what makes RJ Barrett effective: He is at his best when he plays defense and when he rebounds the ball and when he is helping his team on both ends of the floor.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic explains what makes RJ Barrett an effective player for the Raptors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:28",
+      "summary_phrase": "Darko Rajakovic on defensive effort and turnover conversion",
+      "names_mentioned": [],
+      "excerpt": "We created 23 turnovers. We did not necessarily convert those. We scored only 25 points.",
+      "quote": "We created 23 turnovers. We did not necessarily convert those. We scored only 25 points out of their 23 turnovers. So I thought that part was pretty good there and we protected the paint pretty well as well. They got only 28 points in the paint. As I said, the problem was us not taking care of the ball, some easy shots that we missed tonight and we just did not have enough to close the game.",
+      "verbatim_original_language": "",
+      "start_seconds": 88,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Despite forcing 23 turnovers, the Raptors only managed 25 points off those opportunities. Darko Rajakovic points to missed easy shots as a major reason the team could not close out the game.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic analyzes the team's inability to convert turnovers into points and missed opportunities in the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:11",
+      "summary_phrase": "Darko Rajakovic on team development and roster experimentation",
+      "names_mentioned": [],
+      "excerpt": "We are really focusing on one game at a time, we are really focusing on the process.",
+      "quote": "We are really focusing on one game at a time, we are really focusing on the process of developing the roster that we have. We had a lot of different lineups out there and just trying to figure out how guys can play off of each other and create some momentum and continuity.",
+      "verbatim_original_language": "",
+      "start_seconds": 131,
+      "end_seconds": 151,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Darko Rajakovic says the Raptors are focusing on the process of developing their current roster and experimenting with different lineups to build momentum and continuity.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the team's ongoing process of roster development and lineup experimentation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:48",
+      "summary_phrase": "Darko Rajakovic on the future impact of Scottie Barnes and Kawhi Leonard",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Kawhi"
+      ],
+      "excerpt": "His development on both ends of floor should really help us when we have our full roster back.",
+      "quote": "His development on both ends of floor should really help us when we have our full roster back and playing. I think it is going to really help us. We want him to be aggressive. I think he is going to complement other guys. The way he is competing on defensive end, blocking shots, creating steals, I think it is going to really help our defense when you have Kawhi, when you have Scottie out there.",
+      "verbatim_original_language": "",
+      "start_seconds": 168,
+      "end_seconds": 197,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic believes the defensive development of his players will be a major boost once the full roster is back, specifically noting the potential impact of having Scottie Barnes and Kawhi Leonard on the floor together.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic comments on the defensive impact and future potential of having Scottie Barnes and Kawhi Leonard on the floor together.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "03:38",
+      "summary_phrase": "Darko Rajakovic on the pick-and-roll chemistry between IQ and CMB",
+      "names_mentioned": [
+        "IQ",
+        "CMB",
+        "Yak"
+      ],
+      "excerpt": "I can see that definitely to continue to happen with IQ and with CMB being in those pick-and-rolls.",
+      "quote": "I can see that definitely to continue to happen with IQ and with CMB being in those pick-and-rolls. They are sharing the court quite a bit now, especially because Yak missed some games so they were in the same unit starting there. So that is going to continue something for us to develop.",
+      "verbatim_original_language": "",
+      "start_seconds": 218,
+      "end_seconds": 238,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says the team will continue to develop the pick and roll chemistry between IQ and CMB as they share the court more frequently.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Immanuel Quickley",
+          "Christian Braun"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic discusses the developing pick-and-roll chemistry between Immanuel Quickley and Christian Braun.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "qMPsCYf4nps",
+  "url": "https://www.youtube.com/watch?v=qMPsCYf4nps",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-27T03:59:28Z",
+  "duration_seconds": 240,
+  "processed_at": "2026-12-27T04:01:30Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,392 @@
+{
+  "video_title": "POSTGAME SOUND: TORONTO RAPTORS VS. ORLANDO MAGIC | COACH SWEENEY, JAMAL CAIN & ANTHONY BLACK",
+  "speakers_seen": [
+    "Coach Sweeney",
+    "Jamal Cain",
+    "Anthony Black"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:13",
+      "summary_phrase": "Coach Sweeney praises Orlando's defensive effort and Wendell Carter Jr.'s impact",
+      "names_mentioned": [
+        "Wendell Carter Jr."
+      ],
+      "excerpt": "to hold those guys to 31 second half points thought was tremendous",
+      "quote": "To hold those guys to 31 second half points thought was tremendous. At the end of the game, when we needed stops, you could see Wendell Carter Jr. really coming through for us at the rim. Pick and roll defense, spectacular there to get those stops down the stretch, come up with rebounds. Throughout the game, I thought we did a really good job, much better job than the other day, dominant hand, guarding guys and understanding their tendencies.",
+      "start_seconds": 13,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on the Magic defensive effort against Toronto: To hold those guys to 31 second half points was tremendous. Wendell Carter Jr. really coming through for us at the rim was key to getting those stops down the stretch.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Wendell Carter Jr."
+        ],
+        "teams": [
+          "ORL",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney discusses the defensive effort and Wendell Carter Jr.'s performance in the second half against Toronto.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:39",
+      "summary_phrase": "Coach Sweeney highlights Immanuel Quickley's defensive impact and scoring",
+      "names_mentioned": [
+        "Immanuel Quickley"
+      ],
+      "excerpt": "thought we did a great job on Quickley throughout the course of the night",
+      "quote": "I thought we did a great job on Immanuel Quickley throughout the course of the night. He has been a big plus for them, done a good job scoring the basketball. To make him work like that and make it tough on him, I thought was great. But across the board, guys did a great job.",
+      "start_seconds": 39,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on the defensive game plan against Immanuel Quickley: We did a great job making him work and making it tough on him throughout the course of the night.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "ORL",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney evaluates the team's defensive performance against Immanuel Quickley during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:51",
+      "summary_phrase": "Coach Sweeney credits Jamal Cain's defensive performance for changing the game",
+      "names_mentioned": [
+        "Jamal Cain"
+      ],
+      "excerpt": "the way Jamal Cain played defensively in the second half changed the game for us",
+      "quote": "Probably as much as anything, the way Jamal Cain played defensively in the second half changed the game for us. His rebounding, his ability to guard the basketball, the effort plays that he made was big time and really pleased to see how well he played, being ready to go for us.",
+      "start_seconds": 51,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Coach Sweeney credits Jamal Cain for the win: The way Jamal Cain played defensively in the second half changed the game for us. His rebounding and his ability to guard the basketball was big time.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamal Cain"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney credits Jamal Cain for his defensive impact and energy in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:16",
+      "summary_phrase": "Coach Sweeney discusses Jamal Cain's preparation and readiness",
+      "names_mentioned": [
+        "Jamal Cain"
+      ],
+      "excerpt": "you see him coming back each night shooting, working extra with Mufon, working extra with the coaches",
+      "quote": "We talk a lot about putting your energy in the right places and I think he has done that and helped stay ready. You see him coming back each night shooting, working extra with Mufon, working extra with the coaches, doing a great job preparing himself regardless of the minutes. And so when the opportunity came, he was ready for it and capitalized on it and couldn't speak higher of how he played and how much he gave the team tonight.",
+      "start_seconds": 76,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Coach Sweeney on Jamal Cain staying ready: You see him coming back each night working extra with the coaches. When the opportunity came, he was ready for it and capitalized on it.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamal Cain"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney discusses Jamal Cain's preparation and work ethic during his time with the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:45",
+      "summary_phrase": "Coach Sweeney evaluates Anthony Black's resilience after a slow start",
+      "names_mentioned": [
+        "Anthony Black"
+      ],
+      "excerpt": "he did a great job in the second half, put the ball in his hands a lot",
+      "quote": "He did a great job in the second half, put the ball in his hands a lot, especially from that mid to late third quarter on and made some plays for us. Did a great job of getting downhill at times. These guys pressure a ton and you have got to be able to withstand that pressure and then ultimately attack and respond to it and I thought as the game went on, he did a better job of that.",
+      "start_seconds": 105,
+      "end_seconds": 136,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on Anthony Black: He did a great job in the second half. These guys pressure a ton and you have to be able to withstand that pressure and then ultimately attack and respond to it.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anthony Black"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney evaluates Anthony Black's performance and resilience after a slow start to the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Coach Sweeney",
+      "timestamp": "02:55",
+      "summary_phrase": "Coach Sweeney praises Desmond Bane's leadership and communication",
+      "names_mentioned": [
+        "Desmond Bane"
+      ],
+      "excerpt": "guys like Desmond Bane with how he is leading the team, his numbers speak for themselves",
+      "quote": "Guys like Desmond Bane with how he is leading the team, his numbers speak for themselves, but his ability to lead the team, his ability to communicate and I thought he was a catalyst for us throughout the course of the game, keeping our attention to the right things, being strong in the details and then regardless of what took place, when we put our energy in the right place, you see good results most of the time.",
+      "start_seconds": 175,
+      "end_seconds": 205,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on Desmond Bane: His numbers speak for themselves, but his ability to lead the team and his ability to communicate was a catalyst for us throughout the game.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Desmond Bane"
+        ],
+        "teams": [
+          "ORL",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney praises Desmond Bane for his leadership and communication throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamal Cain",
+      "timestamp": "03:47",
+      "summary_phrase": "Jamal Cain on bringing energy and spark to the game",
+      "names_mentioned": [],
+      "excerpt": "I know at the beginning of the game, coach was talking about bringing energy in every which way",
+      "quote": "I know at the beginning of the game, coach was talking about bringing energy in every which way. So that is what I was trying to bring to the game. I seen we was lacking in that and I know that is what I can bring so I just tried to add a spark.",
+      "start_seconds": 227,
+      "end_seconds": 248,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Jamal Cain on his spark off the bench: I seen we was lacking in energy and I know that is what I can bring so I just tried to add a spark.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jamal Cain explains his goal of bringing energy and a spark to the game as requested by the coach.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speakers": [
+        "Jamal Cain",
+        "Anthony Black"
+      ],
+      "timestamp": "04:23",
+      "summary_phrase": "Jamal Cain and Anthony Black discuss team support and staying ready",
+      "names_mentioned": [],
+      "excerpt": "my teammates do a good job with giving me confidence and keeping my head on straight",
+      "text_blocks": [
+        {
+          "speaker": "Jamal Cain",
+          "text": "My teammates do a good job with giving me confidence and keeping my head on straight because it is difficult to sit for so long and then your number is called upon, but I give my credits to my teammates, man. They did a great job of holding me down."
+        },
+        {
+          "speaker": "Anthony Black",
+          "text": "I think we just turned up our pressure and we came out with a lot more energy. I think we had good energy in the first half, but there was a couple of plays that we made that weren't us and after we corrected that, it just led to defensive pressure, stops and then executing on the offensive end."
+        }
+      ],
+      "start_seconds": 263,
+      "end_seconds": 305,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jamal Cain on staying ready: It is difficult to sit for so long and then your number is called upon, but I give my credits to my teammates. They did a great job of holding me down.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamal Cain discusses how his teammates helped him stay ready and confident while waiting for his opportunity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Anthony Black",
+      "timestamp": "05:37",
+      "summary_phrase": "Anthony Black on staying focused and driving with better intent",
+      "names_mentioned": [],
+      "excerpt": "I feel like I just drove with better intent in the second half",
+      "quote": "I am just trying to stay with it. It has been a difficult stretch of basketball I would say, but my teammates are doing a good job in still in confidence in me, telling me to keep playing. I feel like I just drove with better intent in the second half and I just kept playing. I feel like I had a lot of turns, but I just tried to keep into the paint and just try to have confidence going to the rim.",
+      "start_seconds": 337,
+      "end_seconds": 369,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Anthony Black on his performance: It has been a difficult stretch of basketball, but my teammates are doing a good job instilling confidence in me. I just drove with better intent in the second half.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Anthony Black reflects on his recent performance and his efforts to play with better intent in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jamal Cain",
+      "timestamp": "06:21",
+      "summary_phrase": "Jamal Cain emphasizes the team's defensive identity and length",
+      "names_mentioned": [
+        "Anthony Black"
+      ],
+      "excerpt": "we know we are a defensive team, the size and the length we have",
+      "quote": "We know we are a defensive team, the size and the length we have, like guys like Anthony Black that can disrupt the ball, speed guys up, that is something we pride ourselves on and that is something we talked about before the game started. We knew we had a slow start in the first half, but second half told the rest of the story, man. We picked up our energy and we counted on one another, we believed in what we can do and that was the outcome.",
+      "start_seconds": 381,
+      "end_seconds": 415,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamal Cain on the Magic defensive identity: We know we are a defensive team. The size and the length we have is something we pride ourselves on.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Anthony Black"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jamal Cain discusses the team's defensive identity and the impact of players like Anthony Black.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Anthony Black",
+      "timestamp": "07:05",
+      "summary_phrase": "Anthony Black on the team's defensive identity and transition play",
+      "names_mentioned": [],
+      "excerpt": "since I have been here, defense has kind of been what we hung our hats on",
+      "quote": "Since I have been here, defense has kind of been what we hung our hats on, no matter who is in, who is out. I think today is just a good example of that, just because of the runs that allows us to make. We are a good transition team, we shoot the ball pretty well from the three, so when we get stops and we are able to run and create easy looks, I think that is how you build momentum throughout a game.",
+      "start_seconds": 425,
+      "end_seconds": 458,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Anthony Black on the Magic defensive mindset: Since I have been here, defense has kind of been what we hung our hats on, no matter who is in or who is out.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Anthony Black explains how the team's defensive focus drives their transition offense and momentum.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Jamal Cain",
+      "timestamp": "07:48",
+      "summary_phrase": "Jamal Cain on staying ready and maintaining a positive mindset",
+      "names_mentioned": [],
+      "excerpt": "you never know when it is your night, stay ready and just compete at the highest level",
+      "quote": "It just means you never know when it is your night, stay ready and just compete at the highest level. Like I said again, my teammates, they gave me confidence, but just stay ready because you just never know. If you have the right mindset, you have the right energy, you give out positive energy to your teammates even if things not going your way, then the basketball gods will reward you.",
+      "start_seconds": 468,
+      "end_seconds": 496,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Jamal Cain on his mindset: You never know when it is your night. If you have the right mindset and you give out positive energy to your teammates even if things are not going your way, then the basketball gods will reward you.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jamal Cain shares his philosophy on maintaining a positive mindset and staying ready for game opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "A5Qf0LDY470",
+  "url": "https://www.youtube.com/watch?v=A5Qf0LDY470",
+  "channel_team": "Orlando Magic",
+  "published": "2026-12-27T03:30:26Z",
+  "duration_seconds": 508,
+  "processed_at": "2026-12-27T04:01:49Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false
+}

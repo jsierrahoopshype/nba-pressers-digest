@@ -1,0 +1,168 @@
+{
+  "video_title": "RJ Barrett | Post Game at Magic | December 26, 2026",
+  "speakers_seen": [
+    "RJ Barrett"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "RJ Barrett",
+      "timestamp": "00:19",
+      "summary_phrase": "RJ Barrett on the Raptors' momentum shift in the third quarter",
+      "names_mentioned": [],
+      "excerpt": "the third quarter definitely shifted the momentum back to back in their favor",
+      "quote": "They just think they picked it up. Honestly, what we did to them in the second quarter, they just ended up doing to us in the third quarter. Kind of got them back some momentum. And then, I mean, at the end of the game it was still a game, but the third quarter definitely shifted the momentum back to back in their favor.",
+      "text_blocks": [],
+      "start_seconds": 19,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "RJ Barrett on the Raptors third quarter struggles against the Magic: What we did to them in the second quarter they just ended up doing to us in the third. Kind of got them back some momentum.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "RJ Barrett discusses the momentum shift that occurred during the third quarter of the Raptors' game against the Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "RJ Barrett",
+      "timestamp": "00:56",
+      "summary_phrase": "RJ Barrett on the Raptors' struggles from the three-point line",
+      "names_mentioned": [],
+      "excerpt": "We only made four. It's basketball. I feel like basketball happens like that sometimes.",
+      "quote": "We only made four. I don't know. It's basketball. I feel like basketball happens like that sometimes. Sometimes you come in and make 12, 15 of them. Sometimes you make four. So, what can you do to still win the game when you're not shooting the ball well? Stuff like rebounding. Rebounding really hurt us today. Because honestly, I think we played good defense a lot of the time. We played good defense a lot of the time, and then once they, if they keep getting second, third chance at it, it's going to be tough.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "RJ Barrett on the Raptors shooting just 4 threes: It is basketball. I feel like basketball happens like that sometimes. Sometimes you come in and make 12 15 of them. Sometimes you make four.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "RJ Barrett reflects on the team's poor three-point shooting and rebounding struggles during the post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "RJ Barrett",
+      "timestamp": "01:49",
+      "summary_phrase": "RJ Barrett on the frustration of losing despite competitive effort",
+      "names_mentioned": [],
+      "excerpt": "I think it shows you that you're in a good direction. We played a lot better today",
+      "quote": "Definitely frustrating, but I think it shows you that you're in a good direction. We played a lot better today than our last game. But at the end of the day, man, that's it's annoying. We're up 13 in the second, I have a stupid foul, then we're up 10. You know, those three points, I know it doesn't might not seem like much to people watching, but those three points give them a little confidence going into the break. And then they come out in the third and start like like they did. So, although you can say it's frustrating, but we put ourselves in more than good enough position to win this game, so we got to just be able to close that out.",
+      "text_blocks": [],
+      "start_seconds": 109,
+      "end_seconds": 157,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "RJ Barrett takes accountability for the loss: I have a stupid foul and those three points give them a little confidence going into the break. We put ourselves in more than good enough position to win this game.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "RJ Barrett expresses frustration over the team's inability to close out the game after leading by double digits.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "RJ Barrett",
+      "timestamp": "03:15",
+      "summary_phrase": "RJ Barrett on Scottie Barnes' leadership from the bench",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "Even when he can't play, he's still helping us out there, using his voice, his leadership",
+      "quote": "Team. It's team. And even when he can't play, he's still helping us out there, using his voice, his leadership. So, that's a huge part of it for us. Especially in that first quarter when we started off a little slow, he was talking to us a lot and helped us get back in the game.",
+      "text_blocks": [],
+      "start_seconds": 195,
+      "end_seconds": 217,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "RJ Barrett on Scottie Barnes leadership from the bench: Even when he cannot play he is still helping us out there using his voice. That is a huge part of it for us.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "RJ Barrett praises Scottie Barnes for his vocal leadership and support from the bench while he is unable to play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "RJ Barrett",
+      "timestamp": "03:52",
+      "summary_phrase": "RJ Barrett on adjusting to defensive pressure and slowing down",
+      "names_mentioned": [],
+      "excerpt": "Found some success last two games, just slowing down, trying to make the right plays",
+      "quote": "Found some success last two games, just slowing down, trying to make the right plays time and time again. It's difficult sometimes, but just trying to find the right play to make over and over and over again.",
+      "text_blocks": [],
+      "start_seconds": 232,
+      "end_seconds": 247,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "RJ Barrett on his recent offensive approach: Found some success last two games just slowing down trying to make the right plays time and time again. It is difficult sometimes.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "RJ Barrett explains his recent offensive approach of slowing down and focusing on making the right play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "IIHW9kjIdx4",
+  "url": "https://www.youtube.com/watch?v=IIHW9kjIdx4",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-27T03:59:31Z",
+  "duration_seconds": 274,
+  "processed_at": "2026-12-27T04:01:29Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false
+}
