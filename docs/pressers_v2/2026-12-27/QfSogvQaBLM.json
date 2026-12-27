@@ -1,0 +1,110 @@
+{
+  "video_title": "Keyonte George talks about needing to \"come out with fire\", bringing a different energy",
+  "speakers_seen": [
+    "Keyonte George"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Keyonte George",
+      "timestamp": "00:04",
+      "summary_phrase": "Keyonte George on the team's need for better starts",
+      "names_mentioned": [],
+      "excerpt": "the first five got to start the game better",
+      "quote": "Honestly the first five got to start the game better. We have a responsibility to come out with some fire, come out with some energy. Obviously this game our second group was able to pick us up, but if we want to be the team that we want to be we got to come out blazed from top to bottom. It can't be times where we're not rebounding the ball, we're not crashing. We're going to make a miss shots, but at the end of the day the defensive side of the ball has to be a lot better for us when we start the games.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Keyonte George says the Jazz starters need to be better at setting the tone early. We have a responsibility to come out with some fire and energy from top to bottom.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Keyonte George discusses the need for the starting lineup to improve their energy and defensive intensity at the beginning of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Keyonte George",
+      "timestamp": "00:55",
+      "summary_phrase": "Keyonte George on the team's approach against the Kings",
+      "names_mentioned": [],
+      "excerpt": "we just want to make it about us",
+      "quote": "Obviously the Kings are an NBA team so you can be beaten on any given night. For us tomorrow we just want to make it about us. Keep our tempo up, crash the glass, win the possession battle, do all the intangibles. I feel like we got a whole bunch of talent on our team from top to bottom. When we do the intangible stuff, the small stuff, our talent takes over and we get in flow state as a team.",
+      "text_blocks": [],
+      "start_seconds": 55,
+      "end_seconds": 86,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Keyonte George on the approach against the Kings: We just want to make it about us. When we do the intangible stuff, the small stuff, our talent takes over and we get in flow state as a team.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Keyonte George explains the team's focus on controlling the tempo and intangibles in their upcoming game against the Sacramento Kings.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Keyonte George",
+      "timestamp": "01:35",
+      "summary_phrase": "Keyonte George on scouting Darius Garland Jr.",
+      "names_mentioned": [
+        "Darius Garland Jr."
+      ],
+      "excerpt": "got to be able to keep him in front",
+      "quote": "I knew a lot. We got some mutuals. He does a lot of stuff with a guy that I know. Watching him at Arkansas, watching him at IMG when they came through, watching a couple games, he's fast, can shoot the ball. Got to be able to keep him in front. When you don't keep him in front he gets basically whatever he wants. He has good touch around the basket, but at the end of the day we understand that he's the one that we may need to stop, but at the end of the day we got to stop the whole team.",
+      "text_blocks": [],
+      "start_seconds": 95,
+      "end_seconds": 135,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Keyonte George on defending Darius Garland: He is fast and can shoot the ball. Got to be able to keep him in front. When you do not keep him in front he gets basically whatever he wants.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Keyonte George shares his scouting report on Darius Garland and the importance of containing him defensively.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "QfSogvQaBLM",
+  "url": "https://www.youtube.com/watch?v=QfSogvQaBLM",
+  "channel_team": "Utah Jazz",
+  "published": "2026-12-27T07:28:23Z",
+  "duration_seconds": 162,
+  "processed_at": "2026-12-27T08:20:54Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false
+}

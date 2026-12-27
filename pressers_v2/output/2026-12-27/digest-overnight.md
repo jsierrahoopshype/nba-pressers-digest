@@ -70,7 +70,17 @@ From: [POSTGAME SOUND: TORONTO RAPTORS VS. ORLANDO MAGIC \| COACH SWEENEY, JAMAL
 
 <small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=425&q=11) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=425&q=11&slack=1)</small>
 
-**8. Taylor Hendricks — "Keep up the same thing, defensive effort. Our legs might be a little bit dead on the back-to-back." — Taylor Hendricks on maintaining defensive intensity against the Lakers** [01:21](https://www.youtube.com/watch?v=W-uj-9x6DR0&t=81s)
+**8. Keyonte George — "the first five got to start the game better" — Keyonte George on the team's need for better starts** [00:04](https://www.youtube.com/watch?v=QfSogvQaBLM&t=4s)
+
+Keyonte George: "Honestly the first five got to start the game better. We have a responsibility to come out with some fire, come out with some energy. Obviously this game our second group was able to pick us up, but if we want to be the team that we want to be we got to come out blazed from top to bottom. It can't be times where we're not rebounding the ball, we're not crashing. We're going to make a miss shots, but at the end of the day the defensive side of the ball has to be a lot better for us when we start the games."
+
+[https://www.youtube.com/watch?v=QfSogvQaBLM&t=4s](https://www.youtube.com/watch?v=QfSogvQaBLM&t=4s)
+
+From: [Keyonte George talks about needing to "come out with fire", bringing a different energy](https://www.youtube.com/watch?v=QfSogvQaBLM) · *Utah Jazz*
+
+<small>[Clip it](presserclips://clip?v=QfSogvQaBLM&t=4&q=1) · [Send to Slack](presserclips://clip?v=QfSogvQaBLM&t=4&q=1&slack=1)</small>
+
+**9. Taylor Hendricks — "Keep up the same thing, defensive effort. Our legs might be a little bit dead on the back-to-back." — Taylor Hendricks on maintaining defensive intensity against the Lakers** [01:21](https://www.youtube.com/watch?v=W-uj-9x6DR0&t=81s)
 
 Taylor Hendricks: "Keep up the same thing, defensive effort. Our legs might be a little bit dead on the back-to-back, but that doesn't take away our dog mentality."
 
@@ -80,7 +90,7 @@ From: [Taylor Hendricks Walk-Off Interview \| Grizzlies vs. Clippers](https://ww
 
 <small>[Clip it](presserclips://clip?v=W-uj-9x6DR0&t=81&q=4) · [Send to Slack](presserclips://clip?v=W-uj-9x6DR0&t=81&q=4&slack=1)</small>
 
-**9. Alex Sarr — "I feel like we have times during the first 30 games where we always have one big out there." — Alex Sarr on the impact of playing as the lone big** [06:21](https://www.youtube.com/watch?v=drZTOSVNATA&t=381s)
+**10. Alex Sarr — "I feel like we have times during the first 30 games where we always have one big out there." — Alex Sarr on the impact of playing as the lone big** [06:21](https://www.youtube.com/watch?v=drZTOSVNATA&t=381s)
 
 Alex Sarr: "I feel like we have times during the first 30 games where we always have one big out there, so the whole team is used to that. Just us being with four guards and one big, so you know it has been working pretty well for us."
 
@@ -90,7 +100,7 @@ From: [Media Availability: Coach Caporn and Alex Sarr \| 12.26.26](https://www.y
 
 <small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=381&q=9) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=381&q=9&slack=1)</small>
 
-**10. Johnny Furphy — "I'm just trying to come in and bring as much energy as I can." — Johnny Furphy's focus on bringing energy off the bench** [04:54](https://www.youtube.com/watch?v=28cZCmR-rQQ&t=294s)
+**11. Johnny Furphy — "I'm just trying to come in and bring as much energy as I can." — Johnny Furphy's focus on bringing energy off the bench** [04:54](https://www.youtube.com/watch?v=28cZCmR-rQQ&t=294s)
 
 Johnny Furphy: "I'm just trying to come in and bring as much energy as I can. Rebound, run, that's what I did."
 
@@ -375,6 +385,38 @@ RJ Barrett: "Found some success last two games, just slowing down, trying to mak
 [https://www.youtube.com/watch?v=IIHW9kjIdx4&t=232s](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=232s)
 
 <small>[Clip it](presserclips://clip?v=IIHW9kjIdx4&t=232&q=5) · [Send to Slack](presserclips://clip?v=IIHW9kjIdx4&t=232&q=5&slack=1)</small>
+
+---
+
+## Keyonte George talks about needing to "come out with fire", bringing a different energy — *Utah Jazz*
+
+Source: [https://www.youtube.com/watch?v=QfSogvQaBLM](https://www.youtube.com/watch?v=QfSogvQaBLM)
+
+_Speakers identified: Keyonte George_
+
+**1. Keyonte George — "the first five got to start the game better" — Keyonte George on the team's need for better starts** [00:04](https://www.youtube.com/watch?v=QfSogvQaBLM&t=4s)
+
+Keyonte George: "Honestly the first five got to start the game better. We have a responsibility to come out with some fire, come out with some energy. Obviously this game our second group was able to pick us up, but if we want to be the team that we want to be we got to come out blazed from top to bottom. It can't be times where we're not rebounding the ball, we're not crashing. We're going to make a miss shots, but at the end of the day the defensive side of the ball has to be a lot better for us when we start the games."
+
+[https://www.youtube.com/watch?v=QfSogvQaBLM&t=4s](https://www.youtube.com/watch?v=QfSogvQaBLM&t=4s)
+
+<small>[Clip it](presserclips://clip?v=QfSogvQaBLM&t=4&q=1) · [Send to Slack](presserclips://clip?v=QfSogvQaBLM&t=4&q=1&slack=1)</small>
+
+**2. Keyonte George — "we just want to make it about us" — Keyonte George on the team's approach against the Kings** [00:55](https://www.youtube.com/watch?v=QfSogvQaBLM&t=55s)
+
+Keyonte George: "Obviously the Kings are an NBA team so you can be beaten on any given night. For us tomorrow we just want to make it about us. Keep our tempo up, crash the glass, win the possession battle, do all the intangibles. I feel like we got a whole bunch of talent on our team from top to bottom. When we do the intangible stuff, the small stuff, our talent takes over and we get in flow state as a team."
+
+[https://www.youtube.com/watch?v=QfSogvQaBLM&t=55s](https://www.youtube.com/watch?v=QfSogvQaBLM&t=55s)
+
+<small>[Clip it](presserclips://clip?v=QfSogvQaBLM&t=55&q=2) · [Send to Slack](presserclips://clip?v=QfSogvQaBLM&t=55&q=2&slack=1)</small>
+
+**3. Keyonte George — "got to be able to keep him in front" — Keyonte George on scouting Darius Garland Jr.** [01:35](https://www.youtube.com/watch?v=QfSogvQaBLM&t=95s)
+
+Keyonte George: "I knew a lot. We got some mutuals. He does a lot of stuff with a guy that I know. Watching him at Arkansas, watching him at IMG when they came through, watching a couple games, he's fast, can shoot the ball. Got to be able to keep him in front. When you don't keep him in front he gets basically whatever he wants. He has good touch around the basket, but at the end of the day we understand that he's the one that we may need to stop, but at the end of the day we got to stop the whole team."
+
+[https://www.youtube.com/watch?v=QfSogvQaBLM&t=95s](https://www.youtube.com/watch?v=QfSogvQaBLM&t=95s)
+
+<small>[Clip it](presserclips://clip?v=QfSogvQaBLM&t=95&q=3) · [Send to Slack](presserclips://clip?v=QfSogvQaBLM&t=95&q=3&slack=1)</small>
 
 ---
 
