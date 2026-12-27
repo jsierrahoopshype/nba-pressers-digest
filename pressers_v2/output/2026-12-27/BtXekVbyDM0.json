@@ -1,0 +1,247 @@
+{
+  "video_title": "Dusty May & Jordan Ott | Full Mavericks vs. Suns Pregame Press Conferences",
+  "speakers_seen": [
+    "Dusty May",
+    "Jordan Ott"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "01:32",
+      "summary_phrase": "Dusty May on Caleb Houstan's potential as a key contributor",
+      "names_mentioned": [
+        "Caleb Houstan"
+      ],
+      "excerpt": "I knew what his DNA was as far as competitive spirit, ability to guard",
+      "quote": "I was at FAU when he was playing really well for the Heat during their run to the finals. All their games were on local television, so I watched a lot of games. They had their training camp at our place, so I knew what his DNA was as far as competitive spirit, ability to guard. He was getting healthy, his body was starting to feel better, and I think just reinvigorated because it was something new. I knew he was a winning player.",
+      "text_blocks": [],
+      "start_seconds": 92,
+      "end_seconds": 124,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May says Caleb Houstan is crucial to the team success noting that the younger players look to him for advice on how to defend and attack coverages",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb Houstan"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the competitive spirit and winning DNA of Caleb Houstan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "02:27",
+      "summary_phrase": "Dusty May on Caleb Houstan's impact in the locker room",
+      "names_mentioned": [
+        "Caleb Houstan"
+      ],
+      "excerpt": "The respect he has in our locker room, the younger players looked to him for advice",
+      "quote": "He is very, very crucial to our success. The respect he has in our locker room, the younger players looked to him for advice, how to defend certain things, how to attack this coverage. He has a wealth of experience despite not being that old, but the respect he has in our locker room is probably the thing that allows him to contribute in so many different ways.",
+      "text_blocks": [],
+      "start_seconds": 147,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May praises Caleb Houstan for his impact in the locker room saying he is a winning player with a wealth of experience despite his young age",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb Houstan"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dusty May explains the importance of Caleb Houstan's leadership and experience within the locker room.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "03:00",
+      "summary_phrase": "Dusty May on Tariq Eason's shooting and offensive versatility",
+      "names_mentioned": [
+        "Tariq Eason"
+      ],
+      "excerpt": "He doesn't need to be stationary to make shots, he's a movement shooter",
+      "quote": "Tariq is a smart player, he believes in himself. If you saw the G League Final Four, you could see that he doesn't need to be stationary to make shots, he's a movement shooter. He can create enough space to get it off against good defenders, and he played well. He had some good spurts in Macau earlier in the year, so it's nice to have another capable shooter back.",
+      "text_blocks": [],
+      "start_seconds": 180,
+      "end_seconds": 207,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May highlights Tariq Eason as a movement shooter who does not need to be stationary to make shots and can create space against good defenders",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tariq Eason"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May evaluates the shooting ability and offensive versatility of Tariq Eason.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "05:23",
+      "summary_phrase": "Dusty May on the fundamentals of rebounding for smaller players",
+      "names_mentioned": [],
+      "excerpt": "Rebounding was a part of what you did when you were playing",
+      "quote": "There's an element of anticipation. We laugh as coaches that when we grew up, we rebounded for each other. Rebounding was a part of what you did when you were playing, and so you learn that you don't want to run very far on missed shots. You're always tracking the ball, you're reading the flight of the ball, you really never take your eye off the ball except maybe for a millisecond.",
+      "text_blocks": [],
+      "start_seconds": 323,
+      "end_seconds": 351,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Dusty May breaks down the fundamentals of rebounding for smaller players emphasizing the importance of anticipation and tracking the flight of the ball",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May explains the fundamental techniques and anticipation required for smaller players to rebound effectively.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "07:13",
+      "summary_phrase": "Dusty May on Dejounte Murray's impact on the Suns",
+      "names_mentioned": [
+        "Dejounte Murray"
+      ],
+      "excerpt": "Murray seems like he's given them a calming presence, a veteran presence",
+      "quote": "Murray seems like he's given them a calming presence, a veteran presence. He's tough, he can guard, he can get in the paint, he can create one-on-one. Probably just the margins where there's a few possessions here and there you need a guy that can go create a little bit more.",
+      "text_blocks": [],
+      "start_seconds": 433,
+      "end_seconds": 453,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Dusty May says Dejounte Murray has provided a calming and veteran presence for the Suns noting his ability to create one on one and get into the paint",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dejounte Murray"
+        ],
+        "teams": [
+          "DAL",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dusty May describes the veteran presence and playmaking impact Dejounte Murray brings to the Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jordan Ott",
+      "timestamp": "12:33",
+      "summary_phrase": "Jordan Ott on Cooper Flagg's rapid development as a playmaker",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "It seems like he's improving in real time right in front of our eyes",
+      "quote": "It seems like he's improving in real time right in front of our eyes. Even looking back at the last month compared to this month, just his ability to control the game almost as a point guard with that size, the ball in his hands, he's able to get to the free throw line, his driving ability both ways, really right hand and left, and then he's continued to make the right play even though defenses are trying to take him out of it.",
+      "text_blocks": [],
+      "start_seconds": 753,
+      "end_seconds": 785,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Jordan Ott says Cooper Flagg is improving in real time and highlights his ability to control the game as a point guard with his size and driving ability",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses the rapid development of Cooper Flagg as a playmaker and his ability to control the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jordan Ott",
+      "timestamp": "13:03",
+      "summary_phrase": "Jordan Ott on Drew Timme's role as a playmaking hub",
+      "names_mentioned": [
+        "Drew Timme"
+      ],
+      "excerpt": "He's kind of like a playmaking hub, not only as a scorer but also as a playmaker",
+      "quote": "With the Valley, his ability to play through him offensively, he's kind of like a playmaking hub, not only as a scorer but also as a playmaker. He's just a good person to be around. He always has a mindset of let's go ahead and get better, that obviously helps our Valley squad, and every time he comes in our locker room, it's a positive impact on our group.",
+      "text_blocks": [],
+      "start_seconds": 783,
+      "end_seconds": 810,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jordan Ott describes Drew Timme as a playmaking hub for the Valley squad noting his ability to impact the game as both a scorer and a facilitator",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Drew Timme"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Jordan Ott highlights the role of Drew Timme as an offensive hub and his positive influence on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "BtXekVbyDM0",
+  "url": "https://www.youtube.com/watch?v=BtXekVbyDM0",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-27T00:41:59Z",
+  "duration_seconds": 918,
+  "processed_at": "2026-12-27T01:26:14Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

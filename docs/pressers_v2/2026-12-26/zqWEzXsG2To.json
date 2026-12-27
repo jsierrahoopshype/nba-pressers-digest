@@ -1,0 +1,189 @@
+{
+  "video_title": "Hawks vs. Hornets Postgame Press Conference: Head Coach Quin Snyder",
+  "speakers_seen": [
+    "Quin Snyder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:09",
+      "summary_phrase": "Quin Snyder on Onyeka Okongwu's performance and late-game execution",
+      "names_mentioned": [
+        "Onyeka Okongwu"
+      ],
+      "excerpt": "He's been really good, being able to get a good look, and they attack his back.",
+      "quote": "He's been really good, being able to get a good look, and they attack his back from behind. That, again, we can, it's always the last play we talk about, of course, right? Not that we shouldn't. But in this case, it even, I thought the breakdowns that we had, really in the first half, made it hard for us over the course of the game. Some things that we're capable of controlling, and we put ourselves in a situation where we need to make a play.",
+      "text_blocks": [],
+      "start_seconds": 9,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quin Snyder says the Hawks defensive breakdowns in the first half made it difficult to recover against the Hornets tonight. He emphasized that the team needs to control the things they are capable of controlling.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Onyeka Okongwu"
+        ],
+        "teams": [
+          "ATL",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Quin Snyder discusses Onyeka Okongwu's performance and the team's late-game execution following the loss to the Hornets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:56",
+      "summary_phrase": "Quin Snyder on defensive strategy against Naz Reid and Brandon Miller",
+      "names_mentioned": [
+        "Naz Reid",
+        "Brandon Miller"
+      ],
+      "excerpt": "We hit him, we double-team him, and we did the same thing with Brandon Miller.",
+      "quote": "We hit him, we double-team him, and we did the same thing with Brandon Miller in pick and roll, where we tried to be really aggressive. They've got a team that shoots the ball well, so you're going to put yourself in a position. The last time we played them, it was a different story. He's a very talented offensive player, we knew that, and surely with his size, we need to give each other help on the post, and when we did that, there were times where he was able to shoot over us as well.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Quin Snyder explains the defensive strategy against Naz Reid and Brandon Miller, noting that the Hawks tried to be aggressive with double teams but struggled when the Hornets were able to shoot over their help defense.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Naz Reid",
+          "Brandon Miller"
+        ],
+        "teams": [
+          "ATL",
+          "CHA",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Quin Snyder explains the defensive strategy used to contain Naz Reid and Brandon Miller during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Quin Snyder",
+      "timestamp": "01:38",
+      "summary_phrase": "Quin Snyder on defensive communication and late-game spacing",
+      "names_mentioned": [
+        "Onyeka Okongwu",
+        "Naz Reid",
+        "Brandon Miller"
+      ],
+      "excerpt": "You always like to be able to space in a way that prevents that.",
+      "quote": "It's hard to look at that exact moment and know what guys are thinking. I think you always like to be able to space in a way that prevents that. A lot of times if you don't have a shot early and you put it down, there's a chance that someone's going to be coming behind you, particularly late in the game. But I again, like we're talking about things that I think, whether it's doubling Naz Reid, doubling Brandon Miller, like Onyeka Okongwu at the end of the game, he made some really good plays.",
+      "text_blocks": [],
+      "start_seconds": 98,
+      "end_seconds": 135,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quin Snyder discusses the late game spacing and defensive communication, noting that while the team had some breakdowns, he felt Onyeka Okongwu made some really good plays down the stretch.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Naz Reid",
+          "Brandon Miller",
+          "Onyeka Okongwu"
+        ],
+        "teams": [
+          "ATL",
+          "CHA",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Quin Snyder reflects on defensive communication and late-game spacing while praising Onyeka Okongwu's efforts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Quin Snyder",
+      "timestamp": "03:04",
+      "summary_phrase": "Quin Snyder on Dyson Daniels' offensive efficiency and playmaking",
+      "names_mentioned": [
+        "Dyson Daniels",
+        "Call-Praner"
+      ],
+      "excerpt": "He's looking to playmake for other guys, and usually what that means is if they're helping up.",
+      "quote": "He's not doing things that much different, particularly when they cross-match as a center on him, whether it be Call-Praner or someone else. He's looking to playmake for other guys, and usually what that means is if they're helping up, he has a chance to get to the rim, and he did that tonight. He kind of takes what the defense gives him, and tonight when they're that far back, he's got his floater too.",
+      "text_blocks": [],
+      "start_seconds": 184,
+      "end_seconds": 213,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Quin Snyder praises Dyson Daniels for his offensive efficiency, noting that he does a good job of taking what the defense gives him and utilizing his floater when defenders drop back.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dyson Daniels"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder evaluates Dyson Daniels' offensive decision-making and his ability to exploit defensive coverage.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Quin Snyder",
+      "timestamp": "03:45",
+      "summary_phrase": "Quin Snyder on the need for better defensive consistency",
+      "names_mentioned": [],
+      "excerpt": "We need to be better throughout the course of the game defensively.",
+      "quote": "We need to be better throughout the course of the game defensively. I think is the biggest takeaway for us. When we shoot the ball the way we did, we're making it hard on ourselves, and when we give points on breakdowns, makes it even more difficult.",
+      "text_blocks": [],
+      "start_seconds": 225,
+      "end_seconds": 243,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Quin Snyder identifies defensive consistency as the biggest takeaway for the Hawks, stating that the team makes it hard on themselves when they give up points on defensive breakdowns.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder identifies the need for improved defensive consistency as the primary takeaway from the team's performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "zqWEzXsG2To",
+  "url": "https://www.youtube.com/watch?v=zqWEzXsG2To",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-26T23:26:11Z",
+  "duration_seconds": 251,
+  "processed_at": "2026-12-27T01:26:27Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false
+}

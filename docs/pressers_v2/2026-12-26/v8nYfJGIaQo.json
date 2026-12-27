@@ -1,0 +1,257 @@
+{
+  "video_title": "Deni Avdija Postgame Interview | Portland Trail Blazers 113, Washington Wizards 123 | Dec. 26, 2026",
+  "speakers_seen": [
+    "Deni Avdija"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Deni Avdija",
+      "timestamp": "00:06",
+      "summary_phrase": "Deni Avdija on the team's inconsistent performance this season",
+      "names_mentioned": [],
+      "excerpt": "There are games better, there are games worse. I think we could have won this game.",
+      "quote": "There is no connection. I think it is part of the season. There are games better, there are games worse. I think we could have won this game, but we need to wake up much earlier in the beginning of the game. Sometimes we win and sometimes we lose.",
+      "verbatim_original_language": "אין קשר. אני חושב שזה חלק מהעונה. יש משחקים יותר טובים ויש משחקים פחות טובים. אני חושב שיכולנו לנצח את הקבוצה הזאת. היינו צריכים להתעורר הרבה יותר מוקדם בתחילת המשחק, אבל אנחנו צריכים לפעמים מנצחים ומפסידים לפעמים.",
+      "start_seconds": 6,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Deni Avdija on the Blazers loss to the Wizards: We need to wake up much earlier in the beginning of the game.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Deni Avdija discusses the team's inconsistent performance following a loss to the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Deni Avdija",
+      "timestamp": "00:34",
+      "summary_phrase": "Deni Avdija on balancing professional responsibilities with personal challenges",
+      "names_mentioned": [],
+      "excerpt": "I am a professional at the end of the day. There are things I am dealing with.",
+      "quote": "I am a professional at the end of the day. There are things I am dealing with them already outside of basketball, and things more personal that I am dealing with them. But you know, at the end of the day, I need to be a professional, get on the court, do everything that I can and help the team to win. I have no excuses. I take responsibility. I need to be better and I need to leave everything that is going on outside the basketball and start to focus more.",
+      "verbatim_original_language": "אני מקצוען בסופו של דבר. יש דברים שאני מתמודד איתם כבר גם מחוץ לכדורסל, וגם דברים יותר אישיים שאני מתמודד איתם, אבל אתה יודע, בסופו של דבר אני צריך להיות מקצוען, לעלות על המגרש, לעשות כל מה שאני יכול ולעזור לקבוצה הזאת לנצח. ואין לי תירוצים, לוקח אחריות. אני צריך להיות יותר טוב וצריך לעזוב את כל מה שקורה מחוץ לכדורסל ולהתחיל להתרכז יותר.",
+      "start_seconds": 34,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Deni Avdija says he is dealing with personal challenges off the court but remains focused on his professional responsibilities: I have no excuses. I take responsibility. I need to be better.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Deni Avdija addresses how he manages personal challenges while maintaining his professional responsibilities on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Deni Avdija",
+      "timestamp": "01:14",
+      "summary_phrase": "Deni Avdija on the support from Israeli fans",
+      "names_mentioned": [],
+      "excerpt": "The support that I am receiving and to see the people in the arena gives me a boost.",
+      "quote": "I think the support that I am receiving and to see the people in the arena and to see not only here but in every place that I am playing, the support that I am receiving, it gives me a boost also in terms of energy. I am always trying to play also for the team, also for them. I know that it is an experience for them and that is it. Thank you for the support.",
+      "verbatim_original_language": "אני חושב שהתמיכה שאני מקבל ולראות את האנשים ביציע ולראות לא רק פה, אלא בכל מקום שאני משחק, את התמיכה שאני מקבל, זה נותן לי בוסט גם מבחינת אנרגיה. אני תמיד מנסה לשחק גם בשביל הקבוצה, גם בשבילם. אני יודע שזה חוויה בשבילם וזהו, תודה על התמיכה.",
+      "start_seconds": 74,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Deni Avdija says the support he receives from fans in every arena gives him a boost of energy: I am always trying to play also for the team, also for them.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Deni Avdija expresses appreciation for the support he receives from fans during his games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Deni Avdija",
+      "timestamp": "01:58",
+      "summary_phrase": "Deni Avdija reflects on his growth and development in Washington",
+      "names_mentioned": [],
+      "excerpt": "I look at the challenges that I had in Washington as positive things.",
+      "quote": "I think that I am looking at the challenges that I had in Washington as positive things. I feel like not everything came to me smooth and I was really needing to work super, super hard in order to be in the situation that I am in today. I am not taking that as a given, but they had a part in the development of me. The coaches that I passed with them, the guys in the team that gave me confidence, and like slowly, slowly, you know, the place this place gave me very good things. I have here friendships, I have here people that I love and they are also part of my development.",
+      "verbatim_original_language": "אני חושב שדווקא אני מסתכל על הדברים על הקשיים שהיו לי בוושינגטון כדברים חיוביים. אני מרגיש שלא הכל בא לי חלק והייתי צריך באמת לעבוד סופר סופר קשה בשביל להיות במצב שאני בו היום. אני לא לוקח את זה כמובן מאליו, אבל היה להם חלק בהתפתחות שלי. המאמנים שעברתי איתם, החבר'ה בקבוצה שנתנו לי ביטחון, וכאילו לאט לאט, אתה יודע, המקום הזה כן נתן לי דברים מאוד מאוד טובים. יש לי פה חברויות, יש לי פה אנשים שאני אוהב והם גם חלק מההתפתחות שלי.",
+      "start_seconds": 118,
+      "end_seconds": 163,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Deni Avdija reflects on his time in Washington: I am looking at the challenges that I had in Washington as positive things. I was really needing to work super hard in order to be in the situation that I am in today.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Deni Avdija reflects on his personal growth and development during his time playing for the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Deni Avdija",
+      "timestamp": "02:42",
+      "summary_phrase": "Deni Avdija on his connection to Washington DC",
+      "names_mentioned": [],
+      "excerpt": "It is always going to be a special place for me, DC, the fans, the city.",
+      "quote": "It is always awesome, especially when you have a lot of guys that you know are still here, staff, coaches, players. It is always good to see them. It always warms my heart and it is always going to be a special place for me, DC, the fans, the city. You know, I spent here four years, so it means something. But it is never going to be a thing till the rest of my career, it is never going to be just a stop.",
+      "verbatim_original_language": "",
+      "start_seconds": 162,
+      "end_seconds": 195,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Deni Avdija on returning to DC: It always warms my heart and it is always going to be a special place for me. I spent here four years, so it means something.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Deni Avdija shares his feelings about returning to Washington DC to play against his former team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Deni Avdija",
+      "timestamp": "03:20",
+      "summary_phrase": "Deni Avdija on his trade to Portland",
+      "names_mentioned": [],
+      "excerpt": "Everything happens for a reason. I developed nice in Washington.",
+      "quote": "Everything happens for a reason. You know, as I said, I developed nice in Washington. I could have obviously could have been better, you know, but I look at the things as this trade meant to happen and I meant to be in Portland and now I love it. I am just keep my head down, work hard, be positive and things are going to handle themselves.",
+      "verbatim_original_language": "",
+      "start_seconds": 200,
+      "end_seconds": 226,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Deni Avdija on his trade to Portland: Everything happens for a reason. I look at the things as this trade meant to happen and I meant to be in Portland and now I love it.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS",
+          "POR"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Deni Avdija reflects on his trade from the Washington Wizards to the Portland Trail Blazers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Deni Avdija",
+      "timestamp": "03:52",
+      "summary_phrase": "Deni Avdija on maintaining confidence during shooting slumps",
+      "names_mentioned": [],
+      "excerpt": "I am very confident in myself. I have been through situations that the team needs me.",
+      "quote": "I am very confident in myself. I have been through situations that the team needs me and you know, I take accountability of I need to be better. But at the end of the day, you know, I am the only thing I can do is be positive, keep working, keep trusting in myself and it will be all right.",
+      "verbatim_original_language": "",
+      "start_seconds": 232,
+      "end_seconds": 255,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Deni Avdija on maintaining confidence: I am the only thing I can do is be positive, keep working, keep trusting in myself and it will be all right.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Deni Avdija discusses maintaining personal confidence and accountability during difficult stretches of play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Deni Avdija",
+      "timestamp": "04:33",
+      "summary_phrase": "Deni Avdija on his evolution as a player",
+      "names_mentioned": [
+        "AJ Johnson"
+      ],
+      "excerpt": "It means just growing into my role. I feel like I started in a very specific role.",
+      "quote": "It means just growing into my role. I feel like I started in a very specific role and you know, I just got the ball more and more. Our team had it in a different direction and I got the ball a little bit more, I got to shoot a little bit more, I create a little bit more and it just unlocked a lot of things in my game. I feel like the best thing that I would have done is just being patient. Just being patient, keep working, keep being positive and get a good teammate and things going to take care of themselves. I think AJ Johnson is a great player. I think he has a lot of potential, he plays with a lot of aggression. Defensively, offensively, he is a dangerous player. His motor is awesome and I feel like the whole Wizards are they built a really nice young looking team so I just wish the best for them.",
+      "verbatim_original_language": "",
+      "start_seconds": 273,
+      "end_seconds": 336,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Deni Avdija praises Wizards rookie AJ Johnson: I think AJ Johnson is a great player. I think he has a lot of potential, he plays with a lot of aggression. His motor is awesome.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "AJ Johnson"
+        ],
+        "teams": [
+          "POR",
+          "WAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Deni Avdija discusses his career evolution and praises Washington Wizards player AJ Johnson.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "v8nYfJGIaQo",
+  "url": "https://www.youtube.com/watch?v=v8nYfJGIaQo",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-26T22:16:29Z",
+  "duration_seconds": 336,
+  "processed_at": "2026-12-27T01:26:29Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false
+}

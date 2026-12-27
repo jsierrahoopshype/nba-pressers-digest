@@ -1,0 +1,213 @@
+{
+  "video_title": "Dennis Schröder Talks About Resiliency in Win vs. Hawks | 12/26/2026",
+  "speakers_seen": [
+    "Dennis Schröder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dennis Schröder",
+      "timestamp": "00:07",
+      "summary_phrase": "Dennis Schröder on the team's next-man-up mentality",
+      "names_mentioned": [],
+      "excerpt": "First off, it's next man up mentality. I think everybody who came off the bench was engaged.",
+      "quote": "First off, it's next man up mentality. I think everybody who came off the bench was engaged, even the bench was engaged the whole night.",
+      "verbatim_original_language": "",
+      "start_seconds": 7,
+      "end_seconds": 17,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dennis Schroder credits the Hornets bench for staying engaged throughout the win against the Hawks, emphasizing the next man up mentality.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Dennis Schröder discusses the team's collective effort and next-man-up mentality following a win against the Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dennis Schröder",
+      "timestamp": "00:19",
+      "summary_phrase": "Dennis Schröder praises Zion Williamson's recent defensive performance",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "Defensively, what he gave us the last 10 games, he's been phenomenal. I think he deserve to be All-Star.",
+      "quote": "Defensively, what he gave us the last 10 games, he's been phenomenal. I think he deserve to be All-Star as well, how he been playing on the defensive side and offensive side.",
+      "verbatim_original_language": "",
+      "start_seconds": 19,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Dennis Schroder says Zion Williamson deserves to be an All Star this season, citing his phenomenal play on both ends of the floor over the last 10 games.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "CHA",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Dennis Schröder praises Zion Williamson's recent defensive performance and suggests he deserves All-Star consideration.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dennis Schröder",
+      "timestamp": "00:48",
+      "summary_phrase": "Dennis Schröder on Grant Williams' leadership and impact",
+      "names_mentioned": [
+        "Grant Williams"
+      ],
+      "excerpt": "Vocal, leadership, always talking, always communicating with the group. I think it's big time for us.",
+      "quote": "Vocal, leadership, always talking, always communicating with the group. I think it's big time for us. It shows, not everything is on the stat sheet what he brings to the table.",
+      "verbatim_original_language": "",
+      "start_seconds": 48,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dennis Schroder praises Grant Williams for his vocal leadership, noting that his impact on the team goes far beyond what shows up on the stat sheet.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Grant Williams"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dennis Schröder highlights the vocal leadership and communication Grant Williams brings to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dennis Schröder",
+      "timestamp": "01:19",
+      "summary_phrase": "Dennis Schröder on the Charlotte Hornets' organizational infrastructure",
+      "names_mentioned": [],
+      "excerpt": "They're in a good organization. The infrastructure is right, coaches is right, the process is right.",
+      "quote": "They're in a good organization. The infrastructure is right, coaches is right, the process is right, and they just got to keep continuing to work every single day, get better as a human being, as a basketball player, and they will be in great shape.",
+      "verbatim_original_language": "",
+      "start_seconds": 79,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Dennis Schroder speaks highly of the Hornets organization, saying the infrastructure and coaching staff have the team on the right path.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Dennis Schröder shares his positive assessment of the Charlotte Hornets organization and their current process.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dennis Schröder",
+      "timestamp": "01:53",
+      "summary_phrase": "Dennis Schröder on Lou Dort's work ethic and development",
+      "names_mentioned": [
+        "Lou Dort"
+      ],
+      "excerpt": "Where he started and where he is now, that's a big testament to his work ethic.",
+      "quote": "Where he started and where he is now, that's a big testament to his work ethic, what type of character he is, and he's a great human being. To become a hell of a role player in this league and won a championship was a big piece, one of the best defenders in the league, so really, really proud of him.",
+      "verbatim_original_language": "",
+      "start_seconds": 113,
+      "end_seconds": 136,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Dennis Schroder reflects on the growth of Lou Dort, calling him one of the best defenders in the league and a testament to hard work.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luguentz Dort"
+        ],
+        "teams": [
+          "CHA",
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dennis Schröder expresses pride in the development and work ethic of Luguentz Dort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dennis Schröder",
+      "timestamp": "02:32",
+      "summary_phrase": "Dennis Schröder on Ryan Kalkbrenner's shooting development",
+      "names_mentioned": [
+        "Ryan Kalkbrenner"
+      ],
+      "excerpt": "He's a shooter, man. In the shootaround we work on it, and we told him to keep shooting.",
+      "quote": "He's a shooter, man. In the shootaround we work on it, and we told him a couple of times this season that he got to keep shooting it, and one out of one, he's 100%, so he got to keep shooting them.",
+      "verbatim_original_language": "",
+      "start_seconds": 152,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Dennis Schroder is encouraging Ryan Kalkbrenner to keep shooting, joking that he is currently 100 percent from the field.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ryan Kalkbrenner"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dennis Schröder encourages teammate Ryan Kalkbrenner to continue shooting the ball after a successful attempt.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "f12BXEGGBBM",
+  "url": "https://www.youtube.com/watch?v=f12BXEGGBBM",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-27T00:01:32Z",
+  "duration_seconds": 170,
+  "processed_at": "2026-12-27T01:26:06Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false
+}

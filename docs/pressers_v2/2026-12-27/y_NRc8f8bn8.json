@@ -1,0 +1,213 @@
+{
+  "video_title": "Hawks vs. Hornets Postgame Press Conference: Dyson Daniels",
+  "speakers_seen": [
+    "Dyson Daniels"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dyson Daniels",
+      "timestamp": "00:00",
+      "summary_phrase": "Dyson Daniels on defensive lapses and communication against Charlotte",
+      "names_mentioned": [
+        "Naz Reid"
+      ],
+      "excerpt": "we got to be better communicating with that. Our rotations were not bad, but on the ball we got to be better.",
+      "quote": "I feel like we gave up, especially Naz. He had like two threes I remember that he just come off and we were a little late in our switches. So we got to be better communicating with that. Our rotations were not bad, but on the ball we got to be better, especially guarding the ball. They set a lot of peel screens and stuff like that, so it's about guarding the ball and not switching when we don't need to.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Dyson Daniels says the Hawks need to improve their communication on switches after giving up open looks to Naz Reid. He emphasized that the team must be better at guarding the ball to avoid defensive lapses.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Naz Reid"
+        ],
+        "teams": [
+          "ATL",
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dyson Daniels discusses defensive communication errors that allowed Naz Reid to hit open three-pointers during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dyson Daniels",
+      "timestamp": "00:30",
+      "summary_phrase": "Dyson Daniels on the late-game jump ball decision",
+      "names_mentioned": [],
+      "excerpt": "I didn't get an explanation. I think they just couldn't decide on the call.",
+      "quote": "I didn't get an explanation. I think they just couldn't decide on the call. One ref called one thing, the other called another. So they just went with the jump ball in the end.",
+      "verbatim_original_language": "",
+      "start_seconds": 30,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dyson Daniels says he did not get an explanation from the officials on the late game jump ball decision. He noted that the referees had conflicting calls and ultimately decided to go with the jump ball.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Dyson Daniels explains that the referees did not provide an explanation for the late-game jump ball decision.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dyson Daniels",
+      "timestamp": "01:14",
+      "summary_phrase": "Dyson Daniels on Charlotte's physical defense in the second half",
+      "names_mentioned": [
+        "Quin Snyder"
+      ],
+      "excerpt": "they came out a lot more physical in the second half. And then we just didn't make shots.",
+      "quote": "I just thought we were moving it more in the first half. We were getting better looks. That second half was a little tougher looks. They came out a lot more physical in the second half. And then we just didn't make shots that we usually make as well. Obviously, we can have off-shooting nights, but if that's going to happen, we have to be good on the defensive end, and we weren't good there tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 74,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dyson Daniels on the loss to Charlotte: We were moving the ball well in the first half but struggled against their physicality in the second. When the shots are not falling we have to be better on the defensive end.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Dyson Daniels reflects on the team's offensive struggles and defensive lapses against Charlotte's physical defense in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dyson Daniels",
+      "timestamp": "01:49",
+      "summary_phrase": "Dyson Daniels on attacking Charlotte's defensive scheme",
+      "names_mentioned": [
+        "Ryan Kalkbrenner",
+        "Quin Snyder"
+      ],
+      "excerpt": "Charlotte's always been in a deep drop, they cross-match, so for me it's about getting cracks on screens.",
+      "quote": "Charlotte's always been in a deep drop, they cross-match, so for me it's about getting cracks on screens. And then if I have the ball and I'm pushing it or have Ryan Kalkbrenner sitting in the paint, it's about attacking him as well. And then Quin, especially, told me I have to be aggressive tonight, so just trying to be more aggressive. I was able to get to the floater a couple times, so just got to continue that going forward.",
+      "verbatim_original_language": "",
+      "start_seconds": 109,
+      "end_seconds": 140,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dyson Daniels says Quin Snyder encouraged him to be more aggressive against Charlotte's deep drop coverage. He focused on attacking the paint and finding his floater to counter their defensive scheme.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ryan Kalkbrenner",
+          "Quin Snyder"
+        ],
+        "teams": [
+          "ATL",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Dyson Daniels discusses his aggressive approach to attacking Charlotte's defensive scheme following instructions from head coach Quin Snyder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dyson Daniels",
+      "timestamp": "02:33",
+      "summary_phrase": "Dyson Daniels on his rebounding role and team effort",
+      "names_mentioned": [
+        "Onyeka Okongwu"
+      ],
+      "excerpt": "I'm going to crash every time I can, especially when they're cross-match and stuff, making sure that I'm holding the big accountable.",
+      "quote": "I'm going to crash every time I can, especially when they're cross-match and stuff, making sure that I'm holding the big accountable that he has to box out or otherwise I'm going to go get it. So yeah, I'm going to crash every time, trying to get extra possessions. That's something Quin's big on. So I think that's one of my jobs on this team is to get extra possessions and then help, we're small, so helping on Onyeka Okongwu on the other end as well, getting rebounds. Everyone's got to box out, everyone has to rebound as a team, especially in Charlotte. I think they're the best rebounding team in the NBA.",
+      "verbatim_original_language": "",
+      "start_seconds": 153,
+      "end_seconds": 196,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dyson Daniels on his rebounding role: I am going to crash every time I can. It is one of my jobs on this team to get extra possessions and help Onyeka Okongwu on the glass against a tough rebounding team like Charlotte.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Quin Snyder",
+          "Onyeka Okongwu"
+        ],
+        "teams": [
+          "ATL",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Dyson Daniels explains his rebounding role and the team's collective effort to compete against Charlotte's size.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dyson Daniels",
+      "timestamp": "03:19",
+      "summary_phrase": "Dyson Daniels on his physical background and playing style",
+      "names_mentioned": [],
+      "excerpt": "I love physicality. I played football growing up, Australian football. Two brothers, we were always beating each other up.",
+      "quote": "I love physicality. I played football growing up, Australian football. Two brothers, we were always beating each other up when we grew up. Dad was known for being a bruiser as well when he was playing, so yeah, I think it's a little bit in the DNA.",
+      "verbatim_original_language": "",
+      "start_seconds": 199,
+      "end_seconds": 217,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 8,
+      "social_post": "Dyson Daniels says his love for physicality is in his DNA. Between playing Australian football growing up and having a father known for being a bruiser he says he has always been used to beating people up on the court.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Dyson Daniels describes how his background in Australian football and his family history influenced his physical style of play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "y_NRc8f8bn8",
+  "url": "https://www.youtube.com/watch?v=y_NRc8f8bn8",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-27T01:09:38Z",
+  "duration_seconds": 234,
+  "processed_at": "2026-12-27T01:26:06Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false
+}

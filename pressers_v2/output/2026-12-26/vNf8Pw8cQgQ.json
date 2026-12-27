@@ -1,0 +1,170 @@
+{
+  "video_title": "Gary Trent Jr. Postgame Interview | Trail Blazers 113, Washington Wizards 123 | Dec. 26, 2026",
+  "speakers_seen": [
+    "Gary Trent Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Gary Trent Jr.",
+      "timestamp": "00:00",
+      "summary_phrase": "Gary Trent Jr. on adjusting to his new team mid-season",
+      "names_mentioned": [],
+      "excerpt": "I wouldn't change it for anything. Continue to roll with the punches, continue to stay ready.",
+      "quote": "It's been a lot. It's been great. I wouldn't change it for anything. Continue to roll with the punches, continue to stay ready, and continue to show improvement every chance I get.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 12,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Gary Trent Jr. on his mid-season move to Portland: It has been a lot, but I would not change it for anything. Just continuing to stay ready and show improvement every chance I get.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Gary Trent Jr. discusses his experience adjusting to his new team after being traded mid-season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Gary Trent Jr.",
+      "timestamp": "00:24",
+      "summary_phrase": "Gary Trent Jr. on why he chose to join the Trail Blazers",
+      "names_mentioned": [],
+      "excerpt": "I know the type of team they got, the coaching staff they have. It all makes sense.",
+      "quote": "I know the type of team they got, the coaching staff they have. It all makes sense. It all aligns with what I'm trying to accomplish and what I think I can accomplish with this team. Again, just find a rhythm and continue to keep going. It'll work itself out.",
+      "text_blocks": [],
+      "start_seconds": 24,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Gary Trent Jr. says joining the Trail Blazers made sense because the team and coaching staff align with what he is trying to accomplish.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Gary Trent Jr. explains his reasoning for choosing to join the Trail Blazers organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Gary Trent Jr.",
+      "timestamp": "01:47",
+      "summary_phrase": "Gary Trent Jr. on the business side of his trade from Milwaukee",
+      "names_mentioned": [],
+      "excerpt": "That's what comes with the business. You got to roll with the punches.",
+      "quote": "It's crazy, but again, that's what comes with the business. You got to roll with the punches. Do everything you just did for the last two seasons in Milwaukee and, you know, come with this group ready to learn, ready to gel, ready to play hard, and grow with them as we continue to grow.",
+      "text_blocks": [],
+      "start_seconds": 107,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Gary Trent Jr. opens up on his trade from Milwaukee: It is crazy, but that is what comes with the business. You have to roll with the punches and get ready to gel with a new group.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "MIL"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Gary Trent Jr. reflects on the business aspect of being traded from the Milwaukee Bucks to the Portland Trail Blazers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Gary Trent Jr.",
+      "timestamp": "02:03",
+      "summary_phrase": "Gary Trent Jr. on playing alongside Benny Abbia",
+      "names_mentioned": [
+        "Benny Abbia"
+      ],
+      "excerpt": "It's great, you know, him being able to drive, me being able to space the floor for him.",
+      "quote": "It's great, you know, him being able to drive, me being able to space the floor for him. He drives well, too. So, you know, I'm just here to help as much as I can. On the defensive end, get stops, help on that end, the side of things, too, and rebound the ball a little bit. So as we continue to keep going, as we continue to keep rolling with the punches, find a rhythm, and it'll be cool.",
+      "text_blocks": [],
+      "start_seconds": 123,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Gary Trent Jr. on his role alongside Benny Abbia: I am just here to help as much as I can, space the floor, get stops on the defensive end, and rebound the ball.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Benny Abbia"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Gary Trent Jr. describes his on-court chemistry and playing style alongside teammate Benny Abbia.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Gary Trent Jr.",
+      "timestamp": "02:32",
+      "summary_phrase": "Gary Trent Jr. on choosing Portland as his best option",
+      "names_mentioned": [],
+      "excerpt": "Of all the options I had, you know, this was the best one.",
+      "quote": "Of all the options I had, you know, this was the best one. It presented itself, you know, with great times ahead and I'm ready for the challenges. So, you know, we'll keep working and we'll get to it.",
+      "text_blocks": [],
+      "start_seconds": 152,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Gary Trent Jr. says Portland was the best option available to him: It presented itself with great times ahead and I am ready for the challenges.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Gary Trent Jr. reiterates why he believes joining the Trail Blazers was the best option for his career.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "vNf8Pw8cQgQ",
+  "url": "https://www.youtube.com/watch?v=vNf8Pw8cQgQ",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-26T22:20:38Z",
+  "duration_seconds": 169,
+  "processed_at": "2026-12-27T01:26:25Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,116 @@
+{
+  "video_title": "Devin Booker Shootaround Media Availability | 12-26-26",
+  "speakers_seen": [
+    "Devin Booker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Devin Booker",
+      "timestamp": "00:00",
+      "summary_phrase": "Devin Booker on the Dallas Mavericks' athletic and lengthy roster",
+      "names_mentioned": [
+        "Cooper"
+      ],
+      "excerpt": "I think they're long and athletic and they're lanky. They play hard.",
+      "quote": "I think they're long and athletic and they're lanky. They play hard. And then obviously the season that Cooper is having, the head of the snake, not only scoring but getting his teammates involved, getting to the free throw line, doing a little bit of everything.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 18,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Devin Booker on the Mavericks ahead of their matchup: They are long and athletic, and Cooper is the head of the snake doing a little bit of everything.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "PHX",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Devin Booker discusses the Dallas Mavericks roster and the performance of Cooper Flagg during a shootaround media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Devin Booker",
+      "timestamp": "00:20",
+      "summary_phrase": "Devin Booker on the leadership impact of Deandre Ayton",
+      "names_mentioned": [
+        "Deandre Ayton"
+      ],
+      "excerpt": "He's been incredible. Just a leader first, somebody that keeps the locker room calm.",
+      "quote": "He's been incredible. Just a leader first, somebody that keeps the locker room calm, keeps the huddles calm, but makes sure we're all on the same page. So it's been getting better and better each time out there with him.",
+      "text_blocks": [],
+      "start_seconds": 20,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Devin Booker praises Deandre Ayton for his leadership: He is somebody that keeps the locker room calm and makes sure we are all on the same page.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Deandre Ayton"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Devin Booker praises the leadership qualities of his teammate Deandre Ayton during a media session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Devin Booker",
+      "timestamp": "00:43",
+      "summary_phrase": "Devin Booker on maintaining aggression regardless of the score",
+      "names_mentioned": [],
+      "excerpt": "Whatever the score is, we have to remain aggressive, continue playing, don't get comfortable.",
+      "quote": "Whatever the score is, we have to remain aggressive, continue playing, don't get comfortable.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Booker on the Suns mindset: Whatever the score is we have to remain aggressive, continue playing, and do not get comfortable.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker explains the importance of maintaining an aggressive mindset throughout the game regardless of the score.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "Bl-15OqxtTQ",
+  "url": "https://www.youtube.com/watch?v=Bl-15OqxtTQ",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-26T23:46:29Z",
+  "duration_seconds": 79,
+  "processed_at": "2026-12-27T01:26:14Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false
+}

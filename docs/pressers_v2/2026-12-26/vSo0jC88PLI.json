@@ -1,0 +1,247 @@
+{
+  "video_title": "LIVE: Pelicans vs. Nets Pregame w/ Jamahl Mosley 12/26/2026",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified speaker",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "01:16",
+      "summary_phrase": "Jamahl Mosley on the Pelicans' recent performance and team focus",
+      "names_mentioned": [],
+      "excerpt": "the most important piece is being around family, being able to spend time with the kids",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "I was just going to ask how nice it was to have a few days off finally, but clearly you're still getting healthy. To be able to step away after that home stand, spend some time with the families, enjoy the holidays, now to get back after it, what was that break like?"
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "The most important piece is being around family, being able to spend time with the kids and the family and watch them open gifts and just the reason for the holiday. I think it's good that everybody can get a reset and then you hit the road again and be ready to go."
+        }
+      ],
+      "start_seconds": 76,
+      "end_seconds": 117,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the holiday break: The most important piece is being around family and being able to spend time with the kids and the family and watch them open gifts.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the importance of the holiday break for his team and the transition back to the road.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified reporter",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "01:46",
+      "summary_phrase": "Jamahl Mosley on facing a former player in tonight's game",
+      "names_mentioned": [
+        "Jalen Pool"
+      ],
+      "excerpt": "it'll be good to see him, only coaching him for a short period of time",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "No shortage of headlines, getting to see Trey tonight. One, how nice will that be, but also the dynamic of facing a guy that was on your team just a few weeks ago now, again, in such a short amount of time?"
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "That is definitely the headline right there. But just what he's done with them and how they're playing with him on the court, it'll be good to see him. Only coaching him for a short period of time, but just getting to know him, how he played, how he cared, what he meant to the Pelicans organization, I just think it'll be great to see him and be out there with him and Jalen Pool."
+        }
+      ],
+      "start_seconds": 106,
+      "end_seconds": 151,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Jamahl Mosley on facing Trey tonight: It will be great to see him and be out there with him. I think it will be great to see him and be out there with him and Jalen Pool.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Trey Murphy III",
+          "Jalen Pool"
+        ],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley reflects on facing former player Trey Murphy III and Jalen Pool in the upcoming game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified reporter",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "02:17",
+      "summary_phrase": "Jamahl Mosley on Michael Porter Jr. returning to the arena",
+      "names_mentioned": [
+        "Michael Porter Jr."
+      ],
+      "excerpt": "he watched the ball go in the basket a few times in this building",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "On the flip side of that, for Michael Porter Jr., this is a building he certainly had some success in. Do you get the impression he's looking forward to being back in this building a little bit, maybe get going some?"
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "I do. I definitely do. Just kind of routine, being able to find that rhythm of being back here and seeing things. He watched the ball go in the basket a few times in this building, so just being able to see that and feel that will be very good."
+        }
+      ],
+      "start_seconds": 137,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on Michael Porter Jr returning to the arena: He watched the ball go in the basket a few times in this building, so just being able to see that and feel that will be very good.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Michael Porter Jr."
+        ],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley comments on Michael Porter Jr. returning to the arena where he previously experienced success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified reporter",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "02:40",
+      "summary_phrase": "Jamahl Mosley on necessary improvements for the Pelicans",
+      "names_mentioned": [],
+      "excerpt": "rebounding, by far rebounding. They crushed us on the glass",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "We were here just a couple of weeks ago, as you well know. What do you remember about that game, and obviously hard-fought, but some of the things that need to improve on your end?"
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "Rebounding, by far rebounding. They crushed us on the glass and I think we just got to make sure that we're holding the paint down. But now they've changed the style of play a little bit more, they're shooting more threes, they're still rebounding just the same, but less points in the paint and more trying to get up more threes in transition. So we've got to make sure that we're flying to shooters, closing to chest, making sure guys aren't getting blow-bys so we keep ourselves out of rotations as much as possible."
+        }
+      ],
+      "start_seconds": 160,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the keys to tonight: Rebounding, by far rebounding. They crushed us on the glass and I think we just got to make sure that we are holding the paint down.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley identifies rebounding and defensive rotations as key areas for improvement against the Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified speaker",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "03:16",
+      "summary_phrase": "Jamahl Mosley on the trade of a former player",
+      "names_mentioned": [
+        "Mike"
+      ],
+      "excerpt": "no one likes to be traded, no one likes to be moved",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "I wanted to go back to Mike after the trade, given everything how it all transpired. He was more or less disappointed in the trade. From just your short time with him over the past few weeks, do you get the sense that there's some unfinished business with him or just that he may have a grudge with the Nets to some degree like that?"
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "No, no. I don't I don't get that feel at all. No one likes to be traded, no one likes to be moved. You develop your roots somewhere, you're with a team, you've developed chemistry, you've gone through training camp, all those things are a real thing. There are real feelings, there's real emotions behind it, but also understanding it's part of the business. But I don't sense any grudge at all. I just sense that he established himself here, and being moved never feels good for anyone, but I don't see that grudge at all."
+        }
+      ],
+      "start_seconds": 196,
+      "end_seconds": 258,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Jamahl Mosley on Michael Porter Jr following the trade: No one likes to be traded, no one likes to be moved. There are real feelings, there is real emotions behind it, but also understanding it is part of the business.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Michael Porter Jr."
+        ],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Jamahl Mosley addresses whether Michael Porter Jr. holds a grudge against the Nets following his recent trade.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "vSo0jC88PLI",
+  "url": "https://www.youtube.com/watch?v=vSo0jC88PLI",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-26T21:36:04Z",
+  "duration_seconds": 293,
+  "processed_at": "2026-12-27T01:26:37Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false
+}
