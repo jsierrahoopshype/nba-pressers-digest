@@ -1,0 +1,262 @@
+{
+  "video_title": "Dusty May Postgame After Mavericks’ 117-109 Win vs. Suns",
+  "speakers_seen": [
+    "Dusty May"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:43",
+      "summary_phrase": "Dusty May on the Mavericks' need to improve ball security",
+      "names_mentioned": [],
+      "excerpt": "for us to turn a corner and become a championship-level basketball team we have to take care of the ball",
+      "quote": "For us to turn a corner and become a championship-level basketball team we have to take care of the ball much better than we have been as of late, and so that's the next rabbit that we have to chase.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Dusty May says the Mavericks must improve their ball security to reach a championship level, calling it the next rabbit they have to chase.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the team's need to improve ball security to reach a championship level.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "01:23",
+      "summary_phrase": "Dusty May on the decision to rest Dereck Lively II",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "I don't think any of us felt great about having to rest Dereck Lively II for the first four minutes",
+      "quote": "I don't think any of us felt great about having to rest Dereck Lively II for the first four minutes of the fourth quarter, but we felt like if we were going to win down the stretch he had to have some juice left.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 100,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May explains the decision to rest Dereck Lively II early in the fourth quarter, noting they needed him to have juice for the final stretch.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dusty May explains the decision to rest Dereck Lively II during the fourth quarter to ensure he had energy for the end of the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "02:07",
+      "summary_phrase": "Dusty May on Dereck Lively II's decision-making and trust",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "his trust and belief in his teammates are next level",
+      "quote": "I thought his decision-making was a little bit loose early with the turnovers, but I thought his decision-making down the stretch, his trust and belief in his teammates are next level. You look at the shots he's creating, they're putting two on him and he's making the right play every single possession.",
+      "text_blocks": [],
+      "start_seconds": 127,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dusty May praises Dereck Lively II for his growth in decision-making and trust, noting that he is making the right play every possession when defenses put two on him.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dusty May evaluates the decision-making and playmaking ability of Dereck Lively II during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "03:45",
+      "summary_phrase": "Dusty May on the improvement of the Mavericks' bench",
+      "names_mentioned": [
+        "Dereck Lively II",
+        "Kyrie Irving"
+      ],
+      "excerpt": "those non-Dereck Lively II minutes have improved drastically",
+      "quote": "Those non-Dereck Lively II minutes have improved drastically. We had two ball-handlers, actually three at one time, and had Dereck Lively II and Kyrie Irving playing with those three guards. So the playmaking and ball-handling we haven't had to rely on just Dereck Lively II or just Kyrie Irving because of the development of some of those young guys.",
+      "text_blocks": [],
+      "start_seconds": 225,
+      "end_seconds": 248,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May highlights the development of the Mavericks bench, noting that the team no longer has to rely solely on Dereck Lively II or Kyrie Irving for playmaking.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II",
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dusty May discusses the improved performance of the bench unit when Dereck Lively II and Kyrie Irving are on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "04:35",
+      "summary_phrase": "Dusty May on the team's reaction to Dereck Lively II's shot selection",
+      "names_mentioned": [
+        "Dereck Lively II",
+        "Dereck Lively II"
+      ],
+      "excerpt": "everyone in our entire party yelled at him as he was coming off the floor",
+      "quote": "I thought he had a really nice post-up on one of their guards late. But if you want to know how we felt about Dereck Lively II shooting the ball, he turned one down, drove in and tried to dump it off to Dereck Lively II, and I actually felt bad because everyone in our entire party yelled at him as he was coming off the floor to shoot the ball with some explosive attached before the ball.",
+      "text_blocks": [],
+      "start_seconds": 275,
+      "end_seconds": 305,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Dusty May admits the entire bench was yelling at a player to shoot the ball instead of passing to Dereck Lively II, saying he felt bad for the player who turned down the shot.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May describes the team's reaction to Dereck Lively II passing up an open shot opportunity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dusty May",
+      "timestamp": "05:37",
+      "summary_phrase": "Dusty May on Caleb Martin's defensive impact and toughness",
+      "names_mentioned": [
+        "Caleb Martin",
+        "Max"
+      ],
+      "excerpt": "he's made huge defensively, from a belief standpoint he gives us a lot of confidence",
+      "quote": "He's made huge defensively, from a belief standpoint he gives us a lot of confidence because of his toughness and intangibles. You see high-point rebounds late, he and Max and Dereck Lively II and those guys, just making whatever plays need to be made. He gets lost in the fight, he's so competitive that there's nothing that's going to distract him from trying to win.",
+      "text_blocks": [],
+      "start_seconds": 337,
+      "end_seconds": 362,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dusty May credits Caleb Martin for his toughness and intangibles, saying he gets lost in the fight and is completely focused on winning.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb Martin",
+          "Max Strus",
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dusty May praises the defensive impact and competitive nature of Caleb Martin.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dusty May",
+      "timestamp": "06:26",
+      "summary_phrase": "Dusty May on Caleb Martin's defensive versatility and effort",
+      "names_mentioned": [
+        "Caleb Martin",
+        "Devin Booker",
+        "Gillespie"
+      ],
+      "excerpt": "he's a great individual defender and he's a great team defender",
+      "quote": "He's a great individual defender and he's a great team defender. Devin Booker had got loose on one pin-down angle and just kept making it over and over and over, and I thought he did a good job of camouflaging his coverage and taking away that shot. I thought when he guarded Gillespie on the live, it was much more difficult on Gillespie when Caleb Martin was on him.",
+      "text_blocks": [],
+      "start_seconds": 386,
+      "end_seconds": 413,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May praises Caleb Martin for his defensive versatility, specifically noting how he adjusted his coverage to contain Devin Booker.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb Martin",
+          "Devin Booker",
+          "Gillespie"
+        ],
+        "teams": [
+          "DAL",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dusty May details Caleb Martin's defensive versatility in guarding Devin Booker and Gillespie.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "oja2mC7i8c0",
+  "url": "https://www.youtube.com/watch?v=oja2mC7i8c0",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-27T04:06:14Z",
+  "duration_seconds": 503,
+  "processed_at": "2026-12-27T04:27:43Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

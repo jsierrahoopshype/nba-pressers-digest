@@ -12,7 +12,15 @@ From: [Hawks vs. Hornets Postgame Press Conference: Dyson Daniels](https://www.y
 
 <small>[Clip it](presserclips://clip?v=y_NRc8f8bn8&t=199&q=6) · [Send to Slack](presserclips://clip?v=y_NRc8f8bn8&t=199&q=6&slack=1)</small>
 
-**2. Dennis Schröder — "Defensively, what he gave us the last 10 games, he's been phenomenal. I think he deserve to be All-Star." — Dennis Schröder praises Zion Williamson's recent defensive performance** [00:19](https://www.youtube.com/watch?v=f12BXEGGBBM&t=19s)
+**2. Cooper Flagg — "Getting better all throughout the year, every single day showing up with a positive attitude." — Cooper Flagg on the team's progress without Kyrie Irving** [01:56](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=116s)
+
+Cooper Flagg: "Getting better all throughout the year, every single day showing up with a positive attitude and working really hard and coming together. Obviously it sucks not having **Kyrie** for a period of time, but he'll be back and we're just trying to hold down the fort right now, continue to get better and continue to get wins."
+
+[https://www.youtube.com/watch?v=ehXc8gFS7VE&t=116s](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=116s)
+
+From: [Cooper Flagg Postgame After 41 Points, 15 Assists \| Mavericks vs. Suns](https://www.youtube.com/watch?v=ehXc8gFS7VE) · *Dallas Mavericks*
+
+**3. Dennis Schröder — "Defensively, what he gave us the last 10 games, he's been phenomenal. I think he deserve to be All-Star." — Dennis Schröder praises Zion Williamson's recent defensive performance** [00:19](https://www.youtube.com/watch?v=f12BXEGGBBM&t=19s)
 
 Dennis Schröder: "Defensively, what he gave us the last 10 games, he's been phenomenal. I think he deserve to be All-Star as well, how he been playing on the defensive side and offensive side."
 
@@ -22,7 +30,7 @@ From: [Dennis Schröder Talks About Resiliency in Win vs. Hawks \| 12/26/2026](h
 
 <small>[Clip it](presserclips://clip?v=f12BXEGGBBM&t=19&q=2) · [Send to Slack](presserclips://clip?v=f12BXEGGBBM&t=19&q=2&slack=1)</small>
 
-**3. RJ Barrett — "I think it shows you that you're in a good direction. We played a lot better today" — RJ Barrett on the frustration of losing despite competitive effort** [01:49](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=109s)
+**4. RJ Barrett — "I think it shows you that you're in a good direction. We played a lot better today" — RJ Barrett on the frustration of losing despite competitive effort** [01:49](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=109s)
 
 RJ Barrett: "Definitely frustrating, but I think it shows you that you're in a good direction. We played a lot better today than our last game. But at the end of the day, man, that's it's annoying. We're up 13 in the second, I have a stupid foul, then we're up 10. You know, those three points, I know it doesn't might not seem like much to people watching, but those three points give them a little confidence going into the break. And then they come out in the third and start like like they did. So, although you can say it's frustrating, but we put ourselves in more than good enough position to win this game, so we got to just be able to close that out."
 
@@ -32,7 +40,7 @@ From: [RJ Barrett \| Post Game at Magic \| December 26, 2026](https://www.youtub
 
 <small>[Clip it](presserclips://clip?v=IIHW9kjIdx4&t=109&q=3) · [Send to Slack](presserclips://clip?v=IIHW9kjIdx4&t=109&q=3&slack=1)</small>
 
-**4. Aaron Nesmith — "Teams are double teaming him every time he's getting the ball." — Pascal Siakam's playmaking and handling double teams** [06:46](https://www.youtube.com/watch?v=28cZCmR-rQQ&t=406s)
+**5. Aaron Nesmith — "Teams are double teaming him every time he's getting the ball." — Pascal Siakam's playmaking and handling double teams** [06:46](https://www.youtube.com/watch?v=28cZCmR-rQQ&t=406s)
 
 Aaron Nesmith: "Teams are double teaming him every time he's getting the ball, so he's just making the right reads and playing proper good basketball."
 
@@ -42,7 +50,7 @@ From: [Rick Carlisle, Johnny Furphy and Aaron Nesmith Discuss Win Over Jazz \| P
 
 <small>[Clip it](presserclips://clip?v=28cZCmR-rQQ&t=406&q=8) · [Send to Slack](presserclips://clip?v=28cZCmR-rQQ&t=406&q=8&slack=1)</small>
 
-**5. Jamal Cain — "we know we are a defensive team, the size and the length we have" — Jamal Cain emphasizes the team's defensive identity and length** [06:21](https://www.youtube.com/watch?v=A5Qf0LDY470&t=381s)
+**6. Jamal Cain — "we know we are a defensive team, the size and the length we have" — Jamal Cain emphasizes the team's defensive identity and length** [06:21](https://www.youtube.com/watch?v=A5Qf0LDY470&t=381s)
 
 Jamal Cain: "We know we are a defensive team, the size and the length we have, like guys like **Anthony Black** that can disrupt the ball, speed guys up, that is something we pride ourselves on and that is something we talked about before the game started. We knew we had a slow start in the first half, but second half told the rest of the story, man. We picked up our energy and we counted on one another, we believed in what we can do and that was the outcome."
 
@@ -52,7 +60,7 @@ From: [POSTGAME SOUND: TORONTO RAPTORS VS. ORLANDO MAGIC \| COACH SWEENEY, JAMAL
 
 <small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=381&q=10) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=381&q=10&slack=1)</small>
 
-**6. Anthony Black — "since I have been here, defense has kind of been what we hung our hats on" — Anthony Black on the team's defensive identity and transition play** [07:05](https://www.youtube.com/watch?v=A5Qf0LDY470&t=425s)
+**7. Anthony Black — "since I have been here, defense has kind of been what we hung our hats on" — Anthony Black on the team's defensive identity and transition play** [07:05](https://www.youtube.com/watch?v=A5Qf0LDY470&t=425s)
 
 Anthony Black: "Since I have been here, defense has kind of been what we hung our hats on, no matter who is in, who is out. I think today is just a good example of that, just because of the runs that allows us to make. We are a good transition team, we shoot the ball pretty well from the three, so when we get stops and we are able to run and create easy looks, I think that is how you build momentum throughout a game."
 
@@ -62,7 +70,7 @@ From: [POSTGAME SOUND: TORONTO RAPTORS VS. ORLANDO MAGIC \| COACH SWEENEY, JAMAL
 
 <small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=425&q=11) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=425&q=11&slack=1)</small>
 
-**7. Alex Sarr — "I feel like we have times during the first 30 games where we always have one big out there." — Alex Sarr on the impact of playing as the lone big** [06:21](https://www.youtube.com/watch?v=drZTOSVNATA&t=381s)
+**8. Alex Sarr — "I feel like we have times during the first 30 games where we always have one big out there." — Alex Sarr on the impact of playing as the lone big** [06:21](https://www.youtube.com/watch?v=drZTOSVNATA&t=381s)
 
 Alex Sarr: "I feel like we have times during the first 30 games where we always have one big out there, so the whole team is used to that. Just us being with four guards and one big, so you know it has been working pretty well for us."
 
@@ -71,6 +79,16 @@ Alex Sarr: "I feel like we have times during the first 30 games where we always 
 From: [Media Availability: Coach Caporn and Alex Sarr \| 12.26.26](https://www.youtube.com/watch?v=drZTOSVNATA) · *Washington Wizards*
 
 <small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=381&q=9) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=381&q=9&slack=1)</small>
+
+**9. Johnny Furphy — "I'm just trying to come in and bring as much energy as I can." — Johnny Furphy's focus on bringing energy off the bench** [04:54](https://www.youtube.com/watch?v=28cZCmR-rQQ&t=294s)
+
+Johnny Furphy: "I'm just trying to come in and bring as much energy as I can. Rebound, run, that's what I did."
+
+[https://www.youtube.com/watch?v=28cZCmR-rQQ&t=294s](https://www.youtube.com/watch?v=28cZCmR-rQQ&t=294s)
+
+From: [Rick Carlisle, Johnny Furphy and Aaron Nesmith Discuss Win Over Jazz \| Postgame Media Availability](https://www.youtube.com/watch?v=28cZCmR-rQQ) · *Indiana Pacers*
+
+<small>[Clip it](presserclips://clip?v=28cZCmR-rQQ&t=294&q=5) · [Send to Slack](presserclips://clip?v=28cZCmR-rQQ&t=294&q=5&slack=1)</small>
 
 ---
 
@@ -486,6 +504,74 @@ Alex Sarr: "I think we have obviously a very talented young core, you know each 
 
 ---
 
+## Cooper Flagg Postgame After 41 Points, 15 Assists | Mavericks vs. Suns — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=ehXc8gFS7VE](https://www.youtube.com/watch?v=ehXc8gFS7VE)
+
+_Speakers identified: Cooper Flagg_
+
+**1. Cooper Flagg — "Just using the gravity, letting the defense collapse and making the right play and guys are knocking down shots." — Cooper Flagg on the Mavericks' offensive strategy and ball movement** [00:24](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=24s)
+
+Cooper Flagg: "Just using the gravity, letting the defense collapse and making the right play and guys are knocking down shots. When guys make shots, it helps out."
+
+[https://www.youtube.com/watch?v=ehXc8gFS7VE&t=24s](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=24s)
+
+**2. Cooper Flagg — "We didn't flinch, we didn't back down. We actually came together more and brought more energy." — Cooper Flagg on the team's composure during double-digit deficits** [00:38](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=38s)
+
+Cooper Flagg: "We didn't flinch, we didn't back down. We actually came together more and brought more energy. I'm proud of the way the guys responded when they had gone on a run."
+
+[https://www.youtube.com/watch?v=ehXc8gFS7VE&t=38s](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=38s)
+
+**3. Cooper Flagg — "Caleb stepped up in a big way down the stretch and we need guys like that to step up." — Cooper Flagg praises Caleb's performance in the fourth quarter** [00:58](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=58s)
+
+Cooper Flagg: "**Caleb** stepped up in a big way down the stretch and we need guys like that to step up each and every night and make those plays. It was great by **Caleb** to just stay poised, stay confident, and stay ready."
+
+[https://www.youtube.com/watch?v=ehXc8gFS7VE&t=58s](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=58s)
+
+**4. Cooper Flagg — "We've been just getting better and better and we're going to continue to work." — Cooper Flagg on the team's resilience and growth** [01:15](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=75s)
+
+Cooper Flagg: "We came together when everything went on runs, we got tougher, stronger, played with more energy and responded well. We've been just getting better and better and we're going to continue to work. There will be ups and downs, but we're trying to stay level-headed through everything and continue to get better every single day."
+
+[https://www.youtube.com/watch?v=ehXc8gFS7VE&t=75s](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=75s)
+
+**5. Cooper Flagg — "Just collapsing more and more, sending more people, trying to flood the gaps." — Cooper Flagg on the team's defensive adjustments** [01:38](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=98s)
+
+Cooper Flagg: "Just collapsing more and more, sending more people, trying to flood the gaps. Just trusting my guys and letting them make plays has been helping me."
+
+[https://www.youtube.com/watch?v=ehXc8gFS7VE&t=98s](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=98s)
+
+**6. Cooper Flagg — "Getting better all throughout the year, every single day showing up with a positive attitude." — Cooper Flagg on the team's progress without Kyrie Irving** [01:56](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=116s)
+
+Cooper Flagg: "Getting better all throughout the year, every single day showing up with a positive attitude and working really hard and coming together. Obviously it sucks not having **Kyrie** for a period of time, but he'll be back and we're just trying to hold down the fort right now, continue to get better and continue to get wins."
+
+[https://www.youtube.com/watch?v=ehXc8gFS7VE&t=116s](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=116s)
+
+**7. Cooper Flagg — "Just guys coming together, trusting each other to make plays down the stretch." — Cooper Flagg on the team's ability to close out games** [02:18](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=138s)
+
+Cooper Flagg: "Just guys coming together, trusting each other to make plays down the stretch and also getting stops and rebounds. I thought down the stretch we did a good job of just securing the rebound after one shot and not letting them get second-chance points."
+
+[https://www.youtube.com/watch?v=ehXc8gFS7VE&t=138s](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=138s)
+
+**8. Cooper Flagg — "Having each other's backs no matter what, good, bad, in between." — Cooper Flagg on the importance of team communication** [02:40](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=160s)
+
+Cooper Flagg: "Having each other's backs no matter what, good, bad, in between. Knowing when teams do go on runs, we have to talk even more. So just continue to raise the level of communication, having each other's backs and no matter what, just know that you're looking out for the guy next to you and they're looking out for you."
+
+[https://www.youtube.com/watch?v=ehXc8gFS7VE&t=160s](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=160s)
+
+**9. Cooper Flagg — "I think me and Gaff have developed more and more of a relationship as we play together." — Cooper Flagg on his development as a playmaker** [03:05](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=185s)
+
+Cooper Flagg: "I was never really a lob thrower, but I did a little bit at Duke. It was a different way. I was more of a roller and then I was throwing lobs to the big from more of a four position. Now, just handling more in pick-and-roll, I think me and Gaff have developed more and more of a relationship as we play together. I love playing with him because I can pretty much throw it anywhere up there and I know he's going to go get it. It's been fun to learn with him, **Rez**, **Musa**, some of these guys, just learning how to throw those lobs and how that can help me out."
+
+[https://www.youtube.com/watch?v=ehXc8gFS7VE&t=185s](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=185s)
+
+**10. Cooper Flagg — "Six turnovers is still too high. I want to keep working on that." — Cooper Flagg on his turnover management and growth** [03:58](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=238s)
+
+Cooper Flagg: "Six turnovers is still too high. I want to keep working on that and obviously some of them are hard to control. But yeah, I think just being confident and comfortable with my skills and what I can do and just trusting my instincts a lot of the time and letting that kind of take over and make the right plays. I think I've grown a lot, there's still obviously so much room to grow and continue to get better, but I'm excited to just keep going, keep working, keep getting better."
+
+[https://www.youtube.com/watch?v=ehXc8gFS7VE&t=238s](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=238s)
+
+---
+
 ## Dennis Schröder Talks About Resiliency in Win vs. Hawks | 12/26/2026 — *Charlotte Hornets*
 
 Source: [https://www.youtube.com/watch?v=f12BXEGGBBM](https://www.youtube.com/watch?v=f12BXEGGBBM)
@@ -539,6 +625,56 @@ Dennis Schröder: "He's a shooter, man. In the shootaround we work on it, and we
 [https://www.youtube.com/watch?v=f12BXEGGBBM&t=152s](https://www.youtube.com/watch?v=f12BXEGGBBM&t=152s)
 
 <small>[Clip it](presserclips://clip?v=f12BXEGGBBM&t=152&q=6) · [Send to Slack](presserclips://clip?v=f12BXEGGBBM&t=152&q=6&slack=1)</small>
+
+---
+
+## Dusty May Postgame After Mavericks’ 117-109 Win vs. Suns — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=oja2mC7i8c0](https://www.youtube.com/watch?v=oja2mC7i8c0)
+
+_Speakers identified: Dusty May_
+
+**1. Dusty May — "for us to turn a corner and become a championship-level basketball team we have to take care of the ball" — Dusty May on the Mavericks' need to improve ball security** [00:43](https://www.youtube.com/watch?v=oja2mC7i8c0&t=43s)
+
+Dusty May: "For us to turn a corner and become a championship-level basketball team we have to take care of the ball much better than we have been as of late, and so that's the next rabbit that we have to chase."
+
+[https://www.youtube.com/watch?v=oja2mC7i8c0&t=43s](https://www.youtube.com/watch?v=oja2mC7i8c0&t=43s)
+
+**2. Dusty May — "I don't think any of us felt great about having to rest Dereck Lively II for the first four minutes" — Dusty May on the decision to rest Dereck Lively II** [01:23](https://www.youtube.com/watch?v=oja2mC7i8c0&t=83s)
+
+Dusty May: "I don't think any of us felt great about having to rest **Dereck Lively II** for the first four minutes of the fourth quarter, but we felt like if we were going to win down the stretch he had to have some juice left."
+
+[https://www.youtube.com/watch?v=oja2mC7i8c0&t=83s](https://www.youtube.com/watch?v=oja2mC7i8c0&t=83s)
+
+**3. Dusty May — "his trust and belief in his teammates are next level" — Dusty May on Dereck Lively II's decision-making and trust** [02:07](https://www.youtube.com/watch?v=oja2mC7i8c0&t=127s)
+
+Dusty May: "I thought his decision-making was a little bit loose early with the turnovers, but I thought his decision-making down the stretch, his trust and belief in his teammates are next level. You look at the shots he's creating, they're putting two on him and he's making the right play every single possession."
+
+[https://www.youtube.com/watch?v=oja2mC7i8c0&t=127s](https://www.youtube.com/watch?v=oja2mC7i8c0&t=127s)
+
+**4. Dusty May — "those non-Dereck Lively II minutes have improved drastically" — Dusty May on the improvement of the Mavericks' bench** [03:45](https://www.youtube.com/watch?v=oja2mC7i8c0&t=225s)
+
+Dusty May: "Those non-**Dereck Lively II** minutes have improved drastically. We had two ball-handlers, actually three at one time, and had **Dereck Lively II** and **Kyrie Irving** playing with those three guards. So the playmaking and ball-handling we haven't had to rely on just **Dereck Lively II** or just **Kyrie Irving** because of the development of some of those young guys."
+
+[https://www.youtube.com/watch?v=oja2mC7i8c0&t=225s](https://www.youtube.com/watch?v=oja2mC7i8c0&t=225s)
+
+**5. Dusty May — "everyone in our entire party yelled at him as he was coming off the floor" — Dusty May on the team's reaction to Dereck Lively II's shot selection** [04:35](https://www.youtube.com/watch?v=oja2mC7i8c0&t=275s)
+
+Dusty May: "I thought he had a really nice post-up on one of their guards late. But if you want to know how we felt about **Dereck Lively II** shooting the ball, he turned one down, drove in and tried to dump it off to **Dereck Lively II**, and I actually felt bad because everyone in our entire party yelled at him as he was coming off the floor to shoot the ball with some explosive attached before the ball."
+
+[https://www.youtube.com/watch?v=oja2mC7i8c0&t=275s](https://www.youtube.com/watch?v=oja2mC7i8c0&t=275s)
+
+**6. Dusty May — "he's made huge defensively, from a belief standpoint he gives us a lot of confidence" — Dusty May on Caleb Martin's defensive impact and toughness** [05:37](https://www.youtube.com/watch?v=oja2mC7i8c0&t=337s)
+
+Dusty May: "He's made huge defensively, from a belief standpoint he gives us a lot of confidence because of his toughness and intangibles. You see high-point rebounds late, he and **Max** and Dereck Lively II and those guys, just making whatever plays need to be made. He gets lost in the fight, he's so competitive that there's nothing that's going to distract him from trying to win."
+
+[https://www.youtube.com/watch?v=oja2mC7i8c0&t=337s](https://www.youtube.com/watch?v=oja2mC7i8c0&t=337s)
+
+**7. Dusty May — "he's a great individual defender and he's a great team defender" — Dusty May on Caleb Martin's defensive versatility and effort** [06:26](https://www.youtube.com/watch?v=oja2mC7i8c0&t=386s)
+
+Dusty May: "He's a great individual defender and he's a great team defender. **Devin Booker** had got loose on one pin-down angle and just kept making it over and over and over, and I thought he did a good job of camouflaging his coverage and taking away that shot. I thought when he guarded **Gillespie** on the live, it was much more difficult on **Gillespie** when **Caleb Martin** was on him."
+
+[https://www.youtube.com/watch?v=oja2mC7i8c0&t=386s](https://www.youtube.com/watch?v=oja2mC7i8c0&t=386s)
 
 ---
 
