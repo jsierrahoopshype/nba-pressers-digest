@@ -20,7 +20,7 @@
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "Tuomas Iisalo on Taylor Hendricks playing the five: He has put himself in a really good spot, playing a new position this year and doing a tremendous job. He is consistently punishing the defense inside.",
+      "social_post": "Tuomas Iisalo praises Taylor Hendricks for his development at the five spot, noting his ability to punish defenses inside and knock down shots from the outside.",
       "team": "Memphis Grizzlies",
       "structured": {
         "speaker_role": "coach",
@@ -31,7 +31,7 @@
           "MEM"
         ],
         "topics": [],
-        "context": "Head coach Tuomas Iisalo discusses Taylor Hendricks' performance and his transition to playing the five-man position.",
+        "context": "Coach Tuomas Iisalo discusses the recent performance and positional development of Taylor Hendricks.",
         "best": false,
         "prompt": "47544341"
       }
@@ -39,18 +39,18 @@
     {
       "rank": 2,
       "speaker": "Tuomas Iisalo",
-      "timestamp": "01:14",
-      "summary_phrase": "The team's philosophy on bench scoring and roster depth",
+      "timestamp": "01:13",
+      "summary_phrase": "The team's philosophy on roster depth and bench scoring",
       "names_mentioned": [],
-      "excerpt": "we are just trying to play as good of a basketball as we can for all of",
-      "quote": "We don't think about it like that. The starters always get celebrated and it's a big thing. I know, a very long, long time ago I also used to play and it was a big thing already. Now as I've coached over the last 10 years, developed a little bit more perspective and we are just trying to play as good of a basketball as we can for all of the 240 minutes within a game. We have tremendous trust in everybody that goes on the court. The guys have tremendous trust for each other and on what we are doing.",
+      "excerpt": "we are just trying to play as good of a basketball as we can for all of the 240 minutes",
+      "quote": "We don't think about it like that. The starters always get celebrated and it is a big thing. I know, a long, long time ago, I also used to play and it was a big thing already, but now as I have coached over the last 10 years, I developed a little bit more perspective and we are just trying to play as good of a basketball as we can for all of the 240 minutes within a game and we have tremendous trust in everybody that goes on the court. The guys have tremendous trust for each other and on what we are doing and we just try to put the guys into positions where they can succeed.",
       "text_blocks": [],
-      "start_seconds": 74,
-      "end_seconds": 113,
+      "start_seconds": 73,
+      "end_seconds": 119,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Tuomas Iisalo on bench production: We are just trying to play as good of a basketball as we can for all of the 240 minutes within a game. We have tremendous trust in everybody that goes on the court.",
+      "social_post": "Tuomas Iisalo on his coaching philosophy regarding rotation depth: We try to play as good of a basketball as we can for all of the 240 minutes within a game.",
       "team": "Memphis Grizzlies",
       "structured": {
         "speaker_role": "coach",
@@ -59,7 +59,7 @@
           "MEM"
         ],
         "topics": [],
-        "context": "Tuomas Iisalo explains the team's philosophy regarding bench depth and trust in all players on the roster.",
+        "context": "Coach Tuomas Iisalo explains the team philosophy regarding roster depth and trust in all players.",
         "best": false,
         "prompt": "47544341"
       }
@@ -68,17 +68,17 @@
       "rank": 3,
       "speaker": "Tuomas Iisalo",
       "timestamp": "02:12",
-      "summary_phrase": "The team's commitment to internal logic over narrative-based offense",
+      "summary_phrase": "The team's commitment to playing the right way over individual narratives",
       "names_mentioned": [],
-      "excerpt": "our guys do really well, they respect the inner logic of the game",
-      "quote": "What our guys do really well, they respect the inner logic of the game. So whatever the game calls for, who is open, who has the best matchup, the guys go to that. They don't go with the narrative-based attack where, okay, this guy is the biggest name so he should be taking the most shots. We go to the options that make the most sense in that moment and I think that's a big part of why we've succeeded.",
+      "excerpt": "they respect the inner logic of the game, so whatever the game calls for, the guys go to that",
+      "quote": "What our guys do really well, they respect the inner logic of the game, so whatever the game calls for, who is open, who has the best matchup, the guys go to that. They don't go with the narrative-based attack where, okay, this guy is the biggest name so he should be taking the most shots, but we go to the options that make the most sense in that moment and I think that is a big part of why we have succeeded.",
       "text_blocks": [],
       "start_seconds": 132,
-      "end_seconds": 163,
+      "end_seconds": 164,
       "speaker_confidence": "named",
-      "news_score": 7,
-      "social_score": 5,
-      "social_post": "Tuomas Iisalo on his team's offensive philosophy: We don't go with the narrative based attack where this guy is the biggest name so he should be taking the most shots. We go to the options that make the most sense in that moment.",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo says his team avoids a narrative based attack where the biggest name takes the most shots, preferring to go to the options that make the most sense in that moment.",
       "team": "Memphis Grizzlies",
       "structured": {
         "speaker_role": "coach",
@@ -87,7 +87,7 @@
           "MEM"
         ],
         "topics": [],
-        "context": "Tuomas Iisalo describes the team's offensive approach of prioritizing the best matchup over individual player narratives.",
+        "context": "Coach Tuomas Iisalo describes the team's approach to offensive decision-making based on game logic rather than individual status.",
         "best": false,
         "prompt": "47544341"
       }
@@ -96,19 +96,19 @@
       "rank": 4,
       "speaker": "Tuomas Iisalo",
       "timestamp": "02:45",
-      "summary_phrase": "Factors contributing to Cedric's growth in his second season",
+      "summary_phrase": "Cedric's growth and development from his rookie season",
       "names_mentioned": [
         "Cedric"
       ],
-      "excerpt": "it's a combination of many things, spending time in the deep end too",
-      "quote": "It's a combination of many things, spending time in the deep end too, which I mean his teammates and the coaching staff, we try to push him every day and also give him challenges because he wants to be great. He really wants to be great and he is really willing to work for it. He is ready to do the work for that and because of this, I think he is making those strides. The difficulty is the struggle that he faces on a daily basis, whether it's in practices or in games, I think that's what's driving him.",
+      "excerpt": "he really wants to be great and he is really willing to work for it",
+      "quote": "It is a combination of many things, spending time in the deep end too, which I mean his teammates and the coaching staff, we try to push him every day and also give him challenges because he wants to be great. He really wants to be great and he is really willing to work for it. He is ready to do the work for that and because of this, I think he is making those strides. The difficulties, the struggle that he faces on a daily basis, whether it is in practices or in games, I think that is what is driving him.",
       "text_blocks": [],
       "start_seconds": 165,
-      "end_seconds": 203,
+      "end_seconds": 205,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "Tuomas Iisalo on Cedric's development: He really wants to be great and he is really willing to work for it. The difficulty is the struggle that he faces on a daily basis, I think that is what is driving him.",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo on the development of his younger players: The difficulties and the struggle that he faces on a daily basis is what is driving him.",
       "team": "Memphis Grizzlies",
       "structured": {
         "speaker_role": "coach",
@@ -119,13 +119,41 @@
           "MEM"
         ],
         "topics": [],
-        "context": "Tuomas Iisalo discusses the factors contributing to the growth and development of Cedric in his second season.",
+        "context": "Coach Tuomas Iisalo comments on the growth and work ethic of Cedric.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
       "rank": 5,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "05:15",
+      "summary_phrase": "The philosophy of building player confidence through challenges",
+      "names_mentioned": [],
+      "excerpt": "I never believed that a coach or someone else can give a guy confidence",
+      "quote": "I never believed that a coach or someone else can give a guy confidence. We can put him in situations where he can earn it by himself and that is what we try to do in those practices and the idea is to challenge him in all of those different ways to further his development within the team and that is what I mean with the deep end, that it is a very uncomfortable place, but beautiful things grow there.",
+      "text_blocks": [],
+      "start_seconds": 315,
+      "end_seconds": 346,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo on building player confidence: I never believed that a coach can give a guy confidence. We can put him in situations where he can earn it by himself.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Coach Tuomas Iisalo shares his philosophy on how players earn confidence through challenging situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
       "speaker": "Tuomas Iisalo",
       "timestamp": "05:43",
       "summary_phrase": "Cam Spencer's evolution from shooter to playmaker",
@@ -137,7 +165,7 @@
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
-          "text": "He came to the league as a shooter and now he is kind of a four-general playmaker."
+          "text": "He came to the league as a shooter and now he is kind of a floor general, playmaker."
         },
         {
           "speaker": "Tuomas Iisalo",
@@ -153,8 +181,8 @@
       "end_seconds": 388,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 4,
-      "social_post": "Tuomas Iisalo on Cam Spencer: People don't understand what type of athleticism he has. He has excellent coordination, just great hand eye coordination. You should see him golf.",
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo on Cam Spencer's evolution into a playmaker: People do not understand how high his athleticism is. He has excellent coordination, just great hand eye coordination. You should see him golf.",
       "team": "Memphis Grizzlies",
       "structured": {
         "speaker_role": "coach",
@@ -165,39 +193,7 @@
           "MEM"
         ],
         "topics": [],
-        "context": "Tuomas Iisalo responds to a question about Cam Spencer's development from a shooter into a playmaker.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 6,
-      "speaker": "Tuomas Iisalo",
-      "timestamp": "07:32",
-      "summary_phrase": "Managing Cam Spencer's competitiveness and team-first mentality",
-      "names_mentioned": [
-        "Cam Spencer"
-      ],
-      "excerpt": "he is very competitive and he also his mental level doesn't go down",
-      "quote": "He is very competitive and he also his mental level doesn't go down when he starts talking to other people, whether it's in the crowd or the opponent or the coach of the other team and that's who he is and I think it fuels him. At the same time, the things that are important for us is for him to keep everybody else organized. If he is focusing on that and not the next play, that's not the next winning play then, you know, then you're caught in the past and he has got to find a good balance.",
-      "text_blocks": [],
-      "start_seconds": 452,
-      "end_seconds": 490,
-      "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 5,
-      "social_post": "Tuomas Iisalo on Cam Spencer's trash talk: His mental level doesn't go down when he starts talking to other people, whether it is in the crowd or the opponent or the coach of the other team and that is who he is and I think it fuels him.",
-      "team": "Memphis Grizzlies",
-      "structured": {
-        "speaker_role": "coach",
-        "subjects": [
-          "Cam Spencer"
-        ],
-        "teams": [
-          "MEM"
-        ],
-        "topics": [],
-        "context": "Tuomas Iisalo discusses how Cam Spencer manages his competitiveness and the need to maintain focus on team-oriented plays.",
+        "context": "Coach Tuomas Iisalo discusses the evolution of Cam Spencer's skills and his work ethic.",
         "best": false,
         "prompt": "47544341"
       }
@@ -205,34 +201,52 @@
     {
       "rank": 7,
       "speaker": "Tuomas Iisalo",
+      "timestamp": "07:31",
+      "summary_phrase": "Managing Cam Spencer's competitiveness and team-first mentality",
+      "names_mentioned": [
+        "Cam Spencer"
+      ],
+      "excerpt": "he is very competitive and he also his mental level doesn't go down when he starts talking",
+      "quote": "He is very competitive and he also his mental level doesn't go down when he starts talking to other people, whether it is in the crowd or the opponent or the coach of the other team and that is who he is and I think it fuels him. At the same time, the things that are important for us is for him to keep everybody else organized. If he is focusing on that and not the next play, that is not the next winning play then, you know, then you are caught in the past and he has got to find a good balance which I do think he does.",
+      "text_blocks": [],
+      "start_seconds": 451,
+      "end_seconds": 493,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Tuomas Iisalo on Cam Spencer's fiery personality: He is very competitive and his mental level does not go down when he starts talking to other people, whether it is in the crowd or the opponent.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cam Spencer"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Coach Tuomas Iisalo talks about managing the competitive nature and focus of Cam Spencer.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Tuomas Iisalo",
       "timestamp": "09:13",
-      "summary_phrase": "Zack Edey's impact and defensive improvement this season",
+      "summary_phrase": "Zack Edey's impact and improvement this season",
       "names_mentioned": [
         "Zack Edey"
       ],
-      "excerpt": "So how do you see his improvement this season?",
-      "quote": "",
-      "text_blocks": [
-        {
-          "speaker": "Unidentified reporter",
-          "text": "Zack Edey has one of the best plus-minus stats in this season, huge impact on both ends of the floor."
-        },
-        {
-          "speaker": "Tuomas Iisalo",
-          "text": "So how do you see his improvement this season? Yeah, he has been incredibly impactful. I think if you look at the on-off splits, like you said, one of the absolute top players in the league. Just anchoring, he has gotten better defensively every year that I've coached him and in pick-and-roll defense, he is becoming more and more versatile. He can step out now on the perimeter also and feels very comfortable there guarding shooters coming off ball screens. He is an incredible defensive rebounder."
-        }
-      ],
-      "speakers": [
-        "Unidentified reporter",
-        "Tuomas Iisalo"
-      ],
-      "reporter_split": true,
+      "excerpt": "Zack Edey has one of the best plus-minus stats in this season, huge impact on both ends",
+      "quote": "He has been incredibly impactful. I think if you look at the on-off splits, like you said, one of the absolute top players in the league. Just anchoring, he has gotten better defensively every year that I have coached him and in pick-and-roll defense, he is becoming more and more versatile. He can step out now on the perimeter also and feels very comfortable there, guarding shooters coming off of ball screens. He is an incredible defensive rebounder. I think the opponent rebounds something like 23 percent or something against him on offensive boards and then we are I think two points better with him on the court also offensively because of his gravity and his rolls towards the rim.",
+      "text_blocks": [],
       "start_seconds": 553,
-      "end_seconds": 594,
+      "end_seconds": 599,
       "speaker_confidence": "named",
       "news_score": 7,
       "social_score": 3,
-      "social_post": "Tuomas Iisalo on Zack Edey: He has gotten better defensively every year. He can step out now on the perimeter also and feels very comfortable there guarding shooters coming off ball screens.",
+      "social_post": "Tuomas Iisalo calls Zack Edey one of the absolute top players in the league, highlighting his improved pick and roll defense and his ability to step out on the perimeter.",
       "team": "Memphis Grizzlies",
       "structured": {
         "speaker_role": "coach",
@@ -243,8 +257,8 @@
           "MEM"
         ],
         "topics": [],
-        "context": "Tuomas Iisalo evaluates Zack Edey's defensive improvements and his overall impact on the team this season.",
-        "best": false,
+        "context": "Coach Tuomas Iisalo highlights the defensive and offensive impact of Zack Edey this season.",
+        "best": true,
         "prompt": "47544341"
       }
     }
@@ -259,7 +273,7 @@
   "channel_team": "Memphis Grizzlies",
   "published": "2026-12-27T06:40:15Z",
   "duration_seconds": 688,
-  "processed_at": "2026-12-27T07:25:35Z",
+  "processed_at": "2026-12-27T07:28:55Z",
   "run_id": "2026-12-27-overnight",
   "is_one_off": false
 }
