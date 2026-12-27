@@ -1,0 +1,112 @@
+{
+  "video_title": "Head Coach Jordan Ott Postgame Media Availability | 12-26-26",
+  "speakers_seen": [
+    "Jordan Ott"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:09",
+      "summary_phrase": "Jordan Ott on defensive struggles and foul trouble",
+      "names_mentioned": [],
+      "excerpt": "we were in such a big hole foul trouble kind of took away some of our aggressiveness",
+      "quote": "I think a little in the end of the third quarter, and then obviously there in the fourth, a couple possessions down the stretch back and forth. We were in such a big hole foul trouble kind of took away some of our aggressiveness on that defensive side.",
+      "verbatim_original_language": "",
+      "start_seconds": 9,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott says foul trouble forced the Suns to play less aggressively on defense down the stretch in their loss.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Head coach Jordan Ott discusses the team's defensive struggles and foul trouble during the fourth quarter of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:36",
+      "summary_phrase": "Jordan Ott on Devin Booker's recent hot streak",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "it feels like every night on this streak he's had it going",
+      "quote": "Yeah, they're going again. It feels like every night on this streak he's had it going. Then they obviously had to send multiple bodies and he made the right play. He made the right play multiple times. We made a couple, missed a couple there in the stretch, but obviously defense are going to adjust to how he's playing and they were ultra-aggressive there down the stretch.",
+      "verbatim_original_language": "",
+      "start_seconds": 36,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jordan Ott on Devin Booker's recent hot streak: They are going to send multiple bodies at him and he made the right play multiple times.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Head coach Jordan Ott comments on Devin Booker's recent scoring performance and how opposing defenses are adjusting to him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Ott",
+      "timestamp": "01:01",
+      "summary_phrase": "Jordan Ott on defensive lapses and free throw disparity",
+      "names_mentioned": [],
+      "excerpt": "we rely always on our defense, 33 points in the fourth not good enough",
+      "quote": "Yeah, I mean we rely always on our defense. 33 points in the fourth not good enough. There's some some possessions we obviously wish we could have back. Put them to the free throw line way too much, 31 free throws. Credit to them, they're always on on the attack. Flags always on the attack, puts a ton of pressure on your defense, and we just weren't able to make the stops down the stretch.",
+      "verbatim_original_language": "",
+      "start_seconds": 61,
+      "end_seconds": 86,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott says allowing 33 points in the fourth quarter and sending the opponent to the free throw line 31 times was the difference in the game.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "De'Aaron Fox"
+        ],
+        "teams": [
+          "PHX",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Head coach Jordan Ott explains the team's defensive failures and the high number of free throws allowed to the opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "RADl0Z8YxtM",
+  "url": "https://www.youtube.com/watch?v=RADl0Z8YxtM",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-27T04:27:22Z",
+  "duration_seconds": 86,
+  "processed_at": "2026-12-27T04:53:38Z",
+  "run_id": "2026-12-27-overnight",
+  "is_one_off": false
+}

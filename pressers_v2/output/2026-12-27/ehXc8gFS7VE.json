@@ -18,7 +18,7 @@
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Cooper Flagg on the Mavericks offensive philosophy: Just using the gravity, letting the defense collapse and making the right play and guys are knocking down shots. When guys make shots, it helps out.",
+      "social_post": "Cooper Flagg on the Mavericks offensive flow: Just using the gravity, letting the defense collapse and making the right play and guys are knocking down shots.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
@@ -28,7 +28,7 @@
           "PHX"
         ],
         "topics": [],
-        "context": "Cooper Flagg discusses the Mavericks offensive strategy and ball movement after a game against the Suns.",
+        "context": "Cooper Flagg discusses the Mavericks' offensive strategy and ball movement during his postgame media availability.",
         "best": false,
         "prompt": "47544341"
       }
@@ -37,26 +37,27 @@
       "rank": 2,
       "speaker": "Cooper Flagg",
       "timestamp": "00:38",
-      "summary_phrase": "Cooper Flagg on the team's composure during double-digit deficits",
+      "summary_phrase": "Cooper Flagg on team resilience after falling behind by double digits",
       "names_mentioned": [],
       "excerpt": "We didn't flinch, we didn't back down. We actually came together more and brought more energy.",
-      "quote": "We didn't flinch, we didn't back down. We actually came together more and brought more energy. I'm proud of the way the guys responded when they had gone on a run.",
+      "quote": "Just staying poised. We felt double digits a couple times tonight, but we didn't flinch, we didn't back down. We actually came together more and brought more energy. I'm proud of the way the guys responded when they had gone on a run.",
       "text_blocks": [],
       "start_seconds": 38,
-      "end_seconds": 50,
+      "end_seconds": 55,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 3,
-      "social_post": "Cooper Flagg on the Mavericks composure during runs: We did not flinch, we did not back down. We actually came together more and brought more energy.",
+      "social_post": "Cooper Flagg on the Mavs resilience: We felt double digits a couple times tonight, but we did not flinch, we did not back down. We actually came together more and brought more energy.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
         "subjects": [],
         "teams": [
-          "DAL"
+          "DAL",
+          "PHX"
         ],
         "topics": [],
-        "context": "Cooper Flagg reflects on the team's ability to maintain composure during double-digit deficits in the game.",
+        "context": "Cooper Flagg reflects on the team's ability to maintain composure after trailing by double digits against the Suns.",
         "best": false,
         "prompt": "47544341"
       }
@@ -77,7 +78,7 @@
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "Cooper Flagg credits Caleb for his clutch performance: Caleb stepped up in a big way down the stretch and we need guys like that to step up each and every night and make those plays.",
+      "social_post": "Cooper Flagg praises Caleb for his late game impact: Caleb stepped up in a big way down the stretch and we need guys like that to step up each and every night and make those plays.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
@@ -99,17 +100,17 @@
       "rank": 4,
       "speaker": "Cooper Flagg",
       "timestamp": "01:15",
-      "summary_phrase": "Cooper Flagg on the team's resilience and growth",
+      "summary_phrase": "Cooper Flagg on the team's growing chemistry and resilience",
       "names_mentioned": [],
       "excerpt": "We've been just getting better and better and we're going to continue to work.",
-      "quote": "We came together when everything went on runs, we got tougher, stronger, played with more energy and responded well. We've been just getting better and better and we're going to continue to work. There will be ups and downs, but we're trying to stay level-headed through everything and continue to get better every single day.",
+      "quote": "Like I said, we came together when everything went on runs, we got tougher, stronger, played with more energy and responded well. We've been just getting better and better and we're going to continue to work. There will be ups and downs, but we're trying to stay level-headed through everything and continue to get better every single day.",
       "text_blocks": [],
       "start_seconds": 75,
-      "end_seconds": 96,
+      "end_seconds": 97,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 2,
-      "social_post": "Cooper Flagg on the team's growth: We came together when everything went on runs, we got tougher, stronger, played with more energy and responded well.",
+      "social_post": "Cooper Flagg on the team mindset: There will be ups and downs, but we are trying to stay level headed through everything and continue to get better every single day.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
@@ -118,7 +119,7 @@
           "DAL"
         ],
         "topics": [],
-        "context": "Cooper Flagg discusses the team's overall resilience and growth throughout the season.",
+        "context": "Cooper Flagg discusses the team's growing chemistry and resilience throughout the season.",
         "best": false,
         "prompt": "47544341"
       }
@@ -127,26 +128,27 @@
       "rank": 5,
       "speaker": "Cooper Flagg",
       "timestamp": "01:38",
-      "summary_phrase": "Cooper Flagg on the team's defensive adjustments",
+      "summary_phrase": "Cooper Flagg on the Mavericks' defensive adjustments",
       "names_mentioned": [],
-      "excerpt": "Just collapsing more and more, sending more people, trying to flood the gaps.",
-      "quote": "Just collapsing more and more, sending more people, trying to flood the gaps. Just trusting my guys and letting them make plays has been helping me.",
+      "excerpt": "Collapsing more and more, sending more people, trying to flood the gaps.",
+      "quote": "Just collapsing more and more, sending more people, trying to flood the gaps. Just trusting my guys and letting them make plays, that's been helping me.",
       "text_blocks": [],
       "start_seconds": 98,
       "end_seconds": 108,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Cooper Flagg on defensive adjustments: Just collapsing more and more, sending more people, trying to flood the gaps. Just trusting my guys and letting them make plays has been helping me.",
+      "social_post": "Cooper Flagg on defensive adjustments: Just collapsing more and more, sending more people, trying to flood the gaps. Just trusting my guys and letting them make plays.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
         "subjects": [],
         "teams": [
-          "DAL"
+          "DAL",
+          "PHX"
         ],
         "topics": [],
-        "context": "Cooper Flagg explains the defensive adjustments made by the team to handle opponent runs.",
+        "context": "Cooper Flagg explains the defensive adjustments the Mavericks made to contain the Suns.",
         "best": false,
         "prompt": "47544341"
       }
@@ -155,19 +157,19 @@
       "rank": 6,
       "speaker": "Cooper Flagg",
       "timestamp": "01:56",
-      "summary_phrase": "Cooper Flagg on the team's progress without Kyrie Irving",
+      "summary_phrase": "Cooper Flagg on the team's growth without Kyrie Irving",
       "names_mentioned": [
         "Kyrie"
       ],
-      "excerpt": "Getting better all throughout the year, every single day showing up with a positive attitude.",
-      "quote": "Getting better all throughout the year, every single day showing up with a positive attitude and working really hard and coming together. Obviously it sucks not having Kyrie for a period of time, but he'll be back and we're just trying to hold down the fort right now, continue to get better and continue to get wins.",
+      "excerpt": "Obviously it sucks not having Kyrie for a period of time, but he'll be back.",
+      "quote": "Just getting better, getting better all throughout the year, every single day, showing up with a positive attitude and working really hard and just coming together. Obviously it sucks not having Kyrie for a period of time, but he'll be back and we're just trying to hold down the fort right now, continue to get better and continue to get wins.",
       "text_blocks": [],
       "start_seconds": 116,
-      "end_seconds": 138,
+      "end_seconds": 139,
       "speaker_confidence": "named",
       "news_score": 7,
-      "social_score": 4,
-      "social_post": "Cooper Flagg on playing without Kyrie Irving: It sucks not having Kyrie for a period of time, but he will be back and we are just trying to hold down the fort right now, continue to get better and continue to get wins.",
+      "social_score": 3,
+      "social_post": "Cooper Flagg on playing without Kyrie Irving: Obviously it sucks not having Kyrie for a period of time, but he will be back and we are just trying to hold down the fort right now.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
@@ -180,7 +182,7 @@
         "topics": [
           "injuries"
         ],
-        "context": "Cooper Flagg discusses the team's progress and mindset while playing without Kyrie Irving due to injury.",
+        "context": "Cooper Flagg addresses the team's performance and growth while Kyrie Irving is sidelined with an injury.",
         "best": true,
         "prompt": "47544341"
       }
@@ -188,18 +190,18 @@
     {
       "rank": 7,
       "speaker": "Cooper Flagg",
-      "timestamp": "02:18",
+      "timestamp": "02:14",
       "summary_phrase": "Cooper Flagg on the team's ability to close out games",
       "names_mentioned": [],
       "excerpt": "Just guys coming together, trusting each other to make plays down the stretch.",
-      "quote": "Just guys coming together, trusting each other to make plays down the stretch and also getting stops and rebounds. I thought down the stretch we did a good job of just securing the rebound after one shot and not letting them get second-chance points.",
+      "quote": "Just guys coming together, trusting each other to make plays down the stretch and also getting stops, stops and rebounds. I thought down the stretch we did a good job of just securing the rebound after one shot and not letting them get second-chance points.",
       "text_blocks": [],
-      "start_seconds": 138,
-      "end_seconds": 155,
+      "start_seconds": 134,
+      "end_seconds": 151,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 2,
-      "social_post": "Cooper Flagg on closing out games: Just guys coming together, trusting each other to make plays down the stretch and also getting stops and rebounds.",
+      "social_post": "Cooper Flagg on closing out games: Just guys coming together, trusting each other to make plays down the stretch and also getting stops, stops and rebounds.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
@@ -208,7 +210,7 @@
           "DAL"
         ],
         "topics": [],
-        "context": "Cooper Flagg describes the team's execution in closing out games through rebounding and defensive stops.",
+        "context": "Cooper Flagg explains the keys to the Mavericks' success in closing out the game against the Suns.",
         "best": false,
         "prompt": "47544341"
       }
@@ -217,7 +219,7 @@
       "rank": 8,
       "speaker": "Cooper Flagg",
       "timestamp": "02:40",
-      "summary_phrase": "Cooper Flagg on the importance of team communication",
+      "summary_phrase": "Cooper Flagg on the importance of communication during runs",
       "names_mentioned": [],
       "excerpt": "Having each other's backs no matter what, good, bad, in between.",
       "quote": "Having each other's backs no matter what, good, bad, in between. Knowing when teams do go on runs, we have to talk even more. So just continue to raise the level of communication, having each other's backs and no matter what, just know that you're looking out for the guy next to you and they're looking out for you.",
@@ -227,7 +229,7 @@
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 2,
-      "social_post": "Cooper Flagg on team communication: Having each others backs no matter what, good, bad, in between. Knowing when teams do go on runs, we have to talk even more.",
+      "social_post": "Cooper Flagg on communication: Knowing when teams do go on runs, we have to talk even more. Just continue to raise the level of communication, having each others backs.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
@@ -236,7 +238,7 @@
           "DAL"
         ],
         "topics": [],
-        "context": "Cooper Flagg emphasizes the importance of team communication and supporting teammates during difficult stretches.",
+        "context": "Cooper Flagg emphasizes the importance of team communication when opponents go on scoring runs.",
         "best": false,
         "prompt": "47544341"
       }
@@ -245,34 +247,37 @@
       "rank": 9,
       "speaker": "Cooper Flagg",
       "timestamp": "03:05",
-      "summary_phrase": "Cooper Flagg on his development as a playmaker",
+      "summary_phrase": "Cooper Flagg on developing his playmaking and chemistry with teammates",
       "names_mentioned": [
         "Kaman",
         "Rez",
         "Musa"
       ],
-      "excerpt": "I think me and Gaff have developed more and more of a relationship as we play together.",
-      "quote": "I was never really a lob thrower, but I did a little bit at Duke. It was a different way. I was more of a roller and then I was throwing lobs to the big from more of a four position. Now, just handling more in pick-and-roll, I think me and Gaff have developed more and more of a relationship as we play together. I love playing with him because I can pretty much throw it anywhere up there and I know he's going to go get it. It's been fun to learn with him, Rez, Musa, some of these guys, just learning how to throw those lobs and how that can help me out.",
+      "excerpt": "I think me and Gaff have developed more and more of a relationship.",
+      "quote": "I was never really a lob thrower. I did a little bit at Duke, but it was a little bit of a different way with Kaman and actually on the Suns, shout out to him. I was more of a roller and then I was throwing lobs to the big from more of a four position. Now, just handling more in pick and roll, I think me and Gaff have developed more and more of a relationship as we play together more and more. I love playing with him because I can pretty much throw it anywhere up there and I know he's going to go get it. It's been fun to learn with him, Rez, Musa, some of these guys, just learning how to throw those lobs and how that can help me out and it's been fun to build that relationship.",
       "text_blocks": [],
       "start_seconds": 185,
-      "end_seconds": 229,
+      "end_seconds": 240,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 4,
-      "social_post": "Cooper Flagg on his chemistry with Daniel Gafford: I love playing with him because I can pretty much throw it anywhere up there and I know he is going to go get it.",
+      "social_score": 5,
+      "social_post": "Cooper Flagg on developing his lob game: I love playing with Gaff because I can pretty much throw it anywhere up there and I know he is going to go get it. It has been fun to build that relationship.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "Daniel Gafford"
+          "Gaff",
+          "Rez",
+          "Musa"
         ],
         "teams": [
-          "DAL"
+          "DAL",
+          "PHX"
         ],
         "topics": [
           "teammates"
         ],
-        "context": "Cooper Flagg discusses his development as a playmaker and his chemistry with Daniel Gafford in the pick-and-roll.",
+        "context": "Cooper Flagg discusses his development as a playmaker and his chemistry with teammates like Gaff, Rez, and Musa.",
         "best": false,
         "prompt": "47544341"
       }
@@ -281,17 +286,17 @@
       "rank": 10,
       "speaker": "Cooper Flagg",
       "timestamp": "03:58",
-      "summary_phrase": "Cooper Flagg on his turnover management and growth",
+      "summary_phrase": "Cooper Flagg on reducing turnovers and trusting his instincts",
       "names_mentioned": [],
-      "excerpt": "Six turnovers is still too high. I want to keep working on that.",
-      "quote": "Six turnovers is still too high. I want to keep working on that and obviously some of them are hard to control. But yeah, I think just being confident and comfortable with my skills and what I can do and just trusting my instincts a lot of the time and letting that kind of take over and make the right plays. I think I've grown a lot, there's still obviously so much room to grow and continue to get better, but I'm excited to just keep going, keep working, keep getting better.",
+      "excerpt": "Only six turnovers is still too high. I want to keep working on that.",
+      "quote": "First of all, I think six turnovers is still terrible. Only six turnovers is still too high. I want to keep working on that and obviously some of them are hard to control. But yeah, I think just being confident and comfortable with my skills and what I can do and just trusting my instincts a lot of the time and letting that kind of take over and just make the right plays. I think I've grown a lot, there's still obviously so much room to grow and continue to get better, but I'm excited to just keep keep going, keep working, keep getting better.",
       "text_blocks": [],
       "start_seconds": 238,
       "end_seconds": 271,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "Cooper Flagg on his turnover management: Six turnovers is still too high. I want to keep working on that and obviously some of them are hard to control.",
+      "social_post": "Cooper Flagg on his performance: Six turnovers is still terrible. Only six turnovers is still too high. I want to keep working on that.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
@@ -300,7 +305,7 @@
           "DAL"
         ],
         "topics": [],
-        "context": "Cooper Flagg addresses his turnover count and his ongoing development as a player.",
+        "context": "Cooper Flagg evaluates his own performance, specifically focusing on his turnover count and his ongoing development.",
         "best": false,
         "prompt": "47544341"
       }
@@ -316,7 +321,7 @@
   "channel_team": "Dallas Mavericks",
   "published": "2026-12-27T04:04:54Z",
   "duration_seconds": 271,
-  "processed_at": "2026-12-27T04:27:43Z",
+  "processed_at": "2026-12-27T04:53:42Z",
   "run_id": "2026-12-27-overnight",
   "is_one_off": false,
   "no_clips": true,
