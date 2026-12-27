@@ -70,7 +70,17 @@ From: [POSTGAME SOUND: TORONTO RAPTORS VS. ORLANDO MAGIC \| COACH SWEENEY, JAMAL
 
 <small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=425&q=11) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=425&q=11&slack=1)</small>
 
-**8. Alex Sarr — "I feel like we have times during the first 30 games where we always have one big out there." — Alex Sarr on the impact of playing as the lone big** [06:21](https://www.youtube.com/watch?v=drZTOSVNATA&t=381s)
+**8. Taylor Hendricks — "Trying to let them have no room to breathe when they're bringing up the ball." — Taylor Hendricks on the Grizzlies' defensive pressure and intensity** [00:44](https://www.youtube.com/watch?v=W-uj-9x6DR0&t=44s)
+
+Taylor Hendricks: "Just really picking up the pressure, trying to let them have no room to breathe when they're bringing up the ball. We're trying to get in their actions, trying to deny everything, just trying to make it hard for them and that helps us out."
+
+[https://www.youtube.com/watch?v=W-uj-9x6DR0&t=44s](https://www.youtube.com/watch?v=W-uj-9x6DR0&t=44s)
+
+From: [Taylor Hendricks Walk-Off Interview \| Grizzlies vs. Clippers](https://www.youtube.com/watch?v=W-uj-9x6DR0) · *Memphis Grizzlies*
+
+<small>[Clip it](presserclips://clip?v=W-uj-9x6DR0&t=44&q=2) · [Send to Slack](presserclips://clip?v=W-uj-9x6DR0&t=44&q=2&slack=1)</small>
+
+**9. Alex Sarr — "I feel like we have times during the first 30 games where we always have one big out there." — Alex Sarr on the impact of playing as the lone big** [06:21](https://www.youtube.com/watch?v=drZTOSVNATA&t=381s)
 
 Alex Sarr: "I feel like we have times during the first 30 games where we always have one big out there, so the whole team is used to that. Just us being with four guards and one big, so you know it has been working pretty well for us."
 
@@ -80,7 +90,7 @@ From: [Media Availability: Coach Caporn and Alex Sarr \| 12.26.26](https://www.y
 
 <small>[Clip it](presserclips://clip?v=drZTOSVNATA&t=381&q=9) · [Send to Slack](presserclips://clip?v=drZTOSVNATA&t=381&q=9&slack=1)</small>
 
-**9. Johnny Furphy — "I'm just trying to come in and bring as much energy as I can." — Johnny Furphy's focus on bringing energy off the bench** [04:54](https://www.youtube.com/watch?v=28cZCmR-rQQ&t=294s)
+**10. Johnny Furphy — "I'm just trying to come in and bring as much energy as I can." — Johnny Furphy's focus on bringing energy off the bench** [04:54](https://www.youtube.com/watch?v=28cZCmR-rQQ&t=294s)
 
 Johnny Furphy: "I'm just trying to come in and bring as much energy as I can. Rebound, run, that's what I did."
 
@@ -397,6 +407,48 @@ Jordan Ott: "Yeah, I mean we rely always on our defense. 33 points in the fourth
 [https://www.youtube.com/watch?v=RADl0Z8YxtM&t=61s](https://www.youtube.com/watch?v=RADl0Z8YxtM&t=61s)
 
 <small>[Clip it](presserclips://clip?v=RADl0Z8YxtM&t=61&q=3) · [Send to Slack](presserclips://clip?v=RADl0Z8YxtM&t=61&q=3&slack=1)</small>
+
+---
+
+## Taylor Hendricks Walk-Off Interview | Grizzlies vs. Clippers — *Memphis Grizzlies*
+
+Source: [https://www.youtube.com/watch?v=W-uj-9x6DR0](https://www.youtube.com/watch?v=W-uj-9x6DR0)
+
+_Speakers identified: Rob Fischer, Taylor Hendricks_
+
+**1. Taylor Hendricks — "A lot of teams they think they can switch when I'm at the five, but if they put somebody like Cedric Ceballos on me, it's barbecue chicken." — Taylor Hendricks on his defensive versatility and matchup success** [00:05](https://www.youtube.com/watch?v=W-uj-9x6DR0&t=5s)
+
+**Unidentified reporter:** "Taylor, it really looked like in that fourth quarter, you either had a mismatch or you were just a man in the ball and wanting the ball. How was that matchup for you?"
+
+**Taylor Hendricks:** "It was great for me. A lot of teams they think they can switch when I'm at the five, but if they put somebody like **Cedric Ceballos** on me, it's barbecue chicken."
+
+[https://www.youtube.com/watch?v=W-uj-9x6DR0&t=5s](https://www.youtube.com/watch?v=W-uj-9x6DR0&t=5s)
+
+<small>[Clip it](presserclips://clip?v=W-uj-9x6DR0&t=5&q=1) · [Send to Slack](presserclips://clip?v=W-uj-9x6DR0&t=5&q=1&slack=1)</small>
+
+**2. Taylor Hendricks — "Trying to let them have no room to breathe when they're bringing up the ball." — Taylor Hendricks on the Grizzlies' defensive pressure and intensity** [00:44](https://www.youtube.com/watch?v=W-uj-9x6DR0&t=44s)
+
+Taylor Hendricks: "Just really picking up the pressure, trying to let them have no room to breathe when they're bringing up the ball. We're trying to get in their actions, trying to deny everything, just trying to make it hard for them and that helps us out."
+
+[https://www.youtube.com/watch?v=W-uj-9x6DR0&t=44s](https://www.youtube.com/watch?v=W-uj-9x6DR0&t=44s)
+
+<small>[Clip it](presserclips://clip?v=W-uj-9x6DR0&t=44&q=2) · [Send to Slack](presserclips://clip?v=W-uj-9x6DR0&t=44&q=2&slack=1)</small>
+
+**3. Taylor Hendricks — "I would say they're igniting each other." — Taylor Hendricks on the synergy between offense and defense** [01:07](https://www.youtube.com/watch?v=W-uj-9x6DR0&t=67s)
+
+Taylor Hendricks: "I would say they're igniting each other, for sure."
+
+[https://www.youtube.com/watch?v=W-uj-9x6DR0&t=67s](https://www.youtube.com/watch?v=W-uj-9x6DR0&t=67s)
+
+<small>[Clip it](presserclips://clip?v=W-uj-9x6DR0&t=67&q=3) · [Send to Slack](presserclips://clip?v=W-uj-9x6DR0&t=67&q=3&slack=1)</small>
+
+**4. Taylor Hendricks — "Keep up the same thing, defensive effort." — Taylor Hendricks on maintaining defensive intensity against the Lakers** [01:21](https://www.youtube.com/watch?v=W-uj-9x6DR0&t=81s)
+
+Taylor Hendricks: "Keep up the same thing, defensive effort. Our legs might be a little bit dead on the back-to-back, but that doesn't take away our dog mentality."
+
+[https://www.youtube.com/watch?v=W-uj-9x6DR0&t=81s](https://www.youtube.com/watch?v=W-uj-9x6DR0&t=81s)
+
+<small>[Clip it](presserclips://clip?v=W-uj-9x6DR0&t=81&q=4) · [Send to Slack](presserclips://clip?v=W-uj-9x6DR0&t=81&q=4&slack=1)</small>
 
 ---
 
