@@ -1672,6 +1672,12 @@
    "run_id": "2026-12-15T1458Z-20utc",
    "slot_date": "2026-12-14"
   },
+  "_7yjxYyaprY": {
+   "at": "2026-12-28T20:19:15Z",
+   "quote": "they present a number of challenges they re very deep when you begin with giannis and bam as a front line two big versatile offensive and defensive players that are both capable of getting 30 40 on a ",
+   "run_id": "2026-12-28T2018Z-20utc",
+   "slot_date": "2026-12-28"
+  },
   "_Cgl-pQWYpU": {
    "at": "2026-12-24T09:17:10Z",
    "quote": "i told the guys look we are the only team in the league that hasn t been down 20 in a game we played our 30th game tonight i don t think we played well in the sense of our communication our physicalit",
@@ -1738,6 +1744,12 @@
    "quote": "it s really surreal being out there even starting the game i was just looking around and taking it all in i m just thanking god that i m even in this position and trying to be as present as possible o",
    "run_id": "2026-12-26-overnight",
    "slot_date": "2026-12-26"
+  },
+  "a4lljaUY09s": {
+   "at": "2026-12-28T20:19:15Z",
+   "quote": "it feels good four games i missed and just funny in the nba how quick you can kind of you just have to build back regardless you miss a couple games or three months but it felt good to get back out th",
+   "run_id": "2026-12-28T2018Z-20utc",
+   "slot_date": "2026-12-28"
   },
   "aJUbeJ_MkH8": {
    "at": "2026-12-28T09:12:28Z",
@@ -2433,6 +2445,12 @@
    "run_id": "2026-12-19-overnight",
    "slot_date": "2026-12-19"
   },
+  "pcse-j8RlJ8": {
+   "at": "2026-12-28T20:19:15Z",
+   "quote": "it s been good just to get back in the field playing and having an impact on the game feeling like i can impact the game and just having fun it s fun you know just playing basketball so it s always gr",
+   "run_id": "2026-12-28T2018Z-20utc",
+   "slot_date": "2026-12-28"
+  },
   "pk9rAwROgf8": {
    "at": "2026-12-23T09:10:48Z",
    "quote": "they re incredibly competent without those guys they played well really well in spurts and it s given guys like yaxel and santos even bigger role like any night in the nba you look at the bench and th",
@@ -2944,54 +2962,5 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {
-  "_7yjxYyaprY": {
-   "channel": "Dallas Mavericks",
-   "clip_count": 5,
-   "content_type": "presser",
-   "date": "2026-12-28",
-   "is_one_off": false,
-   "queued_at": "2026-12-28T20:19:15Z",
-   "run_id": "2026-12-28T2018Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-28",
-   "speaker": "Dusty May",
-   "title": "Dusty May & Max Christie | Full Dallas Mavericks Practice Interviews Before Heat",
-   "top_quote": "They present a number of challenges. They're very deep, when you begin with Giannis and Bam as a front line, two big versatile offensive and defensive players that are both capable of getting 30, 40 on a given night. Klay shot the ball really, really well this year, he's one of the top three or four in the league in three-point makes. Davion Mitchell is a irritant on defense who can also make shots, and Looney is playing well for them, Wiggins obviously extremely capable, Conley has been great for them as a rookie, Jovic is back in the rotation, so they just have a number of guys that can beat you on any given night.",
-   "video_id": "_7yjxYyaprY"
-  },
-  "a4lljaUY09s": {
-   "channel": "New York Knicks",
-   "clip_count": 11,
-   "content_type": "presser",
-   "date": "2026-12-28",
-   "is_one_off": false,
-   "queued_at": "2026-12-28T20:19:15Z",
-   "run_id": "2026-12-28T2018Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-28",
-   "speaker": "Landry Shamet",
-   "title": "Shamet, Brunson, Towns, and Hart Postgame Media | December 27, 2026",
-   "top_quote": "It feels good. Four games I missed and just funny in the NBA how quick you can kind of you just have to build back regardless. You miss a couple games or three months. But it felt good to get back out there, get that first win out of the way and just be out there and communicating and competing with these guys, help us start chipping away and putting some good basketball together.",
-   "video_id": "a4lljaUY09s"
-  },
-  "pcse-j8RlJ8": {
-   "channel": "Phoenix Suns",
-   "clip_count": 8,
-   "content_type": "presser",
-   "date": "2026-12-28",
-   "is_one_off": false,
-   "queued_at": "2026-12-28T20:19:15Z",
-   "run_id": "2026-12-28T2018Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-28",
-   "speaker": "Rasheer Fleming",
-   "title": "Rasheer Fleming Shootaround Media Availability | 12-28-26",
-   "top_quote": "It's been good just to get back in the field playing and having an impact on the game, feeling like I can impact the game. And just having fun. It's fun, you know, just playing basketball, so it's always great.",
-   "video_id": "pcse-j8RlJ8"
-  }
- }
+ "pending": {}
 }
