@@ -32,7 +32,17 @@ From: [Stephon Castle on Spurs Setting the Tone Early in the Game](https://www.y
 
 <small>[Clip it](presserclips://clip?v=2gtxbW0s2XY&t=40&q=2) · [Send to Slack](presserclips://clip?v=2gtxbW0s2XY&t=40&q=2&slack=1)</small>
 
-**4. Brandon Miller — "we had a game plan of stopping their creators" — Brandon Miller on defensive focus against Giannis Antetokounmpo and Bam Adebayo** [01:06](https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s)
+**4. Julian Strawther — "Jamal for sure. Jamal, he's always been in my corner and there's been nights where I text him." — Julian Strawther on Jamal Murray's mentorship and support** [15:13](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=913s)
+
+Julian Strawther: "**Jamal** for sure. **Jamal**, he's always been in my corner and there's been nights where I text him after after games, and in previous years where I just told him like, bro, I don't know what to do, what can I do? And you know, he's been there for me, just giving me advice, keeping my spirits lifted, and then also just, you know, with my game, just showing me different nuances and different things I can add. So I'm really appreciative of what **Jamal**'s meant to me."
+
+[https://www.youtube.com/watch?v=2r4z0dMvRFU&t=913s](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=913s)
+
+From: [Full Denver Nuggets Postgame Media Availability vs. IND🎙](https://www.youtube.com/watch?v=2r4z0dMvRFU) · *Denver Nuggets*
+
+<small>[Clip it](presserclips://clip?v=2r4z0dMvRFU&t=913&q=7) · [Send to Slack](presserclips://clip?v=2r4z0dMvRFU&t=913&q=7&slack=1)</small>
+
+**5. Brandon Miller — "we had a game plan of stopping their creators" — Brandon Miller on defensive focus against Giannis Antetokounmpo and Bam Adebayo** [01:06](https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s)
 
 Brandon Miller: "I don't think it was just offense. I think we obviously had a game plan of stopping their creators. Giannis was one, Bam was another one. So just kind of keying in on those guys, being focused on our defensive side and then our defensive tendencies, which led to threes. I can say our defense kind of carried over to our offense as far as shot making, shot prep, or if it's a great shot or a bad shot, I think our defense played into that a lot."
 
@@ -42,7 +52,7 @@ From: [Brandon Miller Talks About 33 Point Outing in Win vs. Heat \| 12/27/2026]
 
 <small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=66&q=3) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=66&q=3&slack=1)</small>
 
-**5. Zach Lavine — "I was ironically, we were just talking about it a couple weeks ago, I was like man" — Zach Lavine on hitting a long-range shot and team's shooting struggles** [14:29](https://www.youtube.com/watch?v=GN390YbaMVU&t=869s)
+**6. Zach Lavine — "I was ironically, we were just talking about it a couple weeks ago, I was like man" — Zach Lavine on hitting a long-range shot and team's shooting struggles** [14:29](https://www.youtube.com/watch?v=GN390YbaMVU&t=869s)
 
 Zach Lavine: "I was ironically, we were just talking about it a couple weeks ago, I was like man, everyone seems to hit a half court shot. I ain't seen one here in a couple years, but it looked good. That would have helped at the end of the game, but I know that's a prayer. You did it like five minutes after **Dylan Harper** did the same thing, they did too. Did his count? Yes. Of course, that seems about right for us this year."
 
@@ -50,7 +60,7 @@ Zach Lavine: "I was ironically, we were just talking about it a couple weeks ago
 
 From: [Mike Woodson, Kings players assess close loss to Jazz \| NBC Sports California](https://www.youtube.com/watch?v=GN390YbaMVU) · *Sacramento Kings*
 
-**6. Jared McCain — "He's so tough. It's funny when he's out there, he's just able to maneuver." — Jared McCain on Jalen Williams' toughness and growth** [03:58](https://www.youtube.com/watch?v=JEUGmb6fwD4&t=238s)
+**7. Jared McCain — "He's so tough. It's funny when he's out there, he's just able to maneuver." — Jared McCain on Jalen Williams' toughness and growth** [03:58](https://www.youtube.com/watch?v=JEUGmb6fwD4&t=238s)
 
 Jared McCain: "He's so tough. It's funny when he's out there, he's just able to maneuver out there and sometimes I'm like, 'Wow, I need to add that to my bag.' He's been working really hard to get back and to see him flourish, to see his shots go in, his reads, he thinks the game very well, his finishing, and now his shooting, it's really awesome to see him go out there and just hoop."
 
@@ -60,7 +70,7 @@ From: [Jared McCain on Playing Free \| Postgame Media \| December 27, 2026](http
 
 <small>[Clip it](presserclips://clip?v=JEUGmb6fwD4&t=238&q=6) · [Send to Slack](presserclips://clip?v=JEUGmb6fwD4&t=238&q=6&slack=1)</small>
 
-**7. Darius Acuff Jr. — "I just think our starts has been bad the last two to three games." — Darius Acuff Jr. on the Kings' recent poor game starts** [00:14](https://www.youtube.com/watch?v=MILpKfPmmkE&t=14s)
+**8. Darius Acuff Jr. — "I just think our starts has been bad the last two to three games." — Darius Acuff Jr. on the Kings' recent poor game starts** [00:14](https://www.youtube.com/watch?v=MILpKfPmmkE&t=14s)
 
 Darius Acuff Jr.: "Most definitely improving. I just think our starts has been bad the last two to three games, and that starts with me just coming out lackluster. Getting the team down double digits early in the first quarter, that can't happen because we got to fight all the way back. And now we in a game like that where we could have just been up the whole game if we do the little things, but I just think we got to have better starts. But I definitely see the improvement every game for sure."
 
@@ -68,7 +78,7 @@ Darius Acuff Jr.: "Most definitely improving. I just think our starts has been b
 
 From: [Darius Acuff Jr. states Kings need better starts after loss \| NBC Sports California](https://www.youtube.com/watch?v=MILpKfPmmkE) · *Sacramento Kings*
 
-**8. Ausar Thompson — "We knew we were small missing Jalen Duren, Jaden Ivey, Obi Toppin, so we had to play a little bigger." — Ausar Thompson on the team's rebounding effort despite missing key players** [00:41](https://www.youtube.com/watch?v=Ng0w2uJkVIM&t=41s)
+**9. Ausar Thompson — "We knew we were small missing Jalen Duren, Jaden Ivey, Obi Toppin, so we had to play a little bigger." — Ausar Thompson on the team's rebounding effort despite missing key players** [00:41](https://www.youtube.com/watch?v=Ng0w2uJkVIM&t=41s)
 
 Ausar Thompson: "We battled on the boards, you know, we gave it our all. We knew we were small missing **Jalen Duren**, **Jaden Ivey**, **Obi Toppin**, so we had to play a little bigger. I mean, Paul Reed is used to it, so Paul Reed battles every night."
 
@@ -78,7 +88,7 @@ From: [Post Game Press Conference l Ausar Thompson l Pistons vs Trail Blazers  1
 
 <small>[Clip it](presserclips://clip?v=Ng0w2uJkVIM&t=41&q=2) · [Send to Slack](presserclips://clip?v=Ng0w2uJkVIM&t=41&q=2&slack=1)</small>
 
-**9. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive" — Kel'el Ware on his individual aggressive play style** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
+**10. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive" — Kel'el Ware on his individual aggressive play style** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
 
 Kel'el Ware: "I'm playing more aggressive. Like I said, shots aren't really falling for everyone right now, so I'm just trying to pick up a little bit of slack and be more aggressive and just to try to get better each and every game, even with everything that's going on."
 
@@ -88,7 +98,7 @@ From: [Kel'el Ware Postgame Media Availability \| 12.27.26](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=75&q=2) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=75&q=2&slack=1)</small>
 
-**10. Nikola Topić — "I'm really glad that went in and for sure that changed the momentum of the game" — Nikola Topić on his clutch three-pointers and team momentum** [00:47](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=47s)
+**11. Nikola Topić — "I'm really glad that went in and for sure that changed the momentum of the game" — Nikola Topić on his clutch three-pointers and team momentum** [00:47](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=47s)
 
 Nikola Topić: "That was some kind of an award for how we came out to play tonight and if it wasn't me it would be somebody else. I'm really glad that happened to me, but I lost the ball on the first one and I didn't have much time to think about it, so it was just normally to shoot it. I'm really glad that went in and for sure that changed the momentum of the game a little bit."
 
@@ -98,7 +108,7 @@ From: [Nikola Topić on Playing Together \| Postgame Media \| December 27, 2026]
 
 <small>[Clip it](presserclips://clip?v=Nhp_2UaHtns&t=47&q=2) · [Send to Slack](presserclips://clip?v=Nhp_2UaHtns&t=47&q=2&slack=1)</small>
 
-**11. Dylan Harper — "I feel like today we played as a team and I mean you won't score 132 points without" — Dylan Harper on the Spurs' team-oriented offensive success** [00:13](https://www.youtube.com/watch?v=S1S2soFv7sE&t=13s)
+**12. Dylan Harper — "I feel like today we played as a team and I mean you won't score 132 points without" — Dylan Harper on the Spurs' team-oriented offensive success** [00:13](https://www.youtube.com/watch?v=S1S2soFv7sE&t=13s)
 
 Dylan Harper: "Obviously coach said the passing and I feel like we played our style, our brand of basketball today and I think it showed from me getting people involved, from **Steph** getting people involved and from just taking great shots instead of just taking a shot because we're also talented, we could make shots. But I feel like today we played as a team and I mean you won't score 132 points without making some great passes."
 
@@ -108,7 +118,7 @@ From: [Dylan Harper On Spurs Playing Their Brand of Basketball](https://www.yout
 
 <small>[Clip it](presserclips://clip?v=S1S2soFv7sE&t=13&q=1) · [Send to Slack](presserclips://clip?v=S1S2soFv7sE&t=13&q=1&slack=1)</small>
 
-**12. Anthony Black — "We definitely wanted to change that and I think today was a very important win for us." — Anthony Black on the team's home-court identity** [06:10](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
+**13. Anthony Black — "We definitely wanted to change that and I think today was a very important win for us." — Anthony Black on the team's home-court identity** [06:10](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
 
 Anthony Black: "Coming in, I knew what was home versus away. We were better at away games than versus home games, so coming in here, we definitely wanted to change that. I think today was a very important win for us to start the streak at home, and we'll take care of away, but we really want to change the energy in this building and really protect home. So, it was a big win tonight."
 
@@ -118,7 +128,7 @@ From: [POSTGAME SOUND: MILWAUKEE BUCKS VS. ORLANDO MAGIC \| COACH SWEENEY, ANTHO
 
 <small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=370&q=8) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=370&q=8&slack=1)</small>
 
-**13. Kevin Porter Jr. — "As the game goes, I really was just focused on the win." — Kevin Porter Jr. on playing against his former team** [07:00](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s)
+**14. Kevin Porter Jr. — "As the game goes, I really was just focused on the win." — Kevin Porter Jr. on playing against his former team** [07:00](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s)
 
 Kevin Porter Jr.: "Probably going into it, of course, but as the game goes, I really was just focused on the win. Doesn't matter who's over there. Every game is about us, so yeah, first two minutes of course, but after that, I just wanted to flow and be impactful out there to win the game."
 
@@ -128,7 +138,7 @@ From: [POSTGAME SOUND: MILWAUKEE BUCKS VS. ORLANDO MAGIC \| COACH SWEENEY, ANTHO
 
 <small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=420&q=9) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=420&q=9&slack=1)</small>
 
-**14. Grant Williams — "I think that we now understand how to play with one another." — Grant Williams on the team's improved chemistry and efficiency** [00:38](https://www.youtube.com/watch?v=rZGUMEPmejA&t=38s)
+**15. Grant Williams — "I think that we now understand how to play with one another." — Grant Williams on the team's improved chemistry and efficiency** [00:38](https://www.youtube.com/watch?v=rZGUMEPmejA&t=38s)
 
 Grant Williams: "I think that we now understand how to play with one another. That's another thing. I think the beginning of the season, guys were just trying to make plays that they thought were the best play available, or they had something in mind themselves that another person thought was something else. So I think that camaraderie we built over the past couple months, as well as just being more mindful of what we're trying to accomplish and who we're trying to involve, has really allowed us to adapt and keep the turnovers low."
 
@@ -273,6 +283,86 @@ Stephon Castle: "Probably just getting back up and down with the guys. I feel li
 [https://www.youtube.com/watch?v=2gtxbW0s2XY&t=325s](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=325s)
 
 <small>[Clip it](presserclips://clip?v=2gtxbW0s2XY&t=325&q=6) · [Send to Slack](presserclips://clip?v=2gtxbW0s2XY&t=325&q=6&slack=1)</small>
+
+---
+
+## Full Denver Nuggets Postgame Media Availability vs. IND🎙 — *Denver Nuggets*
+
+Source: [https://www.youtube.com/watch?v=2r4z0dMvRFU](https://www.youtube.com/watch?v=2r4z0dMvRFU)
+
+_Speakers identified: David Adelman, Jamal Murray, Julian Strawther, Derrick Jones Jr., Marvin Bagley III_
+
+**1. David Adelman — "I would say, yeah, especially the work consistency. Not like a game where he has 28 and struggles." — David Adelman on Jamal Murray's improved consistency and aggressiveness** [01:06](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=66s)
+
+David Adelman: "I would say, yeah, especially the work consistency. Not like a game where he has 28 and struggles. It's been very consistent. The aggressiveness, he gets to the line seven times, and I think he's embracing that role of when he's out there, and it's usually with a **Chris** or **DJ** or **CB** defensive lineups, and he's just being the guy that goes out there and scores in that lineup. He feels a responsibility to do it for them, and on the other end, he's given great effort, but those guys are picking up the slack defensively. So it's just been a very positive week."
+
+[https://www.youtube.com/watch?v=2r4z0dMvRFU&t=66s](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=66s)
+
+<small>[Clip it](presserclips://clip?v=2r4z0dMvRFU&t=66&q=1) · [Send to Slack](presserclips://clip?v=2r4z0dMvRFU&t=66&q=1&slack=1)</small>
+
+**2. David Adelman — "Jamal is outrageous, man. The efficiency right now is, I'm running a post-up ISO, he decides to take it." — David Adelman on Jamal Murray's elite three-point shooting efficiency** [01:48](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=108s)
+
+David Adelman: "In that sense, I think with just like the tough shot-making, I mean obviously **Luka** is really unique. Jamal is outrageous, man. The efficiency right now is, I'm running a post-up ISO, he decides to take it out to the corner, he shoots a step-back three. I mean, he's just, he's on one, and he's been good, he's been aggressive. I think it also leads to what we were just talking about, it's just that when you're out there with these other people that are willing to do all the other things, extremely hard defensively, I think it frees him up just to play in this kind of fluid motion the way he's playing. And not to mention **Yoke**, I think he had nine assists early in the game, just getting people involved. So it's just been a very positive group."
+
+[https://www.youtube.com/watch?v=2r4z0dMvRFU&t=108s](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=108s)
+
+<small>[Clip it](presserclips://clip?v=2r4z0dMvRFU&t=108&q=2) · [Send to Slack](presserclips://clip?v=2r4z0dMvRFU&t=108&q=2&slack=1)</small>
+
+**3. Jamal Murray — "I think the defense just keeps us hanging around and I think it leads to a lot of transition." — Jamal Murray on how team defense fuels offensive transition opportunities** [06:18](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=378s)
+
+Jamal Murray: "I think the defense just keeps us hanging around and I think it leads to a lot of transition. I think we've just been on the break a little bit more often than not. I feel like I've shot a lot of pull-up threes in the last couple games, so I just feel like the pace has changed. We're getting a lot of deflections, we're switching easier within the half-court, and it's a lot of credit to **Chris** Dunn and **DJ**, and what they bring, and **CB** as well. Just those guys just hounding and being able to guard multiple positions just makes my job a lot easier, makes Yoke's job a lot easier."
+
+[https://www.youtube.com/watch?v=2r4z0dMvRFU&t=378s](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=378s)
+
+<small>[Clip it](presserclips://clip?v=2r4z0dMvRFU&t=378&q=3) · [Send to Slack](presserclips://clip?v=2r4z0dMvRFU&t=378&q=3&slack=1)</small>
+
+**4. Jamal Murray — "I've actually been kind of down since those guys got here, I ain't gonna lie." — Jamal Murray on his personal defensive uptick in blocks and steals** [07:18](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=438s)
+
+Jamal Murray: "I've actually been kind of down since those guys got here, I ain't gonna lie. They're taking away all my defensive possessions, which I'm not mad at. But I just try to make the plays. I've been in the league for a while now, so I feel like I have a good idea of personnel and where the shots are coming from, and it's a lot easier when you have Yoke and the defenders that I have beside me."
+
+[https://www.youtube.com/watch?v=2r4z0dMvRFU&t=438s](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=438s)
+
+<small>[Clip it](presserclips://clip?v=2r4z0dMvRFU&t=438&q=4) · [Send to Slack](presserclips://clip?v=2r4z0dMvRFU&t=438&q=4&slack=1)</small>
+
+**5. Julian Strawther — "I feel like their energy has been super contagious. The extra possessions they've been giving us has been amazing." — Julian Strawther on the contagious energy of Chris and Derrick** [12:18](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=738s)
+
+Julian Strawther: "For me, the energy that they bring to the game and the disruption on the defensive end, it just put us in transition so much, and that's where a lot of us thrive. So I feel like their energy has been super contagious. The extra possessions they've been giving us has been amazing, and then off the floor in the locker room, they've been great too. So it's been real good additions."
+
+[https://www.youtube.com/watch?v=2r4z0dMvRFU&t=738s](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=738s)
+
+<small>[Clip it](presserclips://clip?v=2r4z0dMvRFU&t=738&q=5) · [Send to Slack](presserclips://clip?v=2r4z0dMvRFU&t=738&q=5&slack=1)</small>
+
+**6. Julian Strawther — "It's just something that me and my original trainer Wesley Riewe worked on and just drilled." — Julian Strawther on developing his signature floater with trainer Wesley Riewe** [13:45](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=825s)
+
+Julian Strawther: "It's just something that me and my original trainer **Wesley Riewe** worked on and just drilled. He always used to tell me like, we don't need you going in there with all the trees all the time and trying to finish over them. So that's the kind of the shot we leaned on, and funny enough, a lot of people wanted me to take it out of my game for a while before I got to college, but **Coach Few** dove into it a lot and I used it there a lot too. So I love the floater to death."
+
+[https://www.youtube.com/watch?v=2r4z0dMvRFU&t=825s](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=825s)
+
+<small>[Clip it](presserclips://clip?v=2r4z0dMvRFU&t=825&q=6) · [Send to Slack](presserclips://clip?v=2r4z0dMvRFU&t=825&q=6&slack=1)</small>
+
+**7. Julian Strawther — "Jamal for sure. Jamal, he's always been in my corner and there's been nights where I text him." — Julian Strawther on Jamal Murray's mentorship and support** [15:13](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=913s)
+
+Julian Strawther: "**Jamal** for sure. **Jamal**, he's always been in my corner and there's been nights where I text him after after games, and in previous years where I just told him like, bro, I don't know what to do, what can I do? And you know, he's been there for me, just giving me advice, keeping my spirits lifted, and then also just, you know, with my game, just showing me different nuances and different things I can add. So I'm really appreciative of what **Jamal**'s meant to me."
+
+[https://www.youtube.com/watch?v=2r4z0dMvRFU&t=913s](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=913s)
+
+<small>[Clip it](presserclips://clip?v=2r4z0dMvRFU&t=913&q=7) · [Send to Slack](presserclips://clip?v=2r4z0dMvRFU&t=913&q=7&slack=1)</small>
+
+**8. Derrick Jones Jr. — "With this league, it's always a next man up mentality. Sometimes it might be K, sometimes it might be CB." — Derrick Jones Jr. on the team's 'next man up' mentality** [18:10](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=1090s)
+
+Derrick Jones Jr.: "With this league, it's always a next man up mentality. Sometimes it might be K, sometimes it might be **CB**, sometimes it might be **Cam**. It's just like, at any time it could be anybody, and on the offensive end it's the same thing. It could be anybody. That's the way that the game is played nowadays, so for us, it's just go out there and do everything we're supposed to do."
+
+[https://www.youtube.com/watch?v=2r4z0dMvRFU&t=1090s](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=1090s)
+
+<small>[Clip it](presserclips://clip?v=2r4z0dMvRFU&t=1090&q=8) · [Send to Slack](presserclips://clip?v=2r4z0dMvRFU&t=1090&q=8&slack=1)</small>
+
+**9. Marvin Bagley III — "Everybody is helping each other out, everybody's playing with energy, just active." — Marvin Bagley III on the team's four-game win streak** [20:56](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=1256s)
+
+Marvin Bagley III: "Everybody is helping each other out, everybody's playing with energy, just active. I think that's the biggest thing. We're getting deflections, getting stops, stops at the rim, and once we get those stops, we're able to get out in transition and convert and execute on the offensive end too. So I just think it's our activity level and just the energy, everybody's talking out there, you can hear everybody talking even from the bench. It's just the energies is up and that's what we're going to need."
+
+[https://www.youtube.com/watch?v=2r4z0dMvRFU&t=1256s](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=1256s)
+
+<small>[Clip it](presserclips://clip?v=2r4z0dMvRFU&t=1256&q=9) · [Send to Slack](presserclips://clip?v=2r4z0dMvRFU&t=1256&q=9&slack=1)</small>
 
 ---
 
