@@ -1,0 +1,192 @@
+{
+  "video_title": "Rick Carlisle On Game Against the Denver Nuggets | Media Availability",
+  "speakers_seen": [
+    "Rick Carlisle"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:00",
+      "summary_phrase": "Rick Carlisle praises officiating crew after Denver Nuggets game",
+      "names_mentioned": [
+        "Kevin Cutler",
+        "Robert Hussey",
+        "CJ Washington"
+      ],
+      "excerpt": "I want to give a shout out to the officials, two guys working tonight, Kevin Cutler, Robert Hussey.",
+      "quote": "First of all, I want to give a shout out to the officials, two guys working tonight, Kevin Cutler, Robert Hussey. Hussey did a very, did a great job really. And CJ Washington was the third. Had some physical, had some issues this afternoon, I guess, and so wishing him the best and I hope he's okay.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Rick Carlisle gives a shout out to the officiating crew after tonight's game against the Nuggets and shares well wishes for official CJ Washington.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle comments on the officiating crew during his postgame media availability following the game against the Denver Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:23",
+      "summary_phrase": "Rick Carlisle identifies turnovers and rebounding as primary game issues",
+      "names_mentioned": [],
+      "excerpt": "The first quarter hurt us badly, turnovers were a big problem in the game.",
+      "quote": "It's a tough game, tough situation. The first quarter hurt us badly, turnovers were a big problem in the game, and the rebounding was the other thing. So, have to do better in those two areas.",
+      "text_blocks": [],
+      "start_seconds": 23,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Rick Carlisle identifies turnovers and rebounding as the primary issues that hurt the Pacers in their loss to the Nuggets.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle identifies turnovers and rebounding as the primary factors that led to the team's loss against the Denver Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rick Carlisle",
+      "timestamp": "01:14",
+      "summary_phrase": "Rick Carlisle updates Aaron Nesmith's injury status",
+      "names_mentioned": [
+        "Aaron Nesmith",
+        "Pascal Siakam"
+      ],
+      "excerpt": "Aaron's situation with his right ankle is something that's been bothersome and it was sore.",
+      "quote": "Aaron's situation with his right ankle is something that's been bothersome and it was sore and so, you know, he was ruled out earlier this afternoon. And then, you know, missing him and Pascal Siakam makes it tough.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Rick Carlisle confirms Aaron Nesmith was ruled out due to a sore right ankle and notes that missing both Nesmith and Pascal Siakam made it a tough night for the Pacers.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aaron Nesmith",
+          "Pascal Siakam"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rick Carlisle provides an update on Aaron Nesmith's ankle injury and notes the impact of missing both him and Pascal Siakam.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rick Carlisle",
+      "timestamp": "01:30",
+      "summary_phrase": "Rick Carlisle praises Obi Toppin and Isaiah Jackson's performance",
+      "names_mentioned": [
+        "Obi Toppin",
+        "Isaiah Jackson",
+        "Nikola Jokic"
+      ],
+      "excerpt": "I thought Obi played well, and Zoo had another big night in the boards.",
+      "quote": "I thought Obi played well, and Zoo had another big night in the boards and he battled Nikola Jokic well. There were some good things. Disappointing not to get the win, but we've got to move on and get ready for the next one.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Rick Carlisle praises Obi Toppin and Isaiah Jackson for their performance against the Nuggets, specifically highlighting Jackson's battle on the boards against Nikola Jokic.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Obi Toppin",
+          "Isaiah Jackson",
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "IND",
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rick Carlisle evaluates the performances of Obi Toppin and Isaiah Jackson following the game against the Denver Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rick Carlisle",
+      "timestamp": "01:53",
+      "summary_phrase": "Rick Carlisle reflects on Drew Timme's opportunity to play",
+      "names_mentioned": [
+        "Drew Timme",
+        "Ryan Timme",
+        "Andrew Nembhard"
+      ],
+      "excerpt": "Very special. I'm trying to think of the number of times it's happened in this league.",
+      "quote": "Very special. I'm trying to think of the number of times it's happened in this league. It happens every once in a while, but those two are very close. We know his brother Ryan very, very well. He worked out at our facility a lot during the summer with Andrew Nembhard and they're both great kids, so that was a great moment.",
+      "text_blocks": [],
+      "start_seconds": 113,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Rick Carlisle calls it a special moment to see Drew Timme get an opportunity to play, noting his close relationship with the Timme family.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Drew Timme",
+          "Andrew Nembhard"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle discusses Drew Timme's opportunity to play and his connection to the team through previous summer workouts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "j_Ap913JHPI",
+  "url": "https://www.youtube.com/watch?v=j_Ap913JHPI",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-12-28T04:16:33Z",
+  "duration_seconds": 211,
+  "processed_at": "2026-12-28T04:30:56Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}

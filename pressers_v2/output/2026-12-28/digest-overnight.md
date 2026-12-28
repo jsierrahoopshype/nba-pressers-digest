@@ -2,7 +2,17 @@
 
 # Best of the best
 
-**1. Carter Bryant — "I come from a background of being around the deaf community. The deaf community is very expressive." — Carter Bryant on his expressive nature and deaf community background** [03:24](https://www.youtube.com/watch?v=csv6eFZ5uUo&t=204s)
+**1. Rick Carlisle — "Aaron's situation with his right ankle is something that's been bothersome and it was sore." — Rick Carlisle updates Aaron Nesmith's injury status** [01:14](https://www.youtube.com/watch?v=j_Ap913JHPI&t=74s)
+
+Rick Carlisle: "Aaron's situation with his right ankle is something that's been bothersome and it was sore and so, you know, he was ruled out earlier this afternoon. And then, you know, missing him and **Pascal Siakam** makes it tough."
+
+[https://www.youtube.com/watch?v=j_Ap913JHPI&t=74s](https://www.youtube.com/watch?v=j_Ap913JHPI&t=74s)
+
+From: [Rick Carlisle On Game Against the Denver Nuggets \| Media Availability](https://www.youtube.com/watch?v=j_Ap913JHPI) · *Indiana Pacers*
+
+<small>[Clip it](presserclips://clip?v=j_Ap913JHPI&t=74&q=3) · [Send to Slack](presserclips://clip?v=j_Ap913JHPI&t=74&q=3&slack=1)</small>
+
+**2. Carter Bryant — "I come from a background of being around the deaf community. The deaf community is very expressive." — Carter Bryant on his expressive nature and deaf community background** [03:24](https://www.youtube.com/watch?v=csv6eFZ5uUo&t=204s)
 
 Carter Bryant: "Just who I am. I come from a background of being around the deaf community. The deaf community is very expressive, whether it's you making eye contact with someone, whether it's you showing your emotion on your face and being excited or signing with big arms or whatever the case may be when you're trying to be excited or say someone is being loud or disruptive or distracted versus when you're saying somebody is being shy or quiet, it's usually a smaller sign and close to your body. So just understanding your eyes, your eyebrows, you're using your face, using your hands, bigger emotions, whatever the case may be. I think that just comes from that, but also just I'm learning every day just who I am and how I go about things. And sometimes it doesn't help me with how expressive I am or how I can't hide stuff on my face. My mom used to always tell me growing up, fix your face, but I mean, it's who I am, so I'm never going to take that away."
 
@@ -12,7 +22,7 @@ From: [Carter Bryant on His Finding His Way on Both Sides of the Ball](https://w
 
 <small>[Clip it](presserclips://clip?v=csv6eFZ5uUo&t=204&q=5) · [Send to Slack](presserclips://clip?v=csv6eFZ5uUo&t=204&q=5&slack=1)</small>
 
-**2. Stephon Castle — "he can't really hide his emotions on his face, so sometimes it's funny, sometimes it's tough." — Stephon Castle on teammate Harrison Ingram's emotional playing style** [00:40](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=40s)
+**3. Stephon Castle — "he can't really hide his emotions on his face, so sometimes it's funny, sometimes it's tough." — Stephon Castle on teammate Harrison Ingram's emotional playing style** [00:40](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=40s)
 
 Stephon Castle: "Just how much he cares. I think he can't really hide his emotions on his face, so sometimes it's funny, sometimes it's tough, but especially when he's playing well and he's trying not to show it and act all nonchalant, that's when I feel like it's the best. I think just how hard he plays, whether he's scoring the ball or not, is a big trait of his."
 
@@ -22,7 +32,7 @@ From: [Stephon Castle on Spurs Setting the Tone Early in the Game](https://www.y
 
 <small>[Clip it](presserclips://clip?v=2gtxbW0s2XY&t=40&q=2) · [Send to Slack](presserclips://clip?v=2gtxbW0s2XY&t=40&q=2&slack=1)</small>
 
-**3. Brandon Miller — "we had a game plan of stopping their creators" — Brandon Miller on defensive focus against Giannis Antetokounmpo and Bam Adebayo** [01:06](https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s)
+**4. Brandon Miller — "we had a game plan of stopping their creators" — Brandon Miller on defensive focus against Giannis Antetokounmpo and Bam Adebayo** [01:06](https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s)
 
 Brandon Miller: "I don't think it was just offense. I think we obviously had a game plan of stopping their creators. Giannis was one, Bam was another one. So just kind of keying in on those guys, being focused on our defensive side and then our defensive tendencies, which led to threes. I can say our defense kind of carried over to our offense as far as shot making, shot prep, or if it's a great shot or a bad shot, I think our defense played into that a lot."
 
@@ -32,7 +42,7 @@ From: [Brandon Miller Talks About 33 Point Outing in Win vs. Heat \| 12/27/2026]
 
 <small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=66&q=3) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=66&q=3&slack=1)</small>
 
-**4. Zach Lavine — "I was ironically, we were just talking about it a couple weeks ago, I was like man" — Zach Lavine on hitting a long-range shot and team's shooting struggles** [14:29](https://www.youtube.com/watch?v=GN390YbaMVU&t=869s)
+**5. Zach Lavine — "I was ironically, we were just talking about it a couple weeks ago, I was like man" — Zach Lavine on hitting a long-range shot and team's shooting struggles** [14:29](https://www.youtube.com/watch?v=GN390YbaMVU&t=869s)
 
 Zach Lavine: "I was ironically, we were just talking about it a couple weeks ago, I was like man, everyone seems to hit a half court shot. I ain't seen one here in a couple years, but it looked good. That would have helped at the end of the game, but I know that's a prayer. You did it like five minutes after **Dylan Harper** did the same thing, they did too. Did his count? Yes. Of course, that seems about right for us this year."
 
@@ -40,7 +50,7 @@ Zach Lavine: "I was ironically, we were just talking about it a couple weeks ago
 
 From: [Mike Woodson, Kings players assess close loss to Jazz \| NBC Sports California](https://www.youtube.com/watch?v=GN390YbaMVU) · *Sacramento Kings*
 
-**5. Jared McCain — "He's so tough. It's funny when he's out there, he's just able to maneuver." — Jared McCain on Jalen Williams' toughness and growth** [03:58](https://www.youtube.com/watch?v=JEUGmb6fwD4&t=238s)
+**6. Jared McCain — "He's so tough. It's funny when he's out there, he's just able to maneuver." — Jared McCain on Jalen Williams' toughness and growth** [03:58](https://www.youtube.com/watch?v=JEUGmb6fwD4&t=238s)
 
 Jared McCain: "He's so tough. It's funny when he's out there, he's just able to maneuver out there and sometimes I'm like, 'Wow, I need to add that to my bag.' He's been working really hard to get back and to see him flourish, to see his shots go in, his reads, he thinks the game very well, his finishing, and now his shooting, it's really awesome to see him go out there and just hoop."
 
@@ -50,7 +60,7 @@ From: [Jared McCain on Playing Free \| Postgame Media \| December 27, 2026](http
 
 <small>[Clip it](presserclips://clip?v=JEUGmb6fwD4&t=238&q=6) · [Send to Slack](presserclips://clip?v=JEUGmb6fwD4&t=238&q=6&slack=1)</small>
 
-**6. Darius Acuff Jr. — "I just think our starts has been bad the last two to three games." — Darius Acuff Jr. on the Kings' recent poor game starts** [00:14](https://www.youtube.com/watch?v=MILpKfPmmkE&t=14s)
+**7. Darius Acuff Jr. — "I just think our starts has been bad the last two to three games." — Darius Acuff Jr. on the Kings' recent poor game starts** [00:14](https://www.youtube.com/watch?v=MILpKfPmmkE&t=14s)
 
 Darius Acuff Jr.: "Most definitely improving. I just think our starts has been bad the last two to three games, and that starts with me just coming out lackluster. Getting the team down double digits early in the first quarter, that can't happen because we got to fight all the way back. And now we in a game like that where we could have just been up the whole game if we do the little things, but I just think we got to have better starts. But I definitely see the improvement every game for sure."
 
@@ -58,7 +68,7 @@ Darius Acuff Jr.: "Most definitely improving. I just think our starts has been b
 
 From: [Darius Acuff Jr. states Kings need better starts after loss \| NBC Sports California](https://www.youtube.com/watch?v=MILpKfPmmkE) · *Sacramento Kings*
 
-**7. Ausar Thompson — "We knew we were small missing Jalen Duren, Jaden Ivey, Obi Toppin, so we had to play a little bigger." — Ausar Thompson on the team's rebounding effort despite missing key players** [00:41](https://www.youtube.com/watch?v=Ng0w2uJkVIM&t=41s)
+**8. Ausar Thompson — "We knew we were small missing Jalen Duren, Jaden Ivey, Obi Toppin, so we had to play a little bigger." — Ausar Thompson on the team's rebounding effort despite missing key players** [00:41](https://www.youtube.com/watch?v=Ng0w2uJkVIM&t=41s)
 
 Ausar Thompson: "We battled on the boards, you know, we gave it our all. We knew we were small missing **Jalen Duren**, **Jaden Ivey**, **Obi Toppin**, so we had to play a little bigger. I mean, Paul Reed is used to it, so Paul Reed battles every night."
 
@@ -68,7 +78,7 @@ From: [Post Game Press Conference l Ausar Thompson l Pistons vs Trail Blazers  1
 
 <small>[Clip it](presserclips://clip?v=Ng0w2uJkVIM&t=41&q=2) · [Send to Slack](presserclips://clip?v=Ng0w2uJkVIM&t=41&q=2&slack=1)</small>
 
-**8. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive" — Kel'el Ware on his individual aggressive play style** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
+**9. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive" — Kel'el Ware on his individual aggressive play style** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
 
 Kel'el Ware: "I'm playing more aggressive. Like I said, shots aren't really falling for everyone right now, so I'm just trying to pick up a little bit of slack and be more aggressive and just to try to get better each and every game, even with everything that's going on."
 
@@ -78,7 +88,7 @@ From: [Kel'el Ware Postgame Media Availability \| 12.27.26](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=75&q=2) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=75&q=2&slack=1)</small>
 
-**9. Nikola Topić — "I'm really glad that went in and for sure that changed the momentum of the game" — Nikola Topić on his clutch three-pointers and team momentum** [00:47](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=47s)
+**10. Nikola Topić — "I'm really glad that went in and for sure that changed the momentum of the game" — Nikola Topić on his clutch three-pointers and team momentum** [00:47](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=47s)
 
 Nikola Topić: "That was some kind of an award for how we came out to play tonight and if it wasn't me it would be somebody else. I'm really glad that happened to me, but I lost the ball on the first one and I didn't have much time to think about it, so it was just normally to shoot it. I'm really glad that went in and for sure that changed the momentum of the game a little bit."
 
@@ -88,7 +98,7 @@ From: [Nikola Topić on Playing Together \| Postgame Media \| December 27, 2026]
 
 <small>[Clip it](presserclips://clip?v=Nhp_2UaHtns&t=47&q=2) · [Send to Slack](presserclips://clip?v=Nhp_2UaHtns&t=47&q=2&slack=1)</small>
 
-**10. Dylan Harper — "I feel like today we played as a team and I mean you won't score 132 points without" — Dylan Harper on the Spurs' team-oriented offensive success** [00:13](https://www.youtube.com/watch?v=S1S2soFv7sE&t=13s)
+**11. Dylan Harper — "I feel like today we played as a team and I mean you won't score 132 points without" — Dylan Harper on the Spurs' team-oriented offensive success** [00:13](https://www.youtube.com/watch?v=S1S2soFv7sE&t=13s)
 
 Dylan Harper: "Obviously coach said the passing and I feel like we played our style, our brand of basketball today and I think it showed from me getting people involved, from **Steph** getting people involved and from just taking great shots instead of just taking a shot because we're also talented, we could make shots. But I feel like today we played as a team and I mean you won't score 132 points without making some great passes."
 
@@ -98,7 +108,7 @@ From: [Dylan Harper On Spurs Playing Their Brand of Basketball](https://www.yout
 
 <small>[Clip it](presserclips://clip?v=S1S2soFv7sE&t=13&q=1) · [Send to Slack](presserclips://clip?v=S1S2soFv7sE&t=13&q=1&slack=1)</small>
 
-**11. Anthony Black — "We definitely wanted to change that and I think today was a very important win for us." — Anthony Black on the team's home-court identity** [06:10](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
+**12. Anthony Black — "We definitely wanted to change that and I think today was a very important win for us." — Anthony Black on the team's home-court identity** [06:10](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
 
 Anthony Black: "Coming in, I knew what was home versus away. We were better at away games than versus home games, so coming in here, we definitely wanted to change that. I think today was a very important win for us to start the streak at home, and we'll take care of away, but we really want to change the energy in this building and really protect home. So, it was a big win tonight."
 
@@ -108,7 +118,7 @@ From: [POSTGAME SOUND: MILWAUKEE BUCKS VS. ORLANDO MAGIC \| COACH SWEENEY, ANTHO
 
 <small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=370&q=8) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=370&q=8&slack=1)</small>
 
-**12. Kevin Porter Jr. — "As the game goes, I really was just focused on the win." — Kevin Porter Jr. on playing against his former team** [07:00](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s)
+**13. Kevin Porter Jr. — "As the game goes, I really was just focused on the win." — Kevin Porter Jr. on playing against his former team** [07:00](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s)
 
 Kevin Porter Jr.: "Probably going into it, of course, but as the game goes, I really was just focused on the win. Doesn't matter who's over there. Every game is about us, so yeah, first two minutes of course, but after that, I just wanted to flow and be impactful out there to win the game."
 
@@ -118,7 +128,7 @@ From: [POSTGAME SOUND: MILWAUKEE BUCKS VS. ORLANDO MAGIC \| COACH SWEENEY, ANTHO
 
 <small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=420&q=9) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=420&q=9&slack=1)</small>
 
-**13. Grant Williams — "I think that we now understand how to play with one another." — Grant Williams on the team's improved chemistry and efficiency** [00:38](https://www.youtube.com/watch?v=rZGUMEPmejA&t=38s)
+**14. Grant Williams — "I think that we now understand how to play with one another." — Grant Williams on the team's improved chemistry and efficiency** [00:38](https://www.youtube.com/watch?v=rZGUMEPmejA&t=38s)
 
 Grant Williams: "I think that we now understand how to play with one another. That's another thing. I think the beginning of the season, guys were just trying to make plays that they thought were the best play available, or they had something in mind themselves that another person thought was something else. So I think that camaraderie we built over the past couple months, as well as just being more mindful of what we're trying to accomplish and who we're trying to involve, has really allowed us to adapt and keep the turnovers low."
 
@@ -1015,6 +1025,54 @@ Taylor Jenkins: "There's been some games where afterward he'll say, 'There was a
 [https://www.youtube.com/watch?v=iIjZcjD2u6A&t=208s](https://www.youtube.com/watch?v=iIjZcjD2u6A&t=208s)
 
 <small>[Clip it](presserclips://clip?v=iIjZcjD2u6A&t=208&q=4) · [Send to Slack](presserclips://clip?v=iIjZcjD2u6A&t=208&q=4&slack=1)</small>
+
+---
+
+## Rick Carlisle On Game Against the Denver Nuggets | Media Availability — *Indiana Pacers*
+
+Source: [https://www.youtube.com/watch?v=j_Ap913JHPI](https://www.youtube.com/watch?v=j_Ap913JHPI)
+
+_Speakers identified: Rick Carlisle_
+
+**1. Rick Carlisle — "I want to give a shout out to the officials, two guys working tonight, Kevin Cutler, Robert Hussey." — Rick Carlisle praises officiating crew after Denver Nuggets game** [00:00](https://www.youtube.com/watch?v=j_Ap913JHPI&t=0s)
+
+Rick Carlisle: "First of all, I want to give a shout out to the officials, two guys working tonight, **Kevin Cutler**, **Robert Hussey**. Hussey did a very, did a great job really. And **CJ Washington** was the third. Had some physical, had some issues this afternoon, I guess, and so wishing him the best and I hope he's okay."
+
+[https://www.youtube.com/watch?v=j_Ap913JHPI&t=0s](https://www.youtube.com/watch?v=j_Ap913JHPI&t=0s)
+
+<small>[Clip it](presserclips://clip?v=j_Ap913JHPI&t=0&q=1) · [Send to Slack](presserclips://clip?v=j_Ap913JHPI&t=0&q=1&slack=1)</small>
+
+**2. Rick Carlisle — "The first quarter hurt us badly, turnovers were a big problem in the game." — Rick Carlisle identifies turnovers and rebounding as primary game issues** [00:23](https://www.youtube.com/watch?v=j_Ap913JHPI&t=23s)
+
+Rick Carlisle: "It's a tough game, tough situation. The first quarter hurt us badly, turnovers were a big problem in the game, and the rebounding was the other thing. So, have to do better in those two areas."
+
+[https://www.youtube.com/watch?v=j_Ap913JHPI&t=23s](https://www.youtube.com/watch?v=j_Ap913JHPI&t=23s)
+
+<small>[Clip it](presserclips://clip?v=j_Ap913JHPI&t=23&q=2) · [Send to Slack](presserclips://clip?v=j_Ap913JHPI&t=23&q=2&slack=1)</small>
+
+**3. Rick Carlisle — "Aaron's situation with his right ankle is something that's been bothersome and it was sore." — Rick Carlisle updates Aaron Nesmith's injury status** [01:14](https://www.youtube.com/watch?v=j_Ap913JHPI&t=74s)
+
+Rick Carlisle: "Aaron's situation with his right ankle is something that's been bothersome and it was sore and so, you know, he was ruled out earlier this afternoon. And then, you know, missing him and **Pascal Siakam** makes it tough."
+
+[https://www.youtube.com/watch?v=j_Ap913JHPI&t=74s](https://www.youtube.com/watch?v=j_Ap913JHPI&t=74s)
+
+<small>[Clip it](presserclips://clip?v=j_Ap913JHPI&t=74&q=3) · [Send to Slack](presserclips://clip?v=j_Ap913JHPI&t=74&q=3&slack=1)</small>
+
+**4. Rick Carlisle — "I thought Obi played well, and Zoo had another big night in the boards." — Rick Carlisle praises Obi Toppin and Isaiah Jackson's performance** [01:30](https://www.youtube.com/watch?v=j_Ap913JHPI&t=90s)
+
+Rick Carlisle: "I thought Obi played well, and Zoo had another big night in the boards and he battled **Nikola Jokic** well. There were some good things. Disappointing not to get the win, but we've got to move on and get ready for the next one."
+
+[https://www.youtube.com/watch?v=j_Ap913JHPI&t=90s](https://www.youtube.com/watch?v=j_Ap913JHPI&t=90s)
+
+<small>[Clip it](presserclips://clip?v=j_Ap913JHPI&t=90&q=4) · [Send to Slack](presserclips://clip?v=j_Ap913JHPI&t=90&q=4&slack=1)</small>
+
+**5. Rick Carlisle — "Very special. I'm trying to think of the number of times it's happened in this league." — Rick Carlisle reflects on Drew Timme's opportunity to play** [01:53](https://www.youtube.com/watch?v=j_Ap913JHPI&t=113s)
+
+Rick Carlisle: "Very special. I'm trying to think of the number of times it's happened in this league. It happens every once in a while, but those two are very close. We know his brother Ryan very, very well. He worked out at our facility a lot during the summer with **Andrew Nembhard** and they're both great kids, so that was a great moment."
+
+[https://www.youtube.com/watch?v=j_Ap913JHPI&t=113s](https://www.youtube.com/watch?v=j_Ap913JHPI&t=113s)
+
+<small>[Clip it](presserclips://clip?v=j_Ap913JHPI&t=113&q=5) · [Send to Slack](presserclips://clip?v=j_Ap913JHPI&t=113&q=5&slack=1)</small>
 
 ---
 
