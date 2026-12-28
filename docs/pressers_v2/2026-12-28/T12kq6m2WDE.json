@@ -1,0 +1,623 @@
+{
+  "video_title": "Lakers vs Grizzlies | Postgame Interviews x Highlights: December 27, 2026",
+  "speakers_seen": [
+    "Austin Reaves",
+    "JJ Redick",
+    "Collin Sexton"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Austin Reaves",
+      "timestamp": "00:03",
+      "summary_phrase": "Austin Reaves on the Lakers' team-oriented victory",
+      "names_mentioned": [],
+      "excerpt": "good team win",
+      "quote": "Good team win.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 8,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Austin Reaves on the Lakers win over the Grizzlies: Good team win.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves comments on the Lakers' team victory after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "02:02",
+      "summary_phrase": "JJ Redick on Austin Reaves battling illness and cramps",
+      "names_mentioned": [
+        "Austin Reaves"
+      ],
+      "excerpt": "Austin Reaves does not feel well, I do not think he left his bed for 48 hours",
+      "quote": "It was a gutsy performance from us. It starts with Austin Reaves. He has not felt well. I do not think he left his bed for the last 48 hours and got some cramps there in the second half and battled through that. Our guys again responding to some adversity over the last few days.",
+      "text_blocks": [],
+      "start_seconds": 122,
+      "end_seconds": 143,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 8,
+      "social_post": "JJ Redick reveals Austin Reaves played through a severe illness: He has not felt well and I do not think he left his bed for the last 48 hours. It was a gutsy performance.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Austin Reaves"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "JJ Redick discusses Austin Reaves playing through an illness and cramps during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "JJ Redick",
+      "timestamp": "02:30",
+      "summary_phrase": "JJ Redick on the Lakers' offensive execution at halftime",
+      "names_mentioned": [],
+      "excerpt": "the message at halftime in terms of the offense was they were doing exactly what we asked",
+      "quote": "The message at halftime in terms of the offense was they were doing exactly what we asked them to do, which was get to next actions, pass to each other, move the ball. It was our second-highest potential assist half in the first half. We just did not make shots. We came out in the third quarter, made some threes, and ended up with our highest passing game overall and second-highest potential assist game.",
+      "text_blocks": [],
+      "start_seconds": 150,
+      "end_seconds": 178,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JJ Redick on the Lakers offensive execution: The message at halftime was to get to next actions and move the ball. We just did not make shots in the first half.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick explains the offensive execution and ball movement strategy used by the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "JJ Redick",
+      "timestamp": "03:23",
+      "summary_phrase": "JJ Redick on the Grizzlies' rotation and platoon substitutions",
+      "names_mentioned": [],
+      "excerpt": "they run guys in four-minute rotations and they do platoon subs and that is their philosophy",
+      "quote": "They are one of the hardest playing teams in the league. They are obviously one of the best teams in the league. They also run guys in four-minute rotations and they do platoon subs and that is their philosophy to keep guys fresh. So it was gutsy for us to outwork them in the second half. It was a big-time performance from all our guys.",
+      "text_blocks": [],
+      "start_seconds": 203,
+      "end_seconds": 228,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "JJ Redick on the Grizzlies' unique strategy: They run guys in four minute rotations and do platoon subs to keep guys fresh. It was gutsy for us to outwork them.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "JJ Redick praises the Memphis Grizzlies' rotation philosophy and work ethic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "JJ Redick",
+      "timestamp": "03:55",
+      "summary_phrase": "JJ Redick on the difficulty of scoring 40 points in an NBA game",
+      "names_mentioned": [
+        "Austin Reaves"
+      ],
+      "excerpt": "it is extremely difficult to drop 40 points in an NBA game period",
+      "quote": "It is extremely difficult to drop 40 points in an NBA game period. It took me 15 years to do it once. Austin Reaves, I thought, really controlled the game. He was really good on-ball and even better off-ball, if that makes sense. It is a credit to Q and Bull for keeping us organized and running the offense so that Austin did not have to bring the ball up versus Wells or Coward every possession, conserving some level of energy.",
+      "text_blocks": [],
+      "start_seconds": 235,
+      "end_seconds": 266,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "JJ Redick on the difficulty of scoring 40 points: It is extremely difficult to drop 40 points in an NBA game period. It took me 15 years to do it once.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Austin Reaves",
+          "Quentin Grimes",
+          "Walker Kessler"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses the difficulty of scoring 40 points and praises Austin Reaves' performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "JJ Redick",
+      "timestamp": "05:14",
+      "summary_phrase": "JJ Redick on Austin Reaves' resilience while playing through illness",
+      "names_mentioned": [
+        "Austin Reaves"
+      ],
+      "excerpt": "he had been cramping and I actually because of the way that challenge situation worked out",
+      "quote": "He had been cramping and I actually because of the way that challenge situation worked out where he called a timeout after my timeout and I do not know why that is a rule that I do not get to keep my timeout that he just called but whatever. I went over to him, he was like 5:37 left and I was like, are you good? I do not have any timeouts to use. He has his use it or lose it. Hopefully he uses it and he is like, no, I am good, I am good, I am good. So he did come over about three minutes later and say I need a quick sub but he gutted it out.",
+      "text_blocks": [],
+      "start_seconds": 314,
+      "end_seconds": 361,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 7,
+      "social_post": "JJ Redick on Austin Reaves battling cramps: I asked him if he was good and he was like no I am good I am good I am good. He gutted it out.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Austin Reaves"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "JJ Redick describes checking on Austin Reaves' physical condition during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "JJ Redick",
+      "timestamp": "06:00",
+      "summary_phrase": "JJ Redick on rotation adjustments and Sandro Mamukelashvili's impact",
+      "names_mentioned": [
+        "Sandro Mamukelashvili"
+      ],
+      "excerpt": "Sandro Mamukelashvili was able to be a little bit more of that offensive connector",
+      "quote": "I made a rotation adjustment tonight, Carson coming in for Walker minutes and then Sandro being alongside Walker out there. It seemed like Sandro was able to be a little bit more of that offensive connector that you described during the preseason. I thought he was very solid overall, made some good decisions. Want him out there with Walker. We are looking at everything and certainly going to look at two-man lineup combos and where we can avoid having certain guys play together and where we can have certain guys that are doing well play more together.",
+      "text_blocks": [],
+      "start_seconds": 360,
+      "end_seconds": 397,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "JJ Redick on rotation changes: I made a rotation adjustment tonight, Carson coming in for Walker minutes and then Sandro being alongside Walker out there. We are looking at everything.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Sandro Mamukelashvili",
+          "Walker Kessler"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick explains rotation adjustments made to the lineup to improve offensive connectivity.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "JJ Redick",
+      "timestamp": "07:19",
+      "summary_phrase": "JJ Redick on the execution of the ATO play for a layup",
+      "names_mentioned": [
+        "Quentin Grimes"
+      ],
+      "excerpt": "we have thrown the ball to Quentin on rip screens that when teams do not read off-ball",
+      "quote": "We have thrown the ball to Quentin on rip screens that when teams do not read off-ball probably five or six times so far and it is either led to a turnover, it has been a horrible pass and Q is falling out of bounds and like throwing a missile to the corner. So it was nice to get like a proper on-time on-target cut. Because we had run a version of that earlier and we did throw a terrible pass and Q did fall out of bounds and did rifle a pass to the corner, I in the timeout said to my coach, I am going to run the play call for it and I said I am going to run this. I said Q is going to get a layup here if we throw a good pass and Sandro delivered.",
+      "text_blocks": [],
+      "start_seconds": 439,
+      "end_seconds": 494,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JJ Redick on the ATO play: I said Q is going to get a layup here if we throw a good pass and Sandro delivered.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Quentin Grimes",
+          "Sandro Mamukelashvili"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick details the execution of an out-of-bounds play that resulted in a layup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "JJ Redick",
+      "timestamp": "08:35",
+      "summary_phrase": "JJ Redick on Austin Reaves' connection with the Lakers fanbase",
+      "names_mentioned": [
+        "Austin Reaves"
+      ],
+      "excerpt": "it is all the characteristics I always talk about with him",
+      "quote": "It is all the characteristics I always talk about with him. I think the other thing that is a big part of it is he started out as a Laker. He started out as a two-way, even though he was not really a two-way because he never actually whatever, you know. But he is homegrown. That is why Magic is so beloved, that is why Kobe is so beloved. It is important. I think that is a big part of it and he has just got a winning mentality, a tough competitive mentality, and I think the fans here in LA have always appreciated that.",
+      "text_blocks": [],
+      "start_seconds": 515,
+      "end_seconds": 555,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "JJ Redick on why Austin Reaves is beloved in LA: He is homegrown. That is why Magic is so beloved, that is why Kobe is so beloved. It is important.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Austin Reaves",
+          "Magic Johnson",
+          "Kobe Bryant"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses why Austin Reaves is beloved by the Lakers fanbase.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Collin Sexton",
+      "timestamp": "11:47",
+      "summary_phrase": "Collin Sexton on the team's second-half adjustment and focus",
+      "names_mentioned": [],
+      "excerpt": "we all buckled down we continue to play harder than they did",
+      "quote": "Honestly just settling into the game. I think a couple foul calls could have went my way in the first half, but I tried not to let that affect two halves as I always say. The first half of basketball may not go your way, but it is always two halves and it is time to re-center yourself and have a different approach. I feel like I had that in the second half and even just the team as well. We all buckled down, we continue to play harder than they did, and we got a bunch of stops down the stretch.",
+      "text_blocks": [],
+      "start_seconds": 707,
+      "end_seconds": 746,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Collin Sexton on the second half adjustment: The first half of basketball may not go your way, but it is always two halves and it is time to re-center yourself.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Collin Sexton reflects on his second-half adjustments and the team's defensive effort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Collin Sexton",
+      "timestamp": "12:28",
+      "summary_phrase": "Collin Sexton on Austin Reaves' inspiring performance while ill",
+      "names_mentioned": [
+        "Austin Reaves"
+      ],
+      "excerpt": "no matter how he is feeling he is going to always put us first",
+      "quote": "It is very encouraging to see. No matter how he is feeling he is going to always put us first. Tonight he could have easily sat down and rested and tried to get well, but you can just tell he is relentless and he is one of those people that puts the team first in all times. Tonight he played really well and super excited for him to go out there and take us home. Him and Q, they stepped up big for us down the stretch.",
+      "text_blocks": [],
+      "start_seconds": 748,
+      "end_seconds": 781,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Collin Sexton on Austin Reaves playing through illness: No matter how he is feeling he is going to always put us first. You can just tell he is relentless.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Austin Reaves",
+          "Quentin Grimes"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Collin Sexton praises Austin Reaves and Quentin Grimes for their performance while playing through adversity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Collin Sexton",
+      "timestamp": "13:10",
+      "summary_phrase": "Collin Sexton on the team's ability to correct mistakes",
+      "names_mentioned": [],
+      "excerpt": "we allowed to look ourselves in the mirror and try to correct some things",
+      "quote": "We allowed to look ourselves in the mirror and try to correct some things. I feel like we had some slippage. Even though we have been winning the last couple weeks, we have had some slippage in the wrong direction and I feel like we were able to buckle those things down and correct them. I feel like at the end of the day those days are needed. Even though we play 6:00 game, usually we do not really have shootaround or whatever early, but today we had a pretty hard shootaround and you can tell it worked today and we was all locked in.",
+      "text_blocks": [],
+      "start_seconds": 790,
+      "end_seconds": 830,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Collin Sexton on correcting mistakes: We allowed to look ourselves in the mirror and try to correct some things. We had some slippage in the wrong direction.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Collin Sexton discusses the importance of the team's recent hard practice sessions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Collin Sexton",
+      "timestamp": "14:00",
+      "summary_phrase": "Collin Sexton on the team's collective confidence and resilience",
+      "names_mentioned": [],
+      "excerpt": "continue to have confidence in himself but confidence in the system",
+      "quote": "Continue to play no matter what. At the end of the day just continue to have confidence in himself but confidence in the system and know that it is all going to work itself out. I feel like early on in the game you can see, okay, I got to get it going. Now we like, okay, let's find Q and he picked up and he started taking over, especially at the end, even first half. So I was super excited for him and I am always excited for my teammates when they do well. I feel like Q, he has been playing really well these last couple games and just continue to find his rhythm, so let's keep it going.",
+      "text_blocks": [],
+      "start_seconds": 840,
+      "end_seconds": 887,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Collin Sexton on team confidence: Continue to play no matter what. At the end of the day just continue to have confidence in himself but confidence in the system.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Quentin Grimes"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Collin Sexton talks about maintaining confidence in the team system and supporting teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Collin Sexton",
+      "timestamp": "14:53",
+      "summary_phrase": "Collin Sexton on the importance of being relentless",
+      "names_mentioned": [],
+      "excerpt": "being relentless and not hanging our heads when things are not going our way",
+      "quote": "Being relentless and not hanging our heads when things are not going our way. I feel like even in the first half today we had tough stretch, but we all stuck together and that is something that JJ talked about today is like when things are not going good, let's let's change our approach and not like split away. Let's let's stay close and stay together and I feel like we did that. No matter the last couple games, I feel like they are games that we can learn from and get better.",
+      "text_blocks": [],
+      "start_seconds": 893,
+      "end_seconds": 929,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Collin Sexton on staying together: When things are not going good, let's change our approach and not split away. Let's stay close and stay together.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Collin Sexton discusses the team's resilience and JJ Redick's message about staying together.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Austin Reaves",
+      "timestamp": "17:16",
+      "summary_phrase": "Austin Reaves on his illness and recovery process",
+      "names_mentioned": [],
+      "excerpt": "played really bad on Christmas and then get home go to bed and fall asleep for 10 minutes",
+      "quote": "Played really bad on Christmas and then get home, go to bed, and fall asleep for 10 minutes and then wake up and feel like very bad. Did not get much sleep that night, running a fever. And then kind of the same thing last night. Got to sleep in this morning, did not go to shootaround or film, stayed in bed and you know, got up, had no fever, got here, tested again, no fever, and went through warmups and everything just to see if I thought that I had the energy to go and felt like I did.",
+      "text_blocks": [],
+      "start_seconds": 1036,
+      "end_seconds": 1074,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "Austin Reaves on his illness: Did not get much sleep, running a fever. Stayed in bed, had no fever, got here, tested again, no fever, and went through warmups to see if I had the energy.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Austin Reaves describes his recovery process from an illness before deciding to play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Austin Reaves",
+      "timestamp": "18:29",
+      "summary_phrase": "Austin Reaves on his decision to play through illness",
+      "names_mentioned": [
+        "JJ Redick"
+      ],
+      "excerpt": "I spoke to JJ kind of after I made the decision",
+      "quote": "I did not really talk to, I spoke to JJ, you know, kind of after I made the decision. I think his expectation of me playing was pretty low. Talked with Ed and Shane this morning when I woke up, told them I was going to get some more sleep and you know, woke up, felt decent, so I was like I will see y'all at the arena. Go through, you know, lift, warm up, get on the court, shoot, and you know, I think my time ends at 60. I shoot at 75, ends at 60 and I think that is when they have to really release that if I am, if everybody, the reporter or whatever.",
+      "text_blocks": [],
+      "start_seconds": 1109,
+      "end_seconds": 1154,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Austin Reaves on his decision to play: I spoke to JJ after I made the decision. I think his expectation of me playing was pretty low.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "JJ Redick"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Austin Reaves explains his communication with the coaching staff regarding his availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Austin Reaves",
+      "timestamp": "20:10",
+      "summary_phrase": "Austin Reaves on being embraced by the Lakers fanbase",
+      "names_mentioned": [
+        "LeBron James",
+        "Luka Doncic",
+        "Anthony Davis"
+      ],
+      "excerpt": "constantly catch myself looking like after warmups walking off the floor",
+      "quote": "I constantly catch myself looking like after warmups, walking off the floor, more so last year, you know, than this year. You know, obviously we have Bron and then Luka and then even in the past when we had AD and I look up and I see a kid with, you know, 15 on his jersey and I am kind of sitting there like, why? Like I probably would pick a Bron or or a Luka jersey. But, you know, just for them to welcome me with open arms since day one has made me feel, you know, like this is, you know, my second home and just to get the love and, you know, respect from them because, you know, they have watched a lot of really good basketball.",
+      "text_blocks": [],
+      "start_seconds": 1210,
+      "end_seconds": 1260,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 8,
+      "social_post": "Austin Reaves on seeing fans in his jersey: I look up and I see a kid with 15 on his jersey and I am kind of sitting there like, why? I probably would pick a Bron or a Luka jersey.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LeBron James",
+          "Luka Doncic",
+          "Anthony Davis"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves reflects on his relationship with the Lakers fanbase.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Austin Reaves",
+      "timestamp": "23:17",
+      "summary_phrase": "Austin Reaves' advice to kids from small towns",
+      "names_mentioned": [],
+      "excerpt": "don't let anybody tell you you can't do it",
+      "quote": "My message to them is, you know, don't let anybody tell you you can't do it. And if they do, don't listen. Had a lot of people, you know, along my journey, I had teachers tell me that, you know, I would never play Division I basketball. I had a lot of people, even people that I like love to this day, told me that, you know, I needed to have backup plans and all of that advice is cool, but, you know, when I basically threw my eggs into one basket, so, you know, basically, if you want something, you know, bad enough, go out there and give it everything you got because hard work, you know, beats a lot of things.",
+      "text_blocks": [],
+      "start_seconds": 1397,
+      "end_seconds": 1444,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Austin Reaves' advice to kids: Don't let anybody tell you you can't do it. And if they do, don't listen. If you want something bad enough, go out there and give it everything you got.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves offers advice to kids from small towns about pursuing basketball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Austin Reaves",
+      "timestamp": "24:59",
+      "summary_phrase": "Austin Reaves on his evolving role and responsibilities",
+      "names_mentioned": [],
+      "excerpt": "my role has changed I would say basically every year",
+      "quote": "My role has changed, I would say basically every year. Every year I have been asked to, you know, have a bigger responsibility and, you know, that is what I want. But with that, comes, you know, opportunities to to grow in a lot of aspects and just be willing to, you know, be taught, you know, from coaches, you know, watching other players, just being able to, you know, retain, you know, messagings from other people and help letting them help me be better.",
+      "text_blocks": [],
+      "start_seconds": 1499,
+      "end_seconds": 1532,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Austin Reaves on his role: My role has changed basically every year. Every year I have been asked to have a bigger responsibility and that is what I want.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves discusses how his role and responsibilities have evolved over time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "T12kq6m2WDE",
+  "url": "https://www.youtube.com/watch?v=T12kq6m2WDE",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-28T06:01:28Z",
+  "duration_seconds": 1533,
+  "processed_at": "2026-12-28T06:37:24Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

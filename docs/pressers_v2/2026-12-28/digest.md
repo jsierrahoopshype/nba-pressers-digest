@@ -12,7 +12,23 @@ From: [Rick Carlisle On Game Against the Denver Nuggets \| Media Availability](h
 
 <small>[Clip it](presserclips://clip?v=j_Ap913JHPI&t=74&q=2) · [Send to Slack](presserclips://clip?v=j_Ap913JHPI&t=74&q=2&slack=1)</small>
 
-**2. Carter Bryant — "I come from a background of being around the deaf community. The deaf community is very expressive." — Carter Bryant on his expressive nature and deaf community background** [03:24](https://www.youtube.com/watch?v=csv6eFZ5uUo&t=204s)
+**2. JJ Redick — "Austin Reaves does not feel well, I do not think he left his bed for 48 hours" — JJ Redick on Austin Reaves battling illness and cramps** [02:02](https://www.youtube.com/watch?v=T12kq6m2WDE&t=122s)
+
+JJ Redick: "It was a gutsy performance from us. It starts with **Austin Reaves**. He has not felt well. I do not think he left his bed for the last 48 hours and got some cramps there in the second half and battled through that. Our guys again responding to some adversity over the last few days."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=122s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=122s)
+
+From: [Lakers vs Grizzlies \| Postgame Interviews x Highlights: December 27, 2026](https://www.youtube.com/watch?v=T12kq6m2WDE) · *Los Angeles Lakers*
+
+**3. Austin Reaves — "played really bad on Christmas and then get home go to bed and fall asleep for 10 minutes" — Austin Reaves on his illness and recovery process** [17:16](https://www.youtube.com/watch?v=T12kq6m2WDE&t=1036s)
+
+Austin Reaves: "Played really bad on Christmas and then get home, go to bed, and fall asleep for 10 minutes and then wake up and feel like very bad. Did not get much sleep that night, running a fever. And then kind of the same thing last night. Got to sleep in this morning, did not go to shootaround or film, stayed in bed and you know, got up, had no fever, got here, tested again, no fever, and went through warmups and everything just to see if I thought that I had the energy to go and felt like I did."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=1036s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=1036s)
+
+From: [Lakers vs Grizzlies \| Postgame Interviews x Highlights: December 27, 2026](https://www.youtube.com/watch?v=T12kq6m2WDE) · *Los Angeles Lakers*
+
+**4. Carter Bryant — "I come from a background of being around the deaf community. The deaf community is very expressive." — Carter Bryant on his expressive nature and deaf community background** [03:24](https://www.youtube.com/watch?v=csv6eFZ5uUo&t=204s)
 
 Carter Bryant: "Just who I am. I come from a background of being around the deaf community. The deaf community is very expressive, whether it's you making eye contact with someone, whether it's you showing your emotion on your face and being excited or signing with big arms or whatever the case may be when you're trying to be excited or say someone is being loud or disruptive or distracted versus when you're saying somebody is being shy or quiet, it's usually a smaller sign and close to your body. So just understanding your eyes, your eyebrows, you're using your face, using your hands, bigger emotions, whatever the case may be. I think that just comes from that, but also just I'm learning every day just who I am and how I go about things. And sometimes it doesn't help me with how expressive I am or how I can't hide stuff on my face. My mom used to always tell me growing up, fix your face, but I mean, it's who I am, so I'm never going to take that away."
 
@@ -22,7 +38,7 @@ From: [Carter Bryant on His Finding His Way on Both Sides of the Ball](https://w
 
 <small>[Clip it](presserclips://clip?v=csv6eFZ5uUo&t=204&q=5) · [Send to Slack](presserclips://clip?v=csv6eFZ5uUo&t=204&q=5&slack=1)</small>
 
-**3. Stephon Castle — "he can't really hide his emotions on his face, so sometimes it's funny, sometimes it's tough." — Stephon Castle on teammate Harrison Ingram's emotional playing style** [00:40](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=40s)
+**5. Stephon Castle — "he can't really hide his emotions on his face, so sometimes it's funny, sometimes it's tough." — Stephon Castle on teammate Harrison Ingram's emotional playing style** [00:40](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=40s)
 
 Stephon Castle: "Just how much he cares. I think he can't really hide his emotions on his face, so sometimes it's funny, sometimes it's tough, but especially when he's playing well and he's trying not to show it and act all nonchalant, that's when I feel like it's the best. I think just how hard he plays, whether he's scoring the ball or not, is a big trait of his."
 
@@ -32,7 +48,7 @@ From: [Stephon Castle on Spurs Setting the Tone Early in the Game](https://www.y
 
 <small>[Clip it](presserclips://clip?v=2gtxbW0s2XY&t=40&q=2) · [Send to Slack](presserclips://clip?v=2gtxbW0s2XY&t=40&q=2&slack=1)</small>
 
-**4. Julian Strawther — "Jamal for sure. Jamal, he has always been in my corner and there has been nights where I text him." — Julian Strawther on Jamal Murray's mentorship** [15:13](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=913s)
+**6. Julian Strawther — "Jamal for sure. Jamal, he has always been in my corner and there has been nights where I text him." — Julian Strawther on Jamal Murray's mentorship** [15:13](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=913s)
 
 Julian Strawther: "**Jamal** for sure. **Jamal**, he has always been in my corner and there has been nights where I text him after after games and even previous years where I just told him like, bro, I do not know like, I do not know what to do, like what can I do? And you know, he has been there for me, just giving me advice, keeping me, keep my spirits lifted, and then also just, you know, with my game, just showing me different nuances and different things I can add. So, I am really appreciative of what **Jamal** has meant to me."
 
@@ -42,7 +58,7 @@ From: [Full Denver Nuggets Postgame Media Availability vs. IND🎙](https://www.
 
 <small>[Clip it](presserclips://clip?v=2r4z0dMvRFU&t=913&q=8) · [Send to Slack](presserclips://clip?v=2r4z0dMvRFU&t=913&q=8&slack=1)</small>
 
-**5. Brandon Miller — "we had a game plan of stopping their creators" — Brandon Miller on defensive focus against Giannis Antetokounmpo and Bam Adebayo** [01:06](https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s)
+**7. Brandon Miller — "we had a game plan of stopping their creators" — Brandon Miller on defensive focus against Giannis Antetokounmpo and Bam Adebayo** [01:06](https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s)
 
 Brandon Miller: "I don't think it was just offense. I think we obviously had a game plan of stopping their creators. Giannis was one, Bam was another one. So just kind of keying in on those guys, being focused on our defensive side and then our defensive tendencies, which led to threes. I can say our defense kind of carried over to our offense as far as shot making, shot prep, or if it's a great shot or a bad shot, I think our defense played into that a lot."
 
@@ -52,7 +68,7 @@ From: [Brandon Miller Talks About 33 Point Outing in Win vs. Heat \| 12/27/2026]
 
 <small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=66&q=3) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=66&q=3&slack=1)</small>
 
-**6. Zach Lavine — "I was ironically, we were just talking about it a couple weeks ago, I was like man" — Zach Lavine on hitting a long-range shot and team's shooting struggles** [14:29](https://www.youtube.com/watch?v=GN390YbaMVU&t=869s)
+**8. Zach Lavine — "I was ironically, we were just talking about it a couple weeks ago, I was like man" — Zach Lavine on hitting a long-range shot and team's shooting struggles** [14:29](https://www.youtube.com/watch?v=GN390YbaMVU&t=869s)
 
 Zach Lavine: "I was ironically, we were just talking about it a couple weeks ago, I was like man, everyone seems to hit a half court shot. I ain't seen one here in a couple years, but it looked good. That would have helped at the end of the game, but I know that's a prayer. You did it like five minutes after **Dylan Harper** did the same thing, they did too. Did his count? Yes. Of course, that seems about right for us this year."
 
@@ -60,7 +76,7 @@ Zach Lavine: "I was ironically, we were just talking about it a couple weeks ago
 
 From: [Mike Woodson, Kings players assess close loss to Jazz \| NBC Sports California](https://www.youtube.com/watch?v=GN390YbaMVU) · *Sacramento Kings*
 
-**7. Jared McCain — "He's so tough. It's funny when he's out there, he's just able to maneuver." — Jared McCain on Jalen Williams' toughness and growth** [03:58](https://www.youtube.com/watch?v=JEUGmb6fwD4&t=238s)
+**9. Jared McCain — "He's so tough. It's funny when he's out there, he's just able to maneuver." — Jared McCain on Jalen Williams' toughness and growth** [03:58](https://www.youtube.com/watch?v=JEUGmb6fwD4&t=238s)
 
 Jared McCain: "He's so tough. It's funny when he's out there, he's just able to maneuver out there and sometimes I'm like, 'Wow, I need to add that to my bag.' He's been working really hard to get back and to see him flourish, to see his shots go in, his reads, he thinks the game very well, his finishing, and now his shooting, it's really awesome to see him go out there and just hoop."
 
@@ -70,7 +86,7 @@ From: [Jared McCain on Playing Free \| Postgame Media \| December 27, 2026](http
 
 <small>[Clip it](presserclips://clip?v=JEUGmb6fwD4&t=238&q=6) · [Send to Slack](presserclips://clip?v=JEUGmb6fwD4&t=238&q=6&slack=1)</small>
 
-**8. Darius Acuff Jr. — "I just think our starts has been bad the last two to three games." — Darius Acuff Jr. on the Kings' recent poor game starts** [00:14](https://www.youtube.com/watch?v=MILpKfPmmkE&t=14s)
+**10. Darius Acuff Jr. — "I just think our starts has been bad the last two to three games." — Darius Acuff Jr. on the Kings' recent poor game starts** [00:14](https://www.youtube.com/watch?v=MILpKfPmmkE&t=14s)
 
 Darius Acuff Jr.: "Most definitely improving. I just think our starts has been bad the last two to three games, and that starts with me just coming out lackluster. Getting the team down double digits early in the first quarter, that can't happen because we got to fight all the way back. And now we in a game like that where we could have just been up the whole game if we do the little things, but I just think we got to have better starts. But I definitely see the improvement every game for sure."
 
@@ -78,7 +94,7 @@ Darius Acuff Jr.: "Most definitely improving. I just think our starts has been b
 
 From: [Darius Acuff Jr. states Kings need better starts after loss \| NBC Sports California](https://www.youtube.com/watch?v=MILpKfPmmkE) · *Sacramento Kings*
 
-**9. Ausar Thompson — "We knew we were small missing Jalen Duren, Jaden Ivey, Obi Toppin, so we had to play a little bigger." — Ausar Thompson on the team's rebounding effort despite missing key players** [00:41](https://www.youtube.com/watch?v=Ng0w2uJkVIM&t=41s)
+**11. Ausar Thompson — "We knew we were small missing Jalen Duren, Jaden Ivey, Obi Toppin, so we had to play a little bigger." — Ausar Thompson on the team's rebounding effort despite missing key players** [00:41](https://www.youtube.com/watch?v=Ng0w2uJkVIM&t=41s)
 
 Ausar Thompson: "We battled on the boards, you know, we gave it our all. We knew we were small missing **Jalen Duren**, **Jaden Ivey**, **Obi Toppin**, so we had to play a little bigger. I mean, Paul Reed is used to it, so Paul Reed battles every night."
 
@@ -88,7 +104,7 @@ From: [Post Game Press Conference l Ausar Thompson l Pistons vs Trail Blazers  1
 
 <small>[Clip it](presserclips://clip?v=Ng0w2uJkVIM&t=41&q=2) · [Send to Slack](presserclips://clip?v=Ng0w2uJkVIM&t=41&q=2&slack=1)</small>
 
-**10. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive" — Kel'el Ware on his individual aggressive play style** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
+**12. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive" — Kel'el Ware on his individual aggressive play style** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
 
 Kel'el Ware: "I'm playing more aggressive. Like I said, shots aren't really falling for everyone right now, so I'm just trying to pick up a little bit of slack and be more aggressive and just to try to get better each and every game, even with everything that's going on."
 
@@ -98,7 +114,7 @@ From: [Kel'el Ware Postgame Media Availability \| 12.27.26](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=75&q=2) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=75&q=2&slack=1)</small>
 
-**11. Jamal Murray — "I think the defense just keeps us hanging around and I think it leads to a lot of transition opportunities." — Jamal Murray on the team's defensive impact on their offense** [06:17](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=377s)
+**13. Jamal Murray — "I think the defense just keeps us hanging around and I think it leads to a lot of transition opportunities." — Jamal Murray on the team's defensive impact on their offense** [06:17](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=377s)
 
 Jamal Murray: "I think the defense just keeps us hanging around and I think it leads to a lot of transition opportunities. I think we have just been on the break a little bit more often than not. I feel like I have shot a lot of pull-up threes in the last couple of games, so I just feel like the pace has changed. We are getting a lot of deflections, we are switching easier within the half-court, and it is a lot of credit to **Chris** Dun and **DJ**, and what they bring, and **CB** as well. Just those guys just hounding and being able to guard multiple positions just makes my job a lot easier, makes Yoke's job a lot easier."
 
@@ -108,7 +124,7 @@ From: [Full Denver Nuggets Postgame Media Availability vs. IND🎙](https://www.
 
 <small>[Clip it](presserclips://clip?v=2r4z0dMvRFU&t=377&q=3) · [Send to Slack](presserclips://clip?v=2r4z0dMvRFU&t=377&q=3&slack=1)</small>
 
-**12. Nikola Topić — "I'm really glad that went in and for sure that changed the momentum of the game" — Nikola Topić on his clutch three-pointers and team momentum** [00:47](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=47s)
+**14. Nikola Topić — "I'm really glad that went in and for sure that changed the momentum of the game" — Nikola Topić on his clutch three-pointers and team momentum** [00:47](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=47s)
 
 Nikola Topić: "That was some kind of an award for how we came out to play tonight and if it wasn't me it would be somebody else. I'm really glad that happened to me, but I lost the ball on the first one and I didn't have much time to think about it, so it was just normally to shoot it. I'm really glad that went in and for sure that changed the momentum of the game a little bit."
 
@@ -118,7 +134,7 @@ From: [Nikola Topić on Playing Together \| Postgame Media \| December 27, 2026]
 
 <small>[Clip it](presserclips://clip?v=Nhp_2UaHtns&t=47&q=2) · [Send to Slack](presserclips://clip?v=Nhp_2UaHtns&t=47&q=2&slack=1)</small>
 
-**13. Dylan Harper — "I feel like today we played as a team and I mean you won't score 132 points without" — Dylan Harper on the Spurs' team-oriented offensive success** [00:13](https://www.youtube.com/watch?v=S1S2soFv7sE&t=13s)
+**15. Dylan Harper — "I feel like today we played as a team and I mean you won't score 132 points without" — Dylan Harper on the Spurs' team-oriented offensive success** [00:13](https://www.youtube.com/watch?v=S1S2soFv7sE&t=13s)
 
 Dylan Harper: "Obviously coach said the passing and I feel like we played our style, our brand of basketball today and I think it showed from me getting people involved, from **Steph** getting people involved and from just taking great shots instead of just taking a shot because we're also talented, we could make shots. But I feel like today we played as a team and I mean you won't score 132 points without making some great passes."
 
@@ -128,7 +144,7 @@ From: [Dylan Harper On Spurs Playing Their Brand of Basketball](https://www.yout
 
 <small>[Clip it](presserclips://clip?v=S1S2soFv7sE&t=13&q=1) · [Send to Slack](presserclips://clip?v=S1S2soFv7sE&t=13&q=1&slack=1)</small>
 
-**14. Anthony Black — "We definitely wanted to change that and I think today was a very important win for us." — Anthony Black on the team's home-court identity** [06:10](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
+**16. Anthony Black — "We definitely wanted to change that and I think today was a very important win for us." — Anthony Black on the team's home-court identity** [06:10](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
 
 Anthony Black: "Coming in, I knew what was home versus away. We were better at away games than versus home games, so coming in here, we definitely wanted to change that. I think today was a very important win for us to start the streak at home, and we'll take care of away, but we really want to change the energy in this building and really protect home. So, it was a big win tonight."
 
@@ -138,7 +154,7 @@ From: [POSTGAME SOUND: MILWAUKEE BUCKS VS. ORLANDO MAGIC \| COACH SWEENEY, ANTHO
 
 <small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=370&q=8) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=370&q=8&slack=1)</small>
 
-**15. Kevin Porter Jr. — "As the game goes, I really was just focused on the win." — Kevin Porter Jr. on playing against his former team** [07:00](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s)
+**17. Kevin Porter Jr. — "As the game goes, I really was just focused on the win." — Kevin Porter Jr. on playing against his former team** [07:00](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s)
 
 Kevin Porter Jr.: "Probably going into it, of course, but as the game goes, I really was just focused on the win. Doesn't matter who's over there. Every game is about us, so yeah, first two minutes of course, but after that, I just wanted to flow and be impactful out there to win the game."
 
@@ -867,6 +883,128 @@ Dylan Harper: "I feel like just the way we we play off each other and we play to
 [https://www.youtube.com/watch?v=S1S2soFv7sE&t=171s](https://www.youtube.com/watch?v=S1S2soFv7sE&t=171s)
 
 <small>[Clip it](presserclips://clip?v=S1S2soFv7sE&t=171&q=6) · [Send to Slack](presserclips://clip?v=S1S2soFv7sE&t=171&q=6&slack=1)</small>
+
+---
+
+## Lakers vs Grizzlies | Postgame Interviews x Highlights: December 27, 2026 — *Los Angeles Lakers*
+
+Source: [https://www.youtube.com/watch?v=T12kq6m2WDE](https://www.youtube.com/watch?v=T12kq6m2WDE)
+
+_Speakers identified: Austin Reaves, JJ Redick, Collin Sexton_
+
+**1. Austin Reaves — "good team win" — Austin Reaves on the Lakers' team-oriented victory** [00:03](https://www.youtube.com/watch?v=T12kq6m2WDE&t=3s)
+
+Austin Reaves: "Good team win."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=3s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=3s)
+
+**2. JJ Redick — "Austin Reaves does not feel well, I do not think he left his bed for 48 hours" — JJ Redick on Austin Reaves battling illness and cramps** [02:02](https://www.youtube.com/watch?v=T12kq6m2WDE&t=122s)
+
+JJ Redick: "It was a gutsy performance from us. It starts with **Austin Reaves**. He has not felt well. I do not think he left his bed for the last 48 hours and got some cramps there in the second half and battled through that. Our guys again responding to some adversity over the last few days."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=122s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=122s)
+
+**3. JJ Redick — "the message at halftime in terms of the offense was they were doing exactly what we asked" — JJ Redick on the Lakers' offensive execution at halftime** [02:30](https://www.youtube.com/watch?v=T12kq6m2WDE&t=150s)
+
+JJ Redick: "The message at halftime in terms of the offense was they were doing exactly what we asked them to do, which was get to next actions, pass to each other, move the ball. It was our second-highest potential assist half in the first half. We just did not make shots. We came out in the third quarter, made some threes, and ended up with our highest passing game overall and second-highest potential assist game."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=150s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=150s)
+
+**4. JJ Redick — "they run guys in four-minute rotations and they do platoon subs and that is their philosophy" — JJ Redick on the Grizzlies' rotation and platoon substitutions** [03:23](https://www.youtube.com/watch?v=T12kq6m2WDE&t=203s)
+
+JJ Redick: "They are one of the hardest playing teams in the league. They are obviously one of the best teams in the league. They also run guys in four-minute rotations and they do platoon subs and that is their philosophy to keep guys fresh. So it was gutsy for us to outwork them in the second half. It was a big-time performance from all our guys."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=203s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=203s)
+
+**5. JJ Redick — "it is extremely difficult to drop 40 points in an NBA game period" — JJ Redick on the difficulty of scoring 40 points in an NBA game** [03:55](https://www.youtube.com/watch?v=T12kq6m2WDE&t=235s)
+
+JJ Redick: "It is extremely difficult to drop 40 points in an NBA game period. It took me 15 years to do it once. **Austin Reaves**, I thought, really controlled the game. He was really good on-ball and even better off-ball, if that makes sense. It is a credit to Q and Bull for keeping us organized and running the offense so that Austin did not have to bring the ball up versus Wells or Coward every possession, conserving some level of energy."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=235s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=235s)
+
+**6. JJ Redick — "he had been cramping and I actually because of the way that challenge situation worked out" — JJ Redick on Austin Reaves' resilience while playing through illness** [05:14](https://www.youtube.com/watch?v=T12kq6m2WDE&t=314s)
+
+JJ Redick: "He had been cramping and I actually because of the way that challenge situation worked out where he called a timeout after my timeout and I do not know why that is a rule that I do not get to keep my timeout that he just called but whatever. I went over to him, he was like 5:37 left and I was like, are you good? I do not have any timeouts to use. He has his use it or lose it. Hopefully he uses it and he is like, no, I am good, I am good, I am good. So he did come over about three minutes later and say I need a quick sub but he gutted it out."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=314s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=314s)
+
+**7. JJ Redick — "Sandro Mamukelashvili was able to be a little bit more of that offensive connector" — JJ Redick on rotation adjustments and Sandro Mamukelashvili's impact** [06:00](https://www.youtube.com/watch?v=T12kq6m2WDE&t=360s)
+
+JJ Redick: "I made a rotation adjustment tonight, Carson coming in for Walker minutes and then Sandro being alongside Walker out there. It seemed like Sandro was able to be a little bit more of that offensive connector that you described during the preseason. I thought he was very solid overall, made some good decisions. Want him out there with Walker. We are looking at everything and certainly going to look at two-man lineup combos and where we can avoid having certain guys play together and where we can have certain guys that are doing well play more together."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=360s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=360s)
+
+**8. JJ Redick — "we have thrown the ball to Quentin on rip screens that when teams do not read off-ball" — JJ Redick on the execution of the ATO play for a layup** [07:19](https://www.youtube.com/watch?v=T12kq6m2WDE&t=439s)
+
+JJ Redick: "We have thrown the ball to Quentin on rip screens that when teams do not read off-ball probably five or six times so far and it is either led to a turnover, it has been a horrible pass and Q is falling out of bounds and like throwing a missile to the corner. So it was nice to get like a proper on-time on-target cut. Because we had run a version of that earlier and we did throw a terrible pass and Q did fall out of bounds and did rifle a pass to the corner, I in the timeout said to my coach, I am going to run the play call for it and I said I am going to run this. I said Q is going to get a layup here if we throw a good pass and Sandro delivered."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=439s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=439s)
+
+**9. JJ Redick — "it is all the characteristics I always talk about with him" — JJ Redick on Austin Reaves' connection with the Lakers fanbase** [08:35](https://www.youtube.com/watch?v=T12kq6m2WDE&t=515s)
+
+JJ Redick: "It is all the characteristics I always talk about with him. I think the other thing that is a big part of it is he started out as a Laker. He started out as a two-way, even though he was not really a two-way because he never actually whatever, you know. But he is homegrown. That is why Magic is so beloved, that is why Kobe is so beloved. It is important. I think that is a big part of it and he has just got a winning mentality, a tough competitive mentality, and I think the fans here in LA have always appreciated that."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=515s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=515s)
+
+**10. Collin Sexton — "we all buckled down we continue to play harder than they did" — Collin Sexton on the team's second-half adjustment and focus** [11:47](https://www.youtube.com/watch?v=T12kq6m2WDE&t=707s)
+
+Collin Sexton: "Honestly just settling into the game. I think a couple foul calls could have went my way in the first half, but I tried not to let that affect two halves as I always say. The first half of basketball may not go your way, but it is always two halves and it is time to re-center yourself and have a different approach. I feel like I had that in the second half and even just the team as well. We all buckled down, we continue to play harder than they did, and we got a bunch of stops down the stretch."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=707s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=707s)
+
+**11. Collin Sexton — "no matter how he is feeling he is going to always put us first" — Collin Sexton on Austin Reaves' inspiring performance while ill** [12:28](https://www.youtube.com/watch?v=T12kq6m2WDE&t=748s)
+
+Collin Sexton: "It is very encouraging to see. No matter how he is feeling he is going to always put us first. Tonight he could have easily sat down and rested and tried to get well, but you can just tell he is relentless and he is one of those people that puts the team first in all times. Tonight he played really well and super excited for him to go out there and take us home. Him and Q, they stepped up big for us down the stretch."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=748s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=748s)
+
+**12. Collin Sexton — "we allowed to look ourselves in the mirror and try to correct some things" — Collin Sexton on the team's ability to correct mistakes** [13:10](https://www.youtube.com/watch?v=T12kq6m2WDE&t=790s)
+
+Collin Sexton: "We allowed to look ourselves in the mirror and try to correct some things. I feel like we had some slippage. Even though we have been winning the last couple weeks, we have had some slippage in the wrong direction and I feel like we were able to buckle those things down and correct them. I feel like at the end of the day those days are needed. Even though we play 6:00 game, usually we do not really have shootaround or whatever early, but today we had a pretty hard shootaround and you can tell it worked today and we was all locked in."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=790s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=790s)
+
+**13. Collin Sexton — "continue to have confidence in himself but confidence in the system" — Collin Sexton on the team's collective confidence and resilience** [14:00](https://www.youtube.com/watch?v=T12kq6m2WDE&t=840s)
+
+Collin Sexton: "Continue to play no matter what. At the end of the day just continue to have confidence in himself but confidence in the system and know that it is all going to work itself out. I feel like early on in the game you can see, okay, I got to get it going. Now we like, okay, let's find Q and he picked up and he started taking over, especially at the end, even first half. So I was super excited for him and I am always excited for my teammates when they do well. I feel like Q, he has been playing really well these last couple games and just continue to find his rhythm, so let's keep it going."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=840s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=840s)
+
+**14. Collin Sexton — "being relentless and not hanging our heads when things are not going our way" — Collin Sexton on the importance of being relentless** [14:53](https://www.youtube.com/watch?v=T12kq6m2WDE&t=893s)
+
+Collin Sexton: "Being relentless and not hanging our heads when things are not going our way. I feel like even in the first half today we had tough stretch, but we all stuck together and that is something that JJ talked about today is like when things are not going good, let's let's change our approach and not like split away. Let's let's stay close and stay together and I feel like we did that. No matter the last couple games, I feel like they are games that we can learn from and get better."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=893s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=893s)
+
+**15. Austin Reaves — "played really bad on Christmas and then get home go to bed and fall asleep for 10 minutes" — Austin Reaves on his illness and recovery process** [17:16](https://www.youtube.com/watch?v=T12kq6m2WDE&t=1036s)
+
+Austin Reaves: "Played really bad on Christmas and then get home, go to bed, and fall asleep for 10 minutes and then wake up and feel like very bad. Did not get much sleep that night, running a fever. And then kind of the same thing last night. Got to sleep in this morning, did not go to shootaround or film, stayed in bed and you know, got up, had no fever, got here, tested again, no fever, and went through warmups and everything just to see if I thought that I had the energy to go and felt like I did."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=1036s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=1036s)
+
+**16. Austin Reaves — "I spoke to JJ kind of after I made the decision" — Austin Reaves on his decision to play through illness** [18:29](https://www.youtube.com/watch?v=T12kq6m2WDE&t=1109s)
+
+Austin Reaves: "I did not really talk to, I spoke to JJ, you know, kind of after I made the decision. I think his expectation of me playing was pretty low. Talked with Ed and Shane this morning when I woke up, told them I was going to get some more sleep and you know, woke up, felt decent, so I was like I will see y'all at the arena. Go through, you know, lift, warm up, get on the court, shoot, and you know, I think my time ends at 60. I shoot at 75, ends at 60 and I think that is when they have to really release that if I am, if everybody, the reporter or whatever."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=1109s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=1109s)
+
+**17. Austin Reaves — "constantly catch myself looking like after warmups walking off the floor" — Austin Reaves on being embraced by the Lakers fanbase** [20:10](https://www.youtube.com/watch?v=T12kq6m2WDE&t=1210s)
+
+Austin Reaves: "I constantly catch myself looking like after warmups, walking off the floor, more so last year, you know, than this year. You know, obviously we have Bron and then Luka and then even in the past when we had AD and I look up and I see a kid with, you know, 15 on his jersey and I am kind of sitting there like, why? Like I probably would pick a Bron or or a Luka jersey. But, you know, just for them to welcome me with open arms since day one has made me feel, you know, like this is, you know, my second home and just to get the love and, you know, respect from them because, you know, they have watched a lot of really good basketball."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=1210s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=1210s)
+
+**18. Austin Reaves — "don't let anybody tell you you can't do it" — Austin Reaves' advice to kids from small towns** [23:17](https://www.youtube.com/watch?v=T12kq6m2WDE&t=1397s)
+
+Austin Reaves: "My message to them is, you know, don't let anybody tell you you can't do it. And if they do, don't listen. Had a lot of people, you know, along my journey, I had teachers tell me that, you know, I would never play Division I basketball. I had a lot of people, even people that I like love to this day, told me that, you know, I needed to have backup plans and all of that advice is cool, but, you know, when I basically threw my eggs into one basket, so, you know, basically, if you want something, you know, bad enough, go out there and give it everything you got because hard work, you know, beats a lot of things."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=1397s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=1397s)
+
+**19. Austin Reaves — "my role has changed I would say basically every year" — Austin Reaves on his evolving role and responsibilities** [24:59](https://www.youtube.com/watch?v=T12kq6m2WDE&t=1499s)
+
+Austin Reaves: "My role has changed, I would say basically every year. Every year I have been asked to, you know, have a bigger responsibility and, you know, that is what I want. But with that, comes, you know, opportunities to to grow in a lot of aspects and just be willing to, you know, be taught, you know, from coaches, you know, watching other players, just being able to, you know, retain, you know, messagings from other people and help letting them help me be better."
+
+[https://www.youtube.com/watch?v=T12kq6m2WDE&t=1499s](https://www.youtube.com/watch?v=T12kq6m2WDE&t=1499s)
 
 ---
 
