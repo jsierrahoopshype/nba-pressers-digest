@@ -1,0 +1,275 @@
+{
+  "video_title": "Cavs vs Wizards | Jarrett Allen Post Game | 12.27.2026",
+  "speakers_seen": [
+    "Jarrett Allen"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jarrett Allen",
+      "timestamp": "00:07",
+      "summary_phrase": "Jarrett Allen on the Cavaliers' dominant four-game winning streak",
+      "names_mentioned": [],
+      "excerpt": "We came out with these past four games with the same dominant energy",
+      "quote": "We came out with these past four games with the same dominant energy to go out there, make a difference in the first quarter and try to hold it throughout the game.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 19,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jarrett Allen says the Cavs are playing with a new level of energy during their four game winning streak, focusing on setting the tone early in the first quarter.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen discusses the team's energy during their recent four-game winning streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jarrett Allen",
+      "timestamp": "00:20",
+      "summary_phrase": "Jarrett Allen on Evan Mobley's dominant paint presence",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "Evan was dominant down there, dunking on people left and right",
+      "quote": "Evan was dominant down there, dunking on people left and right, getting to the rim on each move that he did. And even on the defensive end, he held his own, and even when he couldn't, I felt like I had his back.",
+      "text_blocks": [],
+      "start_seconds": 20,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jarrett Allen praised Evan Mobley for his dominant performance in the paint against the Wizards, noting that he had his back on the defensive end whenever needed.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jarrett Allen praises Evan Mobley for his dominant performance in the paint on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jarrett Allen",
+      "timestamp": "00:40",
+      "summary_phrase": "Jarrett Allen on the team returning to their winning identity",
+      "names_mentioned": [],
+      "excerpt": "We're getting back to our old selves. We're getting back to the basketball that helped win us games",
+      "quote": "We're getting back to our old selves. We're getting back to the basketball that helped win us games, and we're trying to bring that to every single game we go into.",
+      "text_blocks": [],
+      "start_seconds": 40,
+      "end_seconds": 52,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jarrett Allen believes the Cavaliers are finally getting back to their old selves and playing the brand of basketball that helped them win games earlier.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen reflects on the Cavaliers returning to their winning identity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jarrett Allen",
+      "timestamp": "01:29",
+      "summary_phrase": "Jarrett Allen on the Cavaliers' defensive turnaround",
+      "names_mentioned": [],
+      "excerpt": "We're playing with a little bit of level of desperation to go out there",
+      "quote": "We're playing with a little bit of level of desperation to go out there and try to make a difference on the defensive end. We know numbers show we're not the best, but we know we have the talent and the guys that are willing to put in the effort to make a difference.",
+      "text_blocks": [],
+      "start_seconds": 89,
+      "end_seconds": 110,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jarrett Allen admits the Cavs defensive numbers have not been great, but says the team is playing with a level of desperation to turn things around on that end of the floor.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen explains the team's renewed focus and effort on the defensive end.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jarrett Allen",
+      "timestamp": "01:57",
+      "summary_phrase": "Jarrett Allen on the team's collective offensive synergy",
+      "names_mentioned": [
+        "Sam Merrill",
+        "Donovan Mitchell",
+        "Evan Mobley"
+      ],
+      "excerpt": "We're just all putting it all together at the same time and I think that's just helping",
+      "quote": "Sam has been shooting very well off the ball. I know me and him had a couple give-and-goes. James has been able to put a lot of good games together, iso, and then getting people the ball. Donovan has been at the peak of his game. Evan is Evan. We're just all putting it all together at the same time and I think that's just helping it big time.",
+      "text_blocks": [],
+      "start_seconds": 117,
+      "end_seconds": 144,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jarrett Allen on the Cavs offensive rhythm: We are all putting it together at the same time. He highlighted the contributions of Sam, James, Donovan, and Evan.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Sam Merrill",
+          "James Jones",
+          "Donovan Mitchell",
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jarrett Allen describes the collective offensive synergy of his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jarrett Allen",
+      "timestamp": "02:36",
+      "summary_phrase": "Jarrett Allen on Craig Porter Jr.'s defensive impact",
+      "names_mentioned": [
+        "Craig Porter Jr."
+      ],
+      "excerpt": "Craig is everywhere on the defensive end. It's incredible. I feel like he doesn't get enough credit",
+      "quote": "Craig is everywhere on the defensive end. It's incredible. I feel like he doesn't get enough credit for what he does, and he makes his impact on the defensive end, on the pick-and-roll, blocking shots, rebounding. He does it all, and it's easily overlooked by people.",
+      "text_blocks": [],
+      "start_seconds": 156,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jarrett Allen says Craig Porter Jr. does not get enough credit for his defensive impact, calling his ability to be everywhere on the floor incredible.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Craig Porter Jr."
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jarrett Allen highlights the defensive impact of Craig Porter Jr.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jarrett Allen",
+      "timestamp": "02:59",
+      "summary_phrase": "Jarrett Allen on mentoring young players and team leadership",
+      "names_mentioned": [],
+      "excerpt": "Especially with young guys, you have to learn how to teach them",
+      "quote": "Especially with young guys, you have to learn how to teach them. You have to learn how to guide them in the right direction, and it takes time to learn, especially with a new group. They've been excellent trying to point them in the right direction.",
+      "text_blocks": [],
+      "start_seconds": 179,
+      "end_seconds": 197,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jarrett Allen discusses the importance of leadership, noting that you have to learn how to teach and guide young players in the right direction.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen shares his thoughts on the importance of leadership and mentoring younger players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jarrett Allen",
+      "timestamp": "03:25",
+      "summary_phrase": "Jarrett Allen on the team's defensive strategy against Anthony Davis",
+      "names_mentioned": [
+        "Anthony Davis"
+      ],
+      "excerpt": "AD was killing us in the first half, and we were just trying to help off of him",
+      "quote": "AD was killing us in the first half, and we were just trying to help off of him. We were trying to do a lot of things to do team defense, and we decided that he was the danger. We were just trying to take the ball out of his hand, make sure that if he did decide to shoot it, it was going to be a bad shot because three people were in front of him.",
+      "text_blocks": [],
+      "start_seconds": 205,
+      "end_seconds": 235,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Jarrett Allen explains the Cavs defensive adjustment against Anthony Davis: We decided he was the danger and tried to take the ball out of his hands by putting three people in front of him.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Anthony Davis"
+        ],
+        "teams": [
+          "CLE",
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jarrett Allen explains the defensive strategy the team used to limit Anthony Davis after his strong first half.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "RiuAzk727CE",
+  "url": "https://www.youtube.com/watch?v=RiuAzk727CE",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-28T06:40:36Z",
+  "duration_seconds": 249,
+  "processed_at": "2026-12-28T06:45:08Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}
