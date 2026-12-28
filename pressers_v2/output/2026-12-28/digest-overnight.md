@@ -2,7 +2,17 @@
 
 # Best of the best
 
-**1. Brandon Miller — "we had a game plan of stopping their creators" — Brandon Miller on defensive focus against Giannis Antetokounmpo and Bam Adebayo** [01:06](https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s)
+**1. Stephon Castle — "he can't really hide his emotions on his face, so sometimes it's funny, sometimes it's tough" — Stephon Castle on Victor Wembanyama's emotional transparency** [00:40](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=40s)
+
+Stephon Castle: "I think just how much he cares. I think he can't really hide his emotions on his face, so sometimes it's funny, sometimes it's tough, but especially when he's playing well and he's trying not to show it and act all nonchalant, that's when I feel like it's the best. I think just how hard he plays, whether he's scoring the ball or not, is a big trait of his."
+
+[https://www.youtube.com/watch?v=2gtxbW0s2XY&t=40s](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=40s)
+
+From: [Stephon Castle on Spurs Setting the Tone Early in the Game](https://www.youtube.com/watch?v=2gtxbW0s2XY) · *San Antonio Spurs*
+
+<small>[Clip it](presserclips://clip?v=2gtxbW0s2XY&t=40&q=2) · [Send to Slack](presserclips://clip?v=2gtxbW0s2XY&t=40&q=2&slack=1)</small>
+
+**2. Brandon Miller — "we had a game plan of stopping their creators" — Brandon Miller on defensive focus against Giannis Antetokounmpo and Bam Adebayo** [01:06](https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s)
 
 Brandon Miller: "I don't think it was just offense. I think we obviously had a game plan of stopping their creators. Giannis was one, Bam was another one. So just kind of keying in on those guys, being focused on our defensive side and then our defensive tendencies, which led to threes. I can say our defense kind of carried over to our offense as far as shot making, shot prep, or if it's a great shot or a bad shot, I think our defense played into that a lot."
 
@@ -12,7 +22,7 @@ From: [Brandon Miller Talks About 33 Point Outing in Win vs. Heat \| 12/27/2026]
 
 <small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=66&q=3) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=66&q=3&slack=1)</small>
 
-**2. Jared McCain — "He's so tough. It's funny when he's out there, he's just able to maneuver." — Jared McCain on Jalen Williams' toughness and growth** [03:58](https://www.youtube.com/watch?v=JEUGmb6fwD4&t=238s)
+**3. Jared McCain — "He's so tough. It's funny when he's out there, he's just able to maneuver." — Jared McCain on Jalen Williams' toughness and growth** [03:58](https://www.youtube.com/watch?v=JEUGmb6fwD4&t=238s)
 
 Jared McCain: "He's so tough. It's funny when he's out there, he's just able to maneuver out there and sometimes I'm like, 'Wow, I need to add that to my bag.' He's been working really hard to get back and to see him flourish, to see his shots go in, his reads, he thinks the game very well, his finishing, and now his shooting, it's really awesome to see him go out there and just hoop."
 
@@ -22,7 +32,15 @@ From: [Jared McCain on Playing Free \| Postgame Media \| December 27, 2026](http
 
 <small>[Clip it](presserclips://clip?v=JEUGmb6fwD4&t=238&q=6) · [Send to Slack](presserclips://clip?v=JEUGmb6fwD4&t=238&q=6&slack=1)</small>
 
-**3. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive" — Kel'el Ware on his individual aggressive play style** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
+**4. Darius Acuff Jr. — "I just think our starts has been bad the last two to three games." — Darius Acuff Jr. on the Sacramento Kings' poor starts** [00:14](https://www.youtube.com/watch?v=MILpKfPmmkE&t=14s)
+
+Darius Acuff Jr.: "I just think our starts has been bad the last two to three games. And that starts with me just coming out lackluster, getting the team down double digits early in the first quarter. That can't happen because we got to fight all the way back, and now we in a game like that where we could have just been up the whole game if we do the little things. But I just think we got to have better starts, but I definitely see the improvement every game for sure."
+
+[https://www.youtube.com/watch?v=MILpKfPmmkE&t=14s](https://www.youtube.com/watch?v=MILpKfPmmkE&t=14s)
+
+From: [Darius Acuff Jr. states Kings need better starts after loss \| NBC Sports California](https://www.youtube.com/watch?v=MILpKfPmmkE) · *Sacramento Kings*
+
+**5. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive" — Kel'el Ware on his individual aggressive play style** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
 
 Kel'el Ware: "I'm playing more aggressive. Like I said, shots aren't really falling for everyone right now, so I'm just trying to pick up a little bit of slack and be more aggressive and just to try to get better each and every game, even with everything that's going on."
 
@@ -32,7 +50,7 @@ From: [Kel'el Ware Postgame Media Availability \| 12.27.26](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=75&q=2) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=75&q=2&slack=1)</small>
 
-**4. Nikola Topić — "I'm really glad that went in and for sure that changed the momentum of the game" — Nikola Topić on his clutch three-pointers and team momentum** [00:47](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=47s)
+**6. Nikola Topić — "I'm really glad that went in and for sure that changed the momentum of the game" — Nikola Topić on his clutch three-pointers and team momentum** [00:47](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=47s)
 
 Nikola Topić: "That was some kind of an award for how we came out to play tonight and if it wasn't me it would be somebody else. I'm really glad that happened to me, but I lost the ball on the first one and I didn't have much time to think about it, so it was just normally to shoot it. I'm really glad that went in and for sure that changed the momentum of the game a little bit."
 
@@ -42,7 +60,17 @@ From: [Nikola Topić on Playing Together \| Postgame Media \| December 27, 2026]
 
 <small>[Clip it](presserclips://clip?v=Nhp_2UaHtns&t=47&q=2) · [Send to Slack](presserclips://clip?v=Nhp_2UaHtns&t=47&q=2&slack=1)</small>
 
-**5. Anthony Black — "We definitely wanted to change that and I think today was a very important win for us." — Anthony Black on the team's home-court identity** [06:10](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
+**7. Dylan Harper — "He's growing day by day and we all see it and we're all not oblivious to it." — Dylan Harper on Carter's growth and work ethic** [00:48](https://www.youtube.com/watch?v=S1S2soFv7sE&t=48s)
+
+Dylan Harper: "He's been great for us. He's growing day by day and we all see it and we're all not oblivious to it, but just the work he puts in every day, every night, like the extra stuff he does off the court is really what allows him to be who he is and I think the world is finally starting to see who **Carter** really is."
+
+[https://www.youtube.com/watch?v=S1S2soFv7sE&t=48s](https://www.youtube.com/watch?v=S1S2soFv7sE&t=48s)
+
+From: [Dylan Harper On Spurs Playing Their Brand of Basketball](https://www.youtube.com/watch?v=S1S2soFv7sE) · *San Antonio Spurs*
+
+<small>[Clip it](presserclips://clip?v=S1S2soFv7sE&t=48&q=2) · [Send to Slack](presserclips://clip?v=S1S2soFv7sE&t=48&q=2&slack=1)</small>
+
+**8. Anthony Black — "We definitely wanted to change that and I think today was a very important win for us." — Anthony Black on the team's home-court identity** [06:10](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
 
 Anthony Black: "Coming in, I knew what was home versus away. We were better at away games than versus home games, so coming in here, we definitely wanted to change that. I think today was a very important win for us to start the streak at home, and we'll take care of away, but we really want to change the energy in this building and really protect home. So, it was a big win tonight."
 
@@ -52,7 +80,7 @@ From: [POSTGAME SOUND: MILWAUKEE BUCKS VS. ORLANDO MAGIC \| COACH SWEENEY, ANTHO
 
 <small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=370&q=8) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=370&q=8&slack=1)</small>
 
-**6. Kevin Porter Jr. — "As the game goes, I really was just focused on the win." — Kevin Porter Jr. on playing against his former team** [07:00](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s)
+**9. Kevin Porter Jr. — "As the game goes, I really was just focused on the win." — Kevin Porter Jr. on playing against his former team** [07:00](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s)
 
 Kevin Porter Jr.: "Probably going into it, of course, but as the game goes, I really was just focused on the win. Doesn't matter who's over there. Every game is about us, so yeah, first two minutes of course, but after that, I just wanted to flow and be impactful out there to win the game."
 
@@ -62,7 +90,7 @@ From: [POSTGAME SOUND: MILWAUKEE BUCKS VS. ORLANDO MAGIC \| COACH SWEENEY, ANTHO
 
 <small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=420&q=9) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=420&q=9&slack=1)</small>
 
-**7. Grant Williams — "I think that we now understand how to play with one another." — Grant Williams on the team's improved chemistry and efficiency** [00:38](https://www.youtube.com/watch?v=rZGUMEPmejA&t=38s)
+**10. Grant Williams — "I think that we now understand how to play with one another." — Grant Williams on the team's improved chemistry and efficiency** [00:38](https://www.youtube.com/watch?v=rZGUMEPmejA&t=38s)
 
 Grant Williams: "I think that we now understand how to play with one another. That's another thing. I think the beginning of the season, guys were just trying to make plays that they thought were the best play available, or they had something in mind themselves that another person thought was something else. So I think that camaraderie we built over the past couple months, as well as just being more mindful of what we're trying to accomplish and who we're trying to involve, has really allowed us to adapt and keep the turnovers low."
 
@@ -72,7 +100,7 @@ From: [Grant Williams Talks About Huge Road Win vs. Heat \| 12/27/2026](https://
 
 <small>[Clip it](presserclips://clip?v=rZGUMEPmejA&t=38&q=2) · [Send to Slack](presserclips://clip?v=rZGUMEPmejA&t=38&q=2&slack=1)</small>
 
-**8. Nate Ament — "certain points where we start to drift away from each other and start thinking about ourselves" — Nate Ament on the team's offensive inconsistency and ball movement** [00:23](https://www.youtube.com/watch?v=ujjnSQjIgco&t=23s)
+**11. Nate Ament — "certain points where we start to drift away from each other and start thinking about ourselves" — Nate Ament on the team's offensive inconsistency and ball movement** [00:23](https://www.youtube.com/watch?v=ujjnSQjIgco&t=23s)
 
 Nate Ament: "We have spurs where we are clicking on all cylinders and sharing the ball and looking great. It is just those certain points where we start to drift away from each other and start thinking about ourselves, that we just have to clean up. Everyone has good intentions, everyone obviously wants to win, everyone wants to play together. It is just sometimes habits take over and we just have to fix it."
 
@@ -164,51 +192,67 @@ Kel'el Ware: "That's the first line of defense. That's what I mean when you just
 
 ---
 
-## Kel'el Ware Postgame Media Availability | 12.27.26 — *Milwaukee Bucks*
+## Stephon Castle on Spurs Setting the Tone Early in the Game — *San Antonio Spurs*
 
-Source: [https://www.youtube.com/watch?v=1euHprwdvh8](https://www.youtube.com/watch?v=1euHprwdvh8)
+Source: [https://www.youtube.com/watch?v=2gtxbW0s2XY](https://www.youtube.com/watch?v=2gtxbW0s2XY)
 
-_Speakers identified: Kel'el Ware_
+_Speakers identified: Stephon Castle_
 
-**1. Kel'el Ware — "It just comes down to standing in front of you, man. We just got to do a little bit better." — Kel'el Ware on the team's recent offensive struggles** [00:13](https://www.youtube.com/watch?v=1euHprwdvh8&t=13s)
+**1. Stephon Castle — "I think just the way we set the tone like the first five minutes" — Stephon Castle on the Spurs' energetic start to the game** [00:11](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=11s)
 
-Kel'el Ware: "I feel like it's just talking and the will to just go out there and guard. It just comes down to standing in front of you, man. We just got to do a little bit better of that and talk a little bit."
+Stephon Castle: "I think just the way we set the tone like the first five minutes. I think we were exhausting possessions trying to find the right shot for us and I feel like it just put a certain type of energy throughout our team. We had guys turning down shots to create better shots for other people all night and I feel like it reflected in the scoreboard."
 
-[https://www.youtube.com/watch?v=1euHprwdvh8&t=13s](https://www.youtube.com/watch?v=1euHprwdvh8&t=13s)
+[https://www.youtube.com/watch?v=2gtxbW0s2XY&t=11s](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=11s)
 
-<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=13&q=1) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=13&q=1&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=2gtxbW0s2XY&t=11&q=1) · [Send to Slack](presserclips://clip?v=2gtxbW0s2XY&t=11&q=1&slack=1)</small>
 
-**2. Kel'el Ware — "I think the offense just comes down to sharing the ball a little more and making shots." — Kel'el Ware on the team's need to improve offensive execution** [00:52](https://www.youtube.com/watch?v=1euHprwdvh8&t=52s)
+**2. Stephon Castle — "he can't really hide his emotions on his face, so sometimes it's funny, sometimes it's tough" — Stephon Castle on Victor Wembanyama's emotional transparency** [00:40](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=40s)
 
-Kel'el Ware: "I think the offense just comes down to sharing the ball a little more and making shots. I feel like we are struggling a little bit with doing that, making our shots, finding the right read sometimes. We just got to continue to get back to that and playing with each other and locking in on the defensive end."
+Stephon Castle: "I think just how much he cares. I think he can't really hide his emotions on his face, so sometimes it's funny, sometimes it's tough, but especially when he's playing well and he's trying not to show it and act all nonchalant, that's when I feel like it's the best. I think just how hard he plays, whether he's scoring the ball or not, is a big trait of his."
 
-[https://www.youtube.com/watch?v=1euHprwdvh8&t=52s](https://www.youtube.com/watch?v=1euHprwdvh8&t=52s)
+[https://www.youtube.com/watch?v=2gtxbW0s2XY&t=40s](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=40s)
 
-<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=52&q=2) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=52&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=2gtxbW0s2XY&t=40&q=2) · [Send to Slack](presserclips://clip?v=2gtxbW0s2XY&t=40&q=2&slack=1)</small>
 
-**3. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive." — Kel'el Ware on his individual aggressive approach** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
+**3. Stephon Castle — "since game one, we've said we're the deepest team in the league" — Stephon Castle on the Spurs' depth despite injuries** [01:42](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=102s)
 
-Kel'el Ware: "Playing more aggressive. Like I said, shots aren't really falling for everyone right now, so I'm just trying to pick up a little bit of slack and be more aggressive and just to try to get better each and every game, even with everything that's going on."
+Stephon Castle: "Since game one, we've said we're the deepest team in the league and I feel like at this point in the season is the perfect time to show it. With a lot of guys out, obviously, we're playing against really good teams and we're on the road more times than not. So for us to continue to uphold that standard, I feel like we're proving our point."
 
-[https://www.youtube.com/watch?v=1euHprwdvh8&t=75s](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
+[https://www.youtube.com/watch?v=2gtxbW0s2XY&t=102s](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=102s)
 
-<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=75&q=3) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=75&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=2gtxbW0s2XY&t=102&q=3) · [Send to Slack](presserclips://clip?v=2gtxbW0s2XY&t=102&q=3&slack=1)</small>
 
-**4. Kel'el Ware — "For him, his main thing is telling me to go block shots." — Kel'el Ware on Miles' coaching and defensive focus** [01:42](https://www.youtube.com/watch?v=1euHprwdvh8&t=102s)
+**4. Stephon Castle — "I think it's just really fun basketball when me and two got it going" — Stephon Castle on the chemistry between him and Dylan Windler** [02:28](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=148s)
 
-Kel'el Ware: "Continue to play the right way, continue to be aggressive, make the right reads. For him, his main thing is telling me to go block shots. I got to do a better job at that as well. But yeah, I feel like defensively, it's everyone. For sure with me, I got to do better with blocking shots and you know, protecting the rim more. That's where most of the points be coming from."
+Stephon Castle: "I think it's just really fun basketball when me and two got it going. I think the shots that we can create for ourselves, but the look that we can create for other guys to open up the court for us later on in the game, I feel like is very valuable. I love playing alongside two and when we get these opportunities to showcase our talent and also do it in a team environment and not be selfish in any kind of way, it feels good."
 
-[https://www.youtube.com/watch?v=1euHprwdvh8&t=102s](https://www.youtube.com/watch?v=1euHprwdvh8&t=102s)
+[https://www.youtube.com/watch?v=2gtxbW0s2XY&t=148s](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=148s)
 
-<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=102&q=4) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=102&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=2gtxbW0s2XY&t=148&q=4) · [Send to Slack](presserclips://clip?v=2gtxbW0s2XY&t=148&q=4&slack=1)</small>
 
-**5. Kel'el Ware — "That's the first line of defense. That's what I mean when you just got to stay in front." — Kel'el Ware on the importance of perimeter defense** [02:24](https://www.youtube.com/watch?v=1euHprwdvh8&t=144s)
+**5. Stephon Castle — "to have guys on our team this young that are this impactful this early is scary" — Stephon Castle on the impact of the Spurs' young core** [03:45](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=225s)
 
-Kel'el Ware: "That's the first line of defense. That's what I mean when you just got to stay in front. And when it comes to just having the will to do that, take the first bump to them, not to the point where the guard can drive the foul, but you know, just be a little bit more aggressive with standing in front of your guy. Now then I'm playing too at the end, but that's my job though. I got to be able to play too, got to be able to protect the paint."
+Stephon Castle: "I think we're very confident. It's kind of crazy to say the young core after Vic when Vic's only 22. I feel like it just speaks high levels to our team and to have guys on our team this young that are this impactful this early is scary for sure."
 
-[https://www.youtube.com/watch?v=1euHprwdvh8&t=144s](https://www.youtube.com/watch?v=1euHprwdvh8&t=144s)
+[https://www.youtube.com/watch?v=2gtxbW0s2XY&t=225s](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=225s)
 
-<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=144&q=5) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=144&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=2gtxbW0s2XY&t=225&q=5) · [Send to Slack](presserclips://clip?v=2gtxbW0s2XY&t=225&q=5&slack=1)</small>
+
+**6. Stephon Castle — "probably just getting back up and down with the guys" — Stephon Castle on reconnecting with teammates in Paris** [05:15](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=315s)
+
+Stephon Castle: "Probably just getting back up and down with the guys. I feel like we hadn't seen each other for probably a month, month and a half before then. So to come back and see what everybody's been working on and just reconnect with the guys somewhere outside of San Antonio was probably my favorite part."
+
+[https://www.youtube.com/watch?v=2gtxbW0s2XY&t=315s](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=315s)
+
+<small>[Clip it](presserclips://clip?v=2gtxbW0s2XY&t=315&q=6) · [Send to Slack](presserclips://clip?v=2gtxbW0s2XY&t=315&q=6&slack=1)</small>
+
+**7. Stephon Castle — "that gym that he used to play in is really hot and small" — Stephon Castle on learning about Victor Wembanyama's past** [05:45](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=345s)
+
+Stephon Castle: "That gym that he used to play in is really hot and small. I know he has some big games in there. I remember he was telling me some stories about it, but yeah, that gym is really hot and small."
+
+[https://www.youtube.com/watch?v=2gtxbW0s2XY&t=345s](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=345s)
+
+<small>[Clip it](presserclips://clip?v=2gtxbW0s2XY&t=345&q=7) · [Send to Slack](presserclips://clip?v=2gtxbW0s2XY&t=345&q=7&slack=1)</small>
 
 ---
 
@@ -428,6 +472,62 @@ Jared McCain: "What else do we have? We have nothing to lose. Go out there, play
 
 ---
 
+## Darius Acuff Jr. states Kings need better starts after loss | NBC Sports California — *Sacramento Kings*
+
+Source: [https://www.youtube.com/watch?v=MILpKfPmmkE](https://www.youtube.com/watch?v=MILpKfPmmkE)
+
+_Speakers identified: Darius Acuff Jr._
+
+**1. Darius Acuff Jr. — "I just think our starts has been bad the last two to three games." — Darius Acuff Jr. on the Sacramento Kings' poor starts** [00:14](https://www.youtube.com/watch?v=MILpKfPmmkE&t=14s)
+
+Darius Acuff Jr.: "I just think our starts has been bad the last two to three games. And that starts with me just coming out lackluster, getting the team down double digits early in the first quarter. That can't happen because we got to fight all the way back, and now we in a game like that where we could have just been up the whole game if we do the little things. But I just think we got to have better starts, but I definitely see the improvement every game for sure."
+
+[https://www.youtube.com/watch?v=MILpKfPmmkE&t=14s](https://www.youtube.com/watch?v=MILpKfPmmkE&t=14s)
+
+**2. Darius Acuff Jr. — "That's on me as the point guard to get the group going." — Darius Acuff Jr. on his responsibility as point guard** [00:56](https://www.youtube.com/watch?v=MILpKfPmmkE&t=56s)
+
+Darius Acuff Jr.: "Just not locked in. Like I said, just coming out a little too cool. We talked about it. I don't think we improved on it today really on the starts. We had a bad start again. Like I said, that's on me as the point guard to get the group going, so definitely going to do better at that moving forward."
+
+[https://www.youtube.com/watch?v=MILpKfPmmkE&t=56s](https://www.youtube.com/watch?v=MILpKfPmmkE&t=56s)
+
+**3. Darius Acuff Jr. — "It was good offensively, defensively, we just got box out." — Darius Acuff Jr. on late-game execution and rebounding** [01:16](https://www.youtube.com/watch?v=MILpKfPmmkE&t=76s)
+
+Darius Acuff Jr.: "It was good offensively, defensively, we just got box out. I think I missed one on an airball, huge one. I think they went up three, so that was definitely on me. We just missed a couple late box outs. It's just the little things that's hurting us late games and you know, we just got to find a way to come out with a win."
+
+[https://www.youtube.com/watch?v=MILpKfPmmkE&t=76s](https://www.youtube.com/watch?v=MILpKfPmmkE&t=76s)
+
+**4. Darius Acuff Jr. — "He don't sugarcoat nothing, he don't let me slide, he don't let me get away with nothing." — Darius Acuff Jr. on his relationship with coach** [02:04](https://www.youtube.com/watch?v=MILpKfPmmkE&t=124s)
+
+Darius Acuff Jr.: "He don't sugarcoat nothing, he don't let me slide, he don't let me get away with nothing. He's on me about everything and you know, I always had a coach like that. I like coaches like that, so me and him have a great relationship. I can accept it. I'm not an emotional type of person. I can accept it. We have back and forths, we communicate during the game, and it's always good to have that player and coach relationship, especially with the point guard."
+
+[https://www.youtube.com/watch?v=MILpKfPmmkE&t=124s](https://www.youtube.com/watch?v=MILpKfPmmkE&t=124s)
+
+**5. Darius Acuff Jr. — "It's good to just know we not just like giving up, at least we competing." — Darius Acuff Jr. on the team's competitive spirit** [03:03](https://www.youtube.com/watch?v=MILpKfPmmkE&t=183s)
+
+Darius Acuff Jr.: "It's good to just know we not just like giving up, at least we competing. We competing, we fighting hard. We got to be to be in those type of games. Obviously it's a compete level that's high for sure. Like I said, when we get there, we just got to find a way to come out with the win. I think we was doing good for a minute, then we just kind of been taking a backstep lately a little bit. Like I said, it's a long season though, we going to keep improving."
+
+[https://www.youtube.com/watch?v=MILpKfPmmkE&t=183s](https://www.youtube.com/watch?v=MILpKfPmmkE&t=183s)
+
+**6. Darius Acuff Jr. — "I feel like the most important thing is getting some sleep." — Darius Acuff Jr. on managing his body during the season** [04:48](https://www.youtube.com/watch?v=MILpKfPmmkE&t=288s)
+
+Darius Acuff Jr.: "Body actually feel good. I feel like the most important thing is getting some sleep and I think the road games been helping with that for me. Get a lot of sleep on the road, especially when you land, you got a lot of time, downtime to get some sleep. But also being on the West Coast time, that helps too a little bit. So, just sticking with that and just making sure I'm getting treatment, doing, being smart with the workouts, and like I said, just staying with the right program."
+
+[https://www.youtube.com/watch?v=MILpKfPmmkE&t=288s](https://www.youtube.com/watch?v=MILpKfPmmkE&t=288s)
+
+**7. Darius Acuff Jr. — "The coverage has been different, every game I see something new." — Darius Acuff Jr. on adjusting to defensive coverages** [05:33](https://www.youtube.com/watch?v=MILpKfPmmkE&t=333s)
+
+Darius Acuff Jr.: "I think the most like the same thing that's maybe happening is probably the starting a bigger wing on me. I think that's been happening like consistently, but the coverage has been different, every game I see something new. So, it's definitely an adjustment for sure because you never know what you're going to see or what to expect. So you just got to play it out in those first two, three minutes, just reading the game, I would say. That's the most important thing, just being able to read the game, watching film, and yeah, every night you see something different for sure."
+
+[https://www.youtube.com/watch?v=MILpKfPmmkE&t=333s](https://www.youtube.com/watch?v=MILpKfPmmkE&t=333s)
+
+**8. Darius Acuff Jr. — "I think I missed a couple layups down the stretch, but the box out was the most important one." — Darius Acuff Jr. on being his own worst critic** [06:22](https://www.youtube.com/watch?v=MILpKfPmmkE&t=382s)
+
+Darius Acuff Jr.: "I think I missed a couple layups down the stretch, but the box out was the most important one that lost us the game. I missed that box out, so that was that's definitely on me. It's just the little things, but you know, I see it, I'm very critical of myself. I don't sugarcoat nothing, nobody around me sugarcoat nothing. So, like I said, it's about just getting better."
+
+[https://www.youtube.com/watch?v=MILpKfPmmkE&t=382s](https://www.youtube.com/watch?v=MILpKfPmmkE&t=382s)
+
+---
+
 ## Nikola Topić on Playing Together | Postgame Media | December 27, 2026 — *Oklahoma City Thunder*
 
 Source: [https://www.youtube.com/watch?v=Nhp_2UaHtns](https://www.youtube.com/watch?v=Nhp_2UaHtns)
@@ -497,6 +597,62 @@ Nikola Topić: "This is my first year that I have some minutes. I want to thank 
 [https://www.youtube.com/watch?v=Nhp_2UaHtns&t=271s](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=271s)
 
 <small>[Clip it](presserclips://clip?v=Nhp_2UaHtns&t=271&q=8) · [Send to Slack](presserclips://clip?v=Nhp_2UaHtns&t=271&q=8&slack=1)</small>
+
+---
+
+## Dylan Harper On Spurs Playing Their Brand of Basketball — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=S1S2soFv7sE](https://www.youtube.com/watch?v=S1S2soFv7sE)
+
+_Speakers identified: Dylan Harper_
+
+**1. Dylan Harper — "I feel like today we played as a team and you won't score 132 points without making some great passes." — Dylan Harper on the Spurs' team-oriented passing performance** [00:13](https://www.youtube.com/watch?v=S1S2soFv7sE&t=13s)
+
+Dylan Harper: "I feel like the coach said the passing and I feel like we played our style, our brand of basketball today and I think it showed from me getting people involved, from **Steph** getting people involved and from just taking great shots instead of just taking a shot because we're also talented, we could make shots. But I feel like today we played as a team and you won't score 132 points without making some great passes."
+
+[https://www.youtube.com/watch?v=S1S2soFv7sE&t=13s](https://www.youtube.com/watch?v=S1S2soFv7sE&t=13s)
+
+<small>[Clip it](presserclips://clip?v=S1S2soFv7sE&t=13&q=1) · [Send to Slack](presserclips://clip?v=S1S2soFv7sE&t=13&q=1&slack=1)</small>
+
+**2. Dylan Harper — "He's growing day by day and we all see it and we're all not oblivious to it." — Dylan Harper on Carter's growth and work ethic** [00:48](https://www.youtube.com/watch?v=S1S2soFv7sE&t=48s)
+
+Dylan Harper: "He's been great for us. He's growing day by day and we all see it and we're all not oblivious to it, but just the work he puts in every day, every night, like the extra stuff he does off the court is really what allows him to be who he is and I think the world is finally starting to see who **Carter** really is."
+
+[https://www.youtube.com/watch?v=S1S2soFv7sE&t=48s](https://www.youtube.com/watch?v=S1S2soFv7sE&t=48s)
+
+<small>[Clip it](presserclips://clip?v=S1S2soFv7sE&t=48&q=2) · [Send to Slack](presserclips://clip?v=S1S2soFv7sE&t=48&q=2&slack=1)</small>
+
+**3. Dylan Harper — "We love when Vic plays and he helps out everyone tremendously, but when he doesn't, I feel like guys step up big." — Dylan Harper on team depth and the next-man-up mentality** [01:20](https://www.youtube.com/watch?v=S1S2soFv7sE&t=80s)
+
+Dylan Harper: "Next man up. I think we've gone through this rodeo more than once. But I mean, we love when **Vic** plays and he helps out everyone tremendously, but when he doesn't, I feel like guys step up big and that's what we did today on both sides of the ball."
+
+[https://www.youtube.com/watch?v=S1S2soFv7sE&t=80s](https://www.youtube.com/watch?v=S1S2soFv7sE&t=80s)
+
+<small>[Clip it](presserclips://clip?v=S1S2soFv7sE&t=80&q=3) · [Send to Slack](presserclips://clip?v=S1S2soFv7sE&t=80&q=3&slack=1)</small>
+
+**4. Dylan Harper — "As long as we keep our head on straight and we just keep the distractions out, I feel like we'll be pretty good for a lot of years." — Dylan Harper on the Spurs' long-term potential** [01:47](https://www.youtube.com/watch?v=S1S2soFv7sE&t=107s)
+
+Dylan Harper: "I feel like sky's the limit for us. As long as we keep our head on straight and we just keep the distractions out, I feel like we'll be pretty good for a lot of years."
+
+[https://www.youtube.com/watch?v=S1S2soFv7sE&t=107s](https://www.youtube.com/watch?v=S1S2soFv7sE&t=107s)
+
+<small>[Clip it](presserclips://clip?v=S1S2soFv7sE&t=107&q=4) · [Send to Slack](presserclips://clip?v=S1S2soFv7sE&t=107&q=4&slack=1)</small>
+
+**5. Dylan Harper — "When a piece that big sits out, obviously I feel like I have to do a little more in the stand of just getting my teammates involved." — Dylan Harper on his responsibility to facilitate when teammates are out** [02:11](https://www.youtube.com/watch?v=S1S2soFv7sE&t=131s)
+
+Dylan Harper: "I feel like I try to play the same style of basketball no matter who's playing. But you know, when a piece that big sits out, obviously I feel like I have to do a little more in the stand of just getting my teammates involved. I feel like **Vic** takes on a great role and he does a great job of doing that. So you know, when he sits out, I feel like it's my responsibility to just get guys shots."
+
+[https://www.youtube.com/watch?v=S1S2soFv7sE&t=131s](https://www.youtube.com/watch?v=S1S2soFv7sE&t=131s)
+
+<small>[Clip it](presserclips://clip?v=S1S2soFv7sE&t=131&q=5) · [Send to Slack](presserclips://clip?v=S1S2soFv7sE&t=131&q=5&slack=1)</small>
+
+**6. Dylan Harper — "The way we play off each other and we play together and we make the right plays over and over again, it's hard on both sides of the floor." — Dylan Harper on the effectiveness of the Spurs' backcourt** [02:51](https://www.youtube.com/watch?v=S1S2soFv7sE&t=171s)
+
+Dylan Harper: "I feel like me and him backcourt, I feel like it's pretty good against any other backcourt. I feel like just the way we play off each other and we play together and we make the right plays over and over again, it's hard on both sides of the floor. And I mean, I feel like when we have it click like you just said, when things are going like how they're going, I feel like we're pretty hard to beat."
+
+[https://www.youtube.com/watch?v=S1S2soFv7sE&t=171s](https://www.youtube.com/watch?v=S1S2soFv7sE&t=171s)
+
+<small>[Clip it](presserclips://clip?v=S1S2soFv7sE&t=171&q=6) · [Send to Slack](presserclips://clip?v=S1S2soFv7sE&t=171&q=6&slack=1)</small>
 
 ---
 

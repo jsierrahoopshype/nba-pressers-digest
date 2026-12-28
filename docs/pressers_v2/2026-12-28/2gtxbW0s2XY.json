@@ -1,0 +1,245 @@
+{
+  "video_title": "Stephon Castle on Spurs Setting the Tone Early in the Game",
+  "speakers_seen": [
+    "Stephon Castle"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Stephon Castle",
+      "timestamp": "00:11",
+      "summary_phrase": "Stephon Castle on the Spurs' energetic start to the game",
+      "names_mentioned": [],
+      "excerpt": "I think just the way we set the tone like the first five minutes",
+      "quote": "I think just the way we set the tone like the first five minutes. I think we were exhausting possessions trying to find the right shot for us and I feel like it just put a certain type of energy throughout our team. We had guys turning down shots to create better shots for other people all night and I feel like it reflected in the scoreboard.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Stephon Castle credits the Spurs' hot start to their unselfish play saying they were exhausting possessions to find the right shot for each other all night.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle discusses the team's energetic start to the game during a post-game media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Stephon Castle",
+      "timestamp": "00:40",
+      "summary_phrase": "Stephon Castle on Victor Wembanyama's emotional transparency",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "he can't really hide his emotions on his face, so sometimes it's funny, sometimes it's tough",
+      "quote": "I think just how much he cares. I think he can't really hide his emotions on his face, so sometimes it's funny, sometimes it's tough, but especially when he's playing well and he's trying not to show it and act all nonchalant, that's when I feel like it's the best. I think just how hard he plays, whether he's scoring the ball or not, is a big trait of his.",
+      "text_blocks": [],
+      "start_seconds": 40,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 8,
+      "social_post": "Stephon Castle on Victor Wembanyama's personality: He cannot hide his emotions on his face and it is funny when he tries to act all nonchalant.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephon Castle describes Victor Wembanyama's emotional transparency and work ethic during a media session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Stephon Castle",
+      "timestamp": "01:42",
+      "summary_phrase": "Stephon Castle on the Spurs' depth despite injuries",
+      "names_mentioned": [],
+      "excerpt": "since game one, we've said we're the deepest team in the league",
+      "quote": "Since game one, we've said we're the deepest team in the league and I feel like at this point in the season is the perfect time to show it. With a lot of guys out, obviously, we're playing against really good teams and we're on the road more times than not. So for us to continue to uphold that standard, I feel like we're proving our point.",
+      "text_blocks": [],
+      "start_seconds": 102,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Stephon Castle says the Spurs are proving they are the deepest team in the league while navigating their current injury situation.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephon Castle comments on the Spurs maintaining their standard of play despite dealing with multiple injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Stephon Castle",
+      "timestamp": "02:28",
+      "summary_phrase": "Stephon Castle on the chemistry between him and Dylan Windler",
+      "names_mentioned": [
+        "Dylan Windler"
+      ],
+      "excerpt": "I think it's just really fun basketball when me and two got it going",
+      "quote": "I think it's just really fun basketball when me and two got it going. I think the shots that we can create for ourselves, but the look that we can create for other guys to open up the court for us later on in the game, I feel like is very valuable. I love playing alongside two and when we get these opportunities to showcase our talent and also do it in a team environment and not be selfish in any kind of way, it feels good.",
+      "text_blocks": [],
+      "start_seconds": 148,
+      "end_seconds": 181,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Stephon Castle on his chemistry with Dylan Windler: It is really fun basketball when we have it going and we are able to create looks for other guys.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dylan Windler"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephon Castle discusses the chemistry and playing style he shares with teammate Dylan Windler.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Stephon Castle",
+      "timestamp": "03:45",
+      "summary_phrase": "Stephon Castle on the impact of the Spurs' young core",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "Dylan Windler",
+        "Carter",
+        "Jakobe",
+        "Terrence"
+      ],
+      "excerpt": "to have guys on our team this young that are this impactful this early is scary",
+      "quote": "I think we're very confident. It's kind of crazy to say the young core after Vic when Vic's only 22. I feel like it just speaks high levels to our team and to have guys on our team this young that are this impactful this early is scary for sure.",
+      "text_blocks": [],
+      "start_seconds": 225,
+      "end_seconds": 244,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Stephon Castle says it is scary how impactful the Spurs young core is this early in their careers.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle reflects on the confidence and impact of the Spurs' young core including Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Stephon Castle",
+      "timestamp": "05:15",
+      "summary_phrase": "Stephon Castle on reconnecting with teammates in Paris",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "probably just getting back up and down with the guys",
+      "quote": "Probably just getting back up and down with the guys. I feel like we hadn't seen each other for probably a month, month and a half before then. So to come back and see what everybody's been working on and just reconnect with the guys somewhere outside of San Antonio was probably my favorite part.",
+      "text_blocks": [],
+      "start_seconds": 315,
+      "end_seconds": 336,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 3,
+      "social_post": "Stephon Castle says his favorite part of the trip to Paris was simply reconnecting with his teammates after being away for over a month.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle shares his experience reconnecting with his teammates during a trip to Paris.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Stephon Castle",
+      "timestamp": "05:45",
+      "summary_phrase": "Stephon Castle on learning about Victor Wembanyama's past",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "that gym that he used to play in is really hot and small",
+      "quote": "That gym that he used to play in is really hot and small. I know he has some big games in there. I remember he was telling me some stories about it, but yeah, that gym is really hot and small.",
+      "text_blocks": [],
+      "start_seconds": 345,
+      "end_seconds": 361,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 5,
+      "social_post": "Stephon Castle shares a detail about Victor Wembanyama's background noting that the gym he grew up playing in was really hot and small.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle recounts stories he heard from Victor Wembanyama about the gym where he used to play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "2gtxbW0s2XY",
+  "url": "https://www.youtube.com/watch?v=2gtxbW0s2XY",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-28T03:27:53Z",
+  "duration_seconds": 369,
+  "processed_at": "2026-12-28T03:31:06Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}

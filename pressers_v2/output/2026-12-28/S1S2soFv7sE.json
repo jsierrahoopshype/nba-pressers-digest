@@ -1,0 +1,207 @@
+{
+  "video_title": "Dylan Harper On Spurs Playing Their Brand of Basketball",
+  "speakers_seen": [
+    "Dylan Harper"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dylan Harper",
+      "timestamp": "00:13",
+      "summary_phrase": "Dylan Harper on the Spurs' team-oriented passing performance",
+      "names_mentioned": [
+        "Steph"
+      ],
+      "excerpt": "I feel like today we played as a team and you won't score 132 points without making some great passes.",
+      "quote": "I feel like the coach said the passing and I feel like we played our style, our brand of basketball today and I think it showed from me getting people involved, from Steph getting people involved and from just taking great shots instead of just taking a shot because we're also talented, we could make shots. But I feel like today we played as a team and you won't score 132 points without making some great passes.",
+      "verbatim_original_language": "",
+      "start_seconds": 13,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dylan Harper says the Spurs played their brand of basketball today by focusing on ball movement and team play to put up 132 points.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper discusses the team's passing performance and offensive style during a post-game media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dylan Harper",
+      "timestamp": "00:48",
+      "summary_phrase": "Dylan Harper on Carter's growth and work ethic",
+      "names_mentioned": [
+        "Carter"
+      ],
+      "excerpt": "He's growing day by day and we all see it and we're all not oblivious to it.",
+      "quote": "He's been great for us. He's growing day by day and we all see it and we're all not oblivious to it, but just the work he puts in every day, every night, like the extra stuff he does off the court is really what allows him to be who he is and I think the world is finally starting to see who Carter really is.",
+      "verbatim_original_language": "",
+      "start_seconds": 48,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Dylan Harper credits Carter's growth to the extra work he puts in off the court saying the world is finally starting to see who he really is.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Carter"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dylan Harper praises his teammate Carter for his work ethic and growth during a media session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dylan Harper",
+      "timestamp": "01:20",
+      "summary_phrase": "Dylan Harper on team depth and the next-man-up mentality",
+      "names_mentioned": [
+        "Vic"
+      ],
+      "excerpt": "We love when Vic plays and he helps out everyone tremendously, but when he doesn't, I feel like guys step up big.",
+      "quote": "Next man up. I think we've gone through this rodeo more than once. But I mean, we love when Vic plays and he helps out everyone tremendously, but when he doesn't, I feel like guys step up big and that's what we did today on both sides of the ball.",
+      "verbatim_original_language": "",
+      "start_seconds": 80,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dylan Harper on the Spurs dealing with injuries to key players like Vic: We have gone through this rodeo more than once and guys step up big.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper comments on the team's next-man-up mentality when Victor Wembanyama is unavailable to play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dylan Harper",
+      "timestamp": "01:47",
+      "summary_phrase": "Dylan Harper on the Spurs' long-term potential",
+      "names_mentioned": [],
+      "excerpt": "As long as we keep our head on straight and we just keep the distractions out, I feel like we'll be pretty good for a lot of years.",
+      "quote": "I feel like sky's the limit for us. As long as we keep our head on straight and we just keep the distractions out, I feel like we'll be pretty good for a lot of years.",
+      "verbatim_original_language": "",
+      "start_seconds": 107,
+      "end_seconds": 121,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Dylan Harper believes the sky is the limit for the Spurs as long as the team keeps their head on straight and avoids distractions.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper reflects on the long-term potential of the Spurs roster during a media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dylan Harper",
+      "timestamp": "02:11",
+      "summary_phrase": "Dylan Harper on his responsibility to facilitate when teammates are out",
+      "names_mentioned": [
+        "Vic"
+      ],
+      "excerpt": "When a piece that big sits out, obviously I feel like I have to do a little more in the stand of just getting my teammates involved.",
+      "quote": "I feel like I try to play the same style of basketball no matter who's playing. But you know, when a piece that big sits out, obviously I feel like I have to do a little more in the stand of just getting my teammates involved. I feel like Vic takes on a great role and he does a great job of doing that. So you know, when he sits out, I feel like it's my responsibility to just get guys shots.",
+      "verbatim_original_language": "",
+      "start_seconds": 131,
+      "end_seconds": 163,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dylan Harper says it is his responsibility to get guys shots and facilitate more when a piece as big as Vic sits out.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper explains his responsibility to facilitate the offense when Victor Wembanyama is sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dylan Harper",
+      "timestamp": "02:51",
+      "summary_phrase": "Dylan Harper on the effectiveness of the Spurs' backcourt",
+      "names_mentioned": [],
+      "excerpt": "The way we play off each other and we play together and we make the right plays over and over again, it's hard on both sides of the floor.",
+      "quote": "I feel like me and him backcourt, I feel like it's pretty good against any other backcourt. I feel like just the way we play off each other and we play together and we make the right plays over and over again, it's hard on both sides of the floor. And I mean, I feel like when we have it click like you just said, when things are going like how they're going, I feel like we're pretty hard to beat.",
+      "verbatim_original_language": "",
+      "start_seconds": 171,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dylan Harper on the Spurs backcourt: I feel like it is pretty good against any other backcourt and when we have it clicking we are pretty hard to beat.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dylan Harper discusses the effectiveness of the Spurs' backcourt chemistry during a media session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "S1S2soFv7sE",
+  "url": "https://www.youtube.com/watch?v=S1S2soFv7sE",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-28T03:30:18Z",
+  "duration_seconds": 199,
+  "processed_at": "2026-12-28T03:31:03Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}
