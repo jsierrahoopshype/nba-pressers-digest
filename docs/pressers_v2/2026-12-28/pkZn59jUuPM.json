@@ -1,0 +1,150 @@
+{
+  "video_title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs Trail Blazers  12.27.26 #NBA",
+  "speakers_seen": [
+    "J.B. Bickerstaff"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:14",
+      "summary_phrase": "Pistons' ball movement struggles in the second half",
+      "names_mentioned": [],
+      "excerpt": "When we're at our best that ball is moving.",
+      "quote": "We had 20 assists in the first half, only nine in the second. When we're at our best that ball is moving. I thought that we allowed their switching to slow us down a little bit, but give our guys a ton of credit coming in on tough back-to-back like this, down as many bodies as we're down, and they found a way to grit it out.",
+      "verbatim_original_language": "",
+      "start_seconds": 14,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on the Pistons offensive dip in the second half: We had 20 assists in the first half and only nine in the second. We allowed their switching to slow us down.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff discusses the Pistons' offensive performance and ball movement during the second half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:39",
+      "summary_phrase": "Ron Holland's aggressive play and energy",
+      "names_mentioned": [
+        "Ron Holland"
+      ],
+      "excerpt": "He's playing with force, he's being attack-minded, playing with confidence.",
+      "quote": "He's playing with force, he's being attack-minded, playing with confidence. He's got a great spirit, great energy, and I think he's doing a heck of a job for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 39,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "JB Bickerstaff is liking what he sees from Ron Holland lately: He is playing with force and being attack minded. He has got a great spirit and great energy.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ron Holland"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "J.B. Bickerstaff praises Ron Holland for his aggressive play and high energy levels during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:01",
+      "summary_phrase": "Ausar Thompson's versatility and impact on the glass",
+      "names_mentioned": [
+        "Ausar Thompson"
+      ],
+      "excerpt": "Ausar just does what he ever feels the team needs to be done.",
+      "quote": "He can do literally everything to impact winning. They're one of the best offensive rebounding teams overall in the league. We were undersized obviously, and he knew that he was going to have to have a great effort on the glass. I thought he did that for us. He was phenomenal on both boards, giving us extra opportunities on the offensive glass. Again, Ausar just does what he ever feels the team needs to be done, and he's got the talent and ability to do it.",
+      "verbatim_original_language": "",
+      "start_seconds": 61,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "JB Bickerstaff on Ausar Thompson: He can do literally everything to impact winning. He was phenomenal on both boards and just does whatever he feels the team needs to be done.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ausar Thompson"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "J.B. Bickerstaff comments on Ausar Thompson's versatility and his significant contribution on the glass.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:43",
+      "summary_phrase": "Importance of paint dominance for offensive success",
+      "names_mentioned": [
+        "Donovan Clingan"
+      ],
+      "excerpt": "Great offense is you go back through time, they dominate the painted area.",
+      "quote": "That's where great offense starts. Great offense is you go back through time, they dominate the painted area. That's something that we would like to get back to more of. Obviously personnel dictates that a little bit for us, but I think that's the way we had to do it. Donovan Clingan was playing in that deep drop, it was giving us opportunities to get into the paint, and then we had to be fearless and attack-minded. I thought we did a great job. We got some fouls on them, but we attacked them and then the attack led to some sprays to create easy opportunities for guys.",
+      "verbatim_original_language": "",
+      "start_seconds": 103,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on the Pistons offensive philosophy: Great offense starts in the painted area. That is something we would like to get back to more of.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Clingan"
+        ],
+        "teams": [
+          "DET",
+          "POR"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff explains the team's offensive strategy of attacking the paint against Donovan Clingan's defensive coverage.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "pkZn59jUuPM",
+  "url": "https://www.youtube.com/watch?v=pkZn59jUuPM",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-28T03:54:46Z",
+  "duration_seconds": 170,
+  "processed_at": "2026-12-28T04:01:23Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}

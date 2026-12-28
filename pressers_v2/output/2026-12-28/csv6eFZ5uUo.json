@@ -1,0 +1,357 @@
+{
+  "video_title": "Carter Bryant on His Finding His Way on Both Sides of the Ball",
+  "speakers_seen": [
+    "Carter Bryant"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Carter Bryant",
+      "timestamp": "00:02",
+      "summary_phrase": "Carter Bryant on his recent offensive improvement and defensive focus",
+      "names_mentioned": [
+        "Mitchell"
+      ],
+      "excerpt": "sticking with what got me on the floor early in the season.",
+      "quote": "I think I talked about it last time, just trying to stay solid. The last two times I shot one for six from three, I came back and had a pretty good offensive game, but just sticking with what got me on the floor early in the season. I didn't start off the season too well, or in general, I just needed to be better, but just finding my way defensively, being disruptive, finding a way to impact the game without scoring the basketball. Mitchell always said the basketball gods will reward you, so stuff like this is going to come, but not allowing it to be my focus, just taking it day by day and focusing on the defensive side of the basketball.",
+      "text_blocks": [],
+      "start_seconds": 2,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Carter Bryant on his focus for the Spurs: I am just trying to stay solid and find a way to impact the game without scoring the basketball. Focusing on the defensive side of the floor is my priority right now.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter Bryant discusses his approach to staying solid on the floor and focusing on defensive impact.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Carter Bryant",
+      "timestamp": "00:44",
+      "summary_phrase": "Carter Bryant on Victor Wembanyama's impact and team opportunities",
+      "names_mentioned": [
+        "Victor"
+      ],
+      "excerpt": "when you have a guy that takes 31 points a game, that's a lot of opportunity",
+      "quote": "Oh, not at all. Not at all. You know when you have a guy like that, every time he gets to that post, just go in there and rebound. Obviously, when you have a guy that takes I don't know how many shots he averages a game, but he's averaging like 31 points a game, that's a lot of opportunity for a lot of other guys just going out and taking full advantage of it, whether I go out there and score 20 points or I go and have two points. Just understand the opportunity you have in front of you, whether it's that turns you from not really playing at all or getting spot minutes to okay, I get four minutes consistently, I get seven minutes consistently, or turn it from a 17 minutes per game to 21 or 14 to 20 or seven to 14. Just understand the opportunity you have in front of you and just taking full advantage of it.",
+      "text_blocks": [],
+      "start_seconds": 44,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Carter Bryant on playing alongside Victor Wembanyama: When you have a guy like that you just go in there and rebound. It is about understanding the opportunity you have in front of you and taking full advantage of it.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter Bryant explains how he maximizes his opportunities while playing alongside Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Carter Bryant",
+      "timestamp": "01:40",
+      "summary_phrase": "Carter Bryant on the support from teammates, staff, and fans",
+      "names_mentioned": [],
+      "excerpt": "the support is just amazing. So I'm just super grateful",
+      "quote": "From the top down, from fans to my teammates to staff to literally everyone top to bottom in San Antonio, the support is just amazing. So I'm just super grateful, whether it's me getting a dunk and everybody reacting crazy or me turning the ball over and my teammates telling me keep my head up, next play. When you have people like that, it makes your life a lot easier in terms of just moving on to the next thing. But no, I mean it's amazing. I'm super grateful. I got we got the best fans in the world and then I have the best teammates like ever. They support me so much through the highs and lows, so I'm super appreciative of them.",
+      "text_blocks": [],
+      "start_seconds": 100,
+      "end_seconds": 148,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Carter Bryant on the support in San Antonio: I have the best teammates ever. They support me so much through the highs and lows. It makes your life a lot easier in terms of just moving on to the next thing.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Carter Bryant expresses gratitude for the support he receives from his teammates, staff, and fans in San Antonio.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Carter Bryant",
+      "timestamp": "02:30",
+      "summary_phrase": "Carter Bryant on embracing the 'San Antonio's Mijo' nickname",
+      "names_mentioned": [],
+      "excerpt": "when you're in a circumstance or you have an opportunity to be loved by a community",
+      "quote": "It means everything. You know when you're in a circumstance or you have an opportunity to be loved by a community, whether it's San Antonio or extended further out to wherever it is, you just have to be as grateful as possible. So I mean, I think I heard it last year during the Minnesota series, or towards the end of the Portland series, but you know I embrace it. It's awesome. My mom loves it, my sisters love it, my aunts of course, but yeah, they love it.",
+      "text_blocks": [],
+      "start_seconds": 150,
+      "end_seconds": 184,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Carter Bryant on embracing his San Antonio Mijo nickname: It means everything. When you have an opportunity to be loved by a community you just have to be as grateful as possible. I embrace it.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter Bryant discusses his reaction to the nickname San Antonio's Mijo given to him by the community.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Carter Bryant",
+      "timestamp": "03:24",
+      "summary_phrase": "Carter Bryant on his expressive nature and deaf community background",
+      "names_mentioned": [],
+      "excerpt": "I come from a background of being around the deaf community. The deaf community is very expressive.",
+      "quote": "Just who I am. I come from a background of being around the deaf community. The deaf community is very expressive, whether it's you making eye contact with someone, whether it's you showing your emotion on your face and being excited or signing with big arms or whatever the case may be when you're trying to be excited or say someone is being loud or disruptive or distracted versus when you're saying somebody is being shy or quiet, it's usually a smaller sign and close to your body. So just understanding your eyes, your eyebrows, you're using your face, using your hands, bigger emotions, whatever the case may be. I think that just comes from that, but also just I'm learning every day just who I am and how I go about things. And sometimes it doesn't help me with how expressive I am or how I can't hide stuff on my face. My mom used to always tell me growing up, fix your face, but I mean, it's who I am, so I'm never going to take that away.",
+      "text_blocks": [],
+      "start_seconds": 204,
+      "end_seconds": 273,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 8,
+      "social_post": "Carter Bryant explains why he is so expressive on the court: I come from a background of being around the deaf community. It is very expressive. My mom used to always tell me growing up fix your face but it is who I am.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter Bryant explains that his expressive nature and facial expressions are influenced by his background in the deaf community.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Carter Bryant",
+      "timestamp": "04:40",
+      "summary_phrase": "Carter Bryant on his self-awareness regarding his facial expressions",
+      "names_mentioned": [],
+      "excerpt": "I look back on them, I'm like, damn, that was hideous.",
+      "quote": "Absolutely. Yeah, I think the majority of the time I know I'm making a face, but sometimes it's way uglier than I anticipated. So I look back on them, I'm like, damn, that was hideous. But no, yeah, I feel like I'm a super expressive human being. My family is very expressive too, so.",
+      "text_blocks": [],
+      "start_seconds": 280,
+      "end_seconds": 301,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 7,
+      "social_post": "Carter Bryant on his viral facial expressions: Sometimes it is way uglier than I anticipated. I look back on them and I am like damn that was hideous. I feel like I am a super expressive human being.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter Bryant acknowledges his self-awareness regarding how expressive he is during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Carter Bryant",
+      "timestamp": "05:01",
+      "summary_phrase": "Carter Bryant on learning Spanish and his Puerto Rican heritage",
+      "names_mentioned": [
+        "Michelle"
+      ],
+      "excerpt": "I always talk to my auntie Michelle that still lives in Puerto Rico",
+      "quote": "Kind of had an idea of it right away because I have family that's Puerto Rican, but I don't know too much Spanish. So I need to be better with that. I always talk to my auntie Michelle that still lives in Puerto Rico and she yells at me every time. She's like, how do you not how have you not learned Spanish? But I mean, I know a very few small things. You know, you kind of pick up on certain things, especially I mean, I lived in California and then living in Texas and San Antonio, there's a lot of people in the Latino descent, so yeah.",
+      "text_blocks": [],
+      "start_seconds": 301,
+      "end_seconds": 343,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 3,
+      "social_post": "Carter Bryant on his Puerto Rican heritage: I have family that is Puerto Rican but I do not know too much Spanish. My auntie yells at me every time. She is like how have you not learned Spanish yet.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter Bryant discusses his Puerto Rican heritage and his desire to improve his Spanish language skills.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "speaker": "Carter Bryant",
+      "timestamp": "05:41",
+      "summary_phrase": "Defensive rebounding and discipline as the foundation for NBA longevity",
+      "names_mentioned": [
+        "Fox",
+        "Dylan",
+        "Steph",
+        "Vic"
+      ],
+      "excerpt": "If I can do that, I'll be able to play in this league for a long time.",
+      "quote": "Ironically enough, I think it is my defensive rebounding that allows me to have more opportunity and more time on the floor and Mitch is trusting me because I'm making plays defensively, I'm staying solid, not getting too overzealous. I need to get better at staying down on pump fakes, I probably get a silly foul once a game on that. Just understanding what I need to get better at defensively, just laying my foundation and just having the bricks where my feet stand, just being defense and rebounding. If I can do that, I'll be able to play in this league for a long time and I understand that and everything else will follow suit.",
+      "rank": 8,
+      "start_seconds": 341,
+      "end_seconds": 386,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Carter Bryant on his path to NBA longevity: My defensive rebounding allows me to have more time on the floor. If I can stay solid and not get overzealous I will be able to play in this league for a long time.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter Bryant identifies defensive rebounding and discipline as the keys to his longevity in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "speaker": "Carter Bryant",
+      "timestamp": "05:41",
+      "summary_phrase": "Accepting a supporting role behind stars like Fox and Steph",
+      "names_mentioned": [
+        "Fox",
+        "Dylan",
+        "Steph",
+        "Vic"
+      ],
+      "excerpt": "My defense is my role is to play defense and rebound and support for our guys.",
+      "quote": "A lot of these guys in the NBA were top 10 players in the country. I think I finished in the top 25 in the country in high school and I understand my role. My defense is my role is to play defense and rebound and support for our guys like Fox and Dylan and Steph and Vic and just be a supporter, just making sure I'm rebounding the basketball, not getting down open shots when my opportunities come, but I'm not worried about offense.",
+      "rank": 9,
+      "start_seconds": 341,
+      "end_seconds": 374,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Carter Bryant on accepting his role: My defense is my role. I am here to rebound and support guys like Fox and Steph and Vic. I am not worried about offense.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "De'Aaron Fox",
+          "Stephen Curry",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Carter Bryant describes his role as a supporter focused on defense and rebounding while playing alongside stars.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "speaker": "Carter Bryant",
+      "timestamp": "05:41",
+      "summary_phrase": "Learning to bounce back from poor shooting performances and inconsistency",
+      "names_mentioned": [
+        "Fox",
+        "Dylan",
+        "Steph",
+        "Vic"
+      ],
+      "excerpt": "The best players in the world have bad games, they just respond very well.",
+      "quote": "Offense is something that I shot one for six in New York and then in New Orleans I didn't shoot too well and then you just have to find ways to bounce back and respond. The best players, All-Stars and the best players in the world, they have bad games throughout the year, they just respond very well and they don't allow it to affect their confidence moving forward. Learning how to do that over time and being consistent, that's what the great players do.",
+      "rank": 10,
+      "start_seconds": 341,
+      "end_seconds": 374,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Carter Bryant on bouncing back from bad shooting nights: The best players in the world have bad games throughout the year. They just respond very well and they do not allow it to affect their confidence moving forward.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter Bryant discusses the importance of maintaining confidence and responding well after poor shooting performances.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Carter Bryant",
+      "timestamp": "07:26",
+      "summary_phrase": "Carter Bryant on his dunking ability and future potential",
+      "names_mentioned": [],
+      "excerpt": "if I can get to my launch pad off too, I'm pretty explosive and pretty athletic",
+      "quote": "Yeah, for sure. Off two feet, off one foot I don't got that much juice to be honest, unless I'm jumping off my right foot, but no, if I feel I feel like if I can get to my launch pad off too, I I'm pretty explosive and pretty athletic. Just having the confidence and you know, it helps when you make a few shots and you can get guys to jump at pump fakes and you just get open lanes and you're able to attack the rim with more explosiveness and just be more powerful. But just as I learn more and more how to, you know, handle the ball and just be physical with my dribble and stuff like that, I think more things like that will happen in me getting more aggressive, but just making sure I take advantage of those opportunities whenever I get a chance to be explosive and be an athlete.",
+      "text_blocks": [],
+      "start_seconds": 446,
+      "end_seconds": 503,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Carter Bryant on his athleticism: If I can get to my launch pad off two feet I am pretty explosive. As I learn how to handle the ball and be physical I think more things like that will happen.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter Bryant talks about his athleticism and his development as a player who can attack the rim.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "csv6eFZ5uUo",
+  "url": "https://www.youtube.com/watch?v=csv6eFZ5uUo",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-28T03:33:00Z",
+  "duration_seconds": 503,
+  "processed_at": "2026-12-28T04:01:42Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}

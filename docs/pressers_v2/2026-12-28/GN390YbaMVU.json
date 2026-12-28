@@ -1,0 +1,304 @@
+{
+  "video_title": "Mike Woodson, Kings players assess close loss to Jazz | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson",
+    "Darius Acuff Jr.",
+    "Zach Lavine"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:10",
+      "summary_phrase": "Mike Woodson explains the decision to call a late-game timeout",
+      "names_mentioned": [],
+      "excerpt": "we had a file to give anyway, it didn't really matter much",
+      "quote": "We had a file to give anyway, it didn't really matter much, I didn't think. And we had to file twice anyway. The thing is, you're going to be less than four seconds and getting the ball up the floor. I could have saved it, but I just wanted them to be organized, I guess, and maybe get a trap and steal and then go with it. But we had to file anyway, and had to file twice anyway before we could actually get our hands on the ball. So, maybe I should have saved it, but I didn't think it really mattered at that particular time to advance it.",
+      "text_blocks": [],
+      "start_seconds": 10,
+      "end_seconds": 52,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson on his late game timeout decision: I could have saved it but I just wanted them to be organized and maybe get a trap and steal. I did not think it really mattered at that particular time to advance it.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "UTA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson explains his reasoning for calling a late-game timeout during a close loss to the Utah Jazz.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:14",
+      "summary_phrase": "Mike Woodson on first-half defensive struggles and pick-and-roll coverage",
+      "names_mentioned": [],
+      "excerpt": "we had so much slippage the first half and our pick and roll coverage, they exploited us",
+      "quote": "We had so much slippage the first half and our pick and roll coverage, they exploited us. We had been pretty decent lately in pick and rolls and we were just, we were lost. At halftime I showed them some of the clips and we rebounded from it. I thought we played extremely well the second half, but it's the little things. When you're in a close game like this, A-Cuff misses a block out, Zach misses a critical block out after we get stops. You know, we secure the ball, we get a chance to go down and execute offense, but we never gave ourselves a chance.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 116,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson on the defensive struggles: We had so much slippage in the first half and our pick and roll coverage they exploited us. We were just lost.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Acuff Jr.",
+          "Zach Lavine"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses defensive slippage in the first half and mentions specific missed box-outs by Darius Acuff Jr. and Zach Lavine.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "07:48",
+      "summary_phrase": "Darius Acuff Jr. on team's poor starts and need for improvement",
+      "names_mentioned": [],
+      "excerpt": "I just think our starts has been bad the last two to three games",
+      "quote": "Most definitely improving. I just think our starts has been bad the last two to three games, and that starts with me, just coming out lackluster. Getting the team down double digits early in the first quarter, that can't happen because we got to fight all the way back. And now we in a game like that where we could have just been up the whole game if we did the little things. But I just think we got to have better starts, but I definitely see the improvement every game for sure.",
+      "text_blocks": [],
+      "start_seconds": 468,
+      "end_seconds": 504,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darius Acuff Jr. takes accountability for the team's recent struggles: Our starts have been bad the last two to three games and that starts with me just coming out lackluster. Getting the team down double digits early that can't happen.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Darius Acuff Jr. reflects on the team's poor starts and his own lackluster performance in recent games.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "MILpKfPmmkE",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "09:38",
+      "summary_phrase": "Darius Acuff Jr. on his relationship with coach Mike Woodson",
+      "names_mentioned": [
+        "Mike Woodson"
+      ],
+      "excerpt": "he don't sugarcoat nothing, he don't let me slide, he don't let me get away with nothing",
+      "quote": "He don't sugarcoat nothing, he don't let me slide, he don't let me get away with nothing. He's on me about everything and, you know, I always had a coach like that. I like coaches like that, so me and him have a great relationship. I can accept it, you know, I'm not like a emotional type of person. I can accept it, we have back and forths, we communicate during the game and it's always good to have that player and coach relationship, especially with the point guard.",
+      "text_blocks": [],
+      "start_seconds": 578,
+      "end_seconds": 612,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Darius Acuff Jr. on his relationship with Mike Woodson: He does not sugarcoat nothing. He is on me about everything and I always had a coach like that. I like coaches like that so me and him have a great relationship.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike Woodson"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darius Acuff Jr. describes his professional relationship with head coach Mike Woodson.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "MILpKfPmmkE",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Zach Lavine",
+      "timestamp": "14:29",
+      "summary_phrase": "Zach Lavine on hitting a long-range shot and team's shooting struggles",
+      "names_mentioned": [
+        "Dylan Harper"
+      ],
+      "excerpt": "I was ironically, we were just talking about it a couple weeks ago, I was like man",
+      "quote": "I was ironically, we were just talking about it a couple weeks ago, I was like man, everyone seems to hit a half court shot. I ain't seen one here in a couple years, but it looked good. That would have helped at the end of the game, but I know that's a prayer. You did it like five minutes after Dylan Harper did the same thing, they did too. Did his count? Yes. Of course, that seems about right for us this year.",
+      "text_blocks": [],
+      "start_seconds": 869,
+      "end_seconds": 901,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Zach Lavine on the team's luck: I was just talking about how everyone seems to hit a half court shot. It seems about right for us this year.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dylan Harper"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Zach Lavine comments on a long-range shot he made during the game and references a similar shot by Dylan Harper.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Zach Lavine",
+      "timestamp": "15:18",
+      "summary_phrase": "Zach Lavine on balancing scoring and playmaking with Darius Acuff Jr.",
+      "names_mentioned": [
+        "Darius Acuff Jr."
+      ],
+      "excerpt": "I couldn't, if I would just made a couple threes today, I've been so consistent with that",
+      "quote": "I couldn't, if I would just made a couple threes today, I've been so consistent with that all year. That's why I'm a little upset about that, but I found a way that I got to start figuring out how to get to the line. And you know, there's ebbs and flows throughout the game. I know when to pick my spots, especially in the second half and the third quarter. I've been recently trying to pick it up a lot, because in the first half he comes out, you know, strong.",
+      "text_blocks": [],
+      "start_seconds": 918,
+      "end_seconds": 953,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Zach Lavine on his offensive role: I found a way that I have to start figuring out how to get to the line. I know when to pick my spots especially in the second half and the third quarter.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darius Acuff Jr."
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Zach Lavine discusses his offensive rhythm and balancing his scoring role with Darius Acuff Jr. throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Zach Lavine",
+      "timestamp": "16:22",
+      "summary_phrase": "Zach Lavine praises Domantas Sabonis's performance and versatility",
+      "names_mentioned": [
+        "Domantas Sabonis"
+      ],
+      "excerpt": "You talk a little bit about him and, you know, him battling, you know, getting through these games.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Domantas, he made all ten of his field goals tonight, 25 points, 12 rebounds."
+        },
+        {
+          "speaker": "Zach Lavine",
+          "text": "You talk a little bit about him and, you know, him battling, you know, getting through these games. Yeah, he's battling, man, and, you know, we're all trying to, you know, do our part. I think Domantas had a great game and, you know, even with some, just some of those, some of those fouls I just didn't understand, man. Even a couple on me, but, you know, we're not perfect, the refs aren't perfect, obviously, and that goes for everybody. But he had a hell of a game, man, and playing so many different positions and, you know, playing different roles, you know, you got to, you got to take your hat off to him for a guy like that that can adjust."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Zach Lavine"
+      ],
+      "reporter_split": true,
+      "start_seconds": 982,
+      "end_seconds": 1035,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Zach Lavine praises Domantas Sabonis after a 25 point performance: You have to take your hat off to him for a guy like that that can adjust and play so many different positions and roles.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Domantas Sabonis"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Zach Lavine praises the performance and versatility of teammate Domantas Sabonis following the loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Zach Lavine",
+      "timestamp": "17:12",
+      "summary_phrase": "Zach Lavine on the importance of rebounding and late-game execution",
+      "names_mentioned": [
+        "Lauri Markkanen"
+      ],
+      "excerpt": "we just got to get a couple more stops, man, and rebounds",
+      "quote": "We just got to get a couple more stops, man, and rebounds. I know Lauri really well, I wish I could have got that rebound over him. You know, I end up, we battle for it, it got tipped out of bounds and it just, it just, little, little plays, man, they add up. All the little plays add up. Free throw, free throw blockouts, turnovers, you know, the stuff that happens in the first, you know, the first possession of the game adds up to the last. So, it just, it's frustrating, man. I think we executed pretty decently well, you know, you're not going to hit all your shots, but, you know, I think we got some good looks at it, but, you know, we got to keep them from getting easy second chance points too.",
+      "text_blocks": [],
+      "start_seconds": 1032,
+      "end_seconds": 1085,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Zach Lavine on the loss: It is frustrating. We just have to get a couple more stops and rebounds. All the little plays add up. Free throw blockouts and turnovers in the first possession add up to the last.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Lauri Markkanen"
+        ],
+        "teams": [
+          "SAC",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Zach Lavine explains the importance of rebounding and late-game execution while mentioning his battle for a rebound against Lauri Markkanen.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "GN390YbaMVU",
+  "url": "https://www.youtube.com/watch?v=GN390YbaMVU",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-28T03:37:58Z",
+  "duration_seconds": 1306,
+  "processed_at": "2026-12-28T04:01:39Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

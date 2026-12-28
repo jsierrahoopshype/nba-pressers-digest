@@ -1,0 +1,211 @@
+{
+  "video_title": "Full Spurs vs Hawks Postgame Media Availability: Mitch Johnson, Steph Castle and More",
+  "speakers_seen": [
+    "Mitch Johnson",
+    "Stephon Castle"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:14",
+      "summary_phrase": "Harrison Ingram's development and commitment to the process",
+      "names_mentioned": [
+        "Harrison Ingram"
+      ],
+      "excerpt": "he's stuck to the process and he's put a lot of hard work in",
+      "quote": "Harrison Ingram is stuck to the process and he's put a lot of hard work in that's gone before this opportunity, which has allowed him to be prepared and meet this opportunity. It's one of the more rewarding things when you get into this coaching deal when you see a young player that continues to make incremental gains, and then you get some really talented players that are able to make some pretty big strides. I'm just happy for him because it hasn't always been easy and it hasn't always been probably what he wanted or wanted to hear, but that never took away from him working and putting in the time.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson praises Harrison Ingram for his commitment to the process and his incremental gains while waiting for his opportunity with the Spurs.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Harrison Ingram"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses Harrison Ingram's development and work ethic during the postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "-q5WKXFgvOI",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:44",
+      "summary_phrase": "Spurs' offensive identity without Devin Vassell and Victor Wembanyama",
+      "names_mentioned": [
+        "Devin Vassell",
+        "Victor Wembanyama",
+        "Tobias Harris"
+      ],
+      "excerpt": "it's going to feel different when you have the biggest puzzle piece not available",
+      "quote": "There's an acknowledgement of the brand of basketball that we're going to play. Just because it's the same words or the same style, it's going to feel different when you have the biggest puzzle piece not available or the amount of puzzle pieces not available. Our style has looked different with Devin Vassell and Victor Wembanyama out at times. Whenever you take guys that are typically playing or you add guys like Tobias Harris, there's a different dynamic. You're trying to create an identity and a brand that can work and execute through whatever the circumstances are, but it would be ignorant to say that it's not different, especially with Victor Wembanyama.",
+      "text_blocks": [],
+      "start_seconds": 104,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Mitch Johnson admits the Spurs offensive identity feels different without Victor Wembanyama and Devin Vassell, noting it would be ignorant to suggest otherwise.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Vassell",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson explains how the Spurs' offensive identity changes when key players like Devin Vassell and Victor Wembanyama are unavailable.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "-q5WKXFgvOI",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Stephon Castle",
+      "timestamp": "06:12",
+      "summary_phrase": "Harrison Ingram's growth and work ethic",
+      "names_mentioned": [
+        "Harrison Ingram"
+      ],
+      "excerpt": "he's growing day by day and we all see it and we're all not oblivious to it",
+      "quote": "Harrison Ingram has been great for us. He's growing day by day and we all see it and we're all not oblivious to it, but just the work he puts in every day, every night, like the extra stuff he does off the court is really what allows him to be who he is. I think the world is finally starting to see who Harrison Ingram really is.",
+      "text_blocks": [],
+      "start_seconds": 372,
+      "end_seconds": 398,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Stephon Castle says the world is finally starting to see who Harrison Ingram really is thanks to the extra work he puts in off the court.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Harrison Ingram"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephon Castle praises Harrison Ingram's work ethic and growth during the postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "S1S2soFv7sE",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Stephon Castle",
+      "timestamp": "10:33",
+      "summary_phrase": "Spurs' depth and resilience during injury-plagued season",
+      "names_mentioned": [],
+      "excerpt": "since game one we've said we're the deepest team in the league",
+      "quote": "Since game one we've said we're the deepest team in the league, and I feel like at this point in the season is the perfect time to show it. With a lot of guys out, obviously we're playing against really good teams and we're on the road more times than not, so for us to continue to uphold that standard, I feel like we're proving our point.",
+      "text_blocks": [],
+      "start_seconds": 633,
+      "end_seconds": 659,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Harrison Ingram believes the Spurs are proving they are the deepest team in the league while navigating a stretch of games with multiple players out.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Harrison Ingram comments on the team's depth and resilience while dealing with multiple player absences.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "2gtxbW0s2XY",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 5,
+      "speaker": "Stephon Castle",
+      "timestamp": "12:35",
+      "summary_phrase": "Confidence in the Spurs' young core",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "to have guys on our team this young that are this impactful, this early is scary",
+      "quote": "I think we're very confident. It's kind of crazy to say the young core after Victor Wembanyama when Victor is only 22. To have guys on our team this young that are this impactful, this early is scary. It speaks high levels to our team and to have guys on our team this young that are this impactful, this early is scary for sure.",
+      "text_blocks": [],
+      "start_seconds": 755,
+      "end_seconds": 780,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Harrison Ingram says it is scary to see how impactful the Spurs young core is this early, noting that even Victor Wembanyama is only 22.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Harrison Ingram discusses the impact and confidence of the Spurs' young core including Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "2gtxbW0s2XY",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "EpPDWLXNeA0",
+  "url": "https://www.youtube.com/watch?v=EpPDWLXNeA0",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-28T03:48:07Z",
+  "duration_seconds": 1401,
+  "processed_at": "2026-12-28T04:01:26Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}

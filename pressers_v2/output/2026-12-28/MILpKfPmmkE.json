@@ -8,17 +8,17 @@
       "rank": 1,
       "speaker": "Darius Acuff Jr.",
       "timestamp": "00:14",
-      "summary_phrase": "Darius Acuff Jr. on the Sacramento Kings' poor starts",
+      "summary_phrase": "Darius Acuff Jr. on the Kings' recent poor game starts",
       "names_mentioned": [],
       "excerpt": "I just think our starts has been bad the last two to three games.",
-      "quote": "I just think our starts has been bad the last two to three games. And that starts with me just coming out lackluster, getting the team down double digits early in the first quarter. That can't happen because we got to fight all the way back, and now we in a game like that where we could have just been up the whole game if we do the little things. But I just think we got to have better starts, but I definitely see the improvement every game for sure.",
+      "quote": "Most definitely improving. I just think our starts has been bad the last two to three games, and that starts with me just coming out lackluster. Getting the team down double digits early in the first quarter, that can't happen because we got to fight all the way back. And now we in a game like that where we could have just been up the whole game if we do the little things, but I just think we got to have better starts. But I definitely see the improvement every game for sure.",
       "text_blocks": [],
       "start_seconds": 14,
-      "end_seconds": 49,
+      "end_seconds": 50,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 2,
-      "social_post": "Darius Acuff Jr. says the Kings need to address their poor starts. He admits he has been coming out lackluster and putting the team in early holes.",
+      "social_post": "Darius Acuff Jr. takes accountability for the Kings recent slow starts saying he has been coming out lackluster and putting the team in early holes",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "player",
@@ -27,7 +27,7 @@
           "SAC"
         ],
         "topics": [],
-        "context": "Darius Acuff Jr. discusses the Sacramento Kings' recent struggles with poor starts in games.",
+        "context": "Darius Acuff Jr. discusses the team's recent struggles with poor starts in games following a loss.",
         "best": false,
         "prompt": "47544341"
       }
@@ -35,18 +35,18 @@
     {
       "rank": 2,
       "speaker": "Darius Acuff Jr.",
-      "timestamp": "00:56",
-      "summary_phrase": "Darius Acuff Jr. on his responsibility as point guard",
+      "timestamp": "01:16",
+      "summary_phrase": "Darius Acuff Jr. on late-game execution and rebounding errors",
       "names_mentioned": [],
-      "excerpt": "That's on me as the point guard to get the group going.",
-      "quote": "Just not locked in. Like I said, just coming out a little too cool. We talked about it. I don't think we improved on it today really on the starts. We had a bad start again. Like I said, that's on me as the point guard to get the group going, so definitely going to do better at that moving forward.",
+      "excerpt": "It was good offensively, defensively, we just got box out.",
+      "quote": "It was good offensively, defensively, we just got box out. I think I missed one on an airball, a huge one. I think they went up three, so that was definitely on me. We just missed a couple late box outs. It's just the little things that's hurting us late games and you know, we just got to find a way to come out with a win.",
       "text_blocks": [],
-      "start_seconds": 56,
-      "end_seconds": 79,
+      "start_seconds": 76,
+      "end_seconds": 102,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Darius Acuff Jr. takes accountability for the Kings slow starts as the point guard. He says he has been coming out a little too cool and needs to do better at getting the group going.",
+      "social_post": "Darius Acuff Jr. points to late game rebounding errors and missed box outs as the primary reason for the Kings falling short in recent losses",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "player",
@@ -55,7 +55,7 @@
           "SAC"
         ],
         "topics": [],
-        "context": "Darius Acuff Jr. takes responsibility for his role as point guard in the team's lack of focus during game starts.",
+        "context": "Darius Acuff Jr. reflects on late-game execution and his failure to secure a defensive rebound that contributed to the loss.",
         "best": false,
         "prompt": "47544341"
       }
@@ -63,18 +63,52 @@
     {
       "rank": 3,
       "speaker": "Darius Acuff Jr.",
-      "timestamp": "01:16",
-      "summary_phrase": "Darius Acuff Jr. on late-game execution and rebounding",
-      "names_mentioned": [],
-      "excerpt": "It was good offensively, defensively, we just got box out.",
-      "quote": "It was good offensively, defensively, we just got box out. I think I missed one on an airball, huge one. I think they went up three, so that was definitely on me. We just missed a couple late box outs. It's just the little things that's hurting us late games and you know, we just got to find a way to come out with a win.",
+      "timestamp": "01:41",
+      "summary_phrase": "Darius Acuff Jr. on his relationship with coach Woodson",
+      "names_mentioned": [
+        "Woodson"
+      ],
+      "excerpt": "He don't sugarcoat nothing, he don't let me slide, he don't let me get away with nothing.",
+      "quote": "Definitely, it's been great. He don't sugarcoat nothing, he don't let me slide, he don't let me get away with nothing. He's on me about everything and I always had a coach like that. I like coaches like that, so me and him have a great relationship. I can accept it, I'm not an emotional type of person. I can accept it. We have back and forths, we communicate during the game and it's always good to have that player-coach relationship, especially with the point guard.",
       "text_blocks": [],
-      "start_seconds": 76,
-      "end_seconds": 101,
+      "start_seconds": 101,
+      "end_seconds": 134,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Darius Acuff Jr. says he appreciates coach Woodson because he does not sugarcoat anything and they have a great relationship built on open communication",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Woodson"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darius Acuff Jr. describes his professional relationship with coach Woodson and how they communicate during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "03:32",
+      "summary_phrase": "Darius Acuff Jr. on the cause of the Kings' slow starts",
+      "names_mentioned": [],
+      "excerpt": "I don't know if it really got something to do with something. I think we just not playing as hard as we should be to start.",
+      "quote": "I don't know if it really got something to do with something. I think we just not playing as hard as we should be to start. Like I said, starting with me. Like what we do in the late second quarter or third quarter to get back in the game, we got to do that to start the game so we won't have that. I feel like, but I don't really know what it is to be honest with you. Like I said, we talk, we communicate, we just not we like say it, then we just going out there. Like I said, playing too cool to start and like I said, that's on me.",
+      "text_blocks": [],
+      "start_seconds": 212,
+      "end_seconds": 256,
+      "speaker_confidence": "named",
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Darius Acuff Jr. points to missed box outs as the reason for the loss. He says it is the little things that are hurting the team in late game situations.",
+      "social_post": "Darius Acuff Jr. admits the Kings are playing too cool to start games and says the responsibility to change that energy falls on him",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "player",
@@ -83,26 +117,26 @@
           "SAC"
         ],
         "topics": [],
-        "context": "Darius Acuff Jr. reflects on late-game execution and his failure to secure a crucial defensive rebound.",
+        "context": "Darius Acuff Jr. elaborates on why he believes the team has been playing with a lack of intensity during the opening minutes of games.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
       "speaker": "Darius Acuff Jr.",
-      "timestamp": "02:04",
-      "summary_phrase": "Darius Acuff Jr. on his relationship with coach",
+      "timestamp": "04:48",
+      "summary_phrase": "Darius Acuff Jr. on managing his body during the NBA season",
       "names_mentioned": [],
-      "excerpt": "He don't sugarcoat nothing, he don't let me slide, he don't let me get away with nothing.",
-      "quote": "He don't sugarcoat nothing, he don't let me slide, he don't let me get away with nothing. He's on me about everything and you know, I always had a coach like that. I like coaches like that, so me and him have a great relationship. I can accept it. I'm not an emotional type of person. I can accept it. We have back and forths, we communicate during the game, and it's always good to have that player and coach relationship, especially with the point guard.",
+      "excerpt": "I feel like the most important thing is getting some sleep.",
+      "quote": "Body actually feel good. I feel like the most important thing is getting some sleep and I think the road games been helping with that for me. Get a lot of sleep on the road, especially when you land, you got a lot of time, downtime to get some sleep. So road games definitely been helping me get a lot of sleep. But also being on the West Coast time, that helps too a little bit. So just, you know, sticking with that and just making sure I'm getting treatment, doing, being smart with the workouts and like I said, just staying staying with the right program.",
       "text_blocks": [],
-      "start_seconds": 124,
-      "end_seconds": 157,
+      "start_seconds": 288,
+      "end_seconds": 329,
       "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 5,
-      "social_post": "Darius Acuff Jr. on his relationship with his coach. He says he likes that his coach does not sugarcoat anything and they have a great relationship built on communication.",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Darius Acuff Jr. says road games have actually helped his recovery process because the travel schedule allows him to get more sleep",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "player",
@@ -111,37 +145,9 @@
           "SAC"
         ],
         "topics": [
-          "coaching decisions"
+          "injuries"
         ],
-        "context": "Darius Acuff Jr. describes his professional relationship with his head coach.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 5,
-      "speaker": "Darius Acuff Jr.",
-      "timestamp": "03:03",
-      "summary_phrase": "Darius Acuff Jr. on the team's competitive spirit",
-      "names_mentioned": [],
-      "excerpt": "It's good to just know we not just like giving up, at least we competing.",
-      "quote": "It's good to just know we not just like giving up, at least we competing. We competing, we fighting hard. We got to be to be in those type of games. Obviously it's a compete level that's high for sure. Like I said, when we get there, we just got to find a way to come out with the win. I think we was doing good for a minute, then we just kind of been taking a backstep lately a little bit. Like I said, it's a long season though, we going to keep improving.",
-      "text_blocks": [],
-      "start_seconds": 183,
-      "end_seconds": 220,
-      "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 2,
-      "social_post": "Darius Acuff Jr. says the team is competing hard despite recent losses. He believes they are taking a backstep but remains confident they will keep improving over the long season.",
-      "team": "Sacramento Kings",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "SAC"
-        ],
-        "topics": [],
-        "context": "Darius Acuff Jr. comments on the team's competitive spirit despite recent losses.",
+        "context": "Darius Acuff Jr. explains how he manages his physical recovery and sleep schedule while traveling during the NBA season.",
         "best": false,
         "prompt": "47544341"
       }
@@ -149,18 +155,18 @@
     {
       "rank": 6,
       "speaker": "Darius Acuff Jr.",
-      "timestamp": "04:48",
-      "summary_phrase": "Darius Acuff Jr. on managing his body during the season",
+      "timestamp": "05:20",
+      "summary_phrase": "Darius Acuff Jr. on defensive adjustments and scouting reports",
       "names_mentioned": [],
-      "excerpt": "I feel like the most important thing is getting some sleep.",
-      "quote": "Body actually feel good. I feel like the most important thing is getting some sleep and I think the road games been helping with that for me. Get a lot of sleep on the road, especially when you land, you got a lot of time, downtime to get some sleep. But also being on the West Coast time, that helps too a little bit. So, just sticking with that and just making sure I'm getting treatment, doing, being smart with the workouts, and like I said, just staying with the right program.",
+      "excerpt": "I think the most like the same thing that's maybe happening is probably the putting the starting a bigger wing on me.",
+      "quote": "I think the most like the same thing that's maybe happening is probably the putting the starting a bigger wing on me. I think that's been happening like consistently, but the coverage has been different. Every game I see something new. So it's definitely an adjustment for sure, because you never know what you're going to see or what to expect. So you just got to play it out in those first two, three minutes. Just reading the game, I would say. You know, that's the most important thing, just being able to read the game, watching film and yeah, every night you see something different for sure.",
       "text_blocks": [],
-      "start_seconds": 288,
-      "end_seconds": 323,
+      "start_seconds": 320,
+      "end_seconds": 362,
       "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 3,
-      "social_post": "Darius Acuff Jr. says he is feeling good physically. He credits getting enough sleep on the road and sticking to his treatment program for keeping his body right.",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darius Acuff Jr. discusses the defensive adjustments he is seeing from opponents noting that he sees something new every single night",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "player",
@@ -169,7 +175,7 @@
           "SAC"
         ],
         "topics": [],
-        "context": "Darius Acuff Jr. explains his routine for managing his physical health during the NBA season.",
+        "context": "Darius Acuff Jr. discusses the defensive adjustments and different coverages he has faced from opposing teams recently.",
         "best": false,
         "prompt": "47544341"
       }
@@ -177,46 +183,18 @@
     {
       "rank": 7,
       "speaker": "Darius Acuff Jr.",
-      "timestamp": "05:33",
-      "summary_phrase": "Darius Acuff Jr. on adjusting to defensive coverages",
-      "names_mentioned": [],
-      "excerpt": "The coverage has been different, every game I see something new.",
-      "quote": "I think the most like the same thing that's maybe happening is probably the starting a bigger wing on me. I think that's been happening like consistently, but the coverage has been different, every game I see something new. So, it's definitely an adjustment for sure because you never know what you're going to see or what to expect. So you just got to play it out in those first two, three minutes, just reading the game, I would say. That's the most important thing, just being able to read the game, watching film, and yeah, every night you see something different for sure.",
-      "text_blocks": [],
-      "start_seconds": 333,
-      "end_seconds": 373,
-      "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 2,
-      "social_post": "Darius Acuff Jr. says he is seeing different defensive coverages every night. He notes that teams are consistently putting bigger wings on him and he has to focus on reading the game early.",
-      "team": "Sacramento Kings",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "SAC"
-        ],
-        "topics": [],
-        "context": "Darius Acuff Jr. discusses the adjustments he makes when facing different defensive coverages.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 8,
-      "speaker": "Darius Acuff Jr.",
-      "timestamp": "06:22",
-      "summary_phrase": "Darius Acuff Jr. on being his own worst critic",
+      "timestamp": "06:03",
+      "summary_phrase": "Darius Acuff Jr. on his self-criticism after losses",
       "names_mentioned": [],
       "excerpt": "I think I missed a couple layups down the stretch, but the box out was the most important one.",
-      "quote": "I think I missed a couple layups down the stretch, but the box out was the most important one that lost us the game. I missed that box out, so that was that's definitely on me. It's just the little things, but you know, I see it, I'm very critical of myself. I don't sugarcoat nothing, nobody around me sugarcoat nothing. So, like I said, it's about just getting better.",
+      "quote": "I think I missed a couple layups down the stretch, but the box out was the most important one that lost us the game. I missed that box out, so that was that's definitely on me. It's just the little things. But you know, I see it, I'm very critical of myself. You know, I don't sugarcoat nothing, nobody around me sugarcoat nothing. So like I said, it's about just getting better. We got a game we got another game in two days, so just being just improving and you know, making sure I stay locked in.",
       "text_blocks": [],
-      "start_seconds": 382,
-      "end_seconds": 409,
+      "start_seconds": 363,
+      "end_seconds": 400,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "Darius Acuff Jr. says he is his own worst critic. He admits he missed a crucial box out that cost the team the game and says he does not sugarcoat his own mistakes.",
+      "social_post": "Darius Acuff Jr. says he is very critical of himself after losses and remains focused on improving the little things ahead of the next game",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "player",
@@ -225,7 +203,7 @@
           "SAC"
         ],
         "topics": [],
-        "context": "Darius Acuff Jr. expresses his self-critical mindset regarding his performance in the final moments of the game.",
+        "context": "Darius Acuff Jr. expresses his self-critical mindset after missing key plays in the final moments of the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -241,7 +219,7 @@
   "channel_team": "Sacramento Kings",
   "published": "2026-12-28T03:15:02Z",
   "duration_seconds": 412,
-  "processed_at": "2026-12-28T03:31:06Z",
+  "processed_at": "2026-12-28T04:01:50Z",
   "run_id": "2026-12-28-overnight",
   "is_one_off": false,
   "no_clips": true,

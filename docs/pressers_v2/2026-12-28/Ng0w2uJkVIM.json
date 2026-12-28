@@ -1,0 +1,149 @@
+{
+  "video_title": "Post Game Press Conference l Ausar Thompson l Pistons vs Trail Blazers  12.27.26 #NBA",
+  "speakers_seen": [
+    "Ausar Thompson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ausar Thompson",
+      "timestamp": "00:00",
+      "summary_phrase": "Ausar Thompson on the Pistons' focus and recent inconsistent performance",
+      "names_mentioned": [],
+      "excerpt": "Recently we've been winning one, losing one, winning one, losing one. So just trying to get a streak going.",
+      "quote": "I would say being focused, being locked in. You know, wanting to get two in a row. Recently we've been winning one, losing one, winning one, losing one. So just trying to get a streak going, that's what coach said.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 15,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ausar Thompson says the Pistons are focused on ending their win one lose one cycle and finally getting a streak going",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Ausar Thompson discusses the team's need for consistency and building a winning streak after the game against the Trail Blazers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ausar Thompson",
+      "timestamp": "00:41",
+      "summary_phrase": "Ausar Thompson on the team's rebounding effort despite missing key players",
+      "names_mentioned": [
+        "Jalen Duren",
+        "Jaden Ivey",
+        "Obi Toppin"
+      ],
+      "excerpt": "We knew we were small missing Jalen Duren, Jaden Ivey, Obi Toppin, so we had to play a little bigger.",
+      "quote": "We battled on the boards, you know, we gave it our all. We knew we were small missing Jalen Duren, Jaden Ivey, Obi Toppin, so we had to play a little bigger. I mean, Paul Reed is used to it, so Paul Reed battles every night.",
+      "text_blocks": [],
+      "start_seconds": 41,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ausar Thompson credits Paul Reed for battling on the boards as the Pistons adjust to missing key players like Jalen Duren and Jaden Ivey",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Duren",
+          "Jaden Ivey",
+          "Obi Toppin",
+          "Paul Reed"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Ausar Thompson explains how the team adjusted their rebounding effort while missing several key players.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ausar Thompson",
+      "timestamp": "00:56",
+      "summary_phrase": "Ausar Thompson on his defensive discipline and guarding Deni Avdija",
+      "names_mentioned": [
+        "Deni Avdija"
+      ],
+      "excerpt": "Trying to go into the game with a level of focus, trying not to have lapses.",
+      "quote": "All season I've just been paying attention to the coach's game plan, trying to go into the game with a level of focus, trying not to have lapses. Obviously, I'm human, I still do. And tonight I knew he was going to come full speed going right, so just to sit on his right hand, make him go left and you know, brace for impact.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ausar Thompson breaks down his defensive strategy against Deni Avdija saying he knew he had to sit on his right hand and brace for impact",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Deni Avdija"
+        ],
+        "teams": [
+          "DET",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Ausar Thompson describes his defensive strategy and focus while guarding Deni Avdija during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ausar Thompson",
+      "timestamp": "01:33",
+      "summary_phrase": "Ausar Thompson on his improved rebounding and off-season conditioning",
+      "names_mentioned": [],
+      "excerpt": "I would say getting in shape during the off-season, not waiting, not building myself in shape during the season.",
+      "quote": "I would say getting in shape during the off-season, not waiting, not building myself in shape during the season. And when we had practice in the off-season, making extra effort to pick up, get every rebound, pick up full court. Yeah, I would say that contributes to it. I have more of a mentality like to go get the ball for sure.",
+      "text_blocks": [],
+      "start_seconds": 93,
+      "end_seconds": 117,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ausar Thompson attributes his improved rebounding to his off season conditioning and a new mentality to go get the ball",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Ausar Thompson reflects on how his off-season conditioning and mentality have improved his rebounding performance this season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "Ng0w2uJkVIM",
+  "url": "https://www.youtube.com/watch?v=Ng0w2uJkVIM",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-28T03:57:46Z",
+  "duration_seconds": 133,
+  "processed_at": "2026-12-28T04:01:22Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}
