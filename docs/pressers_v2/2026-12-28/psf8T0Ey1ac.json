@@ -10,32 +10,30 @@
       "rank": 1,
       "speaker": "Tyronn Lue",
       "timestamp": "00:15",
-      "summary_phrase": "Kobe Brown's growth and confidence after early season struggles",
+      "summary_phrase": "Tyronn Lue on Keon Ellis's growth and confidence",
       "names_mentioned": [
-        "Kobe Brown"
+        "Keon Ellis"
       ],
-      "excerpt": "come back and play the way he did, that's what good players usually do",
-      "quote": "Just growth, I think, and confidence. Like I said, to come back and play the way he did, that's what good players usually do, so he's going in the right direction. Being able to shoot the basketball, facilitate, run the offense the way he did, so it was a good game for him.",
+      "excerpt": "come back and play the way he did, that's what good players usually do.",
+      "quote": "Just growth, I think, and confidence. Like I said, to come back and play the way he did, that's what good players usually do. So he's going in the right direction. Being able to shoot the basketball, facilitate, run the offense the way he did, so it was a good game for him.",
       "text_blocks": [],
       "start_seconds": 15,
       "end_seconds": 35,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 3,
-      "social_post": "Tyronn Lue on Kobe Brown's recent performance: To come back and play the way he did, that is what good players usually do, so he is going in the right direction.",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyronn Lue on Keon Ellis's recent performance: He is going in the right direction. Being able to shoot the basketball, facilitate, and run the offense the way he did, it was a good game for him.",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
-          "Kobe Brown"
+          "Keon Ellis"
         ],
         "teams": [
           "LAC"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Tyronn Lue discusses the recent performance and development of Kobe Brown.",
+        "topics": [],
+        "context": "Tyronn Lue discusses the recent performance and development of Keon Ellis.",
         "best": false,
         "prompt": "47544341"
       }
@@ -43,28 +41,27 @@
     {
       "rank": 2,
       "speaker": "Tyronn Lue",
-      "timestamp": "01:00",
-      "summary_phrase": "Clippers' late-game execution and rebounding struggles against Philadelphia",
+      "timestamp": "01:18",
+      "summary_phrase": "Tyronn Lue on the team's improved ball security",
       "names_mentioned": [],
-      "excerpt": "two of them went through our hands and they get an and-one to cut it to three",
-      "quote": "When you're up six, had a chance to secure the rebound, two of them went through our hands and they get an and-one to cut it to three, and then the very next play you give up a three to tie the game, and that's what kind of changed the momentum. Can't fault our guys for playing hard, competing the way they did, and playing the right way.",
+      "excerpt": "They've been doing a better job. You know, when you're short-handed, you got other guys finding ways.",
+      "quote": "They've been doing a better job. You know, when you're short-handed, you got other guys finding ways to make plays that usually don't try to make as many plays and things like that. But overall, the right intent, trying to find an open guy, trying to make the right play and the right pass.",
       "text_blocks": [],
-      "start_seconds": 60,
-      "end_seconds": 86,
+      "start_seconds": 78,
+      "end_seconds": 99,
       "speaker_confidence": "named",
-      "news_score": 7,
-      "social_score": 2,
-      "social_post": "Tyronn Lue on the late game collapse against Philadelphia: Two of them went through our hands and they get an and-one to cut it to three, and then the very next play you give up a three to tie the game.",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Tyronn Lue says the Clippers are doing a better job with ball security while short handed: You got other guys finding ways to make plays that usually do not try to make as many plays.",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "coach",
         "subjects": [],
         "teams": [
-          "LAC",
-          "PHI"
+          "LAC"
         ],
         "topics": [],
-        "context": "Tyronn Lue reflects on the late-game defensive lapses that cost the Clippers the win against Philadelphia.",
+        "context": "Tyronn Lue explains how the team is managing ball security while playing with a short-handed roster.",
         "best": false,
         "prompt": "47544341"
       }
@@ -72,27 +69,28 @@
     {
       "rank": 3,
       "speaker": "Tyronn Lue",
-      "timestamp": "01:27",
-      "summary_phrase": "Clippers' improved ball security and playmaking while shorthanded",
+      "timestamp": "01:44",
+      "summary_phrase": "Tyronn Lue on the team's offensive spacing and ball movement",
       "names_mentioned": [],
-      "excerpt": "when you're short-handed, you got other guys trying to make plays that usually don't try to make",
-      "quote": "They've been doing a better job. I think when you're short-handed, you got other guys trying to make plays that usually don't try to make as many plays and things like that. But overall, the right intent, trying to find the open guy, trying to make the right play and the right pass.",
+      "excerpt": "we just showed ourselves, not really showed how Philly is guarding us and things like that.",
+      "quote": "I just think showing them the film, individually, and then today, offensively, we just showed ourselves, not really showed how Philly is guarding us and things like that, like we normally do. We just showed when we're effective, when we play in the right way, what it looks like. And I guess it was some carryover from that tonight, and we just got to keep seeing and believing in it.",
       "text_blocks": [],
-      "start_seconds": 87,
-      "end_seconds": 107,
+      "start_seconds": 104,
+      "end_seconds": 131,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 2,
-      "social_post": "Tyronn Lue on the Clippers playing shorthanded: When you are short-handed, you got other guys trying to make plays that usually do not try to make as many plays.",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Tyronn Lue on the Clippers offensive process: We just showed when we are effective, when we play in the right way, what it looks like. We just got to keep seeing and believing in it.",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "coach",
         "subjects": [],
         "teams": [
-          "LAC"
+          "LAC",
+          "PHI"
         ],
         "topics": [],
-        "context": "Tyronn Lue evaluates the team's ball movement and playmaking while dealing with a shorthanded roster.",
+        "context": "Tyronn Lue describes how film study helped the team improve their offensive spacing and ball movement against Philadelphia.",
         "best": false,
         "prompt": "47544341"
       }
@@ -100,28 +98,27 @@
     {
       "rank": 4,
       "speaker": "Tyronn Lue",
-      "timestamp": "01:54",
-      "summary_phrase": "Adjusting offensive strategy to counter Philadelphia's defensive pressure",
+      "timestamp": "02:30",
+      "summary_phrase": "Tyronn Lue on the importance of rebounding in crunch time",
       "names_mentioned": [],
-      "excerpt": "we showed ourselves, not really showed how Philly is guarding us",
-      "quote": "I just think showing them the film individually, and then today offensively we just showed ourselves, not really showed how Philly is guarding us and things like that like we normally do. We just kind of showed when we're effective when we play in the right way what it looks like. I guess it was some carryover from that tonight, and we just got to keep seeing it and believing in it.",
+      "excerpt": "especially down the stretch, that's when you got to really box out and really come up.",
+      "quote": "They crash a lot and then only give up seven offensive rebounds, but two crucial ones that hurt you. You do a good job all night long, only allowing seven offensive rebounds, but then the two big ones broke our back. Just keep getting better with those things, especially down the stretch, that's when you got to really box out and really come up with those loose balls.",
       "text_blocks": [],
-      "start_seconds": 114,
-      "end_seconds": 142,
+      "start_seconds": 150,
+      "end_seconds": 176,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 2,
-      "social_post": "Tyronn Lue on offensive adjustments: We just kind of showed when we are effective when we play in the right way what it looks like. I guess it was some carryover from that tonight.",
+      "news_score": 5,
+      "social_score": 1,
+      "social_post": "Tyronn Lue on the late game rebounding struggles: You do a good job all night long, but then the two big ones broke our back. Just keep getting better with those things, especially down the stretch.",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "coach",
         "subjects": [],
         "teams": [
-          "LAC",
-          "PHI"
+          "LAC"
         ],
         "topics": [],
-        "context": "Tyronn Lue explains how film study helped the team adjust to Philadelphia's defensive pressure.",
+        "context": "Tyronn Lue reflects on the team's rebounding performance and the critical late-game misses.",
         "best": false,
         "prompt": "47544341"
       }
@@ -129,27 +126,33 @@
     {
       "rank": 5,
       "speaker": "Tyronn Lue",
-      "timestamp": "02:30",
-      "summary_phrase": "The impact of crucial offensive rebounds on late-game momentum",
-      "names_mentioned": [],
-      "excerpt": "they crash a lot and then only give up seven offensive rebounds but two crucial ones",
-      "quote": "That's hard because, like you said, they crash a lot and then only give up seven offensive rebounds but two crucial ones that hurt you. You do a good job all night long only allowing seven offensive rebounds, but then the two big ones kind of broke our back. Just keep getting better with those things, especially down the stretch, that's when you got to really box out and really come up with those loose balls.",
+      "timestamp": "03:08",
+      "summary_phrase": "Tyronn Lue on Aaron Holiday's veteran presence and aggression",
+      "names_mentioned": [
+        "Aaron Holiday",
+        "Jalen Johnson"
+      ],
+      "excerpt": "being aggressive, attacking the basket, taking advantage of mismatches on the post",
+      "quote": "Being aggressive, attacking the basket, taking advantage of mismatches on the post, and then making the right pass and right play. His three-point shot didn't have it going, but he did other things to help us out, especially offensively. I thought he did a good job taking the challenge one-on-one against Jalen Johnson. And so, it's going to come. I think we just continue to keep playing the right way, doing the right things, and everything else will work out.",
       "text_blocks": [],
-      "start_seconds": 150,
-      "end_seconds": 179,
+      "start_seconds": 188,
+      "end_seconds": 219,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Tyronn Lue on rebounding: You do a good job all night long only allowing seven offensive rebounds, but then the two big ones kind of broke our back.",
+      "social_post": "Tyronn Lue on Aaron Holiday: He did a good job taking the challenge one on one against Jalen Johnson. I think we just continue to keep playing the right way, doing the right things, and everything else will work out.",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "coach",
-        "subjects": [],
+        "subjects": [
+          "Aaron Holiday",
+          "Jalen Johnson"
+        ],
         "teams": [
           "LAC"
         ],
         "topics": [],
-        "context": "Tyronn Lue highlights the importance of defensive rebounding in the final moments of the game.",
+        "context": "Tyronn Lue evaluates Aaron Holiday's aggressive play and defensive assignment against Jalen Johnson.",
         "best": false,
         "prompt": "47544341"
       }
@@ -157,68 +160,60 @@
     {
       "rank": 6,
       "speaker": "Tyronn Lue",
-      "timestamp": "03:53",
-      "summary_phrase": "Trust in role players like Kobe Brown and Jalen Pickett",
+      "timestamp": "03:37",
+      "summary_phrase": "Tyronn Lue on the contributions of role players in the rotation",
       "names_mentioned": [
-        "Kobe Brown",
+        "Grady",
         "Jalen Pickett"
       ],
-      "excerpt": "Pickett's been professional all year, and we have a lot of trust and confidence in him",
-      "quote": "Just staying ready, being professional. Pickett's been professional all year, and we have a lot of trust and confidence in him. He's been in the playoffs, he's been on a good team, he's been in the rotation on a good team, so we have complete confidence in him. And then like Kobe and Cam getting opportunity to come out and play, they played well for us. Just staying ready, having the right mindset every single night, whether you play or not, but when your name is called, you got to be ready to go, and those guys have been.",
+      "excerpt": "What does that say about guys that may not have been in the rotation but now are?",
+      "quote": "Just staying ready, being professional. Jalen Pickett has been professional all year. We have a lot of trust and confidence in him. He's been playing in the playoffs, he's been on a good team, he's been in the rotation on a good team. So we have complete confidence in him. And then Grady and Cam getting opportunity to come out and play, they played well for us. Just staying ready, having the right mindset every single night, whether you play or not. When your name is called, you got to be ready to go, and those guys have been.",
       "text_blocks": [],
-      "start_seconds": 233,
-      "end_seconds": 271,
+      "start_seconds": 217,
+      "end_seconds": 255,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 3,
-      "social_post": "Tyronn Lue on the bench unit: Pickett has been professional all year, and we have a lot of trust and confidence in him. He has been in the playoffs, he has been on a good team.",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyronn Lue on his bench rotation: When your name is called, you got to be ready to go, and those guys have been. We have a lot of trust and confidence in them.",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
-          "Kobe Brown",
-          "Jalen Pickett",
-          "Cam Christie"
+          "Jalen Pickett"
         ],
         "teams": [
           "LAC"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Tyronn Lue praises the professionalism and readiness of his role players.",
+        "topics": [],
+        "context": "Tyronn Lue praises the professionalism and readiness of Jalen Pickett and other bench players.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
       "rank": 7,
-      "speaker": "Tyronn Lue",
-      "timestamp": "04:33",
-      "summary_phrase": "Building on offensive identity during upcoming road trip",
-      "names_mentioned": [
-        "Aaron Holiday"
-      ],
-      "excerpt": "trying to get Aaron acclimated to what we're trying to do",
-      "quote": "I think the biggest thing is just trying to build off tonight, our style of play, how we need to play. Just trying to get Aaron acclimated to what we're trying to do. We have the blueprint, we saw it today in film session, we saw it tonight when we did it the right way. It's hard to guard, other guys can touch the basketball, you can attack, you're not just standing around. We have good players that can iso as well, so we got to make sure we do that, give them a little bit of that, but not for the whole game. We got to play a different style of basketball to be successful.",
+      "speaker": "Kobe Brown",
+      "timestamp": "05:46",
+      "summary_phrase": "Kobe Brown on his confidence and playing free",
+      "names_mentioned": [],
+      "excerpt": "I think I was just just confident in myself going out there and just playing free.",
+      "quote": "I think I was just confident in myself going out there and just playing free. Also, I think just with the group that we had out there, I think that we moved the ball really well, and I wasn't really forcing anything early, and I was just kind of getting easy looks to start the game. And after I knocked down a couple shots, that's when I started to feel good out there, and then yeah, I kind of let the game come to me and try not to force a lot of things.",
       "text_blocks": [],
-      "start_seconds": 273,
-      "end_seconds": 318,
+      "start_seconds": 346,
+      "end_seconds": 382,
       "speaker_confidence": "named",
-      "news_score": 7,
-      "social_score": 2,
-      "social_post": "Tyronn Lue on the team's offensive identity: We have good players that can iso as well, so we got to make sure we do that, give them a little bit of that, but not for the whole game.",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kobe Brown on his mindset: I think I was just confident in myself going out there and just playing free. I was just kind of getting easy looks to start the game and I kind of let the game come to me.",
       "team": "LA Clippers",
       "structured": {
-        "speaker_role": "coach",
-        "subjects": [
-          "Aaron Holiday"
-        ],
+        "speaker_role": "player",
+        "subjects": [],
         "teams": [
           "LAC"
         ],
         "topics": [],
-        "context": "Tyronn Lue discusses the need to integrate Aaron Holiday and establish a consistent offensive identity.",
+        "context": "Kobe Brown describes his mindset and offensive rhythm during the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -226,18 +221,18 @@
     {
       "rank": 8,
       "speaker": "Kobe Brown",
-      "timestamp": "05:46",
-      "summary_phrase": "Kobe Brown on finding confidence and playing free",
+      "timestamp": "07:03",
+      "summary_phrase": "Kobe Brown on the frustration of losing to stars",
       "names_mentioned": [],
-      "excerpt": "I think I was just just confident in myself going out there and just playing free",
-      "quote": "I think I was just just confident in myself going out there and just playing free. Also I think just with the with the group that we had out there, I think that we moved the ball really well, and I wasn't really forcing anything early, and I was just, you know, kind of getting easy looks to start the game. And after I knocked down a couple shots, that's when I kind of started to feel good out there, and then yeah, I kind of just let the game come to me and try not to force a lot of things.",
+      "excerpt": "it's always frustrating when you play a good game and then at the end the other team's",
+      "quote": "It's always frustrating when you play a good game and then at the end the other team's best players just take over, but I mean that's why they're the best, some of the best players in the league. And we just got to do a better job of, you know, figuring out how we can take them away and and make other players beat us.",
       "text_blocks": [],
-      "start_seconds": 346,
-      "end_seconds": 385,
+      "start_seconds": 423,
+      "end_seconds": 448,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 4,
-      "social_post": "Kobe Brown on his mindset: I think I was just confident in myself going out there and just playing free. I was just kind of getting easy looks to start the game.",
+      "social_post": "Kobe Brown on the difficulty of closing out games against stars: It is always frustrating when you play a good game and then at the end the other team's best players just take over, but that is why they are the best.",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "player",
@@ -246,7 +241,7 @@
           "LAC"
         ],
         "topics": [],
-        "context": "Kobe Brown describes his mindset and approach to playing with confidence during the game.",
+        "context": "Kobe Brown discusses the difficulty of defending against opposing star players in crunch time.",
         "best": false,
         "prompt": "47544341"
       }
@@ -254,75 +249,87 @@
     {
       "rank": 9,
       "speaker": "Kobe Brown",
-      "timestamp": "06:30",
-      "summary_phrase": "Emphasis on ball movement and spacing in offensive flow",
-      "names_mentioned": [],
-      "excerpt": "we watch film before the game and just talking about our spacing and just how we have to play",
-      "quote": "We watch film before the game and just talking about our spacing and just how we have to play. I was trying to, you know, early in the game, just starting with our flow, just not like just sitting there and trying to play with it the whole time, just swinging it and getting the ball moving, making the defense work, and you know, just a point of emphasis for us to, you know, get the ball get the ball moving and, you know, anyone on the floor just be ready to shoot when, you know, you get the ball.",
+      "timestamp": "08:56",
+      "summary_phrase": "Kobe Brown on learning his three-point celebration from Jalen Pickett",
+      "names_mentioned": [
+        "Jalen Pickett"
+      ],
+      "excerpt": "It came from Jalen Pickett. Yeah. So he told me to start hitting that when he came over here.",
+      "quote": "It came from Jalen Pickett. Yeah. So he told me to start hitting that when he came over here. And I was like, I don't really do celebrations, but I was like, all right, I'll test it out. And after my first three got hit there, after he like hit me and I shot and I made it, and I looked down at him and he was doing it, and I was like, all right, I'll do it too.",
       "text_blocks": [],
-      "start_seconds": 390,
-      "end_seconds": 428,
+      "start_seconds": 536,
+      "end_seconds": 566,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 2,
-      "social_post": "Kobe Brown on offensive flow: Just swinging it and getting the ball moving, making the defense work, and just a point of emphasis for us to get the ball moving.",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "Kobe Brown reveals the origin of his new celebration: It came from Jalen Pickett. I do not really do celebrations, but I was like alright, I will test it out.",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "player",
-        "subjects": [],
+        "subjects": [
+          "Jalen Pickett"
+        ],
         "teams": [
           "LAC"
         ],
-        "topics": [],
-        "context": "Kobe Brown explains the team's emphasis on spacing and ball movement during their offensive possessions.",
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kobe Brown explains how he adopted a new three-point celebration from teammate Jalen Pickett.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
       "rank": 10,
-      "speaker": "Kobe Brown",
-      "timestamp": "07:03",
-      "summary_phrase": "Frustration with late-game execution against Philadelphia's stars",
-      "names_mentioned": [],
-      "excerpt": "it's always frustrating when, you know, you play a good game and then at the end of the game",
-      "quote": "It's always frustrating when, you know, you play a good game and then at the end of the game, you know, the other team's best players just take over. But I mean, that's why they're the best some of the best players in the league, and you know, we just got to do a better job of, you know, figuring out how we can take them away and and, you know, make other players beat us.",
+      "speaker": "PJ Tucker",
+      "timestamp": "11:32",
+      "summary_phrase": "PJ Tucker on his role as a ball-handler",
+      "names_mentioned": [
+        "Darius",
+        "Keon Ellis",
+        "Tyronn Lue"
+      ],
+      "excerpt": "I'm just another ball-handler for Coach Lue to help, you know, put in and help kind of",
+      "quote": "Well, with Darius and Keon Ellis now, I'm just another ball-handler for Coach Lue to help, you know, put in and help kind of relieve pressure off some other guys.",
       "text_blocks": [],
-      "start_seconds": 423,
-      "end_seconds": 452,
+      "start_seconds": 692,
+      "end_seconds": 704,
       "speaker_confidence": "named",
-      "news_score": 7,
-      "social_score": 5,
-      "social_post": "Kobe Brown on late game struggles: It is always frustrating when you play a good game and then at the end of the game, the other team's best players just take over.",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "PJ Tucker on his evolving role: With Darius and Keon Ellis now, I am just another ball handler for Coach Lue to help put in and help kind of relieve pressure off some other guys.",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "player",
-        "subjects": [],
+        "subjects": [
+          "Darius Garland",
+          "Keon Ellis"
+        ],
         "teams": [
-          "LAC",
-          "PHI"
+          "LAC"
         ],
         "topics": [],
-        "context": "Kobe Brown expresses frustration over the team's inability to stop Philadelphia's star players in the clutch.",
-        "best": false,
+        "context": "PJ Tucker describes his evolving role as a ball-handler alongside Darius Garland and Keon Ellis.",
+        "best": true,
         "prompt": "47544341"
       }
     },
     {
       "rank": 11,
-      "speaker": "Kobe Brown",
-      "timestamp": "07:30",
-      "summary_phrase": "Physical recovery and maintaining readiness in rookie season",
+      "speaker": "PJ Tucker",
+      "timestamp": "11:42",
+      "summary_phrase": "PJ Tucker on helping the second unit offense",
       "names_mentioned": [],
-      "excerpt": "I had the little groin thing, but you know, I'm feeling a lot better now",
-      "quote": "Honestly, feeling pretty good. Obviously I had the little groin thing, but you know, I'm feeling a lot better now, and you know, just going to continue to, you know, take care of my body and, you know, make sure that, you know, I'll be ready for, you know, whenever I get the chance.",
+      "excerpt": "show that I can help in any way that I can help in the second group",
+      "quote": "Just show that I can help in any way that I can help in the second group and, you know, help us get into our offense and get good shots.",
       "text_blocks": [],
-      "start_seconds": 450,
-      "end_seconds": 471,
+      "start_seconds": 702,
+      "end_seconds": 714,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 3,
-      "social_post": "Kobe Brown on his health: Honestly, feeling pretty good. Obviously I had the little groin thing, but I am feeling a lot better now.",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "PJ Tucker on his focus with the second unit: Just show that I can help in any way that I can help in the second group and help us get into our offense and get good shots.",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "player",
@@ -330,42 +337,36 @@
         "teams": [
           "LAC"
         ],
-        "topics": [
-          "injuries"
-        ],
-        "context": "Kobe Brown provides an update on his physical health following a recent groin injury.",
+        "topics": [],
+        "context": "PJ Tucker discusses his goal of facilitating the offense for the second unit.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
       "rank": 12,
-      "speaker": "Kobe Brown",
-      "timestamp": "08:48",
-      "summary_phrase": "Kobe Brown on his three-point celebration origin",
-      "names_mentioned": [
-        "Jalen Pickett"
-      ],
-      "excerpt": "came from DG. Yeah. So he told me to do it, Chris about it when he came over here",
-      "quote": "Came from DG. Yeah. So he told me to do it, Chris about it when he came over here. It was literally before the Miami game, he was like, man, you got to start hitting that. And I was like, I don't really do celebrations, but I was like, all right, I'll test it out. And then after my first three got hit there, after he like hit me and I shot and I made it and I looked at him and he was doing it, and I was like, all right, I'll do it too. So I just kept it ever since.",
+      "speaker": "PJ Tucker",
+      "timestamp": "12:05",
+      "summary_phrase": "PJ Tucker on the importance of film work",
+      "names_mentioned": [],
+      "excerpt": "just doing a lot of film work and seeing what we've been doing that's been successful",
+      "quote": "Just trying to get the right people the ball and, you know, comfortable positions. Just doing a lot of film work and seeing what we've been doing that's been successful early on the season, and just trying to make the right reason, get the ball to the playmakers instead of the scorers early.",
       "text_blocks": [],
-      "start_seconds": 528,
-      "end_seconds": 568,
+      "start_seconds": 725,
+      "end_seconds": 745,
       "speaker_confidence": "named",
       "news_score": 3,
-      "social_score": 9,
-      "social_post": "Kobe Brown reveals the origin of his celebration: It came from DG. He was like, man, you got to start hitting that. And I was like, I do not really do celebrations, but I was like, all right, I will test it out.",
+      "social_score": 1,
+      "social_post": "PJ Tucker on the importance of film work: Just trying to get the right people the ball and comfortable positions. Just doing a lot of film work and trying to make the right reason, get the ball to the playmakers.",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "player",
-        "subjects": [
-          "Darius Garland"
-        ],
+        "subjects": [],
         "teams": [
           "LAC"
         ],
         "topics": [],
-        "context": "Kobe Brown explains the origin of his three-point celebration, crediting Darius Garland for the idea.",
+        "context": "PJ Tucker explains how film study helps him make better decisions on the court.",
         "best": false,
         "prompt": "47544341"
       }
@@ -373,213 +374,21 @@
     {
       "rank": 13,
       "speaker": "PJ Tucker",
-      "timestamp": "09:25",
-      "summary_phrase": "PJ Tucker on his return to Cleveland",
-      "names_mentioned": [],
-      "excerpt": "it was a good three years. I went through a lot of tough battles on that team",
-      "quote": "It was a good three years. I went through a lot of tough battles on that team and learned a lot and grew with them, and it was a good good time spent. It'll be good to be back and see everybody there.",
-      "text_blocks": [],
-      "start_seconds": 565,
-      "end_seconds": 582,
-      "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 3,
-      "social_post": "PJ Tucker on his return to Cleveland: It was a good three years. I went through a lot of tough battles on that team and learned a lot and grew with them.",
-      "team": "LA Clippers",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "LAC",
-          "CLE"
-        ],
-        "topics": [],
-        "context": "PJ Tucker reflects on his past tenure with the Cleveland Cavaliers ahead of a return game.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 14,
-      "speaker": "PJ Tucker",
-      "timestamp": "10:03",
-      "summary_phrase": "PJ Tucker's assessment of Kobe Brown's professional growth",
-      "names_mentioned": [
-        "Kobe Brown"
-      ],
-      "excerpt": "just the way he handles himself to be 19 years old to carry yourself in that demeanor",
-      "quote": "Just the way he handles himself, to be 19 years old, to carry yourself in that demeanor through the ups and downs. He's still a teenager, so to be able to be a starter in the NBA, he's still not physically a man yet, so he's going to grow and get better with that. But the way he carries himself, his demeanor every single day, is pretty impressive for being that young.",
-      "text_blocks": [],
-      "start_seconds": 603,
-      "end_seconds": 631,
-      "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 4,
-      "social_post": "PJ Tucker on Kobe Brown: To be 19 years old, to carry yourself in that demeanor through the ups and downs. He is still a teenager, so to be able to be a starter in the NBA, he is still not physically a man yet.",
-      "team": "LA Clippers",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [
-          "Kobe Brown"
-        ],
-        "teams": [
-          "LAC"
-        ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "PJ Tucker shares his observations on the maturity and professional demeanor of rookie Kobe Brown.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 15,
-      "speaker": "PJ Tucker",
-      "timestamp": "10:43",
-      "summary_phrase": "PJ Tucker on playing with a veteran like Brook Lopez",
-      "names_mentioned": [
-        "Brook Lopez"
-      ],
-      "excerpt": "it's impressive to actually change your whole game throughout your whole entire career",
-      "quote": "It's impressive. It's impressive to actually change your whole game throughout your whole entire career and be really good at it, especially at the ages he's at and the years he's been playing. So he's fun to play with, he's a smart basketball player, has a really high IQ, and we enjoy playing off of each other out there, so it's been good getting minutes with him.",
-      "text_blocks": [],
-      "start_seconds": 643,
-      "end_seconds": 669,
-      "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "PJ Tucker on Brook Lopez: It is impressive to actually change your whole game throughout your whole entire career and be really good at it.",
-      "team": "LA Clippers",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [
-          "Brook Lopez"
-        ],
-        "teams": [
-          "LAC",
-          "MIL"
-        ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "PJ Tucker discusses the experience of playing alongside veteran Brook Lopez.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 16,
-      "speaker": "PJ Tucker",
-      "timestamp": "11:32",
-      "summary_phrase": "PJ Tucker's role as a secondary ball-handler",
-      "names_mentioned": [
-        "Darius Garland",
-        "Kobe Brown"
-      ],
-      "excerpt": "well with Darius and Kobe now, I'm just another ball-handler for coach Lue to help",
-      "quote": "Well with Darius and Kobe now, I'm just another ball-handler for coach Lue to help, you know, put in and help kind of really pressure off some other guys.",
-      "text_blocks": [],
-      "start_seconds": 692,
-      "end_seconds": 703,
-      "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 2,
-      "social_post": "PJ Tucker on his role: With Darius and Kobe now, I am just another ball-handler for coach Lue to help put in and help kind of really pressure off some other guys.",
-      "team": "LA Clippers",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [
-          "Darius Garland",
-          "Kobe Brown"
-        ],
-        "teams": [
-          "LAC"
-        ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "PJ Tucker describes his evolving role as a secondary ball-handler alongside teammates.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 17,
-      "speaker": "PJ Tucker",
-      "timestamp": "11:50",
-      "summary_phrase": "PJ Tucker on his playmaking ability in the half-court offense",
-      "names_mentioned": [
-        "Aaron Holiday"
-      ],
-      "excerpt": "just trying to get the right people the ball and comfortable positions",
-      "quote": "Just trying to get the right people the ball and comfortable positions. Just doing a lot of film work and seeing what we've been doing that's been successful early on the season and just trying to make the right reason, get the ball to the playmakers instead of the scorers early.",
-      "text_blocks": [],
-      "start_seconds": 710,
-      "end_seconds": 730,
-      "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 2,
-      "social_post": "PJ Tucker on his playmaking: Just trying to get the right people the ball and comfortable positions. Get the ball to the playmakers instead of the scorers early.",
-      "team": "LA Clippers",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "LAC"
-        ],
-        "topics": [],
-        "context": "PJ Tucker explains his focus on playmaking and decision-making within the half-court offense.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 18,
-      "speaker": "PJ Tucker",
-      "timestamp": "12:27",
-      "summary_phrase": "PJ Tucker on the value of watching film for team chemistry",
-      "names_mentioned": [],
-      "excerpt": "I've been in the league a couple years now so just being able to play against them",
-      "quote": "I've been in the league a couple years now so just being able to play against them and see what they were like in the playoffs a couple years ago, it's actually just been, you know, pretty helpful and going back to even some of that old film and seeing how they guarded me and stuff like that has been helpful and then just watching film.",
-      "text_blocks": [],
-      "start_seconds": 747,
-      "end_seconds": 772,
-      "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 2,
-      "social_post": "PJ Tucker on film study: Going back to even some of that old film and seeing how they guarded me and stuff like that has been helpful.",
-      "team": "LA Clippers",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "LAC"
-        ],
-        "topics": [],
-        "context": "PJ Tucker discusses how watching old game film helps him understand team chemistry and defensive schemes.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 19,
-      "speaker": "PJ Tucker",
-      "timestamp": "12:44",
-      "summary_phrase": "PJ Tucker on the energy brought by Aaron Holiday and Ivica Zubac",
+      "timestamp": "12:43",
+      "summary_phrase": "PJ Tucker on the energy of Aaron Holiday and Ivica Zubac",
       "names_mentioned": [
         "Aaron Holiday",
         "Ivica Zubac"
       ],
-      "excerpt": "getting a couple of my guys back is definitely, you know, brought in a little bit more fun",
-      "quote": "It's been great getting Aaron and Zubac in here. Just some new energy, some new faces, and very familiar faces, so getting a couple of my guys back is definitely, you know, brought in a little bit more fun to the action.",
+      "excerpt": "It's been great getting Aaron Holiday and Ivica Zubac in here. Just some new energy, some new faces",
+      "quote": "It's been great getting Aaron Holiday and Ivica Zubac in here. Just some new energy, some new faces and very familiar faces, so getting a couple of my guys back is definitely, you know, brought in a little bit more fun to the action.",
       "text_blocks": [],
-      "start_seconds": 764,
+      "start_seconds": 763,
       "end_seconds": 780,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "PJ Tucker on new teammates: It has been great getting Aaron and Zubac in here. Just some new energy, some new faces, and very familiar faces.",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "PJ Tucker on the new additions: It has been great getting Aaron Holiday and Ivica Zubac in here. Just some new energy, some new faces and very familiar faces, so getting a couple of my guys back has brought a little bit more fun.",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "player",
@@ -593,39 +402,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "PJ Tucker comments on the positive energy brought to the team by Aaron Holiday and Ivica Zubac.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 20,
-      "speaker": "PJ Tucker",
-      "timestamp": "13:06",
-      "summary_phrase": "PJ Tucker on the atmosphere at the Intuit Dome",
-      "names_mentioned": [
-        "Aaron Holiday"
-      ],
-      "excerpt": "when you guys are rolling and people are playing well just the crowd getting involved in it",
-      "quote": "When you guys are rolling and people are playing well just the crowd getting involved in it, and you know, it was a great fan base and the wall was loud. So Aaron got that tip dunk, so I mean that was memorable that game. But I was just really happy when I was able to come here because I knew what type of family, what type of environment, what type of team this can be.",
-      "text_blocks": [],
-      "start_seconds": 786,
-      "end_seconds": 808,
-      "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 4,
-      "social_post": "PJ Tucker on the Intuit Dome: When you guys are rolling and people are playing well just the crowd getting involved in it, and it was a great fan base and the wall was loud.",
-      "team": "LA Clippers",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [
-          "Aaron Holiday"
-        ],
-        "teams": [
-          "LAC"
-        ],
-        "topics": [],
-        "context": "PJ Tucker shares his appreciation for the fan atmosphere at the Intuit Dome.",
+        "context": "PJ Tucker shares his excitement about playing with new teammates Aaron Holiday and Ivica Zubac.",
         "best": false,
         "prompt": "47544341"
       }
@@ -641,7 +418,7 @@
   "channel_team": "LA Clippers",
   "published": "2026-12-28T06:36:28Z",
   "duration_seconds": 808,
-  "processed_at": "2026-12-28T06:45:25Z",
+  "processed_at": "2026-12-28T07:29:29Z",
   "run_id": "2026-12-28-overnight",
   "is_one_off": false
 }
