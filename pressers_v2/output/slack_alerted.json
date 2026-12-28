@@ -103,12 +103,6 @@
    "run_id": "2026-12-28-overnight",
    "slot_date": "2026-12-28"
   },
-  "1gsr9uKzMfQ": {
-   "at": "2026-12-14T15:48:15Z",
-   "quote": "it was us it was simple we didn t do the things necessary to play our best basketball and the things that impact winning at a high level that we have to do for 48 minutes we just didn t do enough of i",
-   "run_id": "2026-12-14-overnight",
-   "slot_date": "2026-12-14"
-  },
   "1xRq-JMu3t0": {
    "at": "2026-12-24T10:29:48Z",
    "quote": "my legs are super massive and heavy i do all the treatment stuff but i feel like my body is not used to this kind of random season i never really played in a situation where i played this much basketb",
@@ -1256,12 +1250,6 @@
    "quote": "aaron gordon right now has not outplayed his contract he basically has a minus 17 million he is basically playing as a 15 million player and i think that is going to be an interesting thing to watch a",
    "run_id": "2026-12-17-overnight",
    "slot_date": "2026-12-17"
-  },
-  "QNtyyKJfrqw": {
-   "at": "2026-12-14T15:48:15Z",
-   "quote": "first game for mpj what did you see from him out there tonight he s different special talent of course his shot making ability is top notch and bringing that to the table he did an amazing job in his ",
-   "run_id": "2026-12-14-overnight",
-   "slot_date": "2026-12-14"
   },
   "QfSogvQaBLM": {
    "at": "2026-12-27T09:12:14Z",
@@ -2956,5 +2944,54 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {}
+ "pending": {
+  "_7yjxYyaprY": {
+   "channel": "Dallas Mavericks",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-28",
+   "is_one_off": false,
+   "queued_at": "2026-12-28T20:19:15Z",
+   "run_id": "2026-12-28T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-28",
+   "speaker": "Dusty May",
+   "title": "Dusty May & Max Christie | Full Dallas Mavericks Practice Interviews Before Heat",
+   "top_quote": "They present a number of challenges. They're very deep, when you begin with Giannis and Bam as a front line, two big versatile offensive and defensive players that are both capable of getting 30, 40 on a given night. Klay shot the ball really, really well this year, he's one of the top three or four in the league in three-point makes. Davion Mitchell is a irritant on defense who can also make shots, and Looney is playing well for them, Wiggins obviously extremely capable, Conley has been great for them as a rookie, Jovic is back in the rotation, so they just have a number of guys that can beat you on any given night.",
+   "video_id": "_7yjxYyaprY"
+  },
+  "a4lljaUY09s": {
+   "channel": "New York Knicks",
+   "clip_count": 11,
+   "content_type": "presser",
+   "date": "2026-12-28",
+   "is_one_off": false,
+   "queued_at": "2026-12-28T20:19:15Z",
+   "run_id": "2026-12-28T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-28",
+   "speaker": "Landry Shamet",
+   "title": "Shamet, Brunson, Towns, and Hart Postgame Media | December 27, 2026",
+   "top_quote": "It feels good. Four games I missed and just funny in the NBA how quick you can kind of you just have to build back regardless. You miss a couple games or three months. But it felt good to get back out there, get that first win out of the way and just be out there and communicating and competing with these guys, help us start chipping away and putting some good basketball together.",
+   "video_id": "a4lljaUY09s"
+  },
+  "pcse-j8RlJ8": {
+   "channel": "Phoenix Suns",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-28",
+   "is_one_off": false,
+   "queued_at": "2026-12-28T20:19:15Z",
+   "run_id": "2026-12-28T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-28",
+   "speaker": "Rasheer Fleming",
+   "title": "Rasheer Fleming Shootaround Media Availability | 12-28-26",
+   "top_quote": "It's been good just to get back in the field playing and having an impact on the game, feeling like I can impact the game. And just having fun. It's fun, you know, just playing basketball, so it's always great.",
+   "video_id": "pcse-j8RlJ8"
+  }
+ }
 }

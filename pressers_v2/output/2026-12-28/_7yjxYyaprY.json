@@ -1,0 +1,208 @@
+{
+  "video_title": "Dusty May & Max Christie | Full Dallas Mavericks Practice Interviews Before Heat",
+  "speakers_seen": [
+    "Dusty May",
+    "Max Christie"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "01:02",
+      "summary_phrase": "Dusty May on the challenges of facing the Miami Heat",
+      "names_mentioned": [
+        "Giannis Antetokounmpo",
+        "Bam Adebayo",
+        "Klay Thompson",
+        "Davion Mitchell",
+        "Kevin Looney",
+        "Andrew Wiggins",
+        "Conley",
+        "Jovic"
+      ],
+      "excerpt": "They present a number of challenges. They're very deep, when you begin with Giannis and Bam.",
+      "quote": "They present a number of challenges. They're very deep, when you begin with Giannis and Bam as a front line, two big versatile offensive and defensive players that are both capable of getting 30, 40 on a given night. Klay shot the ball really, really well this year, he's one of the top three or four in the league in three-point makes. Davion Mitchell is a irritant on defense who can also make shots, and Looney is playing well for them, Wiggins obviously extremely capable, Conley has been great for them as a rookie, Jovic is back in the rotation, so they just have a number of guys that can beat you on any given night.",
+      "verbatim_original_language": "",
+      "start_seconds": 62,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Dusty May breaks down the challenge of facing the Heat noting their depth with Giannis and Bam as a front line that is capable of getting 30 or 40 on a given night",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Bam Adebayo",
+          "Klay Thompson",
+          "Davion Mitchell",
+          "Kevon Looney",
+          "Andrew Wiggins",
+          "Mike Conley",
+          "Nikola Jovic"
+        ],
+        "teams": [
+          "DAL",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Coach Dusty May discusses the challenges posed by the Miami Heat roster ahead of their upcoming game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "03:25",
+      "summary_phrase": "Dusty May on the keys to the team's recent success",
+      "names_mentioned": [
+        "Kyrie Irving",
+        "Max Christie"
+      ],
+      "excerpt": "Our offensive rebounding rate has improved drastically, our half-court offense efficiency has really improved.",
+      "quote": "A number of things. Our offensive rebounding rate has improved drastically, our half-court offense efficiency has really improved. We've got to make sure we're still getting out in transition. We have such capable athletes in the open floor, we've got to take advantage of our speed and quickness and playmaking in the busted court. And then our non-Kyrie minutes have really improved. We've tinkered with some lineups, Walt has been really good as a facilitator and playmaker in that group, Max is shooting the ball well, Naji when healthy has played well, so just more of a group effort of everyone picking up the slack. Obviously no one is going to replace Ky, but if everyone just gives a little bit more and plays a little bit better, then that allows us to make up for the lack of production.",
+      "verbatim_original_language": "",
+      "start_seconds": 205,
+      "end_seconds": 259,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Dusty May says the Mavs have improved their non Kyrie minutes by tinkering with lineups and getting more of a group effort from players like Walt and Max Christie to make up for the lack of production",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kyrie Irving",
+          "Walt",
+          "Max Christie",
+          "Naji Marshall"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Dusty May explains the team's recent improvements and adjustments made to the rotation during Kyrie Irving's absence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Max Christie",
+      "timestamp": "05:34",
+      "summary_phrase": "Max Christie on the importance of transition defense against Miami",
+      "names_mentioned": [
+        "Giannis Antetokounmpo",
+        "Bam Adebayo",
+        "Davion Mitchell"
+      ],
+      "excerpt": "I think first and foremost for us is transition defense. You got two guys, Giannis and Bam.",
+      "quote": "I think first and foremost for us is transition defense. You got two guys, Giannis and Bam that really push in transition, Davion Mitchell as well. So for us, it's just getting back in transition and building a wall is kind of a theme. Whenever you play Giannis or a team like Miami that pushes the pace, we got to get back in transition, so it all starts there.",
+      "verbatim_original_language": "",
+      "start_seconds": 334,
+      "end_seconds": 361,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Max Christie says the key to slowing down Miami is transition defense and building a wall to stop Giannis and Bam from pushing the pace",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Bam Adebayo",
+          "Davion Mitchell"
+        ],
+        "teams": [
+          "DAL",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Max Christie discusses the defensive game plan for the Mavericks to stop the Miami Heat in transition.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Max Christie",
+      "timestamp": "07:34",
+      "summary_phrase": "Max Christie on his increased aggression with his three-point shot",
+      "names_mentioned": [],
+      "excerpt": "I think it's more for me just a mindset shift, just kind of within myself.",
+      "quote": "I think it's more for me just a mindset shift, just kind of within myself. There wasn't really any conversation or dialogue between the coaches as in we want you to shoot more or anything like that. I just kind of just been trying to find the seams a little bit more, be like you said, be a little more aggressive with my shot, continue to play with confidence, and it's been working for me so far, so I just want to continue to do that.",
+      "verbatim_original_language": "",
+      "start_seconds": 454,
+      "end_seconds": 487,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Max Christie says his increased aggression from three is a personal mindset shift rather than a specific directive from the coaching staff",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Max Christie explains his personal mindset shift regarding his increased aggression and confidence in shooting three-pointers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Max Christie",
+      "timestamp": "08:05",
+      "summary_phrase": "Max Christie on the defensive impact of a healthy player",
+      "names_mentioned": [
+        "Live"
+      ],
+      "excerpt": "It's going to change a lot. I think first and foremost like defensively, obviously the immediate presence.",
+      "quote": "It's going to change a lot. I think first and foremost like defensively, obviously the immediate presence he adds when he's on the floor, obviously with his length and his size, his ability to block shots, his ability just to be a deterrent in there is going to be huge. And then offensively too, like the vertical spacing we're going to have with a lob threat, he's obviously a great screener, great passer in the pocket. So again, Live is such a great player and we're excited for him to come back. He's obviously working through his return to play stuff, so we're excited.",
+      "verbatim_original_language": "",
+      "start_seconds": 485,
+      "end_seconds": 525,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Max Christie says the return of Dereck Lively will be huge for the Mavs adding immediate defensive presence and vertical spacing as a lob threat",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Max Christie discusses the expected impact of Dereck Lively II returning to the lineup from his injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "_7yjxYyaprY",
+  "url": "https://www.youtube.com/watch?v=_7yjxYyaprY",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-28T18:36:57Z",
+  "duration_seconds": 591,
+  "processed_at": "2026-12-28T20:19:02Z",
+  "run_id": "2026-12-28T2018Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

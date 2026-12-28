@@ -1,0 +1,353 @@
+{
+  "video_title": "Shamet, Brunson, Towns, and Hart Postgame Media | December 27, 2026",
+  "speakers_seen": [
+    "Landry Shamet",
+    "Jalen Brunson",
+    "Karl-Anthony Towns",
+    "Josh Hart"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Landry Shamet",
+      "timestamp": "00:08",
+      "summary_phrase": "Landry Shamet on returning to the court after injury",
+      "names_mentioned": [],
+      "excerpt": "just funny in the NBA how quick you can kind of you just have to build back",
+      "quote": "It feels good. Four games I missed and just funny in the NBA how quick you can kind of you just have to build back regardless. You miss a couple games or three months. But it felt good to get back out there, get that first win out of the way and just be out there and communicating and competing with these guys, help us start chipping away and putting some good basketball together.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Landry Shamet is back on the floor for the Knicks after missing four games. He says it feels good to be back out there competing and communicating with his teammates.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Landry Shamet discusses his return to the court after missing four games due to injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Landry Shamet",
+      "timestamp": "00:53",
+      "summary_phrase": "Landry Shamet on the team's need for simplicity",
+      "names_mentioned": [],
+      "excerpt": "I think just us getting back to some simplicity, one possession at a time, that's when we played",
+      "quote": "Whether it is or not, I think globally fans, us players, team in general, feels very big right now. Each time the other team scores, you can feel it just from everyone, crowd, us on the floor. So I think just us getting back to some simplicity, one possession at a time, that's when we played our best basketball last year and when we were honed in on each and every possession, keep things small, bite-sized pieces. That's how we're going to find our way out of this.",
+      "text_blocks": [],
+      "start_seconds": 53,
+      "end_seconds": 87,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Landry Shamet says the Knicks need to get back to simplicity to find their way out of their current struggles. He believes the team needs to focus on one possession at a time and keep things in bite sized pieces.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Landry Shamet talks about the team needing to simplify their approach to handle the pressure of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jalen Brunson",
+      "timestamp": "03:49",
+      "summary_phrase": "Jalen Brunson on the importance of attention to detail",
+      "names_mentioned": [],
+      "excerpt": "the intention to detail is going to be the focal point of a lot of things",
+      "quote": "The intention to detail is going to be the focal point of a lot of things because we have the talent, we have the ability, we have the experience to do what we set out to do. But the little things matter.",
+      "text_blocks": [],
+      "start_seconds": 229,
+      "end_seconds": 245,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jalen Brunson says the Knicks have the talent and experience to reach their goals but emphasizes that the little things matter and attention to detail will be the focal point moving forward.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Jalen Brunson emphasizes the importance of attention to detail for the team's success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jalen Brunson",
+      "timestamp": "04:58",
+      "summary_phrase": "Jalen Brunson on his respect for Julius Randle",
+      "names_mentioned": [
+        "Julius Randle"
+      ],
+      "excerpt": "I got a lot of respect for him obviously. Brought me here with open arms",
+      "quote": "I got a lot of respect for him obviously. Brought me here with open arms when I first came here. It's weird seeing him on the other side, but it's cool. I remember reading something about him being back in New York and his kids and his family were back at the same schools or whatever. I just think that him being in New York is cool.",
+      "text_blocks": [],
+      "start_seconds": 298,
+      "end_seconds": 324,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Jalen Brunson on facing Julius Randle. He says it is weird seeing him on the other side but it is cool to see him back in New York.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Julius Randle"
+        ],
+        "teams": [
+          "NYK",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jalen Brunson shares his thoughts on playing against his former teammate Julius Randle.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Karl-Anthony Towns",
+      "timestamp": "05:36",
+      "summary_phrase": "Karl-Anthony Towns on the team's win against San Antonio",
+      "names_mentioned": [],
+      "excerpt": "all that matters is we come out with a win, we find a way to put one",
+      "quote": "I thought we did some good things tonight. I thought we came out a little sluggish, but I thought we picked it up a lot. We did a lot of good things. All that matters is we come out with a win, we find a way to put one in the left column.",
+      "text_blocks": [],
+      "start_seconds": 336,
+      "end_seconds": 356,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Karl Anthony Towns says the Knicks started sluggish against San Antonio but picked it up to get the win. All that matters is putting one in the left column.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NYK",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Karl-Anthony Towns reflects on the team's performance and victory against the San Antonio Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Karl-Anthony Towns",
+      "timestamp": "06:05",
+      "summary_phrase": "Karl-Anthony Towns on avoiding the pressure of a winning streak",
+      "names_mentioned": [],
+      "excerpt": "a lot of times when you start chasing something is when you lose it",
+      "quote": "You let God choose, man. You just go down the path and a lot of times when you start chasing something is when you lose it. My focus has been since the beginning just trying to find ways to win, impact winning and play hard and do everything I can to help this team win. So if that comes out to be a double-double and we win, great. If it comes out to not get a double-double but we win, I'll be super happy.",
+      "text_blocks": [],
+      "start_seconds": 365,
+      "end_seconds": 397,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Karl Anthony Towns on the pressure of winning streaks. He says you just go down the path and when you start chasing something is when you lose it. His focus remains on impacting winning.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Karl-Anthony Towns discusses his mindset regarding winning streaks and individual statistics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Karl-Anthony Towns",
+      "timestamp": "06:42",
+      "summary_phrase": "Karl-Anthony Towns on the importance of confidence",
+      "names_mentioned": [
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "we want them to have confidence and you could tell in the first half he was rolling",
+      "quote": "We want them to have confidence and you could tell in the first half he was rolling his confidence regardless of shots going in, not going in. Karl-Anthony Towns is coming out here, he puts the work in, we all see him do it. So I'm glad that no matter how the season's gone, his confidence has stayed extremely high and it's because his belief in his work, it's not because of anything else.",
+      "text_blocks": [],
+      "start_seconds": 402,
+      "end_seconds": 430,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Karl Anthony Towns emphasizes the importance of confidence. He says his high confidence comes from his belief in his work regardless of how the season has gone.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Karl-Anthony Towns speaks about the importance of maintaining confidence through hard work.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Josh Hart",
+      "timestamp": "07:21",
+      "summary_phrase": "Josh Hart on the team's second half energy",
+      "names_mentioned": [],
+      "excerpt": "second half, there was energy, attention to detail, physicality. I feel like we did that",
+      "quote": "The joy was solid. First quarter, first half, we didn't play our best basketball, we knew that and we just tried to come in. Second half, there was energy, attention to detail, physicality. I feel like we did that, went on a good run. We just have to finish the game better.",
+      "text_blocks": [],
+      "start_seconds": 441,
+      "end_seconds": 461,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Josh Hart says the Knicks brought better energy and physicality in the second half against San Antonio but notes the team needs to finish games better.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Josh Hart evaluates the team's energy and performance during the second half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Josh Hart",
+      "timestamp": "07:53",
+      "summary_phrase": "Josh Hart on the impact of aggressive play",
+      "names_mentioned": [
+        "Jalen Brunson"
+      ],
+      "excerpt": "it obviously adds another dimension to what he does so much that can go and score",
+      "quote": "It obviously adds another dimension to what he does so much that can go and score very well, very efficiently. We don't really ask him to do that too much, but it's great when he comes out with aggression, looking for his shot and then that kind of opens things up for Jalen Brunson and Karl-Anthony Towns.",
+      "text_blocks": [],
+      "start_seconds": 473,
+      "end_seconds": 495,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Josh Hart says when teammates play with aggression and look for their shot it opens things up for Jalen Brunson and Karl Anthony Towns.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Brunson",
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Josh Hart discusses how an aggressive teammate creates scoring opportunities for Jalen Brunson and Karl-Anthony Towns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Josh Hart",
+      "timestamp": "08:20",
+      "summary_phrase": "Josh Hart on the return of Landry Shamet",
+      "names_mentioned": [
+        "Landry Shamet"
+      ],
+      "excerpt": "it was great to have him back obviously. He's someone that can knock down shots",
+      "quote": "It was great to have him back obviously. He's someone that can knock down shots, but he's also someone that brings a tremendous amount of energy and physicality on the defensive end, especially point of attack. So obviously he's been missed and it's great to have him back.",
+      "text_blocks": [],
+      "start_seconds": 500,
+      "end_seconds": 518,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Josh Hart says it is great to have Landry Shamet back because he brings energy and physicality on the defensive end.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Landry Shamet"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Josh Hart comments on the value of having Landry Shamet back in the lineup after his injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Josh Hart",
+      "timestamp": "10:00",
+      "summary_phrase": "Josh Hart on his role as an offensive rebounder",
+      "names_mentioned": [],
+      "excerpt": "I'm someone who can offensively rebound, you know, solid and that obviously gives us second opportunities",
+      "quote": "For me, I got to crash the glass. I'm someone who can offensively rebound, you know, solid and that obviously gives us second opportunities and sometimes your best looks are off the offensive rebound and I haven't really been crashing or crashing with force. I just kind of run in there and see what the ball bounces, but I got to crash more force and get these guys extra possessions and clean looks.",
+      "text_blocks": [],
+      "start_seconds": 600,
+      "end_seconds": 628,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Josh Hart admits he needs to crash the glass with more force to get the Knicks extra possessions and clean looks.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Josh Hart explains his need to be more aggressive when crashing the glass for offensive rebounds.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "a4lljaUY09s",
+  "url": "https://www.youtube.com/watch?v=a4lljaUY09s",
+  "channel_team": "New York Knicks",
+  "published": "2026-12-28T17:43:49Z",
+  "duration_seconds": 680,
+  "processed_at": "2026-12-28T20:19:08Z",
+  "run_id": "2026-12-28T2018Z-20utc",
+  "is_one_off": false
+}

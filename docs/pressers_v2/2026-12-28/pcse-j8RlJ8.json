@@ -1,0 +1,259 @@
+{
+  "video_title": "Rasheer Fleming Shootaround Media Availability | 12-28-26",
+  "speakers_seen": [
+    "Rasheer Fleming",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rasheer Fleming",
+      "timestamp": "00:26",
+      "summary_phrase": "Rasheer Fleming on his return to the court and impact",
+      "names_mentioned": [],
+      "excerpt": "It's been good just to get back in the field playing and having an impact on the game.",
+      "quote": "It's been good just to get back in the field playing and having an impact on the game, feeling like I can impact the game. And just having fun. It's fun, you know, just playing basketball, so it's always great.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Rasheer Fleming says it is just good to be back on the court and having an impact on the game again.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Rasheer Fleming discusses his return to the court and his enjoyment of playing basketball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified speaker",
+        "Rasheer Fleming"
+      ],
+      "timestamp": "00:41",
+      "summary_phrase": "Rasheer Fleming on the team's emphasis on offensive rebounding",
+      "names_mentioned": [],
+      "excerpt": "We talk about offensive rebounds and extra possessions and how that impacts just us winning in general.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You've also been able to get on the boards a little bit. That's been something that's been a priority for this team. When they come to you, stressing that to you to, hey, when you come in, we need you to address that or get on the boards, or was that just something that could happen naturally?"
+        },
+        {
+          "speaker": "Rasheer Fleming",
+          "text": "It's a mix of both. I feel like it's something we talk about as a team overall. I feel like we talk about offensive rebounds and extra possessions and how that impacts just us winning in general. So we always emphasize it, so I just I feel like I can go out there and do it."
+        }
+      ],
+      "start_seconds": 41,
+      "end_seconds": 84,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rasheer Fleming says the Suns are emphasizing offensive rebounding and extra possessions as a key to winning games.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Rasheer Fleming explains the team's emphasis on offensive rebounding and extra possessions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rasheer Fleming",
+      "timestamp": "01:22",
+      "summary_phrase": "Rasheer Fleming on his shot selection and floor spacing",
+      "names_mentioned": [],
+      "excerpt": "I feel like I can impact on both ends even if I'm not getting touches on the ball.",
+      "quote": "There's a lot of stuff like that, just seeing the shots I can take, really letting other guys do their thing, because I feel like I can impact on both ends even if I'm not getting touches on the ball. So just seeing those open shots or straight-line drives that I have opportunity to take is always good to look at.",
+      "text_blocks": [],
+      "start_seconds": 82,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rasheer Fleming says he is focused on impacting the game on both ends of the floor even when he is not getting touches on the ball.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Rasheer Fleming discusses his shot selection and how he impacts the game without needing touches.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rasheer Fleming",
+      "timestamp": "02:00",
+      "summary_phrase": "Rasheer Fleming on his development as a rebounder",
+      "names_mentioned": [],
+      "excerpt": "I feel like I rebounded well last year, but this year I'm kind of taking it to another level.",
+      "quote": "I feel like I rebounded well last year, but this year I'm kind of taking it to another level. I want that to be like a main focus for me alongside with defensive stuff that I'm already doing, so the rebounding piece is big for me.",
+      "text_blocks": [],
+      "start_seconds": 120,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rasheer Fleming says he is taking his rebounding to another level this season and wants it to be a main focus alongside his defense.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Rasheer Fleming describes his goal to elevate his rebounding performance this season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rasheer Fleming",
+      "timestamp": "02:27",
+      "summary_phrase": "Rasheer Fleming on being aggressive and decisive on the court",
+      "names_mentioned": [],
+      "excerpt": "Whatever I choose to do, just being decisive and aggressive, and then just doing that on both ends.",
+      "quote": "Just being aggressive, knowing that when I have the ball, I still have opportunity to be aggressive, but just being decisive. Whatever I choose to do, just being decisive and aggressive, and then just doing that on both ends of the floor.",
+      "text_blocks": [],
+      "start_seconds": 147,
+      "end_seconds": 163,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Rasheer Fleming says his focus is on being decisive and aggressive whenever he has the ball.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Rasheer Fleming talks about the importance of being aggressive and decisive on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Rasheer Fleming",
+      "timestamp": "02:56",
+      "summary_phrase": "Rasheer Fleming on maintaining mental focus while out of rotation",
+      "names_mentioned": [],
+      "excerpt": "Having faith in God knowing that I'm here for a reason.",
+      "quote": "Just having faith in God knowing that I'm here for a reason. So it's not just getting down on myself, but remembering that the Lord has a plan for me. So when my chance comes just to get on the court, I need to be ready to go and help the team win the game.",
+      "text_blocks": [],
+      "start_seconds": 176,
+      "end_seconds": 197,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Rasheer Fleming on staying ready while out of the rotation: It is about having faith and remembering that the Lord has a plan for me.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Rasheer Fleming discusses maintaining mental focus and faith while waiting for his opportunity to play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Rasheer Fleming",
+      "timestamp": "03:26",
+      "summary_phrase": "Rasheer Fleming on his wingspan and defensive versatility",
+      "names_mentioned": [],
+      "excerpt": "My arms get me there to contest the shot or do all those other things.",
+      "quote": "Just remembering that I don't have to be all the way outside the three-point line because my arms get me there to contest the shot or do all those other things. I don't have to be so close up all the time. So those pick-up points is something that I'm still figuring out on a game level, but it's definitely coming.",
+      "text_blocks": [],
+      "start_seconds": 206,
+      "end_seconds": 229,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rasheer Fleming says he is still figuring out his defensive pick-up points but is learning to use his length to contest shots without needing to be right on top of his man.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Rasheer Fleming explains how he uses his wingspan to contest shots without needing to be close to shooters.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Rasheer Fleming",
+      "timestamp": "04:13",
+      "summary_phrase": "Rasheer Fleming on his rebounding and defensive capabilities",
+      "names_mentioned": [],
+      "excerpt": "The five-man are only able to get, I feel like I can get them.",
+      "quote": "Just those rebounds, like I said, those rebounds that the five-man are only able to get, I feel like I can get them. So just making sure the glass is cleaned up on the defensive end, my arms are long enough to do a bunch of different things, but just knowing when to stay solid and knowing when to reach and when I can get those steals is always big.",
+      "text_blocks": [],
+      "start_seconds": 253,
+      "end_seconds": 280,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rasheer Fleming says he is focused on cleaning up the defensive glass and using his length to make plays on the ball.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Rasheer Fleming discusses his defensive versatility and his ability to secure rebounds.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "pcse-j8RlJ8",
+  "url": "https://www.youtube.com/watch?v=pcse-j8RlJ8",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-28T20:08:20Z",
+  "duration_seconds": 290,
+  "processed_at": "2026-12-28T20:19:03Z",
+  "run_id": "2026-12-28T2018Z-20utc",
+  "is_one_off": false
+}
