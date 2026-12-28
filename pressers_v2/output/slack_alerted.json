@@ -2944,5 +2944,38 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {}
+ "pending": {
+  "xSTXSOew1Jo": {
+   "channel": "Washington Wizards",
+   "clip_count": 14,
+   "content_type": "presser",
+   "date": "2026-12-28",
+   "is_one_off": false,
+   "queued_at": "2026-12-28T14:19:55Z",
+   "run_id": "2026-12-28T1418Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-28",
+   "speaker": "Adam Caporn",
+   "title": "Media Availability: Coach Caporn and Trae Young | 12.27.26",
+   "top_quote": "Two great scorers. I didn't think we would fight, and that's disappointing. Two great scorers that we, I thought we did a pretty good job getting them inside the three-point line, but they were making a lot of those, and then we didn't. When we adjusted, we just had some gaps in our defense that were errors that were too costly against scorers like that.",
+   "video_id": "xSTXSOew1Jo"
+  },
+  "z1F7ZDeb66Y": {
+   "channel": "HoopsHype",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-28",
+   "is_one_off": false,
+   "queued_at": "2026-12-28T14:19:55Z",
+   "run_id": "2026-12-28T1418Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-28",
+   "speaker": "Joel Embiid",
+   "title": "Joel Embiid 12/27/26 Postgame - 76ers vs Clippers",
+   "top_quote": "Tyrese is a guy who is always trying to find the balance between scoring and playmaking. I think he's been doing a great job, and he's still learning the game. He's still young, and he's still growing. He's going to be a great player for a long time.",
+   "video_id": "z1F7ZDeb66Y"
+  }
+ }
 }

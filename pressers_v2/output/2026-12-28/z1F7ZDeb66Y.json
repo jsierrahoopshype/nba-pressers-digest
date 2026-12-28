@@ -1,0 +1,121 @@
+{
+  "video_title": "Joel Embiid 12/27/26 Postgame - 76ers vs Clippers",
+  "speakers_seen": [
+    "Joel Embiid"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Joel Embiid",
+      "timestamp": "00:17",
+      "summary_phrase": "Joel Embiid on Tyrese Maxey's development and playmaking",
+      "names_mentioned": [
+        "Tyrese Maxey"
+      ],
+      "excerpt": "Tyrese is a guy who is always trying to find the balance between scoring and playmaking.",
+      "quote": "Tyrese is a guy who is always trying to find the balance between scoring and playmaking. I think he's been doing a great job, and he's still learning the game. He's still young, and he's still growing. He's going to be a great player for a long time.",
+      "verbatim_original_language": "",
+      "start_seconds": 17,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Joel Embiid on Tyrese Maxey's growth: Tyrese is always trying to find the balance between scoring and playmaking. He is doing a great job and is still learning the game.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Maxey"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joel Embiid discusses Tyrese Maxey's development and his balance between scoring and playmaking following the game against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Joel Embiid",
+      "timestamp": "03:55",
+      "summary_phrase": "Joel Embiid on the impact of young players like Tyrese Maxey",
+      "names_mentioned": [
+        "Tyrese Maxey"
+      ],
+      "excerpt": "I'm at the stage of my career now where a lot of young guys are coming into the league.",
+      "quote": "I'm at the stage of my career now where a lot of young guys are coming into the league, looking up to me. Tyrese is a great kid, and he's got a bright future. I'm just trying to help him in any way I can, and he's been a great teammate.",
+      "verbatim_original_language": "",
+      "start_seconds": 235,
+      "end_seconds": 255,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Joel Embiid on his role with younger teammates: I am at the stage of my career now where a lot of young guys are coming into the league looking up to me. I am just trying to help him in any way I can.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Maxey"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joel Embiid reflects on his role as a mentor to younger players like Tyrese Maxey after the 76ers game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Joel Embiid",
+      "timestamp": "05:45",
+      "summary_phrase": "Joel Embiid on Tyrese Maxey's scoring performance",
+      "names_mentioned": [
+        "Tyrese Maxey"
+      ],
+      "excerpt": "Tyrese is a special talent, and he's got a lot of potential.",
+      "quote": "Tyrese is a special talent, and he's got a lot of potential. He's a hard worker, and he's always trying to get better. He's going to be a great player in this league for a long time.",
+      "verbatim_original_language": "",
+      "start_seconds": 345,
+      "end_seconds": 359,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Joel Embiid on Tyrese Maxey: Tyrese is a special talent and he has a lot of potential. He is a hard worker and he is always trying to get better.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Maxey"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Joel Embiid praises the work ethic and potential of Tyrese Maxey during his postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "z1F7ZDeb66Y",
+  "url": "https://www.youtube.com/watch?v=z1F7ZDeb66Y",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-28T10:47:18Z",
+  "duration_seconds": 397,
+  "processed_at": "2026-12-28T14:19:39Z",
+  "run_id": "2026-12-28T1418Z-14utc",
+  "is_one_off": false
+}
