@@ -2637,6 +2637,12 @@
    "run_id": "2026-12-16-overnight",
    "slot_date": "2026-12-16"
   },
+  "tKRGWzF1TH0": {
+   "at": "2026-12-28T09:29:47Z",
+   "quote": "i try to be aggressive every night i need to be aggressive every night lebron is someone specifically telling me to be aggressive every single night not just when i m out there but making that a focus",
+   "run_id": "2026-12-28-overnight",
+   "slot_date": "2026-12-28"
+  },
   "tMDT_wRqu_8": {
    "at": "2026-12-16T09:33:57Z",
    "quote": "i think it s a combination of things obviously i work hard i try to get better in the summer i had a really good summer first time i didn t play national team so i had some real time to get healthy an",
@@ -2938,22 +2944,5 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {
-  "tKRGWzF1TH0": {
-   "channel": "HoopsHype",
-   "clip_count": 9,
-   "content_type": "presser",
-   "date": "2026-12-28",
-   "is_one_off": false,
-   "queued_at": "2026-12-28T09:29:47Z",
-   "run_id": "2026-12-28-overnight",
-   "run_slot": "overnight",
-   "single_speaker": true,
-   "slot_date": "2026-12-28",
-   "speaker": "Tyrese Maxey",
-   "title": "Tyrese Maxey 12/27/26 Postgame - 76ers vs Clippers, 'I work too hard to not be confident in my game'",
-   "top_quote": "I try to be aggressive every night. I need to be aggressive every night. LeBron is someone specifically telling me to be aggressive every single night, not just when I'm out there, but making that a focus.",
-   "video_id": "tKRGWzF1TH0"
-  }
- }
+ "pending": {}
 }
