@@ -2,7 +2,25 @@
 
 # Best of the best
 
-**1. J.B. Bickerstaff — "those plays have to be looked at and ref the same way." — J.B. Bickerstaff discusses officiating on dangerous plays** [02:17](https://www.youtube.com/watch?v=NIyHTWbiNA4&t=137s)
+**1. Mitch Johnson — "Just see how he progresses day-to-day. With an ankle, sometimes those things can be stubborn." — Victor Wembanyama's recovery from ankle injury is day-to-day** [00:09](https://www.youtube.com/watch?v=MHK5raMSnmU&t=9s)
+
+Mitch Johnson: "Just see how he progresses day-to-day. With an ankle, sometimes those things can be stubborn and sometimes they can shift a little quicker than some other things. So we will see how he wakes up tomorrow and then obviously we play today from day, so see how he wakes up in wherever we go from here."
+
+[https://www.youtube.com/watch?v=MHK5raMSnmU&t=9s](https://www.youtube.com/watch?v=MHK5raMSnmU&t=9s)
+
+From: [Mitch Johnson on Spurs Strategy Ahead of Sunday Night Game Against the Atlanta Hawks](https://www.youtube.com/watch?v=MHK5raMSnmU) · *San Antonio Spurs*
+
+<small>[Clip it](presserclips://clip?v=MHK5raMSnmU&t=9&q=1) · [Send to Slack](presserclips://clip?v=MHK5raMSnmU&t=9&q=1&slack=1)</small>
+
+**2. Mike Woodson — "They are still working through their injury. They won't play today and they will probably be evaluated." — Mike Woodson on injury status for Kegan and Leaky** [02:56](https://www.youtube.com/watch?v=_I6NBCExMC0&t=176s)
+
+Mike Woodson: "They are still working through their injury. They won't play today and they will probably be evaluated some more tomorrow and we will see if we can get them back the next game, but at this point I really don't know yet."
+
+[https://www.youtube.com/watch?v=_I6NBCExMC0&t=176s](https://www.youtube.com/watch?v=_I6NBCExMC0&t=176s)
+
+From: [Mike Woodson wants more from Kings center Maxime Raynaud \| NBC Sports California](https://www.youtube.com/watch?v=_I6NBCExMC0) · *Sacramento Kings*
+
+**3. J.B. Bickerstaff — "those plays have to be looked at and ref the same way." — J.B. Bickerstaff discusses officiating on dangerous plays** [02:17](https://www.youtube.com/watch?v=NIyHTWbiNA4&t=137s)
 
 J.B. Bickerstaff: "Those plays have to be looked at and ref the same way. If I shoot a jump hook and I land on somebody's foot, it's the same thing as shooting a three-pointer and I land on somebody's foot. So I think those plays have to be monitored because they are dangerous plays. I can't tell you, he was ruled out because the pain that he was in, but I can't give you a timeline yet."
 
@@ -12,7 +30,7 @@ From: [Post Game Press Conference l J.B. Bickerstaff l Pistons vs  Bulls   12.26
 
 <small>[Clip it](presserclips://clip?v=NIyHTWbiNA4&t=137&q=6) · [Send to Slack](presserclips://clip?v=NIyHTWbiNA4&t=137&q=6&slack=1)</small>
 
-**2. Dyson Daniels — "I love physicality. I played football growing up, Australian football. Two brothers, we were always beating each other up." — Dyson Daniels on his physical background and playing style** [03:19](https://www.youtube.com/watch?v=y_NRc8f8bn8&t=199s)
+**4. Dyson Daniels — "I love physicality. I played football growing up, Australian football. Two brothers, we were always beating each other up." — Dyson Daniels on his physical background and playing style** [03:19](https://www.youtube.com/watch?v=y_NRc8f8bn8&t=199s)
 
 Dyson Daniels: "I love physicality. I played football growing up, Australian football. Two brothers, we were always beating each other up when we grew up. Dad was known for being a bruiser as well when he was playing, so yeah, I think it's a little bit in the DNA."
 
@@ -22,7 +40,7 @@ From: [Hawks vs. Hornets Postgame Press Conference: Dyson Daniels](https://www.y
 
 <small>[Clip it](presserclips://clip?v=y_NRc8f8bn8&t=199&q=6) · [Send to Slack](presserclips://clip?v=y_NRc8f8bn8&t=199&q=6&slack=1)</small>
 
-**3. Cooper Flagg — "Obviously it sucks not having Kyrie for a period of time, but he'll be back." — Cooper Flagg on the team's growth without Kyrie Irving** [01:56](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=116s)
+**5. Cooper Flagg — "Obviously it sucks not having Kyrie for a period of time, but he'll be back." — Cooper Flagg on the team's growth without Kyrie Irving** [01:56](https://www.youtube.com/watch?v=ehXc8gFS7VE&t=116s)
 
 Cooper Flagg: "Just getting better, getting better all throughout the year, every single day, showing up with a positive attitude and working really hard and just coming together. Obviously it sucks not having **Kyrie** for a period of time, but he'll be back and we're just trying to hold down the fort right now, continue to get better and continue to get wins."
 
@@ -30,7 +48,7 @@ Cooper Flagg: "Just getting better, getting better all throughout the year, ever
 
 From: [Cooper Flagg Postgame After 41 Points, 15 Assists \| Mavericks vs. Suns](https://www.youtube.com/watch?v=ehXc8gFS7VE) · *Dallas Mavericks*
 
-**4. Dennis Schröder — "Defensively, what he gave us the last 10 games, he's been phenomenal. I think he deserve to be All-Star." — Dennis Schröder praises Zion Williamson's recent defensive performance** [00:19](https://www.youtube.com/watch?v=f12BXEGGBBM&t=19s)
+**6. Dennis Schröder — "Defensively, what he gave us the last 10 games, he's been phenomenal. I think he deserve to be All-Star." — Dennis Schröder praises Zion Williamson's recent defensive performance** [00:19](https://www.youtube.com/watch?v=f12BXEGGBBM&t=19s)
 
 Dennis Schröder: "Defensively, what he gave us the last 10 games, he's been phenomenal. I think he deserve to be All-Star as well, how he been playing on the defensive side and offensive side."
 
@@ -40,7 +58,7 @@ From: [Dennis Schröder Talks About Resiliency in Win vs. Hawks \| 12/26/2026](h
 
 <small>[Clip it](presserclips://clip?v=f12BXEGGBBM&t=19&q=2) · [Send to Slack](presserclips://clip?v=f12BXEGGBBM&t=19&q=2&slack=1)</small>
 
-**5. RJ Barrett — "I think it shows you that you're in a good direction. We played a lot better today" — RJ Barrett on the frustration of losing despite competitive effort** [01:49](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=109s)
+**7. RJ Barrett — "I think it shows you that you're in a good direction. We played a lot better today" — RJ Barrett on the frustration of losing despite competitive effort** [01:49](https://www.youtube.com/watch?v=IIHW9kjIdx4&t=109s)
 
 RJ Barrett: "Definitely frustrating, but I think it shows you that you're in a good direction. We played a lot better today than our last game. But at the end of the day, man, that's it's annoying. We're up 13 in the second, I have a stupid foul, then we're up 10. You know, those three points, I know it doesn't might not seem like much to people watching, but those three points give them a little confidence going into the break. And then they come out in the third and start like like they did. So, although you can say it's frustrating, but we put ourselves in more than good enough position to win this game, so we got to just be able to close that out."
 
@@ -50,7 +68,7 @@ From: [RJ Barrett \| Post Game at Magic \| December 26, 2026](https://www.youtub
 
 <small>[Clip it](presserclips://clip?v=IIHW9kjIdx4&t=109&q=3) · [Send to Slack](presserclips://clip?v=IIHW9kjIdx4&t=109&q=3&slack=1)</small>
 
-**6. Baylor Scheierman — "it's just the culture that's set from Brad to Joe" — Celtics' culture and consistency despite roster changes** [00:51](https://www.youtube.com/watch?v=IPyoH026z2s&t=51s)
+**8. Baylor Scheierman — "it's just the culture that's set from Brad to Joe" — Celtics' culture and consistency despite roster changes** [00:51](https://www.youtube.com/watch?v=IPyoH026z2s&t=51s)
 
 **Unidentified reporter:** "Last year, obviously, **Jason** is not here, it's **Jaylen**-centric, and then this year **Jason** is back and playing. You have so many different guys coming in and out, you guys continue to be good. How are you guys able to not miss a beat?"
 
@@ -60,7 +78,7 @@ From: [RJ Barrett \| Post Game at Magic \| December 26, 2026](https://www.youtub
 
 From: [Baylor Scheierman Talks About BEST MONTH of NBA Career \| Celtics Practice](https://www.youtube.com/watch?v=IPyoH026z2s) · *Boston Celtics*
 
-**7. Aaron Nesmith — "Teams are double teaming him every time he's getting the ball." — Pascal Siakam's playmaking and handling double teams** [06:46](https://www.youtube.com/watch?v=28cZCmR-rQQ&t=406s)
+**9. Aaron Nesmith — "Teams are double teaming him every time he's getting the ball." — Pascal Siakam's playmaking and handling double teams** [06:46](https://www.youtube.com/watch?v=28cZCmR-rQQ&t=406s)
 
 Aaron Nesmith: "Teams are double teaming him every time he's getting the ball, so he's just making the right reads and playing proper good basketball."
 
@@ -70,7 +88,7 @@ From: [Rick Carlisle, Johnny Furphy and Aaron Nesmith Discuss Win Over Jazz \| P
 
 <small>[Clip it](presserclips://clip?v=28cZCmR-rQQ&t=406&q=8) · [Send to Slack](presserclips://clip?v=28cZCmR-rQQ&t=406&q=8&slack=1)</small>
 
-**8. Jamal Cain — "we know we are a defensive team, the size and the length we have" — Jamal Cain emphasizes the team's defensive identity and length** [06:21](https://www.youtube.com/watch?v=A5Qf0LDY470&t=381s)
+**10. Jamal Cain — "we know we are a defensive team, the size and the length we have" — Jamal Cain emphasizes the team's defensive identity and length** [06:21](https://www.youtube.com/watch?v=A5Qf0LDY470&t=381s)
 
 Jamal Cain: "We know we are a defensive team, the size and the length we have, like guys like **Anthony Black** that can disrupt the ball, speed guys up, that is something we pride ourselves on and that is something we talked about before the game started. We knew we had a slow start in the first half, but second half told the rest of the story, man. We picked up our energy and we counted on one another, we believed in what we can do and that was the outcome."
 
@@ -80,7 +98,7 @@ From: [POSTGAME SOUND: TORONTO RAPTORS VS. ORLANDO MAGIC \| COACH SWEENEY, JAMAL
 
 <small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=381&q=10) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=381&q=10&slack=1)</small>
 
-**9. Anthony Black — "since I have been here, defense has kind of been what we hung our hats on" — Anthony Black on the team's defensive identity and transition play** [07:05](https://www.youtube.com/watch?v=A5Qf0LDY470&t=425s)
+**11. Anthony Black — "since I have been here, defense has kind of been what we hung our hats on" — Anthony Black on the team's defensive identity and transition play** [07:05](https://www.youtube.com/watch?v=A5Qf0LDY470&t=425s)
 
 Anthony Black: "Since I have been here, defense has kind of been what we hung our hats on, no matter who is in, who is out. I think today is just a good example of that, just because of the runs that allows us to make. We are a good transition team, we shoot the ball pretty well from the three, so when we get stops and we are able to run and create easy looks, I think that is how you build momentum throughout a game."
 
@@ -90,7 +108,7 @@ From: [POSTGAME SOUND: TORONTO RAPTORS VS. ORLANDO MAGIC \| COACH SWEENEY, JAMAL
 
 <small>[Clip it](presserclips://clip?v=A5Qf0LDY470&t=425&q=11) · [Send to Slack](presserclips://clip?v=A5Qf0LDY470&t=425&q=11&slack=1)</small>
 
-**10. Keyonte George — "the first five got to start the game better" — Keyonte George on the team's need for better starts** [00:04](https://www.youtube.com/watch?v=QfSogvQaBLM&t=4s)
+**12. Keyonte George — "the first five got to start the game better" — Keyonte George on the team's need for better starts** [00:04](https://www.youtube.com/watch?v=QfSogvQaBLM&t=4s)
 
 Keyonte George: "Honestly the first five got to start the game better. We have a responsibility to come out with some fire, come out with some energy. Obviously this game our second group was able to pick us up, but if we want to be the team that we want to be we got to come out blazed from top to bottom. It can't be times where we're not rebounding the ball, we're not crashing. We're going to make a miss shots, but at the end of the day the defensive side of the ball has to be a lot better for us when we start the games."
 
@@ -100,7 +118,7 @@ From: [Keyonte George talks about needing to "come out with fire", bringing a di
 
 <small>[Clip it](presserclips://clip?v=QfSogvQaBLM&t=4&q=1) · [Send to Slack](presserclips://clip?v=QfSogvQaBLM&t=4&q=1&slack=1)</small>
 
-**11. Taylor Hendricks — "Keep up the same thing, defensive effort. Our legs might be a little bit dead on the back-to-back." — Taylor Hendricks on maintaining defensive intensity against the Lakers** [01:21](https://www.youtube.com/watch?v=W-uj-9x6DR0&t=81s)
+**13. Taylor Hendricks — "Keep up the same thing, defensive effort. Our legs might be a little bit dead on the back-to-back." — Taylor Hendricks on maintaining defensive intensity against the Lakers** [01:21](https://www.youtube.com/watch?v=W-uj-9x6DR0&t=81s)
 
 Taylor Hendricks: "Keep up the same thing, defensive effort. Our legs might be a little bit dead on the back-to-back, but that doesn't take away our dog mentality."
 
@@ -110,7 +128,7 @@ From: [Taylor Hendricks Walk-Off Interview \| Grizzlies vs. Clippers](https://ww
 
 <small>[Clip it](presserclips://clip?v=W-uj-9x6DR0&t=81&q=4) · [Send to Slack](presserclips://clip?v=W-uj-9x6DR0&t=81&q=4&slack=1)</small>
 
-**12. Aaron Gordon — "We got Isaiah back, so Isaiah is going to take a lot more of the ball handling responsibility." — Aaron Gordon on Isaiah Jackson's return to the lineup** [08:21](https://www.youtube.com/watch?v=WSM76oRZ9MI&t=501s)
+**14. Aaron Gordon — "We got Isaiah back, so Isaiah is going to take a lot more of the ball handling responsibility." — Aaron Gordon on Isaiah Jackson's return to the lineup** [08:21](https://www.youtube.com/watch?v=WSM76oRZ9MI&t=501s)
 
 Aaron Gordon: "I like it, but we got Isaiah back, so Isaiah is going to take a lot more of the ball handling responsibility."
 
@@ -120,7 +138,7 @@ From: [Postgame Interviews \| Dec. 26, 2026 \| LA Clippers](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=WSM76oRZ9MI&t=501&q=9) · [Send to Slack](presserclips://clip?v=WSM76oRZ9MI&t=501&q=9&slack=1)</small>
 
-**13. Ron Holland II — "I kind of been feeling a little down after these games just coming up short" — Ron Holland on his recent performance and self-improvement** [00:00](https://www.youtube.com/watch?v=jRB-0ZfAm9I&t=0s)
+**15. Ron Holland II — "I kind of been feeling a little down after these games just coming up short" — Ron Holland on his recent performance and self-improvement** [00:00](https://www.youtube.com/watch?v=jRB-0ZfAm9I&t=0s)
 
 Ron Holland II: "I am trying to go out there and be me. I kind of been feeling a little down after these games just coming up short and feel like I haven't been giving my team the best effort, the best effort I could give. I got these last two days, Christmas and Christmas Eve, to kind of watch myself on film, film study, and just think about some things and just try to go out there and just be me."
 
@@ -130,7 +148,7 @@ From: [Post Game Press Conference l Ron Holland l Pistons vs  Bulls 12.26.26 #NB
 
 <small>[Clip it](presserclips://clip?v=jRB-0ZfAm9I&t=0&q=1) · [Send to Slack](presserclips://clip?v=jRB-0ZfAm9I&t=0&q=1&slack=1)</small>
 
-**14. Darius Garland — "All five guys at all times are able to score." — Darius Garland on why Memphis is difficult to defend** [10:20](https://www.youtube.com/watch?v=WSM76oRZ9MI&t=620s)
+**16. Darius Garland — "All five guys at all times are able to score." — Darius Garland on why Memphis is difficult to defend** [10:20](https://www.youtube.com/watch?v=WSM76oRZ9MI&t=620s)
 
 Darius Garland: "All five guys at all times are able to score. They know what they are doing at all times, everybody has their own role, and they run a similar thing every play. It is not like a hard scout to necessarily do, but they drill it so often that they are really good at what they do."
 
@@ -475,6 +493,78 @@ Baylor Scheierman: "**Joe**'s feedback is just keep impact winning honestly. Tha
 Baylor Scheierman: "He's been elite. I think he's been elite obviously with his game, but then also just his leadership and continuing to instill confidence into everybody that steps on the court and that's huge for us and we're going to need him to continue to do that for us to be able to go where we need to go."
 
 [https://www.youtube.com/watch?v=IPyoH026z2s&t=192s](https://www.youtube.com/watch?v=IPyoH026z2s&t=192s)
+
+---
+
+## Mitch Johnson on Spurs Strategy Ahead of Sunday Night Game Against the Atlanta Hawks — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=MHK5raMSnmU](https://www.youtube.com/watch?v=MHK5raMSnmU)
+
+_Speakers identified: Mitch Johnson_
+
+**1. Mitch Johnson — "Just see how he progresses day-to-day. With an ankle, sometimes those things can be stubborn." — Victor Wembanyama's recovery from ankle injury is day-to-day** [00:09](https://www.youtube.com/watch?v=MHK5raMSnmU&t=9s)
+
+Mitch Johnson: "Just see how he progresses day-to-day. With an ankle, sometimes those things can be stubborn and sometimes they can shift a little quicker than some other things. So we will see how he wakes up tomorrow and then obviously we play today from day, so see how he wakes up in wherever we go from here."
+
+[https://www.youtube.com/watch?v=MHK5raMSnmU&t=9s](https://www.youtube.com/watch?v=MHK5raMSnmU&t=9s)
+
+<small>[Clip it](presserclips://clip?v=MHK5raMSnmU&t=9&q=1) · [Send to Slack](presserclips://clip?v=MHK5raMSnmU&t=9&q=1&slack=1)</small>
+
+**2. Mitch Johnson — "He is actually on court right now, so we will see how he goes." — Stephen Curry's status after suffering injury against the Spurs** [01:06](https://www.youtube.com/watch?v=MHK5raMSnmU&t=66s)
+
+Mitch Johnson: "He is actually on court right now, so we will see how he goes. I think it is a 50-50, excuse me. He has got hit in that same spot a few times and just know pretty sore."
+
+[https://www.youtube.com/watch?v=MHK5raMSnmU&t=66s](https://www.youtube.com/watch?v=MHK5raMSnmU&t=66s)
+
+<small>[Clip it](presserclips://clip?v=MHK5raMSnmU&t=66&q=2) · [Send to Slack](presserclips://clip?v=MHK5raMSnmU&t=66&q=2&slack=1)</small>
+
+**3. Mitch Johnson — "No, Victor's ankle got hurt in the New York game." — Victor Wembanyama's absence due to ankle injury from New York game** [01:22](https://www.youtube.com/watch?v=MHK5raMSnmU&t=82s)
+
+Mitch Johnson: "No, Victor's ankle got hurt in the New York game."
+
+[https://www.youtube.com/watch?v=MHK5raMSnmU&t=82s](https://www.youtube.com/watch?v=MHK5raMSnmU&t=82s)
+
+<small>[Clip it](presserclips://clip?v=MHK5raMSnmU&t=82&q=3) · [Send to Slack](presserclips://clip?v=MHK5raMSnmU&t=82&q=3&slack=1)</small>
+
+**4. Mitch Johnson — "If that is the case, I hope that it will get policed accordingly and appropriately." — Defending Victor Wembanyama's perimeter game and potential team strategies** [01:35](https://www.youtube.com/watch?v=MHK5raMSnmU&t=95s)
+
+Mitch Johnson: "If that is the case, I hope that it will get policed accordingly and appropriately."
+
+[https://www.youtube.com/watch?v=MHK5raMSnmU&t=95s](https://www.youtube.com/watch?v=MHK5raMSnmU&t=95s)
+
+<small>[Clip it](presserclips://clip?v=MHK5raMSnmU&t=95&q=4) · [Send to Slack](presserclips://clip?v=MHK5raMSnmU&t=95&q=4&slack=1)</small>
+
+**5. Mitch Johnson — "They have continued to answer the bell." — Stephen Curry and Dylan Windler's contributions without Victor Wembanyama** [02:02](https://www.youtube.com/watch?v=MHK5raMSnmU&t=122s)
+
+Mitch Johnson: "They have continued to answer the bell. Obviously Stephen and Dylan's box scores weren't two of their prettier box scores that they have had this year and they have had some pretty good ones. So for those guys to give the competitive effort, for those guys to give the plays and the impact not that shows up always in the top of the box score is something that we need. They are huge pieces to our team and huge parts of what we do in almost every facet of the game and they have continued to grow and find just a multitude of ways to help us win."
+
+[https://www.youtube.com/watch?v=MHK5raMSnmU&t=122s](https://www.youtube.com/watch?v=MHK5raMSnmU&t=122s)
+
+<small>[Clip it](presserclips://clip?v=MHK5raMSnmU&t=122&q=5) · [Send to Slack](presserclips://clip?v=MHK5raMSnmU&t=122&q=5&slack=1)</small>
+
+**6. Mitch Johnson — "He looks like a young man that belongs." — Jakobe Walter's development and role in the rotation** [02:48](https://www.youtube.com/watch?v=MHK5raMSnmU&t=168s)
+
+Mitch Johnson: "I think our feelings towards Jakobe were smart, tough, mature, fearless, skilled. Now how that shows itself in the game, you don't know. Obviously the Clippers game stands out, but I think just his temperament and his disposition and attitude on the court, if you didn't know anything about him, he looks like a young man that belongs. Whether he makes the shot or not, he doesn't look sped up, he doesn't look out of sorts, he doesn't look overwhelmed and I think there is a lot of value in that. My job is to continue to put him in opportunity and space to grow in that while also not overextending him because I think one thing that is a general organizational philosophy and I definitely am a strong believer in it is it is a whole lot easier and quicker that you lose your confidence than you gain it. And so just trying to bring him on incrementally and appropriately and he has done a heck of a job."
+
+[https://www.youtube.com/watch?v=MHK5raMSnmU&t=168s](https://www.youtube.com/watch?v=MHK5raMSnmU&t=168s)
+
+<small>[Clip it](presserclips://clip?v=MHK5raMSnmU&t=168&q=6) · [Send to Slack](presserclips://clip?v=MHK5raMSnmU&t=168&q=6&slack=1)</small>
+
+**7. Mitch Johnson — "I am a fan. He is smart, skilled, extremely talented on both sides of the floor." — Kingston Fleming's progression and development in the NBA** [04:09](https://www.youtube.com/watch?v=MHK5raMSnmU&t=249s)
+
+Mitch Johnson: "I watched him a little bit at Houston as well. Obviously Coach Pop and Coach Sampson are very close and we have actually been fortunate enough to spend a little time with Coach Sampson. So when I found out that there is a kid from San Antonio going there, it peaked my interest even more so. I am a fan. He is smart, skilled, extremely talented on both sides of the floor, very cerebral. Quinn has got him playing a big role for them and he is playing well and helping them win. So they got a good one and cool that he is from San Antonio."
+
+[https://www.youtube.com/watch?v=MHK5raMSnmU&t=249s](https://www.youtube.com/watch?v=MHK5raMSnmU&t=249s)
+
+<small>[Clip it](presserclips://clip?v=MHK5raMSnmU&t=249&q=7) · [Send to Slack](presserclips://clip?v=MHK5raMSnmU&t=249&q=7&slack=1)</small>
+
+**8. Mitch Johnson — "It is great. Being in the youth basketball space for a little bit myself." — Impact of local players like Kingston Fleming on San Antonio basketball** [04:54](https://www.youtube.com/watch?v=MHK5raMSnmU&t=294s)
+
+Mitch Johnson: "It is great. Being in the youth basketball space for a little bit myself, I think a lot of times you think of Houston, Dallas and maybe even Austin. And so for San Antonio to have someone of that caliber who is now done it college in a regional area like University of Houston and now in the NBA and where he got picked and how he is playing to not be inspirational to say the least for all these kids now and the people that are right behind them, if not that, I don't know what would be."
+
+[https://www.youtube.com/watch?v=MHK5raMSnmU&t=294s](https://www.youtube.com/watch?v=MHK5raMSnmU&t=294s)
+
+<small>[Clip it](presserclips://clip?v=MHK5raMSnmU&t=294&q=8) · [Send to Slack](presserclips://clip?v=MHK5raMSnmU&t=294&q=8&slack=1)</small>
 
 ---
 
@@ -863,6 +953,58 @@ Tuomas Iisalo: "He has been incredibly impactful. I think if you look at the on-
 [https://www.youtube.com/watch?v=ZvVkuhOPBp8&t=553s](https://www.youtube.com/watch?v=ZvVkuhOPBp8&t=553s)
 
 <small>[Clip it](presserclips://clip?v=ZvVkuhOPBp8&t=553&q=8) · [Send to Slack](presserclips://clip?v=ZvVkuhOPBp8&t=553&q=8&slack=1)</small>
+
+---
+
+## Mike Woodson wants more from Kings center Maxime Raynaud | NBC Sports California — *Sacramento Kings*
+
+Source: [https://www.youtube.com/watch?v=_I6NBCExMC0](https://www.youtube.com/watch?v=_I6NBCExMC0)
+
+_Speakers identified: Mike Woodson_
+
+**1. Mike Woodson — "I don't think he has the pop that he had last year right now." — Mike Woodson on Maxime Raynaud's development and conditioning** [00:12](https://www.youtube.com/watch?v=_I6NBCExMC0&t=12s)
+
+Mike Woodson: "He is a skilled big guy and I thought last year he really played well and he had the injury and we are slowly trying to get him back. I don't think he has the pop that he had last year right now and that can stem from a conditioning standpoint, but I think he is doing some things that we want done. As all coaches and upper management and ownership, we want more. So we just got to keep pushing him and he has got to keep coming to work and trying to get better."
+
+[https://www.youtube.com/watch?v=_I6NBCExMC0&t=12s](https://www.youtube.com/watch?v=_I6NBCExMC0&t=12s)
+
+**2. Mike Woodson — "there is a chance that you could see Dylan and Max in together versus having Precious." — Mike Woodson on the potential for a Dylan Carlwell and Maxime Raynaud pairing** [01:12](https://www.youtube.com/watch?v=_I6NBCExMC0&t=72s)
+
+Mike Woodson: "It has been a logjam pretty much at the big spot and when teams are playing bigs like tonight, they might go with **Hayes** and **Jackson** and there is a chance that you could see Dylan and Max in together versus having **Precious**. We are going to start **Precious**, but those two guys if they go big for a stint of time then I can use Dylan some alongside Max and that is not a bad combination because I know Max and Dylan will rebound the ball and do some of the dirty work that we need."
+
+[https://www.youtube.com/watch?v=_I6NBCExMC0&t=72s](https://www.youtube.com/watch?v=_I6NBCExMC0&t=72s)
+
+**3. Mike Woodson — "a lot of these teams they play small ball, one big and a guy that can shoot it." — Mike Woodson on the difficulty of managing Dylan Carlwell's minutes** [02:14](https://www.youtube.com/watch?v=_I6NBCExMC0&t=134s)
+
+Mike Woodson: "It is not easy, but again a lot of these teams they play small ball, one big and a guy that can shoot it. And if Max is not giving it to us then I can turn to Dylan and that could happen tonight. I just have to play it, let it unfold and see how it plays out, but I haven't forgotten about Dylan because he does bring energy and he does some dirty work for you that you that you need sometime."
+
+[https://www.youtube.com/watch?v=_I6NBCExMC0&t=134s](https://www.youtube.com/watch?v=_I6NBCExMC0&t=134s)
+
+**4. Mike Woodson — "They are still working through their injury. They won't play today and they will probably be evaluated." — Mike Woodson on injury status for Kegan and Leaky** [02:56](https://www.youtube.com/watch?v=_I6NBCExMC0&t=176s)
+
+Mike Woodson: "They are still working through their injury. They won't play today and they will probably be evaluated some more tomorrow and we will see if we can get them back the next game, but at this point I really don't know yet."
+
+[https://www.youtube.com/watch?v=_I6NBCExMC0&t=176s](https://www.youtube.com/watch?v=_I6NBCExMC0&t=176s)
+
+**5. Mike Woodson — "Move our feet better, be better position from a defensive standpoint in our gaps." — Mike Woodson on the keys to defending without fouling** [03:17](https://www.youtube.com/watch?v=_I6NBCExMC0&t=197s)
+
+Mike Woodson: "Move our feet better, be better position from a defensive standpoint in our gaps when we are in help position, but mainly being able to guard off the bounce because we are getting blown by so easily that when help does come then you have no choice but to foul or try to. My thing is we have to get in position to take more charges too because that will help some and alleviate some of the fouls because we don't have shot blockers on this team."
+
+[https://www.youtube.com/watch?v=_I6NBCExMC0&t=197s](https://www.youtube.com/watch?v=_I6NBCExMC0&t=197s)
+
+**6. Mike Woodson — "I think he is growing into a point guard and I have said it all along." — Mike Woodson on Darius Saycuff's development as a point guard** [04:07](https://www.youtube.com/watch?v=_I6NBCExMC0&t=247s)
+
+Mike Woodson: "I think he is growing into a point guard and I have said it all along. His position is I think the toughest position to play in the NBA because there is really no nights off. Every team has pretty good point guards play and so his matchup is extremely high every night. Offensively it is there, I think he has got to learn time score and situation and how to manage the game better, but he is young, he is in that learning mode and how to include his teammates more."
+
+[https://www.youtube.com/watch?v=_I6NBCExMC0&t=247s](https://www.youtube.com/watch?v=_I6NBCExMC0&t=247s)
+
+**7. Mike Woodson — "What is the process like of learning to develop or to defend at the NBA level and getting better at that part of it?" — Mike Woodson on Emmanuel Sharp's defensive progress** [05:16](https://www.youtube.com/watch?v=_I6NBCExMC0&t=316s)
+
+**Unidentified reporter:** "**Emmanuel Sharp**, it seems like he is made progress, at least in my perspective, less hand checking, more defending with the chest."
+
+**Mike Woodson:** "What is the process like of learning to develop or to defend at the NBA level and getting better at that part of it? It is not easy. Our last two outings the fouls were so lopsided it wasn't even funny and I questioned some of the fouls, but you can't go get them back, what you going to do? I just have to get our players in better position to defend better without fouling and being a help position to help one another when there is a breakdown."
+
+[https://www.youtube.com/watch?v=_I6NBCExMC0&t=316s](https://www.youtube.com/watch?v=_I6NBCExMC0&t=316s)
 
 ---
 

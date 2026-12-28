@@ -1,0 +1,241 @@
+{
+  "video_title": "Chris Finch Pregame Interview With Alan Horton | 12.27.26",
+  "speakers_seen": [
+    "Alan Horton",
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Unidentified reporter",
+        "Chris Finch"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Dante DiVincenzo's return to the Timberwolves rotation",
+      "names_mentioned": [
+        "Dante DiVincenzo"
+      ],
+      "excerpt": "I just told him I loved him. And just watching him go through the journey, so much respect for him.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Coming off the Christmas Day game, about midway through that first quarter, you got Dante DiVincenzo into the game. As he's heading to the scorers table, you kind of pull him aside for a moment. What'd you tell him in that moment?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "I just told him I loved him. And just watching him go through the journey, so much respect for him. I wanted him to go out there and just enjoy it and play free and easy."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 9,
+      "social_post": "Chris Finch on what he told Donte DiVincenzo as he checked into the game after his injury return: I just told him I loved him. I wanted him to go out there and just enjoy it and play free and easy.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses his interaction with Donte DiVincenzo as he returned to the rotation following an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "01:06",
+      "summary_phrase": "Managing Dante DiVincenzo's workload during his injury recovery",
+      "names_mentioned": [
+        "Dante DiVincenzo",
+        "Jaden McDaniels"
+      ],
+      "excerpt": "He probably played a few more minutes than we would ideally like the other day, but we had to.",
+      "quote": "He probably played a few more minutes than we would ideally like the other day, but we had to, given the game and we lost Jaden McDaniels in the middle of it. It's going to be an ongoing process, just monitoring his workload. It's already been mapped out for much of this early return, several weeks now. Up until the All-Star break, we have a pretty rigid schedule for him.",
+      "verbatim_original_language": "",
+      "start_seconds": 66,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Chris Finch says the Timberwolves have a rigid workload schedule mapped out for Donte DiVincenzo that will last until the All Star break as he continues his recovery.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo",
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch explains that Donte DiVincenzo has a strictly managed workload schedule following his injury return.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "01:50",
+      "summary_phrase": "Impact of recurring injuries on team rotation and intensity",
+      "names_mentioned": [
+        "Jaden McDaniels",
+        "Jalen Williams",
+        "Yohan Traore",
+        "Bones Hyland"
+      ],
+      "excerpt": "Guys having to carry more minutes or be more exposed to something on the floor, and intensities might drop.",
+      "quote": "I feel for those guys that have played so many minutes now because their minutes are ticking up. Now they're more exposed to the injury bug. We've seen that happen. Guys having to carry more minutes or be more exposed to something on the floor, and intensities might drop and sharpness might naturally drop. It's to be expected, it's human nature, you got to fight it. But we got to find a way to rally. It was good to see Jaden with a big game the other night. But there's certainly things we got to watch, and no matter who we have available, I got to lengthen the rotation to help these guys in the first line.",
+      "verbatim_original_language": "",
+      "start_seconds": 110,
+      "end_seconds": 155,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Chris Finch admits he needs to lengthen the Timberwolves rotation to protect players from the injury bug as heavy minutes begin to impact the team sharpness and intensity.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries",
+          "coaching decisions"
+        ],
+        "context": "Chris Finch discusses the impact of heavy minutes on player fatigue and his plan to lengthen the rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "02:56",
+      "summary_phrase": "Challenges of integrating players returning from injury",
+      "names_mentioned": [
+        "Jalen Williams",
+        "Yohan Traore",
+        "Bones Hyland"
+      ],
+      "excerpt": "It's kind of unique to our situation right now and can't really make heads or tails of it.",
+      "quote": "It's kind of unique to our situation right now and can't really make heads or tails of it, but I give credit to those guys for trying to come back and play.",
+      "verbatim_original_language": "",
+      "start_seconds": 176,
+      "end_seconds": 188,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Chris Finch on the current state of the Timberwolves roster: It is kind of unique to our situation right now and I cannot really make heads or tails of it.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch comments on the difficulty of integrating players who are returning to the lineup from injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "03:14",
+      "summary_phrase": "Defensive strategy against high-scoring backcourts",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander",
+        "Jared McCain"
+      ],
+      "excerpt": "We feel we have really good point of attack defenders, probably need to give them a little more help.",
+      "quote": "We feel we have really good point of attack defenders, probably need to give them a little more help. Probably need to do some things to try to take those guys scoring out of the game.",
+      "verbatim_original_language": "",
+      "start_seconds": 194,
+      "end_seconds": 208,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch says the Timberwolves need to provide more help to their point of attack defenders to better contain high scoring backcourts.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch addresses the need to improve defensive support for his point of attack defenders.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "03:36",
+      "summary_phrase": "Defensive focus on Stephen Curry and the Warriors",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Lauri Markkanen"
+      ],
+      "excerpt": "Always Steph Curry when you play these guys, not just his shot making but the way he distorts.",
+      "quote": "Always Steph Curry when you play these guys, not just his shot making but the way he distorts the floor, the easy baskets he's able to get for himself and his teammates. And then Lauri Markkanen, he's been a great addition for them, gives them physical size, gives them another focal point to their offense when Steph leaves the floor. He's become an X-factor, when he plays well they usually win.",
+      "verbatim_original_language": "",
+      "start_seconds": 216,
+      "end_seconds": 243,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch on the challenge of facing the Warriors: Steph Curry distorts the floor, but Lauri Markkanen has become an X factor for them. When he plays well they usually win.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry",
+          "Lauri Markkanen"
+        ],
+        "teams": [
+          "MIN",
+          "GSW",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the defensive challenges posed by Stephen Curry and Lauri Markkanen when preparing to face the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "k5_gHzvb0Nc",
+  "url": "https://www.youtube.com/watch?v=k5_gHzvb0Nc",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-28T01:09:32Z",
+  "duration_seconds": 256,
+  "processed_at": "2026-12-28T01:26:13Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}

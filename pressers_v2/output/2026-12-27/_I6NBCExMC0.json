@@ -1,0 +1,274 @@
+{
+  "video_title": "Mike Woodson wants more from Kings center Maxime Raynaud | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:12",
+      "summary_phrase": "Mike Woodson on Maxime Raynaud's development and conditioning",
+      "names_mentioned": [
+        "Maxime Raynaud"
+      ],
+      "excerpt": "I don't think he has the pop that he had last year right now.",
+      "quote": "He is a skilled big guy and I thought last year he really played well and he had the injury and we are slowly trying to get him back. I don't think he has the pop that he had last year right now and that can stem from a conditioning standpoint, but I think he is doing some things that we want done. As all coaches and upper management and ownership, we want more. So we just got to keep pushing him and he has got to keep coming to work and trying to get better.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mike Woodson says Maxime Raynaud is still working his way back from injury and lacks the pop he had last season. Woodson adds that while he is doing some things well, the team wants more from him moving forward.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Maxime Raynaud"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Head coach Mike Woodson discusses the conditioning and injury recovery process of center Maxime Raynaud.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:12",
+      "summary_phrase": "Mike Woodson on the potential for a Dylan Carlwell and Maxime Raynaud pairing",
+      "names_mentioned": [
+        "Dylan Carlwell",
+        "Maxime Raynaud",
+        "Hayes",
+        "Jackson",
+        "Precious"
+      ],
+      "excerpt": "there is a chance that you could see Dylan and Max in together versus having Precious.",
+      "quote": "It has been a logjam pretty much at the big spot and when teams are playing bigs like tonight, they might go with Hayes and Jackson and there is a chance that you could see Dylan and Max in together versus having Precious. We are going to start Precious, but those two guys if they go big for a stint of time then I can use Dylan some alongside Max and that is not a bad combination because I know Max and Dylan will rebound the ball and do some of the dirty work that we need.",
+      "text_blocks": [],
+      "start_seconds": 72,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson is considering playing Dylan Carlwell and Maxime Raynaud together in certain matchups to help with rebounding and dirty work, though Precious will remain the starter for now.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan Carlwell",
+          "Maxime Raynaud",
+          "Precious Achiuwa"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson explains potential lineup combinations involving Dylan Carlwell and Maxime Raynaud depending on the opponent's size.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:14",
+      "summary_phrase": "Mike Woodson on the difficulty of managing Dylan Carlwell's minutes",
+      "names_mentioned": [
+        "Dylan Carlwell"
+      ],
+      "excerpt": "a lot of these teams they play small ball, one big and a guy that can shoot it.",
+      "quote": "It is not easy, but again a lot of these teams they play small ball, one big and a guy that can shoot it. And if Max is not giving it to us then I can turn to Dylan and that could happen tonight. I just have to play it, let it unfold and see how it plays out, but I haven't forgotten about Dylan because he does bring energy and he does some dirty work for you that you that you need sometime.",
+      "text_blocks": [],
+      "start_seconds": 134,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson admits managing Dylan Carlwell's minutes is difficult due to the prevalence of small ball lineups across the league, but insists he has not forgotten about the energy Carlwell brings.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan Carlwell",
+          "Maxime Raynaud"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson addresses the challenge of managing playing time for Dylan Carlwell given the team's rotation needs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:56",
+      "summary_phrase": "Mike Woodson on injury status for Kegan and Leaky",
+      "names_mentioned": [
+        "Kegan",
+        "Leaky"
+      ],
+      "excerpt": "They are still working through their injury. They won't play today and they will probably be evaluated.",
+      "quote": "They are still working through their injury. They won't play today and they will probably be evaluated some more tomorrow and we will see if we can get them back the next game, but at this point I really don't know yet.",
+      "text_blocks": [],
+      "start_seconds": 176,
+      "end_seconds": 192,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "Mike Woodson confirms Kegan and Leaky will remain out today as they continue to work through injuries. They will be re-evaluated tomorrow to see if they can return for the next game.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kegan",
+          "Leaky"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mike Woodson provides an injury update on Kegan and Leaky, confirming they will not play in the upcoming game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Woodson",
+      "timestamp": "03:17",
+      "summary_phrase": "Mike Woodson on the keys to defending without fouling",
+      "names_mentioned": [],
+      "excerpt": "Move our feet better, be better position from a defensive standpoint in our gaps.",
+      "quote": "Move our feet better, be better position from a defensive standpoint in our gaps when we are in help position, but mainly being able to guard off the bounce because we are getting blown by so easily that when help does come then you have no choice but to foul or try to. My thing is we have to get in position to take more charges too because that will help some and alleviate some of the fouls because we don't have shot blockers on this team.",
+      "text_blocks": [],
+      "start_seconds": 197,
+      "end_seconds": 230,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson says the key to reducing fouls is moving their feet better and taking more charges, noting that the team lacks shot blockers and is getting blown by too easily on the perimeter.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson explains the defensive adjustments needed to reduce team foul trouble.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mike Woodson",
+      "timestamp": "04:07",
+      "summary_phrase": "Mike Woodson on Darius Saycuff's development as a point guard",
+      "names_mentioned": [
+        "Darius Saycuff"
+      ],
+      "excerpt": "I think he is growing into a point guard and I have said it all along.",
+      "quote": "I think he is growing into a point guard and I have said it all along. His position is I think the toughest position to play in the NBA because there is really no nights off. Every team has pretty good point guards play and so his matchup is extremely high every night. Offensively it is there, I think he has got to learn time score and situation and how to manage the game better, but he is young, he is in that learning mode and how to include his teammates more.",
+      "text_blocks": [],
+      "start_seconds": 247,
+      "end_seconds": 282,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mike Woodson says Darius Saycuff is growing as a point guard but needs to improve his management of time, score, and situation. Woodson calls the position the toughest in the NBA.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Saycuff"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson evaluates the growth and development of Darius Saycuff at the point guard position.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mike Woodson",
+      "timestamp": "05:16",
+      "summary_phrase": "Mike Woodson on Emmanuel Sharp's defensive progress",
+      "names_mentioned": [
+        "Emmanuel Sharp"
+      ],
+      "excerpt": "What is the process like of learning to develop or to defend at the NBA level and getting better at that part of it?",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Emmanuel Sharp, it seems like he is made progress, at least in my perspective, less hand checking, more defending with the chest."
+        },
+        {
+          "speaker": "Mike Woodson",
+          "text": "What is the process like of learning to develop or to defend at the NBA level and getting better at that part of it? It is not easy. Our last two outings the fouls were so lopsided it wasn't even funny and I questioned some of the fouls, but you can't go get them back, what you going to do? I just have to get our players in better position to defend better without fouling and being a help position to help one another when there is a breakdown."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Mike Woodson"
+      ],
+      "reporter_split": true,
+      "start_seconds": 316,
+      "end_seconds": 359,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Woodson on the team's recent foul trouble: The fouls were so lopsided it was not even funny. He says the focus remains on getting players into better defensive positions to avoid reaching.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Emmanuel Sharp"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the difficulty of teaching NBA-level defense and reducing fouls following a question about Emmanuel Sharp.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "_I6NBCExMC0",
+  "url": "https://www.youtube.com/watch?v=_I6NBCExMC0",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-27T22:48:44Z",
+  "duration_seconds": 421,
+  "processed_at": "2026-12-28T01:26:29Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
