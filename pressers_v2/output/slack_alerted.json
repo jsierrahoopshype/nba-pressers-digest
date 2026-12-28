@@ -2915,6 +2915,38 @@
   }
  },
  "pending": {
+  "5HlZESL1y8o": {
+   "channel": "Brooklyn Nets",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-28",
+   "is_one_off": false,
+   "queued_at": "2026-12-28T02:18:10Z",
+   "run_id": "2026-12-28-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-28",
+   "speaker": "Jordi Fernández",
+   "title": "Jordi Fernández Postgame Press Conference vs. New York",
+   "top_quote": "It is a lot of mental breakdowns on both ends of the floor. I remember a few of them and it does not matter who is the whole group, everybody had their share on making mistakes. Mistakes happen but you cannot compile so you have to put your mind into the game on both ends of the floor. I call a timeout, the play is not even set up, we turn it over and then we turn it over again. Everything came in bunches. Can you make a mistake? Yes, but when your teammate made just one, you cannot go and make not make another one. So that is just a basic rule of runs in this game.",
+   "video_id": "5HlZESL1y8o"
+  },
+  "Gt9tqj7xxhQ": {
+   "channel": "Cleveland Cavaliers",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-28",
+   "is_one_off": false,
+   "queued_at": "2026-12-28T02:18:10Z",
+   "run_id": "2026-12-28-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-28",
+   "speaker": "Kenny Atkinson",
+   "title": "Cavs vs Wizards | Kenny Atkinson Post Game | 12.27.2026",
+   "top_quote": "One thing I'm pleased about, I feel like we're stacking defensive efforts, right? It's not sporadic, starting to get some consistency with our defense. But we got to push back to 500 before we start talking that we've really turned the corner, I think.",
+   "video_id": "Gt9tqj7xxhQ"
+  },
   "JEUGmb6fwD4": {
    "channel": "Oklahoma City Thunder",
    "clip_count": 8,
@@ -2978,6 +3010,38 @@
    "title": "Mike Woodson wants more from Kings center Maxime Raynaud | NBC Sports California",
    "top_quote": "He is a skilled big guy and I thought last year he really played well and he had the injury and we are slowly trying to get him back. I don't think he has the pop that he had last year right now and that can stem from a conditioning standpoint, but I think he is doing some things that we want done. As all coaches and upper management and ownership, we want more. So we just got to keep pushing him and he has got to keep coming to work and trying to get better.",
    "video_id": "_I6NBCExMC0"
+  },
+  "bTh0ShO9FCw": {
+   "channel": "Orlando Magic",
+   "clip_count": 13,
+   "content_type": "presser",
+   "date": "2026-12-28",
+   "is_one_off": false,
+   "queued_at": "2026-12-28T02:18:10Z",
+   "run_id": "2026-12-28-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-28",
+   "speaker": "Coach Sweeney",
+   "title": "POSTGAME SOUND: MILWAUKEE BUCKS VS. ORLANDO MAGIC | COACH SWEENEY, ANTHONY BLACK & KEVIN PORTER JR.",
+   "top_quote": "I thought we did a good job from start to finish with some of the things that we knew were going to be important against Milwaukee. Our on-ball defense, whether it be in pick-and-rolls or closing out or individual isolation defense, I thought we were excellent there. We knew it was going to be really important to do a good job making it tough on Hero and Rollins, and those guys are real talented. So, I thought we did a great job. Jaylen off the rip did a great job defensively there. Wendell throughout the night, the two blocks, but the rebounding, the effort, the communication, the positioning, he was phenomenal again. And then across the board, I thought those two guys started us off and everybody followed their lead.",
+   "video_id": "bTh0ShO9FCw"
+  },
+  "iIjZcjD2u6A": {
+   "channel": "Milwaukee Bucks",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-28",
+   "is_one_off": false,
+   "queued_at": "2026-12-28T02:18:10Z",
+   "run_id": "2026-12-28-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-28",
+   "speaker": "Taylor Jenkins",
+   "title": "Taylor Jenkins Postgame Press Conference | 12.27.26",
+   "top_quote": "The number one thing is developing our culture. The results need to be a byproduct of that for sure. Regardless of the results, I believe, and I think our guys know, how we want to play, how our culture feeds into the identity we're trying to create. Defensive activity, defensive togetherness, the discipline nature we got to have. Offensively, playing together with our body movement and ball movement when the ball is touching the paint and getting spread out and we got multiple guys tagging up and crashing, that's a byproduct of our culture and our togetherness.",
+   "video_id": "iIjZcjD2u6A"
   },
   "k5_gHzvb0Nc": {
    "channel": "Minnesota Timberwolves",

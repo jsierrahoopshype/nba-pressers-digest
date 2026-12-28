@@ -1,0 +1,213 @@
+{
+  "video_title": "Cavs vs Wizards | Kenny Atkinson Post Game | 12.27.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:19",
+      "summary_phrase": "Kenny Atkinson on the team's defensive consistency and effort",
+      "names_mentioned": [],
+      "excerpt": "I feel like we're stacking defensive efforts, right? It's not sporadic, starting to get some consistency with our defense.",
+      "quote": "One thing I'm pleased about, I feel like we're stacking defensive efforts, right? It's not sporadic, starting to get some consistency with our defense. But we got to push back to 500 before we start talking that we've really turned the corner, I think.",
+      "verbatim_original_language": "",
+      "start_seconds": 19,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavs are finally stacking defensive efforts but notes they need to get back to 500 before they can claim they have truly turned the corner.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the team's recent defensive consistency following their game against the Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:43",
+      "summary_phrase": "Kenny Atkinson on the team's rim protection and defensive philosophy",
+      "names_mentioned": [],
+      "excerpt": "We continuously protected our rim. We're not giving up easy ones.",
+      "quote": "Just that we continuously protected our rim. We got guys that are going, we're not giving up easy ones. We're obviously giving up some threes and they hit some threes, but we got to keep selling out to protect that paint, protect that rim. That's our strength. Like I said, we're going to give up some threes, but I think we got out and contested well.",
+      "verbatim_original_language": "",
+      "start_seconds": 43,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson on the Cavs defensive philosophy: We are going to give up some threes, but we have to keep selling out to protect the paint and the rim. That is our strength.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson explains the team's defensive strategy of prioritizing rim protection despite allowing three-point attempts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:40",
+      "summary_phrase": "Kenny Atkinson on the defensive adjustments against Anthony Davis",
+      "names_mentioned": [
+        "Anthony Davis"
+      ],
+      "excerpt": "We tried to get under him a little bit. I think if you give Anthony Davis space.",
+      "quote": "We tried to get under him a little bit. I think if you give Anthony Davis space, he's got that pull-up and then he gets you up in the air and gets you going, you start fouling him. So I think we closed his space better, got up into him more, didn't let him get those easy ones off.",
+      "verbatim_original_language": "",
+      "start_seconds": 100,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson on the defensive plan against Anthony Davis: We tried to get under him. If you give him space, he gets you up in the air and starts drawing fouls. We closed his space better tonight.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anthony Davis"
+        ],
+        "teams": [
+          "CLE",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson describes the defensive adjustments made to limit Anthony Davis by closing his space.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:15",
+      "summary_phrase": "Kenny Atkinson on the importance of rest for offensive flow",
+      "names_mentioned": [],
+      "excerpt": "That's called having four days off. We were fresh, fresh legs, we got it out there.",
+      "quote": "That's called having four days off. We were fresh, fresh legs, we got it out there, we kicked it ahead. We had a stretch there in the first half where we weren't kicking it ahead, but when we do that, we get our rim seals, it gets our whole offense going, so that was a big key tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 135,
+      "end_seconds": 157,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson credits the Cavs offensive flow to having four days of rest: We were fresh, we had fresh legs, and we were able to kick it ahead.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson credits the team's offensive flow to having fresh legs after four days of rest.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:45",
+      "summary_phrase": "Kenny Atkinson on the chemistry between Darius Garland and Donovan Mitchell",
+      "names_mentioned": [
+        "Darius Garland",
+        "Donovan Mitchell"
+      ],
+      "excerpt": "Since day one, they're intellectually on the same page, basketball-wise.",
+      "quote": "Since day one, they're intellectually on the same page, basketball-wise. They get it when you have two players that smart, and obviously Donovan has done a good job educating Darius on how we play since he got here, but those guys are connected because they're so smart about the game.",
+      "verbatim_original_language": "",
+      "start_seconds": 165,
+      "end_seconds": 184,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Kenny Atkinson on the chemistry between Donovan Mitchell and Darius Garland: They are intellectually on the same page. Those guys are connected because they are so smart about the game.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Garland",
+          "Donovan Mitchell"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kenny Atkinson praises the basketball intelligence and chemistry between Darius Garland and Donovan Mitchell.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:17",
+      "summary_phrase": "Kenny Atkinson on the team's defensive performance and pick-and-roll coverage",
+      "names_mentioned": [
+        "Chuck Taylor",
+        "Darius Garland",
+        "Donovan Mitchell",
+        "Evan Mobley"
+      ],
+      "excerpt": "I thought both our bigs, Evan and JA, even TB were great in the pick and roll.",
+      "quote": "I thought both our bigs, Evan and JA, even TB were great in the pick and roll, just playing the cat and mouse game, making it hard, still keeping the roller from getting behind them. Not easy with Trey because he manipulates the pick and roll so well, so they did a great job.",
+      "verbatim_original_language": "",
+      "start_seconds": 197,
+      "end_seconds": 218,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson praises his bigs for their pick and roll coverage: Evan, JA, and TB were great at playing the cat and mouse game and keeping the roller from getting behind them.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley",
+          "Jarrett Allen",
+          "Tristan Thompson"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson commends his big men for their execution in pick-and-roll coverage against the opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "Gt9tqj7xxhQ",
+  "url": "https://www.youtube.com/watch?v=Gt9tqj7xxhQ",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-28T01:41:21Z",
+  "duration_seconds": 251,
+  "processed_at": "2026-12-28T02:18:09Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}

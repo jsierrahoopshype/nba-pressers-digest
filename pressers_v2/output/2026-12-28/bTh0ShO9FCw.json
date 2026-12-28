@@ -1,0 +1,430 @@
+{
+  "video_title": "POSTGAME SOUND: MILWAUKEE BUCKS VS. ORLANDO MAGIC | COACH SWEENEY, ANTHONY BLACK & KEVIN PORTER JR.",
+  "speakers_seen": [
+    "Coach Sweeney",
+    "Anthony Black",
+    "Kevin Porter Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:13",
+      "summary_phrase": "Coach Sweeney on Orlando's defensive effort against Milwaukee",
+      "names_mentioned": [
+        "Hero",
+        "Rollins"
+      ],
+      "excerpt": "We knew it was going to be really important to do a good job making it tough on Hero and Rollins.",
+      "quote": "I thought we did a good job from start to finish with some of the things that we knew were going to be important against Milwaukee. Our on-ball defense, whether it be in pick-and-rolls or closing out or individual isolation defense, I thought we were excellent there. We knew it was going to be really important to do a good job making it tough on Hero and Rollins, and those guys are real talented. So, I thought we did a great job. Jaylen off the rip did a great job defensively there. Wendell throughout the night, the two blocks, but the rebounding, the effort, the communication, the positioning, he was phenomenal again. And then across the board, I thought those two guys started us off and everybody followed their lead.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 63,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney praised the Magic defensive effort against Milwaukee, highlighting the team's on-ball defense and communication throughout the night.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney discusses the team defensive performance against the Milwaukee Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:56",
+      "summary_phrase": "Coach Sweeney on Jalen Suggs' defensive impact",
+      "names_mentioned": [
+        "Jalen Suggs"
+      ],
+      "excerpt": "His positive energy is really important for us as a team.",
+      "quote": "For us, his positive energy is really important for us as a team. I think he, from the jump, was locked in with what the game plan was. And then he's got individual talent on the defensive end, and those two things combined led him to be in the right spot a lot. Then his talent and his instincts got to take over.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on Jalen Suggs' impact: He was locked in with the game plan from the jump, and his talent and instincts took over.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Suggs"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney praises Jalen Suggs for his defensive energy and execution of the game plan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:27",
+      "summary_phrase": "Coach Sweeney on Kevin Porter Jr.'s offensive aggression",
+      "names_mentioned": [
+        "Kevin Porter Jr.",
+        "Josh Broghammer",
+        "Shannon"
+      ],
+      "excerpt": "He was aggressive with balance tonight and we know how talented he is.",
+      "quote": "He was aggressive with balance tonight and we know how talented he is. I think Josh Broghammer and Shannon have done a really good job trying to help him get integrated into the system and understand how we want to play and where he can fit. He did a great job tonight. He got dinged up last night and so for him to come back, one, shows how tough he is and two, did a great job with executing and attacking.",
+      "text_blocks": [],
+      "start_seconds": 87,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on Kevin Porter Jr.: It shows how tough he is to play through being dinged up, and he did a great job executing and attacking tonight.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kevin Porter Jr."
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney discusses Kevin Porter Jr. playing through an injury and his offensive aggression.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Coach Sweeney",
+      "timestamp": "02:44",
+      "summary_phrase": "Coach Sweeney on Dez Wells' performance",
+      "names_mentioned": [
+        "Dez Wells"
+      ],
+      "excerpt": "The start and the finish of quarters is a mark of who you are as a team.",
+      "quote": "The start and the finish of quarters is a mark of who you are as a team. And so the players are taking pride in that. I thought Dez really did a good job of getting everybody ready to go. Plus 34 on the night, but he started the third quarter on both ends the way we needed. You got that early steal, knocked down some shots and gave us a big lift and really helped us stretch that lead. So, anytime we can come out of halftime with our foot on the gas, it's big for us and tonight was no different.",
+      "text_blocks": [],
+      "start_seconds": 164,
+      "end_seconds": 204,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on the team's focus: The start and the finish of quarters is a mark of who you are as a team, and the players are taking pride in that.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dez Wells"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney highlights Dez Wells for his impact at the start of the third quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Anthony Black",
+      "timestamp": "04:18",
+      "summary_phrase": "Anthony Black on the team's defensive effort",
+      "names_mentioned": [
+        "Jalen Suggs",
+        "Dez Wells"
+      ],
+      "excerpt": "We knew we had to have good energy starting with guarding the ball.",
+      "quote": "Just our effort, playing on the second night of a back-to-back. We knew we had to have good energy starting with guarding the ball. I think Jalen and Dez did a good job setting the tone, and then all game it was just a lot of energy on the defensive end.",
+      "text_blocks": [],
+      "start_seconds": 258,
+      "end_seconds": 278,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Anthony Black on the defensive effort: We knew we had to have good energy starting with guarding the ball on the second night of a back-to-back.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Suggs",
+          "Dez Wells"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Anthony Black reflects on the team defensive effort during a back-to-back game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Anthony Black",
+      "timestamp": "04:42",
+      "summary_phrase": "Anthony Black on Kevin Porter Jr.'s play",
+      "names_mentioned": [
+        "Kevin Porter Jr."
+      ],
+      "excerpt": "He lived in the paint, it looked super easy for him.",
+      "quote": "He played great. He got downhill at will, got to the free throw line, made good passes. Yeah, he just lived in the paint. It looked super easy for him, and we just tell him to keep being downhill.",
+      "text_blocks": [],
+      "start_seconds": 282,
+      "end_seconds": 297,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Anthony Black on Kevin Porter Jr.: He lived in the paint tonight. It looked super easy for him, and we just tell him to keep being downhill.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevin Porter Jr."
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Anthony Black comments on Kevin Porter Jr. aggressive play in the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Anthony Black",
+      "timestamp": "05:30",
+      "summary_phrase": "Anthony Black on the infectious nature of defensive plays",
+      "names_mentioned": [
+        "Jalen Suggs",
+        "Dez Wells"
+      ],
+      "excerpt": "As a guard, when you see the next guard sitting down, causing havoc on the ball.",
+      "quote": "Super infectious. Like I said, we know defense is kind of our calling card. As a guard, when you see the next guard sitting down, causing havoc on the ball, it kind of just instills you and the rest of the defense to pick your energy up and try to turn defensive stops into run-outs and transition points.",
+      "text_blocks": [],
+      "start_seconds": 330,
+      "end_seconds": 352,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Anthony Black on the team's defensive intensity: When you see the next guard sitting down and causing havoc on the ball, it instills the rest of the defense to pick up their energy.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Anthony Black explains how defensive stops fuel the team energy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Anthony Black",
+      "timestamp": "06:10",
+      "summary_phrase": "Anthony Black on the team's home-court identity",
+      "names_mentioned": [],
+      "excerpt": "We definitely wanted to change that and I think today was a very important win for us.",
+      "quote": "Coming in, I knew what was home versus away. We were better at away games than versus home games, so coming in here, we definitely wanted to change that. I think today was a very important win for us to start the streak at home, and we'll take care of away, but we really want to change the energy in this building and really protect home. So, it was a big win tonight.",
+      "text_blocks": [],
+      "start_seconds": 370,
+      "end_seconds": 398,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Anthony Black on the Magic's home court: We were better away than at home, so we definitely wanted to change that. It was a very important win for us to start the streak at home.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Anthony Black discusses the team goal of improving their home-court performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "07:00",
+      "summary_phrase": "Kevin Porter Jr. on playing against his former team",
+      "names_mentioned": [],
+      "excerpt": "As the game goes, I really was just focused on the win.",
+      "quote": "Probably going into it, of course, but as the game goes, I really was just focused on the win. Doesn't matter who's over there. Every game is about us, so yeah, first two minutes of course, but after that, I just wanted to flow and be impactful out there to win the game.",
+      "text_blocks": [],
+      "start_seconds": 420,
+      "end_seconds": 440,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Kevin Porter Jr. on facing his former team: It was just focused on the win. Doesn't matter who is over there. Every game is about us.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kevin Porter Jr. describes his mindset while playing against his former team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "07:27",
+      "summary_phrase": "Kevin Porter Jr. on the team's paint-scoring strategy",
+      "names_mentioned": [],
+      "excerpt": "We're getting good looks and we can't stop being aggressive, especially with good looks.",
+      "quote": "That was the game plan. We're getting good looks and we can't stop being aggressive, especially with good looks. They're going to fall. We see it every day in practice and every other game, so we had to continue to shoot them and they started falling a little bit and then the lead grew.",
+      "text_blocks": [],
+      "start_seconds": 447,
+      "end_seconds": 468,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kevin Porter Jr. on the offensive game plan: We're getting good looks and we can't stop being aggressive. We see it every day in practice, so we had to continue to shoot them.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Kevin Porter Jr. explains the team strategy of maintaining offensive aggression.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "07:50",
+      "summary_phrase": "Kevin Porter Jr. on Coach Sweeney's impact",
+      "names_mentioned": [
+        "Sweeney"
+      ],
+      "excerpt": "He comes in every time, very tenacious, and if there's adjustments, he know what adjustments to make.",
+      "quote": "Sweeney, he comes in every time, very tenacious, and if there's adjustments, he know what adjustments to make. But he's very direct with our energy and how we need to come out, especially after half, at the start of game, but especially third quarter. And I think we've been responding well to it and not playing score, not playing the game, but keeping it about just us and playing the right way and keep building our identity. So, I think the third quarters has been good, has been big for us.",
+      "text_blocks": [],
+      "start_seconds": 470,
+      "end_seconds": 505,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kevin Porter Jr. on Coach Sweeney: He is very direct with our energy and how we need to come out, especially after half. We have been responding well to it.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Coach Sweeney"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kevin Porter Jr. discusses how the team responds to Coach Sweeney adjustments.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "08:37",
+      "summary_phrase": "Kevin Porter Jr. on the team's defensive identity",
+      "names_mentioned": [
+        "Sweeney"
+      ],
+      "excerpt": "I think that is the number one thing that Sweeney wants, just our identity concepts.",
+      "quote": "I think that is the number one thing that Sweeney wants, just our identity concepts, our defensive concepts, to be sharp, us moving on one string, especially on defense. Offense, we want our defense to be our offense, and he just wants us to be in an attack mode offensively. So defensively is where we really want to wear teams down and win games.",
+      "text_blocks": [],
+      "start_seconds": 517,
+      "end_seconds": 542,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kevin Porter Jr. on the team's identity: We want our defense to be our offense. Defensively is where we really want to wear teams down and win games.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Coach Sweeney"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Kevin Porter Jr. outlines the defensive identity Coach Sweeney wants for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "09:17",
+      "summary_phrase": "Kevin Porter Jr. on his role in creating offense",
+      "names_mentioned": [],
+      "excerpt": "I come in wanting to be that player and I think that stretch showed why I'm here.",
+      "quote": "I think that's why it was a good fit. When in moments of games get stagnant and you need a player to get us organized, I come in wanting to be that player and I think that stretch showed why I'm here and controlling the game and giving us some energy when it's kind of loopy out there. But yeah, that was a good second quarter run. It was an individual run, but it was for the team. It helped us, so I'm excited to be out there and get some rhythm, especially against my old team.",
+      "text_blocks": [],
+      "start_seconds": 557,
+      "end_seconds": 594,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kevin Porter Jr. on his role: When games get stagnant and you need a player to get us organized, I come in wanting to be that player.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kevin Porter Jr. discusses his role in organizing the offense and finding rhythm against his former team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "bTh0ShO9FCw",
+  "url": "https://www.youtube.com/watch?v=bTh0ShO9FCw",
+  "channel_team": "Orlando Magic",
+  "published": "2026-12-28T01:53:55Z",
+  "duration_seconds": 621,
+  "processed_at": "2026-12-28T02:18:07Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}

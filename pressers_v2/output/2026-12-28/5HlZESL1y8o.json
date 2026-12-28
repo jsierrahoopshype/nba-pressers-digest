@@ -1,0 +1,162 @@
+{
+  "video_title": "Jordi Fernández Postgame Press Conference vs. New York",
+  "speakers_seen": [
+    "Jordi Fernández"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordi Fernández",
+      "timestamp": "00:13",
+      "summary_phrase": "Jordi Fernández on the team's mental breakdowns and turnovers",
+      "names_mentioned": [],
+      "excerpt": "mistakes happen but you cannot compile so you have to put your mind into the game",
+      "quote": "It is a lot of mental breakdowns on both ends of the floor. I remember a few of them and it does not matter who is the whole group, everybody had their share on making mistakes. Mistakes happen but you cannot compile so you have to put your mind into the game on both ends of the floor. I call a timeout, the play is not even set up, we turn it over and then we turn it over again. Everything came in bunches. Can you make a mistake? Yes, but when your teammate made just one, you cannot go and make not make another one. So that is just a basic rule of runs in this game.",
+      "start_seconds": 13,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jordi Fernandez on the Nets mental lapses against New York: It is a lot of mental breakdowns on both ends of the floor. Everything came in bunches. You cannot go and make another mistake when your teammate just made one.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez discusses the team's mental errors and turnovers during the postgame press conference following the loss to the New York Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordi Fernández",
+      "timestamp": "01:21",
+      "summary_phrase": "Jordi Fernández on inconsistent officiating and ball pressure",
+      "names_mentioned": [],
+      "excerpt": "when that is it changes constantly it is really hard to understand what game you are playing",
+      "quote": "I thought there was a lot of hands and a lot of not freedom of movement when my player gets rerouted from his path and it affects the speed, balance and rhythm. It is tough when you get pushed on ball pressure and if it is called both ways the same way, it is completely understandable because there is that criteria. But when that is it changes constantly it is really hard to understand what game you are playing and how you coach that game. It is when it gets frustrating.",
+      "start_seconds": 81,
+      "end_seconds": 116,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Jordi Fernandez expressed frustration with the officiating consistency: When that criteria changes constantly it is really hard to understand what game you are playing and how you coach that game.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez expresses frustration regarding inconsistent officiating and the lack of freedom of movement for his players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordi Fernández",
+      "timestamp": "02:14",
+      "summary_phrase": "Jordi Fernández on free throw disparity and officiating",
+      "names_mentioned": [],
+      "excerpt": "if a game is called in a way that there is a lot of contact allowed love it",
+      "quote": "If a game is called in a way that there is a lot of contact allowed, love it. If they are going to call every single contact and grab, then I am fine. But I just do not find it that it has been today is an example. Other games, obviously we have had a lot of free throw disparity today. It was pretty equal the free throw attempts, but I thought that our freedom of movement was we did not have any.",
+      "start_seconds": 134,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordi Fernandez on the officiating tonight: If a game is called in a way that there is a lot of contact allowed, love it. If they are going to call every single contact and grab, then I am fine. But I just do not find it that it has been.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez comments on the officiating criteria and the lack of freedom of movement experienced by his team during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordi Fernández",
+      "timestamp": "03:21",
+      "summary_phrase": "Jordi Fernández on bench production and player rotation",
+      "names_mentioned": [],
+      "excerpt": "I roll with those guys, they brought us back in if it would have been even closer",
+      "quote": "When the stars have had a tough go and then those guys of the bench bring it back, I do not know. You put yourself in my situation and those guys bring it back, you would take them out for two games two minutes of the game where they are just making shots and the stars are sitting down and probably thinking that it is over. I roll with those guys, they brought us back in. If it would have been even closer, they would have stayed in and I do not mean actually the guys on the bench were cheering for them and they wanted them to win the game.",
+      "start_seconds": 201,
+      "end_seconds": 244,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Jordi Fernandez explains his decision to stick with the bench players: I roll with those guys, they brought us back in. If it would have been even closer, they would have stayed in.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jordi Fernandez explains his decision to keep bench players in the game when they performed well during a comeback attempt.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordi Fernández",
+      "timestamp": "04:33",
+      "summary_phrase": "Jordi Fernández on shooting struggles and team improvement",
+      "names_mentioned": [],
+      "excerpt": "we are trying to see how we can improve game by game how we can touch the pain",
+      "quote": "It is hard to right now as you are working and getting better. We shot 38% from three, we turned it over a lot more in the second half and in a perfect world you do not turn it over, you finish without the rim, you get to the free throw line, you make threes. But we are not there yet. So we are trying to see how we can improve game by game, how we can touch the pain, how we can, you know, create all those quality shots.",
+      "start_seconds": 273,
+      "end_seconds": 308,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordi Fernandez on the Nets current progress: In a perfect world you do not turn it over, you finish at the rim, you get to the free throw line, you make threes. But we are not there yet.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez reflects on the team's shooting performance and areas for improvement after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "5HlZESL1y8o",
+  "url": "https://www.youtube.com/watch?v=5HlZESL1y8o",
+  "channel_team": "Brooklyn Nets",
+  "published": "2026-12-28T02:12:39Z",
+  "duration_seconds": 332,
+  "processed_at": "2026-12-28T02:17:57Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false,
+  "third_party": true
+}

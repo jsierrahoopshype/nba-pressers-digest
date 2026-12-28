@@ -22,15 +22,129 @@ From: [Nikola Topić on Playing Together \| Postgame Media \| December 27, 2026]
 
 <small>[Clip it](presserclips://clip?v=Nhp_2UaHtns&t=47&q=2) · [Send to Slack](presserclips://clip?v=Nhp_2UaHtns&t=47&q=2&slack=1)</small>
 
-**3. Mark Daigneault — "If you work that hard on the glass and you screen like that, I'm never going to tell you not to shoot." — Addressing Hart's shot selection and rebounding** [03:48](https://www.youtube.com/watch?v=tZUeShwQp_U&t=228s)
+**3. Anthony Black — "We definitely wanted to change that and I think today was a very important win for us." — Anthony Black on the team's home-court identity** [06:10](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
 
-Mark Daigneault: "I was having breakfast with him yesterday and we were talking about **Hart**'s three against Minnesota and I was like, if you work that hard on the glass and you screen like that, I'm never going to tell you not to shoot those shots. And he said, well, I'm going to shoot one tomorrow then. And I said, well, that's fine, as long as you rebound and screen you could shoot one. And then he took three, so I think we're going to have to reel that back in."
+Anthony Black: "Coming in, I knew what was home versus away. We were better at away games than versus home games, so coming in here, we definitely wanted to change that. I think today was a very important win for us to start the streak at home, and we'll take care of away, but we really want to change the energy in this building and really protect home. So, it was a big win tonight."
 
-[https://www.youtube.com/watch?v=tZUeShwQp_U&t=228s](https://www.youtube.com/watch?v=tZUeShwQp_U&t=228s)
+[https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
 
-From: [Coach Daigneault on Confidence and Togetherness \| Postgame Media \| December 27, 2026](https://www.youtube.com/watch?v=tZUeShwQp_U) · *Oklahoma City Thunder*
+From: [POSTGAME SOUND: MILWAUKEE BUCKS VS. ORLANDO MAGIC \| COACH SWEENEY, ANTHONY BLACK & KEVIN PORTER JR.](https://www.youtube.com/watch?v=bTh0ShO9FCw) · *Orlando Magic*
 
-<small>[Clip it](presserclips://clip?v=tZUeShwQp_U&t=228&q=4) · [Send to Slack](presserclips://clip?v=tZUeShwQp_U&t=228&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=370&q=8) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=370&q=8&slack=1)</small>
+
+**4. Kevin Porter Jr. — "As the game goes, I really was just focused on the win." — Kevin Porter Jr. on playing against his former team** [07:00](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s)
+
+Kevin Porter Jr.: "Probably going into it, of course, but as the game goes, I really was just focused on the win. Doesn't matter who's over there. Every game is about us, so yeah, first two minutes of course, but after that, I just wanted to flow and be impactful out there to win the game."
+
+[https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s)
+
+From: [POSTGAME SOUND: MILWAUKEE BUCKS VS. ORLANDO MAGIC \| COACH SWEENEY, ANTHONY BLACK & KEVIN PORTER JR.](https://www.youtube.com/watch?v=bTh0ShO9FCw) · *Orlando Magic*
+
+<small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=420&q=9) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=420&q=9&slack=1)</small>
+
+---
+
+## Jordi Fernández Postgame Press Conference vs. New York — *Brooklyn Nets*
+
+Source: [https://www.youtube.com/watch?v=5HlZESL1y8o](https://www.youtube.com/watch?v=5HlZESL1y8o)
+
+_Speakers identified: Jordi Fernández_
+
+**1. Jordi Fernández — "mistakes happen but you cannot compile so you have to put your mind into the game" — Jordi Fernández on the team's mental breakdowns and turnovers** [00:13](https://www.youtube.com/watch?v=5HlZESL1y8o&t=13s)
+
+Jordi Fernández: "It is a lot of mental breakdowns on both ends of the floor. I remember a few of them and it does not matter who is the whole group, everybody had their share on making mistakes. Mistakes happen but you cannot compile so you have to put your mind into the game on both ends of the floor. I call a timeout, the play is not even set up, we turn it over and then we turn it over again. Everything came in bunches. Can you make a mistake? Yes, but when your teammate made just one, you cannot go and make not make another one. So that is just a basic rule of runs in this game."
+
+[https://www.youtube.com/watch?v=5HlZESL1y8o&t=13s](https://www.youtube.com/watch?v=5HlZESL1y8o&t=13s)
+
+<small>[Clip it](presserclips://clip?v=5HlZESL1y8o&t=13&q=1) · [Send to Slack](presserclips://clip?v=5HlZESL1y8o&t=13&q=1&slack=1)</small>
+
+**2. Jordi Fernández — "when that is it changes constantly it is really hard to understand what game you are playing" — Jordi Fernández on inconsistent officiating and ball pressure** [01:21](https://www.youtube.com/watch?v=5HlZESL1y8o&t=81s)
+
+Jordi Fernández: "I thought there was a lot of hands and a lot of not freedom of movement when my player gets rerouted from his path and it affects the speed, balance and rhythm. It is tough when you get pushed on ball pressure and if it is called both ways the same way, it is completely understandable because there is that criteria. But when that is it changes constantly it is really hard to understand what game you are playing and how you coach that game. It is when it gets frustrating."
+
+[https://www.youtube.com/watch?v=5HlZESL1y8o&t=81s](https://www.youtube.com/watch?v=5HlZESL1y8o&t=81s)
+
+<small>[Clip it](presserclips://clip?v=5HlZESL1y8o&t=81&q=2) · [Send to Slack](presserclips://clip?v=5HlZESL1y8o&t=81&q=2&slack=1)</small>
+
+**3. Jordi Fernández — "if a game is called in a way that there is a lot of contact allowed love it" — Jordi Fernández on free throw disparity and officiating** [02:14](https://www.youtube.com/watch?v=5HlZESL1y8o&t=134s)
+
+Jordi Fernández: "If a game is called in a way that there is a lot of contact allowed, love it. If they are going to call every single contact and grab, then I am fine. But I just do not find it that it has been today is an example. Other games, obviously we have had a lot of free throw disparity today. It was pretty equal the free throw attempts, but I thought that our freedom of movement was we did not have any."
+
+[https://www.youtube.com/watch?v=5HlZESL1y8o&t=134s](https://www.youtube.com/watch?v=5HlZESL1y8o&t=134s)
+
+<small>[Clip it](presserclips://clip?v=5HlZESL1y8o&t=134&q=3) · [Send to Slack](presserclips://clip?v=5HlZESL1y8o&t=134&q=3&slack=1)</small>
+
+**4. Jordi Fernández — "I roll with those guys, they brought us back in if it would have been even closer" — Jordi Fernández on bench production and player rotation** [03:21](https://www.youtube.com/watch?v=5HlZESL1y8o&t=201s)
+
+Jordi Fernández: "When the stars have had a tough go and then those guys of the bench bring it back, I do not know. You put yourself in my situation and those guys bring it back, you would take them out for two games two minutes of the game where they are just making shots and the stars are sitting down and probably thinking that it is over. I roll with those guys, they brought us back in. If it would have been even closer, they would have stayed in and I do not mean actually the guys on the bench were cheering for them and they wanted them to win the game."
+
+[https://www.youtube.com/watch?v=5HlZESL1y8o&t=201s](https://www.youtube.com/watch?v=5HlZESL1y8o&t=201s)
+
+<small>[Clip it](presserclips://clip?v=5HlZESL1y8o&t=201&q=4) · [Send to Slack](presserclips://clip?v=5HlZESL1y8o&t=201&q=4&slack=1)</small>
+
+**5. Jordi Fernández — "we are trying to see how we can improve game by game how we can touch the pain" — Jordi Fernández on shooting struggles and team improvement** [04:33](https://www.youtube.com/watch?v=5HlZESL1y8o&t=273s)
+
+Jordi Fernández: "It is hard to right now as you are working and getting better. We shot 38% from three, we turned it over a lot more in the second half and in a perfect world you do not turn it over, you finish without the rim, you get to the free throw line, you make threes. But we are not there yet. So we are trying to see how we can improve game by game, how we can touch the pain, how we can, you know, create all those quality shots."
+
+[https://www.youtube.com/watch?v=5HlZESL1y8o&t=273s](https://www.youtube.com/watch?v=5HlZESL1y8o&t=273s)
+
+<small>[Clip it](presserclips://clip?v=5HlZESL1y8o&t=273&q=5) · [Send to Slack](presserclips://clip?v=5HlZESL1y8o&t=273&q=5&slack=1)</small>
+
+---
+
+## Cavs vs Wizards | Kenny Atkinson Post Game | 12.27.2026 — *Cleveland Cavaliers*
+
+Source: [https://www.youtube.com/watch?v=Gt9tqj7xxhQ](https://www.youtube.com/watch?v=Gt9tqj7xxhQ)
+
+_Speakers identified: Kenny Atkinson_
+
+**1. Kenny Atkinson — "I feel like we're stacking defensive efforts, right? It's not sporadic, starting to get some consistency with our defense." — Kenny Atkinson on the team's defensive consistency and effort** [00:19](https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=19s)
+
+Kenny Atkinson: "One thing I'm pleased about, I feel like we're stacking defensive efforts, right? It's not sporadic, starting to get some consistency with our defense. But we got to push back to 500 before we start talking that we've really turned the corner, I think."
+
+[https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=19s](https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=19s)
+
+<small>[Clip it](presserclips://clip?v=Gt9tqj7xxhQ&t=19&q=1) · [Send to Slack](presserclips://clip?v=Gt9tqj7xxhQ&t=19&q=1&slack=1)</small>
+
+**2. Kenny Atkinson — "We continuously protected our rim. We're not giving up easy ones." — Kenny Atkinson on the team's rim protection and defensive philosophy** [00:43](https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=43s)
+
+Kenny Atkinson: "Just that we continuously protected our rim. We got guys that are going, we're not giving up easy ones. We're obviously giving up some threes and they hit some threes, but we got to keep selling out to protect that paint, protect that rim. That's our strength. Like I said, we're going to give up some threes, but I think we got out and contested well."
+
+[https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=43s](https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=43s)
+
+<small>[Clip it](presserclips://clip?v=Gt9tqj7xxhQ&t=43&q=2) · [Send to Slack](presserclips://clip?v=Gt9tqj7xxhQ&t=43&q=2&slack=1)</small>
+
+**3. Kenny Atkinson — "We tried to get under him a little bit. I think if you give Anthony Davis space." — Kenny Atkinson on the defensive adjustments against Anthony Davis** [01:40](https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=100s)
+
+Kenny Atkinson: "We tried to get under him a little bit. I think if you give **Anthony Davis** space, he's got that pull-up and then he gets you up in the air and gets you going, you start fouling him. So I think we closed his space better, got up into him more, didn't let him get those easy ones off."
+
+[https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=100s](https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=100s)
+
+<small>[Clip it](presserclips://clip?v=Gt9tqj7xxhQ&t=100&q=3) · [Send to Slack](presserclips://clip?v=Gt9tqj7xxhQ&t=100&q=3&slack=1)</small>
+
+**4. Kenny Atkinson — "That's called having four days off. We were fresh, fresh legs, we got it out there." — Kenny Atkinson on the importance of rest for offensive flow** [02:15](https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=135s)
+
+Kenny Atkinson: "That's called having four days off. We were fresh, fresh legs, we got it out there, we kicked it ahead. We had a stretch there in the first half where we weren't kicking it ahead, but when we do that, we get our rim seals, it gets our whole offense going, so that was a big key tonight."
+
+[https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=135s](https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=135s)
+
+<small>[Clip it](presserclips://clip?v=Gt9tqj7xxhQ&t=135&q=4) · [Send to Slack](presserclips://clip?v=Gt9tqj7xxhQ&t=135&q=4&slack=1)</small>
+
+**5. Kenny Atkinson — "Since day one, they're intellectually on the same page, basketball-wise." — Kenny Atkinson on the chemistry between Darius Garland and Donovan Mitchell** [02:45](https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=165s)
+
+Kenny Atkinson: "Since day one, they're intellectually on the same page, basketball-wise. They get it when you have two players that smart, and obviously Donovan has done a good job educating Darius on how we play since he got here, but those guys are connected because they're so smart about the game."
+
+[https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=165s](https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=165s)
+
+<small>[Clip it](presserclips://clip?v=Gt9tqj7xxhQ&t=165&q=5) · [Send to Slack](presserclips://clip?v=Gt9tqj7xxhQ&t=165&q=5&slack=1)</small>
+
+**6. Kenny Atkinson — "I thought both our bigs, Evan and JA, even TB were great in the pick and roll." — Kenny Atkinson on the team's defensive performance and pick-and-roll coverage** [03:17](https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=197s)
+
+Kenny Atkinson: "I thought both our bigs, Evan and JA, even TB were great in the pick and roll, just playing the cat and mouse game, making it hard, still keeping the roller from getting behind them. Not easy with Trey because he manipulates the pick and roll so well, so they did a great job."
+
+[https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=197s](https://www.youtube.com/watch?v=Gt9tqj7xxhQ&t=197s)
+
+<small>[Clip it](presserclips://clip?v=Gt9tqj7xxhQ&t=197&q=6) · [Send to Slack](presserclips://clip?v=Gt9tqj7xxhQ&t=197&q=6&slack=1)</small>
 
 ---
 
@@ -175,6 +289,158 @@ Nikola Topić: "This is my first year that I have some minutes. I want to thank 
 [https://www.youtube.com/watch?v=Nhp_2UaHtns&t=271s](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=271s)
 
 <small>[Clip it](presserclips://clip?v=Nhp_2UaHtns&t=271&q=8) · [Send to Slack](presserclips://clip?v=Nhp_2UaHtns&t=271&q=8&slack=1)</small>
+
+---
+
+## POSTGAME SOUND: MILWAUKEE BUCKS VS. ORLANDO MAGIC | COACH SWEENEY, ANTHONY BLACK & KEVIN PORTER JR. — *Orlando Magic*
+
+Source: [https://www.youtube.com/watch?v=bTh0ShO9FCw](https://www.youtube.com/watch?v=bTh0ShO9FCw)
+
+_Speakers identified: Coach Sweeney, Anthony Black, Kevin Porter Jr._
+
+**1. Coach Sweeney — "We knew it was going to be really important to do a good job making it tough on Hero and Rollins." — Coach Sweeney on Orlando's defensive effort against Milwaukee** [00:13](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=13s)
+
+Coach Sweeney: "I thought we did a good job from start to finish with some of the things that we knew were going to be important against Milwaukee. Our on-ball defense, whether it be in pick-and-rolls or closing out or individual isolation defense, I thought we were excellent there. We knew it was going to be really important to do a good job making it tough on **Hero** and **Rollins**, and those guys are real talented. So, I thought we did a great job. Jaylen off the rip did a great job defensively there. Wendell throughout the night, the two blocks, but the rebounding, the effort, the communication, the positioning, he was phenomenal again. And then across the board, I thought those two guys started us off and everybody followed their lead."
+
+[https://www.youtube.com/watch?v=bTh0ShO9FCw&t=13s](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=13s)
+
+<small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=13&q=1) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=13&q=1&slack=1)</small>
+
+**2. Coach Sweeney — "His positive energy is really important for us as a team." — Coach Sweeney on Jalen Suggs' defensive impact** [00:56](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=56s)
+
+Coach Sweeney: "For us, his positive energy is really important for us as a team. I think he, from the jump, was locked in with what the game plan was. And then he's got individual talent on the defensive end, and those two things combined led him to be in the right spot a lot. Then his talent and his instincts got to take over."
+
+[https://www.youtube.com/watch?v=bTh0ShO9FCw&t=56s](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=56s)
+
+<small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=56&q=2) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=56&q=2&slack=1)</small>
+
+**3. Coach Sweeney — "He was aggressive with balance tonight and we know how talented he is." — Coach Sweeney on Kevin Porter Jr.'s offensive aggression** [01:27](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=87s)
+
+Coach Sweeney: "He was aggressive with balance tonight and we know how talented he is. I think **Josh Broghammer** and **Shannon** have done a really good job trying to help him get integrated into the system and understand how we want to play and where he can fit. He did a great job tonight. He got dinged up last night and so for him to come back, one, shows how tough he is and two, did a great job with executing and attacking."
+
+[https://www.youtube.com/watch?v=bTh0ShO9FCw&t=87s](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=87s)
+
+<small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=87&q=3) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=87&q=3&slack=1)</small>
+
+**4. Coach Sweeney — "The start and the finish of quarters is a mark of who you are as a team." — Coach Sweeney on Dez Wells' performance** [02:44](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=164s)
+
+Coach Sweeney: "The start and the finish of quarters is a mark of who you are as a team. And so the players are taking pride in that. I thought Dez really did a good job of getting everybody ready to go. Plus 34 on the night, but he started the third quarter on both ends the way we needed. You got that early steal, knocked down some shots and gave us a big lift and really helped us stretch that lead. So, anytime we can come out of halftime with our foot on the gas, it's big for us and tonight was no different."
+
+[https://www.youtube.com/watch?v=bTh0ShO9FCw&t=164s](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=164s)
+
+<small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=164&q=4) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=164&q=4&slack=1)</small>
+
+**5. Anthony Black — "We knew we had to have good energy starting with guarding the ball." — Anthony Black on the team's defensive effort** [04:18](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=258s)
+
+Anthony Black: "Just our effort, playing on the second night of a back-to-back. We knew we had to have good energy starting with guarding the ball. I think Jalen and Dez did a good job setting the tone, and then all game it was just a lot of energy on the defensive end."
+
+[https://www.youtube.com/watch?v=bTh0ShO9FCw&t=258s](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=258s)
+
+<small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=258&q=5) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=258&q=5&slack=1)</small>
+
+**6. Anthony Black — "He lived in the paint, it looked super easy for him." — Anthony Black on Kevin Porter Jr.'s play** [04:42](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=282s)
+
+Anthony Black: "He played great. He got downhill at will, got to the free throw line, made good passes. Yeah, he just lived in the paint. It looked super easy for him, and we just tell him to keep being downhill."
+
+[https://www.youtube.com/watch?v=bTh0ShO9FCw&t=282s](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=282s)
+
+<small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=282&q=6) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=282&q=6&slack=1)</small>
+
+**7. Anthony Black — "As a guard, when you see the next guard sitting down, causing havoc on the ball." — Anthony Black on the infectious nature of defensive plays** [05:30](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=330s)
+
+Anthony Black: "Super infectious. Like I said, we know defense is kind of our calling card. As a guard, when you see the next guard sitting down, causing havoc on the ball, it kind of just instills you and the rest of the defense to pick your energy up and try to turn defensive stops into run-outs and transition points."
+
+[https://www.youtube.com/watch?v=bTh0ShO9FCw&t=330s](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=330s)
+
+<small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=330&q=7) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=330&q=7&slack=1)</small>
+
+**8. Anthony Black — "We definitely wanted to change that and I think today was a very important win for us." — Anthony Black on the team's home-court identity** [06:10](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
+
+Anthony Black: "Coming in, I knew what was home versus away. We were better at away games than versus home games, so coming in here, we definitely wanted to change that. I think today was a very important win for us to start the streak at home, and we'll take care of away, but we really want to change the energy in this building and really protect home. So, it was a big win tonight."
+
+[https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
+
+<small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=370&q=8) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=370&q=8&slack=1)</small>
+
+**9. Kevin Porter Jr. — "As the game goes, I really was just focused on the win." — Kevin Porter Jr. on playing against his former team** [07:00](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s)
+
+Kevin Porter Jr.: "Probably going into it, of course, but as the game goes, I really was just focused on the win. Doesn't matter who's over there. Every game is about us, so yeah, first two minutes of course, but after that, I just wanted to flow and be impactful out there to win the game."
+
+[https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s)
+
+<small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=420&q=9) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=420&q=9&slack=1)</small>
+
+**10. Kevin Porter Jr. — "We're getting good looks and we can't stop being aggressive, especially with good looks." — Kevin Porter Jr. on the team's paint-scoring strategy** [07:27](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=447s)
+
+Kevin Porter Jr.: "That was the game plan. We're getting good looks and we can't stop being aggressive, especially with good looks. They're going to fall. We see it every day in practice and every other game, so we had to continue to shoot them and they started falling a little bit and then the lead grew."
+
+[https://www.youtube.com/watch?v=bTh0ShO9FCw&t=447s](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=447s)
+
+<small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=447&q=10) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=447&q=10&slack=1)</small>
+
+**11. Kevin Porter Jr. — "He comes in every time, very tenacious, and if there's adjustments, he know what adjustments to make." — Kevin Porter Jr. on Coach Sweeney's impact** [07:50](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=470s)
+
+Kevin Porter Jr.: "**Sweeney**, he comes in every time, very tenacious, and if there's adjustments, he know what adjustments to make. But he's very direct with our energy and how we need to come out, especially after half, at the start of game, but especially third quarter. And I think we've been responding well to it and not playing score, not playing the game, but keeping it about just us and playing the right way and keep building our identity. So, I think the third quarters has been good, has been big for us."
+
+[https://www.youtube.com/watch?v=bTh0ShO9FCw&t=470s](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=470s)
+
+<small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=470&q=11) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=470&q=11&slack=1)</small>
+
+**12. Kevin Porter Jr. — "I think that is the number one thing that Sweeney wants, just our identity concepts." — Kevin Porter Jr. on the team's defensive identity** [08:37](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=517s)
+
+Kevin Porter Jr.: "I think that is the number one thing that **Sweeney** wants, just our identity concepts, our defensive concepts, to be sharp, us moving on one string, especially on defense. Offense, we want our defense to be our offense, and he just wants us to be in an attack mode offensively. So defensively is where we really want to wear teams down and win games."
+
+[https://www.youtube.com/watch?v=bTh0ShO9FCw&t=517s](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=517s)
+
+<small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=517&q=12) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=517&q=12&slack=1)</small>
+
+**13. Kevin Porter Jr. — "I come in wanting to be that player and I think that stretch showed why I'm here." — Kevin Porter Jr. on his role in creating offense** [09:17](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=557s)
+
+Kevin Porter Jr.: "I think that's why it was a good fit. When in moments of games get stagnant and you need a player to get us organized, I come in wanting to be that player and I think that stretch showed why I'm here and controlling the game and giving us some energy when it's kind of loopy out there. But yeah, that was a good second quarter run. It was an individual run, but it was for the team. It helped us, so I'm excited to be out there and get some rhythm, especially against my old team."
+
+[https://www.youtube.com/watch?v=bTh0ShO9FCw&t=557s](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=557s)
+
+<small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=557&q=13) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=557&q=13&slack=1)</small>
+
+---
+
+## Taylor Jenkins Postgame Press Conference | 12.27.26 — *Milwaukee Bucks*
+
+Source: [https://www.youtube.com/watch?v=iIjZcjD2u6A](https://www.youtube.com/watch?v=iIjZcjD2u6A)
+
+_Speakers identified: Taylor Jenkins_
+
+**1. Taylor Jenkins — "The results need to be a byproduct of that for sure." — Taylor Jenkins on building team culture during a losing streak** [00:26](https://www.youtube.com/watch?v=iIjZcjD2u6A&t=26s)
+
+Taylor Jenkins: "The number one thing is developing our culture. The results need to be a byproduct of that for sure. Regardless of the results, I believe, and I think our guys know, how we want to play, how our culture feeds into the identity we're trying to create. Defensive activity, defensive togetherness, the discipline nature we got to have. Offensively, playing together with our body movement and ball movement when the ball is touching the paint and getting spread out and we got multiple guys tagging up and crashing, that's a byproduct of our culture and our togetherness."
+
+[https://www.youtube.com/watch?v=iIjZcjD2u6A&t=26s](https://www.youtube.com/watch?v=iIjZcjD2u6A&t=26s)
+
+<small>[Clip it](presserclips://clip?v=iIjZcjD2u6A&t=26&q=1) · [Send to Slack](presserclips://clip?v=iIjZcjD2u6A&t=26&q=1&slack=1)</small>
+
+**2. Taylor Jenkins — "Those guys played great. I thought for the most part, those guys played pretty comfortable." — Taylor Jenkins on the impact of Anthony Black and Kevin Porter** [01:23](https://www.youtube.com/watch?v=iIjZcjD2u6A&t=83s)
+
+Taylor Jenkins: "Those guys played great. I thought for the most part, those guys played pretty comfortable. They ran so many small-small actions. Our shifts weren't disciplined. Our one-on-one drive defense against Black wasn't that great. Obviously, Scoot hits some tough shots, but he got free in the first half just with tons of paint touches. He's a creative scorer, but just too comfortable. That's something we got to go back, got to continue to improve on, whether it's individual defense, it's our switch defense. Our first hits happened way too late, allowed them to get going."
+
+[https://www.youtube.com/watch?v=iIjZcjD2u6A&t=83s](https://www.youtube.com/watch?v=iIjZcjD2u6A&t=83s)
+
+<small>[Clip it](presserclips://clip?v=iIjZcjD2u6A&t=83&q=2) · [Send to Slack](presserclips://clip?v=iIjZcjD2u6A&t=83&q=2&slack=1)</small>
+
+**3. Taylor Jenkins — "AJ has a great ability to play with a lot of different combinations." — Taylor Jenkins on AJ Griffin's role and versatility** [02:04](https://www.youtube.com/watch?v=iIjZcjD2u6A&t=124s)
+
+Taylor Jenkins: "AJ has a great ability to play with a lot of different combinations. Obviously, he's called playing out of position just with some of our guys out. He competes his tail off. Taking on assignments tonight against Bane, I thought he did some good things. Regardless of who he's out there with, I think defensively he's competing. And then offensively, a guy as you say can play off the ball. Got a couple shots to fall early, but we got to find him more. He got some free looks that just happened to miss."
+
+[https://www.youtube.com/watch?v=iIjZcjD2u6A&t=124s](https://www.youtube.com/watch?v=iIjZcjD2u6A&t=124s)
+
+<small>[Clip it](presserclips://clip?v=iIjZcjD2u6A&t=124&q=3) · [Send to Slack](presserclips://clip?v=iIjZcjD2u6A&t=124&q=3&slack=1)</small>
+
+**4. Taylor Jenkins — "I just love that he's got ownership there. He's got a care factor." — Taylor Jenkins on Kelly Oubre Jr.'s growth and shot selection** [03:28](https://www.youtube.com/watch?v=iIjZcjD2u6A&t=208s)
+
+Taylor Jenkins: "There's been some games where afterward he'll say, 'There was a one-on-one or shot I took that I shouldn't have.' There's this three I didn't like that I shouldn't have. He's a whole lot better. I think in the third quarter there was a couple moments he'll probably make those comments about. And I think the threes tonight, whether it was space threes, driving kick, just coming up a little bit short, I continue to tell him to get that shot prep. He can't just be rolling every single time. He's got to diversify, maybe keep that big that's defending him off balance. He's got a couple pick and pop shots, so I think he's taking some clean looks there. Finishing on the rolls, finishing in traffic, give **Carter** Jr. some credit. Long defender, one-on-one right at the rim, he made a couple nice finish blocks. But then I thought Kelly got a couple nice finishes too. It's those tough twos that I think he recognizes that he's got so much better at. I just love that he's got ownership there. He's got a care factor. We want him to be very versatile and score a lot of different ways, with the ball, without the ball, inside, outside. Just part of his growth and I think he's making huge strides right there."
+
+[https://www.youtube.com/watch?v=iIjZcjD2u6A&t=208s](https://www.youtube.com/watch?v=iIjZcjD2u6A&t=208s)
+
+<small>[Clip it](presserclips://clip?v=iIjZcjD2u6A&t=208&q=4) · [Send to Slack](presserclips://clip?v=iIjZcjD2u6A&t=208&q=4&slack=1)</small>
 
 ---
 
