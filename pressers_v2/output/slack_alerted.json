@@ -2915,6 +2915,22 @@
   }
  },
  "pending": {
+  "1euHprwdvh8": {
+   "channel": "Milwaukee Bucks",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-28",
+   "is_one_off": false,
+   "queued_at": "2026-12-28T02:29:31Z",
+   "run_id": "2026-12-28-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-28",
+   "speaker": "Kel'el Ware",
+   "title": "Kel'el Ware Postgame Media Availability | 12.27.26",
+   "top_quote": "I feel like it's just talking and the will to just go out there and guard. It just comes down to standing in front of you, man. We just got to do a little bit better of that and talk a little bit.",
+   "video_id": "1euHprwdvh8"
+  },
   "5HlZESL1y8o": {
    "channel": "Brooklyn Nets",
    "clip_count": 5,
@@ -2930,6 +2946,22 @@
    "title": "Jordi Fernández Postgame Press Conference vs. New York",
    "top_quote": "It is a lot of mental breakdowns on both ends of the floor. I remember a few of them and it does not matter who is the whole group, everybody had their share on making mistakes. Mistakes happen but you cannot compile so you have to put your mind into the game on both ends of the floor. I call a timeout, the play is not even set up, we turn it over and then we turn it over again. Everything came in bunches. Can you make a mistake? Yes, but when your teammate made just one, you cannot go and make not make another one. So that is just a basic rule of runs in this game.",
    "video_id": "5HlZESL1y8o"
+  },
+  "7R09zJVLteQ": {
+   "channel": "Charlotte Hornets",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-28",
+   "is_one_off": false,
+   "queued_at": "2026-12-28T02:29:31Z",
+   "run_id": "2026-12-28-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-28",
+   "speaker": "Brandon Miller",
+   "title": "Brandon Miller Talks About 33 Point Outing in Win vs. Heat | 12/27/2026",
+   "top_quote": "I think just the focus and the trust. Obviously, we got some guys back, Grayson some guys out, so just finding ways to execute on down the stretch of the game. Obviously, it's a tough crowd, so just finding ways to execute and just pull out a win at a way at a way was good for us.",
+   "video_id": "7R09zJVLteQ"
   },
   "Gt9tqj7xxhQ": {
    "channel": "Cleveland Cavaliers",

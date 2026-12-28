@@ -1,0 +1,151 @@
+{
+  "video_title": "Brandon Miller Talks About 33 Point Outing in Win vs. Heat | 12/27/2026",
+  "speakers_seen": [
+    "Brandon Miller"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Brandon Miller",
+      "timestamp": "00:04",
+      "summary_phrase": "Brandon Miller on Hornets' resilience and execution during comeback win",
+      "names_mentioned": [],
+      "excerpt": "finding ways to execute on down the stretch of the game",
+      "quote": "I think just the focus and the trust. Obviously, we got some guys back, Grayson some guys out, so just finding ways to execute on down the stretch of the game. Obviously, it's a tough crowd, so just finding ways to execute and just pull out a win at a way at a way was good for us.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 26,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Brandon Miller on the Hornets comeback win against the Heat: I think just the focus and the trust. Finding ways to execute down the stretch was good for us.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Brandon Miller discusses the team's ability to execute and secure a win during a road game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Brandon Miller",
+      "timestamp": "00:34",
+      "summary_phrase": "Brandon Miller on Hornets' next-man-up mentality and Giannis Antetokounmpo's impact",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "having the mindset of next man's up",
+      "quote": "Having the mindset of next man's up. I feel like Hornets started off a little slow, but as the game went on, I feel like he got comfortable of his tasks and his focus. So just having guys having that next-up mentality gives us a chance to win any ball game.",
+      "text_blocks": [],
+      "start_seconds": 34,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Brandon Miller on the Hornets next man up mentality: Having guys with that next up mentality gives us a chance to win any ball game.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "CHA",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Brandon Miller explains how the team maintained a next-man-up mentality during their game against the Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Brandon Miller",
+      "timestamp": "01:08",
+      "summary_phrase": "Brandon Miller on defensive strategy against Giannis Antetokounmpo and Bam Adebayo",
+      "names_mentioned": [
+        "Giannis Antetokounmpo",
+        "Bam Adebayo"
+      ],
+      "excerpt": "obviously we had a game plan of stopping their creators",
+      "quote": "Obviously we had a game plan of stopping their creators. Giannis was one, Bam was another one. So just kind of keying in on those guys, being focused on our defensive side and then our defensive tendencies which led to threes. So I can say our defense kind of carried over to our offense as far as shot making, shot prep, or if it's a great shot or a bad shot, I think our defense played into that a lot.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Brandon Miller on the defensive game plan against Giannis and Bam: I can say our defense kind of carried over to our offense as far as shot making.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Bam Adebayo"
+        ],
+        "teams": [
+          "CHA",
+          "MIL",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Brandon Miller describes the defensive game plan used to contain Giannis Antetokounmpo and Bam Adebayo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Brandon Miller",
+      "timestamp": "01:45",
+      "summary_phrase": "Brandon Miller on defensive adjustments to contain Giannis Antetokounmpo",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "just knowing his tendencies was the biggest focus for the night",
+      "quote": "I think just early shifts. Obviously show crowd early. We know he likes to go left. If you cut him off, he's going to spin. So just knowing his tendencies was the biggest focus for the night.",
+      "text_blocks": [],
+      "start_seconds": 105,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Brandon Miller on the defensive strategy to contain Giannis: We know he likes to go left. If you cut him off he is going to spin. Just knowing his tendencies was the biggest focus for the night.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "CHA",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Brandon Miller details the specific defensive adjustments and tendencies the team focused on to stop Giannis Antetokounmpo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "7R09zJVLteQ",
+  "url": "https://www.youtube.com/watch?v=7R09zJVLteQ",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-28T02:26:50Z",
+  "duration_seconds": 119,
+  "processed_at": "2026-12-28T02:29:29Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}

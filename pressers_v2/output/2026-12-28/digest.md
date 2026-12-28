@@ -2,7 +2,17 @@
 
 # Best of the best
 
-**1. Jared McCain — "He's so tough. It's funny when he's out there, he's just able to maneuver." — Jared McCain on Jalen Williams' toughness and growth** [03:58](https://www.youtube.com/watch?v=JEUGmb6fwD4&t=238s)
+**1. Brandon Miller — "just knowing his tendencies was the biggest focus for the night" — Brandon Miller on defensive adjustments to contain Giannis Antetokounmpo** [01:45](https://www.youtube.com/watch?v=7R09zJVLteQ&t=105s)
+
+Brandon Miller: "I think just early shifts. Obviously show crowd early. We know he likes to go left. If you cut him off, he's going to spin. So just knowing his tendencies was the biggest focus for the night."
+
+[https://www.youtube.com/watch?v=7R09zJVLteQ&t=105s](https://www.youtube.com/watch?v=7R09zJVLteQ&t=105s)
+
+From: [Brandon Miller Talks About 33 Point Outing in Win vs. Heat \| 12/27/2026](https://www.youtube.com/watch?v=7R09zJVLteQ) · *Charlotte Hornets*
+
+<small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=105&q=4) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=105&q=4&slack=1)</small>
+
+**2. Jared McCain — "He's so tough. It's funny when he's out there, he's just able to maneuver." — Jared McCain on Jalen Williams' toughness and growth** [03:58](https://www.youtube.com/watch?v=JEUGmb6fwD4&t=238s)
 
 Jared McCain: "He's so tough. It's funny when he's out there, he's just able to maneuver out there and sometimes I'm like, 'Wow, I need to add that to my bag.' He's been working really hard to get back and to see him flourish, to see his shots go in, his reads, he thinks the game very well, his finishing, and now his shooting, it's really awesome to see him go out there and just hoop."
 
@@ -12,7 +22,17 @@ From: [Jared McCain on Playing Free \| Postgame Media \| December 27, 2026](http
 
 <small>[Clip it](presserclips://clip?v=JEUGmb6fwD4&t=238&q=6) · [Send to Slack](presserclips://clip?v=JEUGmb6fwD4&t=238&q=6&slack=1)</small>
 
-**2. Nikola Topić — "I'm really glad that went in and for sure that changed the momentum of the game" — Nikola Topić on his clutch three-pointers and team momentum** [00:47](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=47s)
+**3. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive." — Kel'el Ware on his individual aggressive approach** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
+
+Kel'el Ware: "Playing more aggressive. Like I said, shots aren't really falling for everyone right now, so I'm just trying to pick up a little bit of slack and be more aggressive and just to try to get better each and every game, even with everything that's going on."
+
+[https://www.youtube.com/watch?v=1euHprwdvh8&t=75s](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
+
+From: [Kel'el Ware Postgame Media Availability \| 12.27.26](https://www.youtube.com/watch?v=1euHprwdvh8) · *Milwaukee Bucks*
+
+<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=75&q=3) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=75&q=3&slack=1)</small>
+
+**4. Nikola Topić — "I'm really glad that went in and for sure that changed the momentum of the game" — Nikola Topić on his clutch three-pointers and team momentum** [00:47](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=47s)
 
 Nikola Topić: "That was some kind of an award for how we came out to play tonight and if it wasn't me it would be somebody else. I'm really glad that happened to me, but I lost the ball on the first one and I didn't have much time to think about it, so it was just normally to shoot it. I'm really glad that went in and for sure that changed the momentum of the game a little bit."
 
@@ -22,7 +42,7 @@ From: [Nikola Topić on Playing Together \| Postgame Media \| December 27, 2026]
 
 <small>[Clip it](presserclips://clip?v=Nhp_2UaHtns&t=47&q=2) · [Send to Slack](presserclips://clip?v=Nhp_2UaHtns&t=47&q=2&slack=1)</small>
 
-**3. Anthony Black — "We definitely wanted to change that and I think today was a very important win for us." — Anthony Black on the team's home-court identity** [06:10](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
+**5. Anthony Black — "We definitely wanted to change that and I think today was a very important win for us." — Anthony Black on the team's home-court identity** [06:10](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
 
 Anthony Black: "Coming in, I knew what was home versus away. We were better at away games than versus home games, so coming in here, we definitely wanted to change that. I think today was a very important win for us to start the streak at home, and we'll take care of away, but we really want to change the energy in this building and really protect home. So, it was a big win tonight."
 
@@ -32,7 +52,7 @@ From: [POSTGAME SOUND: MILWAUKEE BUCKS VS. ORLANDO MAGIC \| COACH SWEENEY, ANTHO
 
 <small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=370&q=8) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=370&q=8&slack=1)</small>
 
-**4. Kevin Porter Jr. — "As the game goes, I really was just focused on the win." — Kevin Porter Jr. on playing against his former team** [07:00](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s)
+**6. Kevin Porter Jr. — "As the game goes, I really was just focused on the win." — Kevin Porter Jr. on playing against his former team** [07:00](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=420s)
 
 Kevin Porter Jr.: "Probably going into it, of course, but as the game goes, I really was just focused on the win. Doesn't matter who's over there. Every game is about us, so yeah, first two minutes of course, but after that, I just wanted to flow and be impactful out there to win the game."
 
@@ -41,6 +61,54 @@ Kevin Porter Jr.: "Probably going into it, of course, but as the game goes, I re
 From: [POSTGAME SOUND: MILWAUKEE BUCKS VS. ORLANDO MAGIC \| COACH SWEENEY, ANTHONY BLACK & KEVIN PORTER JR.](https://www.youtube.com/watch?v=bTh0ShO9FCw) · *Orlando Magic*
 
 <small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=420&q=9) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=420&q=9&slack=1)</small>
+
+---
+
+## Kel'el Ware Postgame Media Availability | 12.27.26 — *Milwaukee Bucks*
+
+Source: [https://www.youtube.com/watch?v=1euHprwdvh8](https://www.youtube.com/watch?v=1euHprwdvh8)
+
+_Speakers identified: Kel'el Ware_
+
+**1. Kel'el Ware — "It just comes down to standing in front of you, man. We just got to do a little bit better." — Kel'el Ware on the team's recent offensive struggles** [00:13](https://www.youtube.com/watch?v=1euHprwdvh8&t=13s)
+
+Kel'el Ware: "I feel like it's just talking and the will to just go out there and guard. It just comes down to standing in front of you, man. We just got to do a little bit better of that and talk a little bit."
+
+[https://www.youtube.com/watch?v=1euHprwdvh8&t=13s](https://www.youtube.com/watch?v=1euHprwdvh8&t=13s)
+
+<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=13&q=1) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=13&q=1&slack=1)</small>
+
+**2. Kel'el Ware — "I think the offense just comes down to sharing the ball a little more and making shots." — Kel'el Ware on the team's need to improve offensive execution** [00:52](https://www.youtube.com/watch?v=1euHprwdvh8&t=52s)
+
+Kel'el Ware: "I think the offense just comes down to sharing the ball a little more and making shots. I feel like we are struggling a little bit with doing that, making our shots, finding the right read sometimes. We just got to continue to get back to that and playing with each other and locking in on the defensive end."
+
+[https://www.youtube.com/watch?v=1euHprwdvh8&t=52s](https://www.youtube.com/watch?v=1euHprwdvh8&t=52s)
+
+<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=52&q=2) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=52&q=2&slack=1)</small>
+
+**3. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive." — Kel'el Ware on his individual aggressive approach** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
+
+Kel'el Ware: "Playing more aggressive. Like I said, shots aren't really falling for everyone right now, so I'm just trying to pick up a little bit of slack and be more aggressive and just to try to get better each and every game, even with everything that's going on."
+
+[https://www.youtube.com/watch?v=1euHprwdvh8&t=75s](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
+
+<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=75&q=3) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=75&q=3&slack=1)</small>
+
+**4. Kel'el Ware — "For him, his main thing is telling me to go block shots." — Kel'el Ware on Miles' coaching and defensive focus** [01:42](https://www.youtube.com/watch?v=1euHprwdvh8&t=102s)
+
+Kel'el Ware: "Continue to play the right way, continue to be aggressive, make the right reads. For him, his main thing is telling me to go block shots. I got to do a better job at that as well. But yeah, I feel like defensively, it's everyone. For sure with me, I got to do better with blocking shots and you know, protecting the rim more. That's where most of the points be coming from."
+
+[https://www.youtube.com/watch?v=1euHprwdvh8&t=102s](https://www.youtube.com/watch?v=1euHprwdvh8&t=102s)
+
+<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=102&q=4) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=102&q=4&slack=1)</small>
+
+**5. Kel'el Ware — "That's the first line of defense. That's what I mean when you just got to stay in front." — Kel'el Ware on the importance of perimeter defense** [02:24](https://www.youtube.com/watch?v=1euHprwdvh8&t=144s)
+
+Kel'el Ware: "That's the first line of defense. That's what I mean when you just got to stay in front. And when it comes to just having the will to do that, take the first bump to them, not to the point where the guard can drive the foul, but you know, just be a little bit more aggressive with standing in front of your guy. Now then I'm playing too at the end, but that's my job though. I got to be able to play too, got to be able to protect the paint."
+
+[https://www.youtube.com/watch?v=1euHprwdvh8&t=144s](https://www.youtube.com/watch?v=1euHprwdvh8&t=144s)
+
+<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=144&q=5) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=144&q=5&slack=1)</small>
 
 ---
 
@@ -89,6 +157,46 @@ Jordi Fernández: "It is hard to right now as you are working and getting better
 [https://www.youtube.com/watch?v=5HlZESL1y8o&t=273s](https://www.youtube.com/watch?v=5HlZESL1y8o&t=273s)
 
 <small>[Clip it](presserclips://clip?v=5HlZESL1y8o&t=273&q=5) · [Send to Slack](presserclips://clip?v=5HlZESL1y8o&t=273&q=5&slack=1)</small>
+
+---
+
+## Brandon Miller Talks About 33 Point Outing in Win vs. Heat | 12/27/2026 — *Charlotte Hornets*
+
+Source: [https://www.youtube.com/watch?v=7R09zJVLteQ](https://www.youtube.com/watch?v=7R09zJVLteQ)
+
+_Speakers identified: Brandon Miller_
+
+**1. Brandon Miller — "finding ways to execute on down the stretch of the game" — Brandon Miller on Hornets' resilience and execution during comeback win** [00:04](https://www.youtube.com/watch?v=7R09zJVLteQ&t=4s)
+
+Brandon Miller: "I think just the focus and the trust. Obviously, we got some guys back, Grayson some guys out, so just finding ways to execute on down the stretch of the game. Obviously, it's a tough crowd, so just finding ways to execute and just pull out a win at a way at a way was good for us."
+
+[https://www.youtube.com/watch?v=7R09zJVLteQ&t=4s](https://www.youtube.com/watch?v=7R09zJVLteQ&t=4s)
+
+<small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=4&q=1) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=4&q=1&slack=1)</small>
+
+**2. Brandon Miller — "having the mindset of next man's up" — Brandon Miller on Hornets' next-man-up mentality and Giannis Antetokounmpo's impact** [00:34](https://www.youtube.com/watch?v=7R09zJVLteQ&t=34s)
+
+Brandon Miller: "Having the mindset of next man's up. I feel like Hornets started off a little slow, but as the game went on, I feel like he got comfortable of his tasks and his focus. So just having guys having that next-up mentality gives us a chance to win any ball game."
+
+[https://www.youtube.com/watch?v=7R09zJVLteQ&t=34s](https://www.youtube.com/watch?v=7R09zJVLteQ&t=34s)
+
+<small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=34&q=2) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=34&q=2&slack=1)</small>
+
+**3. Brandon Miller — "obviously we had a game plan of stopping their creators" — Brandon Miller on defensive strategy against Giannis Antetokounmpo and Bam Adebayo** [01:08](https://www.youtube.com/watch?v=7R09zJVLteQ&t=68s)
+
+Brandon Miller: "Obviously we had a game plan of stopping their creators. Giannis was one, Bam was another one. So just kind of keying in on those guys, being focused on our defensive side and then our defensive tendencies which led to threes. So I can say our defense kind of carried over to our offense as far as shot making, shot prep, or if it's a great shot or a bad shot, I think our defense played into that a lot."
+
+[https://www.youtube.com/watch?v=7R09zJVLteQ&t=68s](https://www.youtube.com/watch?v=7R09zJVLteQ&t=68s)
+
+<small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=68&q=3) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=68&q=3&slack=1)</small>
+
+**4. Brandon Miller — "just knowing his tendencies was the biggest focus for the night" — Brandon Miller on defensive adjustments to contain Giannis Antetokounmpo** [01:45](https://www.youtube.com/watch?v=7R09zJVLteQ&t=105s)
+
+Brandon Miller: "I think just early shifts. Obviously show crowd early. We know he likes to go left. If you cut him off, he's going to spin. So just knowing his tendencies was the biggest focus for the night."
+
+[https://www.youtube.com/watch?v=7R09zJVLteQ&t=105s](https://www.youtube.com/watch?v=7R09zJVLteQ&t=105s)
+
+<small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=105&q=4) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=105&q=4&slack=1)</small>
 
 ---
 
