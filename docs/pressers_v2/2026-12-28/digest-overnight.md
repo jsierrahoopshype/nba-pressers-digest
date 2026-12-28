@@ -2,15 +2,15 @@
 
 # Best of the best
 
-**1. Brandon Miller — "just knowing his tendencies was the biggest focus for the night" — Brandon Miller on defensive adjustments to contain Giannis Antetokounmpo** [01:45](https://www.youtube.com/watch?v=7R09zJVLteQ&t=105s)
+**1. Brandon Miller — "we had a game plan of stopping their creators" — Brandon Miller on defensive focus against Giannis Antetokounmpo and Bam Adebayo** [01:06](https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s)
 
-Brandon Miller: "I think just early shifts. Obviously show crowd early. We know he likes to go left. If you cut him off, he's going to spin. So just knowing his tendencies was the biggest focus for the night."
+Brandon Miller: "I don't think it was just offense. I think we obviously had a game plan of stopping their creators. Giannis was one, Bam was another one. So just kind of keying in on those guys, being focused on our defensive side and then our defensive tendencies, which led to threes. I can say our defense kind of carried over to our offense as far as shot making, shot prep, or if it's a great shot or a bad shot, I think our defense played into that a lot."
 
-[https://www.youtube.com/watch?v=7R09zJVLteQ&t=105s](https://www.youtube.com/watch?v=7R09zJVLteQ&t=105s)
+[https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s](https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s)
 
 From: [Brandon Miller Talks About 33 Point Outing in Win vs. Heat \| 12/27/2026](https://www.youtube.com/watch?v=7R09zJVLteQ) · *Charlotte Hornets*
 
-<small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=105&q=4) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=105&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=66&q=3) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=66&q=3&slack=1)</small>
 
 **2. Jared McCain — "He's so tough. It's funny when he's out there, he's just able to maneuver." — Jared McCain on Jalen Williams' toughness and growth** [03:58](https://www.youtube.com/watch?v=JEUGmb6fwD4&t=238s)
 
@@ -22,15 +22,15 @@ From: [Jared McCain on Playing Free \| Postgame Media \| December 27, 2026](http
 
 <small>[Clip it](presserclips://clip?v=JEUGmb6fwD4&t=238&q=6) · [Send to Slack](presserclips://clip?v=JEUGmb6fwD4&t=238&q=6&slack=1)</small>
 
-**3. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive." — Kel'el Ware on his individual aggressive approach** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
+**3. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive" — Kel'el Ware on his individual aggressive play style** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
 
-Kel'el Ware: "Playing more aggressive. Like I said, shots aren't really falling for everyone right now, so I'm just trying to pick up a little bit of slack and be more aggressive and just to try to get better each and every game, even with everything that's going on."
+Kel'el Ware: "I'm playing more aggressive. Like I said, shots aren't really falling for everyone right now, so I'm just trying to pick up a little bit of slack and be more aggressive and just to try to get better each and every game, even with everything that's going on."
 
 [https://www.youtube.com/watch?v=1euHprwdvh8&t=75s](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
 
 From: [Kel'el Ware Postgame Media Availability \| 12.27.26](https://www.youtube.com/watch?v=1euHprwdvh8) · *Milwaukee Bucks*
 
-<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=75&q=3) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=75&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=75&q=2) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=75&q=2&slack=1)</small>
 
 **4. Nikola Topić — "I'm really glad that went in and for sure that changed the momentum of the game" — Nikola Topić on his clutch three-pointers and team momentum** [00:47](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=47s)
 
@@ -61,6 +61,106 @@ Kevin Porter Jr.: "Probably going into it, of course, but as the game goes, I re
 From: [POSTGAME SOUND: MILWAUKEE BUCKS VS. ORLANDO MAGIC \| COACH SWEENEY, ANTHONY BLACK & KEVIN PORTER JR.](https://www.youtube.com/watch?v=bTh0ShO9FCw) · *Orlando Magic*
 
 <small>[Clip it](presserclips://clip?v=bTh0ShO9FCw&t=420&q=9) · [Send to Slack](presserclips://clip?v=bTh0ShO9FCw&t=420&q=9&slack=1)</small>
+
+**7. Grant Williams — "I think that we now understand how to play with one another." — Grant Williams on the team's improved chemistry and efficiency** [00:38](https://www.youtube.com/watch?v=rZGUMEPmejA&t=38s)
+
+Grant Williams: "I think that we now understand how to play with one another. That's another thing. I think the beginning of the season, guys were just trying to make plays that they thought were the best play available, or they had something in mind themselves that another person thought was something else. So I think that camaraderie we built over the past couple months, as well as just being more mindful of what we're trying to accomplish and who we're trying to involve, has really allowed us to adapt and keep the turnovers low."
+
+[https://www.youtube.com/watch?v=rZGUMEPmejA&t=38s](https://www.youtube.com/watch?v=rZGUMEPmejA&t=38s)
+
+From: [Grant Williams Talks About Huge Road Win vs. Heat \| 12/27/2026](https://www.youtube.com/watch?v=rZGUMEPmejA) · *Charlotte Hornets*
+
+<small>[Clip it](presserclips://clip?v=rZGUMEPmejA&t=38&q=2) · [Send to Slack](presserclips://clip?v=rZGUMEPmejA&t=38&q=2&slack=1)</small>
+
+**8. Nate Ament — "certain points where we start to drift away from each other and start thinking about ourselves" — Nate Ament on the team's offensive inconsistency and ball movement** [00:23](https://www.youtube.com/watch?v=ujjnSQjIgco&t=23s)
+
+Nate Ament: "We have spurs where we are clicking on all cylinders and sharing the ball and looking great. It is just those certain points where we start to drift away from each other and start thinking about ourselves, that we just have to clean up. Everyone has good intentions, everyone obviously wants to win, everyone wants to play together. It is just sometimes habits take over and we just have to fix it."
+
+[https://www.youtube.com/watch?v=ujjnSQjIgco&t=23s](https://www.youtube.com/watch?v=ujjnSQjIgco&t=23s)
+
+From: [Nate Ament Postgame Media Availability \| 12.27.26](https://www.youtube.com/watch?v=ujjnSQjIgco) · *Milwaukee Bucks*
+
+<small>[Clip it](presserclips://clip?v=ujjnSQjIgco&t=23&q=1) · [Send to Slack](presserclips://clip?v=ujjnSQjIgco&t=23&q=1&slack=1)</small>
+
+---
+
+## Mitch Johnson On Carter Bryant's Career- High Performance — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=-q5WKXFgvOI](https://www.youtube.com/watch?v=-q5WKXFgvOI)
+
+_Speakers identified: Mitch Johnson_
+
+**1. Mitch Johnson — "It's one of the more rewarding things when you get into this coaching deal when you see a young player that continues to make incremental gains" — Carter Bryant's development and commitment to the team's process** [00:13](https://www.youtube.com/watch?v=-q5WKXFgvOI&t=13s)
+
+Mitch Johnson: "**Carter Bryant** is stuck to the process and he's put a lot of hard work in that's gone before this opportunity which has allowed him to be prepared and meet this opportunity. It's one of the more rewarding things when you get into this coaching deal when you see a young player that continues to make incremental gains and then you get some really talented players that are able to make some pretty big strides. I'm just happy for him because it hasn't always been easy and it hasn't always been probably what he wanted or wanted to hear, but that never took away from him working and putting in the time."
+
+[https://www.youtube.com/watch?v=-q5WKXFgvOI&t=13s](https://www.youtube.com/watch?v=-q5WKXFgvOI&t=13s)
+
+<small>[Clip it](presserclips://clip?v=-q5WKXFgvOI&t=13&q=1) · [Send to Slack](presserclips://clip?v=-q5WKXFgvOI&t=13&q=1&slack=1)</small>
+
+**2. Mitch Johnson — "It's going to feel different when you have the biggest puzzle piece not available or the amount of puzzle pieces not available." — Impact of missing key players on team identity and style** [01:43](https://www.youtube.com/watch?v=-q5WKXFgvOI&t=103s)
+
+Mitch Johnson: "There's an acknowledgement of the brand of basketball that we're going to play. Just because it's the same words or the same style, it's going to feel different when you have the biggest puzzle piece not available or the amount of puzzle pieces not available. Our style has looked different with **Fox** and **Kelden** out at times. Whenever you take guys that are typically playing or you add guys like **Tobias Harris**, there's a different dynamic. You're trying to create an identity and a brand that can work and execute through whatever the circumstances are, but it would be ignorant to say that it's not different, especially with Victor."
+
+[https://www.youtube.com/watch?v=-q5WKXFgvOI&t=103s](https://www.youtube.com/watch?v=-q5WKXFgvOI&t=103s)
+
+<small>[Clip it](presserclips://clip?v=-q5WKXFgvOI&t=103&q=2) · [Send to Slack](presserclips://clip?v=-q5WKXFgvOI&t=103&q=2&slack=1)</small>
+
+**3. Mitch Johnson — "I don't know if they can get 50 if they didn't have 12 assists and four turnovers" — Dillon and Steph's offensive performance and team ball movement** [02:37](https://www.youtube.com/watch?v=-q5WKXFgvOI&t=157s)
+
+Mitch Johnson: "I don't know if they can get 50 if they didn't have 12 assists and four turnovers and they had plenty more early passes that got the ball moving. In this league, typically when you are at the top of the scouting report in some capacity you're going to have multiple people on you, whether that's a show, a crowd, a double, whether that's how they guard a pick and roll. You have to continue to understand if that's what you've done, you've created advantage for your team. If you make that pass, typically now if the players on the floor with you make appropriate decisions, you're going to produce a really, really good look."
+
+[https://www.youtube.com/watch?v=-q5WKXFgvOI&t=157s](https://www.youtube.com/watch?v=-q5WKXFgvOI&t=157s)
+
+<small>[Clip it](presserclips://clip?v=-q5WKXFgvOI&t=157&q=3) · [Send to Slack](presserclips://clip?v=-q5WKXFgvOI&t=157&q=3&slack=1)</small>
+
+**4. Mitch Johnson — "A lot of those guys got to understand when at times you got to work and you got to act like you're playing 32 minutes" — Bench players stepping up during injury-riddled rotation** [03:46](https://www.youtube.com/watch?v=-q5WKXFgvOI&t=226s)
+
+Mitch Johnson: "Whether it's **Carter**, **Jakobi**, **Terris** had a good game tonight. It seems like the guys who maybe weren't part of the rotation at the beginning of the season are making the most of the opportunities that are coming with no **Kelden**, no **Diaren** and tonight no **Vic**. A lot of those guys got to understand when at times you got to work and you got to act like you're playing 32 minutes and you may not play for 32 days. If you can have that maturity, that discipline, that competitiveness, that's what gets you ready for an opportunity because you never know where it's coming from and all those guys have done a great job with that."
+
+[https://www.youtube.com/watch?v=-q5WKXFgvOI&t=226s](https://www.youtube.com/watch?v=-q5WKXFgvOI&t=226s)
+
+<small>[Clip it](presserclips://clip?v=-q5WKXFgvOI&t=226&q=4) · [Send to Slack](presserclips://clip?v=-q5WKXFgvOI&t=226&q=4&slack=1)</small>
+
+---
+
+## Kel'el Ware Postgame Media Availability | 12.27.26 — *Milwaukee Bucks*
+
+Source: [https://www.youtube.com/watch?v=1euHprwdvh8](https://www.youtube.com/watch?v=1euHprwdvh8)
+
+_Speakers identified: Kel'el Ware_
+
+**1. Kel'el Ware — "the offense just comes down to sharing the ball a little more and making shots" — Kel'el Ware on the team's recent offensive struggles** [00:13](https://www.youtube.com/watch?v=1euHprwdvh8&t=13s)
+
+Kel'el Ware: "I feel like it is just talking and the will to just go out there and guard. It comes down to just standing in front of your man. We just got to do a little bit better of that and talk a little bit. The offense just comes down to sharing the ball a little more and making shots. I feel like we are struggling a little bit with doing that, making our shots, finding the right read sometimes. We got to continue to get back to that and playing with each other and locking in on the defensive end."
+
+[https://www.youtube.com/watch?v=1euHprwdvh8&t=13s](https://www.youtube.com/watch?v=1euHprwdvh8&t=13s)
+
+<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=13&q=1) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=13&q=1&slack=1)</small>
+
+**2. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive" — Kel'el Ware on his individual aggressive play style** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
+
+Kel'el Ware: "I'm playing more aggressive. Like I said, shots aren't really falling for everyone right now, so I'm just trying to pick up a little bit of slack and be more aggressive and just to try to get better each and every game, even with everything that's going on."
+
+[https://www.youtube.com/watch?v=1euHprwdvh8&t=75s](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
+
+<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=75&q=2) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=75&q=2&slack=1)</small>
+
+**3. Kel'el Ware — "for him, his main thing is telling me to go block shots" — Kel'el Ware on Miles' coaching and defensive expectations** [01:42](https://www.youtube.com/watch?v=1euHprwdvh8&t=102s)
+
+Kel'el Ware: "I just continue to play the right way, continue to be aggressive, make the right reads. For him, his main thing is telling me to go block shots. I got to do a better job at that as well. I feel like defensively though, it's everyone. But for sure with me, I got to do better with blocking shots and you know, protecting the rim more. That's where most of the points be coming from."
+
+[https://www.youtube.com/watch?v=1euHprwdvh8&t=102s](https://www.youtube.com/watch?v=1euHprwdvh8&t=102s)
+
+<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=102&q=3) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=102&q=3&slack=1)</small>
+
+**4. Kel'el Ware — "that's the first line of defense. That's what I mean when you just got to stay in front" — Kel'el Ware on the importance of perimeter defense** [02:24](https://www.youtube.com/watch?v=1euHprwdvh8&t=144s)
+
+Kel'el Ware: "That's the first line of defense. That's what I mean when you just got to stay in front. And when it comes to just having the will to do that, take the first bump to them, not to the point where the guard can drive the foul, but just be a little bit more aggressive with standing in front of your guy. Now then I'm playing too at the end, but that's my job though. I got to be able to play too, got to be able to protect the paint."
+
+[https://www.youtube.com/watch?v=1euHprwdvh8&t=144s](https://www.youtube.com/watch?v=1euHprwdvh8&t=144s)
+
+<small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=144&q=4) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=144&q=4&slack=1)</small>
 
 ---
 
@@ -166,15 +266,15 @@ Source: [https://www.youtube.com/watch?v=7R09zJVLteQ](https://www.youtube.com/wa
 
 _Speakers identified: Brandon Miller_
 
-**1. Brandon Miller — "finding ways to execute on down the stretch of the game" — Brandon Miller on Hornets' resilience and execution during comeback win** [00:04](https://www.youtube.com/watch?v=7R09zJVLteQ&t=4s)
+**1. Brandon Miller — "finding ways to execute on down the stretch of the game" — Brandon Miller on Hornets' resilience during injury-plagued stretch** [00:04](https://www.youtube.com/watch?v=7R09zJVLteQ&t=4s)
 
-Brandon Miller: "I think just the focus and the trust. Obviously, we got some guys back, Grayson some guys out, so just finding ways to execute on down the stretch of the game. Obviously, it's a tough crowd, so just finding ways to execute and just pull out a win at a way at a way was good for us."
+Brandon Miller: "I think just the focus and the trust. Obviously, we got some guys back, Grayson some guys out, so just finding ways to execute on down the stretch of the game. Obviously, it's a tough crowd, so just finding ways to execute and just pull out a win at a way, at a way was good for us."
 
 [https://www.youtube.com/watch?v=7R09zJVLteQ&t=4s](https://www.youtube.com/watch?v=7R09zJVLteQ&t=4s)
 
 <small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=4&q=1) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=4&q=1&slack=1)</small>
 
-**2. Brandon Miller — "having the mindset of next man's up" — Brandon Miller on Hornets' next-man-up mentality and Giannis Antetokounmpo's impact** [00:34](https://www.youtube.com/watch?v=7R09zJVLteQ&t=34s)
+**2. Brandon Miller — "having the mindset of next man's up" — Brandon Miller on Hornets' next-man-up mentality** [00:34](https://www.youtube.com/watch?v=7R09zJVLteQ&t=34s)
 
 Brandon Miller: "Having the mindset of next man's up. I feel like Hornets started off a little slow, but as the game went on, I feel like he got comfortable of his tasks and his focus. So just having guys having that next-up mentality gives us a chance to win any ball game."
 
@@ -182,17 +282,17 @@ Brandon Miller: "Having the mindset of next man's up. I feel like Hornets starte
 
 <small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=34&q=2) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=34&q=2&slack=1)</small>
 
-**3. Brandon Miller — "obviously we had a game plan of stopping their creators" — Brandon Miller on defensive strategy against Giannis Antetokounmpo and Bam Adebayo** [01:08](https://www.youtube.com/watch?v=7R09zJVLteQ&t=68s)
+**3. Brandon Miller — "we had a game plan of stopping their creators" — Brandon Miller on defensive focus against Giannis Antetokounmpo and Bam Adebayo** [01:06](https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s)
 
-Brandon Miller: "Obviously we had a game plan of stopping their creators. Giannis was one, Bam was another one. So just kind of keying in on those guys, being focused on our defensive side and then our defensive tendencies which led to threes. So I can say our defense kind of carried over to our offense as far as shot making, shot prep, or if it's a great shot or a bad shot, I think our defense played into that a lot."
+Brandon Miller: "I don't think it was just offense. I think we obviously had a game plan of stopping their creators. Giannis was one, Bam was another one. So just kind of keying in on those guys, being focused on our defensive side and then our defensive tendencies, which led to threes. I can say our defense kind of carried over to our offense as far as shot making, shot prep, or if it's a great shot or a bad shot, I think our defense played into that a lot."
 
-[https://www.youtube.com/watch?v=7R09zJVLteQ&t=68s](https://www.youtube.com/watch?v=7R09zJVLteQ&t=68s)
+[https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s](https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s)
 
-<small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=68&q=3) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=68&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=66&q=3) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=66&q=3&slack=1)</small>
 
-**4. Brandon Miller — "just knowing his tendencies was the biggest focus for the night" — Brandon Miller on defensive adjustments to contain Giannis Antetokounmpo** [01:45](https://www.youtube.com/watch?v=7R09zJVLteQ&t=105s)
+**4. Brandon Miller — "just knowing his tendencies was the biggest focus for the night" — Brandon Miller on defensive strategy against Giannis Antetokounmpo** [01:45](https://www.youtube.com/watch?v=7R09zJVLteQ&t=105s)
 
-Brandon Miller: "I think just early shifts. Obviously show crowd early. We know he likes to go left. If you cut him off, he's going to spin. So just knowing his tendencies was the biggest focus for the night."
+Brandon Miller: "Early shifts. Obviously show crowd early. We know he likes to go left. If you cut him off, he's going to spin. So just knowing his tendencies was the biggest focus for the night."
 
 [https://www.youtube.com/watch?v=7R09zJVLteQ&t=105s](https://www.youtube.com/watch?v=7R09zJVLteQ&t=105s)
 
@@ -397,6 +497,30 @@ Nikola Topić: "This is my first year that I have some minutes. I want to thank 
 [https://www.youtube.com/watch?v=Nhp_2UaHtns&t=271s](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=271s)
 
 <small>[Clip it](presserclips://clip?v=Nhp_2UaHtns&t=271&q=8) · [Send to Slack](presserclips://clip?v=Nhp_2UaHtns&t=271&q=8&slack=1)</small>
+
+---
+
+## Hawks vs. Spurs Postgame Press Conference: Head Coach Quin Snyder — *Atlanta Hawks*
+
+Source: [https://www.youtube.com/watch?v=aJUbeJ_MkH8](https://www.youtube.com/watch?v=aJUbeJ_MkH8)
+
+_Speakers identified: Quin Snyder_
+
+**1. Quin Snyder — "we haven't lost back-to-back games I think since maybe December 1st" — Quin Snyder on the Hawks' recent back-to-back game struggles** [00:04](https://www.youtube.com/watch?v=aJUbeJ_MkH8&t=4s)
+
+Quin Snyder: "I think games like this, it's always good to have some perspective that doesn't take the sting out of it. We haven't lost back-to-back games I think since maybe December 1st, and it's hard when the ball doesn't go in. You really have to grind through until you can get the ball to go in the basket and find some runs, and we just weren't able to get over that hump tonight."
+
+[https://www.youtube.com/watch?v=aJUbeJ_MkH8&t=4s](https://www.youtube.com/watch?v=aJUbeJ_MkH8&t=4s)
+
+<small>[Clip it](presserclips://clip?v=aJUbeJ_MkH8&t=4&q=1) · [Send to Slack](presserclips://clip?v=aJUbeJ_MkH8&t=4&q=1&slack=1)</small>
+
+**2. Quin Snyder — "some of the fouls, particularly in the second quarter, just really impacted the game" — Quin Snyder critiques the impact of fouls in the second quarter** [00:36](https://www.youtube.com/watch?v=aJUbeJ_MkH8&t=36s)
+
+Quin Snyder: "I thought some of the fouls, particularly in the second quarter, just really impacted the game. And as I said, the one thing about this group is we always compete. It didn't look pretty tonight, but everybody that goes on that court gives their all."
+
+[https://www.youtube.com/watch?v=aJUbeJ_MkH8&t=36s](https://www.youtube.com/watch?v=aJUbeJ_MkH8&t=36s)
+
+<small>[Clip it](presserclips://clip?v=aJUbeJ_MkH8&t=36&q=2) · [Send to Slack](presserclips://clip?v=aJUbeJ_MkH8&t=36&q=2&slack=1)</small>
 
 ---
 
@@ -610,6 +734,86 @@ Chris Finch: "Always Steph Curry when you play these guys, not just his shot mak
 
 ---
 
+## Grant Williams Talks About Huge Road Win vs. Heat | 12/27/2026 — *Charlotte Hornets*
+
+Source: [https://www.youtube.com/watch?v=rZGUMEPmejA](https://www.youtube.com/watch?v=rZGUMEPmejA)
+
+_Speakers identified: Grant Williams_
+
+**1. Grant Williams — "We just talked to each other and committed to playing our basketball." — Grant Williams on the team's comeback against the Heat** [00:03](https://www.youtube.com/watch?v=rZGUMEPmejA&t=3s)
+
+Grant Williams: "We just talked to each other and committed to playing our basketball, getting back, protecting the paint, making sure that we make the right play, involving guys that we consider the guys we want to go attack, and just being more mindful of what we're trying to accomplish. Also, we got a great lift. Our guys on the bench, whether it was Christian, Hannes, those guys stepped up for us and we did a good job of getting ourselves back into the game and giving ourselves a chance."
+
+[https://www.youtube.com/watch?v=rZGUMEPmejA&t=3s](https://www.youtube.com/watch?v=rZGUMEPmejA&t=3s)
+
+<small>[Clip it](presserclips://clip?v=rZGUMEPmejA&t=3&q=1) · [Send to Slack](presserclips://clip?v=rZGUMEPmejA&t=3&q=1&slack=1)</small>
+
+**2. Grant Williams — "I think that we now understand how to play with one another." — Grant Williams on the team's improved chemistry and efficiency** [00:38](https://www.youtube.com/watch?v=rZGUMEPmejA&t=38s)
+
+Grant Williams: "I think that we now understand how to play with one another. That's another thing. I think the beginning of the season, guys were just trying to make plays that they thought were the best play available, or they had something in mind themselves that another person thought was something else. So I think that camaraderie we built over the past couple months, as well as just being more mindful of what we're trying to accomplish and who we're trying to involve, has really allowed us to adapt and keep the turnovers low."
+
+[https://www.youtube.com/watch?v=rZGUMEPmejA&t=38s](https://www.youtube.com/watch?v=rZGUMEPmejA&t=38s)
+
+<small>[Clip it](presserclips://clip?v=rZGUMEPmejA&t=38&q=2) · [Send to Slack](presserclips://clip?v=rZGUMEPmejA&t=38&q=2&slack=1)</small>
+
+**3. Grant Williams — "It's next-man-up mentality. We show up for each other and honestly, we have one of the deepest teams." — Grant Williams on the team's next-man-up mentality** [01:13](https://www.youtube.com/watch?v=rZGUMEPmejA&t=73s)
+
+Grant Williams: "It's next-man-up mentality. We show up for each other and honestly, we have one of the deepest teams in the league. We have guys that are rookies that are playing quality minutes for us. We have guys who have been in the league for eight-plus years, ten-plus years, and I think that that mesh has really allowed us to be really successful to not only give the rookies a chance and have them give their opportunity, but also have some guidance along the way."
+
+[https://www.youtube.com/watch?v=rZGUMEPmejA&t=73s](https://www.youtube.com/watch?v=rZGUMEPmejA&t=73s)
+
+<small>[Clip it](presserclips://clip?v=rZGUMEPmejA&t=73&q=3) · [Send to Slack](presserclips://clip?v=rZGUMEPmejA&t=73&q=3&slack=1)</small>
+
+---
+
+## Micah Nori Postgame Interview | Portland Trail Blazers 97, Detroit Pistons 104 | Dec. 27, 2026 — *Portland Trail Blazers*
+
+Source: [https://www.youtube.com/watch?v=rqhsSH4uAvU](https://www.youtube.com/watch?v=rqhsSH4uAvU)
+
+_Speakers identified: Micah Nori_
+
+**1. Micah Nori — "it's just the first quarter, they get a big lead and then you're just battling to try to make it close" — Micah Nori on recurring first-quarter struggles during road trip** [00:06](https://www.youtube.com/watch?v=rqhsSH4uAvU&t=6s)
+
+Micah Nori: "It's the same way we lost the other three, Boston, Brooklyn, and the one we just lost in Washington and then tonight, same thing. It's just the first quarter, they get a big lead and then you're just battling to try to make it close again. It makes it, still a loss. You get it down to seven one time, you give yourself a chance to win the basketball game. The only thing I was proud of is there is never any quitting in this team, but why did it happen and the why was in the first half the turnovers, specifically in the second quarter it was the free throws we gave them."
+
+[https://www.youtube.com/watch?v=rqhsSH4uAvU&t=6s](https://www.youtube.com/watch?v=rqhsSH4uAvU&t=6s)
+
+<small>[Clip it](presserclips://clip?v=rqhsSH4uAvU&t=6&q=1) · [Send to Slack](presserclips://clip?v=rqhsSH4uAvU&t=6&q=1&slack=1)</small>
+
+**2. Micah Nori — "Donovan did a phenomenal job there early in the half, kind of set the tone" — Micah Nori praises Donovan Mitchell's impact and leadership** [00:41](https://www.youtube.com/watch?v=rqhsSH4uAvU&t=41s)
+
+Micah Nori: "We only turned it over seven times, we had two offensive rebounds in the first half, found a way to get eight. Donovan did a phenomenal job there early in the half, kind of set the tone. And then I was really proud of the way Deni Avdija responded after the first half that he had. I thought defensively he really locked in, we did a really good job after spotting them 34 points in the first quarter to hold them to 104 the rest of the game."
+
+[https://www.youtube.com/watch?v=rqhsSH4uAvU&t=41s](https://www.youtube.com/watch?v=rqhsSH4uAvU&t=41s)
+
+<small>[Clip it](presserclips://clip?v=rqhsSH4uAvU&t=41&q=2) · [Send to Slack](presserclips://clip?v=rqhsSH4uAvU&t=41&q=2&slack=1)</small>
+
+**3. Micah Nori — "realizing that it was a pick and roll game against a team that is very, very physical" — Micah Nori explains offensive adjustments against physical defense** [01:20](https://www.youtube.com/watch?v=rqhsSH4uAvU&t=80s)
+
+Micah Nori: "Realizing that it was a pick and roll game against a team that is very, very physical, they switch quite a bit and they're active. We basically just got to our actions right away where it was more pick and roll and then we started going small, small pick and roll and trying to get the matchup that we wanted. And then it was a game where we get into the paint, get some shooters on the floor, get some good looks from three and then like you say, we can't control if they go in or not, but that was what the game was."
+
+[https://www.youtube.com/watch?v=rqhsSH4uAvU&t=80s](https://www.youtube.com/watch?v=rqhsSH4uAvU&t=80s)
+
+<small>[Clip it](presserclips://clip?v=rqhsSH4uAvU&t=80&q=3) · [Send to Slack](presserclips://clip?v=rqhsSH4uAvU&t=80&q=3&slack=1)</small>
+
+**4. Micah Nori — "he just finds a way again to get 20 shots, he goes six for 14 from three" — Micah Nori praises Tumani Camara's offensive and defensive contributions** [01:56](https://www.youtube.com/watch?v=rqhsSH4uAvU&t=116s)
+
+Micah Nori: "I don't run plays for **Tumani Camara**, but he just finds a way again to get 20 shots, he goes six for 14 from three, finds himself with 24 points and 11 boards. It's just a phenomenal asset to have and a guy that you love to have in your rotation that guards the best player every night, plays every night and then again, knocks down the corner threes and just does everything that you're asking. He impacts winning and he's a winning player and can't have enough superlatives about **Tumani Camara**."
+
+[https://www.youtube.com/watch?v=rqhsSH4uAvU&t=116s](https://www.youtube.com/watch?v=rqhsSH4uAvU&t=116s)
+
+<small>[Clip it](presserclips://clip?v=rqhsSH4uAvU&t=116&q=4) · [Send to Slack](presserclips://clip?v=rqhsSH4uAvU&t=116&q=4&slack=1)</small>
+
+**5. Micah Nori — "we reset, it's a good moment to reset, meaning that we have 50 games left" — Micah Nori on resetting and refocusing for upcoming games** [02:44](https://www.youtube.com/watch?v=rqhsSH4uAvU&t=164s)
+
+Micah Nori: "We reset, it's a good moment to reset, meaning that we have 50 games left. We're going back home, the Western Conference is going nowhere, we're right there still in the mix of everything. Everything that we want is still right in front of us. I think it's good that we're getting ready to play a Brooklyn team that we've got a bad taste in our mouth from the other night and we're getting ready to play a Boston team right after that that also we have a bad taste in our mouth."
+
+[https://www.youtube.com/watch?v=rqhsSH4uAvU&t=164s](https://www.youtube.com/watch?v=rqhsSH4uAvU&t=164s)
+
+<small>[Clip it](presserclips://clip?v=rqhsSH4uAvU&t=164&q=5) · [Send to Slack](presserclips://clip?v=rqhsSH4uAvU&t=164&q=5&slack=1)</small>
+
+---
+
 ## Coach Daigneault on Confidence and Togetherness | Postgame Media | December 27, 2026 — *Oklahoma City Thunder*
 
 Source: [https://www.youtube.com/watch?v=tZUeShwQp_U](https://www.youtube.com/watch?v=tZUeShwQp_U)
@@ -655,3 +859,67 @@ Mark Daigneault: "He's just the man, as we've talked about ad nauseam. I don't k
 [https://www.youtube.com/watch?v=tZUeShwQp_U&t=264s](https://www.youtube.com/watch?v=tZUeShwQp_U&t=264s)
 
 <small>[Clip it](presserclips://clip?v=tZUeShwQp_U&t=264&q=5) · [Send to Slack](presserclips://clip?v=tZUeShwQp_U&t=264&q=5&slack=1)</small>
+
+---
+
+## Nate Ament Postgame Media Availability | 12.27.26 — *Milwaukee Bucks*
+
+Source: [https://www.youtube.com/watch?v=ujjnSQjIgco](https://www.youtube.com/watch?v=ujjnSQjIgco)
+
+_Speakers identified: Nate Ament_
+
+**1. Nate Ament — "certain points where we start to drift away from each other and start thinking about ourselves" — Nate Ament on the team's offensive inconsistency and ball movement** [00:23](https://www.youtube.com/watch?v=ujjnSQjIgco&t=23s)
+
+Nate Ament: "We have spurs where we are clicking on all cylinders and sharing the ball and looking great. It is just those certain points where we start to drift away from each other and start thinking about ourselves, that we just have to clean up. Everyone has good intentions, everyone obviously wants to win, everyone wants to play together. It is just sometimes habits take over and we just have to fix it."
+
+[https://www.youtube.com/watch?v=ujjnSQjIgco&t=23s](https://www.youtube.com/watch?v=ujjnSQjIgco&t=23s)
+
+<small>[Clip it](presserclips://clip?v=ujjnSQjIgco&t=23&q=1) · [Send to Slack](presserclips://clip?v=ujjnSQjIgco&t=23&q=1&slack=1)</small>
+
+**2. Nate Ament — "you make a mistake on defense, you try to make it up on the offensive end" — Nate Ament on the domino effect of defensive mistakes** [01:25](https://www.youtube.com/watch?v=ujjnSQjIgco&t=85s)
+
+Nate Ament: "There is a lot of things that can contribute to it. Sometimes it might be just a domino effect. You make a mistake on defense, you try to make it up on the offensive end, or someone misses you the play before and now it is my turn to get a shot up. It is probably a lot more complicated than that, but that is probably the question that we need to answer."
+
+[https://www.youtube.com/watch?v=ujjnSQjIgco&t=85s](https://www.youtube.com/watch?v=ujjnSQjIgco&t=85s)
+
+<small>[Clip it](presserclips://clip?v=ujjnSQjIgco&t=85&q=2) · [Send to Slack](presserclips://clip?v=ujjnSQjIgco&t=85&q=2&slack=1)</small>
+
+**3. Nate Ament — "it speaks a lot to Bogie and just his confidence and his work ethic" — Nate Ament on the development and confidence of teammate Bogie** [02:05](https://www.youtube.com/watch?v=ujjnSQjIgco&t=125s)
+
+Nate Ament: "Me and Braden have been all around the starting lineup, but it speaks a lot to **Bogie** and just his confidence and his work ethic and his mentality. He has been flying in and out of the G League, which is not an easy thing to do. He has been playing great in the G League and then he comes here and plays his tail off and does all the right things and makes all the right plays. I am super proud of the way he has been putting games together in the G League and then also coming up here and playing with us."
+
+[https://www.youtube.com/watch?v=ujjnSQjIgco&t=125s](https://www.youtube.com/watch?v=ujjnSQjIgco&t=125s)
+
+<small>[Clip it](presserclips://clip?v=ujjnSQjIgco&t=125&q=3) · [Send to Slack](presserclips://clip?v=ujjnSQjIgco&t=125&q=3&slack=1)</small>
+
+**4. Nate Ament — "it is hard to stay the course and not develop bad habits when we are playing" — Nate Ament on the challenge of maintaining good habits during losing streaks** [02:45](https://www.youtube.com/watch?v=ujjnSQjIgco&t=165s)
+
+Nate Ament: "Me and Braden are just trying to keep growing. It is hard to stay the course and not develop bad habits when we are playing the way we are, honestly. But coach has been doing a good job of staying on us and making sure that we are developing the right habits."
+
+[https://www.youtube.com/watch?v=ujjnSQjIgco&t=165s](https://www.youtube.com/watch?v=ujjnSQjIgco&t=165s)
+
+<small>[Clip it](presserclips://clip?v=ujjnSQjIgco&t=165&q=4) · [Send to Slack](presserclips://clip?v=ujjnSQjIgco&t=165&q=4&slack=1)</small>
+
+**5. Nate Ament — "he has been killing it in the G League and coming up here, it is not easy" — Nate Ament on the versatility and impact of teammate Caspers** [03:03](https://www.youtube.com/watch?v=ujjnSQjIgco&t=183s)
+
+Nate Ament: "He has been killing it in the G League and coming up here, it is not easy to do. But him as a point guard and leading our offense, making the right plays, still playing hard on the defensive end too, he can do it all. It is good to have him and a young core that really embraces what coach is preaching."
+
+[https://www.youtube.com/watch?v=ujjnSQjIgco&t=183s](https://www.youtube.com/watch?v=ujjnSQjIgco&t=183s)
+
+<small>[Clip it](presserclips://clip?v=ujjnSQjIgco&t=183&q=5) · [Send to Slack](presserclips://clip?v=ujjnSQjIgco&t=183&q=5&slack=1)</small>
+
+**6. Nate Ament — "I just try to take it possession by possession" — Nate Ament on his approach to maximizing limited playing time** [03:29](https://www.youtube.com/watch?v=ujjnSQjIgco&t=209s)
+
+Nate Ament: "I just try to take it possession by possession. Things like minutes are out of my control, so I cannot control when I am in the game, when I am out of the game, if I am hurt or if I am not. I am just trying to come in every day with the same mentality of getting better and how can I help the team."
+
+[https://www.youtube.com/watch?v=ujjnSQjIgco&t=209s](https://www.youtube.com/watch?v=ujjnSQjIgco&t=209s)
+
+<small>[Clip it](presserclips://clip?v=ujjnSQjIgco&t=209&q=6) · [Send to Slack](presserclips://clip?v=ujjnSQjIgco&t=209&q=6&slack=1)</small>
+
+**7. Nate Ament — "when we are going through adversity like this and it is uncomfortable, this is where growth happens" — Nate Ament on finding growth through team adversity** [04:23](https://www.youtube.com/watch?v=ujjnSQjIgco&t=263s)
+
+Nate Ament: "When we are going through adversity like this and it is uncomfortable, I think this is where the most growth happens. How can we fight our way out of this whole we dug ourselves? It is a game-by-game process, but staying together off the court and making sure that at the end of the day it is more than just basketball with us, we are a team, a family, so we are just trying to stay together that way."
+
+[https://www.youtube.com/watch?v=ujjnSQjIgco&t=263s](https://www.youtube.com/watch?v=ujjnSQjIgco&t=263s)
+
+<small>[Clip it](presserclips://clip?v=ujjnSQjIgco&t=263&q=7) · [Send to Slack](presserclips://clip?v=ujjnSQjIgco&t=263&q=7&slack=1)</small>

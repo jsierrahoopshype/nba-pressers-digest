@@ -1,0 +1,163 @@
+{
+  "video_title": "Mitch Johnson On Carter Bryant's Career- High Performance",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:13",
+      "summary_phrase": "Carter Bryant's development and commitment to the team's process",
+      "names_mentioned": [
+        "Carter Bryant"
+      ],
+      "excerpt": "It's one of the more rewarding things when you get into this coaching deal when you see a young player that continues to make incremental gains",
+      "quote": "Carter Bryant is stuck to the process and he's put a lot of hard work in that's gone before this opportunity which has allowed him to be prepared and meet this opportunity. It's one of the more rewarding things when you get into this coaching deal when you see a young player that continues to make incremental gains and then you get some really talented players that are able to make some pretty big strides. I'm just happy for him because it hasn't always been easy and it hasn't always been probably what he wanted or wanted to hear, but that never took away from him working and putting in the time.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Mitch Johnson praises Carter Bryant for his patience and hard work, noting that it is rewarding to see a young player make big strides after putting in the time when things were not always easy.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Carter Bryant"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses Carter Bryant's development and work ethic following his career-high performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:43",
+      "summary_phrase": "Impact of missing key players on team identity and style",
+      "names_mentioned": [
+        "Fox",
+        "Kelden",
+        "Tobias Harris"
+      ],
+      "excerpt": "It's going to feel different when you have the biggest puzzle piece not available or the amount of puzzle pieces not available.",
+      "quote": "There's an acknowledgement of the brand of basketball that we're going to play. Just because it's the same words or the same style, it's going to feel different when you have the biggest puzzle piece not available or the amount of puzzle pieces not available. Our style has looked different with Fox and Kelden out at times. Whenever you take guys that are typically playing or you add guys like Tobias Harris, there's a different dynamic. You're trying to create an identity and a brand that can work and execute through whatever the circumstances are, but it would be ignorant to say that it's not different, especially with Victor.",
+      "text_blocks": [],
+      "start_seconds": 103,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Mitch Johnson admits the Spurs identity looks different without Victor Wembanyama, saying it would be ignorant to suggest the team style remains the same when missing their biggest puzzle piece.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama",
+          "Tobias Harris"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson explains how the team's identity and style change when key players like Victor Wembanyama are unavailable.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:37",
+      "summary_phrase": "Dillon and Steph's offensive performance and team ball movement",
+      "names_mentioned": [
+        "Dillon",
+        "Steph"
+      ],
+      "excerpt": "I don't know if they can get 50 if they didn't have 12 assists and four turnovers",
+      "quote": "I don't know if they can get 50 if they didn't have 12 assists and four turnovers and they had plenty more early passes that got the ball moving. In this league, typically when you are at the top of the scouting report in some capacity you're going to have multiple people on you, whether that's a show, a crowd, a double, whether that's how they guard a pick and roll. You have to continue to understand if that's what you've done, you've created advantage for your team. If you make that pass, typically now if the players on the floor with you make appropriate decisions, you're going to produce a really, really good look.",
+      "text_blocks": [],
+      "start_seconds": 157,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson emphasizes the importance of ball movement, noting that when top players draw multiple defenders, making the right pass is the key to creating high quality looks for the rest of the team.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson analyzes the importance of ball movement and decision-making when star players face defensive pressure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:46",
+      "summary_phrase": "Bench players stepping up during injury-riddled rotation",
+      "names_mentioned": [
+        "Carter",
+        "Jakobi",
+        "Terris",
+        "Kelden",
+        "Diaren",
+        "Vic"
+      ],
+      "excerpt": "A lot of those guys got to understand when at times you got to work and you got to act like you're playing 32 minutes",
+      "quote": "Whether it's Carter, Jakobi, Terris had a good game tonight. It seems like the guys who maybe weren't part of the rotation at the beginning of the season are making the most of the opportunities that are coming with no Kelden, no Diaren and tonight no Vic. A lot of those guys got to understand when at times you got to work and you got to act like you're playing 32 minutes and you may not play for 32 days. If you can have that maturity, that discipline, that competitiveness, that's what gets you ready for an opportunity because you never know where it's coming from and all those guys have done a great job with that.",
+      "text_blocks": [],
+      "start_seconds": 226,
+      "end_seconds": 271,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mitch Johnson credits the Spurs bench for staying ready during the injury crisis, telling players they must act like they are playing 32 minutes even if they have not seen the floor in 32 days.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Carter Bryant",
+          "Jakobi",
+          "Terris",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson praises bench players for staying prepared and performing well while rotation players are out due to injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "-q5WKXFgvOI",
+  "url": "https://www.youtube.com/watch?v=-q5WKXFgvOI",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-28T03:03:23Z",
+  "duration_seconds": 331,
+  "processed_at": "2026-12-28T03:09:46Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}

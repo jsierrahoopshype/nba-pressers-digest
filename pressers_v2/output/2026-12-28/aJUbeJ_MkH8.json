@@ -1,0 +1,77 @@
+{
+  "video_title": "Hawks vs. Spurs Postgame Press Conference: Head Coach Quin Snyder",
+  "speakers_seen": [
+    "Quin Snyder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:04",
+      "summary_phrase": "Quin Snyder on the Hawks' recent back-to-back game struggles",
+      "names_mentioned": [],
+      "excerpt": "we haven't lost back-to-back games I think since maybe December 1st",
+      "quote": "I think games like this, it's always good to have some perspective that doesn't take the sting out of it. We haven't lost back-to-back games I think since maybe December 1st, and it's hard when the ball doesn't go in. You really have to grind through until you can get the ball to go in the basket and find some runs, and we just weren't able to get over that hump tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quin Snyder on the Hawks struggling to find rhythm in tonight's loss: We really have to grind through until we can get the ball to go in the basket and find some runs and we just were not able to get over that hump tonight.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder discusses the team's performance and struggles during their recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:36",
+      "summary_phrase": "Quin Snyder critiques the impact of fouls in the second quarter",
+      "names_mentioned": [],
+      "excerpt": "some of the fouls, particularly in the second quarter, just really impacted the game",
+      "quote": "I thought some of the fouls, particularly in the second quarter, just really impacted the game. And as I said, the one thing about this group is we always compete. It didn't look pretty tonight, but everybody that goes on that court gives their all.",
+      "verbatim_original_language": "",
+      "start_seconds": 36,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quin Snyder points to the second quarter as a turning point in tonight's loss to the Spurs: I thought some of the fouls particularly in the second quarter just really impacted the game.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder addresses how foul trouble in the second quarter affected the team's rhythm during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "aJUbeJ_MkH8",
+  "url": "https://www.youtube.com/watch?v=aJUbeJ_MkH8",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-28T02:36:05Z",
+  "duration_seconds": 71,
+  "processed_at": "2026-12-28T03:09:41Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}

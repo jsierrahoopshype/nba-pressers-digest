@@ -1,0 +1,229 @@
+{
+  "video_title": "Nate Ament Postgame Media Availability | 12.27.26",
+  "speakers_seen": [
+    "Nate Ament"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Nate Ament",
+      "timestamp": "00:23",
+      "summary_phrase": "Nate Ament on the team's offensive inconsistency and ball movement",
+      "names_mentioned": [],
+      "excerpt": "certain points where we start to drift away from each other and start thinking about ourselves",
+      "quote": "We have spurs where we are clicking on all cylinders and sharing the ball and looking great. It is just those certain points where we start to drift away from each other and start thinking about ourselves, that we just have to clean up. Everyone has good intentions, everyone obviously wants to win, everyone wants to play together. It is just sometimes habits take over and we just have to fix it.",
+      "verbatim_original_language": "",
+      "start_seconds": 23,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Nate Ament says the Bucks need to clean up their offensive habits and stop drifting away from each other during games to avoid playing selfishly.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Nate Ament discusses the team's offensive inconsistency and the need to improve ball movement during his postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Nate Ament",
+      "timestamp": "01:25",
+      "summary_phrase": "Nate Ament on the domino effect of defensive mistakes",
+      "names_mentioned": [],
+      "excerpt": "you make a mistake on defense, you try to make it up on the offensive end",
+      "quote": "There is a lot of things that can contribute to it. Sometimes it might be just a domino effect. You make a mistake on defense, you try to make it up on the offensive end, or someone misses you the play before and now it is my turn to get a shot up. It is probably a lot more complicated than that, but that is probably the question that we need to answer.",
+      "verbatim_original_language": "",
+      "start_seconds": 85,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Nate Ament describes the Bucks defensive struggles as a domino effect where one mistake leads to players trying to overcompensate on the offensive end.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Nate Ament explains how defensive mistakes can lead to poor offensive decision-making for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Nate Ament",
+      "timestamp": "02:05",
+      "summary_phrase": "Nate Ament on the development and confidence of teammate Bogie",
+      "names_mentioned": [
+        "Bogie"
+      ],
+      "excerpt": "it speaks a lot to Bogie and just his confidence and his work ethic",
+      "quote": "Me and Braden have been all around the starting lineup, but it speaks a lot to Bogie and just his confidence and his work ethic and his mentality. He has been flying in and out of the G League, which is not an easy thing to do. He has been playing great in the G League and then he comes here and plays his tail off and does all the right things and makes all the right plays. I am super proud of the way he has been putting games together in the G League and then also coming up here and playing with us.",
+      "verbatim_original_language": "",
+      "start_seconds": 125,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Nate Ament praises Bogie for his work ethic and mentality while navigating the difficult transition between the G League and the Bucks rotation.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bogie"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nate Ament praises his teammate Bogie for his work ethic and performance while transitioning between the G League and the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Nate Ament",
+      "timestamp": "02:45",
+      "summary_phrase": "Nate Ament on the challenge of maintaining good habits during losing streaks",
+      "names_mentioned": [],
+      "excerpt": "it is hard to stay the course and not develop bad habits when we are playing",
+      "quote": "Me and Braden are just trying to keep growing. It is hard to stay the course and not develop bad habits when we are playing the way we are, honestly. But coach has been doing a good job of staying on us and making sure that we are developing the right habits.",
+      "verbatim_original_language": "",
+      "start_seconds": 165,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Nate Ament admits it is hard to maintain good habits during the current losing streak but says the coaching staff is keeping the team focused on development.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Nate Ament discusses the difficulty of maintaining good habits during a losing streak and the role of the coaching staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Nate Ament",
+      "timestamp": "03:03",
+      "summary_phrase": "Nate Ament on the versatility and impact of teammate Caspers",
+      "names_mentioned": [
+        "Caspers"
+      ],
+      "excerpt": "he has been killing it in the G League and coming up here, it is not easy",
+      "quote": "He has been killing it in the G League and coming up here, it is not easy to do. But him as a point guard and leading our offense, making the right plays, still playing hard on the defensive end too, he can do it all. It is good to have him and a young core that really embraces what coach is preaching.",
+      "verbatim_original_language": "",
+      "start_seconds": 183,
+      "end_seconds": 207,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nate Ament highlights the versatility of Caspers as a point guard who can lead the offense and play hard on the defensive end.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Caspers"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nate Ament highlights the versatility and impact of his teammate Caspers on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Nate Ament",
+      "timestamp": "03:29",
+      "summary_phrase": "Nate Ament on his approach to maximizing limited playing time",
+      "names_mentioned": [],
+      "excerpt": "I just try to take it possession by possession",
+      "quote": "I just try to take it possession by possession. Things like minutes are out of my control, so I cannot control when I am in the game, when I am out of the game, if I am hurt or if I am not. I am just trying to come in every day with the same mentality of getting better and how can I help the team.",
+      "verbatim_original_language": "",
+      "start_seconds": 209,
+      "end_seconds": 234,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Nate Ament on his approach to limited minutes: I just try to take it possession by possession and focus on getting better every day.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Nate Ament describes his mindset regarding limited playing time and his focus on daily improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Nate Ament",
+      "timestamp": "04:23",
+      "summary_phrase": "Nate Ament on finding growth through team adversity",
+      "names_mentioned": [],
+      "excerpt": "when we are going through adversity like this and it is uncomfortable, this is where growth happens",
+      "quote": "When we are going through adversity like this and it is uncomfortable, I think this is where the most growth happens. How can we fight our way out of this whole we dug ourselves? It is a game-by-game process, but staying together off the court and making sure that at the end of the day it is more than just basketball with us, we are a team, a family, so we are just trying to stay together that way.",
+      "verbatim_original_language": "",
+      "start_seconds": 263,
+      "end_seconds": 293,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Nate Ament believes the current adversity is where the most growth happens for the Bucks and emphasizes the importance of staying together as a family.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Nate Ament reflects on the importance of team unity and growth while navigating a difficult period for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "ujjnSQjIgco",
+  "url": "https://www.youtube.com/watch?v=ujjnSQjIgco",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-28T02:30:31Z",
+  "duration_seconds": 308,
+  "processed_at": "2026-12-28T03:10:00Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}
