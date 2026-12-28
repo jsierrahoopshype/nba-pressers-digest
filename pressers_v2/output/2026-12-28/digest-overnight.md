@@ -48,7 +48,17 @@ From: [Carter Bryant on His Finding His Way on Both Sides of the Ball](https://w
 
 <small>[Clip it](presserclips://clip?v=csv6eFZ5uUo&t=204&q=5) · [Send to Slack](presserclips://clip?v=csv6eFZ5uUo&t=204&q=5&slack=1)</small>
 
-**6. Stephon Castle — "he can't really hide his emotions on his face, so sometimes it's funny, sometimes it's tough." — Stephon Castle on teammate Harrison Ingram's emotional playing style** [00:40](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=40s)
+**6. Tyrese Maxey — "I don't care about that. Other people critiquing me, honestly, I care about what my teammates feel." — Tyrese Maxey on ignoring outside criticism** [05:21](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=321s)
+
+Tyrese Maxey: "I don't care about that. Other people critiquing me, honestly, I care about what my teammates feel. I don't care about letting my teammates down. That's what I care about. The outside noise is just noise. I think it's just funny. I said a couple of games ago, after we played the Mavericks, it was people saying me and V.J. got into a fight. That means nothing to me. All the outside noise means nothing to me."
+
+[https://www.youtube.com/watch?v=tKRGWzF1TH0&t=321s](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=321s)
+
+From: [Tyrese Maxey 12/27/26 Postgame - 76ers vs Clippers, 'I work too hard to not be confident in my game'](https://www.youtube.com/watch?v=tKRGWzF1TH0) · *HoopsHype*
+
+<small>[Clip it](presserclips://clip?v=tKRGWzF1TH0&t=321&q=7) · [Send to Slack](presserclips://clip?v=tKRGWzF1TH0&t=321&q=7&slack=1)</small>
+
+**7. Stephon Castle — "he can't really hide his emotions on his face, so sometimes it's funny, sometimes it's tough." — Stephon Castle on teammate Harrison Ingram's emotional playing style** [00:40](https://www.youtube.com/watch?v=2gtxbW0s2XY&t=40s)
 
 Stephon Castle: "Just how much he cares. I think he can't really hide his emotions on his face, so sometimes it's funny, sometimes it's tough, but especially when he's playing well and he's trying not to show it and act all nonchalant, that's when I feel like it's the best. I think just how hard he plays, whether he's scoring the ball or not, is a big trait of his."
 
@@ -58,7 +68,7 @@ From: [Stephon Castle on Spurs Setting the Tone Early in the Game](https://www.y
 
 <small>[Clip it](presserclips://clip?v=2gtxbW0s2XY&t=40&q=2) · [Send to Slack](presserclips://clip?v=2gtxbW0s2XY&t=40&q=2&slack=1)</small>
 
-**7. Jarrett Allen — "AD was killing us in the first half, and we were just trying to help off of him" — Jarrett Allen on the defensive strategy against Anthony Davis** [03:25](https://www.youtube.com/watch?v=RiuAzk727CE&t=205s)
+**8. Jarrett Allen — "AD was killing us in the first half, and we were just trying to help off of him" — Jarrett Allen on the defensive strategy against Anthony Davis** [03:25](https://www.youtube.com/watch?v=RiuAzk727CE&t=205s)
 
 Jarrett Allen: "AD was killing us in the first half, and we were just trying to help off of him. We were trying to do a lot of things to do team defense, and we decided that he was the danger, and we were just trying to take the ball out of his hand, make sure that if he did decide to shoot it, it was going to be a bad shot because three people were in front of him."
 
@@ -68,7 +78,7 @@ From: [Cavs vs Wizards \| Jarrett Allen Post Game \| 12.27.2026](https://www.you
 
 <small>[Clip it](presserclips://clip?v=RiuAzk727CE&t=205&q=8) · [Send to Slack](presserclips://clip?v=RiuAzk727CE&t=205&q=8&slack=1)</small>
 
-**8. Julian Strawther — "Jamal for sure. Jamal, he has always been in my corner and there has been nights where I text him." — Julian Strawther on Jamal Murray's mentorship** [15:13](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=913s)
+**9. Julian Strawther — "Jamal for sure. Jamal, he has always been in my corner and there has been nights where I text him." — Julian Strawther on Jamal Murray's mentorship** [15:13](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=913s)
 
 Julian Strawther: "**Jamal** for sure. **Jamal**, he has always been in my corner and there has been nights where I text him after after games and even previous years where I just told him like, bro, I do not know like, I do not know what to do, like what can I do? And you know, he has been there for me, just giving me advice, keeping me, keep my spirits lifted, and then also just, you know, with my game, just showing me different nuances and different things I can add. So, I am really appreciative of what **Jamal** has meant to me."
 
@@ -78,7 +88,7 @@ From: [Full Denver Nuggets Postgame Media Availability vs. IND🎙](https://www.
 
 <small>[Clip it](presserclips://clip?v=2r4z0dMvRFU&t=913&q=8) · [Send to Slack](presserclips://clip?v=2r4z0dMvRFU&t=913&q=8&slack=1)</small>
 
-**9. Brandon Miller — "we had a game plan of stopping their creators" — Brandon Miller on defensive focus against Giannis Antetokounmpo and Bam Adebayo** [01:06](https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s)
+**10. Brandon Miller — "we had a game plan of stopping their creators" — Brandon Miller on defensive focus against Giannis Antetokounmpo and Bam Adebayo** [01:06](https://www.youtube.com/watch?v=7R09zJVLteQ&t=66s)
 
 Brandon Miller: "I don't think it was just offense. I think we obviously had a game plan of stopping their creators. Giannis was one, Bam was another one. So just kind of keying in on those guys, being focused on our defensive side and then our defensive tendencies, which led to threes. I can say our defense kind of carried over to our offense as far as shot making, shot prep, or if it's a great shot or a bad shot, I think our defense played into that a lot."
 
@@ -88,7 +98,7 @@ From: [Brandon Miller Talks About 33 Point Outing in Win vs. Heat \| 12/27/2026]
 
 <small>[Clip it](presserclips://clip?v=7R09zJVLteQ&t=66&q=3) · [Send to Slack](presserclips://clip?v=7R09zJVLteQ&t=66&q=3&slack=1)</small>
 
-**10. Zach Lavine — "I was ironically, we were just talking about it a couple weeks ago, I was like man" — Zach Lavine on hitting a long-range shot and team's shooting struggles** [14:29](https://www.youtube.com/watch?v=GN390YbaMVU&t=869s)
+**11. Zach Lavine — "I was ironically, we were just talking about it a couple weeks ago, I was like man" — Zach Lavine on hitting a long-range shot and team's shooting struggles** [14:29](https://www.youtube.com/watch?v=GN390YbaMVU&t=869s)
 
 Zach Lavine: "I was ironically, we were just talking about it a couple weeks ago, I was like man, everyone seems to hit a half court shot. I ain't seen one here in a couple years, but it looked good. That would have helped at the end of the game, but I know that's a prayer. You did it like five minutes after **Dylan Harper** did the same thing, they did too. Did his count? Yes. Of course, that seems about right for us this year."
 
@@ -96,7 +106,7 @@ Zach Lavine: "I was ironically, we were just talking about it a couple weeks ago
 
 From: [Mike Woodson, Kings players assess close loss to Jazz \| NBC Sports California](https://www.youtube.com/watch?v=GN390YbaMVU) · *Sacramento Kings*
 
-**11. Jared McCain — "He's so tough. It's funny when he's out there, he's just able to maneuver." — Jared McCain on Jalen Williams' toughness and growth** [03:58](https://www.youtube.com/watch?v=JEUGmb6fwD4&t=238s)
+**12. Jared McCain — "He's so tough. It's funny when he's out there, he's just able to maneuver." — Jared McCain on Jalen Williams' toughness and growth** [03:58](https://www.youtube.com/watch?v=JEUGmb6fwD4&t=238s)
 
 Jared McCain: "He's so tough. It's funny when he's out there, he's just able to maneuver out there and sometimes I'm like, 'Wow, I need to add that to my bag.' He's been working really hard to get back and to see him flourish, to see his shots go in, his reads, he thinks the game very well, his finishing, and now his shooting, it's really awesome to see him go out there and just hoop."
 
@@ -106,7 +116,7 @@ From: [Jared McCain on Playing Free \| Postgame Media \| December 27, 2026](http
 
 <small>[Clip it](presserclips://clip?v=JEUGmb6fwD4&t=238&q=6) · [Send to Slack](presserclips://clip?v=JEUGmb6fwD4&t=238&q=6&slack=1)</small>
 
-**12. Darius Acuff Jr. — "I just think our starts has been bad the last two to three games." — Darius Acuff Jr. on the Kings' recent poor game starts** [00:14](https://www.youtube.com/watch?v=MILpKfPmmkE&t=14s)
+**13. Darius Acuff Jr. — "I just think our starts has been bad the last two to three games." — Darius Acuff Jr. on the Kings' recent poor game starts** [00:14](https://www.youtube.com/watch?v=MILpKfPmmkE&t=14s)
 
 Darius Acuff Jr.: "Most definitely improving. I just think our starts has been bad the last two to three games, and that starts with me just coming out lackluster. Getting the team down double digits early in the first quarter, that can't happen because we got to fight all the way back. And now we in a game like that where we could have just been up the whole game if we do the little things, but I just think we got to have better starts. But I definitely see the improvement every game for sure."
 
@@ -114,7 +124,7 @@ Darius Acuff Jr.: "Most definitely improving. I just think our starts has been b
 
 From: [Darius Acuff Jr. states Kings need better starts after loss \| NBC Sports California](https://www.youtube.com/watch?v=MILpKfPmmkE) · *Sacramento Kings*
 
-**13. Ausar Thompson — "We knew we were small missing Jalen Duren, Jaden Ivey, Obi Toppin, so we had to play a little bigger." — Ausar Thompson on the team's rebounding effort despite missing key players** [00:41](https://www.youtube.com/watch?v=Ng0w2uJkVIM&t=41s)
+**14. Ausar Thompson — "We knew we were small missing Jalen Duren, Jaden Ivey, Obi Toppin, so we had to play a little bigger." — Ausar Thompson on the team's rebounding effort despite missing key players** [00:41](https://www.youtube.com/watch?v=Ng0w2uJkVIM&t=41s)
 
 Ausar Thompson: "We battled on the boards, you know, we gave it our all. We knew we were small missing **Jalen Duren**, **Jaden Ivey**, **Obi Toppin**, so we had to play a little bigger. I mean, Paul Reed is used to it, so Paul Reed battles every night."
 
@@ -124,7 +134,7 @@ From: [Post Game Press Conference l Ausar Thompson l Pistons vs Trail Blazers  1
 
 <small>[Clip it](presserclips://clip?v=Ng0w2uJkVIM&t=41&q=2) · [Send to Slack](presserclips://clip?v=Ng0w2uJkVIM&t=41&q=2&slack=1)</small>
 
-**14. PJ Tucker — "I'm just another ball-handler for Coach Lue to help, you know, put in and help kind of" — PJ Tucker on his role as a ball-handler** [11:32](https://www.youtube.com/watch?v=psf8T0Ey1ac&t=692s)
+**15. PJ Tucker — "I'm just another ball-handler for Coach Lue to help, you know, put in and help kind of" — PJ Tucker on his role as a ball-handler** [11:32](https://www.youtube.com/watch?v=psf8T0Ey1ac&t=692s)
 
 PJ Tucker: "Well, with **Darius** and **Keon Ellis** now, I'm just another ball-handler for Coach Lue to help, you know, put in and help kind of relieve pressure off some other guys."
 
@@ -134,7 +144,7 @@ From: [Postgame Interviews \| Dec. 27, 2026 \| LA Clippers](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=psf8T0Ey1ac&t=692&q=10) · [Send to Slack](presserclips://clip?v=psf8T0Ey1ac&t=692&q=10&slack=1)</small>
 
-**15. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive" — Kel'el Ware on his individual aggressive play style** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
+**16. Kel'el Ware — "I'm just trying to pick up a little bit of slack and be more aggressive" — Kel'el Ware on his individual aggressive play style** [01:15](https://www.youtube.com/watch?v=1euHprwdvh8&t=75s)
 
 Kel'el Ware: "I'm playing more aggressive. Like I said, shots aren't really falling for everyone right now, so I'm just trying to pick up a little bit of slack and be more aggressive and just to try to get better each and every game, even with everything that's going on."
 
@@ -144,7 +154,7 @@ From: [Kel'el Ware Postgame Media Availability \| 12.27.26](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=1euHprwdvh8&t=75&q=2) · [Send to Slack](presserclips://clip?v=1euHprwdvh8&t=75&q=2&slack=1)</small>
 
-**16. Jamal Murray — "I think the defense just keeps us hanging around and I think it leads to a lot of transition opportunities." — Jamal Murray on the team's defensive impact on their offense** [06:17](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=377s)
+**17. Jamal Murray — "I think the defense just keeps us hanging around and I think it leads to a lot of transition opportunities." — Jamal Murray on the team's defensive impact on their offense** [06:17](https://www.youtube.com/watch?v=2r4z0dMvRFU&t=377s)
 
 Jamal Murray: "I think the defense just keeps us hanging around and I think it leads to a lot of transition opportunities. I think we have just been on the break a little bit more often than not. I feel like I have shot a lot of pull-up threes in the last couple of games, so I just feel like the pace has changed. We are getting a lot of deflections, we are switching easier within the half-court, and it is a lot of credit to **Chris** Dun and **DJ**, and what they bring, and **CB** as well. Just those guys just hounding and being able to guard multiple positions just makes my job a lot easier, makes Yoke's job a lot easier."
 
@@ -154,7 +164,7 @@ From: [Full Denver Nuggets Postgame Media Availability vs. IND🎙](https://www.
 
 <small>[Clip it](presserclips://clip?v=2r4z0dMvRFU&t=377&q=3) · [Send to Slack](presserclips://clip?v=2r4z0dMvRFU&t=377&q=3&slack=1)</small>
 
-**17. Nikola Topić — "I'm really glad that went in and for sure that changed the momentum of the game" — Nikola Topić on his clutch three-pointers and team momentum** [00:47](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=47s)
+**18. Nikola Topić — "I'm really glad that went in and for sure that changed the momentum of the game" — Nikola Topić on his clutch three-pointers and team momentum** [00:47](https://www.youtube.com/watch?v=Nhp_2UaHtns&t=47s)
 
 Nikola Topić: "That was some kind of an award for how we came out to play tonight and if it wasn't me it would be somebody else. I'm really glad that happened to me, but I lost the ball on the first one and I didn't have much time to think about it, so it was just normally to shoot it. I'm really glad that went in and for sure that changed the momentum of the game a little bit."
 
@@ -164,7 +174,7 @@ From: [Nikola Topić on Playing Together \| Postgame Media \| December 27, 2026]
 
 <small>[Clip it](presserclips://clip?v=Nhp_2UaHtns&t=47&q=2) · [Send to Slack](presserclips://clip?v=Nhp_2UaHtns&t=47&q=2&slack=1)</small>
 
-**18. Dylan Harper — "I feel like today we played as a team and I mean you won't score 132 points without" — Dylan Harper on the Spurs' team-oriented offensive success** [00:13](https://www.youtube.com/watch?v=S1S2soFv7sE&t=13s)
+**19. Dylan Harper — "I feel like today we played as a team and I mean you won't score 132 points without" — Dylan Harper on the Spurs' team-oriented offensive success** [00:13](https://www.youtube.com/watch?v=S1S2soFv7sE&t=13s)
 
 Dylan Harper: "Obviously coach said the passing and I feel like we played our style, our brand of basketball today and I think it showed from me getting people involved, from **Steph** getting people involved and from just taking great shots instead of just taking a shot because we're also talented, we could make shots. But I feel like today we played as a team and I mean you won't score 132 points without making some great passes."
 
@@ -174,7 +184,7 @@ From: [Dylan Harper On Spurs Playing Their Brand of Basketball](https://www.yout
 
 <small>[Clip it](presserclips://clip?v=S1S2soFv7sE&t=13&q=1) · [Send to Slack](presserclips://clip?v=S1S2soFv7sE&t=13&q=1&slack=1)</small>
 
-**19. Anthony Black — "We definitely wanted to change that and I think today was a very important win for us." — Anthony Black on the team's home-court identity** [06:10](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
+**20. Anthony Black — "We definitely wanted to change that and I think today was a very important win for us." — Anthony Black on the team's home-court identity** [06:10](https://www.youtube.com/watch?v=bTh0ShO9FCw&t=370s)
 
 Anthony Black: "Coming in, I knew what was home versus away. We were better at away games than versus home games, so coming in here, we definitely wanted to change that. I think today was a very important win for us to start the streak at home, and we'll take care of away, but we really want to change the energy in this building and really protect home. So, it was a big win tonight."
 
@@ -1699,6 +1709,86 @@ Micah Nori: "We reset, it's a good moment to reset, meaning that we have 50 game
 [https://www.youtube.com/watch?v=rqhsSH4uAvU&t=164s](https://www.youtube.com/watch?v=rqhsSH4uAvU&t=164s)
 
 <small>[Clip it](presserclips://clip?v=rqhsSH4uAvU&t=164&q=5) · [Send to Slack](presserclips://clip?v=rqhsSH4uAvU&t=164&q=5&slack=1)</small>
+
+---
+
+## Tyrese Maxey 12/27/26 Postgame - 76ers vs Clippers, 'I work too hard to not be confident in my game' — *HoopsHype*
+
+Source: [https://www.youtube.com/watch?v=tKRGWzF1TH0](https://www.youtube.com/watch?v=tKRGWzF1TH0)
+
+_Speakers identified: Tyrese Maxey_
+
+**1. Tyrese Maxey — "I try to be aggressive every night. I need to be aggressive every night." — Tyrese Maxey on his commitment to playing with aggression** [00:04](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=4s)
+
+Tyrese Maxey: "I try to be aggressive every night. I need to be aggressive every night. LeBron is someone specifically telling me to be aggressive every single night, not just when I'm out there, but making that a focus."
+
+[https://www.youtube.com/watch?v=tKRGWzF1TH0&t=4s](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=4s)
+
+<small>[Clip it](presserclips://clip?v=tKRGWzF1TH0&t=4&q=1) · [Send to Slack](presserclips://clip?v=tKRGWzF1TH0&t=4&q=1&slack=1)</small>
+
+**2. Tyrese Maxey — "I work too hard to not be confident in my game." — Tyrese Maxey on his shooting performance and confidence** [01:45](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=105s)
+
+Tyrese Maxey: "I shot the last two nights 40 again at the NBA. I work too hard to not be confident in my game."
+
+[https://www.youtube.com/watch?v=tKRGWzF1TH0&t=105s](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=105s)
+
+<small>[Clip it](presserclips://clip?v=tKRGWzF1TH0&t=105&q=2) · [Send to Slack](presserclips://clip?v=tKRGWzF1TH0&t=105&q=2&slack=1)</small>
+
+**3. Tyrese Maxey — "He's a presence. He can do a lot of different things on the court." — Tyrese Maxey on Nicolas Batum's impact on the floor** [02:39](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=159s)
+
+Tyrese Maxey: "He's a presence. He can do a lot of different things on the court for us. He can score the ball, facilitate, and protect the rim and rebound as well."
+
+[https://www.youtube.com/watch?v=tKRGWzF1TH0&t=159s](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=159s)
+
+<small>[Clip it](presserclips://clip?v=tKRGWzF1TH0&t=159&q=3) · [Send to Slack](presserclips://clip?v=tKRGWzF1TH0&t=159&q=3&slack=1)</small>
+
+**4. Tyrese Maxey — "He played really well tonight. He's a tough cover because he can get downhill." — Tyrese Maxey on K.J. Martin's performance** [02:56](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=176s)
+
+Tyrese Maxey: "He played really well tonight. He's a tough cover because he can get downhill. I think his three ball is going to come along. He can shoot the ball, like you can tell in the way he shoots it."
+
+[https://www.youtube.com/watch?v=tKRGWzF1TH0&t=176s](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=176s)
+
+<small>[Clip it](presserclips://clip?v=tKRGWzF1TH0&t=176&q=4) · [Send to Slack](presserclips://clip?v=tKRGWzF1TH0&t=176&q=4&slack=1)</small>
+
+**5. Tyrese Maxey — "I need to do it for this team. We got to space the floor for our guys." — Tyrese Maxey on his shot volume and team spacing** [03:52](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=232s)
+
+Tyrese Maxey: "Joel told me to shoot 12. I guess I'm somewhere in the middle, right? I need to shoot the ball. I'm a big shooter. I need to do it for this team. We got to space the floor for our guys, for like J.B., for Joel, for LeBron. We get back. I think LeBron may be a spacer now."
+
+[https://www.youtube.com/watch?v=tKRGWzF1TH0&t=232s](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=232s)
+
+<small>[Clip it](presserclips://clip?v=tKRGWzF1TH0&t=232&q=5) · [Send to Slack](presserclips://clip?v=tKRGWzF1TH0&t=232&q=5&slack=1)</small>
+
+**6. Tyrese Maxey — "I think I'm a defender sometimes, huh?" — Tyrese Maxey on his defensive role and versatility** [04:44](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=284s)
+
+Tyrese Maxey: "I think I'm a defender sometimes, huh? I definitely told them a couple of three games ago I had to pick my defensive intensity up. You got to be able to stay on the ball, off the ball, just follow the defensive principles."
+
+[https://www.youtube.com/watch?v=tKRGWzF1TH0&t=284s](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=284s)
+
+<small>[Clip it](presserclips://clip?v=tKRGWzF1TH0&t=284&q=6) · [Send to Slack](presserclips://clip?v=tKRGWzF1TH0&t=284&q=6&slack=1)</small>
+
+**7. Tyrese Maxey — "I don't care about that. Other people critiquing me, honestly, I care about what my teammates feel." — Tyrese Maxey on ignoring outside criticism** [05:21](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=321s)
+
+Tyrese Maxey: "I don't care about that. Other people critiquing me, honestly, I care about what my teammates feel. I don't care about letting my teammates down. That's what I care about. The outside noise is just noise. I think it's just funny. I said a couple of games ago, after we played the Mavericks, it was people saying me and V.J. got into a fight. That means nothing to me. All the outside noise means nothing to me."
+
+[https://www.youtube.com/watch?v=tKRGWzF1TH0&t=321s](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=321s)
+
+<small>[Clip it](presserclips://clip?v=tKRGWzF1TH0&t=321&q=7) · [Send to Slack](presserclips://clip?v=tKRGWzF1TH0&t=321&q=7&slack=1)</small>
+
+**8. Tyrese Maxey — "He's a hooper. He's going to be a great player, fantastic player." — Tyrese Maxey on Nicolas Batum's coaching potential** [06:02](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=362s)
+
+Tyrese Maxey: "First of all, **Nicolas Batum**, I keep telling everybody that he's a hooper. And this is a great, tough for me to say this because I was kind of in the same position with him when I was young, with someone who's a good player. This is a great situation for him. He's learning a lot and he's going to be a great player, fantastic player. And I think we really need the energy. When he plays, he's really good. He plays hard, he defends the ball, he can create for others and score as well."
+
+[https://www.youtube.com/watch?v=tKRGWzF1TH0&t=362s](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=362s)
+
+<small>[Clip it](presserclips://clip?v=tKRGWzF1TH0&t=362&q=8) · [Send to Slack](presserclips://clip?v=tKRGWzF1TH0&t=362&q=8&slack=1)</small>
+
+**9. Tyrese Maxey — "I watch film with LeBron Jordan Harris all the time, you know, he lives in the film with me." — Tyrese Maxey on learning from film study** [06:46](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=406s)
+
+Tyrese Maxey: "I watch film with LeBron **Jordan Harris** all the time, you know, he lives in the film with me. So for every game, he shows me film and he shows me clips from last year and stuff like that. So his main thing is like last two or three games, like haven't seen you do any creative stuff off the dribble. Like that's who you are, that's your game. You got to throw that in there some. So, new team, new situation, new system kind of, so I'm trying to figure that out a little bit as well."
+
+[https://www.youtube.com/watch?v=tKRGWzF1TH0&t=406s](https://www.youtube.com/watch?v=tKRGWzF1TH0&t=406s)
+
+<small>[Clip it](presserclips://clip?v=tKRGWzF1TH0&t=406&q=9) · [Send to Slack](presserclips://clip?v=tKRGWzF1TH0&t=406&q=9&slack=1)</small>
 
 ---
 

@@ -1,0 +1,312 @@
+{
+  "video_title": "Tyrese Maxey 12/27/26 Postgame - 76ers vs Clippers, 'I work too hard to not be confident in my game'",
+  "speakers_seen": [
+    "Tyrese Maxey"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyrese Maxey",
+      "timestamp": "00:04",
+      "summary_phrase": "Tyrese Maxey on his commitment to playing with aggression",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "I try to be aggressive every night. I need to be aggressive every night.",
+      "quote": "I try to be aggressive every night. I need to be aggressive every night. LeBron is someone specifically telling me to be aggressive every single night, not just when I'm out there, but making that a focus.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 18,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Tyrese Maxey says LeBron James has been specifically pushing him to stay aggressive every single night to help the team.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LeBron James"
+        ],
+        "teams": [
+          "PHI",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Tyrese Maxey discusses his commitment to playing with aggression and mentions advice received from LeBron James.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyrese Maxey",
+      "timestamp": "01:45",
+      "summary_phrase": "Tyrese Maxey on his shooting performance and confidence",
+      "names_mentioned": [],
+      "excerpt": "I work too hard to not be confident in my game.",
+      "quote": "I shot the last two nights 40 again at the NBA. I work too hard to not be confident in my game.",
+      "text_blocks": [],
+      "start_seconds": 105,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Tyrese Maxey on his shooting confidence: I work too hard to not be confident in my game.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Tyrese Maxey reflects on his recent shooting performance and his personal confidence level.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyrese Maxey",
+      "timestamp": "02:39",
+      "summary_phrase": "Tyrese Maxey on Nicolas Batum's impact on the floor",
+      "names_mentioned": [
+        "Nicolas Batum"
+      ],
+      "excerpt": "He's a presence. He can do a lot of different things on the court.",
+      "quote": "He's a presence. He can do a lot of different things on the court for us. He can score the ball, facilitate, and protect the rim and rebound as well.",
+      "text_blocks": [],
+      "start_seconds": 159,
+      "end_seconds": 171,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyrese Maxey praises Nicolas Batum for his versatility and impact on both ends of the floor.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nicolas Batum"
+        ],
+        "teams": [
+          "PHI",
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tyrese Maxey describes the versatility and impact that Nicolas Batum brings to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyrese Maxey",
+      "timestamp": "02:56",
+      "summary_phrase": "Tyrese Maxey on K.J. Martin's performance",
+      "names_mentioned": [
+        "K.J. Martin"
+      ],
+      "excerpt": "He played really well tonight. He's a tough cover because he can get downhill.",
+      "quote": "He played really well tonight. He's a tough cover because he can get downhill. I think his three ball is going to come along. He can shoot the ball, like you can tell in the way he shoots it.",
+      "text_blocks": [],
+      "start_seconds": 176,
+      "end_seconds": 191,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyrese Maxey says KJ Martin is a tough cover because he can get downhill and believes his three point shot will continue to improve.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "K.J. Martin"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tyrese Maxey praises K.J. Martin for his performance and offensive skill set after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tyrese Maxey",
+      "timestamp": "03:52",
+      "summary_phrase": "Tyrese Maxey on his shot volume and team spacing",
+      "names_mentioned": [
+        "Joel Embiid",
+        "Tyrese Maxey",
+        "Jalen Brunson",
+        "LeBron James"
+      ],
+      "excerpt": "I need to do it for this team. We got to space the floor for our guys.",
+      "quote": "Joel told me to shoot 12. I guess I'm somewhere in the middle, right? I need to shoot the ball. I'm a big shooter. I need to do it for this team. We got to space the floor for our guys, for like J.B., for Joel, for LeBron. We get back. I think LeBron may be a spacer now.",
+      "text_blocks": [],
+      "start_seconds": 232,
+      "end_seconds": 255,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "Tyrese Maxey jokes about LeBron James potentially being a floor spacer now while discussing his own need to shoot more for the team.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joel Embiid",
+          "LeBron James"
+        ],
+        "teams": [
+          "PHI",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Tyrese Maxey discusses his shot volume and the importance of spacing the floor for teammates like Joel Embiid and LeBron James.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tyrese Maxey",
+      "timestamp": "04:44",
+      "summary_phrase": "Tyrese Maxey on his defensive role and versatility",
+      "names_mentioned": [],
+      "excerpt": "I think I'm a defender sometimes, huh?",
+      "quote": "I think I'm a defender sometimes, huh? I definitely told them a couple of three games ago I had to pick my defensive intensity up. You got to be able to stay on the ball, off the ball, just follow the defensive principles.",
+      "text_blocks": [],
+      "start_seconds": 284,
+      "end_seconds": 301,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyrese Maxey says he has been focused on picking up his defensive intensity and following team principles over the last few games.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Tyrese Maxey addresses his defensive intensity and the need to follow team defensive principles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Tyrese Maxey",
+      "timestamp": "05:21",
+      "summary_phrase": "Tyrese Maxey on ignoring outside criticism",
+      "names_mentioned": [
+        "Vince Carter"
+      ],
+      "excerpt": "I don't care about that. Other people critiquing me, honestly, I care about what my teammates feel.",
+      "quote": "I don't care about that. Other people critiquing me, honestly, I care about what my teammates feel. I don't care about letting my teammates down. That's what I care about. The outside noise is just noise. I think it's just funny. I said a couple of games ago, after we played the Mavericks, it was people saying me and V.J. got into a fight. That means nothing to me. All the outside noise means nothing to me.",
+      "text_blocks": [],
+      "start_seconds": 321,
+      "end_seconds": 351,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 8,
+      "social_post": "Tyrese Maxey on outside criticism and rumors: The outside noise is just noise. I think it is just funny.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Tyrese Maxey explains his perspective on ignoring outside criticism and focusing on his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Tyrese Maxey",
+      "timestamp": "06:02",
+      "summary_phrase": "Tyrese Maxey on Nicolas Batum's coaching potential",
+      "names_mentioned": [
+        "Nicolas Batum"
+      ],
+      "excerpt": "He's a hooper. He's going to be a great player, fantastic player.",
+      "quote": "First of all, Nicolas Batum, I keep telling everybody that he's a hooper. And this is a great, tough for me to say this because I was kind of in the same position with him when I was young, with someone who's a good player. This is a great situation for him. He's learning a lot and he's going to be a great player, fantastic player. And I think we really need the energy. When he plays, he's really good. He plays hard, he defends the ball, he can create for others and score as well.",
+      "text_blocks": [],
+      "start_seconds": 362,
+      "end_seconds": 399,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Tyrese Maxey calls Nicolas Batum a hooper and says the team really needs the energy and defensive effort he brings to the floor.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nicolas Batum"
+        ],
+        "teams": [
+          "PHI",
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tyrese Maxey discusses the value Nicolas Batum adds to the team and his development as a player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Tyrese Maxey",
+      "timestamp": "06:46",
+      "summary_phrase": "Tyrese Maxey on learning from film study",
+      "names_mentioned": [
+        "LeBron James",
+        "Jordan Harris"
+      ],
+      "excerpt": "I watch film with LeBron Jordan Harris all the time, you know, he lives in the film with me.",
+      "quote": "I watch film with LeBron Jordan Harris all the time, you know, he lives in the film with me. So for every game, he shows me film and he shows me clips from last year and stuff like that. So his main thing is like last two or three games, like haven't seen you do any creative stuff off the dribble. Like that's who you are, that's your game. You got to throw that in there some. So, new team, new situation, new system kind of, so I'm trying to figure that out a little bit as well.",
+      "text_blocks": [],
+      "start_seconds": 406,
+      "end_seconds": 444,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tyrese Maxey says he is constantly watching film with LeBron Jordan Harris to help him adjust to the new system and get back to his creative game.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Tyrese Maxey talks about his process of studying film and adjusting to a new team system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "tKRGWzF1TH0",
+  "url": "https://www.youtube.com/watch?v=tKRGWzF1TH0",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-28T09:23:21Z",
+  "duration_seconds": 450,
+  "processed_at": "2026-12-28T09:29:35Z",
+  "run_id": "2026-12-28-overnight",
+  "is_one_off": false
+}
