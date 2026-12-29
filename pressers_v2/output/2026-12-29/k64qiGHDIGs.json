@@ -13,19 +13,17 @@
         "Cody Williams"
       ],
       "timestamp": "00:30",
-      "summary_phrase": "Cody Williams on the Timberwolves' resilience after a tough loss",
+      "summary_phrase": "Cody Williams on maintaining team identity after a tough loss",
       "names_mentioned": [],
       "excerpt": "when shots aren't falling or having off nights, our defense is going to hold through",
-      "quote": "",
-      "verbatim_original_language": "",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
-          "text": "Cody, how did you guys bounce back from last night? A disappointing loss and you guys have dropped five of six. How do you go from that to starting the game the way you guys did, so red hot?"
+          "text": "Cody, how did you guys bounce back from last night, a disappointing loss and you guys had dropped five of six? How do you go from that to starting the game the way you guys did, so red hot?"
         },
         {
           "speaker": "Cody Williams",
-          "text": "I think just keeping our identity. The big thing for us is when shots aren't falling or having off nights, our defense is going to hold through. So I feel like just coming out with the mentality of being the aggressors and punching first, that's been a real focus point, especially last game we felt like we came out slow, so we kind of emphasized that tonight and it worked out."
+          "text": "I think just keeping our identity. The big thing for us is when shots aren't falling or having off nights, our defense is going to hold through. So I feel like just coming out with the mentality of being the aggressors and punching first, that's been a real focus point, especially last game we felt like we came out slow, so we emphasized that tonight and it worked out."
         }
       ],
       "start_seconds": 30,
@@ -33,7 +31,7 @@
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Cody Williams on the Timberwolves bouncing back after a tough stretch: We emphasized coming out as the aggressors and punching first. That was a real focus point for us tonight.",
+      "social_post": "Cody Williams on the Timberwolves bouncing back after a rough stretch: The big thing for us is when shots are not falling, our defense is going to hold through. We emphasized coming out as the aggressors and punching first.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -42,7 +40,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Cody Williams discusses how the Timberwolves maintained their defensive identity to bounce back after a recent string of losses.",
+        "context": "Cody Williams discusses the team's approach to maintaining their defensive identity following a recent loss.",
         "best": false,
         "prompt": "47544341"
       }
@@ -55,27 +53,25 @@
         "Cody Williams"
       ],
       "timestamp": "00:59",
-      "summary_phrase": "Cody Williams on the team culture and staying ready for his opportunity",
+      "summary_phrase": "Cody Williams on team chemistry and the next man up mentality",
       "names_mentioned": [],
       "excerpt": "it's way easier with a group of guys like this. They make coming into the facility every day fun",
-      "quote": "",
-      "verbatim_original_language": "",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
-          "text": "How tough has it been being patient, waiting for your opportunity? You get your second start, you're sort of back in this rotation, so many guys have gone down. But how tough has that been waiting for your moment?"
+          "text": "How tough has it been being patient, waiting for your opportunity? You get your second start, you're back in this rotation, so many guys have gone down. But how tough has that been waiting for your moment?"
         },
         {
           "speaker": "Cody Williams",
-          "text": "I mean, it's way easier with a group of guys like this. They make coming into the facility every day fun, always making sure spirits are high and we always have that mentality of next guy up. So it's really fun and to be able to be on the floor, that's the most exciting part, so it's fun to be out here."
+          "text": "It's way easier with a group of guys like this. They make coming into the facility every day fun, always making sure spirits are high and we always have that mentality of next guy up. So it's really fun and to be able to be on the floor, that's the most exciting part, so it's fun to be out here."
         }
       ],
       "start_seconds": 59,
-      "end_seconds": 98,
+      "end_seconds": 96,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 3,
-      "social_post": "Cody Williams on staying patient for his rotation spot: It is way easier with a group of guys like this. They make coming into the facility every day fun and we always have that mentality of next guy up.",
+      "social_post": "Cody Williams on staying patient while waiting for his rotation spot: It is way easier with a group of guys like this. They make coming into the facility every day fun and we always have that mentality of next guy up.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -83,8 +79,10 @@
         "teams": [
           "MIN"
         ],
-        "topics": [],
-        "context": "Cody Williams explains how the team culture and the next-man-up mentality helped him stay patient while waiting for his opportunity to start.",
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cody Williams reflects on his patience while waiting for a starting opportunity amidst the team's injury issues.",
         "best": false,
         "prompt": "47544341"
       }
@@ -97,29 +95,27 @@
         "Cody Williams"
       ],
       "timestamp": "01:22",
-      "summary_phrase": "Cody Williams on LaMelo Ball's leadership and vocal presence",
+      "summary_phrase": "Cody Williams on LaMelo Ball's leadership and energy",
       "names_mentioned": [
         "LaMelo Ball"
       ],
-      "excerpt": "he's our point guard, so he leads the charge and, you know, he's real vocal and he leads by example",
-      "quote": "",
-      "verbatim_original_language": "",
+      "excerpt": "he makes sure vibes are high, energy is good. He's our point guard, so he leads the charge",
       "text_blocks": [
         {
           "speaker": "Alan Horton",
-          "text": "Is that group of guys led by LaMelo? I just see him interacting with his guys, messing around with interviews and stuff. He's just always fun to be around."
+          "text": "Is that group of guys led by LaMelo? I just see him interacting with his guys after this, messing around with interviews and stuff. He's just always fun to be around."
         },
         {
           "speaker": "Cody Williams",
-          "text": "Oh for sure, he makes sure vibes are high, energy is good. He's our point guard, so he leads the charge and, you know, he's real vocal and he leads by example. There's never a dull moment with him. You never see us looking sad or not smiling when he's around."
+          "text": "For sure, he makes sure vibes are high, energy is good. He's our point guard, so he leads the charge and he's real vocal and he leads by example. There's never a dull moment with him. You never see us looking sad or not smiling when he's around."
         }
       ],
       "start_seconds": 82,
-      "end_seconds": 113,
+      "end_seconds": 112,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 5,
-      "social_post": "Cody Williams on LaMelo Ball: He is our point guard so he leads the charge. He is real vocal and leads by example. There is never a dull moment with him. You never see us looking sad or not smiling when he is around.",
+      "social_score": 6,
+      "social_post": "Cody Williams on LaMelo Ball: He makes sure vibes are high and energy is good. He is our point guard, so he leads the charge and he is real vocal and he leads by example. There is never a dull moment with him.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -133,7 +129,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Cody Williams describes LaMelo Ball's leadership style and his positive impact on the team's energy.",
+        "context": "Cody Williams describes the leadership and positive energy that LaMelo Ball brings to the team environment.",
         "best": false,
         "prompt": "47544341"
       }
@@ -150,25 +146,23 @@
       "names_mentioned": [
         "Rudy Gobert"
       ],
-      "excerpt": "back-to-back monster games from him, you know, that's the Rudy we expect every single night",
-      "quote": "",
-      "verbatim_original_language": "",
+      "excerpt": "back-to-back monster games from him, that's the Rudy we expect every single night",
       "text_blocks": [
         {
           "speaker": "Alan Horton",
-          "text": "Give me a thought on Rudy tonight, 17 points, 20 rebounds, 6 assists and he almost had his first career three."
+          "text": "Give me a thought on Rudy tonight, 17 points, 20 rebounds, six assists, and he almost had his first career three."
         },
         {
           "speaker": "Cody Williams",
-          "text": "I know, his little toes were offline, but back-to-back monster games from him, you know, that's the Rudy we expect every single night and we know he's capable of and that's what he's been doing. Always proud of him for battling."
+          "text": "I know his little toes were offline. But back-to-back monster games from him, that's the Rudy we expect every single night and we know he's capable of, and that's what he's been doing. Always proud of him for battling."
         }
       ],
       "start_seconds": 104,
-      "end_seconds": 128,
+      "end_seconds": 127,
       "speaker_confidence": "named",
       "news_score": 6,
-      "social_score": 3,
-      "social_post": "Cody Williams on Rudy Gobert after his 17 point and 20 rebound night: That is the Rudy we expect every single night and we know he is capable of that. Always proud of him for battling.",
+      "social_score": 4,
+      "social_post": "Cody Williams on Rudy Gobert after his 17 point and 20 rebound performance: That is the Rudy we expect every single night and we know he is capable of, and that is what he has been doing. Always proud of him for battling.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -178,7 +172,9 @@
         "teams": [
           "MIN"
         ],
-        "topics": [],
+        "topics": [
+          "teammates"
+        ],
         "context": "Cody Williams praises Rudy Gobert for his dominant performance of 17 points and 20 rebounds against the opponent.",
         "best": false,
         "prompt": "47544341"
@@ -195,7 +191,7 @@
   "channel_team": "Minnesota Timberwolves",
   "published": "2026-12-29T06:40:13Z",
   "duration_seconds": 131,
-  "processed_at": "2026-12-29T07:28:46Z",
+  "processed_at": "2026-12-29T07:35:23Z",
   "run_id": "2026-12-29-overnight",
   "is_one_off": false
 }

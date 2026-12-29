@@ -1,8 +1,8 @@
 {
   "video_title": "Jaden McDaniels Postgame Interview After Win Against Denver Nuggets | 12.29.26",
   "speakers_seen": [
-    "Grant",
-    "Jaden McDaniels"
+    "Jaden McDaniels",
+    "Grant"
   ],
   "quotes": [
     {
@@ -13,7 +13,7 @@
         "Jaden McDaniels"
       ],
       "timestamp": "00:00",
-      "summary_phrase": "Jaden McDaniels on the Timberwolves' team-first approach to winning",
+      "summary_phrase": "Jaden McDaniels on team resilience during a short-handed back-to-back",
       "names_mentioned": [],
       "excerpt": "just that's being a team, staying together, playing the right way and just knowing that we got to win",
       "text_blocks": [
@@ -31,7 +31,7 @@
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Jaden McDaniels on the Timberwolves win over Denver: We just have to stay together, play the right way and know that we have to win the rest of these games.",
+      "social_post": "Jaden McDaniels on the Timberwolves win over Denver: We just have to stay together, play the right way, and know that we have to win the rest of these games.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -40,7 +40,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Jaden McDaniels discusses the team's collective effort in securing a win while short-handed on a back-to-back.",
+        "context": "Jaden McDaniels reflects on the team effort required to secure a win while playing short-handed on a back-to-back.",
         "best": false,
         "prompt": "47544341"
       }
@@ -53,7 +53,7 @@
         "Jaden McDaniels"
       ],
       "timestamp": "00:37",
-      "summary_phrase": "Jaden McDaniels on Rudy Gobert's defensive matchup against Nikola Jokic",
+      "summary_phrase": "Jaden McDaniels on Rudy Gobert's defensive assignment against Nikola Jokic",
       "names_mentioned": [
         "Rudy Gobert",
         "Nikola Jokic"
@@ -66,15 +66,15 @@
         },
         {
           "speaker": "Jaden McDaniels",
-          "text": "I mean, Rudy, Hall of Fame defender, you know, we just leave it up to him. None of us can handle Jokic, so he's the only one that can, and we trust him and we like our matchup and we like the battle that he can compete with."
+          "text": "I mean, Rudy, Hall of Fame defender, you know, we just leave it up to him. None of us can handle Jokic, so he the only one that can and we trust him and we like our matchup and we like the battle that he compete with."
         }
       ],
       "start_seconds": 37,
       "end_seconds": 60,
       "speaker_confidence": "named",
-      "news_score": 7,
-      "social_score": 6,
-      "social_post": "Jaden McDaniels on Rudy Gobert guarding Nikola Jokic: None of us can handle Jokic, so he is the only one that can. We trust him and we like our matchup.",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Jaden McDaniels on Rudy Gobert guarding Nikola Jokic: None of us can handle Jokic, so he is the only one that can and we trust him.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -86,8 +86,10 @@
           "MIN",
           "DEN"
         ],
-        "topics": [],
-        "context": "Jaden McDaniels expresses his confidence in Rudy Gobert's ability to defend Nikola Jokic during the postgame interview.",
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaden McDaniels discusses the team's trust in Rudy Gobert to defend Nikola Jokic during the postgame interview.",
         "best": false,
         "prompt": "47544341"
       }
@@ -100,25 +102,25 @@
         "Jaden McDaniels"
       ],
       "timestamp": "00:49",
-      "summary_phrase": "Jaden McDaniels on maintaining defensive intensity for the next game",
+      "summary_phrase": "Jaden McDaniels on defensive intensity for the upcoming rematch against Denver",
       "names_mentioned": [],
-      "excerpt": "just the same intensity on defense we started with and just, shoot, defense on top of defense",
+      "excerpt": "just the same intensity on defense we started with and just shoot, defense on top of defense",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
-          "text": "You go back home now to face the same Denver team. What can you bring from tonight and apply to next game?"
+          "text": "Speaking of the matchup, you go back home now to face the same Denver team. What can you bring from tonight and apply to next game?"
         },
         {
           "speaker": "Jaden McDaniels",
-          "text": "Just the same intensity on defense we started with and just, shoot, defense on top of defense, man. That's what, that's how we going to win, win our games, just playing defense and then playing the right way on offense."
+          "text": "Just the same intensity on defense we started with and just shoot, defense on top of defense, man. That's what, that's how we going to win, win our games, just playing defense and then playing the right way on offense."
         }
       ],
       "start_seconds": 49,
-      "end_seconds": 73,
+      "end_seconds": 74,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Jaden McDaniels on the defensive mindset heading into the rematch with Denver: Just the same intensity on defense we started with. That is how we are going to win our games.",
+      "social_post": "Jaden McDaniels on the upcoming rematch against Denver: We need to bring the same intensity on defense. That is how we are going to win our games.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -128,7 +130,7 @@
           "DEN"
         ],
         "topics": [],
-        "context": "Jaden McDaniels explains the defensive focus required for the upcoming rematch against the Denver Nuggets.",
+        "context": "Jaden McDaniels explains the defensive focus needed for the upcoming rematch against the Denver Nuggets.",
         "best": false,
         "prompt": "47544341"
       }
@@ -144,7 +146,7 @@
   "channel_team": "Minnesota Timberwolves",
   "published": "2026-12-29T06:12:27Z",
   "duration_seconds": 78,
-  "processed_at": "2026-12-29T06:35:09Z",
+  "processed_at": "2026-12-29T07:35:46Z",
   "run_id": "2026-12-29-overnight",
   "is_one_off": false
 }

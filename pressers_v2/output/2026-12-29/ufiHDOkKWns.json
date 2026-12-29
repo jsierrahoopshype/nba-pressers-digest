@@ -8,17 +8,17 @@
       "rank": 1,
       "speaker": "Miles Bridges",
       "timestamp": "00:40",
-      "summary_phrase": "Miles Bridges on his recent struggles in the fourth quarter",
+      "summary_phrase": "Miles Bridges on his recent fourth-quarter performance struggles",
       "names_mentioned": [],
-      "excerpt": "I just got to be better in the fourth. Myself, I've been terrible in the fourth.",
-      "quote": "I just got to be better in the fourth. Myself, I've been terrible in the fourth, you know, the last two games. Dallas game I didn't score in the fourth, had some defensive relapses, and then today with the turnover that I had and the open shots that I missed and the easy hook, you know, I just got to be better in the fourth, and we got to do a better job of getting book the ball when he's hot and helping him stay hot.",
+      "excerpt": "I just got to be better in the fourth. I've been terrible in the fourth",
+      "quote": "I just got to be better in the fourth. I've been terrible in the fourth, you know, the last two games. Dallas game I didn't score in the fourth, had some defensive relapses, and then today with the turnover that I had and the open shots that I missed and the easy hook. I just got to be better in the fourth, and we got to do a better job of getting Book the ball when he's hot and helping him stay hot.",
       "text_blocks": [],
       "start_seconds": 40,
-      "end_seconds": 73,
+      "end_seconds": 72,
       "speaker_confidence": "named",
       "news_score": 7,
       "social_score": 3,
-      "social_post": "Miles Bridges is taking accountability for his recent fourth quarter struggles saying I have been terrible in the fourth the last two games and I just got to be better",
+      "social_post": "Miles Bridges is taking accountability for his recent play saying I have been terrible in the fourth the last two games and I just got to be better",
       "team": "Phoenix Suns",
       "structured": {
         "speaker_role": "player",
@@ -32,7 +32,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Miles Bridges discusses his own recent performance struggles and the need to better involve Devin Booker during the fourth quarter.",
+        "context": "Miles Bridges discusses his recent fourth-quarter struggles and the need to get Devin Booker the ball.",
         "best": false,
         "prompt": "47544341"
       }
@@ -41,21 +41,21 @@
       "rank": 2,
       "speaker": "Miles Bridges",
       "timestamp": "01:16",
-      "summary_phrase": "Miles Bridges on maintaining mental focus during opponent runs",
+      "summary_phrase": "Miles Bridges on maintaining focus when the opposing team makes runs",
       "names_mentioned": [
         "Stephen Curry",
         "Draymond Green",
         "Melton"
       ],
-      "excerpt": "When a team is making shots and you're missing shots, turning the ball over, it's hard to keep focus.",
-      "quote": "When a team is making shots and you're missing shots, turning the ball over, it's hard to keep mental focus, but you know, that's what we did at the end of this game. You can't take any team for granted, you know. They didn't have any Stephen Curry, any Draymond Green, any Melton, but you know, guys are still NBA players, so we still have to play them like that. A win is a win, but we for sure got a lot of film to watch tomorrow.",
+      "excerpt": "When a team is making shots and you're missing shots, turn the ball over, it's hard",
+      "quote": "When a team is making shots and you're missing shots, turn the ball over, it's hard to keep your mental focus. But that's what we did at the end of this game. You can't take any team for granted. They didn't have any Stephen Curry, any Draymond Green, any Melton, but guys are still NBA players, so we still have to play them like that. A win is a win, but we for sure got a lot of film to watch tomorrow.",
       "text_blocks": [],
       "start_seconds": 76,
-      "end_seconds": 109,
+      "end_seconds": 108,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 3,
-      "social_post": "Miles Bridges on the Suns narrow win over a shorthanded Warriors team You cannot take any team for granted Guys are still NBA players so we still have to play them like that",
+      "social_score": 2,
+      "social_post": "Miles Bridges on the Suns narrow win over a shorthanded Warriors team You cannot take any team for granted guys are still NBA players so we still have to play them like that",
       "team": "Phoenix Suns",
       "structured": {
         "speaker_role": "player",
@@ -69,7 +69,7 @@
           "GSW"
         ],
         "topics": [],
-        "context": "Miles Bridges reflects on maintaining mental focus during a game against a Golden State Warriors team missing several key players.",
+        "context": "Miles Bridges reflects on maintaining focus during a game against a shorthanded opponent.",
         "best": false,
         "prompt": "47544341"
       }
@@ -77,46 +77,14 @@
     {
       "rank": 3,
       "speaker": "Miles Bridges",
-      "timestamp": "01:49",
-      "summary_phrase": "Miles Bridges on his dunk competition with teammate",
-      "names_mentioned": [],
-      "excerpt": "Me and Ryan going to be going at it a lot this year with the dunks.",
-      "quote": "His was for sure better because he definitely climbed somebody and mine was off a lob, so his was straight up. But you know, me and Ryan going to be going at it a lot this year with the dunks, and that we just got to stay aggressive and stay on that rim.",
-      "text_blocks": [],
-      "start_seconds": 109,
-      "end_seconds": 129,
-      "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 7,
-      "social_post": "Miles Bridges admits teammate Ryan Dunn won their dunk battle tonight His was for sure better because he definitely climbed somebody and mine was off a lob",
-      "team": "Phoenix Suns",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [
-          "Ryan Dunn"
-        ],
-        "teams": [
-          "PHX"
-        ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Miles Bridges compares his dunk to a teammate's dunk and discusses their friendly competition.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 4,
-      "speaker": "Miles Bridges",
       "timestamp": "02:18",
       "summary_phrase": "Miles Bridges on the Suns' defensive-first identity",
       "names_mentioned": [],
-      "excerpt": "The Suns' basketball is defense to offense.",
-      "quote": "The Suns' basketball is defense to offense, and if we play like that, then we're going to be a hard team to beat. So as long as we continue to get stops and get out in transition, like I said, we'll be a tough team to beat.",
+      "excerpt": "The Suns' basketball is defense to offense",
+      "quote": "The Suns' basketball is defense to offense, and if we play like that, then we're going to be a hard team to beat. So as long as we continue to get stops and get out in transition, we'll be a tough team to beat.",
       "text_blocks": [],
       "start_seconds": 138,
-      "end_seconds": 156,
+      "end_seconds": 155,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
@@ -129,28 +97,28 @@
           "PHX"
         ],
         "topics": [],
-        "context": "Miles Bridges explains the Phoenix Suns' defensive-first identity and how it fuels their transition offense.",
+        "context": "Miles Bridges explains the Phoenix Suns' defensive-first identity.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 5,
+      "rank": 4,
       "speaker": "Miles Bridges",
       "timestamp": "02:44",
-      "summary_phrase": "Miles Bridges on his comfort level attacking the rim",
+      "summary_phrase": "Miles Bridges on his growing comfort within the offense",
       "names_mentioned": [
         "Book"
       ],
-      "excerpt": "I'm definitely getting comfortable within the offense, just finding my shots, getting to the free throw line.",
-      "quote": "I'm definitely getting comfortable within the offense, just finding my shots, getting to the free throw line is big for me too, and just playing off of Book's gravity. I want to be able to attack, get to the rim, get some easy ones, and that's what I've been doing.",
+      "excerpt": "I'm definitely getting comfortable within the offense, just finding my shots",
+      "quote": "I'm definitely getting comfortable within the offense, just finding my shots. Getting to the free-throw line is big for me too, and just playing off of Book's gravity. I want to be able to attack, get to the rim, get some easy ones, and that's what I've been doing.",
       "text_blocks": [],
       "start_seconds": 164,
       "end_seconds": 183,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 3,
-      "social_post": "Miles Bridges on finding his rhythm in the Suns offense I am definitely getting comfortable just playing off of Books gravity and wanting to attack and get to the rim",
+      "social_score": 2,
+      "social_post": "Miles Bridges says he is getting comfortable within the offense and finding his shots by playing off of Devin Bookers gravity",
       "team": "Phoenix Suns",
       "structured": {
         "speaker_role": "player",
@@ -161,18 +129,18 @@
           "PHX"
         ],
         "topics": [],
-        "context": "Miles Bridges describes his increasing comfort level in the offense and playing off the gravity created by Devin Booker.",
+        "context": "Miles Bridges describes his growing comfort within the team's offense while playing off Devin Booker.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 6,
+      "rank": 5,
       "speaker": "Miles Bridges",
       "timestamp": "03:08",
-      "summary_phrase": "Miles Bridges on his rebounding aggression",
+      "summary_phrase": "Miles Bridges on his rebounding and aggressive play",
       "names_mentioned": [],
-      "excerpt": "I just wanted to attack the glass. The last few games I haven't been rebounding like I should.",
+      "excerpt": "I just wanted to attack the glass",
       "quote": "I just wanted to attack the glass. The last few games I haven't been rebounding like I should, so I wanted to get on the offensive and defensive glass today. And then like I said, I want to get some easy buckets because last game I didn't have any free throws, and in this game I was trying to assert my dominance and get to the rim.",
       "text_blocks": [],
       "start_seconds": 188,
@@ -180,7 +148,7 @@
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Miles Bridges on his focus against the Warriors I wanted to assert my dominance and get to the rim because last game I did not have any free throws",
+      "social_post": "Miles Bridges on his focus against the Warriors I wanted to assert my dominance and get to the rim",
       "team": "Phoenix Suns",
       "structured": {
         "speaker_role": "player",
@@ -189,7 +157,40 @@
           "PHX"
         ],
         "topics": [],
-        "context": "Miles Bridges explains his focus on rebounding and attacking the rim to assert his dominance.",
+        "context": "Miles Bridges explains his focus on rebounding and aggressive play to generate easy scoring opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Miles Bridges",
+      "timestamp": "03:36",
+      "summary_phrase": "Miles Bridges on his late-game turnover and team composure",
+      "names_mentioned": [
+        "Dejounte"
+      ],
+      "excerpt": "I really thought I got fouled. I thought they were going to call it",
+      "quote": "I really thought I got fouled. I thought they were going to call it. I wasn't really panicking, but I should have passed it back to Dejounte. But luckily I got the tip, Goody had an amazing save to Book, and that won us the game.",
+      "text_blocks": [],
+      "start_seconds": 216,
+      "end_seconds": 234,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Miles Bridges on his late game turnover I really thought I got fouled I was not really panicking but I should have passed it back to Dejounte",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dejounte Murray",
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Miles Bridges breaks down a late-game turnover and the subsequent play that secured the win.",
         "best": false,
         "prompt": "47544341"
       }
@@ -198,19 +199,19 @@
       "rank": 7,
       "speaker": "Miles Bridges",
       "timestamp": "04:09",
-      "summary_phrase": "Miles Bridges on Dejounte Murray's late-game poise",
+      "summary_phrase": "Miles Bridges on Dejounte's poise in late-game situations",
       "names_mentioned": [
         "Dejounte"
       ],
-      "excerpt": "He just has a calm vet presence to him.",
-      "quote": "He just has a calm vet presence to him, getting to his spots, getting easy looks, making baskets when we need them, getting stops on defense. He's doing everything for us and I'm happy to see his progression of him coming back. He's going to be great for us down the road and he's showing it right now.",
+      "excerpt": "He just has a calm, vet presence to him",
+      "quote": "He just has a calm, vet presence to him. Getting to his spots, getting easy looks, making baskets when we need them, getting stops on defense. He's doing everything for us, and I'm happy to see his progression of him coming back. He's going to be great for us down the road, and he's showing it right now.",
       "text_blocks": [],
       "start_seconds": 249,
       "end_seconds": 271,
       "speaker_confidence": "named",
       "news_score": 6,
-      "social_score": 4,
-      "social_post": "Miles Bridges praises Dejounte Murray He just has a calm vet presence to him getting to his spots and making baskets when we need them He is going to be great for us",
+      "social_score": 3,
+      "social_post": "Miles Bridges praises Dejounte Murray for his calm vet presence and progression as he returns to the lineup",
       "team": "Phoenix Suns",
       "structured": {
         "speaker_role": "player",
@@ -223,7 +224,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Miles Bridges praises Dejounte Murray for his veteran presence and performance during the game.",
+        "context": "Miles Bridges praises the veteran presence and late-game poise of teammate Dejounte Murray.",
         "best": false,
         "prompt": "47544341"
       }
@@ -232,51 +233,21 @@
       "rank": 8,
       "speaker": "Miles Bridges",
       "timestamp": "04:48",
-      "summary_phrase": "Miles Bridges on the development of his younger teammates",
+      "summary_phrase": "Miles Bridges on the development of the team's younger players",
       "names_mentioned": [
         "Ryan",
         "Oso",
         "Kaman"
       ],
-      "excerpt": "I see those young guys putting in work all the time, and it's starting to pay off.",
-      "quote": "I see those young guys putting in work all the time, and it's starting to pay off and it's a beautiful thing to see. And I'm happy for them and they're going to continue to get better and be a huge impact for this team.",
+      "excerpt": "I see those young guys putting in work all the time",
+      "quote": "I see those young guys putting in work all the time, and it's starting to pay off and it's a beautiful thing to see. And they're going to continue to get better and be a huge impact for this team.",
       "text_blocks": [],
       "start_seconds": 288,
-      "end_seconds": 305,
+      "end_seconds": 303,
       "speaker_confidence": "named",
       "news_score": 3,
-      "social_score": 3,
-      "social_post": "Miles Bridges on the young Suns players I see those young guys putting in work all the time and it is starting to pay off and it is a beautiful thing to see",
-      "team": "Phoenix Suns",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "PHX"
-        ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Miles Bridges comments on the hard work and development of the younger players on the roster.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 9,
-      "speaker": "Miles Bridges",
-      "timestamp": "05:20",
-      "summary_phrase": "Miles Bridges on the team's third-quarter defensive lapse",
-      "names_mentioned": [],
-      "excerpt": "We got really comfortable, and we were relying on our offense rather than continuing to get stops.",
-      "quote": "We got really comfortable, and we were relying on our offense rather than continuing to get stops, rebounding, and running. Like I said, I've been preaching this the whole year, we've got to be a defensive team this year, got to be a disruptive team, rebounding team, and we got to get out and run if we want to be any good.",
-      "text_blocks": [],
-      "start_seconds": 320,
-      "end_seconds": 344,
-      "speaker_confidence": "named",
-      "news_score": 5,
       "social_score": 2,
-      "social_post": "Miles Bridges on the Suns third quarter defensive lapse We got really comfortable and we were relying on our offense rather than continuing to get stops",
+      "social_post": "Miles Bridges on the Suns young players I see those young guys putting in work all the time and it is starting to pay off",
       "team": "Phoenix Suns",
       "structured": {
         "speaker_role": "player",
@@ -285,7 +256,35 @@
           "PHX"
         ],
         "topics": [],
-        "context": "Miles Bridges analyzes the team's defensive lapse in the third quarter and reiterates the need to prioritize defense.",
+        "context": "Miles Bridges comments on the hard work and development of the team's younger players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Miles Bridges",
+      "timestamp": "05:20",
+      "summary_phrase": "Miles Bridges on the team's third-quarter defensive lapses",
+      "names_mentioned": [],
+      "excerpt": "We got really comfortable",
+      "quote": "We got really comfortable. We were relying on our offense rather than continuing to get stops on defense, rebounding, and running. Like I said, I've been preaching this the whole year, we've got to be a defensive team this year. Got to be a disruptive team, a rebounding team, and we got to get out and run if we want to be any good.",
+      "text_blocks": [],
+      "start_seconds": 320,
+      "end_seconds": 344,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Miles Bridges on the Suns defensive lapses against Golden State We got really comfortable and were relying on our offense rather than continuing to get stops",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Miles Bridges addresses the team's defensive lapses during the third quarter.",
         "best": false,
         "prompt": "47544341"
       }
@@ -301,7 +300,7 @@
   "channel_team": "Phoenix Suns",
   "published": "2026-12-29T06:21:59Z",
   "duration_seconds": 344,
-  "processed_at": "2026-12-29T06:35:06Z",
+  "processed_at": "2026-12-29T07:35:42Z",
   "run_id": "2026-12-29-overnight",
   "is_one_off": false
 }

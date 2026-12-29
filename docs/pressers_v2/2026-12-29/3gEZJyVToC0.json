@@ -13,25 +13,25 @@
         "LaMelo Ball"
       ],
       "timestamp": "00:00",
-      "summary_phrase": "LaMelo Ball on the importance of bench production in win",
+      "summary_phrase": "LaMelo Ball on the importance of team depth and bench production",
       "names_mentioned": [],
-      "excerpt": "we needed the whole team. We all been in the locker room saying we needed this dub.",
+      "excerpt": "We all been in the locker room saying we needed this dub, so that's what we did.",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
-          "text": "Melo, after a tough loss last night, you guys needed to bounce back. How huge was the bench in the way you guys were able to get things going to start the ball game?"
+          "text": "Melo, after a tough loss last night, you guys needed to bounce back. But how huge was the bench in the way you guys were able to get things going to start the ball game?"
         },
         {
           "speaker": "LaMelo Ball",
-          "text": "It was big, for sure. We needed the whole team. We all been in the locker room saying we needed this dub. So, that's what we did, came out here and got the dub."
+          "text": "It was big for sure. I mean we needed the whole team. We all been in the locker room saying we needed this dub, so that's what we did. Came out here and got the dub."
         }
       ],
       "start_seconds": 0,
-      "end_seconds": 26,
+      "end_seconds": 27,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 3,
       "social_score": 2,
-      "social_post": "LaMelo Ball on the bench contribution in tonight's win over Denver: We needed the whole team. We all been in the locker room saying we needed this dub. So that is what we did.",
+      "social_post": "LaMelo Ball on the team effort in tonight's win over Denver: We needed the whole team. We all been in the locker room saying we needed this dub, so that is what we did.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -40,7 +40,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "LaMelo Ball discusses the importance of bench production in the team's victory against the Denver Nuggets.",
+        "context": "LaMelo Ball discusses the impact of the bench players in the team's victory following a previous loss.",
         "best": false,
         "prompt": "47544341"
       }
@@ -55,7 +55,7 @@
       "timestamp": "00:25",
       "summary_phrase": "LaMelo Ball emphasizes defensive focus as key to victory",
       "names_mentioned": [],
-      "excerpt": "The main thing tonight was just defense. We weren't really worried about offense.",
+      "excerpt": "The main thing tonight was just defense. We wasn't really worried about offense.",
       "text_blocks": [
         {
           "speaker": "Meghan McPeak",
@@ -63,15 +63,15 @@
         },
         {
           "speaker": "LaMelo Ball",
-          "text": "Pretty much just everybody stick together, we all we got. And the main thing tonight was just defense. That was what we were preaching the whole locker room. We weren't really worried about offense, everyone was just say defense, defense, defense. And we play defense, we going to win, and that's what happened."
+          "text": "Pretty much just everybody stick together, we all we got. And the main thing tonight was just defense. That was what we was preaching the whole locker room. We wasn't really worried about offense, everyone was just say defense, defense, defense. And we play defense, we going to win, and that's what happened."
         }
       ],
       "start_seconds": 25,
       "end_seconds": 64,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 3,
-      "social_post": "LaMelo Ball says the defensive focus was the difference for the team tonight: The main thing tonight was just defense. We were not really worried about offense, everyone was just saying defense, defense, defense.",
+      "social_score": 2,
+      "social_post": "LaMelo Ball on the key to closing out the Nuggets: The main thing tonight was just defense. We were not really worried about offense. If we play defense, we are going to win, and that is what happened.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -80,7 +80,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "LaMelo Ball explains that the team's defensive focus was the primary factor in securing the win on the road.",
+        "context": "LaMelo Ball explains that the team prioritized defensive intensity to secure a road win while dealing with limited personnel.",
         "best": false,
         "prompt": "47544341"
       }
@@ -96,7 +96,7 @@
   "channel_team": "Minnesota Timberwolves",
   "published": "2026-12-29T06:17:14Z",
   "duration_seconds": 67,
-  "processed_at": "2026-12-29T06:34:59Z",
+  "processed_at": "2026-12-29T07:35:43Z",
   "run_id": "2026-12-29-overnight",
   "is_one_off": false
 }

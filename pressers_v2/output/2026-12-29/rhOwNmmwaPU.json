@@ -12,15 +12,15 @@
       "names_mentioned": [
         "Cody Zeller"
       ],
-      "excerpt": "Cody who kind of set the tone for us both ends of the floor.",
-      "quote": "Some individual shout-outs go to Cody who kind of set the tone for us both ends of the floor.",
+      "excerpt": "Cody, who kind of set the tone for us both ends of the floor.",
+      "quote": "Some individual shout-outs go to Cody, who kind of set the tone for us both ends of the floor.",
       "text_blocks": [],
       "start_seconds": 23,
       "end_seconds": 30,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Chris Finch credited Cody Zeller for setting the tone on both ends of the floor in tonight's win.",
+      "social_post": "Chris Finch credited Cody Zeller for setting the tone on both ends of the floor in tonight win.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "coach",
@@ -30,10 +30,8 @@
         "teams": [
           "MIN"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Chris Finch praises Cody Zeller for setting the tone on both ends of the floor during his postgame press conference.",
+        "topics": [],
+        "context": "Head coach Chris Finch praises Cody Zeller for his impact on both ends of the floor during the postgame press conference.",
         "best": false,
         "prompt": "47544341"
       }
@@ -41,20 +39,20 @@
     {
       "rank": 2,
       "speaker": "Chris Finch",
-      "timestamp": "00:29",
+      "timestamp": "00:28",
       "summary_phrase": "Chris Finch highlights Rudy Gobert's dominant performance",
       "names_mentioned": [
         "Rudy Gobert"
       ],
-      "excerpt": "Rudy was special, I mean just incredibly dominant.",
-      "quote": "Rudy was special, I mean just incredibly dominant.",
+      "excerpt": "Rudy was special. I mean, just incredibly dominant.",
+      "quote": "Rudy was special. I mean, just incredibly dominant.",
       "text_blocks": [],
-      "start_seconds": 29,
-      "end_seconds": 34,
+      "start_seconds": 28,
+      "end_seconds": 33,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "Chris Finch on Rudy Gobert tonight: Rudy was special, I mean just incredibly dominant.",
+      "social_post": "Chris Finch on Rudy Gobert tonight: Rudy was special. I mean, just incredibly dominant.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "coach",
@@ -65,7 +63,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Chris Finch comments on the dominant performance of Rudy Gobert following the game.",
+        "context": "Chris Finch comments on Rudy Gobert's dominant performance following the Timberwolves game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -74,19 +72,19 @@
       "rank": 3,
       "speaker": "Chris Finch",
       "timestamp": "00:43",
-      "summary_phrase": "Chris Finch discusses Rudy Gobert's resilience this season",
+      "summary_phrase": "Chris Finch on Rudy Gobert's resilience and defensive impact",
       "names_mentioned": [
         "Rudy Gobert"
       ],
       "excerpt": "He always rises to the challenge when it comes to giving it his all.",
-      "quote": "He always rises to the challenge when it comes to giving it his all. His defense was just spectacular, that's always where he's made his name of course, but just relentless on the glass.",
+      "quote": "He always rises to the challenge when it comes to giving it his all. But his defense was just spectacular. That's always where he's made his name, of course. But just relentless on the glass, six assists, trusted him in the pocket, he made the right play all night long.",
       "text_blocks": [],
       "start_seconds": 43,
-      "end_seconds": 56,
+      "end_seconds": 62,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Chris Finch praised Rudy Gobert for his resilience and spectacular defensive effort, noting he remains relentless on the glass.",
+      "social_post": "Chris Finch praised Rudy Gobert for his spectacular defense and playmaking, noting he was relentless on the glass and made the right plays all night long.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "coach",
@@ -97,7 +95,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Chris Finch discusses Rudy Gobert's defensive effort and rebounding resilience after the game.",
+        "context": "Chris Finch discusses Rudy Gobert's defensive impact and playmaking ability after the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -105,20 +103,20 @@
     {
       "rank": 4,
       "speaker": "Chris Finch",
-      "timestamp": "01:29",
-      "summary_phrase": "Chris Finch commends Jaden McDaniels' defensive effort",
+      "timestamp": "01:28",
+      "summary_phrase": "Chris Finch commends Jaden McDaniels' defensive and offensive performance",
       "names_mentioned": [
         "Jaden McDaniels"
       ],
-      "excerpt": "Jaden phenomenal game by him too.",
-      "quote": "Jaden phenomenal game by him too. He continues to chase and pursue and contest and yeah and then offensively he was really good too.",
+      "excerpt": "Jaden, phenomenal game by him too. He continues to chase and pursue and contest.",
+      "quote": "Jaden, phenomenal game by him too. He continues to chase and pursue and contest, and then offensively he was really good too.",
       "text_blocks": [],
-      "start_seconds": 89,
-      "end_seconds": 98,
+      "start_seconds": 88,
+      "end_seconds": 96,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Chris Finch on Jaden McDaniels: Phenomenal game by him too. He continues to chase and pursue and contest.",
+      "social_post": "Chris Finch on Jaden McDaniels: He continues to chase and pursue and contest, and then offensively he was really good too.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "coach",
@@ -129,7 +127,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Chris Finch commends Jaden McDaniels for his defensive and offensive contributions in the game.",
+        "context": "Chris Finch commends Jaden McDaniels for his defensive effort and offensive contribution in the recent game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -137,27 +135,28 @@
     {
       "rank": 5,
       "speaker": "Chris Finch",
-      "timestamp": "01:46",
-      "summary_phrase": "Chris Finch on the intensity of the rivalry",
+      "timestamp": "01:45",
+      "summary_phrase": "Chris Finch on the competitive rivalry with the Lakers",
       "names_mentioned": [],
-      "excerpt": "We know what playing this team means, we know how great of a team they are.",
-      "quote": "We know what playing this team means, we know how great of a team they are. We know how great the individual pieces are. We know how much familiarity is here. One thing we really impart to our new guys like what it means to play this team, so I thought those guys really responded to be in the right frame of mind to play this game today.",
+      "excerpt": "We know what playing this team means. We know how great of a team they are.",
+      "quote": "We know what playing this team means. We know how great of a team they are. We know how great the individual pieces are. We know how much familiarity is here. One thing we really impart to our new guys is what it means to play this team, so I thought those guys really responded to be in the right frame of mind to play this game today.",
       "text_blocks": [],
-      "start_seconds": 106,
-      "end_seconds": 132,
+      "start_seconds": 105,
+      "end_seconds": 131,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "Chris Finch on the rivalry: We know what playing this team means. We know how great of a team they are and how much familiarity is here.",
+      "social_post": "Chris Finch on the rivalry with the Lakers: We know what playing this team means. We know how great of a team they are.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "coach",
         "subjects": [],
         "teams": [
-          "MIN"
+          "MIN",
+          "LAL"
         ],
         "topics": [],
-        "context": "Chris Finch discusses the intensity and familiarity of the rivalry with their opponent during his postgame availability.",
+        "context": "Chris Finch discusses the competitive nature and rivalry of playing against the Los Angeles Lakers.",
         "best": false,
         "prompt": "47544341"
       }
@@ -166,32 +165,31 @@
       "rank": 6,
       "speaker": "Chris Finch",
       "timestamp": "02:17",
-      "summary_phrase": "Chris Finch on Janai Broom's effectiveness",
+      "summary_phrase": "Chris Finch evaluates Janai Broom's effectiveness on both ends",
       "names_mentioned": [
         "Janai Broom"
       ],
-      "excerpt": "He's a really good next action big, like he's safe pair of hands.",
-      "quote": "He's a really good next action big, like he's safe pair of hands. Really smart decision maker with the ball. He knows how to play against various coverages, knows who he is, knows who he needs to be for us. Gives us a little bit of a change of pace from Johan and from Rudy.",
+      "excerpt": "He's a really good next-action big. He's a safe pair of hands.",
+      "quote": "He's a really good next-action big. He's a safe pair of hands, really smart decision-maker with the ball. He takes what the defense gives, he knows how to play against various coverages, knows who he is, knows who he needs to be for us. He gives us a little bit of a change of pace from Johan and from Rudy.",
       "text_blocks": [],
       "start_seconds": 137,
-      "end_seconds": 158,
+      "end_seconds": 160,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Chris Finch on Janai Broom: He is a really good next action big, like he is a safe pair of hands. Really smart decision maker with the ball.",
+      "social_post": "Chris Finch breaks down why Janai Broom is a valuable asset as a next action big, calling him a safe pair of hands and a smart decision maker.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
           "Janai Broom",
-          "Johan",
           "Rudy Gobert"
         ],
         "teams": [
           "MIN"
         ],
         "topics": [],
-        "context": "Chris Finch explains the effectiveness and role of Janai Broom in the team's rotation.",
+        "context": "Chris Finch evaluates the effectiveness and decision-making of Janai Broom as a backup big man.",
         "best": false,
         "prompt": "47544341"
       }
@@ -199,21 +197,21 @@
     {
       "rank": 7,
       "speaker": "Unidentified reporter",
-      "timestamp": "03:33",
-      "summary_phrase": "Chris Finch on making Jamal Murray uncomfortable",
+      "timestamp": "03:32",
+      "summary_phrase": "Chris Finch on the team's strategy to challenge Jamal Murray",
       "names_mentioned": [
         "Jamal Murray"
       ],
-      "excerpt": "Chris Nolan has been really good in being able to make Jamal Murray uncomfortable.",
-      "quote": "Chris Nolan has been really good in being able to make Jamal Murray uncomfortable this season. Obviously you guys did that in the playoffs last year so it's not uncommon for your group, but was that kind of the difference given how well Jamal has played this year?",
+      "excerpt": "We've been really good at being able to make Jamal Murray feel uncomfortable this season.",
+      "quote": "We've been really good at being able to make Jamal Murray feel uncomfortable this season. Obviously you guys did that in the playoffs last year, so it's not uncommon for your group, but was that kind of the difference given how well Jamal has played this year?",
       "text_blocks": [],
       "reporter_question": true,
       "speaker_confidence": "inferred",
-      "start_seconds": 213,
-      "end_seconds": 231,
-      "news_score": 3,
+      "start_seconds": 212,
+      "end_seconds": 230,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "A reporter asked Chris Finch about the team's success in making Jamal Murray uncomfortable, noting the defensive strategy used against him.",
+      "social_post": "A reporter asked Chris Finch about the team strategy to make Jamal Murray feel uncomfortable, noting the success the group had against him in the playoffs last year.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "coach",
@@ -225,7 +223,7 @@
           "DEN"
         ],
         "topics": [],
-        "context": "A reporter asks Chris Finch about the team's defensive strategy to make Jamal Murray uncomfortable.",
+        "context": "Chris Finch responds to a reporter's question regarding the team's defensive strategy against Jamal Murray.",
         "best": false,
         "prompt": "47544341"
       }
@@ -234,18 +232,18 @@
       "rank": 8,
       "speaker": "Chris Finch",
       "timestamp": "03:48",
-      "summary_phrase": "Chris Finch on Jamal Murray's growth and offensive threat",
+      "summary_phrase": "Chris Finch on Jamal Murray's growth and offensive versatility",
       "names_mentioned": [
         "Jamal Murray"
       ],
-      "excerpt": "Every year he seemingly takes another step forward in his potency.",
-      "quote": "He's a great player and he's every year he seemingly takes another step forward in his potency. I was very very worried about him coming in as I remain. He's just gotten so comfortable creating his own shot out there and getting such clean and clear separation.",
+      "excerpt": "He's a great player and every year he seemingly takes another step forward in his potency.",
+      "quote": "He's a great player and every year he seemingly takes another step forward in his potency. I was very, very worried about him coming in as I remain. He's just gotten so comfortable creating his own shot out there and getting such clean and clear separation.",
       "text_blocks": [],
       "start_seconds": 228,
       "end_seconds": 246,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 3,
+      "news_score": 6,
+      "social_score": 4,
       "social_post": "Chris Finch on Jamal Murray: He is a great player and every year he seemingly takes another step forward in his potency. I was very worried about him coming in.",
       "team": "Minnesota Timberwolves",
       "structured": {
@@ -258,7 +256,39 @@
           "DEN"
         ],
         "topics": [],
-        "context": "Chris Finch discusses Jamal Murray's offensive growth and his ability to create his own shot.",
+        "context": "Chris Finch discusses the offensive growth and shot-creating ability of Jamal Murray.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Chris Finch",
+      "timestamp": "04:22",
+      "summary_phrase": "Chris Finch on Cody Zeller's opportunity and performance",
+      "names_mentioned": [
+        "Cody Zeller"
+      ],
+      "excerpt": "I thought he played really well last night too. And that's what you need to do.",
+      "quote": "I thought he played really well last night too. And that's what you need to do. You need to stack up good performances, no matter how they come. They might not always be great production, but if the effort and the little plays are there, whatever. I think we've been pushing him to be more confident and trust himself a bit more on the offensive end, and we're seeing that a little bit more.",
+      "text_blocks": [],
+      "start_seconds": 262,
+      "end_seconds": 290,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch says the team is pushing Cody Zeller to be more confident and trust himself on the offensive end.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cody Zeller"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the importance of Cody Zeller stacking good performances and building offensive confidence.",
         "best": false,
         "prompt": "47544341"
       }
@@ -274,7 +304,7 @@
   "channel_team": "Minnesota Timberwolves",
   "published": "2026-12-29T06:34:23Z",
   "duration_seconds": 324,
-  "processed_at": "2026-12-29T07:28:57Z",
+  "processed_at": "2026-12-29T07:35:34Z",
   "run_id": "2026-12-29-overnight",
   "is_one_off": false
 }

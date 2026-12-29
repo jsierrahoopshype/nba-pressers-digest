@@ -7,18 +7,18 @@
     {
       "rank": 1,
       "speaker": "Rudy Gobert",
-      "timestamp": "00:00",
-      "summary_phrase": "Rudy Gobert on hitting a rare three-pointer in an NBA game",
+      "timestamp": "00:05",
+      "summary_phrase": "Rudy Gobert on finally hitting a three-pointer in an NBA game",
       "names_mentioned": [],
       "excerpt": "It felt great to finally hit one in an NBA game.",
-      "quote": "It felt great to finally hit one in an NBA game. It is an easy shot. It is a shot that I work on every day, but hitting it in the game is cool.",
+      "quote": "I thought it was a three, but it felt great. It felt great to finally hit one in an NBA game. It's a shot that I work on every day, but hitting it in the game is cool.",
       "text_blocks": [],
-      "start_seconds": 0,
-      "end_seconds": 13,
+      "start_seconds": 5,
+      "end_seconds": 20,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 6,
-      "social_post": "Rudy Gobert on hitting a rare three pointer in a game: It felt great to finally hit one. It is an easy shot. It is a shot that I work on every day, but hitting it in the game is cool.",
+      "social_score": 8,
+      "social_post": "Rudy Gobert finally hit a three pointer in an NBA game. He says it felt great to hit one after working on the shot every day.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -27,7 +27,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Rudy Gobert discusses his experience making a three-pointer during a game.",
+        "context": "Rudy Gobert discusses his reaction to making a three-point shot during a game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -35,18 +35,18 @@
     {
       "rank": 2,
       "speaker": "Rudy Gobert",
-      "timestamp": "00:27",
-      "summary_phrase": "Rudy Gobert on the importance of staying in the moment",
+      "timestamp": "01:13",
+      "summary_phrase": "Rudy Gobert on the team's leadership during adversity",
       "names_mentioned": [],
-      "excerpt": "Just being in the moment and doing what the game needs.",
-      "quote": "Just being in the moment and doing what the game needs.",
+      "excerpt": "Champions don't find excuses, they try to, they raise in those moments.",
+      "quote": "We have a million reasons to find excuses, and champions don't find excuses, they try to, they raise in those moments. To me, I see when we're going through adversity, that's when leadership shows, and that's when I need to show everybody that I'm there for them.",
       "text_blocks": [],
-      "start_seconds": 27,
-      "end_seconds": 32,
+      "start_seconds": 73,
+      "end_seconds": 91,
       "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 2,
-      "social_post": "Rudy Gobert on his mindset during games: Just being in the moment and doing what the game needs.",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Rudy Gobert on the Timberwolves handling adversity. He says champions do not find excuses and that he needs to show his teammates he is there for them when things get tough.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -55,7 +55,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Rudy Gobert explains his mindset of staying focused on the immediate needs of the game.",
+        "context": "Rudy Gobert reflects on the importance of leadership when the team faces adversity.",
         "best": false,
         "prompt": "47544341"
       }
@@ -63,76 +63,20 @@
     {
       "rank": 3,
       "speaker": "Rudy Gobert",
-      "timestamp": "00:46",
-      "summary_phrase": "Rudy Gobert on his defensive and offensive impact for the team",
-      "names_mentioned": [],
-      "excerpt": "Just trying to set the tone and make my presence felt for the guys.",
-      "quote": "Just trying to set the tone and make my presence felt for the guys, defensively and offensively. Play with force and be myself.",
-      "text_blocks": [],
-      "start_seconds": 46,
-      "end_seconds": 55,
-      "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 2,
-      "social_post": "Rudy Gobert on his role: Just trying to set the tone and make my presence felt for the guys, defensively and offensively. Play with force and be myself.",
-      "team": "Minnesota Timberwolves",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "MIN"
-        ],
-        "topics": [],
-        "context": "Rudy Gobert describes his efforts to impact the game through his defensive and offensive presence.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 4,
-      "speaker": "Rudy Gobert",
-      "timestamp": "01:13",
-      "summary_phrase": "Rudy Gobert on the championship mindset during adverse situations",
-      "names_mentioned": [],
-      "excerpt": "Champions don't find excuses, they try to, they raise in those moments.",
-      "quote": "We have a million reasons to find excuses, and champions don't find excuses, they try to, they raise in those moments. To me, I see when we are going through adversity, that is when leadership shows, and that is when I need to show everybody that I am there for them.",
-      "text_blocks": [],
-      "start_seconds": 73,
-      "end_seconds": 93,
-      "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 5,
-      "social_post": "Rudy Gobert on the team facing adversity: We have a million reasons to find excuses, and champions don't find excuses. They raise in those moments.",
-      "team": "Minnesota Timberwolves",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "MIN"
-        ],
-        "topics": [],
-        "context": "Rudy Gobert discusses the importance of leadership and maintaining a championship mindset during periods of adversity.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 5,
-      "speaker": "Rudy Gobert",
-      "timestamp": "01:43",
-      "summary_phrase": "Rudy Gobert on the Denver Nuggets as a championship-caliber team",
+      "timestamp": "01:44",
+      "summary_phrase": "Rudy Gobert on the Denver Nuggets being a championship-caliber team",
       "names_mentioned": [
         "Nikola Jokic"
       ],
       "excerpt": "They are a championship team. They are a very good team.",
-      "quote": "They are a championship team. They are a very good team. If you love competition, if you love the game of basketball, you are going to be ready to play against those guys. I have tremendous respect for them. They won a championship, small market, they came, won a championship, did it the right way, and they keep playing at the highest level. For us, it is, in a way, we kind of look up to them. We are trying to accomplish what they have accomplished, so we have to give them our best shot every time we face them.",
+      "quote": "They are a championship team. They are a very good team. If you love competition, if you love the game of basketball, you're going to be ready to play against those guys. I have tremendous respect for them. They won a championship, small market, they did it the right way, and they keep playing at the highest level. So for us, we kind of look up to them. We are trying to accomplish what they have accomplished, so we have to give them our best shot every time we face them.",
       "text_blocks": [],
-      "start_seconds": 103,
-      "end_seconds": 141,
+      "start_seconds": 104,
+      "end_seconds": 139,
       "speaker_confidence": "named",
-      "news_score": 7,
-      "social_score": 6,
-      "social_post": "Rudy Gobert on the Nuggets: They are a championship team. We kind of look up to them. We are trying to accomplish what they have accomplished, so we have to give them our best shot every time we face them.",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Rudy Gobert says the Timberwolves look up to the Nuggets as a championship caliber team. He says they have tremendous respect for how Denver built their program.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -142,28 +86,28 @@
           "DEN"
         ],
         "topics": [],
-        "context": "Rudy Gobert shares his respect for the Denver Nuggets as a championship-caliber team that the Timberwolves strive to emulate.",
+        "context": "Rudy Gobert expresses his respect for the Denver Nuggets as a championship-caliber team.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 6,
+      "rank": 4,
       "speaker": "Rudy Gobert",
       "timestamp": "02:36",
-      "summary_phrase": "Rudy Gobert on his physical approach to defending Nikola Jokic",
+      "summary_phrase": "Rudy Gobert on his defensive approach against Nikola Jokic",
       "names_mentioned": [
         "Nikola Jokic"
       ],
-      "excerpt": "Just trying to make him work. He has a counter to everything.",
-      "quote": "Just trying to make him work. He has a counter to everything, so it is really, you just play with my instinct. Sometimes in some games, he is going to shoot more free throws, some games it is going to be more attack mode, some games it is going to pass more. So it is always, it is like a chess game, but for me, it is just making him work.",
+      "excerpt": "He has a counter to everything, so it's really just play with my instinct.",
+      "quote": "Against Nikola Jokic, you're just trying to get your body into him and trying to make him feel you to make it as tough as possible. He has a counter to everything, so it's really just play with my instinct. Sometimes in some games, he's going to shoot more free throws, some games it's going to be more attack mode, some games he's going to pass more. It's always like a chess game.",
       "text_blocks": [],
       "start_seconds": 156,
-      "end_seconds": 183,
+      "end_seconds": 184,
       "speaker_confidence": "named",
-      "news_score": 7,
+      "news_score": 5,
       "social_score": 5,
-      "social_post": "Rudy Gobert on defending Nikola Jokic: He has a counter to everything, so it is really just playing with my instinct. It is like a chess game, but for me, it is just making him work.",
+      "social_post": "Rudy Gobert describes guarding Nikola Jokic as a chess game. He says you have to make him feel your body because he has a counter for everything.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -175,7 +119,7 @@
           "DEN"
         ],
         "topics": [],
-        "context": "Rudy Gobert describes his defensive approach to playing against Nikola Jokic.",
+        "context": "Rudy Gobert explains his defensive strategy and mindset when playing against Nikola Jokic.",
         "best": false,
         "prompt": "47544341"
       }
@@ -191,7 +135,7 @@
   "channel_team": "Minnesota Timberwolves",
   "published": "2026-12-29T07:20:53Z",
   "duration_seconds": 232,
-  "processed_at": "2026-12-29T07:28:47Z",
+  "processed_at": "2026-12-29T07:35:21Z",
   "run_id": "2026-12-29-overnight",
   "is_one_off": false
 }
