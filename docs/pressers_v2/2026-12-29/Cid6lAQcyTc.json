@@ -8,7 +8,7 @@
       "rank": 1,
       "speaker": "Jaden McDaniels",
       "timestamp": "00:04",
-      "summary_phrase": "Jaden McDaniels on Rudy Gobert's defensive effort against Nikola Jokic",
+      "summary_phrase": "Jaden McDaniels on Rudy Gobert's defensive performance against Nikola Jokic",
       "names_mentioned": [
         "Rudy Gobert",
         "Nikola Jokic"
@@ -19,9 +19,9 @@
       "start_seconds": 4,
       "end_seconds": 14,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 5,
       "social_score": 3,
-      "social_post": "Jaden McDaniels praised Rudy Gobert for his effort against Nikola Jokic saying he did a good job competing and holding his own on offense while being relentless on the glass.",
+      "social_post": "Jaden McDaniels on Rudy Gobert's battle with Nikola Jokic: I think he did a good job just going out competing against Jokic and holding his own on offense and just being relentless on the glass.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -36,7 +36,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Jaden McDaniels discusses Rudy Gobert's defensive performance against Nikola Jokic following the Timberwolves' victory.",
+        "context": "Jaden McDaniels discusses Rudy Gobert's defensive effort against Nikola Jokic following the Timberwolves' victory.",
         "best": false,
         "prompt": "47544341"
       }
@@ -45,7 +45,7 @@
       "rank": 2,
       "speaker": "Jaden McDaniels",
       "timestamp": "00:21",
-      "summary_phrase": "Jaden McDaniels on the team's desperation for a win",
+      "summary_phrase": "Jaden McDaniels on the Timberwolves' desperation for a win",
       "names_mentioned": [],
       "excerpt": "just being desperate for a win, you know. We've been up and down so just wanting to",
       "quote": "Just being desperate for a win, you know. We've been up and down so just wanting to find a way to win this game.",
@@ -53,9 +53,9 @@
       "start_seconds": 21,
       "end_seconds": 30,
       "speaker_confidence": "named",
-      "news_score": 5,
+      "news_score": 4,
       "social_score": 3,
-      "social_post": "Jaden McDaniels on the mindset of the Timberwolves after an up and down stretch: We were desperate for a win and just wanted to find a way to get it done.",
+      "social_post": "Jaden McDaniels on the Timberwolves mindset after a rough stretch: We have been up and down so just wanting to find a way to win this game. We were desperate for a win.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -64,7 +64,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Jaden McDaniels reflects on the team's mindset and their need for a win after recent inconsistent performances.",
+        "context": "Jaden McDaniels explains the team's mindset and desperation to secure a win after recent inconsistent performances.",
         "best": false,
         "prompt": "47544341"
       }
@@ -73,19 +73,19 @@
       "rank": 3,
       "speaker": "Jaden McDaniels",
       "timestamp": "00:46",
-      "summary_phrase": "Jaden McDaniels on the defensive strategy against Jamal Murray",
+      "summary_phrase": "Jaden McDaniels on the defensive strategy to contain Jamal Murray",
       "names_mentioned": [
         "Jamal Murray"
       ],
       "excerpt": "just pressuring. I did a good job just staying on him the whole game, not making getting",
-      "quote": "Just pressuring. I did a good job just staying on him the whole game, not making getting them easy shots and just contesting everything and just being in front on the whole game.",
+      "quote": "Just pressuring. I did a good job just staying on him the whole game, not making getting him easy shots and just contesting everything and just being in front on the whole game.",
       "text_blocks": [],
       "start_seconds": 46,
       "end_seconds": 59,
       "speaker_confidence": "named",
-      "news_score": 5,
+      "news_score": 6,
       "social_score": 2,
-      "social_post": "Jaden McDaniels on his defensive assignment against Jamal Murray: I did a good job staying on him the whole game not making it easy and just contesting everything.",
+      "social_post": "Jaden McDaniels on his defensive assignment against Jamal Murray: I did a good job just staying on him the whole game, not making getting him easy shots and just contesting everything.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -97,7 +97,7 @@
           "DEN"
         ],
         "topics": [],
-        "context": "Jaden McDaniels explains the defensive strategy he used to limit Jamal Murray throughout the game.",
+        "context": "Jaden McDaniels describes the defensive strategy used to contain Jamal Murray throughout the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -105,18 +105,18 @@
     {
       "rank": 4,
       "speaker": "Jaden McDaniels",
-      "timestamp": "01:21",
+      "timestamp": "01:20",
       "summary_phrase": "Jaden McDaniels on the importance of attacking the rim",
       "names_mentioned": [],
-      "excerpt": "just staying in attack mode like they go under screens, just knowing I can still get to",
-      "quote": "Just staying in attack mode like they go under screens, just knowing I can still get to the rim. Not just me, the whole team, just staying in attack mode and that's in transition.",
+      "excerpt": "just staying in attack mode like if they go under screens just knowing I can still get",
+      "quote": "Just staying in attack mode like if they go under screens just knowing I can still get to the rim. Not just me, the whole team just staying in attack mode and that's in transition.",
       "text_blocks": [],
-      "start_seconds": 81,
-      "end_seconds": 94,
+      "start_seconds": 80,
+      "end_seconds": 93,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Jaden McDaniels says the key for the Timberwolves offense is staying in attack mode even when teams go under screens.",
+      "social_post": "Jaden McDaniels on the Timberwolves offensive approach: Just staying in attack mode like if they go under screens just knowing I can still get to the rim. Not just me, the whole team just staying in attack mode.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -125,7 +125,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Jaden McDaniels describes the team's offensive approach of staying in attack mode against the opponent's defensive coverage.",
+        "context": "Jaden McDaniels discusses the importance of the team maintaining an aggressive offensive approach by attacking the rim.",
         "best": false,
         "prompt": "47544341"
       }
@@ -134,19 +134,19 @@
       "rank": 5,
       "speaker": "Jaden McDaniels",
       "timestamp": "01:42",
-      "summary_phrase": "Jaden McDaniels on Jalen Clark's impact on both ends",
+      "summary_phrase": "Jaden McDaniels on Jalen Clark's defensive and offensive contributions",
       "names_mentioned": [
         "Jalen Clark"
       ],
-      "excerpt": "Jalen is doing a great job. I mean, defensively, he rebounding well, he's competing.",
-      "quote": "Jalen is doing a great job. I mean, defensively, he rebounding well, he's competing. Offensively, he's giving us a little floaters, good screens. I mean, I'm happy the way he playing and just continue to play that way and he's going to be a good player.",
+      "excerpt": "Jalen is doing a great job. I mean defensively he's rebounding well, he's competing",
+      "quote": "Jalen is doing a great job. I mean defensively he's rebounding well, he's competing. Offensively he's giving us a little floaters, good screens. I'm happy the way he's playing and just continue to play that way and he's going to be a good player.",
       "text_blocks": [],
       "start_seconds": 102,
-      "end_seconds": 120,
+      "end_seconds": 119,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "Jaden McDaniels is impressed with Jalen Clark saying he is doing a great job competing on both ends and is going to be a good player.",
+      "social_post": "Jaden McDaniels praises Jalen Clark: Jalen is doing a great job. Defensively he is rebounding well and competing. Offensively he is giving us floaters and good screens. I am happy the way he is playing.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -159,35 +159,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Jaden McDaniels praises Jalen Clark for his contributions on both ends of the floor.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 6,
-      "speaker": "Jaden McDaniels",
-      "timestamp": "02:19",
-      "summary_phrase": "Jaden McDaniels on team growth during late-game situations",
-      "names_mentioned": [],
-      "excerpt": "just being in those situations just helps us knowing like what we're going to run",
-      "quote": "Just being in those situations just helps us knowing like what we're going to run, what like offense we get into, but then just turning it into a defensive game too, knowing that we got a lot of great defenders and we can stop teams, shut teams down as well.",
-      "text_blocks": [],
-      "start_seconds": 139,
-      "end_seconds": 158,
-      "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 2,
-      "social_post": "Jaden McDaniels says the team is growing in late game situations by trusting their defensive identity to shut teams down.",
-      "team": "Minnesota Timberwolves",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "MIN"
-        ],
-        "topics": [],
-        "context": "Jaden McDaniels discusses how the team is growing in late-game situations by focusing on execution and defense.",
+        "context": "Jaden McDaniels praises Jalen Clark for his defensive rebounding and offensive contributions during the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -203,7 +175,7 @@
   "channel_team": "Minnesota Timberwolves",
   "published": "2026-12-29T07:05:02Z",
   "duration_seconds": 168,
-  "processed_at": "2026-12-29T07:27:22Z",
+  "processed_at": "2026-12-29T07:28:47Z",
   "run_id": "2026-12-29-overnight",
   "is_one_off": false
 }
