@@ -11,14 +11,14 @@
       "summary_phrase": "RJ Barrett on the Raptors' defensive focus and winning mindset",
       "names_mentioned": [],
       "excerpt": "To put a full game together, get a win, this is a good win for us.",
-      "quote": "We got to win. We got to win, so that feels good, man. We have been working hard, so to put a full game together, get a win, this is a good win for us.",
+      "quote": "We got to win. We got to win, so that feels good. We have been working hard, so to put a full game together, get a win, this is a good win for us.",
       "text_blocks": [],
       "start_seconds": 0,
       "end_seconds": 13,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 2,
-      "social_post": "RJ Barrett on the Raptors getting a win over the Pelicans: We have been working hard, so to put a full game together, get a win, this is a good win for us.",
+      "social_post": "RJ Barrett on the Raptors getting back in the win column: We got to win, so that feels good. We have been working hard, so to put a full game together, get a win, this is a good win for us.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "player",
@@ -27,7 +27,7 @@
           "TOR"
         ],
         "topics": [],
-        "context": "RJ Barrett discusses the team's mindset and satisfaction following a victory against the Pelicans.",
+        "context": "RJ Barrett discusses the team's mindset and satisfaction after securing a win against the Pelicans.",
         "best": false,
         "prompt": "47544341"
       }
@@ -35,18 +35,18 @@
     {
       "rank": 2,
       "speaker": "RJ Barrett",
-      "timestamp": "00:41",
-      "summary_phrase": "RJ Barrett on relaxing and making the right plays offensively",
+      "timestamp": "00:35",
+      "summary_phrase": "RJ Barrett on his recent offensive rhythm and staying relaxed",
       "names_mentioned": [],
       "excerpt": "Just relaxing, trying to make the right play.",
       "quote": "Just relaxing, trying to make the right play. I don't know, it is just working right now.",
       "text_blocks": [],
-      "start_seconds": 41,
-      "end_seconds": 48,
+      "start_seconds": 35,
+      "end_seconds": 42,
       "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 2,
-      "social_post": "RJ Barrett on his offensive rhythm: Just relaxing, trying to make the right play. I don't know, it is just working right now.",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "RJ Barrett on his recent offensive rhythm: Just relaxing, trying to make the right play. I don't know, it is just working right now.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "player",
@@ -55,7 +55,7 @@
           "TOR"
         ],
         "topics": [],
-        "context": "RJ Barrett explains his offensive approach and recent success in making the right plays.",
+        "context": "RJ Barrett explains his current offensive approach and mindset during his recent stretch of games.",
         "best": false,
         "prompt": "47544341"
       }
@@ -63,20 +63,20 @@
     {
       "rank": 3,
       "speaker": "RJ Barrett",
-      "timestamp": "00:59",
-      "summary_phrase": "RJ Barrett on adjusting after Scottie Barnes' injury",
+      "timestamp": "00:56",
+      "summary_phrase": "RJ Barrett on managing pressure after Scottie Barnes' injury",
       "names_mentioned": [
         "Scottie Barnes"
       ],
       "excerpt": "I was definitely pressing a little bit, especially when Scottie goes out.",
       "quote": "I think when I came back, I was definitely pressing a little bit, especially when Scottie goes out. But I am a little settled in now, so I am okay.",
       "text_blocks": [],
-      "start_seconds": 59,
-      "end_seconds": 71,
+      "start_seconds": 56,
+      "end_seconds": 68,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 3,
-      "social_post": "RJ Barrett admits he was pressing after Scottie Barnes went down with an injury: I think when I came back, I was definitely pressing a little bit, but I am a little settled in now.",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "RJ Barrett admits he was pressing after Scottie Barnes went down with an injury: I think when I came back, I was definitely pressing a little bit, but I am a little settled in now, so I am okay.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "player",
@@ -89,7 +89,7 @@
         "topics": [
           "injuries"
         ],
-        "context": "RJ Barrett reflects on his personal performance and adjustment period following Scottie Barnes' injury.",
+        "context": "RJ Barrett reflects on his performance and feeling of pressure following the injury to teammate Scottie Barnes.",
         "best": true,
         "prompt": "47544341"
       }
@@ -97,20 +97,20 @@
     {
       "rank": 4,
       "speaker": "RJ Barrett",
-      "timestamp": "01:17",
-      "summary_phrase": "RJ Barrett credits Darko Rajakovic for helping him reset",
+      "timestamp": "01:11",
+      "summary_phrase": "RJ Barrett credits Darko Rajakovic for helping him find his rhythm",
       "names_mentioned": [
         "Darko Rajakovic"
       ],
       "excerpt": "I actually had a really good talk with Darko a couple games ago.",
       "quote": "I actually had a really good talk with Darko a couple games ago, so that definitely helped me for sure.",
       "text_blocks": [],
-      "start_seconds": 77,
-      "end_seconds": 85,
+      "start_seconds": 71,
+      "end_seconds": 79,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 5,
       "social_score": 3,
-      "social_post": "RJ Barrett credits a heart to heart with Darko Rajakovic for helping him reset his game: I actually had a really good talk with Darko a couple games ago, so that definitely helped me for sure.",
+      "social_post": "RJ Barrett credits a recent conversation with Darko Rajakovic for helping him find his rhythm on the court.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "player",
@@ -123,7 +123,7 @@
         "topics": [
           "coaching decisions"
         ],
-        "context": "RJ Barrett credits head coach Darko Rajakovic for helping him reset his mindset after recent games.",
+        "context": "RJ Barrett credits head coach Darko Rajakovic for a helpful conversation that improved his rhythm.",
         "best": false,
         "prompt": "47544341"
       }
@@ -131,18 +131,18 @@
     {
       "rank": 5,
       "speaker": "RJ Barrett",
-      "timestamp": "01:34",
-      "summary_phrase": "RJ Barrett on managing his hamstring injury and game rhythm",
+      "timestamp": "01:25",
+      "summary_phrase": "RJ Barrett on managing his hamstring and getting back to game speed",
       "names_mentioned": [],
       "excerpt": "Being out three weeks, my timing is a little off.",
-      "quote": "Being out three weeks, my timing is a little off, but I got a couple games under my belt. I had a good talk with Darko, a good talk with my dad, they kind of helped me out there for sure.",
+      "quote": "It is okay, I am working through it, I am working on it every day. Being out three weeks, my timing is a little off, but I got a couple games under my belt. I had a good talk with Darko, a good talk with my dad, they kind of helped me out there for sure.",
       "text_blocks": [],
-      "start_seconds": 94,
-      "end_seconds": 110,
+      "start_seconds": 85,
+      "end_seconds": 107,
       "speaker_confidence": "named",
-      "news_score": 5,
+      "news_score": 6,
       "social_score": 3,
-      "social_post": "RJ Barrett on working his way back from a hamstring injury: Being out three weeks, my timing is a little off, but I got a couple games under my belt.",
+      "social_post": "RJ Barrett on managing his hamstring injury: It is okay, I am working through it every day. Being out three weeks, my timing is a little off, but I got a couple games under my belt.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "player",
@@ -155,7 +155,7 @@
         "topics": [
           "injuries"
         ],
-        "context": "RJ Barrett discusses managing his return from a three-week hamstring injury and the support he received from his coach and father.",
+        "context": "RJ Barrett discusses his recovery from a hamstring injury and the support he received from his coach and father.",
         "best": false,
         "prompt": "47544341"
       }
@@ -163,25 +163,25 @@
     {
       "rank": 6,
       "speaker": "RJ Barrett",
-      "timestamp": "02:00",
-      "summary_phrase": "RJ Barrett praises Scottie Barnes' defensive impact",
+      "timestamp": "01:56",
+      "summary_phrase": "RJ Barrett praises OG Anunoby's defensive impact",
       "names_mentioned": [
-        "Scottie Barnes"
+        "OG Anunoby"
       ],
       "excerpt": "He is a monster. I think he is like top five, top ten in a bunch of defensive categories.",
-      "quote": "He is a monster. I think he is like top five, top ten in a bunch of defensive categories. He is really both ends of the floor helping us. And I can tell you firsthand that is not an easy matchup, and he did a really good job there.",
+      "quote": "He is a monster. I think he is like top five, top ten in a bunch of defensive categories. He is really both ends of the floor helping us. I can tell you firsthand that is not an easy matchup, and he did a really good job there.",
       "text_blocks": [],
-      "start_seconds": 120,
-      "end_seconds": 139,
+      "start_seconds": 116,
+      "end_seconds": 134,
       "speaker_confidence": "named",
-      "news_score": 7,
+      "news_score": 6,
       "social_score": 6,
-      "social_post": "RJ Barrett on Scottie Barnes: He is a monster. I think he is like top five, top ten in a bunch of defensive categories. He is really both ends of the floor helping us.",
+      "social_post": "RJ Barrett on OG Anunoby: He is a monster. I can tell you firsthand that is not an easy matchup.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "Scottie Barnes"
+          "OG Anunoby"
         ],
         "teams": [
           "TOR"
@@ -189,7 +189,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "RJ Barrett praises Scottie Barnes for his defensive impact and versatility on the floor.",
+        "context": "RJ Barrett praises the defensive impact and versatility of OG Anunoby following the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -197,15 +197,14 @@
     {
       "rank": 7,
       "speaker": "RJ Barrett",
-      "timestamp": "02:20",
-      "summary_phrase": "RJ Barrett on Scottie Barnes' versatility as a defender",
+      "timestamp": "02:19",
+      "summary_phrase": "RJ Barrett on OG Anunoby's versatility and defensive growth",
       "names_mentioned": [
         "Nikola Jokic",
-        "Kevin Durant",
         "Zion Williamson",
         "Scottie Barnes"
       ],
-      "excerpt": "He is a monster, like I said, and when he is out there on the court, he makes a huge difference for us.",
+      "excerpt": "He is a little country strong, so he is a little different.",
       "quote": "",
       "text_blocks": [
         {
@@ -214,7 +213,7 @@
         },
         {
           "speaker": "RJ Barrett",
-          "text": "He is a monster, like I said, and when he is out there on the court, he makes a huge difference for us."
+          "text": "He is a little country strong, so he is a little different. But yeah, he is a monster like I said, and when he is out there on the court, he makes a huge difference for us."
         }
       ],
       "speakers": [
@@ -222,31 +221,28 @@
         "RJ Barrett"
       ],
       "reporter_split": true,
-      "start_seconds": 140,
-      "end_seconds": 155,
+      "start_seconds": 139,
+      "end_seconds": 160,
       "speaker_confidence": "named",
-      "news_score": 7,
-      "social_score": 6,
-      "social_post": "RJ Barrett on the defensive versatility of Scottie Barnes: Have you seen a guy like that that can switch on to Jokic, can guard Durant, Zion? He is a monster.",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "RJ Barrett on OG Anunoby's defensive versatility: Have you seen a guy like that that can switch on to Jokic, can guard Durant, Zion? He is a little country strong, so he is a little different.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "Scottie Barnes",
+          "OG Anunoby",
           "Nikola Jokic",
           "Kevin Durant",
           "Zion Williamson"
         ],
         "teams": [
-          "TOR",
-          "DEN",
-          "PHX",
-          "NOP"
+          "TOR"
         ],
         "topics": [
           "teammates"
         ],
-        "context": "RJ Barrett highlights Scottie Barnes' ability to defend elite players like Nikola Jokic, Kevin Durant, and Zion Williamson.",
+        "context": "RJ Barrett discusses OG Anunoby's ability to defend elite players like Nikola Jokic, Kevin Durant, and Zion Williamson.",
         "best": false,
         "prompt": "47544341"
       }
@@ -260,21 +256,20 @@
         "Jamal Shead",
         "Colin"
       ],
-      "excerpt": "He bounced back very well, and honestly, he played really well tonight.",
-      "quote": "He did a lot of good things. He might have been a little frustrated, but he bounced back very well, and honestly, he played really well tonight. That was big for us. I think he got the steal and I was literally wide open and he passed it to Colin behind me, so I was just messing with him.",
+      "excerpt": "He bounced back very well, and honestly he played really well tonight.",
+      "quote": "He did a lot of good things. He might have been a little frustrated, but he bounced back very well, and honestly he played really well tonight. That was big for us. I was just messing with him. I think he got the steal and I was literally wide open and he passed it to Colin behind me, so I was just messing with him.",
       "text_blocks": [],
       "start_seconds": 167,
-      "end_seconds": 190,
+      "end_seconds": 192,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 5,
       "social_score": 5,
-      "social_post": "RJ Barrett on teammate Jamal Shead: He might have been a little frustrated, but he bounced back very well, and honestly, he played really well tonight.",
+      "social_post": "RJ Barrett on supporting Jamal Shead through his shooting slump: He did a lot of good things. He might have been a little frustrated, but he bounced back very well.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "Jamal Shead",
-          "Colin"
+          "Jamal Shead"
         ],
         "teams": [
           "TOR"
@@ -282,7 +277,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "RJ Barrett discusses supporting teammate Jamal Shead after a strong performance following a recent shooting slump.",
+        "context": "RJ Barrett comments on supporting teammate Jamal Shead during his recent shooting struggles.",
         "best": false,
         "prompt": "47544341"
       }
@@ -290,18 +285,18 @@
     {
       "rank": 9,
       "speaker": "RJ Barrett",
-      "timestamp": "03:26",
+      "timestamp": "03:25",
       "summary_phrase": "RJ Barrett on the importance of timing in his driving game",
       "names_mentioned": [],
       "excerpt": "It is everything for me, just being able to get the timing right.",
-      "quote": "It is everything for me, just being able to get the timing right, when to drive, when to bump, when to shoot, when to pass. The lanes are always congested, and that is where I live, so getting my timing back right is huge.",
+      "quote": "It is everything for me, just being able to get the timing right, when to drive, when to bump, when to shoot, when to pass. The lanes are always congested and that is where I live, so getting my timing back right is huge.",
       "text_blocks": [],
-      "start_seconds": 206,
-      "end_seconds": 223,
+      "start_seconds": 205,
+      "end_seconds": 222,
       "speaker_confidence": "named",
-      "news_score": 3,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "RJ Barrett on his driving game: The lanes are always congested, and that is where I live, so getting my timing back right is huge.",
+      "social_post": "RJ Barrett on his driving game: It is everything for me, just being able to get the timing right, when to drive, when to bump, when to shoot, when to pass.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "player",
@@ -310,7 +305,35 @@
           "TOR"
         ],
         "topics": [],
-        "context": "RJ Barrett explains the importance of timing and decision-making when driving to the basket in congested lanes.",
+        "context": "RJ Barrett explains the importance of timing and decision-making when driving to the basket.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "RJ Barrett",
+      "timestamp": "03:52",
+      "summary_phrase": "RJ Barrett on the value of film study for decision making",
+      "names_mentioned": [],
+      "excerpt": "Got to watch film all the time.",
+      "quote": "Got to watch film all the time. Got to watch film, and I am feeling good right now, so just trying to keep that.",
+      "text_blocks": [],
+      "start_seconds": 232,
+      "end_seconds": 241,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "RJ Barrett on his preparation: Got to watch film all the time. Got to watch film, and I am feeling good right now, so just trying to keep that.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "RJ Barrett emphasizes the importance of watching film to improve his decision-making on the court.",
         "best": false,
         "prompt": "47544341"
       }
@@ -326,7 +349,7 @@
   "channel_team": "Toronto Raptors",
   "published": "2026-12-29T04:25:12Z",
   "duration_seconds": 253,
-  "processed_at": "2026-12-29T04:37:03Z",
+  "processed_at": "2026-12-29T05:04:00Z",
   "run_id": "2026-12-29-overnight",
   "is_one_off": false
 }

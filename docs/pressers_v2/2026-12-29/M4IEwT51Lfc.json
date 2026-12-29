@@ -1,0 +1,487 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Post Game vs. Pelicans | December 28, 2026",
+  "speakers_seen": [
+    "RJ Barrett",
+    "Jakob Poeltl",
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "RJ Barrett",
+      "timestamp": "00:22",
+      "summary_phrase": "RJ Barrett on the importance of winning despite offensive struggles",
+      "names_mentioned": [],
+      "excerpt": "Got to win. Got to win, so that feels good, man.",
+      "quote": "Got to win. Got to win, so that feels good, man. We have been working hard, so to put a full game together, get a win, this is a good one for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 22,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "RJ Barrett on the Raptors win over the Pelicans: Got to win. Got to win, so that feels good, man. We have been working hard, so to put a full game together, get a win, this is a good one for us.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "RJ Barrett discusses the importance of winning following a team victory.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "tzEjuC5co5Y",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "RJ Barrett",
+      "timestamp": "00:59",
+      "summary_phrase": "RJ Barrett on adjusting to pressure after Scottie Barnes' injury",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "I was definitely pressing a little bit, especially when Scottie Barnes goes out.",
+      "quote": "I was definitely pressing a little bit, especially when Scottie Barnes goes out. But I am a little settled in now, so I am okay.",
+      "verbatim_original_language": "",
+      "start_seconds": 59,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "RJ Barrett admits he was pressing after Scottie Barnes went down with an injury: I was definitely pressing a little bit, especially when Scottie Barnes goes out. But I am a little settled in now, so I am okay.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "RJ Barrett describes his personal adjustment to increased pressure after Scottie Barnes suffered an injury.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "tzEjuC5co5Y",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "RJ Barrett",
+      "timestamp": "01:17",
+      "summary_phrase": "RJ Barrett credits Darko Rajakovic for helping him stay relaxed",
+      "names_mentioned": [
+        "Darko Rajakovic"
+      ],
+      "excerpt": "I actually had a really good talk with Darko Rajakovic a couple games ago.",
+      "quote": "I actually had a really good talk with Darko Rajakovic a couple games ago, so that definitely helped me for sure.",
+      "verbatim_original_language": "",
+      "start_seconds": 77,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "RJ Barrett credits a conversation with Darko Rajakovic for helping him stay relaxed on the court: I actually had a really good talk with Darko Rajakovic a couple games ago, so that definitely helped me for sure.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darko Rajakovic"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "RJ Barrett credits his head coach for helping him stay relaxed during a difficult stretch.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "tzEjuC5co5Y",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "RJ Barrett",
+      "timestamp": "01:59",
+      "summary_phrase": "RJ Barrett praises Zion Williamson's defensive impact",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "He is a monster. I think he is like top five, top ten in a bunch of defensive categories.",
+      "quote": "He is a monster. I think he is like top five, top ten in a bunch of defensive categories. He is really both ends of the floor helping us. And I can tell you firsthand that is not an easy matchup, and he did a really good job there.",
+      "verbatim_original_language": "",
+      "start_seconds": 119,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "RJ Barrett on the difficulty of facing Zion Williamson: He is a monster. I can tell you firsthand that is not an easy matchup, and he did a really good job there.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "TOR",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "RJ Barrett praises the defensive impact of Zion Williamson after playing against him.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "tzEjuC5co5Y",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "RJ Barrett",
+      "timestamp": "02:47",
+      "summary_phrase": "RJ Barrett on supporting Jamal Shead during his shooting slump",
+      "names_mentioned": [
+        "Jamal Shead"
+      ],
+      "excerpt": "He did a lot of good things. He might have been a little frustrated, but he bounced back.",
+      "quote": "He did a lot of good things. He might have been a little frustrated, but he bounced back very well, and honestly, he played really well tonight. That was big for us. I think he got the steal and I was literally wide open and he passed it to Colin behind me, so I was just messing with him.",
+      "verbatim_original_language": "",
+      "start_seconds": 167,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "RJ Barrett on Jamal Shead bouncing back from a shooting slump: He might have been a little frustrated, but he bounced back very well, and honestly, he played really well tonight.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jamal Shead"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "RJ Barrett discusses supporting teammate Jamal Shead during a shooting slump.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "tzEjuC5co5Y",
+        "rank": 8
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "04:23",
+      "summary_phrase": "Jakob Poeltl on finding open teammates in pick-and-roll situations",
+      "names_mentioned": [],
+      "excerpt": "I think we just try to take advantage of these two-on-one situations that we could create.",
+      "quote": "I think we just try to take advantage of these two-on-one situations that we could create in pick-and-rolls. When we were having downhill drives, their bigs were helping up, so I was trying to find ways to find open areas for dump-offs. Today was just one of those games where I felt like there was openings and my teammates were finding me.",
+      "verbatim_original_language": "",
+      "start_seconds": 263,
+      "end_seconds": 287,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jakob Poeltl on the Raptors pick and roll execution: I think we just try to take advantage of these two on one situations that we could create in pick and rolls. When we were having downhill drives, their bigs were helping up.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl explains how the team executed pick-and-roll plays to find open teammates.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "1xsEw_sB6CQ",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "05:03",
+      "summary_phrase": "Jakob Poeltl on the value of defensive-minded power forwards",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "Having a guy that can take that one-on-one matchup, that is really valuable.",
+      "quote": "Having a guy that can take that one-on-one matchup, that is really valuable. Obviously, we still want to help him out there, but he can make it really tough on them just by himself. That is really valuable.",
+      "verbatim_original_language": "",
+      "start_seconds": 303,
+      "end_seconds": 318,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jakob Poeltl on the importance of defensive versatility: Having a guy that can take that one on one matchup, that is really valuable. Obviously, we still want to help him out there, but he can make it really tough on them.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl discusses the value of having players capable of defending one-on-one matchups.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "1xsEw_sB6CQ",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "05:32",
+      "summary_phrase": "Jakob Poeltl on the difficulty of defending Zion Williamson",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "He is really, really annoying to play against because he is really strong, he is fast.",
+      "quote": "He is really, really annoying to play against because he is really strong, he is fast, and he has got good hands. He gets away with these little fouls, the little grabs, stuff like that. He makes every single thing out there, might just be the smallest action, makes it harder than it has to be.",
+      "verbatim_original_language": "",
+      "start_seconds": 332,
+      "end_seconds": 354,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 8,
+      "social_post": "Jakob Poeltl on the frustration of guarding Zion Williamson: He is really, really annoying to play against because he is really strong, he is fast, and he has got good hands. He gets away with these little fouls, the little grabs.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "TOR",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl describes the difficulty of defending against Zion Williamson.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "1xsEw_sB6CQ",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "06:10",
+      "summary_phrase": "Jakob Poeltl on managing foul trouble for aggressive defenders",
+      "names_mentioned": [],
+      "excerpt": "He is a very aggressive defender, so sometimes the whistle is going to go his way.",
+      "quote": "He is a very aggressive defender, so sometimes the whistle is going to go his way, sometimes it might not. Sometimes he might think that he is in an illegal position, but there is a lot of collisions. He is going to get foul calls. I think for him it is just knowing when he has his first foul early, when he has two fouls, to maybe not take the risk for a third foul.",
+      "verbatim_original_language": "",
+      "start_seconds": 370,
+      "end_seconds": 399,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jakob Poeltl on managing foul trouble: I think for him it is just knowing when he has his first foul early, when he has two fouls, to maybe not take the risk for a third foul.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl discusses the importance of managing foul trouble for aggressive defenders.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "1xsEw_sB6CQ",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "08:10",
+      "summary_phrase": "Darko Rajakovic on the team's defensive game plan against Zion Williamson",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "He is a force of nature and he is unbelievable player.",
+      "quote": "He is a force of nature and he is unbelievable player. I think that a total team awareness was there, but I think that Jakob Poeltl did an outstanding job on him, making it hard on him on all catches, on all drives, on all post-ups. Jakob Poeltl with his minutes on the court being plus-37, like really, really good performance from him.",
+      "verbatim_original_language": "",
+      "start_seconds": 490,
+      "end_seconds": 514,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic praises Jakob Poeltl for his defensive effort against Zion Williamson: Jakob Poeltl did an outstanding job on him, making it hard on him on all catches, on all drives, on all post ups. Really, really good performance.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson",
+          "Jakob Poeltl"
+        ],
+        "teams": [
+          "TOR",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic praises Jakob Poeltl for his defensive performance against Zion Williamson.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qg1O9QS9_uE",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "08:42",
+      "summary_phrase": "Darko Rajakovic on RJ Barrett's offensive improvement",
+      "names_mentioned": [
+        "RJ Barrett"
+      ],
+      "excerpt": "RJ Barrett is doing better job offensively. He is finding his shots, he is getting more.",
+      "quote": "RJ Barrett is doing better job offensively. He is finding his shots, he is getting more to the rim, he is getting more to the free throw line. We need RJ Barrett to rebound, we need RJ Barrett to help us defending, we need RJ Barrett to help us win.",
+      "verbatim_original_language": "",
+      "start_seconds": 522,
+      "end_seconds": 541,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on RJ Barrett's development: RJ Barrett is doing better job offensively. He is finding his shots, he is getting more to the rim, he is getting more to the free throw line.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic evaluates the recent offensive improvements of RJ Barrett.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qg1O9QS9_uE",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "09:11",
+      "summary_phrase": "Darko Rajakovic on Jamal Shead's resilience and defensive contributions",
+      "names_mentioned": [
+        "Jamal Shead"
+      ],
+      "excerpt": "Jamal Shead does not have to worry about making or missing shots at all.",
+      "quote": "Jamal Shead does not have to worry about making or missing shots at all. Jamal Shead was awesome tonight. He played amazing defense. He was really disruptive. He was everywhere on the court. When he checked in the game, he gave us extra urgency and then purpose. He was great. Shots are going to fall. I don't worry about his shots falling down. He just needs to stay upbeat and positive and trust it.",
+      "verbatim_original_language": "",
+      "start_seconds": 551,
+      "end_seconds": 579,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Darko Rajakovic on Jamal Shead: Jamal Shead does not have to worry about making or missing shots at all. Jamal Shead was awesome tonight. He played amazing defense. He was really disruptive.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamal Shead"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses Jamal Shead's resilience and defensive contributions despite his shooting struggles.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qg1O9QS9_uE",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "09:44",
+      "summary_phrase": "Darko Rajakovic on the development of Gradey Dick",
+      "names_mentioned": [
+        "Gradey Dick"
+      ],
+      "excerpt": "He is putting a lot of work in. He is ultra competitive.",
+      "quote": "He is putting a lot of work in. He is ultra competitive and he is at the same time he is learning the game. He is learning how aggressive he needs to be, he is learning coverages, he is learning personnel. There is a lot on his plate right now, but he is handling that pretty well.",
+      "verbatim_original_language": "",
+      "start_seconds": 584,
+      "end_seconds": 606,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on the growth of Gradey Dick: He is putting a lot of work in. He is ultra competitive and he is at the same time he is learning the game. He is learning how aggressive he needs to be.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Gradey Dick"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic provides an update on the development and learning process of Gradey Dick.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qg1O9QS9_uE",
+        "rank": 4
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "M4IEwT51Lfc",
+  "url": "https://www.youtube.com/watch?v=M4IEwT51Lfc",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-29T05:01:23Z",
+  "duration_seconds": 626,
+  "processed_at": "2026-12-29T05:03:44Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,172 @@
+{
+  "video_title": "Jakob Poeltl | Post Game vs. Pelicans | December 28, 2026",
+  "speakers_seen": [
+    "Jakob Poeltl"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "00:16",
+      "summary_phrase": "Jakob Poeltl on the Raptors' offensive execution in the paint",
+      "names_mentioned": [],
+      "excerpt": "I think we just try to take advantage of these two-on-one situations that we could create",
+      "quote": "I think we just try to take advantage of these two-on-one situations that we could create in pick-and-rolls. When we are having downhill drives, their bigs were helping up, so I was trying to find ways to find open areas for dump-offs, stuff like that. It is honestly really situational. Today was just one of those games where I felt like there was openings and my teammates were finding me.",
+      "text_blocks": [],
+      "start_seconds": 16,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jakob Poeltl on the Raptors offensive execution against the Pelicans: We try to take advantage of two on one situations in pick and rolls and find open areas for dump offs when their bigs help up.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl discusses the team's offensive execution in the paint during the post-game media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "00:55",
+      "summary_phrase": "Jakob Poeltl on the defensive impact of Zion Williamson",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "having a guy that can kind of take that one-on-one matchup, that's really valuable",
+      "quote": "I think it benefits the whole team. Obviously, the more great defenders we can have out there, the better, especially tonight with a tough matchup with Zion Williamson. Having a guy that can kind of take that one-on-one matchup, obviously we still want to help him out there, but he can make it really tough on him just by himself, that's really valuable.",
+      "text_blocks": [],
+      "start_seconds": 55,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jakob Poeltl on the defensive challenge of facing Zion Williamson: Having a guy who can take that one on one matchup is really valuable because he makes it tough on him just by himself.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "TOR",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl comments on the defensive challenges posed by Zion Williamson during the post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "01:24",
+      "summary_phrase": "Jakob Poeltl on the difficulty of playing against Zion Williamson",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "he's really annoying to to play against because he's really strong, he's fast, and he's got good hands",
+      "quote": "I know from practice and training camp and all that that it's tough. He's really annoying to play against because he's really strong, he's fast, and he's got good hands. He gets away with these little fouls, the little grabs, stuff like that. He makes every single thing out there, might just be the smallest action, makes it harder than it has to be. I know it's not fun to go up against.",
+      "text_blocks": [],
+      "start_seconds": 84,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 8,
+      "social_post": "Jakob Poeltl on the difficulty of guarding Zion Williamson: He is really annoying to play against. He is strong, fast, has good hands, and gets away with little fouls and grabs. He makes everything harder than it has to be.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "TOR",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl describes the difficulty of defending against Zion Williamson's physical style of play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "02:02",
+      "summary_phrase": "Jakob Poeltl on managing foul trouble as an aggressive defender",
+      "names_mentioned": [],
+      "excerpt": "he's a very aggressive defender, so sometimes the whistle is going to go his way",
+      "quote": "He's a very aggressive defender, so sometimes the whistle is going to go his way, sometimes it might not. Sometimes he might think that he's in a legal position, but there's a lot of collisions and stuff like that. So he's going to get foul calls. I think for him it's just knowing when he has his first foul early, when he has two fouls, to maybe not take the risk for a third foul or not take the risk that the ref might miss a call, take the safer approach, because we need him out there on the court. Finding those balances is the biggest growth potential right there.",
+      "text_blocks": [],
+      "start_seconds": 122,
+      "end_seconds": 164,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jakob Poeltl on managing foul trouble: It is about knowing when you have two fouls and deciding not to take the risk. Finding those balances is the biggest growth potential.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl discusses the importance of managing foul trouble for an aggressive defender on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "03:02",
+      "summary_phrase": "Jakob Poeltl on maintaining team effort despite shooting struggles",
+      "names_mentioned": [],
+      "excerpt": "you can't just bring the energy when you're on a high, like when the shots are falling",
+      "quote": "We obviously we don't try to connect one with the other. You can't just bring the energy when you're on a high, like when the shots are falling and you're feeling good about yourself. You got to do it no matter what. It's easier said than done, but I think for the most part we've done a good job this year, really staying true to our identity.",
+      "text_blocks": [],
+      "start_seconds": 182,
+      "end_seconds": 208,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jakob Poeltl on maintaining team effort: You cannot just bring the energy when you are on a high. You have to do it no matter what and stay true to our identity.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl reflects on the team's need to maintain consistent energy regardless of their shooting performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "1xsEw_sB6CQ",
+  "url": "https://www.youtube.com/watch?v=1xsEw_sB6CQ",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-29T04:38:44Z",
+  "duration_seconds": 239,
+  "processed_at": "2026-12-29T05:03:55Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,239 @@
+{
+  "video_title": "Jamahl Mosley | Pelicans vs. Raptors Postgame Interview 12/28/26",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:03",
+      "summary_phrase": "Jamahl Mosley on the Raptors' physical and aggressive play",
+      "names_mentioned": [],
+      "excerpt": "they came out hard, came out physical, came out aggressive. 15 offensive rebounds, 60 points in the paint.",
+      "quote": "We came out flat. We came out very flat. First of all, I have to give props to the way that Toronto played. They came out hard, came out physical, came out aggressive. 15 offensive rebounds, 60 points in the paint. They just kicked our tails. They really did that. But our bench came in and did a heck of a job getting us back in the fold, getting us back in the fight. They played hard, they played together, they moved it, they shared it, they trusted it. I thought that was very good of that second unit for us.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the Pelicans came out flat against Toronto and were dominated in the paint. They really kicked our tails.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the team's poor start and the physical play of the Raptors during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:10",
+      "summary_phrase": "Jamahl Mosley praises Herb Jones's defensive impact",
+      "names_mentioned": [
+        "Herb Jones"
+      ],
+      "excerpt": "he represents the right things at all times on the floor and does it humbly.",
+      "quote": "That is Herb. That is Herb. That sums it up. How he represents the right things at all times on the floor and does it humbly. That is something that you have to say a credit to that young man and how he just handles things every single time he steps on the floor as a professional.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jamahl Mosley on Herb Jones: That is Herb. That sums it up. How he represents the right things at all times on the floor and does it humbly.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Herb Jones"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley praises Herb Jones for his professional demeanor and defensive impact after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:41",
+      "summary_phrase": "Jamahl Mosley on the need for guards to help rebound",
+      "names_mentioned": [
+        "Boyle"
+      ],
+      "excerpt": "I think we got to start challenging our guards to get in there and get more rebounds for us.",
+      "quote": "The last two starts it has been the offensive rebounding teams that have just been big and hitting us. A lot of it fell on tonight, everybody for their team had some rebounds. Boyle had eight. Being able to find the right combination of guys and that doesn't always fall on the big. I think we got to start challenging our guards to get in there and get more rebounds for us because it is a tall task to just ask the bigs to just rebound and box a guy out and then go get it. So our guards got to come and fly and help out as well.",
+      "text_blocks": [],
+      "start_seconds": 101,
+      "end_seconds": 143,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the Pelicans need their guards to help more on the glass: It is a tall task to just ask the bigs to just rebound and box a guy out and then go get it.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains that the team's guards need to contribute more to rebounding efforts to support the big men.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:14",
+      "summary_phrase": "Jamahl Mosley evaluates D.Q.'s defensive progress",
+      "names_mentioned": [
+        "D.Q."
+      ],
+      "excerpt": "he continues to make steps in the right direction both offensively and defensively.",
+      "quote": "I think he has been really good defensively for us in a lot of ways. Just being able to keep the ball in front of him at times, swiping at the basketball. He comes up, for him to come up with nine rebounds, I thought that was big to help us out to finish possessions in a lot of ways. So he continues to make steps in the right direction both offensively and defensively, being able to be a hub to distribute and make plays for other guys. We will continue to clean a lot of that up, but what he is trying to do has been the right thing.",
+      "text_blocks": [],
+      "start_seconds": 134,
+      "end_seconds": 176,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the defensive progress of D.Q.: He continues to make steps in the right direction both offensively and defensively.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "D.Q."
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley evaluates the defensive and rebounding progress of D.Q. following the game against Toronto.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:54",
+      "summary_phrase": "Jamahl Mosley on the team's lack of urgency to start games",
+      "names_mentioned": [],
+      "excerpt": "we have got to come out with a better sense of urgency to start games.",
+      "quote": "Toronto kicked our butts and we have got to come out with a better sense of urgency to start games and not just wait to get behind, to start to play with a more fight.",
+      "text_blocks": [],
+      "start_seconds": 174,
+      "end_seconds": 187,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the Pelicans slow starts: We have got to come out with a better sense of urgency to start games and not just wait to get behind to start to play with more fight.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley addresses the team's lack of urgency at the start of games after the loss to Toronto.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:30",
+      "summary_phrase": "Jamahl Mosley on the Raptors' physical defense against Zion Williamson",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "I thought they were extremely physical. I thought they got away with a lot of handiness on him.",
+      "quote": "I thought they were extremely physical. I thought they got away with a lot of handiness on him, being able to deny his catches and grab and hold and the moment that we were able to do that it became a foul. So I just think, yes, he has size and he has stature in what he is able to do, but I don't think it's in the same right that you can grab and hold and it's not impacting because he is physically stronger than most people. Those are still situations where he should get calls in those regards.",
+      "text_blocks": [],
+      "start_seconds": 210,
+      "end_seconds": 248,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 6,
+      "social_post": "Jamahl Mosley calls out the officiating on Zion Williamson: I don't think it is in the same right that you can grab and hold and it is not impacting because he is physically stronger than most people.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley comments on the physical defense the Raptors played against Zion Williamson and the officiating.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:13",
+      "summary_phrase": "Jamahl Mosley on integrating Michael Porter Jr. into the offense",
+      "names_mentioned": [
+        "Michael Porter Jr."
+      ],
+      "excerpt": "trying to get him flying off screens. Toronto did a great job of switching out.",
+      "quote": "Trying to get him flying off screens. Toronto did a great job of switching out, not allowing him to get to his shot, getting him inside the line. And part of that is on us, we have got to continue to do a better job setting screens, getting him open, use more rips and slip screens to get him finding easy baskets. But again, you have got to give Toronto a ton of credit for how they played, how physical they were and knocked you off your spots, to not let you get into your offense easily.",
+      "text_blocks": [],
+      "start_seconds": 253,
+      "end_seconds": 290,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on integrating Michael Porter Jr. into the offense: We have got to continue to do a better job setting screens, getting him open, use more rips and slip screens to get him finding easy baskets.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Michael Porter Jr."
+        ],
+        "teams": [
+          "NOP",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the challenges of integrating Michael Porter Jr. into the offense against Toronto's defensive scheme.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "HjHtPJrFlpk",
+  "url": "https://www.youtube.com/watch?v=HjHtPJrFlpk",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-29T04:45:12Z",
+  "duration_seconds": 293,
+  "processed_at": "2026-12-29T05:03:49Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,240 @@
+{
+  "video_title": "Paul George on All-Star Potential: \"It'll Be GREAT\" | Celtics vs Cavaliers Postgame",
+  "speakers_seen": [
+    "Paul George"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Paul George",
+      "timestamp": "00:00",
+      "summary_phrase": "Paul George on the versatility of his teammate",
+      "names_mentioned": [],
+      "excerpt": "he could very well be a premier big in this league if he puts his mind to it",
+      "quote": "I think just his versatility. He can spread the floor, good hands, rebound. I mean he does a lot. He could very well be a premier big in this league if he puts his mind to it. He could be in that category as top bigs in this league. But yeah, I mean just his versatility to kind of do a little bit of everything is what stood out the most.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Paul George says his teammate has the potential to be a premier big in this league if he puts his mind to it, citing his versatility and ability to spread the floor.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE",
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Paul George discusses the versatility of Evan Mobley following a game between the Celtics and the Cavaliers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Paul George",
+      "timestamp": "00:38",
+      "summary_phrase": "Paul George on the significance of potential All-Star selection",
+      "names_mentioned": [],
+      "excerpt": "it being my 10th will have some significance to it, so that'll be a great accomplishment",
+      "quote": "It'll be great. It being my 10th will have some significance to it, so that'll be a great accomplishment. But I think just being rejuvenated, having games like this where we have to again figure out against a great opponent, a great offensive juggernaut team where we got to figure out how to get some separation, and we did that. So it's a great test.",
+      "text_blocks": [],
+      "start_seconds": 38,
+      "end_seconds": 63,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Paul George on the prospect of his 10th All-Star selection: It will be great and have some significance to it, but the focus remains on winning tough games against great opponents.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Paul George reflects on the significance of potentially reaching his 10th All-Star selection and the team's performance against a strong opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Paul George",
+      "timestamp": "01:47",
+      "summary_phrase": "Paul George on the team's defensive connectivity",
+      "names_mentioned": [],
+      "excerpt": "we're looking out for one another, we're protecting one another, and that's when we're at our best",
+      "quote": "We're just making plays, using our length. We got really good defenders on ball, off ball. We got size at the rim which allows us to be aggressive. Everybody is on a string. We're looking out for one another, we're protecting one another, and that's when we're at our best.",
+      "text_blocks": [],
+      "start_seconds": 107,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Paul George on the team defense: We are using our length and size at the rim to be aggressive. Everybody is on a string and we are looking out for one another.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Paul George explains the defensive strategy and connectivity of the Celtics team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Paul George",
+      "timestamp": "02:18",
+      "summary_phrase": "Paul George on the team's chemistry and family atmosphere",
+      "names_mentioned": [],
+      "excerpt": "it just felt like family. And when you're in these battles, that's who you want to be out there with",
+      "quote": "I knew day one when we got together in LA and did workouts in LA, I knew from that moment this was going to be a fun experience. Just with the guys, the camaraderie, the energy, the way they connected with one another, the way they brought me in. It just felt like family. And when you're in these battles, that's who you want to be out there with, guys that you trust and you'll go through a wall for.",
+      "text_blocks": [],
+      "start_seconds": 138,
+      "end_seconds": 169,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Paul George says he knew from day one in LA that this team would be a fun experience, noting that the camaraderie and energy made it feel like family from the start.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Paul George describes the team chemistry and camaraderie he felt with his teammates since the beginning of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Paul George",
+      "timestamp": "03:32",
+      "summary_phrase": "Paul George on the impact of the home crowd",
+      "names_mentioned": [],
+      "excerpt": "the crowd gave us the surge to kind of push through and we made some plays",
+      "quote": "The crowd was everything. That stretch, they were up for a bit around the third quarter or that late third, and then that crowd gave us the surge to kind of push through and we made some plays. P hit some big shots, J Dub made some big threes, and you know, I think the energy from there was, can we get another play, can we make another play, and that was just kind of the momentum from there.",
+      "text_blocks": [],
+      "start_seconds": 212,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Paul George credits the home crowd for providing the surge needed to push through in the third quarter: The crowd was everything.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Williams"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Paul George credits the home crowd and specific teammates for providing the momentum needed to win the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Paul George",
+      "timestamp": "04:16",
+      "summary_phrase": "Paul George on Joe Mazzulla's challenge to be the best player",
+      "names_mentioned": [
+        "Joe Mazzulla"
+      ],
+      "excerpt": "he told me I need you to be the best player on the floor right now",
+      "quote": "Joe is on the bench and he told me, I need you to be the best player on the floor right now. And so I took that. I wanted to get rebounds, I wanted to get stops, deflections, make shots down the stretch. I really took that to heart for Joe to come down and it was almost like I need you and we need you to kind of put your stamp on this game and solidify it.",
+      "text_blocks": [],
+      "start_seconds": 256,
+      "end_seconds": 286,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Paul George reveals Joe Mazzulla challenged him during the game: Joe told me I need you to be the best player on the floor right now. I took that to heart to put my stamp on the game.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Mazzulla"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Paul George recounts a specific moment where head coach Joe Mazzulla challenged him to be the best player on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Paul George",
+      "timestamp": "05:35",
+      "summary_phrase": "Paul George on managing Jayson Tatum's minutes",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "I value those minutes to where I can try to get him as much rest as possible",
+      "quote": "I tell him all the time, he does so much for us. Speaking about Jayson Tatum, he does so much for us that those minutes when he's not on the floor, I value those minutes to where I can try to get him as much rest as possible. There is a bit of stress when you're the star player and games not going the right way and now the time that you're expecting to get a break, you kind of just get thrown back into the game to kind of be superman in that moment and bring the team back, which he's done throughout this season so far. But I value those minutes when he's not on the floor to allow him to get his break and kind of try to extend leads or maintain the game.",
+      "text_blocks": [],
+      "start_seconds": 335,
+      "end_seconds": 388,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Paul George on managing Jayson Tatum: I value the minutes he is off the floor so I can get him as much rest as possible. It is stressful being the star player who always has to be superman.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Paul George discusses his efforts to help manage Jayson Tatum's playing time to ensure he gets adequate rest.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "g634S1XKgKY",
+  "url": "https://www.youtube.com/watch?v=g634S1XKgKY",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-29T04:49:43Z",
+  "duration_seconds": 415,
+  "processed_at": "2026-12-29T05:03:42Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

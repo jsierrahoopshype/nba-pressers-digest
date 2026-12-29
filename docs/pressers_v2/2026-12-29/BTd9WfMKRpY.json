@@ -8,17 +8,17 @@
       "rank": 1,
       "speaker": "Joe Mazzulla",
       "timestamp": "00:18",
-      "summary_phrase": "Joe Mazzulla emphasizes continuous improvement for the Celtics roster",
+      "summary_phrase": "Joe Mazzulla emphasizes continuous improvement and avoiding scoreboard distractions",
       "names_mentioned": [],
       "excerpt": "Everything needs to improve at all times. Each individual has to get better.",
-      "quote": "Everything needs to improve at all times. Each individual has to get better. Each individual has to get better physically, mentally, psychologically, emotionally. The team has to continue to get better. What I've liked is just not being distracted by the scoreboard. At the end of the day, we just have to continue to have an awareness to what are we doing well, what are we not doing well, how do we fix it. We also have to have the humility to know that we're just not going to play well sometimes in certain stretches.",
+      "quote": "Everything needs to improve at all times. Each individual has to get better. Each individual has to get better physically, mentally, psychologically, emotionally. The team has to continue to get better. What I've liked is just not being distracted by the scoreboard. At the end of the day, we just have to continue to have an awareness to what are we doing well, what are we not doing well, how do we fix it.",
       "text_blocks": [],
       "start_seconds": 18,
-      "end_seconds": 55,
+      "end_seconds": 46,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Joe Mazzulla says the Celtics cannot get comfortable despite their success. Everything needs to improve at all times and the team must maintain awareness of what they are doing well and what they need to fix.",
+      "social_post": "Joe Mazzulla says the Celtics are focused on continuous improvement regardless of the scoreboard. Everything needs to improve at all times physically mentally psychologically and emotionally.",
       "team": "Boston Celtics",
       "structured": {
         "speaker_role": "coach",
@@ -27,7 +27,7 @@
           "BOS"
         ],
         "topics": [],
-        "context": "Joe Mazzulla discusses the team's need for continuous improvement following a successful homestand.",
+        "context": "Joe Mazzulla discusses the team's need for continuous improvement after their recent homestand.",
         "best": false,
         "prompt": "47544341"
       }
@@ -35,18 +35,52 @@
     {
       "rank": 2,
       "speaker": "Joe Mazzulla",
+      "timestamp": "00:42",
+      "summary_phrase": "Mazzulla praises Neemias Queta's growth and response to playing time",
+      "names_mentioned": [
+        "Neemias Queta"
+      ],
+      "excerpt": "We're asking you to win the space between when it's not going well.",
+      "quote": "We also have to have the humility to know that we're just not going to play well sometimes in certain stretches. Tonight, I thought really growth by Neemias Queta. Get three fouls in the first half, that's okay. We're not asking you to be perfect. We're asking you to win the space between when it's not going well and a response to make it go better. And I thought he did that tonight with his rebounding and his playmaking.",
+      "text_blocks": [],
+      "start_seconds": 42,
+      "end_seconds": 72,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Joe Mazzulla praised Neemias Queta for his growth and response to adversity tonight. We are not asking you to be perfect we are asking you to win the space between when it is not going well and a response to make it go better.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Neemias Queta"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joe Mazzulla praises Neemias Queta for his growth and response to adversity during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Joe Mazzulla",
       "timestamp": "01:27",
-      "summary_phrase": "Mazzulla discusses making micro-commitments to maintain defensive standards",
+      "summary_phrase": "Mazzulla stresses making micro-commitments to maintain defensive standards",
       "names_mentioned": [],
       "excerpt": "It's about making small commitments, micro-commitments, every single day.",
-      "quote": "It's not about never being satisfied, it's just having an understanding of we can get better. Just because you're a good defensive team in December doesn't mean you're going to be a good defensive team in May. It's about making small commitments, micro-commitments, every single day. Just because you're a good rebounding team right now doesn't mean you're going to be a good rebounding team in May. So there's micro-commitments that you have to make.",
+      "quote": "It's not about never being satisfied, it's just having an understanding of we can get better. Just because you're a good defensive team in December doesn't mean you're going to be a good defensive team in May. So I think it's not about making up things to get better at, it's about making small commitments, micro-commitments, every single day. Just because you're a good rebounding team right now doesn't mean you're going to be a good rebounding team in May. So there's micro-commitments that you have to make.",
       "text_blocks": [],
       "start_seconds": 87,
-      "end_seconds": 116,
+      "end_seconds": 121,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Joe Mazzulla on maintaining defensive standards. Just because you are a good defensive or rebounding team in December does not mean you will be in May. It is about making micro commitments every single day.",
+      "social_post": "Joe Mazzulla on maintaining defensive standards. Just because you are a good defensive team in December does not mean you are going to be a good defensive team in May. It is about making micro commitments every single day.",
       "team": "Boston Celtics",
       "structured": {
         "speaker_role": "coach",
@@ -55,16 +89,53 @@
           "BOS"
         ],
         "topics": [],
-        "context": "Joe Mazzulla explains the importance of maintaining defensive and rebounding standards through daily micro-commitments.",
+        "context": "Joe Mazzulla explains the importance of making micro-commitments to maintain defensive standards throughout the season.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "02:20",
+      "summary_phrase": "Mazzulla credits team's defensive pressure and shot-making against the Cavaliers",
+      "names_mentioned": [
+        "Payton Pritchard",
+        "Jordan Walsh"
+      ],
+      "excerpt": "I thought Payton was huge tonight. I thought Jordan was great tonight.",
+      "quote": "They put a ton of pressure on your defense, and this is the type of team that you're going to have to score to beat because of their ability to just generate a good shot every possession with multiple guys. I thought we went on a stretch in the third quarter where we kept them off the free-throw line and we kept them off the glass and we were able to turn our defense into offense. I thought Payton was huge tonight. I thought Jordan was great tonight. A bunch of guys made shots and made plays.",
+      "text_blocks": [],
+      "start_seconds": 140,
+      "end_seconds": 177,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla credits Payton Pritchard and Jordan Walsh for their impact in the win against the Cavaliers. They put a ton of pressure on your defense and this is the type of team that you are going to have to score to beat.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Payton Pritchard",
+          "Jordan Walsh"
+        ],
+        "teams": [
+          "BOS",
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joe Mazzulla credits the team's defensive pressure and key performances from Payton Pritchard and Jordan Walsh against the Cavaliers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
       "speaker": "Joe Mazzulla",
       "timestamp": "03:19",
-      "summary_phrase": "Mazzulla credits the Boston crowd for impacting team performance",
+      "summary_phrase": "Mazzulla on the impact of the home crowd on team performance",
       "names_mentioned": [],
       "excerpt": "The crowd has made an impact on us ever since I've been here.",
       "quote": "The crowd has made an impact on us ever since I've been here. It makes an impact on you as a person, makes an impact on you as a player, makes an impact on you throughout the entire season. There's nothing more special than playing at the Garden. They make you better, they force you to be the best version of yourself.",
@@ -74,7 +145,7 @@
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 3,
-      "social_post": "Joe Mazzulla credits the Boston crowd for impacting the team. He says there is nothing more special than playing at the Garden and the fans force the players to be the best version of themselves.",
+      "social_post": "Joe Mazzulla on the impact of the Boston crowd. There is nothing more special than playing at the Garden. They make you better they force you to be the best version of yourself.",
       "team": "Boston Celtics",
       "structured": {
         "speaker_role": "coach",
@@ -83,68 +154,67 @@
           "BOS"
         ],
         "topics": [],
-        "context": "Joe Mazzulla describes the positive impact the home crowd has on the players and the team.",
+        "context": "Joe Mazzulla reflects on the positive impact the home crowd has on the team's performance.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 4,
+      "rank": 6,
       "speaker": "Joe Mazzulla",
       "timestamp": "04:08",
-      "summary_phrase": "Mazzulla praises Mitchell Robinson's impact on the glass",
+      "summary_phrase": "Mazzulla discusses Mitchell Robinson's impactful rebounding and versatility",
       "names_mentioned": [
         "Mitchell Robinson",
-        "Nemanja Bjelica",
+        "Neemias Queta",
         "Luka Doncic"
       ],
-      "excerpt": "I think that's the key with getting the best version of Mitch.",
-      "quote": "I think that's the key with getting the best version of Mitch is having an understanding. Last game, he played 15 minutes, didn't attempt a shot, but was really impactful on both ends of the floor. I thought the play where he gets the rebound, falls down and guys go get him. Him and Bigs, him, Nemanja Bjelica, Luka Doncic, it's a thankless job to do the things that they do and we need the best version of them.",
+      "excerpt": "He's just so impactful in a bunch of different ways.",
+      "quote": "I think that's the key with getting the best version of Mitchell Robinson is having an understanding. Last game, he played I think it was 15 minutes, didn't attempt a shot, but was really impactful on both ends of the floor. I thought the play where he gets the rebound, falls down and guys go get him. Him and Bigs, him, Neemias Queta, Luka Doncic, it's a thankless job to do the things that they do. We need the best version of them and he's just so impactful in a bunch of different ways.",
       "text_blocks": [],
       "start_seconds": 248,
-      "end_seconds": 278,
+      "end_seconds": 284,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 5,
       "social_score": 3,
-      "social_post": "Joe Mazzulla praises the impact of role players like Mitchell Robinson. He calls the work done by bigs a thankless job and emphasizes that the team needs the best version of them to succeed.",
+      "social_post": "Joe Mazzulla discusses the thankless job of big men like Neemias Queta. We need the best version of them and he is just so impactful in a bunch of different ways.",
       "team": "Boston Celtics",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
           "Mitchell Robinson",
-          "Nemanja Bjelica",
+          "Neemias Queta",
           "Luka Doncic"
         ],
         "teams": [
-          "BOS",
-          "NYK",
-          "GSW",
-          "DAL"
+          "BOS"
         ],
-        "topics": [],
-        "context": "Joe Mazzulla praises the impact of specific players who perform thankless tasks on the floor.",
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joe Mazzulla discusses the impactful play of various big men including Mitchell Robinson, Neemias Queta, and Luka Doncic.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 5,
+      "rank": 7,
       "speaker": "Joe Mazzulla",
       "timestamp": "05:04",
-      "summary_phrase": "Mazzulla on the importance of team balance and ownership",
+      "summary_phrase": "Mazzulla on the importance of balanced lineups and player ownership",
       "names_mentioned": [
         "Jayson Tatum",
         "Paul George"
       ],
       "excerpt": "We need to be a great balanced team regardless of who's on the floor.",
-      "quote": "We need to be a great balanced team regardless of who's on the floor. We need to be able to go on runs regardless of who's on the floor. Each guy is taking different levels of ownership of that. Jayson Tatum takes ownership when he's on the floor. The lineup to start the second and the fourth took elite ownership going on the run for us. We just need to have, whoever the lineup's out there, we need to have a level of connection and ownership.",
+      "quote": "We need to be a great balanced team regardless of who's on the floor. We need to be able to go on runs regardless of who's on the floor. And so I think each guy is taking different levels of ownership of that. Jayson Tatum takes ownership when he's on the floor. The lineup to start the second and the fourth took elite ownership going on the run for us. We just need to have, whoever the lineups are out there, we need to have a level of connection and ownership, and that's the most important thing.",
       "text_blocks": [],
       "start_seconds": 304,
-      "end_seconds": 337,
+      "end_seconds": 341,
       "speaker_confidence": "named",
-      "news_score": 5,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Joe Mazzulla emphasizes the need for team balance and ownership. He notes that regardless of who is on the floor, the team needs a level of connection and ownership to go on runs.",
+      "social_post": "Joe Mazzulla emphasizes the need for balanced lineups and player ownership. We need to be a great balanced team regardless of who is on the floor. We need to be able to go on runs regardless of who is on the floor.",
       "team": "Boston Celtics",
       "structured": {
         "speaker_role": "coach",
@@ -155,30 +225,30 @@
           "BOS"
         ],
         "topics": [
-          "coaching decisions"
+          "teammates"
         ],
-        "context": "Joe Mazzulla discusses the importance of team balance and individual ownership during different lineup rotations.",
+        "context": "Joe Mazzulla emphasizes the need for balanced lineups and player ownership regardless of who is on the floor.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 6,
+      "rank": 8,
       "speaker": "Joe Mazzulla",
       "timestamp": "06:28",
-      "summary_phrase": "Mazzulla reflects on Paul George's joy for the game",
+      "summary_phrase": "Mazzulla on Paul George's joy and rejuvenation with the team",
       "names_mentioned": [
         "Paul George"
       ],
       "excerpt": "He's been very open about the fact that he's found love and joy for the game.",
-      "quote": "It's an honor for me personally. He's been very open about the fact that he's found love and joy for the game and you just want to give guys that. I kind of told him that at the start of the fourth quarter. We have a Monday night at 8 o'clock on NBC and we're playing against the Cavs and you're starting the fourth quarter and you're Paul George, so go do your thing. I enjoy watching him take that ownership and empowerment and be able to do that.",
+      "quote": "It's an honor for me personally. He's been very open about the fact that he's found love and joy for the game and you just want to give guys that. I kind of told him that at the start of the fourth quarter. It's Monday night at 8:00 on NBC and we're playing against the Cavs and you're starting the fourth quarter and you're Paul George, so go do your thing. I enjoy watching him take that ownership and empowerment and be able to do that.",
       "text_blocks": [],
       "start_seconds": 388,
-      "end_seconds": 422,
+      "end_seconds": 421,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 6,
-      "social_post": "Joe Mazzulla on Paul George finding joy in the game again. He told PG at the start of the fourth quarter to just go do his thing and says it is an honor to watch him take ownership and empowerment on the floor.",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Joe Mazzulla on Paul George finding joy in the game. I told him at the start of the fourth quarter it is Monday night on NBC and we are playing against the Cavs and you are Paul George so go do your thing.",
       "team": "Boston Celtics",
       "structured": {
         "speaker_role": "coach",
@@ -187,29 +257,31 @@
         ],
         "teams": [
           "BOS",
-          "PHI"
+          "CLE"
         ],
-        "topics": [],
-        "context": "Joe Mazzulla reflects on his appreciation for Paul George's joy and empowerment while playing.",
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joe Mazzulla comments on Paul George finding joy in the game and taking ownership during the fourth quarter against the Cavaliers.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 7,
+      "rank": 9,
       "speaker": "Joe Mazzulla",
       "timestamp": "07:18",
-      "summary_phrase": "Mazzulla on building mental resilience during the winning streak",
+      "summary_phrase": "Mazzulla emphasizes mental resilience over scoreboard results",
       "names_mentioned": [],
       "excerpt": "We're not being distracted by the result, we're building the mental resilience.",
-      "quote": "We're not being distracted by the result, we're building the mental resilience and the awareness of understanding of pockets of the game and knowing how we need to improve. Tomorrow we'll meet and you won't tell whether we won or lost because we're focused on the process of getting better, not being distracted by that, and being able to develop different mental frameworks for different moments of the games.",
+      "quote": "We're not being distracted by the result, we're building the mental resilience and the awareness of understanding of pockets of the game and knowing how we need to improve. And I think that's really important. Tomorrow we'll meet and you won't tell whether we won or lost because we're focused on the process of getting better, not being distracted by that.",
       "text_blocks": [],
       "start_seconds": 438,
-      "end_seconds": 465,
+      "end_seconds": 461,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Joe Mazzulla says the Celtics are focused on the process rather than the results. He notes that in team meetings you cannot tell if they won or lost because they are building mental resilience for different moments of the game.",
+      "social_post": "Joe Mazzulla says the Celtics do not let the scoreboard dictate their focus. Tomorrow we will meet and you will not tell whether we won or lost because we are focused on the process of getting better.",
       "team": "Boston Celtics",
       "structured": {
         "speaker_role": "coach",
@@ -218,7 +290,7 @@
           "BOS"
         ],
         "topics": [],
-        "context": "Joe Mazzulla explains how the team maintains focus on the process rather than the results during their winning streak.",
+        "context": "Joe Mazzulla explains the team's focus on mental resilience and process over scoreboard results.",
         "best": false,
         "prompt": "47544341"
       }
@@ -234,7 +306,7 @@
   "channel_team": "Boston Celtics",
   "published": "2026-12-29T04:17:24Z",
   "duration_seconds": 498,
-  "processed_at": "2026-12-29T04:37:01Z",
+  "processed_at": "2026-12-29T05:04:09Z",
   "run_id": "2026-12-29-overnight",
   "is_one_off": false,
   "no_clips": true,

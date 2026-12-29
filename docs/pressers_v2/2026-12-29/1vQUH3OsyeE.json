@@ -1,0 +1,237 @@
+{
+  "video_title": "Neemias Queta: I Can STILL Improve | Celtics vs Cavaliers Postgame",
+  "speakers_seen": [
+    "Neemias Queta"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Neemias Queta",
+      "timestamp": "00:33",
+      "summary_phrase": "Neemias Queta on managing early foul trouble and staying aggressive",
+      "names_mentioned": [],
+      "excerpt": "I'm learning how to play, maintaining the aggressiveness, learning how to be better.",
+      "quote": "It's not my first time in foul trouble, you know. I'm learning how to play, maintaining the aggressiveness, learning how to be better. A couple of them are unfortunate, but you can't be mad at it, or you can't be dwelling on the past. I'm learning how to play better that way, not dwelling on a couple fouls and letting them accumulate into the next one. When I do that, I think I'm in a great head space.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 63,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Neemias Queta on managing foul trouble: I am learning how to play better, not dwelling on a couple fouls and letting them accumulate into the next one. When I do that, I think I am in a great head space.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Neemias Queta discusses his approach to managing foul trouble during the postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Neemias Queta",
+      "timestamp": "01:27",
+      "summary_phrase": "Neemias Queta on Jayson Tatum's defensive impact and playmaking",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "His ability to get downhill, even just getting under the rim, brings a lot of pressure.",
+      "quote": "I think just the aggressiveness overall. His ability to get downhill, even just getting under the rim, brings a lot of pressure on the other defense. And then, making the right reads, his shot-making was available, it was great as always. And then his ability to pressure up full court and be a defensive best, something that we need him to do, and he's been great at it this season.",
+      "text_blocks": [],
+      "start_seconds": 87,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Neemias Queta on Jayson Tatum: His ability to pressure up full court and be a defensive beast is something that we need him to do, and he has been great at it this season.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Neemias Queta praises Jayson Tatum for his offensive aggressiveness and defensive contributions after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Neemias Queta",
+      "timestamp": "01:50",
+      "summary_phrase": "Neemias Queta on Jayson Tatum's overall impact on the team",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "There's a reason why he's been such a top, top, top heavy player in this league.",
+      "quote": "I would say just his impact overall. Defensively, he's insane. His ability to navigate the screen and play the passing lanes, shot-making has been amazing as well. He's constantly trying to feed everybody on offense and make the right read. Just his overall, I think this is something that gets overlooked a lot, and there's a reason why he's been such a top, top, top heavy player in this league for so many years, and we're glad to have him.",
+      "text_blocks": [],
+      "start_seconds": 110,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Neemias Queta says Jayson Tatum's defensive impact is often overlooked: Defensively, he is insane. His ability to navigate the screen and play the passing lanes is amazing.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Neemias Queta reflects on Jayson Tatum's overall impact on the team and his status as a top player in the league.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Neemias Queta",
+      "timestamp": "02:36",
+      "summary_phrase": "Neemias Queta on the team's defensive connectivity and communication",
+      "names_mentioned": [],
+      "excerpt": "I think it's just the connectedness. Once somebody goes, we already know we're trusting the next guy.",
+      "quote": "I think it's just the connectedness. Once somebody goes, we already know we're trusting the next guy to go, and we're, I would say 99% of the time, we're on each other's backs, even without communicating. I think communication has been up this year, and just in general, having each other's backs, but just the ability to have the next man be there for you when you're there for your teammate.",
+      "text_blocks": [],
+      "start_seconds": 156,
+      "end_seconds": 183,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Neemias Queta on the Celtics defensive chemistry: Once somebody goes, we already know we are trusting the next guy to go, and we are 99 percent of the time on each others backs, even without communicating.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Neemias Queta explains the importance of defensive connectivity and communication among his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Neemias Queta",
+      "timestamp": "03:11",
+      "summary_phrase": "Neemias Queta on Joe Mazzulla's challenge to be more vocal",
+      "names_mentioned": [
+        "Joe Mazzulla"
+      ],
+      "excerpt": "He wants me to communicate the same way I would with everybody else back home.",
+      "quote": "Blunt and honest, just go out there and communicate, you know. He wants me to communicate the same way I would with everybody else back home, family, friends, and just go out there and be more vocal because he thinks I can, I can help. I think I've made progress in that area.",
+      "text_blocks": [],
+      "start_seconds": 191,
+      "end_seconds": 211,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Neemias Queta on Joe Mazzulla's challenge to be more vocal: He wants me to communicate the same way I would with everybody else back home, family, friends, and just go out there and be more vocal.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Mazzulla"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Neemias Queta discusses head coach Joe Mazzulla's specific request for him to be more vocal on the court.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Neemias Queta",
+      "timestamp": "03:43",
+      "summary_phrase": "Neemias Queta on his comfort level and potential for growth",
+      "names_mentioned": [],
+      "excerpt": "I still think I can get more comfortable out there, I still think I can make more plays.",
+      "quote": "I don't think so. I still think I can get more comfortable out there, I still think I can make more plays where I'm fully free, head, mind, everybody. But I like where I'm at.",
+      "text_blocks": [],
+      "start_seconds": 223,
+      "end_seconds": 236,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Neemias Queta on his development: I still think I can get more comfortable out there, I still think I can make more plays where I am fully free, head, mind, everybody. But I like where I am at.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Neemias Queta assesses his current comfort level on the court and his desire for further improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Neemias Queta",
+      "timestamp": "04:05",
+      "summary_phrase": "Neemias Queta on believing in his potential and staying motivated",
+      "names_mentioned": [],
+      "excerpt": "It's motivating or encouraging for every day, you know. So just knowing that how far I come.",
+      "quote": "Yeah, I think that's something that I think about daily. Do I let it disrupt my mindset from the day-to-day? No, but I think I'm aware about that, and just how much, how better I got since I got to the league, it's motivating or encouraging for every day, you know. So just knowing that how far I come, and having the hunger to go keep going for more, something, and then these guys don't let me, don't let me get complacent. Staff don't let me get complacent as well, so I think it's a perfect combination to keep on getting better, as long as I keep the hunger.",
+      "text_blocks": [],
+      "start_seconds": 245,
+      "end_seconds": 287,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Neemias Queta on staying motivated: These guys do not let me get complacent. Staff do not let me get complacent as well, so I think it is a perfect combination to keep on getting better, as long as I keep the hunger.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Neemias Queta reflects on his personal growth since entering the league and the importance of maintaining his hunger.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "1vQUH3OsyeE",
+  "url": "https://www.youtube.com/watch?v=1vQUH3OsyeE",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-29T04:40:31Z",
+  "duration_seconds": 301,
+  "processed_at": "2026-12-29T05:04:00Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

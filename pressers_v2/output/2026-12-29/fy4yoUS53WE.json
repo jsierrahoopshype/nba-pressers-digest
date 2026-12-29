@@ -1,0 +1,181 @@
+{
+  "video_title": "Payton Pritchard REACTS to 28-Point Outburst Against Cavaliers | Celtics vs Cavaliers Postgame",
+  "speakers_seen": [
+    "Payton Pritchard"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Payton Pritchard",
+      "timestamp": "00:14",
+      "summary_phrase": "Payton Pritchard on the Celtics' depth and next-man-up mentality",
+      "names_mentioned": [],
+      "excerpt": "when he goes out, great teams separate themselves in those minutes.",
+      "quote": "We always try to push the lead even when he is out. Obviously, we know he is our MVP best player, but when he goes out, great teams separate themselves in those minutes. So, take pride. A lot of us are capable of making big plays.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Payton Pritchard on the Celtics depth when Jayson Tatum sits: We know he is our MVP best player but great teams separate themselves in those minutes. We take pride in that.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Payton Pritchard discusses the Celtics maintaining their lead while their best player is off the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Payton Pritchard",
+      "timestamp": "00:51",
+      "summary_phrase": "Payton Pritchard on Neemias Queta's development and rim presence",
+      "names_mentioned": [
+        "Neemias Queta"
+      ],
+      "excerpt": "he is stronger with the ball, finishing through contact.",
+      "quote": "Just getting better with the ball, like all the way around. Can finish. He is stronger with the ball, finishing through contact. Obviously, his touch is getting better, and then he makes hustle plays. He had one stretch where he had two, three offensive rebounds. It is stuff like that. He is a winning player. He affects the rim. You know, his rim presence is a big factor.",
+      "text_blocks": [],
+      "start_seconds": 51,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Payton Pritchard on Neemias Queta: He is a winning player. He affects the rim and his rim presence is a big factor for us.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Neemias Queta"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Payton Pritchard praises the development and impact of his teammate Neemias Queta following the game against the Cavaliers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Payton Pritchard",
+      "timestamp": "01:22",
+      "summary_phrase": "Payton Pritchard on the Celtics' potential and long-term focus",
+      "names_mentioned": [],
+      "excerpt": "we have a great potential and we are showing great strides, but we are still a long ways to go.",
+      "quote": "We definitely have a great potential and we are showing great strides, but we are still a long ways to go. So, it is what, we just 31 games in, 32? So, it is a long season. We are not going to sit here and be like, oh, we won the championship. We got to keep going, keep striving and keep getting better.",
+      "text_blocks": [],
+      "start_seconds": 82,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Payton Pritchard says the Celtics are not getting ahead of themselves despite the hot start: We are not going to sit here and be like oh we won the championship. We got to keep going and keep getting better.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Payton Pritchard reflects on the Celtics' long-term focus and the early stage of the NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Payton Pritchard",
+      "timestamp": "02:22",
+      "summary_phrase": "Payton Pritchard on Neemias Queta's breakaway dunk",
+      "names_mentioned": [
+        "Jaylen Brown",
+        "Neemias Queta"
+      ],
+      "excerpt": "I was a little confused why Jaylen Brown threw it to Neemias Queta at the three-quarter line.",
+      "quote": "I was a little confused why Jaylen Brown threw it to Neemias Queta at the three-quarter line, but he took it all the way and dunked it. So, that was pretty filthy. It surprised me though.",
+      "text_blocks": [],
+      "start_seconds": 142,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Payton Pritchard on the Neemias Queta breakaway dunk: I was a little confused why Jaylen Brown threw it to him at the three quarter line but he took it all the way. That was pretty filthy.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaylen Brown",
+          "Neemias Queta"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Payton Pritchard reacts to a specific breakaway dunk play involving Jaylen Brown and Neemias Queta.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Payton Pritchard",
+      "timestamp": "02:47",
+      "summary_phrase": "Payton Pritchard on maintaining process despite the win streak",
+      "names_mentioned": [],
+      "excerpt": "we are not going to sit here and thinking we are hot shit now.",
+      "quote": "You learn when you win, you learn when you lose, and you keep going. But no, we are not going to sit here and thinking we are hot shit now. We got to keep getting better, find new ways to make a little bit of a run, get better offensively, defensively. How do we take away the other team's best players and make it tough even harder?",
+      "text_blocks": [],
+      "start_seconds": 167,
+      "end_seconds": 193,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Payton Pritchard on the Celtics mentality: We are not going to sit here and think we are hot shit now. We have to keep getting better.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Payton Pritchard emphasizes the need for the team to continue improving despite their current winning streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "fy4yoUS53WE",
+  "url": "https://www.youtube.com/watch?v=fy4yoUS53WE",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-29T04:45:23Z",
+  "duration_seconds": 214,
+  "processed_at": "2026-12-29T05:03:36Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -8,31 +8,32 @@
       "rank": 1,
       "speaker": "Darko Rajakovic",
       "timestamp": "00:09",
-      "summary_phrase": "Darko Rajakovic on defensive game plan against Zion Williamson",
+      "summary_phrase": "Darko Rajakovic on defensive strategy against Zion Williamson",
       "names_mentioned": [
         "Zion Williamson"
       ],
       "excerpt": "He is a force of nature and he is unbelievable player.",
-      "quote": "He is a force of nature and he is unbelievable player. And I think that whole team awareness was there, but I think that we did outstanding job on him, making it hard on him on all catches, on all drives, on all post-ups. He did outstanding job. You know, with his minutes on the court being plus 37, like really, really good performance from him.",
+      "quote": "He is a force of nature and he is unbelievable player. And I think that whole team awareness was there, but I think that CMB did outstanding job on him, making it hard on him on all catches, on all drives, on all post ups. He did outstanding job. You know, CMB with his minutes on the court being plus 37, like really, really good performance from him.",
       "text_blocks": [],
       "start_seconds": 9,
-      "end_seconds": 34,
+      "end_seconds": 35,
       "speaker_confidence": "named",
       "news_score": 6,
-      "social_score": 2,
-      "social_post": "Darko Rajakovic on the Raptors defensive effort against Zion Williamson: We did an outstanding job making it hard on him on all catches, drives, and post-ups.",
+      "social_score": 3,
+      "social_post": "Darko Rajakovic praised the team defensive effort on Zion Williamson, specifically highlighting the performance of CMB who finished with a plus 37 rating in the win.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
-          "Zion Williamson"
+          "Zion Williamson",
+          "Chris Boucher"
         ],
         "teams": [
           "TOR",
           "NOP"
         ],
         "topics": [],
-        "context": "Darko Rajakovic discusses the defensive strategy the Raptors used to limit Zion Williamson during their game against the Pelicans.",
+        "context": "Darko Rajakovic discusses the defensive effort against Zion Williamson and praises Chris Boucher's performance.",
         "best": false,
         "prompt": "47544341"
       }
@@ -41,7 +42,7 @@
       "rank": 2,
       "speaker": "Darko Rajakovic",
       "timestamp": "00:42",
-      "summary_phrase": "RJ Barrett's offensive improvement and contributions",
+      "summary_phrase": "RJ Barrett's offensive improvement and overall impact",
       "names_mentioned": [
         "RJ Barrett"
       ],
@@ -53,7 +54,7 @@
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Darko Rajakovic on RJ Barrett: He is doing a better job offensively, getting to the rim and the free throw line, but we still need him to rebound and help us defend.",
+      "social_post": "Darko Rajakovic says RJ Barrett is doing a better job offensively by getting to the rim and the free throw line, but emphasized that the team still needs his rebounding and defensive contributions to win.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "coach",
@@ -64,7 +65,7 @@
           "TOR"
         ],
         "topics": [],
-        "context": "Darko Rajakovic evaluates the recent offensive improvements and overall contributions of RJ Barrett.",
+        "context": "Darko Rajakovic evaluates the offensive progress and overall contributions of RJ Barrett.",
         "best": false,
         "prompt": "47544341"
       }
@@ -73,19 +74,19 @@
       "rank": 3,
       "speaker": "Darko Rajakovic",
       "timestamp": "01:10",
-      "summary_phrase": "Jamal Murray's defensive impact and shooting struggles",
+      "summary_phrase": "Jamal Murray's defensive impact and shooting slump",
       "names_mentioned": [
         "Jamal Murray"
       ],
       "excerpt": "Jamal does not have to worry about making or missing shots at all.",
-      "quote": "Jamal does not have to worry about making or missing shots at all. Jamal was awesome tonight. He played amazing defense, he was really disruptive, he was everywhere on the court. When he checked in the game, he gave us extra urgency and purpose. He was great. Shots, they are going to fall. I don't worry about his shots falling down, he just needs to stay upbeat and positive and trust it.",
+      "quote": "Jamal does not have to worry about making or missing shots at all. Jamal was awesome tonight. He played amazing defense, he was really disruptive, he was everywhere on the court. When he checked in the game, he gave us extra urgency and purpose. He was great. Shots, they are going to fall. I do not worry about his shots falling down, he just needs to stay upbeat and positive and trust it.",
       "text_blocks": [],
       "start_seconds": 70,
       "end_seconds": 98,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "Darko Rajakovic is not worried about Jamal Murray's shooting struggles: He played amazing defense and was really disruptive. Shots are going to fall.",
+      "social_post": "Darko Rajakovic is not worried about Jamal Murray shooting slump, praising his defensive impact and urgency on the court tonight: Jamal was awesome tonight. He played amazing defense, he was really disruptive, he was everywhere on the court.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "coach",
@@ -96,7 +97,7 @@
           "TOR"
         ],
         "topics": [],
-        "context": "Darko Rajakovic praises Jamal Murray for his defensive effort despite his recent shooting struggles.",
+        "context": "Darko Rajakovic addresses Jamal Murray's shooting struggles and praises his defensive impact during the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -105,19 +106,19 @@
       "rank": 4,
       "speaker": "Darko Rajakovic",
       "timestamp": "01:43",
-      "summary_phrase": "Elijah Barnes's development and competitive growth",
+      "summary_phrase": "Elijah Barnes' development and competitive growth",
       "names_mentioned": [
         "Elijah Barnes"
       ],
-      "excerpt": "He's ultra competitive and at the same time he's learning the game.",
-      "quote": "He's doing good job. He's putting a lot of work in. He's ultra competitive and at the same time he's learning the game. He's learning how aggressive he needs to be, he's learning coverages, he's learning personnel. There is a lot on his plate right now, but he's handling it pretty well.",
+      "excerpt": "He is ultra competitive and he is at the same time he is learning the game.",
+      "quote": "He is doing good job. He is putting a lot of work in. He is ultra competitive and he is at the same time he is learning the game. He is learning how aggressive he needs to be, he is learning coverages, he is learning personnel. There is a lot on his plate right now, but he is handling it pretty well.",
       "text_blocks": [],
       "start_seconds": 103,
-      "end_seconds": 123,
+      "end_seconds": 127,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Darko Rajakovic on the development of Elijah Barnes: He is ultra competitive and learning the game, coverages, and personnel. There is a lot on his plate right now, but he is handling it well.",
+      "social_post": "Darko Rajakovic on the development of Elijah Barnes: He is ultra competitive and he is at the same time he is learning the game. He is learning how aggressive he needs to be, he is learning coverages, he is learning personnel.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "coach",
@@ -128,7 +129,7 @@
           "TOR"
         ],
         "topics": [],
-        "context": "Darko Rajakovic comments on the development and learning curve of Elijah Barnes.",
+        "context": "Darko Rajakovic comments on the competitive growth and learning process of Elijah Barnes.",
         "best": false,
         "prompt": "47544341"
       }
@@ -137,19 +138,19 @@
       "rank": 5,
       "speaker": "Darko Rajakovic",
       "timestamp": "02:08",
-      "summary_phrase": "Elijah Barnes showing more control on the court",
+      "summary_phrase": "Elijah Barnes' evolution toward controlled aggression",
       "names_mentioned": [
         "Elijah Barnes"
       ],
-      "excerpt": "I would say under control, not a step back. I think he's staying aggressive.",
-      "quote": "I would say under control, correct. I would say under control, not a step back. I think he's staying aggressive, but like he's just more poised now and understand what we're trying to achieve and how he needs to play absolutely.",
+      "excerpt": "I would say under control, not a step back.",
+      "quote": "I would say under control, not a step back. I think he is staying aggressive but he is just more poised now and understand what we are trying to achieve and how he needs to play absolutely.",
       "text_blocks": [],
       "start_seconds": 128,
-      "end_seconds": 144,
+      "end_seconds": 142,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Darko Rajakovic says Elijah Barnes is playing with more poise: He is staying aggressive, but he is more under control now and understands what we are trying to achieve.",
+      "social_post": "Darko Rajakovic says Elijah Barnes is evolving toward more controlled aggression, noting that he is more poised now and understands what the team is trying to achieve on the floor.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "coach",
@@ -160,7 +161,7 @@
           "TOR"
         ],
         "topics": [],
-        "context": "Darko Rajakovic clarifies that Elijah Barnes is playing with more poise and control on the court.",
+        "context": "Darko Rajakovic clarifies that Elijah Barnes is developing more poise and control in his aggressive play style.",
         "best": false,
         "prompt": "47544341"
       }
@@ -176,7 +177,7 @@
   "channel_team": "Toronto Raptors",
   "published": "2026-12-29T04:16:34Z",
   "duration_seconds": 145,
-  "processed_at": "2026-12-29T04:36:57Z",
+  "processed_at": "2026-12-29T05:04:08Z",
   "run_id": "2026-12-29-overnight",
   "is_one_off": false
 }
