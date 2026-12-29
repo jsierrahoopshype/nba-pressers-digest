@@ -24,7 +24,17 @@ From: [Tyler Herro Media Availability \| 12.28.26](https://www.youtube.com/watch
 
 <small>[Clip it](presserclips://clip?v=moiQaRwUdAA&t=87&q=3) · [Send to Slack](presserclips://clip?v=moiQaRwUdAA&t=87&q=3&slack=1)</small>
 
-**3. Kasparas Jakučionis — "making everybody around me better, try to get involved everybody, you know, share the ball" — Jakučionis on his role in improving team ball movement** [00:49](https://www.youtube.com/watch?v=soCVmyZYMdU&t=49s)
+**3. RJ Barrett — "He is a monster. I think he is like top five, top ten in a bunch of defensive categories." — RJ Barrett praises Scottie Barnes' defensive impact** [02:00](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=120s)
+
+RJ Barrett: "He is a monster. I think he is like top five, top ten in a bunch of defensive categories. He is really both ends of the floor helping us. And I can tell you firsthand that is not an easy matchup, and he did a really good job there."
+
+[https://www.youtube.com/watch?v=tzEjuC5co5Y&t=120s](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=120s)
+
+From: [RJ Barrett \| Post Game vs. Pelicans \| December 28, 2026](https://www.youtube.com/watch?v=tzEjuC5co5Y) · *Toronto Raptors*
+
+<small>[Clip it](presserclips://clip?v=tzEjuC5co5Y&t=120&q=6) · [Send to Slack](presserclips://clip?v=tzEjuC5co5Y&t=120&q=6&slack=1)</small>
+
+**4. Kasparas Jakučionis — "making everybody around me better, try to get involved everybody, you know, share the ball" — Jakučionis on his role in improving team ball movement** [00:49](https://www.youtube.com/watch?v=soCVmyZYMdU&t=49s)
 
 Kasparas Jakučionis: "For me, it's just making everybody around me better, try to get involved everybody, you know, share the ball, organize the team. I think we need to pass the ball more and just share the ball, get the ball movement, go to next action. So for me, that's the biggest key when I go on the court."
 
@@ -33,6 +43,56 @@ Kasparas Jakučionis: "For me, it's just making everybody around me better, try 
 From: [Kasparas Jakučionis Media Availability \| 12.28.26](https://www.youtube.com/watch?v=soCVmyZYMdU) · *Milwaukee Bucks*
 
 <small>[Clip it](presserclips://clip?v=soCVmyZYMdU&t=49&q=3) · [Send to Slack](presserclips://clip?v=soCVmyZYMdU&t=49&q=3&slack=1)</small>
+
+---
+
+## Joe Mazzulla After 7-0 Homestand: "We Need to IMPROVE" | Celtics vs Cavaliers Postgame — *Boston Celtics*
+
+Source: [https://www.youtube.com/watch?v=BTd9WfMKRpY](https://www.youtube.com/watch?v=BTd9WfMKRpY)
+
+_Speakers identified: Joe Mazzulla_
+
+**1. Joe Mazzulla — "Everything needs to improve at all times. Each individual has to get better." — Joe Mazzulla emphasizes continuous improvement for the Celtics roster** [00:18](https://www.youtube.com/watch?v=BTd9WfMKRpY&t=18s)
+
+Joe Mazzulla: "Everything needs to improve at all times. Each individual has to get better. Each individual has to get better physically, mentally, psychologically, emotionally. The team has to continue to get better. What I've liked is just not being distracted by the scoreboard. At the end of the day, we just have to continue to have an awareness to what are we doing well, what are we not doing well, how do we fix it. We also have to have the humility to know that we're just not going to play well sometimes in certain stretches."
+
+[https://www.youtube.com/watch?v=BTd9WfMKRpY&t=18s](https://www.youtube.com/watch?v=BTd9WfMKRpY&t=18s)
+
+**2. Joe Mazzulla — "It's about making small commitments, micro-commitments, every single day." — Mazzulla discusses making micro-commitments to maintain defensive standards** [01:27](https://www.youtube.com/watch?v=BTd9WfMKRpY&t=87s)
+
+Joe Mazzulla: "It's not about never being satisfied, it's just having an understanding of we can get better. Just because you're a good defensive team in December doesn't mean you're going to be a good defensive team in May. It's about making small commitments, micro-commitments, every single day. Just because you're a good rebounding team right now doesn't mean you're going to be a good rebounding team in May. So there's micro-commitments that you have to make."
+
+[https://www.youtube.com/watch?v=BTd9WfMKRpY&t=87s](https://www.youtube.com/watch?v=BTd9WfMKRpY&t=87s)
+
+**3. Joe Mazzulla — "The crowd has made an impact on us ever since I've been here." — Mazzulla credits the Boston crowd for impacting team performance** [03:19](https://www.youtube.com/watch?v=BTd9WfMKRpY&t=199s)
+
+Joe Mazzulla: "The crowd has made an impact on us ever since I've been here. It makes an impact on you as a person, makes an impact on you as a player, makes an impact on you throughout the entire season. There's nothing more special than playing at the Garden. They make you better, they force you to be the best version of yourself."
+
+[https://www.youtube.com/watch?v=BTd9WfMKRpY&t=199s](https://www.youtube.com/watch?v=BTd9WfMKRpY&t=199s)
+
+**4. Joe Mazzulla — "I think that's the key with getting the best version of Mitch." — Mazzulla praises Mitchell Robinson's impact on the glass** [04:08](https://www.youtube.com/watch?v=BTd9WfMKRpY&t=248s)
+
+Joe Mazzulla: "I think that's the key with getting the best version of Mitch is having an understanding. Last game, he played 15 minutes, didn't attempt a shot, but was really impactful on both ends of the floor. I thought the play where he gets the rebound, falls down and guys go get him. Him and Bigs, him, **Nemanja Bjelica**, **Luka Doncic**, it's a thankless job to do the things that they do and we need the best version of them."
+
+[https://www.youtube.com/watch?v=BTd9WfMKRpY&t=248s](https://www.youtube.com/watch?v=BTd9WfMKRpY&t=248s)
+
+**5. Joe Mazzulla — "We need to be a great balanced team regardless of who's on the floor." — Mazzulla on the importance of team balance and ownership** [05:04](https://www.youtube.com/watch?v=BTd9WfMKRpY&t=304s)
+
+Joe Mazzulla: "We need to be a great balanced team regardless of who's on the floor. We need to be able to go on runs regardless of who's on the floor. Each guy is taking different levels of ownership of that. **Jayson Tatum** takes ownership when he's on the floor. The lineup to start the second and the fourth took elite ownership going on the run for us. We just need to have, whoever the lineup's out there, we need to have a level of connection and ownership."
+
+[https://www.youtube.com/watch?v=BTd9WfMKRpY&t=304s](https://www.youtube.com/watch?v=BTd9WfMKRpY&t=304s)
+
+**6. Joe Mazzulla — "He's been very open about the fact that he's found love and joy for the game." — Mazzulla reflects on Paul George's joy for the game** [06:28](https://www.youtube.com/watch?v=BTd9WfMKRpY&t=388s)
+
+Joe Mazzulla: "It's an honor for me personally. He's been very open about the fact that he's found love and joy for the game and you just want to give guys that. I kind of told him that at the start of the fourth quarter. We have a Monday night at 8 o'clock on NBC and we're playing against the Cavs and you're starting the fourth quarter and you're **Paul George**, so go do your thing. I enjoy watching him take that ownership and empowerment and be able to do that."
+
+[https://www.youtube.com/watch?v=BTd9WfMKRpY&t=388s](https://www.youtube.com/watch?v=BTd9WfMKRpY&t=388s)
+
+**7. Joe Mazzulla — "We're not being distracted by the result, we're building the mental resilience." — Mazzulla on building mental resilience during the winning streak** [07:18](https://www.youtube.com/watch?v=BTd9WfMKRpY&t=438s)
+
+Joe Mazzulla: "We're not being distracted by the result, we're building the mental resilience and the awareness of understanding of pockets of the game and knowing how we need to improve. Tomorrow we'll meet and you won't tell whether we won or lost because we're focused on the process of getting better, not being distracted by that, and being able to develop different mental frameworks for different moments of the games."
+
+[https://www.youtube.com/watch?v=BTd9WfMKRpY&t=438s](https://www.youtube.com/watch?v=BTd9WfMKRpY&t=438s)
 
 ---
 
@@ -272,6 +332,54 @@ Tyler Herro: "We got to be the first team to hit, punch first. Coach has been ta
 
 ---
 
+## Darko Rajakovic | Post Game vs. Pelicans | December 28, 2026 — *Toronto Raptors*
+
+Source: [https://www.youtube.com/watch?v=qg1O9QS9_uE](https://www.youtube.com/watch?v=qg1O9QS9_uE)
+
+_Speakers identified: Darko Rajakovic_
+
+**1. Darko Rajakovic — "He is a force of nature and he is unbelievable player." — Darko Rajakovic on defensive game plan against Zion Williamson** [00:09](https://www.youtube.com/watch?v=qg1O9QS9_uE&t=9s)
+
+Darko Rajakovic: "He is a force of nature and he is unbelievable player. And I think that whole team awareness was there, but I think that we did outstanding job on him, making it hard on him on all catches, on all drives, on all post-ups. He did outstanding job. You know, with his minutes on the court being plus 37, like really, really good performance from him."
+
+[https://www.youtube.com/watch?v=qg1O9QS9_uE&t=9s](https://www.youtube.com/watch?v=qg1O9QS9_uE&t=9s)
+
+<small>[Clip it](presserclips://clip?v=qg1O9QS9_uE&t=9&q=1) · [Send to Slack](presserclips://clip?v=qg1O9QS9_uE&t=9&q=1&slack=1)</small>
+
+**2. Darko Rajakovic — "RJ is doing better job offensively, he's finding his shots, he's getting more to the rim." — RJ Barrett's offensive improvement and contributions** [00:42](https://www.youtube.com/watch?v=qg1O9QS9_uE&t=42s)
+
+Darko Rajakovic: "RJ is doing better job offensively, he's finding his shots, he's getting more to the rim, he's getting more to the free throw line. We need RJ to rebound, we need RJ to help us defending, we need RJ to help us win."
+
+[https://www.youtube.com/watch?v=qg1O9QS9_uE&t=42s](https://www.youtube.com/watch?v=qg1O9QS9_uE&t=42s)
+
+<small>[Clip it](presserclips://clip?v=qg1O9QS9_uE&t=42&q=2) · [Send to Slack](presserclips://clip?v=qg1O9QS9_uE&t=42&q=2&slack=1)</small>
+
+**3. Darko Rajakovic — "Jamal does not have to worry about making or missing shots at all." — Jamal Murray's defensive impact and shooting struggles** [01:10](https://www.youtube.com/watch?v=qg1O9QS9_uE&t=70s)
+
+Darko Rajakovic: "Jamal does not have to worry about making or missing shots at all. Jamal was awesome tonight. He played amazing defense, he was really disruptive, he was everywhere on the court. When he checked in the game, he gave us extra urgency and purpose. He was great. Shots, they are going to fall. I don't worry about his shots falling down, he just needs to stay upbeat and positive and trust it."
+
+[https://www.youtube.com/watch?v=qg1O9QS9_uE&t=70s](https://www.youtube.com/watch?v=qg1O9QS9_uE&t=70s)
+
+<small>[Clip it](presserclips://clip?v=qg1O9QS9_uE&t=70&q=3) · [Send to Slack](presserclips://clip?v=qg1O9QS9_uE&t=70&q=3&slack=1)</small>
+
+**4. Darko Rajakovic — "He's ultra competitive and at the same time he's learning the game." — Elijah Barnes's development and competitive growth** [01:43](https://www.youtube.com/watch?v=qg1O9QS9_uE&t=103s)
+
+Darko Rajakovic: "He's doing good job. He's putting a lot of work in. He's ultra competitive and at the same time he's learning the game. He's learning how aggressive he needs to be, he's learning coverages, he's learning personnel. There is a lot on his plate right now, but he's handling it pretty well."
+
+[https://www.youtube.com/watch?v=qg1O9QS9_uE&t=103s](https://www.youtube.com/watch?v=qg1O9QS9_uE&t=103s)
+
+<small>[Clip it](presserclips://clip?v=qg1O9QS9_uE&t=103&q=4) · [Send to Slack](presserclips://clip?v=qg1O9QS9_uE&t=103&q=4&slack=1)</small>
+
+**5. Darko Rajakovic — "I would say under control, not a step back. I think he's staying aggressive." — Elijah Barnes showing more control on the court** [02:08](https://www.youtube.com/watch?v=qg1O9QS9_uE&t=128s)
+
+Darko Rajakovic: "I would say under control, correct. I would say under control, not a step back. I think he's staying aggressive, but like he's just more poised now and understand what we're trying to achieve and how he needs to play absolutely."
+
+[https://www.youtube.com/watch?v=qg1O9QS9_uE&t=128s](https://www.youtube.com/watch?v=qg1O9QS9_uE&t=128s)
+
+<small>[Clip it](presserclips://clip?v=qg1O9QS9_uE&t=128&q=5) · [Send to Slack](presserclips://clip?v=qg1O9QS9_uE&t=128&q=5&slack=1)</small>
+
+---
+
 ## Kasparas Jakučionis Media Availability | 12.28.26 — *Milwaukee Bucks*
 
 Source: [https://www.youtube.com/watch?v=soCVmyZYMdU](https://www.youtube.com/watch?v=soCVmyZYMdU)
@@ -325,3 +433,85 @@ Kasparas Jakučionis: "Me, I'm always about the right stuff in basketball. I'm n
 [https://www.youtube.com/watch?v=soCVmyZYMdU&t=188s](https://www.youtube.com/watch?v=soCVmyZYMdU&t=188s)
 
 <small>[Clip it](presserclips://clip?v=soCVmyZYMdU&t=188&q=6) · [Send to Slack](presserclips://clip?v=soCVmyZYMdU&t=188&q=6&slack=1)</small>
+
+---
+
+## RJ Barrett | Post Game vs. Pelicans | December 28, 2026 — *Toronto Raptors*
+
+Source: [https://www.youtube.com/watch?v=tzEjuC5co5Y](https://www.youtube.com/watch?v=tzEjuC5co5Y)
+
+_Speakers identified: RJ Barrett_
+
+**1. RJ Barrett — "To put a full game together, get a win, this is a good win for us." — RJ Barrett on the Raptors' defensive focus and winning mindset** [00:00](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=0s)
+
+RJ Barrett: "We got to win. We got to win, so that feels good, man. We have been working hard, so to put a full game together, get a win, this is a good win for us."
+
+[https://www.youtube.com/watch?v=tzEjuC5co5Y&t=0s](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=0s)
+
+<small>[Clip it](presserclips://clip?v=tzEjuC5co5Y&t=0&q=1) · [Send to Slack](presserclips://clip?v=tzEjuC5co5Y&t=0&q=1&slack=1)</small>
+
+**2. RJ Barrett — "Just relaxing, trying to make the right play." — RJ Barrett on relaxing and making the right plays offensively** [00:41](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=41s)
+
+RJ Barrett: "Just relaxing, trying to make the right play. I don't know, it is just working right now."
+
+[https://www.youtube.com/watch?v=tzEjuC5co5Y&t=41s](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=41s)
+
+<small>[Clip it](presserclips://clip?v=tzEjuC5co5Y&t=41&q=2) · [Send to Slack](presserclips://clip?v=tzEjuC5co5Y&t=41&q=2&slack=1)</small>
+
+**3. RJ Barrett — "I was definitely pressing a little bit, especially when Scottie goes out." — RJ Barrett on adjusting after Scottie Barnes' injury** [00:59](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=59s)
+
+RJ Barrett: "I think when I came back, I was definitely pressing a little bit, especially when Scottie goes out. But I am a little settled in now, so I am okay."
+
+[https://www.youtube.com/watch?v=tzEjuC5co5Y&t=59s](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=59s)
+
+<small>[Clip it](presserclips://clip?v=tzEjuC5co5Y&t=59&q=3) · [Send to Slack](presserclips://clip?v=tzEjuC5co5Y&t=59&q=3&slack=1)</small>
+
+**4. RJ Barrett — "I actually had a really good talk with Darko a couple games ago." — RJ Barrett credits Darko Rajakovic for helping him reset** [01:17](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=77s)
+
+RJ Barrett: "I actually had a really good talk with Darko a couple games ago, so that definitely helped me for sure."
+
+[https://www.youtube.com/watch?v=tzEjuC5co5Y&t=77s](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=77s)
+
+<small>[Clip it](presserclips://clip?v=tzEjuC5co5Y&t=77&q=4) · [Send to Slack](presserclips://clip?v=tzEjuC5co5Y&t=77&q=4&slack=1)</small>
+
+**5. RJ Barrett — "Being out three weeks, my timing is a little off." — RJ Barrett on managing his hamstring injury and game rhythm** [01:34](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=94s)
+
+RJ Barrett: "Being out three weeks, my timing is a little off, but I got a couple games under my belt. I had a good talk with Darko, a good talk with my dad, they kind of helped me out there for sure."
+
+[https://www.youtube.com/watch?v=tzEjuC5co5Y&t=94s](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=94s)
+
+<small>[Clip it](presserclips://clip?v=tzEjuC5co5Y&t=94&q=5) · [Send to Slack](presserclips://clip?v=tzEjuC5co5Y&t=94&q=5&slack=1)</small>
+
+**6. RJ Barrett — "He is a monster. I think he is like top five, top ten in a bunch of defensive categories." — RJ Barrett praises Scottie Barnes' defensive impact** [02:00](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=120s)
+
+RJ Barrett: "He is a monster. I think he is like top five, top ten in a bunch of defensive categories. He is really both ends of the floor helping us. And I can tell you firsthand that is not an easy matchup, and he did a really good job there."
+
+[https://www.youtube.com/watch?v=tzEjuC5co5Y&t=120s](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=120s)
+
+<small>[Clip it](presserclips://clip?v=tzEjuC5co5Y&t=120&q=6) · [Send to Slack](presserclips://clip?v=tzEjuC5co5Y&t=120&q=6&slack=1)</small>
+
+**7. RJ Barrett — "He is a monster, like I said, and when he is out there on the court, he makes a huge difference for us." — RJ Barrett on Scottie Barnes' versatility as a defender** [02:20](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=140s)
+
+**Unidentified reporter:** "Have you seen a guy like that that can switch on to Jokic, can guard Durant, Zion?"
+
+**RJ Barrett:** "He is a monster, like I said, and when he is out there on the court, he makes a huge difference for us."
+
+[https://www.youtube.com/watch?v=tzEjuC5co5Y&t=140s](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=140s)
+
+<small>[Clip it](presserclips://clip?v=tzEjuC5co5Y&t=140&q=7) · [Send to Slack](presserclips://clip?v=tzEjuC5co5Y&t=140&q=7&slack=1)</small>
+
+**8. RJ Barrett — "He bounced back very well, and honestly, he played really well tonight." — RJ Barrett on supporting Jamal Shead through his shooting slump** [02:47](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=167s)
+
+RJ Barrett: "He did a lot of good things. He might have been a little frustrated, but he bounced back very well, and honestly, he played really well tonight. That was big for us. I think he got the steal and I was literally wide open and he passed it to **Colin** behind me, so I was just messing with him."
+
+[https://www.youtube.com/watch?v=tzEjuC5co5Y&t=167s](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=167s)
+
+<small>[Clip it](presserclips://clip?v=tzEjuC5co5Y&t=167&q=8) · [Send to Slack](presserclips://clip?v=tzEjuC5co5Y&t=167&q=8&slack=1)</small>
+
+**9. RJ Barrett — "It is everything for me, just being able to get the timing right." — RJ Barrett on the importance of timing in his driving game** [03:26](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=206s)
+
+RJ Barrett: "It is everything for me, just being able to get the timing right, when to drive, when to bump, when to shoot, when to pass. The lanes are always congested, and that is where I live, so getting my timing back right is huge."
+
+[https://www.youtube.com/watch?v=tzEjuC5co5Y&t=206s](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=206s)
+
+<small>[Clip it](presserclips://clip?v=tzEjuC5co5Y&t=206&q=9) · [Send to Slack](presserclips://clip?v=tzEjuC5co5Y&t=206&q=9&slack=1)</small>
