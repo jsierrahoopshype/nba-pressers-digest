@@ -1,5 +1,7 @@
 # NBA Pressers — 2026-12-29
 
+[Podcasts & shows](podcasts-overnight.md)
+
 # Best of the best
 
 **1. Chris Finch — "really pleased and proud of the effort and the game that Cody Zeller and Isaiah Stewart put together." — Chris Finch on Jonathan Kuminga's injury and team effort** [01:57](https://www.youtube.com/watch?v=GtDawgHCbJA&t=117s)
