@@ -84,6 +84,12 @@
    "run_id": "2026-12-18T2342Z-20utc",
    "slot_date": "2026-12-18"
   },
+  "1WANt5Q1Ap8": {
+   "at": "2026-12-29T20:19:52Z",
+   "quote": "when you re trying to build something you need a foundation it s 30 games but it looks like darius acuff jr is the foundation for the kings he is averaging 25 points a game over seven assists through ",
+   "run_id": "2026-12-29T2018Z-20utc",
+   "slot_date": "2026-12-29"
+  },
   "1euHprwdvh8": {
    "at": "2026-12-28T09:12:28Z",
    "quote": "i feel like it is just talking and the will to just go out there and guard it comes down to just standing in front of your man we just got to do a little bit better of that and talk a little bit the o",
@@ -522,6 +528,12 @@
    "quote": "i think it was just our ball movement it was pretty tonight even when i m on the court seeing the ball move i was like yeah that s good basketball right there unselfish play no egos on the team and it",
    "run_id": "2026-12-21-overnight",
    "slot_date": "2026-12-21"
+  },
+  "BcP0Cy5rUgs": {
+   "at": "2026-12-29T20:19:52Z",
+   "quote": "you see a lot more when you re watching the game from the side sometimes than on the court you can see a lot more for us i think defensively we just got to get a lot better got to get a lot better pro",
+   "run_id": "2026-12-29T2018Z-20utc",
+   "slot_date": "2026-12-29"
   },
   "Bl-15OqxtTQ": {
    "at": "2026-12-27T09:12:14Z",
@@ -1203,6 +1215,12 @@
    "run_id": "2026-12-17-overnight",
    "slot_date": "2026-12-17"
   },
+  "RZpPXLny55M": {
+   "at": "2026-12-29T20:19:52Z",
+   "quote": "what does it say about this team you go three and zero it s a really great stretch and yet the focus is not pumping yourselves up but it s like let s hammer out the details we all know it s a long sea",
+   "run_id": "2026-12-29T2018Z-20utc",
+   "slot_date": "2026-12-29"
+  },
   "RcGN3d7rPUQ": {
    "at": "2026-12-17T09:15:05Z",
    "quote": "it s not too difficult i ve been through it before and it s that time of the season where we get to take care of our bodies we re just going through different kinds of challenges but it s not the wors",
@@ -1448,6 +1466,12 @@
    "quote": "not being satisfied on the bench sometimes we say don t get bored on doing the right thing i think those both units were on point we brought physicality we brought speed pace to the game aggressivenes",
    "run_id": "2026-12-17-overnight",
    "slot_date": "2026-12-17"
+  },
+  "XTQja1sf4EM": {
+   "at": "2026-12-29T20:19:52Z",
+   "quote": "we had a chance to really capitalize down the stretch of the third quarter and there are a few plays that we needed to go our way to kind of extend that lead and give ourselves some cushion i don t th",
+   "run_id": "2026-12-29T2018Z-20utc",
+   "slot_date": "2026-12-29"
   },
   "XVAO1D6S__k": {
    "at": "2026-12-19T23:01:41Z",
@@ -2757,70 +2781,5 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {
-  "1WANt5Q1Ap8": {
-   "channel": "Sacramento Kings",
-   "clip_count": 2,
-   "content_type": "presser",
-   "date": "2026-12-29",
-   "is_one_off": false,
-   "queued_at": "2026-12-29T20:19:52Z",
-   "run_id": "2026-12-29T2018Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-29",
-   "speaker": "Deuce Mason",
-   "title": "How can Kings build winning future around Darius Acuff Jr.? | NBC Sports CA",
-   "top_quote": "When you're trying to build something, you need a foundation. It's 30 games, but it looks like Darius Acuff Jr. is the foundation for the Kings. He is averaging 25 points a game, over seven assists through his first 30 games. The last rookie to do that in their first 30 games, you got to go back to 1960, Oscar Robertson.",
-   "video_id": "1WANt5Q1Ap8"
-  },
-  "BcP0Cy5rUgs": {
-   "channel": "Milwaukee Bucks",
-   "clip_count": 4,
-   "content_type": "presser",
-   "date": "2026-12-29",
-   "is_one_off": false,
-   "queued_at": "2026-12-29T20:19:52Z",
-   "run_id": "2026-12-29T2018Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-29",
-   "speaker": "Jaime Jaquez Jr.",
-   "title": "Jaime Jaquez Jr. Shootaround Media Availability | 12.29.26",
-   "top_quote": "You see a lot more when you're watching the game from the side sometimes than on the court. You can see a lot more. For us, I think defensively we just got to get a lot better. Got to get a lot better protecting the paint. Once we get stops, that really transitions to our best offense. We got to put a big emphasis on getting stops and rebounds and taking the ball to the other end.",
-   "video_id": "BcP0Cy5rUgs"
-  },
-  "RZpPXLny55M": {
-   "channel": "Oklahoma City Thunder",
-   "clip_count": 6,
-   "content_type": "presser",
-   "date": "2026-12-29",
-   "is_one_off": false,
-   "queued_at": "2026-12-29T20:19:52Z",
-   "run_id": "2026-12-29T2018Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-29",
-   "speaker": "Micah Peavy",
-   "title": "Shootaround Media Availability with Micah Peavy and Nikola Topić | December 29, 2026 | OKC Thunder",
-   "top_quote": "What does it say about this team? You go three and zero, it's a really great stretch, and yet the focus is not pumping yourselves up, but it's like, let's hammer out the details. We all know it's a long season. There's ups and downs and yes we're on a three-win win streak, but it doesn't matter. Like I said, it's a long season, so we just got to keep stacking these wins and have a great season.",
-   "video_id": "RZpPXLny55M"
-  },
-  "XTQja1sf4EM": {
-   "channel": "Cleveland Cavaliers",
-   "clip_count": 10,
-   "content_type": "presser",
-   "date": "2026-12-29",
-   "is_one_off": false,
-   "queued_at": "2026-12-29T20:19:52Z",
-   "run_id": "2026-12-29T2018Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-29",
-   "speaker": "Peyton Watson",
-   "title": "Cavs at Celtics | Peyton Watson & Evan Mobley Post Game | 12.28.2026",
-   "top_quote": "We had a chance to really capitalize down the stretch of the third quarter, and there are a few plays that we needed to go our way to kind of extend that lead and give ourselves some cushion. I don't think that we were able to make those plays, so it was a close game to start the fourth, and they came out in the fourth fire hot. We changed our lineup up, and I think that those guys in the fourth quarter just came out swinging. They hit some tough shots too, they are a really, really good team. They are sitting where they are for a reason.",
-   "video_id": "XTQja1sf4EM"
-  }
- }
+ "pending": {}
 }
