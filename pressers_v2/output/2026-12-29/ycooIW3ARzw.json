@@ -1,0 +1,150 @@
+{
+  "video_title": "Jaden McDaniels Postgame Interview After Win Against Denver Nuggets | 12.29.26",
+  "speakers_seen": [
+    "Grant",
+    "Jaden McDaniels"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jaden McDaniels",
+      "speakers": [
+        "Grant",
+        "Jaden McDaniels"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Jaden McDaniels on the Timberwolves' team-first approach to winning",
+      "names_mentioned": [],
+      "excerpt": "just that's being a team, staying together, playing the right way and just knowing that we got to win",
+      "text_blocks": [
+        {
+          "speaker": "Grant",
+          "text": "Jaden, you're on a tough back-to-back, you're short-handed, and you pull out a big-time win. Tell me what it took to get it done."
+        },
+        {
+          "speaker": "Jaden McDaniels",
+          "text": "Just that's being a team, staying together, playing the right way and just knowing that we got to win, win all the rest of these games."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 19,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jaden McDaniels on the Timberwolves win over Denver: We just have to stay together, play the right way and know that we have to win the rest of these games.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels discusses the team's collective effort in securing a win while short-handed on a back-to-back.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jaden McDaniels",
+      "speakers": [
+        "Unidentified reporter",
+        "Jaden McDaniels"
+      ],
+      "timestamp": "00:37",
+      "summary_phrase": "Jaden McDaniels on Rudy Gobert's defensive matchup against Nikola Jokic",
+      "names_mentioned": [
+        "Rudy Gobert",
+        "Nikola Jokic"
+      ],
+      "excerpt": "Rudy, Hall of Fame defender, you know, we just leave it up to him",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What is your confidence level when you have Rudy going against Jokic?"
+        },
+        {
+          "speaker": "Jaden McDaniels",
+          "text": "I mean, Rudy, Hall of Fame defender, you know, we just leave it up to him. None of us can handle Jokic, so he's the only one that can, and we trust him and we like our matchup and we like the battle that he can compete with."
+        }
+      ],
+      "start_seconds": 37,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Jaden McDaniels on Rudy Gobert guarding Nikola Jokic: None of us can handle Jokic, so he is the only one that can. We trust him and we like our matchup.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert",
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "MIN",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels expresses his confidence in Rudy Gobert's ability to defend Nikola Jokic during the postgame interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jaden McDaniels",
+      "speakers": [
+        "Unidentified reporter",
+        "Jaden McDaniels"
+      ],
+      "timestamp": "00:49",
+      "summary_phrase": "Jaden McDaniels on maintaining defensive intensity for the next game",
+      "names_mentioned": [],
+      "excerpt": "just the same intensity on defense we started with and just, shoot, defense on top of defense",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You go back home now to face the same Denver team. What can you bring from tonight and apply to next game?"
+        },
+        {
+          "speaker": "Jaden McDaniels",
+          "text": "Just the same intensity on defense we started with and just, shoot, defense on top of defense, man. That's what, that's how we going to win, win our games, just playing defense and then playing the right way on offense."
+        }
+      ],
+      "start_seconds": 49,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jaden McDaniels on the defensive mindset heading into the rematch with Denver: Just the same intensity on defense we started with. That is how we are going to win our games.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels explains the defensive focus required for the upcoming rematch against the Denver Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "ycooIW3ARzw",
+  "url": "https://www.youtube.com/watch?v=ycooIW3ARzw",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-29T06:12:27Z",
+  "duration_seconds": 78,
+  "processed_at": "2026-12-29T06:35:09Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false
+}

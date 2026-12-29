@@ -70,7 +70,29 @@ From: [Tyler Herro Media Availability \| 12.28.26](https://www.youtube.com/watch
 
 <small>[Clip it](presserclips://clip?v=moiQaRwUdAA&t=87&q=3) · [Send to Slack](presserclips://clip?v=moiQaRwUdAA&t=87&q=3&slack=1)</small>
 
-**8. Dejounte Murray — "we got to understand and realize how to close basketball games out from top to bottom." — Dejounte Murray on the Suns' need to close out games better** [00:04](https://www.youtube.com/watch?v=eRDlciXQKmI&t=4s)
+**8. Miles Bridges — "I just got to be better in the fourth. Myself, I've been terrible in the fourth." — Miles Bridges on his recent struggles in the fourth quarter** [00:40](https://www.youtube.com/watch?v=ufiHDOkKWns&t=40s)
+
+Miles Bridges: "I just got to be better in the fourth. Myself, I've been terrible in the fourth, you know, the last two games. Dallas game I didn't score in the fourth, had some defensive relapses, and then today with the turnover that I had and the open shots that I missed and the easy hook, you know, I just got to be better in the fourth, and we got to do a better job of getting book the ball when he's hot and helping him stay hot."
+
+[https://www.youtube.com/watch?v=ufiHDOkKWns&t=40s](https://www.youtube.com/watch?v=ufiHDOkKWns&t=40s)
+
+From: [Miles Bridges Postgame Media Availability \| 12-28-26](https://www.youtube.com/watch?v=ufiHDOkKWns) · *Phoenix Suns*
+
+<small>[Clip it](presserclips://clip?v=ufiHDOkKWns&t=40&q=1) · [Send to Slack](presserclips://clip?v=ufiHDOkKWns&t=40&q=1&slack=1)</small>
+
+**9. Jaden McDaniels — "Rudy, Hall of Fame defender, you know, we just leave it up to him" — Jaden McDaniels on Rudy Gobert's defensive matchup against Nikola Jokic** [00:37](https://www.youtube.com/watch?v=ycooIW3ARzw&t=37s)
+
+**Unidentified reporter:** "What is your confidence level when you have Rudy going against Jokic?"
+
+**Jaden McDaniels:** "I mean, Rudy, Hall of Fame defender, you know, we just leave it up to him. None of us can handle Jokic, so he's the only one that can, and we trust him and we like our matchup and we like the battle that he can compete with."
+
+[https://www.youtube.com/watch?v=ycooIW3ARzw&t=37s](https://www.youtube.com/watch?v=ycooIW3ARzw&t=37s)
+
+From: [Jaden McDaniels Postgame Interview After Win Against Denver Nuggets \| 12.29.26](https://www.youtube.com/watch?v=ycooIW3ARzw) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=ycooIW3ARzw&t=37&q=2) · [Send to Slack](presserclips://clip?v=ycooIW3ARzw&t=37&q=2&slack=1)</small>
+
+**10. Dejounte Murray — "we got to understand and realize how to close basketball games out from top to bottom." — Dejounte Murray on the Suns' need to close out games better** [00:04](https://www.youtube.com/watch?v=eRDlciXQKmI&t=4s)
 
 **Unidentified reporter:** "The game got a little too close for comfort. What was the message being communicated to you guys down the stretch?"
 
@@ -82,7 +104,7 @@ From: [Dejounte Murray Postgame On-Court Interview after Suns win against Golden
 
 <small>[Clip it](presserclips://clip?v=eRDlciXQKmI&t=4&q=1) · [Send to Slack](presserclips://clip?v=eRDlciXQKmI&t=4&q=1&slack=1)</small>
 
-**9. Neemias Queta — "He wants me to communicate the same way I would with everybody else back home." — Neemias Queta on Joe Mazzulla's challenge to be more vocal** [03:11](https://www.youtube.com/watch?v=1vQUH3OsyeE&t=191s)
+**11. Neemias Queta — "He wants me to communicate the same way I would with everybody else back home." — Neemias Queta on Joe Mazzulla's challenge to be more vocal** [03:11](https://www.youtube.com/watch?v=1vQUH3OsyeE&t=191s)
 
 Neemias Queta: "Blunt and honest, just go out there and communicate, you know. He wants me to communicate the same way I would with everybody else back home, family, friends, and just go out there and be more vocal because he thinks I can, I can help. I think I've made progress in that area."
 
@@ -187,6 +209,34 @@ Jakob Poeltl: "We obviously we don't try to connect one with the other. You can'
 [https://www.youtube.com/watch?v=1xsEw_sB6CQ&t=182s](https://www.youtube.com/watch?v=1xsEw_sB6CQ&t=182s)
 
 <small>[Clip it](presserclips://clip?v=1xsEw_sB6CQ&t=182&q=5) · [Send to Slack](presserclips://clip?v=1xsEw_sB6CQ&t=182&q=5&slack=1)</small>
+
+---
+
+## LaMelo Ball Postgame Interview After Win Against Denver Nuggets | 12.29.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=3gEZJyVToC0](https://www.youtube.com/watch?v=3gEZJyVToC0)
+
+_Speakers identified: LaMelo Ball, Meghan McPeak_
+
+**1. LaMelo Ball — "we needed the whole team. We all been in the locker room saying we needed this dub." — LaMelo Ball on the importance of bench production in win** [00:00](https://www.youtube.com/watch?v=3gEZJyVToC0&t=0s)
+
+**Unidentified reporter:** "Melo, after a tough loss last night, you guys needed to bounce back. How huge was the bench in the way you guys were able to get things going to start the ball game?"
+
+**LaMelo Ball:** "It was big, for sure. We needed the whole team. We all been in the locker room saying we needed this dub. So, that's what we did, came out here and got the dub."
+
+[https://www.youtube.com/watch?v=3gEZJyVToC0&t=0s](https://www.youtube.com/watch?v=3gEZJyVToC0&t=0s)
+
+<small>[Clip it](presserclips://clip?v=3gEZJyVToC0&t=0&q=1) · [Send to Slack](presserclips://clip?v=3gEZJyVToC0&t=0&q=1&slack=1)</small>
+
+**2. LaMelo Ball — "The main thing tonight was just defense. We weren't really worried about offense." — LaMelo Ball emphasizes defensive focus as key to victory** [00:25](https://www.youtube.com/watch?v=3gEZJyVToC0&t=25s)
+
+**Meghan McPeak:** "When you guys look at a bounce-back game like this, you are limited with bodies and you have to do it on the road, just walk me through the mindset that you guys were necessary to try to close them out and get timely plays down the stretch."
+
+**LaMelo Ball:** "Pretty much just everybody stick together, we all we got. And the main thing tonight was just defense. That was what we were preaching the whole locker room. We weren't really worried about offense, everyone was just say defense, defense, defense. And we play defense, we going to win, and that's what happened."
+
+[https://www.youtube.com/watch?v=3gEZJyVToC0&t=25s](https://www.youtube.com/watch?v=3gEZJyVToC0&t=25s)
+
+<small>[Clip it](presserclips://clip?v=3gEZJyVToC0&t=25&q=2) · [Send to Slack](presserclips://clip?v=3gEZJyVToC0&t=25&q=2&slack=1)</small>
 
 ---
 
@@ -620,6 +670,70 @@ Paul George: "I tell him all the time, he does so much for us. Speaking about **
 
 ---
 
+## Head Coach Jordan Ott Postgame Media Availability | 12-28-26 — *Phoenix Suns*
+
+Source: [https://www.youtube.com/watch?v=kEN6BEO3WGc](https://www.youtube.com/watch?v=kEN6BEO3WGc)
+
+_Speakers identified: Jordan Ott_
+
+**1. Jordan Ott — "we can't give them layups. Layups in transition in the fourth quarter, free throws, it's hard to score" — Jordan Ott on Phoenix's fourth-quarter defensive lapses and transition defense** [00:11](https://www.youtube.com/watch?v=kEN6BEO3WGc&t=11s)
+
+Jordan Ott: "I thought we were really good in spurts. I thought our defense in the half court was really good, multiple spurts. And then in the fourth quarter, it's when they keep coming back in the game. We can't give them layups. Layups in transition in the fourth quarter, free throws, it's hard to score in the fourth quarter and we can't give them easy baskets."
+
+[https://www.youtube.com/watch?v=kEN6BEO3WGc&t=11s](https://www.youtube.com/watch?v=kEN6BEO3WGc&t=11s)
+
+<small>[Clip it](presserclips://clip?v=kEN6BEO3WGc&t=11&q=1) · [Send to Slack](presserclips://clip?v=kEN6BEO3WGc&t=11&q=1&slack=1)</small>
+
+**2. Jordan Ott — "I felt like he saved the day in the fourth when we were really struggling to score" — Jordan Ott on Dejounte Murray's growth and impact in the fourth quarter** [00:38](https://www.youtube.com/watch?v=kEN6BEO3WGc&t=38s)
+
+Jordan Ott: "I felt like he saved the day in the fourth when we were really struggling to score. His ability to get by the initial defender, especially with how they were playing, getting into the paint and making shots in the fourth was super helpful."
+
+[https://www.youtube.com/watch?v=kEN6BEO3WGc&t=38s](https://www.youtube.com/watch?v=kEN6BEO3WGc&t=38s)
+
+<small>[Clip it](presserclips://clip?v=kEN6BEO3WGc&t=38&q=2) · [Send to Slack](presserclips://clip?v=kEN6BEO3WGc&t=38&q=2&slack=1)</small>
+
+**3. Jordan Ott — "We're six and two. We're happy. You win six games in the NBA of eight, in a week" — Jordan Ott on the team's six-and-two record and managing player minutes** [01:47](https://www.youtube.com/watch?v=kEN6BEO3WGc&t=107s)
+
+Jordan Ott: "We're six and two. We're happy. You win six games in the NBA of eight, in a week, I'm not sure you pinpoint this one. The thing is you want to bank some minutes. It'd be nice to not play those guys, Booker played 39 minutes. That's the things that you miss out on. But we'll use this as a learning opportunity. It'll be great film tomorrow to watch. Some of these games into the fourth quarter we got to find a better way to not only score but not allow those transition buckets."
+
+[https://www.youtube.com/watch?v=kEN6BEO3WGc&t=107s](https://www.youtube.com/watch?v=kEN6BEO3WGc&t=107s)
+
+<small>[Clip it](presserclips://clip?v=kEN6BEO3WGc&t=107&q=3) · [Send to Slack](presserclips://clip?v=kEN6BEO3WGc&t=107&q=3&slack=1)</small>
+
+**4. Jordan Ott — "I thought Ryan was fantastic tonight, even when you try to go a little smaller in the fourth" — Jordan Ott on Ryan Dunn's performance and the bench's struggles** [02:27](https://www.youtube.com/watch?v=kEN6BEO3WGc&t=147s)
+
+Jordan Ott: "I thought Ryan was fantastic tonight, even when you try to go a little smaller in the fourth his ability to go rebound. He's always making the hustle plays. You know, our bench wasn't great tonight. And our bench has been really good all season. So, have a lot of confidence in our bench being that group to really take us to the next level and they didn't. And I think some of that was missed shots but some of it was we can't give them layups. I felt like that just over time our process wasn't perfect with that second unit that we'll take a look at."
+
+[https://www.youtube.com/watch?v=kEN6BEO3WGc&t=147s](https://www.youtube.com/watch?v=kEN6BEO3WGc&t=147s)
+
+<small>[Clip it](presserclips://clip?v=kEN6BEO3WGc&t=147&q=4) · [Send to Slack](presserclips://clip?v=kEN6BEO3WGc&t=147&q=4&slack=1)</small>
+
+**5. Jordan Ott — "he's been solid and consistent and impactful. Early in the season you could feel it right away" — Jordan Ott on the consistent growth and impact of Ryan Dunn** [03:23](https://www.youtube.com/watch?v=kEN6BEO3WGc&t=203s)
+
+Jordan Ott: "It's really been all year. In the minutes that he's played, he's been really good. He's been solid and consistent and impactful. Early in the season you could feel it right away. He's taking a step. He took a step over the summer, taking a step you could feel it in the fall and now he's doing it in a starting role. He's just more solid defensively, offensively. He just connects, he's making simpler plays. We're really happy with his progress and we think there's other levels in that with him because of his athleticism and his just innate ability to come up with a loose ball or an offensive rebound."
+
+[https://www.youtube.com/watch?v=kEN6BEO3WGc&t=203s](https://www.youtube.com/watch?v=kEN6BEO3WGc&t=203s)
+
+<small>[Clip it](presserclips://clip?v=kEN6BEO3WGc&t=203&q=5) · [Send to Slack](presserclips://clip?v=kEN6BEO3WGc&t=203&q=5&slack=1)</small>
+
+**6. Jordan Ott — "we need to still find him shots. I think we can't allow the defense to take him away" — Jordan Ott on spacing and finding shots for Devin Booker** [04:22](https://www.youtube.com/watch?v=kEN6BEO3WGc&t=262s)
+
+Jordan Ott: "We've overall our hit spacing has been pretty good. We just got to see like not we need to still find him shots. I think we can't allow the defense to take him away like that. But he always makes the right play and I think in some of that where our spacing could be better to better position him to go ahead and get the shot. I think that's something we'll take a look at."
+
+[https://www.youtube.com/watch?v=kEN6BEO3WGc&t=262s](https://www.youtube.com/watch?v=kEN6BEO3WGc&t=262s)
+
+<small>[Clip it](presserclips://clip?v=kEN6BEO3WGc&t=262&q=6) · [Send to Slack](presserclips://clip?v=kEN6BEO3WGc&t=262&q=6&slack=1)</small>
+
+**7. Jordan Ott — "ultimate team player wants to be out there. Him sitting out is not who he wants to be" — Jordan Ott on Collin Gillespie's toughness and team-first mentality** [04:58](https://www.youtube.com/watch?v=kEN6BEO3WGc&t=298s)
+
+Jordan Ott: "Ultimate team player wants to be out there. Him sitting out is not who he wants to be. And I, you know, both of them look bad and then we needed them in the game there and he's always willing to go in. Yeah, ultimate team guy, love him, warrior, super competitive, makes all the winning plays, plays through injuries, exactly what we want."
+
+[https://www.youtube.com/watch?v=kEN6BEO3WGc&t=298s](https://www.youtube.com/watch?v=kEN6BEO3WGc&t=298s)
+
+<small>[Clip it](presserclips://clip?v=kEN6BEO3WGc&t=298&q=7) · [Send to Slack](presserclips://clip?v=kEN6BEO3WGc&t=298&q=7&slack=1)</small>
+
+---
+
 ## Tyler Herro Media Availability | 12.28.26 — *Milwaukee Bucks*
 
 Source: [https://www.youtube.com/watch?v=moiQaRwUdAA](https://www.youtube.com/watch?v=moiQaRwUdAA)
@@ -859,3 +973,121 @@ RJ Barrett: "Got to watch film all the time. Got to watch film, and I am feeling
 [https://www.youtube.com/watch?v=tzEjuC5co5Y&t=232s](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=232s)
 
 <small>[Clip it](presserclips://clip?v=tzEjuC5co5Y&t=232&q=10) · [Send to Slack](presserclips://clip?v=tzEjuC5co5Y&t=232&q=10&slack=1)</small>
+
+---
+
+## Miles Bridges Postgame Media Availability | 12-28-26 — *Phoenix Suns*
+
+Source: [https://www.youtube.com/watch?v=ufiHDOkKWns](https://www.youtube.com/watch?v=ufiHDOkKWns)
+
+_Speakers identified: Miles Bridges_
+
+**1. Miles Bridges — "I just got to be better in the fourth. Myself, I've been terrible in the fourth." — Miles Bridges on his recent struggles in the fourth quarter** [00:40](https://www.youtube.com/watch?v=ufiHDOkKWns&t=40s)
+
+Miles Bridges: "I just got to be better in the fourth. Myself, I've been terrible in the fourth, you know, the last two games. Dallas game I didn't score in the fourth, had some defensive relapses, and then today with the turnover that I had and the open shots that I missed and the easy hook, you know, I just got to be better in the fourth, and we got to do a better job of getting book the ball when he's hot and helping him stay hot."
+
+[https://www.youtube.com/watch?v=ufiHDOkKWns&t=40s](https://www.youtube.com/watch?v=ufiHDOkKWns&t=40s)
+
+<small>[Clip it](presserclips://clip?v=ufiHDOkKWns&t=40&q=1) · [Send to Slack](presserclips://clip?v=ufiHDOkKWns&t=40&q=1&slack=1)</small>
+
+**2. Miles Bridges — "When a team is making shots and you're missing shots, turning the ball over, it's hard to keep focus." — Miles Bridges on maintaining mental focus during opponent runs** [01:16](https://www.youtube.com/watch?v=ufiHDOkKWns&t=76s)
+
+Miles Bridges: "When a team is making shots and you're missing shots, turning the ball over, it's hard to keep mental focus, but you know, that's what we did at the end of this game. You can't take any team for granted, you know. They didn't have any **Stephen Curry**, any **Draymond Green**, any **Melton**, but you know, guys are still NBA players, so we still have to play them like that. A win is a win, but we for sure got a lot of film to watch tomorrow."
+
+[https://www.youtube.com/watch?v=ufiHDOkKWns&t=76s](https://www.youtube.com/watch?v=ufiHDOkKWns&t=76s)
+
+<small>[Clip it](presserclips://clip?v=ufiHDOkKWns&t=76&q=2) · [Send to Slack](presserclips://clip?v=ufiHDOkKWns&t=76&q=2&slack=1)</small>
+
+**3. Miles Bridges — "Me and Ryan going to be going at it a lot this year with the dunks." — Miles Bridges on his dunk competition with teammate** [01:49](https://www.youtube.com/watch?v=ufiHDOkKWns&t=109s)
+
+Miles Bridges: "His was for sure better because he definitely climbed somebody and mine was off a lob, so his was straight up. But you know, me and Ryan going to be going at it a lot this year with the dunks, and that we just got to stay aggressive and stay on that rim."
+
+[https://www.youtube.com/watch?v=ufiHDOkKWns&t=109s](https://www.youtube.com/watch?v=ufiHDOkKWns&t=109s)
+
+<small>[Clip it](presserclips://clip?v=ufiHDOkKWns&t=109&q=3) · [Send to Slack](presserclips://clip?v=ufiHDOkKWns&t=109&q=3&slack=1)</small>
+
+**4. Miles Bridges — "The Suns' basketball is defense to offense." — Miles Bridges on the Suns' defensive-first identity** [02:18](https://www.youtube.com/watch?v=ufiHDOkKWns&t=138s)
+
+Miles Bridges: "The Suns' basketball is defense to offense, and if we play like that, then we're going to be a hard team to beat. So as long as we continue to get stops and get out in transition, like I said, we'll be a tough team to beat."
+
+[https://www.youtube.com/watch?v=ufiHDOkKWns&t=138s](https://www.youtube.com/watch?v=ufiHDOkKWns&t=138s)
+
+<small>[Clip it](presserclips://clip?v=ufiHDOkKWns&t=138&q=4) · [Send to Slack](presserclips://clip?v=ufiHDOkKWns&t=138&q=4&slack=1)</small>
+
+**5. Miles Bridges — "I'm definitely getting comfortable within the offense, just finding my shots, getting to the free throw line." — Miles Bridges on his comfort level attacking the rim** [02:44](https://www.youtube.com/watch?v=ufiHDOkKWns&t=164s)
+
+Miles Bridges: "I'm definitely getting comfortable within the offense, just finding my shots, getting to the free throw line is big for me too, and just playing off of **Book**'s gravity. I want to be able to attack, get to the rim, get some easy ones, and that's what I've been doing."
+
+[https://www.youtube.com/watch?v=ufiHDOkKWns&t=164s](https://www.youtube.com/watch?v=ufiHDOkKWns&t=164s)
+
+<small>[Clip it](presserclips://clip?v=ufiHDOkKWns&t=164&q=5) · [Send to Slack](presserclips://clip?v=ufiHDOkKWns&t=164&q=5&slack=1)</small>
+
+**6. Miles Bridges — "I just wanted to attack the glass. The last few games I haven't been rebounding like I should." — Miles Bridges on his rebounding aggression** [03:08](https://www.youtube.com/watch?v=ufiHDOkKWns&t=188s)
+
+Miles Bridges: "I just wanted to attack the glass. The last few games I haven't been rebounding like I should, so I wanted to get on the offensive and defensive glass today. And then like I said, I want to get some easy buckets because last game I didn't have any free throws, and in this game I was trying to assert my dominance and get to the rim."
+
+[https://www.youtube.com/watch?v=ufiHDOkKWns&t=188s](https://www.youtube.com/watch?v=ufiHDOkKWns&t=188s)
+
+<small>[Clip it](presserclips://clip?v=ufiHDOkKWns&t=188&q=6) · [Send to Slack](presserclips://clip?v=ufiHDOkKWns&t=188&q=6&slack=1)</small>
+
+**7. Miles Bridges — "He just has a calm vet presence to him." — Miles Bridges on Dejounte Murray's late-game poise** [04:09](https://www.youtube.com/watch?v=ufiHDOkKWns&t=249s)
+
+Miles Bridges: "He just has a calm vet presence to him, getting to his spots, getting easy looks, making baskets when we need them, getting stops on defense. He's doing everything for us and I'm happy to see his progression of him coming back. He's going to be great for us down the road and he's showing it right now."
+
+[https://www.youtube.com/watch?v=ufiHDOkKWns&t=249s](https://www.youtube.com/watch?v=ufiHDOkKWns&t=249s)
+
+<small>[Clip it](presserclips://clip?v=ufiHDOkKWns&t=249&q=7) · [Send to Slack](presserclips://clip?v=ufiHDOkKWns&t=249&q=7&slack=1)</small>
+
+**8. Miles Bridges — "I see those young guys putting in work all the time, and it's starting to pay off." — Miles Bridges on the development of his younger teammates** [04:48](https://www.youtube.com/watch?v=ufiHDOkKWns&t=288s)
+
+Miles Bridges: "I see those young guys putting in work all the time, and it's starting to pay off and it's a beautiful thing to see. And I'm happy for them and they're going to continue to get better and be a huge impact for this team."
+
+[https://www.youtube.com/watch?v=ufiHDOkKWns&t=288s](https://www.youtube.com/watch?v=ufiHDOkKWns&t=288s)
+
+<small>[Clip it](presserclips://clip?v=ufiHDOkKWns&t=288&q=8) · [Send to Slack](presserclips://clip?v=ufiHDOkKWns&t=288&q=8&slack=1)</small>
+
+**9. Miles Bridges — "We got really comfortable, and we were relying on our offense rather than continuing to get stops." — Miles Bridges on the team's third-quarter defensive lapse** [05:20](https://www.youtube.com/watch?v=ufiHDOkKWns&t=320s)
+
+Miles Bridges: "We got really comfortable, and we were relying on our offense rather than continuing to get stops, rebounding, and running. Like I said, I've been preaching this the whole year, we've got to be a defensive team this year, got to be a disruptive team, rebounding team, and we got to get out and run if we want to be any good."
+
+[https://www.youtube.com/watch?v=ufiHDOkKWns&t=320s](https://www.youtube.com/watch?v=ufiHDOkKWns&t=320s)
+
+<small>[Clip it](presserclips://clip?v=ufiHDOkKWns&t=320&q=9) · [Send to Slack](presserclips://clip?v=ufiHDOkKWns&t=320&q=9&slack=1)</small>
+
+---
+
+## Jaden McDaniels Postgame Interview After Win Against Denver Nuggets | 12.29.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=ycooIW3ARzw](https://www.youtube.com/watch?v=ycooIW3ARzw)
+
+_Speakers identified: Grant, Jaden McDaniels_
+
+**1. Jaden McDaniels — "just that's being a team, staying together, playing the right way and just knowing that we got to win" — Jaden McDaniels on the Timberwolves' team-first approach to winning** [00:00](https://www.youtube.com/watch?v=ycooIW3ARzw&t=0s)
+
+**Grant:** "Jaden, you're on a tough back-to-back, you're short-handed, and you pull out a big-time win. Tell me what it took to get it done."
+
+**Jaden McDaniels:** "Just that's being a team, staying together, playing the right way and just knowing that we got to win, win all the rest of these games."
+
+[https://www.youtube.com/watch?v=ycooIW3ARzw&t=0s](https://www.youtube.com/watch?v=ycooIW3ARzw&t=0s)
+
+<small>[Clip it](presserclips://clip?v=ycooIW3ARzw&t=0&q=1) · [Send to Slack](presserclips://clip?v=ycooIW3ARzw&t=0&q=1&slack=1)</small>
+
+**2. Jaden McDaniels — "Rudy, Hall of Fame defender, you know, we just leave it up to him" — Jaden McDaniels on Rudy Gobert's defensive matchup against Nikola Jokic** [00:37](https://www.youtube.com/watch?v=ycooIW3ARzw&t=37s)
+
+**Unidentified reporter:** "What is your confidence level when you have Rudy going against Jokic?"
+
+**Jaden McDaniels:** "I mean, Rudy, Hall of Fame defender, you know, we just leave it up to him. None of us can handle Jokic, so he's the only one that can, and we trust him and we like our matchup and we like the battle that he can compete with."
+
+[https://www.youtube.com/watch?v=ycooIW3ARzw&t=37s](https://www.youtube.com/watch?v=ycooIW3ARzw&t=37s)
+
+<small>[Clip it](presserclips://clip?v=ycooIW3ARzw&t=37&q=2) · [Send to Slack](presserclips://clip?v=ycooIW3ARzw&t=37&q=2&slack=1)</small>
+
+**3. Jaden McDaniels — "just the same intensity on defense we started with and just, shoot, defense on top of defense" — Jaden McDaniels on maintaining defensive intensity for the next game** [00:49](https://www.youtube.com/watch?v=ycooIW3ARzw&t=49s)
+
+**Unidentified reporter:** "You go back home now to face the same Denver team. What can you bring from tonight and apply to next game?"
+
+**Jaden McDaniels:** "Just the same intensity on defense we started with and just, shoot, defense on top of defense, man. That's what, that's how we going to win, win our games, just playing defense and then playing the right way on offense."
+
+[https://www.youtube.com/watch?v=ycooIW3ARzw&t=49s](https://www.youtube.com/watch?v=ycooIW3ARzw&t=49s)
+
+<small>[Clip it](presserclips://clip?v=ycooIW3ARzw&t=49&q=3) · [Send to Slack](presserclips://clip?v=ycooIW3ARzw&t=49&q=3&slack=1)</small>

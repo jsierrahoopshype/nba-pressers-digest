@@ -1,0 +1,102 @@
+{
+  "video_title": "LaMelo Ball Postgame Interview After Win Against Denver Nuggets | 12.29.26",
+  "speakers_seen": [
+    "LaMelo Ball",
+    "Meghan McPeak"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "LaMelo Ball",
+      "speakers": [
+        "Unidentified reporter",
+        "LaMelo Ball"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "LaMelo Ball on the importance of bench production in win",
+      "names_mentioned": [],
+      "excerpt": "we needed the whole team. We all been in the locker room saying we needed this dub.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Melo, after a tough loss last night, you guys needed to bounce back. How huge was the bench in the way you guys were able to get things going to start the ball game?"
+        },
+        {
+          "speaker": "LaMelo Ball",
+          "text": "It was big, for sure. We needed the whole team. We all been in the locker room saying we needed this dub. So, that's what we did, came out here and got the dub."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 26,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "LaMelo Ball on the bench contribution in tonight's win over Denver: We needed the whole team. We all been in the locker room saying we needed this dub. So that is what we did.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball discusses the importance of bench production in the team's victory against the Denver Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "LaMelo Ball",
+      "speakers": [
+        "Meghan McPeak",
+        "LaMelo Ball"
+      ],
+      "timestamp": "00:25",
+      "summary_phrase": "LaMelo Ball emphasizes defensive focus as key to victory",
+      "names_mentioned": [],
+      "excerpt": "The main thing tonight was just defense. We weren't really worried about offense.",
+      "text_blocks": [
+        {
+          "speaker": "Meghan McPeak",
+          "text": "When you guys look at a bounce-back game like this, you are limited with bodies and you have to do it on the road, just walk me through the mindset that you guys were necessary to try to close them out and get timely plays down the stretch."
+        },
+        {
+          "speaker": "LaMelo Ball",
+          "text": "Pretty much just everybody stick together, we all we got. And the main thing tonight was just defense. That was what we were preaching the whole locker room. We weren't really worried about offense, everyone was just say defense, defense, defense. And we play defense, we going to win, and that's what happened."
+        }
+      ],
+      "start_seconds": 25,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "LaMelo Ball says the defensive focus was the difference for the team tonight: The main thing tonight was just defense. We were not really worried about offense, everyone was just saying defense, defense, defense.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball explains that the team's defensive focus was the primary factor in securing the win on the road.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "3gEZJyVToC0",
+  "url": "https://www.youtube.com/watch?v=3gEZJyVToC0",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-29T06:17:14Z",
+  "duration_seconds": 67,
+  "processed_at": "2026-12-29T06:34:59Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false
+}
