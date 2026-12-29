@@ -2963,6 +2963,22 @@
   }
  },
  "pending": {
+  "DZgy5y1MjJ0": {
+   "channel": "Cleveland Cavaliers",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-29",
+   "is_one_off": false,
+   "queued_at": "2026-12-29T04:11:56Z",
+   "run_id": "2026-12-29-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-29",
+   "speaker": "Kenny Atkinson",
+   "title": "Cavs at Celtics | Kenny Atkinson Post Game | 12.28.2026",
+   "top_quote": "They kind of imposed their will on what they do, shoot a ton of threes. They made a lot obviously and then when they missed, they were getting the offensive rebound. They are in the 99th percentile of offensive rebound percentage, so it's tough to win on the road like that.",
+   "video_id": "DZgy5y1MjJ0"
+  },
   "Du89my6sqO0": {
    "channel": "Boston Celtics",
    "clip_count": 7,

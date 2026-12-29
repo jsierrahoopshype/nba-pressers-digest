@@ -1,0 +1,144 @@
+{
+  "video_title": "Cavs at Celtics | Kenny Atkinson Post Game | 12.28.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:09",
+      "summary_phrase": "Kenny Atkinson on Celtics' offensive rebounding and three-point shooting",
+      "names_mentioned": [],
+      "excerpt": "They kind of imposed their will on what they do, shoot a ton of threes.",
+      "quote": "They kind of imposed their will on what they do, shoot a ton of threes. They made a lot obviously and then when they missed, they were getting the offensive rebound. They are in the 99th percentile of offensive rebound percentage, so it's tough to win on the road like that.",
+      "verbatim_original_language": "",
+      "start_seconds": 9,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson on the Celtics offensive rebounding: They kind of imposed their will on what they do, shoot a ton of threes. They made a lot obviously and then when they missed, they were getting the offensive rebound.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the challenges of defending the Celtics' offensive rebounding and three-point shooting during his post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:06",
+      "summary_phrase": "Kenny Atkinson on the deflating impact of giving up offensive rebounds",
+      "names_mentioned": [],
+      "excerpt": "There is definitely a deflating feeling when that happens, no doubt about it.",
+      "quote": "That's part of the strategy. Teams that offensive rebound, it is deflating, especially when they get multiple ones and multiple bites at the apple. Then they hit a three, there is definitely a deflating feeling when that happens, no doubt about it.",
+      "verbatim_original_language": "",
+      "start_seconds": 66,
+      "end_seconds": 82,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson admits the Celtics rebounding strategy is tough to handle: Teams that offensive rebound, it is deflating, especially when they get multiple ones and multiple bites at the apple. Then they hit a three.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson explains how giving up offensive rebounds and subsequent three-pointers impacts the team's morale during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:38",
+      "summary_phrase": "Kenny Atkinson on the decision to play Tyrese",
+      "names_mentioned": [
+        "Tyrese"
+      ],
+      "excerpt": "He has been really good in practice and stay ready group, wanted to give him a shot.",
+      "quote": "He has been really good in practice and stay ready group, wanted to give him a shot tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 98,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson on why Tyrese got minutes tonight: He has been really good in practice and stay ready group, wanted to give him a shot tonight.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyrese"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson explains his reasoning for giving Tyrese playing time during the game against the Celtics.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:15",
+      "summary_phrase": "Kenny Atkinson on defensive performance and rebounding struggles",
+      "names_mentioned": [
+        "Chris"
+      ],
+      "excerpt": "I think their offensive rebounding opened up the floodgates.",
+      "quote": "It was good for stretches. I think their offensive rebounding opened up the floodgates. It's really hard to defend after an offensive rebound, they get the kick-outs. Like Chris said, that was deflating. Our initial mentality, our initial defense was good a lot of the times, just couldn't come up with the boards.",
+      "verbatim_original_language": "",
+      "start_seconds": 135,
+      "end_seconds": 155,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson on the Cavs defensive struggles: I think their offensive rebounding opened up the floodgates. It is really hard to defend after an offensive rebound, they get the kick-outs.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson evaluates the team's defensive performance and highlights the difficulty of rebounding against the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "DZgy5y1MjJ0",
+  "url": "https://www.youtube.com/watch?v=DZgy5y1MjJ0",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-29T04:09:53Z",
+  "duration_seconds": 176,
+  "processed_at": "2026-12-29T04:11:55Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false
+}
