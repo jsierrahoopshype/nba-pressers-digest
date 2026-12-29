@@ -16,17 +16,7 @@ From: [Chris Finch Pregame Interview With Alan Horton \| 12.28.26](https://www.y
 
 <small>[Clip it](presserclips://clip?v=GtDawgHCbJA&t=117&q=3) · [Send to Slack](presserclips://clip?v=GtDawgHCbJA&t=117&q=3&slack=1)</small>
 
-**2. Michael Malone — "I'll find out tomorrow. It would be, it's a lot of guys out the same spot obviously" — Michael Malone on Aaron Gordon's injury status** [08:23](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=503s)
-
-Michael Malone: "Yeah, I'll find out tomorrow. It would be, it's a lot of guys out the same spot obviously. Hoping for the best, you know, it's one of those, he's had some of these injuries, you know, over the years, but nothing very serious. But **Steve** said we'd know tomorrow and we can go from there. But if he's out, you know, there's other guys that can step up and play. I know that TB's close, I know Spencer's close, obviously with Rui, hopefully coming back for the next one. So you have some depth coming back, and if they're not back, we just have to make do with who we have."
-
-[https://www.youtube.com/watch?v=oMbrMB7mZHE&t=503s](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=503s)
-
-From: [Full Denver Nuggets Postgame Media Availability vs. MIN🎙](https://www.youtube.com/watch?v=oMbrMB7mZHE) · *Denver Nuggets*
-
-<small>[Clip it](presserclips://clip?v=oMbrMB7mZHE&t=503&q=5) · [Send to Slack](presserclips://clip?v=oMbrMB7mZHE&t=503&q=5&slack=1)</small>
-
-**3. Jakob Poeltl — "he's really annoying to to play against because he's really strong, he's fast, and he's got good hands" — Jakob Poeltl on the difficulty of playing against Zion Williamson** [01:24](https://www.youtube.com/watch?v=1xsEw_sB6CQ&t=84s)
+**2. Jakob Poeltl — "he's really annoying to to play against because he's really strong, he's fast, and he's got good hands" — Jakob Poeltl on the difficulty of playing against Zion Williamson** [01:24](https://www.youtube.com/watch?v=1xsEw_sB6CQ&t=84s)
 
 Jakob Poeltl: "I know from practice and training camp and all that that it's tough. He's really annoying to play against because he's really strong, he's fast, and he's got good hands. He gets away with these little fouls, the little grabs, stuff like that. He makes every single thing out there, might just be the smallest action, makes it harder than it has to be. I know it's not fun to go up against."
 
@@ -36,7 +26,7 @@ From: [Jakob Poeltl \| Post Game vs. Pelicans \| December 28, 2026](https://www.
 
 <small>[Clip it](presserclips://clip?v=1xsEw_sB6CQ&t=84&q=3) · [Send to Slack](presserclips://clip?v=1xsEw_sB6CQ&t=84&q=3&slack=1)</small>
 
-**4. Rudy Gobert — "It felt great to finally hit one in an NBA game." — Rudy Gobert on finally hitting a three-pointer in an NBA game** [00:05](https://www.youtube.com/watch?v=exBU-boxQFI&t=5s)
+**3. Rudy Gobert — "It felt great to finally hit one in an NBA game." — Rudy Gobert on finally hitting a three-pointer in an NBA game** [00:05](https://www.youtube.com/watch?v=exBU-boxQFI&t=5s)
 
 Rudy Gobert: "I thought it was a three, but it felt great. It felt great to finally hit one in an NBA game. It's a shot that I work on every day, but hitting it in the game is cool."
 
@@ -46,7 +36,7 @@ From: [“We Had To Raise Our Level Vs Them.” \| Rudy Gobert Postgame Sound \|
 
 <small>[Clip it](presserclips://clip?v=exBU-boxQFI&t=5&q=1) · [Send to Slack](presserclips://clip?v=exBU-boxQFI&t=5&q=1&slack=1)</small>
 
-**5. Jamahl Mosley — "I thought they were extremely physical. I thought they got away with a lot of handiness on him." — Jamahl Mosley on the Raptors' physical defense against Zion Williamson** [03:30](https://www.youtube.com/watch?v=HjHtPJrFlpk&t=210s)
+**4. Jamahl Mosley — "I thought they were extremely physical. I thought they got away with a lot of handiness on him." — Jamahl Mosley on the Raptors' physical defense against Zion Williamson** [03:30](https://www.youtube.com/watch?v=HjHtPJrFlpk&t=210s)
 
 Jamahl Mosley: "I thought they were extremely physical. I thought they got away with a lot of handiness on him, being able to deny his catches and grab and hold and the moment that we were able to do that it became a foul. So I just think, yes, he has size and he has stature in what he is able to do, but I don't think it's in the same right that you can grab and hold and it's not impacting because he is physically stronger than most people. Those are still situations where he should get calls in those regards."
 
@@ -56,7 +46,7 @@ From: [Jamahl Mosley \| Pelicans vs. Raptors Postgame Interview 12/28/26](https:
 
 <small>[Clip it](presserclips://clip?v=HjHtPJrFlpk&t=210&q=6) · [Send to Slack](presserclips://clip?v=HjHtPJrFlpk&t=210&q=6&slack=1)</small>
 
-**6. RJ Barrett — "I was definitely pressing a little bit, especially when Scottie goes out." — RJ Barrett on managing pressure after Scottie Barnes' injury** [00:56](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=56s)
+**5. RJ Barrett — "I was definitely pressing a little bit, especially when Scottie goes out." — RJ Barrett on managing pressure after Scottie Barnes' injury** [00:56](https://www.youtube.com/watch?v=tzEjuC5co5Y&t=56s)
 
 RJ Barrett: "I think when I came back, I was definitely pressing a little bit, especially when Scottie goes out. But I am a little settled in now, so I am okay."
 
@@ -66,7 +56,7 @@ From: [RJ Barrett \| Post Game vs. Pelicans \| December 28, 2026](https://www.yo
 
 <small>[Clip it](presserclips://clip?v=tzEjuC5co5Y&t=56&q=3) · [Send to Slack](presserclips://clip?v=tzEjuC5co5Y&t=56&q=3&slack=1)</small>
 
-**7. Payton Pritchard — "we are not going to sit here and thinking we are hot shit now." — Payton Pritchard on maintaining process despite the win streak** [02:47](https://www.youtube.com/watch?v=fy4yoUS53WE&t=167s)
+**6. Payton Pritchard — "we are not going to sit here and thinking we are hot shit now." — Payton Pritchard on maintaining process despite the win streak** [02:47](https://www.youtube.com/watch?v=fy4yoUS53WE&t=167s)
 
 Payton Pritchard: "You learn when you win, you learn when you lose, and you keep going. But no, we are not going to sit here and thinking we are hot shit now. We got to keep getting better, find new ways to make a little bit of a run, get better offensively, defensively. How do we take away the other team's best players and make it tough even harder?"
 
@@ -74,7 +64,7 @@ Payton Pritchard: "You learn when you win, you learn when you lose, and you keep
 
 From: [Payton Pritchard REACTS to 28-Point Outburst Against Cavaliers \| Celtics vs Cavaliers Postgame](https://www.youtube.com/watch?v=fy4yoUS53WE) · *Boston Celtics*
 
-**8. Paul George — "he told me I need you to be the best player on the floor right now" — Paul George on Joe Mazzulla's challenge to be the best player** [04:16](https://www.youtube.com/watch?v=g634S1XKgKY&t=256s)
+**7. Paul George — "he told me I need you to be the best player on the floor right now" — Paul George on Joe Mazzulla's challenge to be the best player** [04:16](https://www.youtube.com/watch?v=g634S1XKgKY&t=256s)
 
 Paul George: "Joe is on the bench and he told me, I need you to be the best player on the floor right now. And so I took that. I wanted to get rebounds, I wanted to get stops, deflections, make shots down the stretch. I really took that to heart for Joe to come down and it was almost like I need you and we need you to kind of put your stamp on this game and solidify it."
 
@@ -82,7 +72,7 @@ Paul George: "Joe is on the bench and he told me, I need you to be the best play
 
 From: [Paul George on All-Star Potential: "It'll Be GREAT" \| Celtics vs Cavaliers Postgame](https://www.youtube.com/watch?v=g634S1XKgKY) · *Boston Celtics*
 
-**9. Tyler Herro — "I had a lower back injury. It was something that happened game day. I was going to play" — Tyler Herro on his lower back injury and recovery process** [01:27](https://www.youtube.com/watch?v=moiQaRwUdAA&t=87s)
+**8. Tyler Herro — "I had a lower back injury. It was something that happened game day. I was going to play" — Tyler Herro on his lower back injury and recovery process** [01:27](https://www.youtube.com/watch?v=moiQaRwUdAA&t=87s)
 
 Tyler Herro: "I was in a way room, I had a lower back injury. It was something that happened game day. I was going to play against Golden State and then I work out before the game and I tweaked my back in the weight room. I had surgery over the summer, so sometimes it just gets a little sore, but it's nothing that major."
 
@@ -92,7 +82,7 @@ From: [Tyler Herro Media Availability \| 12.28.26](https://www.youtube.com/watch
 
 <small>[Clip it](presserclips://clip?v=moiQaRwUdAA&t=87&q=3) · [Send to Slack](presserclips://clip?v=moiQaRwUdAA&t=87&q=3&slack=1)</small>
 
-**10. Miles Bridges — "I just got to be better in the fourth. I've been terrible in the fourth" — Miles Bridges on his recent fourth-quarter performance struggles** [00:40](https://www.youtube.com/watch?v=ufiHDOkKWns&t=40s)
+**9. Miles Bridges — "I just got to be better in the fourth. I've been terrible in the fourth" — Miles Bridges on his recent fourth-quarter performance struggles** [00:40](https://www.youtube.com/watch?v=ufiHDOkKWns&t=40s)
 
 Miles Bridges: "I just got to be better in the fourth. I've been terrible in the fourth, you know, the last two games. Dallas game I didn't score in the fourth, had some defensive relapses, and then today with the turnover that I had and the open shots that I missed and the easy hook. I just got to be better in the fourth, and we got to do a better job of getting Book the ball when he's hot and helping him stay hot."
 
@@ -102,7 +92,7 @@ From: [Miles Bridges Postgame Media Availability \| 12-28-26](https://www.youtub
 
 <small>[Clip it](presserclips://clip?v=ufiHDOkKWns&t=40&q=1) · [Send to Slack](presserclips://clip?v=ufiHDOkKWns&t=40&q=1&slack=1)</small>
 
-**11. Jaden McDaniels — "Rudy, Hall of Fame defender, you know, we just leave it up to him" — Jaden McDaniels on Rudy Gobert's defensive assignment against Nikola Jokic** [00:37](https://www.youtube.com/watch?v=ycooIW3ARzw&t=37s)
+**10. Jaden McDaniels — "Rudy, Hall of Fame defender, you know, we just leave it up to him" — Jaden McDaniels on Rudy Gobert's defensive assignment against Nikola Jokic** [00:37](https://www.youtube.com/watch?v=ycooIW3ARzw&t=37s)
 
 **Unidentified reporter:** "What is your confidence level when you have Rudy going against Jokic?"
 
