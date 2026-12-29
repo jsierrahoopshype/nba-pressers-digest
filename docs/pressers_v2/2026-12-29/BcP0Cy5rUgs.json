@@ -1,0 +1,142 @@
+{
+  "video_title": "Jaime Jaquez Jr. Shootaround Media Availability | 12.29.26",
+  "speakers_seen": [
+    "Jaime Jaquez Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jaime Jaquez Jr.",
+      "timestamp": "00:24",
+      "summary_phrase": "Jaime Jaquez Jr. on the team's defensive shortcomings",
+      "names_mentioned": [],
+      "excerpt": "defensively we just got to get a lot better. Got to get a lot better protecting the paint.",
+      "quote": "You see a lot more when you're watching the game from the side sometimes than on the court. You can see a lot more. For us, I think defensively we just got to get a lot better. Got to get a lot better protecting the paint. Once we get stops, that really transitions to our best offense. We got to put a big emphasis on getting stops and rebounds and taking the ball to the other end.",
+      "text_blocks": [],
+      "start_seconds": 24,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jaime Jaquez Jr says the Bucks need to improve their defensive focus and paint protection to fuel their transition offense. He believes getting stops is the key to unlocking their best offensive rhythm.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Jaime Jaquez Jr. discusses the team's defensive performance and the need to improve paint protection during a media availability session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jaime Jaquez Jr.",
+      "timestamp": "00:58",
+      "summary_phrase": "Jaime Jaquez Jr. on defending Shai Gilgeous-Alexander",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "we did a really good job on him defending, showing him a crowd.",
+      "quote": "We did a really good job on him defending, showing him a crowd. We got to figure out a way to replicate that, not only tonight but for the rest of this year and the rest of the season. Once we get our defense right, I think we're going to be in a much better spot.",
+      "text_blocks": [],
+      "start_seconds": 58,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jaime Jaquez Jr says the team needs to replicate their defensive effort against Shai Gilgeous Alexander on a consistent basis for the rest of the season to put themselves in a better position.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "MIL",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jaime Jaquez Jr. reflects on the defensive strategy used to contain Shai Gilgeous-Alexander and the need for consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jaime Jaquez Jr.",
+      "timestamp": "01:29",
+      "summary_phrase": "Jaime Jaquez Jr. on the pain of synovitis",
+      "names_mentioned": [],
+      "excerpt": "it's this intense swelling within this joint line and especially within the ankle.",
+      "quote": "It's definitely uncomfortable. It's this intense swelling within this joint line and especially within the ankle. It can't really hold a lot of swelling, so when it gets in there, it becomes really, really uncomfortable. Sometimes it gets locked up, you can't even move it. Thankfully I'm past that phase of the inflammation and now I'm just getting it moving, getting it back, strengthening it, stuff like that. But very frustrating injury to go through.",
+      "text_blocks": [],
+      "start_seconds": 89,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 5,
+      "social_post": "Jaime Jaquez Jr describes the frustration of dealing with synovitis in his ankle saying it was so uncomfortable that it would get locked up and he could not even move it. He is now focused on strengthening and getting back to full mobility.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jaime Jaquez Jr. describes the physical symptoms and discomfort associated with his ankle synovitis injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jaime Jaquez Jr.",
+      "timestamp": "02:22",
+      "summary_phrase": "Jaime Jaquez Jr. on the mental toll of being injured",
+      "names_mentioned": [],
+      "excerpt": "no one really likes being out. It's kind of the worst thing possible.",
+      "quote": "No one really likes being out. It's kind of the worst thing possible. Some of these games were in close games and my mind just goes to if I was playing, I could have helped and maybe we could have got over that edge. It's frustrating, it's never a position that anyone wants to be in, but I just try to find grace and thanks that I got a great team and staff around me helping me get back.",
+      "text_blocks": [],
+      "start_seconds": 142,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Jaime Jaquez Jr opens up about the mental toll of being injured saying it is the worst thing possible to watch close games from the sidelines and feel like you could have helped the team get over the edge.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jaime Jaquez Jr. shares his personal feelings regarding the mental difficulty of being sidelined due to injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "BcP0Cy5rUgs",
+  "url": "https://www.youtube.com/watch?v=BcP0Cy5rUgs",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-29T18:31:07Z",
+  "duration_seconds": 187,
+  "processed_at": "2026-12-29T20:19:33Z",
+  "run_id": "2026-12-29T2018Z-20utc",
+  "is_one_off": false
+}

@@ -1,0 +1,268 @@
+{
+  "video_title": "Shootaround Media Availability with Micah Peavy and Nikola Topić | December 29, 2026 | OKC Thunder",
+  "speakers_seen": [
+    "Nick Gallo",
+    "Micah Peavy",
+    "Nikola Topić"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Peavy",
+      "speakers": [
+        "Nick Gallo",
+        "Micah Peavy"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Micah Peavy on the Thunder's focus on details and consistency",
+      "names_mentioned": [],
+      "excerpt": "it's a long season. There's ups and downs and yes we're on a three-win win streak, but it doesn't matter.",
+      "text_blocks": [
+        {
+          "speaker": "Nick Gallo",
+          "text": "What does it say about this team? You go three and zero, it's a really great stretch, and yet the focus is not pumping yourselves up, but it's like, let's hammer out the details."
+        },
+        {
+          "speaker": "Micah Peavy",
+          "text": "We all know it's a long season. There's ups and downs and yes we're on a three-win win streak, but it doesn't matter. Like I said, it's a long season, so we just got to keep stacking these wins and have a great season."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Peavy on the Thunder's current win streak and mentality: It is a long season and the focus remains on hammering out the details to keep stacking wins.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Micah Peavy discusses the team's mindset regarding consistency and focus during a long NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Peavy",
+      "speakers": [
+        "Unidentified reporter",
+        "Micah Peavy"
+      ],
+      "timestamp": "01:10",
+      "summary_phrase": "Micah Peavy on his mindset as the son of a basketball coach",
+      "names_mentioned": [],
+      "excerpt": "It's all about just taking each game like it's a championship, just stacking these possessions, making winning plays.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How familiar is that for you as the son of a basketball coach growing up, and how much is this message resonating from when you were a teenager?"
+        },
+        {
+          "speaker": "Micah Peavy",
+          "text": "Very familiar. It's all about just taking each game like it's a championship, just stacking these possessions, making winning plays."
+        }
+      ],
+      "start_seconds": 70,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Micah Peavy says his mindset as the son of a coach is to treat every game like a championship and focus on stacking possessions.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Micah Peavy reflects on how his background as a coach's son influences his approach to playing basketball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Peavy",
+      "speakers": [
+        "Unidentified reporter",
+        "Micah Peavy"
+      ],
+      "timestamp": "01:36",
+      "summary_phrase": "Micah Peavy on staying ready while coming off the bench",
+      "names_mentioned": [],
+      "excerpt": "It's really paying attention when you're on the bench. And then when a coach calls your name, you don't want to ask a lot of questions.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You've had an impact regardless of your role. How have you managed to stay ready so you don't have to get ready, regardless of what's asked of you?"
+        },
+        {
+          "speaker": "Micah Peavy",
+          "text": "It's really paying attention when you're on the bench. And then when a coach calls your name, you don't want to ask a lot of questions. I ask questions when guys come off the court, but I'm not trying to be in the game and not know what's going on. So just staying ready and doing everything it takes to win games."
+        }
+      ],
+      "start_seconds": 96,
+      "end_seconds": 131,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Peavy on his approach to coming off the bench: You have to pay attention while on the sidelines so that when your name is called you do not have to ask questions.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Micah Peavy explains his process for staying prepared and engaged while coming off the bench for the Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Nikola Topić",
+      "speakers": [
+        "Unidentified reporter",
+        "Nikola Topić"
+      ],
+      "timestamp": "03:27",
+      "summary_phrase": "Nikola Topić on the Thunder's defensive improvement and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "I feel like we're improving definitely. We're improving every day on both sides of the floor.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Defensively, where do you feel like the team is continuing to take strides as a group right now?"
+        },
+        {
+          "speaker": "Nikola Topić",
+          "text": "I feel like we're improving definitely. We're improving every day on both sides of the floor and you know, defense gives us wins and we saw that today's ago in Houston, so I think that's huge part of the game and we need to continue improving on that on that end."
+        }
+      ],
+      "start_seconds": 207,
+      "end_seconds": 234,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Nikola Topic says the Thunder are continuing to make strides defensively and emphasizes that defense is what gives them wins.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Nikola Topić discusses the team's recent defensive improvements and their importance in securing wins.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Nikola Topić",
+      "speakers": [
+        "Unidentified reporter",
+        "Nikola Topić"
+      ],
+      "timestamp": "04:10",
+      "summary_phrase": "Nikola Topić on his natural defensive instincts and anticipation",
+      "names_mentioned": [
+        "Mark"
+      ],
+      "excerpt": "I always try to be early to the spots as I could be. I don't have the physical attributes to block the shot.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Mark has really praised your instincts defensively and your understanding of where to be on the floor. How much of that is natural that you were born with versus that's been trained in you over the course of your pro career?"
+        },
+        {
+          "speaker": "Nikola Topić",
+          "text": "Yeah, I mean, I think it's pretty natural. I always try to be early to the spots as I could be. I don't have the physical attributes to block the shot or something like that, so I have to be there early against big mans and stuff like that, so faster guards. So I'm just going to say just like being early in in the positions."
+        }
+      ],
+      "start_seconds": 250,
+      "end_seconds": 291,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Nikola Topic on his defensive instincts: I do not have the physical attributes to block shots so I have to be early to the spots.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mark Daigneault"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Nikola Topić responds to praise from head coach Mark Daigneault regarding his natural defensive instincts and positioning.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Nikola Topić",
+      "speakers": [
+        "Unidentified reporter",
+        "Nikola Topić"
+      ],
+      "timestamp": "05:37",
+      "summary_phrase": "Nikola Topić on maintaining confidence when shots aren't falling",
+      "names_mentioned": [],
+      "excerpt": "Obviously we all been through ups and downs and I think you just got to stay consistent.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How difficult is it for a player to maintain that confidence and how impressive is it to see someone still keep that even when the shots aren't falling?"
+        },
+        {
+          "speaker": "Nikola Topić",
+          "text": "Obviously we all been through ups and downs and I think you just got to stay consistent and that's what he's doing and I think everybody's doing that. You know, it will show up eventually."
+        }
+      ],
+      "start_seconds": 337,
+      "end_seconds": 361,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nikola Topic on maintaining confidence when shots are not falling: You just have to stay consistent and it will show up eventually.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Nikola Topić explains the importance of maintaining confidence and consistency even when shots are not falling during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "RZpPXLny55M",
+  "url": "https://www.youtube.com/watch?v=RZpPXLny55M",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-29T18:16:38Z",
+  "duration_seconds": 471,
+  "processed_at": "2026-12-29T20:19:39Z",
+  "run_id": "2026-12-29T2018Z-20utc",
+  "is_one_off": false
+}

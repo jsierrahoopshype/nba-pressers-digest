@@ -1,0 +1,308 @@
+{
+  "video_title": "Cavs at Celtics | Peyton Watson & Evan Mobley Post Game | 12.28.2026",
+  "speakers_seen": [
+    "Peyton Watson",
+    "Evan Mobley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Peyton Watson",
+      "timestamp": "00:09",
+      "summary_phrase": "Peyton Watson on failing to capitalize on third quarter lead",
+      "names_mentioned": [],
+      "excerpt": "we had a chance to really capitalize down the stretch of the third quarter",
+      "quote": "We had a chance to really capitalize down the stretch of the third quarter, and there are a few plays that we needed to go our way to kind of extend that lead and give ourselves some cushion. I don't think that we were able to make those plays, so it was a close game to start the fourth, and they came out in the fourth fire hot. We changed our lineup up, and I think that those guys in the fourth quarter just came out swinging. They hit some tough shots too, they are a really, really good team. They are sitting where they are for a reason.",
+      "verbatim_original_language": "",
+      "start_seconds": 9,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Peyton Watson on the Cavs loss to the Celtics: We had a chance to capitalize down the stretch of the third quarter but we were not able to make those plays to extend the lead.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Peyton Watson discusses the team's failure to capitalize on a third-quarter lead against the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Peyton Watson",
+      "timestamp": "01:11",
+      "summary_phrase": "Peyton Watson on team continuity and finishing games",
+      "names_mentioned": [],
+      "excerpt": "we've built a little bit of continuity and we've just got to figure out how to finish",
+      "quote": "Some of those runs we were able to go on, the ability to get stops when it was necessary, the ability to score, I think that we really showed ourselves that we've built a little bit of continuity and we've just got to figure out how to finish those games against these tough opponents. Obviously, we are on the back end of a back-to-back, our starters played some pretty heavy minutes last night and legs get tired, but we can't make any excuses. Everybody in this league has to play 82 games, everybody has to withstand the challenge of back-to-backs.",
+      "verbatim_original_language": "",
+      "start_seconds": 71,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Peyton Watson on the back to back: We can not make any excuses. Everybody in this league has to play 82 games and everybody has to withstand the challenge of back to backs.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson reflects on team continuity and the challenges of playing on the second night of a back-to-back.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Peyton Watson",
+      "timestamp": "02:04",
+      "summary_phrase": "Peyton Watson on finding his rhythm and role",
+      "names_mentioned": [],
+      "excerpt": "learning where my looks are going to be, knowing that I could be opportunistic",
+      "quote": "Just learning that over this first however many games we played, this first half of season, just learning kind of where my looks are going to be, knowing that I could be opportunistic, knowing that I got to get on the glass, give myself as many opportunities as I can to have the ball in my hands. And then just knocking down the shots that I work on all the time. There are a lot of things that you can't control, but I just always try to control my energy, my effort, play good defense, rebound the ball and just do all the things that are conducive to winning.",
+      "verbatim_original_language": "",
+      "start_seconds": 124,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Peyton Watson on his role: I just always try to control my energy and my effort and do all the things that are conducive to winning.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson explains his process for finding his rhythm and role within the team's rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Peyton Watson",
+      "timestamp": "03:02",
+      "summary_phrase": "Peyton Watson on the team's offensive philosophy",
+      "names_mentioned": [],
+      "excerpt": "we're playing with a lot more pop offensively",
+      "quote": "In our culture and our philosophy and the way that we play the game, I think that we're playing with a lot more pop offensively. I feel like the ball is popping around and flying around more. Obviously, there are some things that we need to continue to work on and get better at as a group, but I think that everybody is confident. Everybody understands that we've put ourselves in a position where we have to dig ourselves out of a hole and we're all for the challenge. This is not a team full of quitters, this is a team full of guys who have played at the highest level for a really long time.",
+      "verbatim_original_language": "",
+      "start_seconds": 182,
+      "end_seconds": 227,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Peyton Watson on the team offense: I think that we are playing with a lot more pop offensively. I feel like the ball is popping around and flying around more.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson describes the team's offensive philosophy and the group's collective confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Peyton Watson",
+      "timestamp": "03:42",
+      "summary_phrase": "Peyton Watson on his evolving role and effort",
+      "names_mentioned": [],
+      "excerpt": "one thing that has to be a constant is my effort and my approach to the game",
+      "quote": "There's a noticeable difference. The thing is, in my role, every night is different, and I've come to understand that. My teammates know that, and that's something that the fans have to understand as well, is that on a night-to-night basis, one thing that has to be a constant is my effort and my approach to the game, and everything else will take care of itself. There are going to be some games where the ball is mine, it's touching my hands, there are going to be some games where it's not that way, but I've got to control my demeanor, my approach, and the positivity I instill within others on the team.",
+      "verbatim_original_language": "",
+      "start_seconds": 222,
+      "end_seconds": 265,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Peyton Watson on his evolving role: Every night is different and I have come to understand that. My teammates know that and that is something the fans have to understand as well.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson discusses how he manages his variable role and maintains consistent effort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Evan Mobley",
+      "timestamp": "05:05",
+      "summary_phrase": "Evan Mobley on the need to capitalize on leads",
+      "names_mentioned": [],
+      "excerpt": "in the third we're up and I think that's when we got to capitalize",
+      "quote": "In the third we're up and I think that's when we got to capitalize and go up even more. That's what we're trying to do, but things don't always go your way, and then the fourth they came out hot and we got to be better in those situations where it's the fourth quarter. We got to hit first, you know, I think they hit first and from there it was kind of their game in their home as well. Those things play into their hand and so being a way team we got to be able to hit first.",
+      "verbatim_original_language": "",
+      "start_seconds": 305,
+      "end_seconds": 343,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Evan Mobley on the loss to Boston: We got to hit first. I think they hit first and from there it was kind of their game in their home as well.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Evan Mobley reacts to the team's inability to maintain their lead against the Celtics in the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Evan Mobley",
+      "timestamp": "05:40",
+      "summary_phrase": "Evan Mobley on team direction and cleaning up lapses",
+      "names_mentioned": [],
+      "excerpt": "we're still trending in the right directions",
+      "quote": "We're still trending in the right directions. We played this game earlier in the season, it would have went, not the best, you know, so I think we're trending in the right direction. They are a great team, they're sitting at number one right now and we're right there with them on the road. So, you just clean up a few little lapses in certain points of the game, I think the whole game is different. We're playing at a good level right now and we got to maintain that and remember that even though we lost tonight, remember that, keep it going and go win the next one.",
+      "verbatim_original_language": "",
+      "start_seconds": 340,
+      "end_seconds": 382,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Evan Mobley says the Cavs are trending in the right direction despite the loss: If we played this game earlier in the season it would have went not the best.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Evan Mobley discusses the team's progress and the need to clean up defensive lapses after a loss to the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Evan Mobley",
+      "timestamp": "06:36",
+      "summary_phrase": "Evan Mobley on team energy and confidence",
+      "names_mentioned": [],
+      "excerpt": "energy, ball movement, I think everyone's confidence is up",
+      "quote": "Energy, ball movement, I think everyone's confidence is up. We're playing with a certain level of togetherness as far as like, I think everyone knows what everyone's going to be at, like when people are going to get touches. It took us a little minute to figure all that out with some new players and how we're playing this year, but I think right now everyone knows what we're going to be at, even defensively as well. We're playing pretty good basketball defensively as well, so when you have both those going your way and we know what we're doing, I think we're playing well.",
+      "verbatim_original_language": "",
+      "start_seconds": 396,
+      "end_seconds": 436,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Evan Mobley on team chemistry: It took us a little minute to figure all that out with some new players but I think right now everyone knows what we are going to be at.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Evan Mobley explains how the team has improved their chemistry and understanding of roles throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Evan Mobley",
+      "timestamp": "07:24",
+      "summary_phrase": "Evan Mobley on the challenge of defensive rebounding",
+      "names_mentioned": [],
+      "excerpt": "they crash every single time, with the corner guys, the wings, the bigs, everybody's crashing",
+      "quote": "They crash every single time, with the corner guys, the wings, the bigs, everybody's crashing. So, we just got to figure out a way to hit your man and then come up with the ball. Some are going to be bad bounces, some are not, so you just got to keep living with it, keep scrambling if it's the bad bounce, and if it isn't in your vicinity, you got to come up with it somehow.",
+      "verbatim_original_language": "",
+      "start_seconds": 444,
+      "end_seconds": 473,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Evan Mobley on defensive rebounding: They crash every single time with the corner guys and the wings. We just have to figure out a way to hit your man and come up with the ball.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Evan Mobley analyzes the challenge of defensive rebounding against the aggressive Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Evan Mobley",
+      "timestamp": "08:00",
+      "summary_phrase": "Evan Mobley on maintaining focus after giving up offensive rebounds",
+      "names_mentioned": [],
+      "excerpt": "you got to keep pushing, stuff happens in the game",
+      "quote": "You got to keep pushing, stuff happens in the game, so it's not always going to go your way, so you keep pushing, keep playing defense, keep scrambling and try to get a steal, deflection, and try to go the other way. They score, they score, you keep pushing, next play down, get the rebound, that's all it is.",
+      "verbatim_original_language": "",
+      "start_seconds": 480,
+      "end_seconds": 498,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Evan Mobley on maintaining focus: You have to keep pushing. Stuff happens in the game so it is not always going to go your way.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley discusses the importance of maintaining focus and defensive intensity after giving up offensive rebounds.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "XTQja1sf4EM",
+  "url": "https://www.youtube.com/watch?v=XTQja1sf4EM",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-29T15:29:46Z",
+  "duration_seconds": 498,
+  "processed_at": "2026-12-29T20:19:49Z",
+  "run_id": "2026-12-29T2018Z-20utc",
+  "is_one_off": false
+}
