@@ -1,0 +1,173 @@
+{
+  "video_title": "Tyler Herro Media Availability | 12.28.26",
+  "speakers_seen": [
+    "Tyler Herro"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyler Herro",
+      "timestamp": "00:07",
+      "summary_phrase": "Tyler Herro on returning from injury and finding team rhythm",
+      "names_mentioned": [],
+      "excerpt": "just continue to find rhythm, trying to get win, get a win. We're on a 10-game losing streak",
+      "quote": "It felt good to be out there. Obviously I missed a couple games, had a back injury, but just continue to find rhythm, trying to get win, get a win. We're on a 10-game losing streak right now, so trying to get a win before anything.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tyler Herro says he is focused on finding his rhythm after returning from a back injury as the Bucks look to snap a 10 game losing streak. He says it felt good to be back out there.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tyler Herro discusses his return to the court after missing games due to a back injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyler Herro",
+      "timestamp": "00:28",
+      "summary_phrase": "Tyler Herro on the team's need for consistent 48-minute games",
+      "names_mentioned": [],
+      "excerpt": "we're trying to put a 48-minute game together, play good in pockets, stretches throughout the game",
+      "quote": "We just got to stay together. We kind of know what we have to do at this point. We're trying to put a 48-minute game together, play good in pockets, stretches throughout the game, but we got to continue to figure out ways to put a full 48-minute game together.",
+      "text_blocks": [],
+      "start_seconds": 28,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyler Herro says the Bucks know what they have to do to turn things around but are still struggling to put a full 48 minute game together.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro addresses the team's need to play consistently for the full 48 minutes during their current losing streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyler Herro",
+      "timestamp": "01:27",
+      "summary_phrase": "Tyler Herro on his lower back injury and recovery process",
+      "names_mentioned": [],
+      "excerpt": "I had a lower back injury. It was something that happened game day. I was going to play",
+      "quote": "I was in a way room, I had a lower back injury. It was something that happened game day. I was going to play against Golden State and then I work out before the game and I tweaked my back in the weight room. I had surgery over the summer, so sometimes it just gets a little sore, but it's nothing that major.",
+      "text_blocks": [],
+      "start_seconds": 87,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Tyler Herro explains his recent absence was due to his back flaring up in the weight room before the Golden State game. He noted he had surgery over the summer and it just gets sore sometimes but it is nothing major.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL",
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tyler Herro explains the specific circumstances of his lower back injury that occurred before a game against Golden State.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyler Herro",
+      "timestamp": "03:19",
+      "summary_phrase": "Tyler Herro on maintaining mental fortitude during the losing streak",
+      "names_mentioned": [],
+      "excerpt": "we have pockets throughout games where we're not playing together or defense takes a step back",
+      "quote": "We won a couple games, I think we won three straight after that, and we kind of knew how we wanted to play. We had guys playing really well at the time, playing as a team, which we are trying to continue to still do. It's a process at the end of the day. All of us are trying to do the right things. We have pockets throughout games where we're not playing together or defense takes a step back for a couple minutes, and that's when teams go on a run and it goes from 7 to 20 very quickly and we dig ourselves a hole.",
+      "text_blocks": [],
+      "start_seconds": 199,
+      "end_seconds": 240,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyler Herro says the Bucks are struggling to maintain defensive consistency during games which allows opponents to turn small deficits into 20 point leads very quickly.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tyler Herro reflects on the team's struggles with defensive consistency and maintaining focus during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tyler Herro",
+      "timestamp": "04:13",
+      "summary_phrase": "Tyler Herro on the keys to beating the Thunder",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "we got to be the first team to hit, punch first. Coach has been talking about that",
+      "quote": "We got to be the first team to hit, punch first. Coach has been talking about that. And then just our attention to detail against a team like that has to be really high. Shai plays, he's obviously one of the best players in the league, so being able to contain him, I thought we did that well in the first game in Milwaukee, and then obviously we got to play well.",
+      "text_blocks": [],
+      "start_seconds": 253,
+      "end_seconds": 281,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ahead of their matchup with the Thunder, Tyler Herro says the Bucks need to punch first and maintain high attention to detail to contain Shai Gilgeous Alexander.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "MIL",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Tyler Herro discusses the defensive game plan required to contain Shai Gilgeous-Alexander and the Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "moiQaRwUdAA",
+  "url": "https://www.youtube.com/watch?v=moiQaRwUdAA",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-29T02:58:59Z",
+  "duration_seconds": 312,
+  "processed_at": "2026-12-29T03:20:27Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false
+}

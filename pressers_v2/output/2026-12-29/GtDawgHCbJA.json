@@ -1,0 +1,457 @@
+{
+  "video_title": "Chris Finch Pregame Interview With Alan Horton | 12.28.26",
+  "speakers_seen": [
+    "Alan Horton",
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Alan Horton",
+        "Chris Finch"
+      ],
+      "timestamp": "00:47",
+      "summary_phrase": "Chris Finch on defensive breakdown during late game timeout",
+      "names_mentioned": [
+        "Jaden McDaniels",
+        "Rudy Gobert"
+      ],
+      "excerpt": "we were in a zone. We did a good job of taking away their initial look.",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "One of the plays that stood out to me was coming out of the timeout with 48 seconds left, and Jaden McDaniels gets that corner three. It looked like guys were a little disheveled defensively, Jaden McDaniels didn't seem to be guarding anybody, Rudy Gobert had covering two guys. What kind of broke down on that play?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "That was on me. We were in a zone. We did a good job of taking away their initial look. We didn't do a good job of reacting to the pass. The corner was uncovered, and the guys did a good job of executing what we wanted initially, but it was probably not the time to go to it."
+        }
+      ],
+      "start_seconds": 47,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Chris Finch takes the blame for a defensive breakdown late in the game, admitting the zone coverage was the wrong call at that moment.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaden McDaniels",
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Chris Finch explains a defensive breakdown that occurred during a late game timeout.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Unidentified reporter",
+        "Chris Finch"
+      ],
+      "timestamp": "01:23",
+      "summary_phrase": "Chris Finch on LaMelo Ball's shot selection in clutch time",
+      "names_mentioned": [
+        "LaMelo Ball"
+      ],
+      "excerpt": "a little too much hero ball. A little bit too much trying to self-generate his offense.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "LaMelo Ball has struggled with his shot in clutch times. Is there anything you've noticed about his play in close games down the stretch?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "A little too much hero ball. A little bit too much trying to self-generate his offense. When we've really closed games well, we of course want the ball in his hands, but lean into a little more playmaking. Those shots become a little easier, and also maybe we need to set him up a bit better too."
+        }
+      ],
+      "start_seconds": 83,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Chris Finch says LaMelo Ball has been playing a little too much hero ball in clutch situations and needs to lean into playmaking to make things easier for the team.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "MIN",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses LaMelo Ball's shot selection and playmaking tendencies during clutch situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Alan Horton",
+        "Chris Finch"
+      ],
+      "timestamp": "01:57",
+      "summary_phrase": "Chris Finch on Jonathan Kuminga's injury and team effort",
+      "names_mentioned": [
+        "Jonathan Kuminga",
+        "Goga Bitadze",
+        "Cody Zeller",
+        "Isaiah Stewart"
+      ],
+      "excerpt": "really pleased and proud of the effort and the game that Cody Zeller and Isaiah Stewart put together.",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "We saw Jonathan Kuminga go down. Really tough injury. It just looked like he was fighting over the top of a screen in a real big collision there with Goga Bitadze."
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "I didn't see the beginning of the play. I didn't see much of the play to be quite honest with you, but unfortunately another hit to us. We got to regroup and was really pleased and proud of the effort and the game that Cody Zeller and Isaiah Stewart put together."
+        }
+      ],
+      "start_seconds": 117,
+      "end_seconds": 149,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Chris Finch confirms Jonathan Kuminga suffered a tough injury after a collision, adding another hit to the roster.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jonathan Kuminga",
+          "Goga Bitadze",
+          "Cody Zeller",
+          "Isaiah Stewart"
+        ],
+        "teams": [
+          "MIN",
+          "GSW",
+          "ORL",
+          "DET"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch addresses Jonathan Kuminga's injury and praises the performance of Cody Zeller and Isaiah Stewart.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Alan Horton",
+        "Chris Finch"
+      ],
+      "timestamp": "02:21",
+      "summary_phrase": "Chris Finch on Jalen Duren's injury status",
+      "names_mentioned": [
+        "Jalen Duren"
+      ],
+      "excerpt": "he's fine. I talked to him a little bit last night. I didn't see him today.",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "Sounds like Jalen Duren will miss some time. You got a chance to talk to him at all? How's he doing?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "He's fine. I talked to him a little bit last night. I didn't see him today. He was off getting his imaging, so I'll connect with him here at the game."
+        }
+      ],
+      "start_seconds": 141,
+      "end_seconds": 161,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "Chris Finch provides a brief update on Jalen Duren, noting the center is undergoing imaging today after missing time.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Duren"
+        ],
+        "teams": [
+          "MIN",
+          "DET"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch provides an update on Jalen Duren's status following an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Alan Horton",
+        "Chris Finch"
+      ],
+      "timestamp": "02:33",
+      "summary_phrase": "Chris Finch on development of young players",
+      "names_mentioned": [
+        "Cody Zeller",
+        "Isaiah Stewart"
+      ],
+      "excerpt": "these guys are going to get their chances. Not every chance is the same.",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "You mentioned Cody Zeller and Isaiah Stewart. You got some really nice production from those two who I thought probably had their best games in a Wolves uniform. Is it a reminder that with young players, raw players that are still developing, that the past is not indicative of the future?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "That's a good way to put it. These guys are going to get their chances. Not every chance is the same. Sometimes when they know they're going to play a long extended period of minutes, it's easier to settle into the game and take some pressure off, and the one or two shots that may come your way, they're not as weighty."
+        }
+      ],
+      "start_seconds": 153,
+      "end_seconds": 196,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch discusses the development of young players like Cody Zeller and Isaiah Stewart, noting that extended minutes help them settle into the game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cody Zeller",
+          "Isaiah Stewart"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the development of young players and the impact of consistent playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Unidentified reporter",
+        "Chris Finch"
+      ],
+      "timestamp": "03:23",
+      "summary_phrase": "Chris Finch on Trey Lyles' role off the bench",
+      "names_mentioned": [
+        "Trey Lyles",
+        "Rudy Gobert"
+      ],
+      "excerpt": "we just need the rotation at the big spot. If I start Trey Lyles, then I put myself at risk.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Cody Zeller is going to be in that starting lineup. Do you like Trey Lyles kind of coming off the bench and providing some stability there?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "We do. We just need the rotation at the big spot. If I start Trey Lyles, then I put myself at risk to some foul trouble to those two guys, him and Rudy Gobert, and we just got to keep it separated if you will."
+        }
+      ],
+      "start_seconds": 203,
+      "end_seconds": 230,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch explains the decision to keep Trey Lyles in a bench role to manage foul trouble and maintain rotation stability at the big spot.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cody Zeller",
+          "Trey Lyles",
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Chris Finch explains his reasoning for keeping Trey Lyles in a bench role to manage foul trouble.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Alan Horton",
+        "Chris Finch"
+      ],
+      "timestamp": "03:51",
+      "summary_phrase": "Chris Finch on Dante Exum's return to play",
+      "names_mentioned": [
+        "Dante Exum"
+      ],
+      "excerpt": "that sounds like the best news possible for a guy who hadn't played a game in eight months.",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "Dante Exum is on track to come back for his second game. I saw him yesterday, asked him how he felt after that first game against OKC. He said great. That sounds like the best news possible for a guy who hadn't played a game in eight months."
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "That's what you're most concerned about is how he reacts now. Let's just see how these games go and I know they got a very good schedule to manage him and he's looking forward to playing tonight and we're looking forward to having him and we need him."
+        }
+      ],
+      "start_seconds": 231,
+      "end_seconds": 268,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch says Dante Exum is feeling great and ready to play his second game back after an eight month absence.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dante Exum"
+        ],
+        "teams": [
+          "MIN",
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch discusses Dante Exum's return to play following a long injury absence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Unidentified reporter",
+        "Chris Finch"
+      ],
+      "timestamp": "04:16",
+      "summary_phrase": "Chris Finch on managing Dante Exum's minutes",
+      "names_mentioned": [
+        "Dante Exum"
+      ],
+      "excerpt": "having him come off the bench to manage those minutes a little better than starting?",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "And does it benefit him and you, do you think, having him come off the bench to manage those minutes a little better than starting?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "Yes, for sure."
+        }
+      ],
+      "start_seconds": 256,
+      "end_seconds": 267,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Chris Finch confirms that bringing Dante Exum off the bench is the right strategy to manage his minutes effectively.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dante Exum"
+        ],
+        "teams": [
+          "MIN",
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Chris Finch confirms that bringing Dante Exum off the bench is a strategy to manage his minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Unidentified reporter",
+        "Chris Finch"
+      ],
+      "timestamp": "04:22",
+      "summary_phrase": "Chris Finch on Nuggets' recent trade acquisitions",
+      "names_mentioned": [
+        "Rui Hachimura",
+        "Derek Jones",
+        "Chris Dunn"
+      ],
+      "excerpt": "they've gotten deeper. The rotation has gotten deeper. They've gotten better offensively and defensively.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "The Nuggets pulled off the trade recently. They get Rui Hachimura, Derek Jones, Chris Dunn. They've won four in a row. How have they been different? What have you seen on tape?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "They've gotten deeper. The rotation has gotten deeper. They've gotten better offensively and defensively. I mean, they've added shooting on offense and they've added defensive players with particularly with Chris Dunn at the point of attack and Derek Jones Jr. on the wing, who can also guard well on the ball. So they've really been able to help out both sides of the ball."
+        }
+      ],
+      "start_seconds": 262,
+      "end_seconds": 299,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Chris Finch breaks down the Nuggets recent surge, noting that additions like Chris Dunn and Rui Hachimura have made them significantly deeper on both ends of the floor.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rui Hachimura",
+          "Derrick Jones Jr.",
+          "Kris Dunn"
+        ],
+        "teams": [
+          "MIN",
+          "DEN"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Chris Finch analyzes how recent trades have improved the Denver Nuggets' depth and performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "GtDawgHCbJA",
+  "url": "https://www.youtube.com/watch?v=GtDawgHCbJA",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-29T03:03:06Z",
+  "duration_seconds": 306,
+  "processed_at": "2026-12-29T03:20:30Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false
+}

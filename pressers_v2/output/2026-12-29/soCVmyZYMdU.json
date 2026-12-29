@@ -1,0 +1,189 @@
+{
+  "video_title": "Kasparas Jakučionis Media Availability | 12.28.26",
+  "speakers_seen": [
+    "Kasparas Jakučionis"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kasparas Jakučionis",
+      "timestamp": "00:10",
+      "summary_phrase": "Kasparas Jakučionis on the importance of staying ready and engaged",
+      "names_mentioned": [],
+      "excerpt": "be prepared mentally, you know. If you're not on the court, just try to be engaged",
+      "quote": "I think it's just working, staying ready and just be prepared mentally, you know. If you're not on the court, just try to be engaged, all the things possible to do. Watch from the bench, you see a lot when you watch the basketball from outside, so just try to learn from that and be ready when your name gets called.",
+      "text_blocks": [],
+      "start_seconds": 10,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kasparas Jakučionis on his approach to limited minutes: I think it is just working, staying ready and being prepared mentally. If you are not on the court, just try to be engaged and learn from watching the game from the bench.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kasparas Jakučionis discusses his mindset regarding staying prepared and engaged while waiting for playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kasparas Jakučionis",
+      "timestamp": "00:33",
+      "summary_phrase": "Jakučionis on maintaining patience for future playing opportunities",
+      "names_mentioned": [],
+      "excerpt": "be patient and, you know, sooner or later the time will come",
+      "quote": "Just stay ready. I think that's the most important, be patient and, you know, sooner or later the time will come, so you just have to be ready for that opportunity.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kasparas Jakučionis on staying patient for his opportunity: Just stay ready. I think that is the most important, be patient and sooner or later the time will come, so you just have to be ready for that opportunity.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kasparas Jakučionis emphasizes the importance of patience and readiness for future opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kasparas Jakučionis",
+      "timestamp": "00:49",
+      "summary_phrase": "Jakučionis on his role in improving team ball movement",
+      "names_mentioned": [],
+      "excerpt": "making everybody around me better, try to get involved everybody, you know, share the ball",
+      "quote": "For me, it's just making everybody around me better, try to get involved everybody, you know, share the ball, organize the team. I think we need to pass the ball more and just share the ball, get the ball movement, go to next action. So for me, that's the biggest key when I go on the court.",
+      "text_blocks": [],
+      "start_seconds": 49,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kasparas Jakučionis on his role for the Bucks: For me, it is just making everybody around me better, share the ball, organize the team. I think we need to pass the ball more and just share the ball, get the ball movement.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kasparas Jakučionis explains his focus on improving ball movement and organizing the team when he is on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kasparas Jakučionis",
+      "timestamp": "01:30",
+      "summary_phrase": "Jakučionis on prioritizing aggressive team play over individual scoring",
+      "names_mentioned": [],
+      "excerpt": "running the team more aggressively, try to touch the paint, create opportunities for others",
+      "quote": "It's not all about the shots. I would say just running the team more aggressively, try to touch the paint, create opportunities for others, just playing the game the right way, but being a little more engaged on offensive and defensive ends of the floor. So just don't be passive, you know, just do something when you get the opportunity.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kasparas Jakučionis on his offensive philosophy: It is not all about the shots. I would say just running the team more aggressively, try to touch the paint, create opportunities for others, just playing the game the right way.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kasparas Jakučionis describes his goal of playing aggressively and creating opportunities for teammates rather than focusing on individual scoring.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kasparas Jakučionis",
+      "timestamp": "02:18",
+      "summary_phrase": "Jakučionis on staying ready despite uncontrollable roster circumstances",
+      "names_mentioned": [],
+      "excerpt": "I'm not worrying about the things that I can't control. I'm just trying to be myself",
+      "quote": "I'm not worrying about the things that I can't control. I'm just trying to be myself, do what I can do and, like you said, stay ready. That's the part of it. I think it doesn't matter the circumstances of anything else, you just got to stay ready at all times.",
+      "text_blocks": [],
+      "start_seconds": 138,
+      "end_seconds": 158,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kasparas Jakučionis on handling roster uncertainty: I am not worrying about the things that I cannot control. I am just trying to be myself, do what I can do and stay ready. It does not matter the circumstances.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kasparas Jakučionis explains that he focuses only on what he can control regarding his role and roster circumstances.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kasparas Jakučionis",
+      "timestamp": "03:08",
+      "summary_phrase": "Jakučionis on his commitment to team-oriented basketball",
+      "names_mentioned": [],
+      "excerpt": "I'm not trying to go there and, you know, be selfish or play my game",
+      "quote": "Me, I'm always about the right stuff in basketball. I'm not trying to go there and, you know, be selfish or play my game. I'm trying to play the team basketball and that's how I think the basketball is supposed to be played and in order to win, you need to play all together.",
+      "text_blocks": [],
+      "start_seconds": 188,
+      "end_seconds": 209,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kasparas Jakučionis on his team first mentality: I am always about the right stuff in basketball. I am not trying to go there and be selfish or play my game. I am trying to play the team basketball and that is how it is supposed to be played.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kasparas Jakučionis reiterates his commitment to playing team-oriented basketball to help the team win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "soCVmyZYMdU",
+  "url": "https://www.youtube.com/watch?v=soCVmyZYMdU",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-29T02:58:56Z",
+  "duration_seconds": 228,
+  "processed_at": "2026-12-29T03:20:26Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false
+}
