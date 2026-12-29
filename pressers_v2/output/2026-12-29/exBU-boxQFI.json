@@ -1,0 +1,141 @@
+{
+  "video_title": "“We Had To Raise Our Level Vs Them.” | Rudy Gobert Postgame Sound | 12.28.26",
+  "speakers_seen": [
+    "Rudy Gobert"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rudy Gobert",
+      "timestamp": "00:00",
+      "summary_phrase": "Rudy Gobert on hitting a rare three-pointer in an NBA game",
+      "names_mentioned": [],
+      "excerpt": "It felt great to finally hit one in an NBA game.",
+      "quote": "It felt great to finally hit one in an NBA game. It's an easy shot, it's a shot that I work on every day, but hitting it in the game is cool.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 12,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Rudy Gobert on hitting a rare three pointer: It felt great to finally hit one in an NBA game. It is an easy shot, it is a shot that I work on every day, but hitting it in the game is cool.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert discusses his experience hitting a three-pointer during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rudy Gobert",
+      "timestamp": "01:13",
+      "summary_phrase": "Rudy Gobert on championship mentality during team adversity",
+      "names_mentioned": [],
+      "excerpt": "Champions don't find excuses, they try to, they raise in those moments.",
+      "quote": "We have a million reasons to find excuses, and champions don't find excuses, they try to, they raise in those moments. To me, I see when we're going through adversity, that's when leadership shows, and that's when I need to show everybody that I'm there for them.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Rudy Gobert on the Timberwolves handling adversity: We have a million reasons to find excuses, and champions do not find excuses. They raise in those moments.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert reflects on the importance of leadership and maintaining a championship mentality during team adversity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rudy Gobert",
+      "timestamp": "01:36",
+      "summary_phrase": "Rudy Gobert on the Denver Nuggets' championship pedigree",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "They are a championship team. They are a very good team.",
+      "quote": "They are a championship team. They are a very good team. If you love competition, if you love the game of basketball, you're going to be ready to play against those guys. They have tremendous respect for them, they won a championship, small market, they came, won a championship, did it the right way, and they keep playing at the highest level. So for us, it's the way we kind of look up to them. We are trying to accomplish what they have accomplished, so we have to give them our best shot every time we face them.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 134,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Rudy Gobert on the Nuggets: They are a championship team. They are a very good team. We are trying to accomplish what they have accomplished, so we have to give them our best shot every time we face them.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert shares his respect for the Denver Nuggets and the team's desire to emulate their championship success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rudy Gobert",
+      "timestamp": "02:36",
+      "summary_phrase": "Rudy Gobert on his defensive approach against Nikola Jokic",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "Just try to make him work. He has a counter to everything.",
+      "quote": "Just try to make him work. He has a counter to everything, so it's really just play with my instinct. Sometimes in some games, he's going to shoot more threes, some games he's going to be more attack mode, some games he's going to pass more. So it's always like a chess game, but for me, it's just making him work.",
+      "text_blocks": [],
+      "start_seconds": 156,
+      "end_seconds": 179,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rudy Gobert on defending Nikola Jokic: He has a counter to everything, so it is really just play with my instinct. It is always like a chess game, but for me, it is just making him work.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "MIN",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert explains his defensive strategy when playing against Nikola Jokic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "exBU-boxQFI",
+  "url": "https://www.youtube.com/watch?v=exBU-boxQFI",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-29T07:20:53Z",
+  "duration_seconds": 232,
+  "processed_at": "2026-12-29T07:27:23Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false
+}

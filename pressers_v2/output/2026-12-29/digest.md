@@ -104,13 +104,47 @@ From: [Dejounte Murray Postgame On-Court Interview after Suns win against Golden
 
 <small>[Clip it](presserclips://clip?v=eRDlciXQKmI&t=4&q=1) · [Send to Slack](presserclips://clip?v=eRDlciXQKmI&t=4&q=1&slack=1)</small>
 
-**11. Neemias Queta — "He wants me to communicate the same way I would with everybody else back home." — Neemias Queta on Joe Mazzulla's challenge to be more vocal** [03:11](https://www.youtube.com/watch?v=1vQUH3OsyeE&t=191s)
+**11. Cody Williams — "he makes sure vibes are high, energy is good, he's our point guard, so he leads the charge" — Cody Williams on LaMelo Ball's leadership and energy** [01:22](https://www.youtube.com/watch?v=k64qiGHDIGs&t=82s)
+
+**Alan Horton:** "Is that group of guys led by LaMelo? I just see him interacting with his guys after this, messing around with interviews and stuff. He's just always fun to be around."
+
+**Cody Williams:** "For sure, he makes sure vibes are high, energy is good, he's our point guard, so he leads the charge and he's real vocal and he leads by example. There's never a dull moment with him. You never see us looking sad or not smiling when he's around."
+
+[https://www.youtube.com/watch?v=k64qiGHDIGs&t=82s](https://www.youtube.com/watch?v=k64qiGHDIGs&t=82s)
+
+From: [Cody Williams Postgame Interview With Alan Horton \| 12.28.26](https://www.youtube.com/watch?v=k64qiGHDIGs) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=k64qiGHDIGs&t=82&q=3) · [Send to Slack](presserclips://clip?v=k64qiGHDIGs&t=82&q=3&slack=1)</small>
+
+**12. Neemias Queta — "He wants me to communicate the same way I would with everybody else back home." — Neemias Queta on Joe Mazzulla's challenge to be more vocal** [03:11](https://www.youtube.com/watch?v=1vQUH3OsyeE&t=191s)
 
 Neemias Queta: "Blunt and honest, just go out there and communicate, you know. He wants me to communicate the same way I would with everybody else back home, family, friends, and just go out there and be more vocal because he thinks I can, I can help. I think I've made progress in that area."
 
 [https://www.youtube.com/watch?v=1vQUH3OsyeE&t=191s](https://www.youtube.com/watch?v=1vQUH3OsyeE&t=191s)
 
 From: [Neemias Queta: I Can STILL Improve \| Celtics vs Cavaliers Postgame](https://www.youtube.com/watch?v=1vQUH3OsyeE) · *Boston Celtics*
+
+**13. LaMelo Ball — "The main thing tonight was just defense. We weren't really worried about offense." — LaMelo Ball emphasizes defensive focus as key to victory** [00:25](https://www.youtube.com/watch?v=3gEZJyVToC0&t=25s)
+
+**Meghan McPeak:** "When you guys look at a bounce-back game like this, you are limited with bodies and you have to do it on the road, just walk me through the mindset that you guys were necessary to try to close them out and get timely plays down the stretch."
+
+**LaMelo Ball:** "Pretty much just everybody stick together, we all we got. And the main thing tonight was just defense. That was what we were preaching the whole locker room. We weren't really worried about offense, everyone was just say defense, defense, defense. And we play defense, we going to win, and that's what happened."
+
+[https://www.youtube.com/watch?v=3gEZJyVToC0&t=25s](https://www.youtube.com/watch?v=3gEZJyVToC0&t=25s)
+
+From: [LaMelo Ball Postgame Interview After Win Against Denver Nuggets \| 12.29.26](https://www.youtube.com/watch?v=3gEZJyVToC0) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=3gEZJyVToC0&t=25&q=2) · [Send to Slack](presserclips://clip?v=3gEZJyVToC0&t=25&q=2&slack=1)</small>
+
+**14. Rudy Gobert — "It felt great to finally hit one in an NBA game." — Rudy Gobert on hitting a rare three-pointer in an NBA game** [00:00](https://www.youtube.com/watch?v=exBU-boxQFI&t=0s)
+
+Rudy Gobert: "It felt great to finally hit one in an NBA game. It's an easy shot, it's a shot that I work on every day, but hitting it in the game is cool."
+
+[https://www.youtube.com/watch?v=exBU-boxQFI&t=0s](https://www.youtube.com/watch?v=exBU-boxQFI&t=0s)
+
+From: [“We Had To Raise Our Level Vs Them.” \| Rudy Gobert Postgame Sound \| 12.28.26](https://www.youtube.com/watch?v=exBU-boxQFI) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=exBU-boxQFI&t=0&q=1) · [Send to Slack](presserclips://clip?v=exBU-boxQFI&t=0&q=1&slack=1)</small>
 
 ---
 
@@ -299,6 +333,62 @@ Joe Mazzulla: "It's an honor for me personally. He's been very open about the fa
 Joe Mazzulla: "We're not being distracted by the result, we're building the mental resilience and the awareness of understanding of pockets of the game and knowing how we need to improve. And I think that's really important. Tomorrow we'll meet and you won't tell whether we won or lost because we're focused on the process of getting better, not being distracted by that."
 
 [https://www.youtube.com/watch?v=BTd9WfMKRpY&t=438s](https://www.youtube.com/watch?v=BTd9WfMKRpY&t=438s)
+
+---
+
+## “They're A Good Team, But We Were Desperate For A Win.” | Jaden McDaniels Postgame Sound | 12.28.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=Cid6lAQcyTc](https://www.youtube.com/watch?v=Cid6lAQcyTc)
+
+_Speakers identified: Jaden McDaniels_
+
+**1. Jaden McDaniels — "I think he did a good job just going out competing against Jokic and holding his own" — Jaden McDaniels on Rudy Gobert's defensive effort against Nikola Jokic** [00:04](https://www.youtube.com/watch?v=Cid6lAQcyTc&t=4s)
+
+Jaden McDaniels: "I think he did a good job just going out competing against Jokic and holding his own on offense and just being relentless on the glass."
+
+[https://www.youtube.com/watch?v=Cid6lAQcyTc&t=4s](https://www.youtube.com/watch?v=Cid6lAQcyTc&t=4s)
+
+<small>[Clip it](presserclips://clip?v=Cid6lAQcyTc&t=4&q=1) · [Send to Slack](presserclips://clip?v=Cid6lAQcyTc&t=4&q=1&slack=1)</small>
+
+**2. Jaden McDaniels — "just being desperate for a win, you know. We've been up and down so just wanting to" — Jaden McDaniels on the team's desperation for a win** [00:21](https://www.youtube.com/watch?v=Cid6lAQcyTc&t=21s)
+
+Jaden McDaniels: "Just being desperate for a win, you know. We've been up and down so just wanting to find a way to win this game."
+
+[https://www.youtube.com/watch?v=Cid6lAQcyTc&t=21s](https://www.youtube.com/watch?v=Cid6lAQcyTc&t=21s)
+
+<small>[Clip it](presserclips://clip?v=Cid6lAQcyTc&t=21&q=2) · [Send to Slack](presserclips://clip?v=Cid6lAQcyTc&t=21&q=2&slack=1)</small>
+
+**3. Jaden McDaniels — "just pressuring. I did a good job just staying on him the whole game, not making getting" — Jaden McDaniels on the defensive strategy against Jamal Murray** [00:46](https://www.youtube.com/watch?v=Cid6lAQcyTc&t=46s)
+
+Jaden McDaniels: "Just pressuring. I did a good job just staying on him the whole game, not making getting them easy shots and just contesting everything and just being in front on the whole game."
+
+[https://www.youtube.com/watch?v=Cid6lAQcyTc&t=46s](https://www.youtube.com/watch?v=Cid6lAQcyTc&t=46s)
+
+<small>[Clip it](presserclips://clip?v=Cid6lAQcyTc&t=46&q=3) · [Send to Slack](presserclips://clip?v=Cid6lAQcyTc&t=46&q=3&slack=1)</small>
+
+**4. Jaden McDaniels — "just staying in attack mode like they go under screens, just knowing I can still get to" — Jaden McDaniels on the importance of attacking the rim** [01:21](https://www.youtube.com/watch?v=Cid6lAQcyTc&t=81s)
+
+Jaden McDaniels: "Just staying in attack mode like they go under screens, just knowing I can still get to the rim. Not just me, the whole team, just staying in attack mode and that's in transition."
+
+[https://www.youtube.com/watch?v=Cid6lAQcyTc&t=81s](https://www.youtube.com/watch?v=Cid6lAQcyTc&t=81s)
+
+<small>[Clip it](presserclips://clip?v=Cid6lAQcyTc&t=81&q=4) · [Send to Slack](presserclips://clip?v=Cid6lAQcyTc&t=81&q=4&slack=1)</small>
+
+**5. Jaden McDaniels — "Jalen is doing a great job. I mean, defensively, he rebounding well, he's competing." — Jaden McDaniels on Jalen Clark's impact on both ends** [01:42](https://www.youtube.com/watch?v=Cid6lAQcyTc&t=102s)
+
+Jaden McDaniels: "Jalen is doing a great job. I mean, defensively, he rebounding well, he's competing. Offensively, he's giving us a little floaters, good screens. I mean, I'm happy the way he playing and just continue to play that way and he's going to be a good player."
+
+[https://www.youtube.com/watch?v=Cid6lAQcyTc&t=102s](https://www.youtube.com/watch?v=Cid6lAQcyTc&t=102s)
+
+<small>[Clip it](presserclips://clip?v=Cid6lAQcyTc&t=102&q=5) · [Send to Slack](presserclips://clip?v=Cid6lAQcyTc&t=102&q=5&slack=1)</small>
+
+**6. Jaden McDaniels — "just being in those situations just helps us knowing like what we're going to run" — Jaden McDaniels on team growth during late-game situations** [02:19](https://www.youtube.com/watch?v=Cid6lAQcyTc&t=139s)
+
+Jaden McDaniels: "Just being in those situations just helps us knowing like what we're going to run, what like offense we get into, but then just turning it into a defensive game too, knowing that we got a lot of great defenders and we can stop teams, shut teams down as well."
+
+[https://www.youtube.com/watch?v=Cid6lAQcyTc&t=139s](https://www.youtube.com/watch?v=Cid6lAQcyTc&t=139s)
+
+<small>[Clip it](presserclips://clip?v=Cid6lAQcyTc&t=139&q=6) · [Send to Slack](presserclips://clip?v=Cid6lAQcyTc&t=139&q=6&slack=1)</small>
 
 ---
 
@@ -582,6 +672,46 @@ _Speakers identified: Dejounte Murray, Amanda_
 
 ---
 
+## “We Had To Raise Our Level Vs Them.” | Rudy Gobert Postgame Sound | 12.28.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=exBU-boxQFI](https://www.youtube.com/watch?v=exBU-boxQFI)
+
+_Speakers identified: Rudy Gobert_
+
+**1. Rudy Gobert — "It felt great to finally hit one in an NBA game." — Rudy Gobert on hitting a rare three-pointer in an NBA game** [00:00](https://www.youtube.com/watch?v=exBU-boxQFI&t=0s)
+
+Rudy Gobert: "It felt great to finally hit one in an NBA game. It's an easy shot, it's a shot that I work on every day, but hitting it in the game is cool."
+
+[https://www.youtube.com/watch?v=exBU-boxQFI&t=0s](https://www.youtube.com/watch?v=exBU-boxQFI&t=0s)
+
+<small>[Clip it](presserclips://clip?v=exBU-boxQFI&t=0&q=1) · [Send to Slack](presserclips://clip?v=exBU-boxQFI&t=0&q=1&slack=1)</small>
+
+**2. Rudy Gobert — "Champions don't find excuses, they try to, they raise in those moments." — Rudy Gobert on championship mentality during team adversity** [01:13](https://www.youtube.com/watch?v=exBU-boxQFI&t=73s)
+
+Rudy Gobert: "We have a million reasons to find excuses, and champions don't find excuses, they try to, they raise in those moments. To me, I see when we're going through adversity, that's when leadership shows, and that's when I need to show everybody that I'm there for them."
+
+[https://www.youtube.com/watch?v=exBU-boxQFI&t=73s](https://www.youtube.com/watch?v=exBU-boxQFI&t=73s)
+
+<small>[Clip it](presserclips://clip?v=exBU-boxQFI&t=73&q=2) · [Send to Slack](presserclips://clip?v=exBU-boxQFI&t=73&q=2&slack=1)</small>
+
+**3. Rudy Gobert — "They are a championship team. They are a very good team." — Rudy Gobert on the Denver Nuggets' championship pedigree** [01:36](https://www.youtube.com/watch?v=exBU-boxQFI&t=96s)
+
+Rudy Gobert: "They are a championship team. They are a very good team. If you love competition, if you love the game of basketball, you're going to be ready to play against those guys. They have tremendous respect for them, they won a championship, small market, they came, won a championship, did it the right way, and they keep playing at the highest level. So for us, it's the way we kind of look up to them. We are trying to accomplish what they have accomplished, so we have to give them our best shot every time we face them."
+
+[https://www.youtube.com/watch?v=exBU-boxQFI&t=96s](https://www.youtube.com/watch?v=exBU-boxQFI&t=96s)
+
+<small>[Clip it](presserclips://clip?v=exBU-boxQFI&t=96&q=3) · [Send to Slack](presserclips://clip?v=exBU-boxQFI&t=96&q=3&slack=1)</small>
+
+**4. Rudy Gobert — "Just try to make him work. He has a counter to everything." — Rudy Gobert on his defensive approach against Nikola Jokic** [02:36](https://www.youtube.com/watch?v=exBU-boxQFI&t=156s)
+
+Rudy Gobert: "Just try to make him work. He has a counter to everything, so it's really just play with my instinct. Sometimes in some games, he's going to shoot more threes, some games he's going to be more attack mode, some games he's going to pass more. So it's always like a chess game, but for me, it's just making him work."
+
+[https://www.youtube.com/watch?v=exBU-boxQFI&t=156s](https://www.youtube.com/watch?v=exBU-boxQFI&t=156s)
+
+<small>[Clip it](presserclips://clip?v=exBU-boxQFI&t=156&q=4) · [Send to Slack](presserclips://clip?v=exBU-boxQFI&t=156&q=4&slack=1)</small>
+
+---
+
 ## Payton Pritchard REACTS to 28-Point Outburst Against Cavaliers | Celtics vs Cavaliers Postgame — *Boston Celtics*
 
 Source: [https://www.youtube.com/watch?v=fy4yoUS53WE](https://www.youtube.com/watch?v=fy4yoUS53WE)
@@ -667,6 +797,54 @@ Paul George: "Joe is on the bench and he told me, I need you to be the best play
 Paul George: "I tell him all the time, he does so much for us. Speaking about **Jayson Tatum**, he does so much for us that those minutes when he's not on the floor, I value those minutes to where I can try to get him as much rest as possible. There is a bit of stress when you're the star player and games not going the right way and now the time that you're expecting to get a break, you kind of just get thrown back into the game to kind of be superman in that moment and bring the team back, which he's done throughout this season so far. But I value those minutes when he's not on the floor to allow him to get his break and kind of try to extend leads or maintain the game."
 
 [https://www.youtube.com/watch?v=g634S1XKgKY&t=335s](https://www.youtube.com/watch?v=g634S1XKgKY&t=335s)
+
+---
+
+## Cody Williams Postgame Interview With Alan Horton | 12.28.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=k64qiGHDIGs](https://www.youtube.com/watch?v=k64qiGHDIGs)
+
+_Speakers identified: Alan Horton, Cody Williams_
+
+**1. Cody Williams — "when shots aren't falling or having off nights, our defense is going to hold through" — Cody Williams on maintaining team identity after a tough loss** [00:30](https://www.youtube.com/watch?v=k64qiGHDIGs&t=30s)
+
+**Unidentified reporter:** "How did you guys bounce back from last night, a disappointing loss and you guys had dropped five of six? How do you go from that to starting the game the way you guys did, so red hot?"
+
+**Cody Williams:** "Just keeping our identity. The big thing for us is when shots aren't falling or having off nights, our defense is going to hold through. So I feel like just coming out with the mentality of being the aggressors and punching first, that's been a real focus point, especially last game we felt like we came out slow, so we emphasized that tonight and it worked out."
+
+[https://www.youtube.com/watch?v=k64qiGHDIGs&t=30s](https://www.youtube.com/watch?v=k64qiGHDIGs&t=30s)
+
+<small>[Clip it](presserclips://clip?v=k64qiGHDIGs&t=30&q=1) · [Send to Slack](presserclips://clip?v=k64qiGHDIGs&t=30&q=1&slack=1)</small>
+
+**2. Cody Williams — "we always have that mentality of next guy up" — Cody Williams on team culture and the next man up mentality** [00:59](https://www.youtube.com/watch?v=k64qiGHDIGs&t=59s)
+
+**Unidentified reporter:** "How tough has it been being patient waiting for your opportunity? You get your second start, you're back in this rotation, so many guys have gone down, but how tough has that been waiting for your moment?"
+
+**Cody Williams:** "It's way easier with a group of guys like this. They make coming into the facility every day fun, always making sure spirits are high and we always have that mentality of next guy up. So it's really fun and to be able to be on the floor, that's the most exciting part, so it's fun to be out here."
+
+[https://www.youtube.com/watch?v=k64qiGHDIGs&t=59s](https://www.youtube.com/watch?v=k64qiGHDIGs&t=59s)
+
+<small>[Clip it](presserclips://clip?v=k64qiGHDIGs&t=59&q=2) · [Send to Slack](presserclips://clip?v=k64qiGHDIGs&t=59&q=2&slack=1)</small>
+
+**3. Cody Williams — "he makes sure vibes are high, energy is good, he's our point guard, so he leads the charge" — Cody Williams on LaMelo Ball's leadership and energy** [01:22](https://www.youtube.com/watch?v=k64qiGHDIGs&t=82s)
+
+**Alan Horton:** "Is that group of guys led by LaMelo? I just see him interacting with his guys after this, messing around with interviews and stuff. He's just always fun to be around."
+
+**Cody Williams:** "For sure, he makes sure vibes are high, energy is good, he's our point guard, so he leads the charge and he's real vocal and he leads by example. There's never a dull moment with him. You never see us looking sad or not smiling when he's around."
+
+[https://www.youtube.com/watch?v=k64qiGHDIGs&t=82s](https://www.youtube.com/watch?v=k64qiGHDIGs&t=82s)
+
+<small>[Clip it](presserclips://clip?v=k64qiGHDIGs&t=82&q=3) · [Send to Slack](presserclips://clip?v=k64qiGHDIGs&t=82&q=3&slack=1)</small>
+
+**4. Cody Williams — "back-to-back monster games from him, that's the Rudy we expect every single night" — Cody Williams on Rudy Gobert's dominant performance** [01:44](https://www.youtube.com/watch?v=k64qiGHDIGs&t=104s)
+
+**Alan Horton:** "Give me a thought on Rudy tonight, 17 points, 20 rebounds, 6 assists, and he almost had his first career three."
+
+**Cody Williams:** "I know his little toes were offline. Back-to-back monster games from him, that's the Rudy we expect every single night and we know he's capable of and that's what he's been doing, so always proud of him for battling."
+
+[https://www.youtube.com/watch?v=k64qiGHDIGs&t=104s](https://www.youtube.com/watch?v=k64qiGHDIGs&t=104s)
+
+<small>[Clip it](presserclips://clip?v=k64qiGHDIGs&t=104&q=4) · [Send to Slack](presserclips://clip?v=k64qiGHDIGs&t=104&q=4&slack=1)</small>
 
 ---
 
@@ -827,6 +1005,80 @@ Darko Rajakovic: "I would say under control, not a step back. I think he is stay
 [https://www.youtube.com/watch?v=qg1O9QS9_uE&t=128s](https://www.youtube.com/watch?v=qg1O9QS9_uE&t=128s)
 
 <small>[Clip it](presserclips://clip?v=qg1O9QS9_uE&t=128&q=5) · [Send to Slack](presserclips://clip?v=qg1O9QS9_uE&t=128&q=5&slack=1)</small>
+
+---
+
+## “We Know What Playing This Team Means.” | Chris Finch Postgame Sound | 12.29.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=rhOwNmmwaPU](https://www.youtube.com/watch?v=rhOwNmmwaPU)
+
+_Speakers identified: Chris Finch_
+
+**1. Chris Finch — "Cody was who kind of set the tone for us both ends of the floor." — Chris Finch praises Cody Zeller's impact on both ends** [00:23](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=23s)
+
+Chris Finch: "Some individual shout-outs go to Cody, who kind of set the tone for us both ends of the floor."
+
+[https://www.youtube.com/watch?v=rhOwNmmwaPU&t=23s](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=23s)
+
+<small>[Clip it](presserclips://clip?v=rhOwNmmwaPU&t=23&q=1) · [Send to Slack](presserclips://clip?v=rhOwNmmwaPU&t=23&q=1&slack=1)</small>
+
+**2. Chris Finch — "Rudy was special, I mean just incredibly dominant." — Chris Finch highlights Rudy Gobert's dominant performance** [00:29](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=29s)
+
+Chris Finch: "Rudy was special, I mean just incredibly dominant."
+
+[https://www.youtube.com/watch?v=rhOwNmmwaPU&t=29s](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=29s)
+
+<small>[Clip it](presserclips://clip?v=rhOwNmmwaPU&t=29&q=2) · [Send to Slack](presserclips://clip?v=rhOwNmmwaPU&t=29&q=2&slack=1)</small>
+
+**3. Chris Finch — "He always rises to the challenge when it comes to giving it his all." — Chris Finch discusses Rudy Gobert's difficult season and performance** [00:43](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=43s)
+
+Chris Finch: "He always rises to the challenge when it comes to giving it his all. His defense was just spectacular. That's always where he's made his name, of course, but just relentless on the glass. Trusted him in the pocket, he made the right play all night long."
+
+[https://www.youtube.com/watch?v=rhOwNmmwaPU&t=43s](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=43s)
+
+<small>[Clip it](presserclips://clip?v=rhOwNmmwaPU&t=43&q=3) · [Send to Slack](presserclips://clip?v=rhOwNmmwaPU&t=43&q=3&slack=1)</small>
+
+**4. Chris Finch — "Jaden, phenomenal game by him too." — Chris Finch commends Jaden McDaniels' defensive and offensive performance** [01:29](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=89s)
+
+Chris Finch: "Jaden, phenomenal game by him too. He continues to chase and pursue and contest, and then offensively, he was really good too."
+
+[https://www.youtube.com/watch?v=rhOwNmmwaPU&t=89s](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=89s)
+
+<small>[Clip it](presserclips://clip?v=rhOwNmmwaPU&t=89&q=4) · [Send to Slack](presserclips://clip?v=rhOwNmmwaPU&t=89&q=4&slack=1)</small>
+
+**5. Chris Finch — "We know what playing this team means. We know how great of a team they are." — Chris Finch on the intense rivalry between the two teams** [01:46](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=106s)
+
+Chris Finch: "We know what playing this team means. We know how great of a team they are. We know how great the individual pieces are. We know how much familiarity is here. One thing we really impart to our new guys is what it means to play this team, so I thought those guys really responded to be in the right frame of mind to play this game today."
+
+[https://www.youtube.com/watch?v=rhOwNmmwaPU&t=106s](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=106s)
+
+<small>[Clip it](presserclips://clip?v=rhOwNmmwaPU&t=106&q=5) · [Send to Slack](presserclips://clip?v=rhOwNmmwaPU&t=106&q=5&slack=1)</small>
+
+**6. Chris Finch — "Janai Broom in the second quarter was plus-ten." — Chris Finch praises Janai Broom's effectiveness on both ends** [02:17](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=137s)
+
+Chris Finch: "**Janai Broom** in the second quarter was plus-ten. He is a really good next-action big, safe pair of hands, really smart decision-maker with the ball. He takes what the defense gives, knows how to play against various coverages, knows who he is, knows who he needs to be for us. Gives us a little bit of a change of pace from Johan and from Rudy."
+
+[https://www.youtube.com/watch?v=rhOwNmmwaPU&t=137s](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=137s)
+
+<small>[Clip it](presserclips://clip?v=rhOwNmmwaPU&t=137&q=6) · [Send to Slack](presserclips://clip?v=rhOwNmmwaPU&t=137&q=6&slack=1)</small>
+
+**7. Chris Finch — "We're fortunate enough to have a lot of guys to throw at Jamal, and not many teams have that luxury." — Chris Finch on the team's ability to make Jamal Murray uncomfortable** [03:33](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=213s)
+
+**Unidentified reporter:** "We've been really been able to make **Jamal Murray** feel uncomfortable this season. Obviously, you guys did that in the playoffs last year, so it's not uncommon for your group, but was that kind of the difference given how well Jamal has played this year?"
+
+**Chris Finch:** "We're fortunate enough to have a lot of guys to throw at Jamal, and not many teams have that luxury."
+
+[https://www.youtube.com/watch?v=rhOwNmmwaPU&t=213s](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=213s)
+
+<small>[Clip it](presserclips://clip?v=rhOwNmmwaPU&t=213&q=7) · [Send to Slack](presserclips://clip?v=rhOwNmmwaPU&t=213&q=7&slack=1)</small>
+
+**8. Chris Finch — "I thought he played really well last night too." — Chris Finch on Cody Zeller's opportunity and performance** [04:22](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=262s)
+
+Chris Finch: "I thought he played really well last night too. That's what you need to do, you need to stack up good performances no matter how they come. They might not always be great production, but if the effort and the little plays are there, whatever. We've been pushing him to be more confident and trust himself a bit more on the offensive end, and we're seeing that a little bit more."
+
+[https://www.youtube.com/watch?v=rhOwNmmwaPU&t=262s](https://www.youtube.com/watch?v=rhOwNmmwaPU&t=262s)
+
+<small>[Clip it](presserclips://clip?v=rhOwNmmwaPU&t=262&q=8) · [Send to Slack](presserclips://clip?v=rhOwNmmwaPU&t=262&q=8&slack=1)</small>
 
 ---
 
