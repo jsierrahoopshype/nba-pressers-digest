@@ -2962,5 +2962,54 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {}
+ "pending": {
+  "Du89my6sqO0": {
+   "channel": "Boston Celtics",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-29",
+   "is_one_off": false,
+   "queued_at": "2026-12-29T01:36:52Z",
+   "run_id": "2026-12-29-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-29",
+   "speaker": "Kenny Atkinson",
+   "title": "Kenny Atkinson STUNNED by Neemias Queta Threes | Celtics vs Cavs Pregame",
+   "top_quote": "Offensive rebound is the first thing that comes to my mind. They're going to make shots. They got great players, a lot of talent. Are we going to be able to hold them to one shot? You give a team like that with that kind of talent, multiple possessions, it's going to be a long night.",
+   "video_id": "Du89my6sqO0"
+  },
+  "JQHCcP8rgL0": {
+   "channel": "Boston Celtics",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-28",
+   "is_one_off": false,
+   "queued_at": "2026-12-29T01:36:52Z",
+   "run_id": "2026-12-29-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-29",
+   "speaker": "Joe Mazzulla",
+   "title": "Joe Mazzulla PRAISES Jayson Tatum For Recent Form | Celtics vs Cavaliers Pregame",
+   "top_quote": "One is screening is continuing to get better and better versus different coverages. I think also being a threat versus switching. There was a couple times last game that I had Davion Mitchell switched on to him and other guys and we were able to hold up seals and get him. You want to have a paint threat versus switching. So that and then obviously his perimeter shooting, finding the balance of taking the right shot versus moving the offense. I want him to have that confidence to be able to make one and to shoot it. As long as he is screening, crashing and doing the stuff in the paint when necessary, I think keeping his confidence going is being able to help stretch our offense.",
+   "video_id": "JQHCcP8rgL0"
+  },
+  "nCyF-Eudslk": {
+   "channel": "New Orleans Pelicans",
+   "clip_count": 9,
+   "content_type": "presser",
+   "date": "2026-12-28",
+   "is_one_off": false,
+   "queued_at": "2026-12-29T01:36:52Z",
+   "run_id": "2026-12-29-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-29",
+   "speaker": "Jamahl Mosley",
+   "title": "Jamahl Mosley | Pelicans vs. Raptors Pregame Interview 12/28/26",
+   "top_quote": "The right spacing, no over-dribbling, making sure when you get in the paint they're collapsing, and they're coming back after you. Once you put the ball on the floor, they're looking to come get steals. So we've got to make sure the spacing is right, on-time on-target passes, and you can't hold.",
+   "video_id": "nCyF-Eudslk"
+  }
+ }
 }

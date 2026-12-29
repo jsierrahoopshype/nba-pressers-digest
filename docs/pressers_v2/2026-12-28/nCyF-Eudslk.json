@@ -1,0 +1,292 @@
+{
+  "video_title": "Jamahl Mosley | Pelicans vs. Raptors Pregame Interview 12/28/26",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:07",
+      "summary_phrase": "offensive keys to countering aggressive defensive pressure",
+      "names_mentioned": [],
+      "excerpt": "the right spacing, no over-dribbling, making sure when you get in the paint they're collapsing",
+      "quote": "The right spacing, no over-dribbling, making sure when you get in the paint they're collapsing, and they're coming back after you. Once you put the ball on the floor, they're looking to come get steals. So we've got to make sure the spacing is right, on-time on-target passes, and you can't hold.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley says the key to beating aggressive defenses tonight is spacing and avoiding over-dribbling. He emphasizes that the team cannot hold the ball against a team that thrives on steals.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley discusses the offensive keys to countering aggressive defensive pressure before the game against the Raptors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:31",
+      "summary_phrase": "improving possession battle and defensive rebounding",
+      "names_mentioned": [],
+      "excerpt": "you've got to clean up that possession battle. I think they do a great job in the league",
+      "quote": "You've got to clean up that possession battle. I think they do a great job in the league of, that's what they thrive on: steals, turning you over, and getting extra possessions. So we've got to win those battles tonight.",
+      "text_blocks": [],
+      "start_seconds": 31,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley identifies the possession battle as the priority tonight. He notes that the opponent thrives on turnovers and extra possessions, so winning those battles is critical.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the importance of winning the possession battle and defensive rebounding against the Raptors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:55",
+      "summary_phrase": "prioritizing transition defense and early stops",
+      "names_mentioned": [],
+      "excerpt": "getting out in transition, getting the stops early to get some easy baskets, that's where it's got to start",
+      "quote": "Getting out in transition, getting the stops early to get some easy baskets, that's where it's got to start. Taking care of the basketball is going to be the highest priority, but then just getting the great looks is the process, and guys stepping in their shots with confidence.",
+      "text_blocks": [],
+      "start_seconds": 55,
+      "end_seconds": 74,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Taking care of the basketball is the highest priority for the Pelicans tonight, according to Jamahl Mosley. He wants to see the team get stops early to create transition opportunities.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the team's priorities regarding transition defense and taking care of the basketball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:35",
+      "summary_phrase": "defensive strategy against high-level NBA shooters",
+      "names_mentioned": [],
+      "excerpt": "know who you're closing out to so you're not flying by guys that are not necessarily knockdown shooters",
+      "quote": "You've got to look at all of it. These are NBA players, guys can make shots. You can look at the numbers and say where they are from the three-point shooting percentage, but if they're open, they're going to make shots. You still can contest shots, know who you're closing out to so you're not flying by guys that are not necessarily knockdown shooters, but then getting to guys' bodies that you know who can.",
+      "text_blocks": [],
+      "start_seconds": 95,
+      "end_seconds": 124,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on defensive strategy against shooters: You have to know who you are closing out to. He says you cannot fly by guys who are not knockdown shooters while ignoring the ones who are.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the defensive strategy for closing out on shooters during the pregame interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:21",
+      "summary_phrase": "creating offensive space around Zion Williamson",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "because Zion carries so much gravity where he is on the floor, we've got to create the space around him",
+      "quote": "Because Zion carries so much gravity where he is on the floor, when he is on ball and off ball, we've got to create the space around him. He attacks the basket, and so once we've attacked downhill, we've got to reshape the floor. If we're talking about driving and kicking, we've got to make sure we're getting out, and so your feet are set when you do get that pass.",
+      "text_blocks": [],
+      "start_seconds": 141,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley explains that the offense must reshape the floor around Zion Williamson. Because Zion carries so much gravity, the team needs to create space and have their feet set for kick-out passes.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the importance of creating offensive spacing around Zion Williamson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:56",
+      "summary_phrase": "evolution of team offensive flow and ball movement",
+      "names_mentioned": [],
+      "excerpt": "there's just more of a flow. I think teams are finding a different way to find flow",
+      "quote": "There's just more of a flow. I think teams are finding a different way to find flow to move defenses around, so to get to the second side. It's been done before, I don't think it's new. You talk about the days of when San Antonio was running the through and the strong, and weak and strong, and their body and ball movement a ton. It is just to shift the defenses, just to get you to now, you get the matchup that you want and now you can attack it and exploit it with the defense being moved side to side.",
+      "text_blocks": [],
+      "start_seconds": 176,
+      "end_seconds": 215,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley compares modern ball movement to the classic San Antonio Spurs style. He says the goal is to shift defenses side to side to exploit matchups.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley describes the evolution of team offensive flow and the importance of ball movement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:54",
+      "summary_phrase": "coaching influences and international basketball impact",
+      "names_mentioned": [
+        "Taylor Jenkins"
+      ],
+      "excerpt": "you talk about what Taylor is doing in Memphis, like how he's got them playing the things",
+      "quote": "There's so many great coaches over the world. You talk about what Taylor is doing in Memphis, like how he's got them playing the things that he's done, his international background. Coach here at Darko has done a great job with these guys and how he just continues to evolve the game in different ways of teaching defense, different ways of teaching offense, the ball movement, the body movement, the selflessness of play, how aggressive they play.",
+      "text_blocks": [],
+      "start_seconds": 234,
+      "end_seconds": 264,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley praises the coaching styles of Taylor Jenkins and Darko Rajakovic, highlighting how their international backgrounds have influenced their focus on ball movement and selfless play.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Taylor Jenkins",
+          "Darko Rajakovic"
+        ],
+        "teams": [
+          "NOP",
+          "MEM",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses coaching influences and the impact of international basketball on team play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:37",
+      "summary_phrase": "defining the defensive anchor role for E.J. Liddell",
+      "names_mentioned": [
+        "E.J. Liddell"
+      ],
+      "excerpt": "what we want him to do is to be that defensive anchor, you know, protect the rim",
+      "quote": "What we want him to do is to be that defensive anchor, you know, protect the rim, protect the basket, run the floor, obviously a great screen setter to be able to get downhill to create openings for our guards. But it goes back to again, can he be that dominant force in the middle of the floor to be able to protect the rim and protect the basket with our defense, anchoring that.",
+      "text_blocks": [],
+      "start_seconds": 277,
+      "end_seconds": 305,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley defines the role for EJ Liddell as a defensive anchor. He wants Liddell to be a dominant force in the middle, protecting the rim and setting screens to help the guards get downhill.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "E.J. Liddell"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley defines the expectations for E.J. Liddell as a defensive anchor for the team.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "05:22",
+      "summary_phrase": "evaluating defensive presence and shot-blocking ability",
+      "names_mentioned": [],
+      "excerpt": "more than anything, it's his defensive presence. He does a great job of, you know, probing the lane",
+      "quote": "More than anything, it's his defensive presence. He does a great job of, you know, probing the lane, blocking shots, and just deterring shots from guys getting down there.",
+      "text_blocks": [],
+      "start_seconds": 322,
+      "end_seconds": 333,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley highlights EJ Liddell's defensive presence, noting his ability to probe the lane and deter shots. He says Liddell's shot-blocking is a key part of his impact.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "E.J. Liddell"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley evaluates the defensive presence and shot-blocking ability of E.J. Liddell.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "nCyF-Eudslk",
+  "url": "https://www.youtube.com/watch?v=nCyF-Eudslk",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-28T23:52:45Z",
+  "duration_seconds": 349,
+  "processed_at": "2026-12-29T01:36:47Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false
+}

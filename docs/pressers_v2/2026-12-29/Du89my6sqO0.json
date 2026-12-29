@@ -1,0 +1,235 @@
+{
+  "video_title": "Kenny Atkinson STUNNED by Neemias Queta Threes | Celtics vs Cavs Pregame",
+  "speakers_seen": [
+    "Kenny Atkinson",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:46",
+      "summary_phrase": "Kenny Atkinson on Boston Celtics' offensive rebounding threat",
+      "names_mentioned": [],
+      "excerpt": "Offensive rebound is the first thing that comes to my mind. They're going to make shots.",
+      "quote": "Offensive rebound is the first thing that comes to my mind. They're going to make shots. They got great players, a lot of talent. Are we going to be able to hold them to one shot? You give a team like that with that kind of talent, multiple possessions, it's going to be a long night.",
+      "verbatim_original_language": "",
+      "start_seconds": 46,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the key to beating the Celtics tonight is limiting their second chances. He notes that if you give a team with that much talent multiple possessions it is going to be a long night.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the challenge of rebounding against the Boston Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:15",
+      "summary_phrase": "Kenny Atkinson on defensive philosophy against three-point shooting teams",
+      "names_mentioned": [],
+      "excerpt": "There's probably more of an urgency to get out and contest and get great jump height.",
+      "quote": "There's probably more of an urgency to get out and contest and get great jump height on our contests and make them hard. But want to take away layups first.",
+      "verbatim_original_language": "",
+      "start_seconds": 75,
+      "end_seconds": 87,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 1,
+      "social_post": "Kenny Atkinson on the defensive game plan against the Celtics. He says the priority is to take away layups first while maintaining urgency to contest shots on the perimeter.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson explains the defensive priority of contesting shots while preventing layups.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:54",
+      "summary_phrase": "Kenny Atkinson on Cleveland Cavaliers' recent defensive improvement",
+      "names_mentioned": [],
+      "excerpt": "I think we're more active, more aggressive, foot forward, kind of like we did the past two years.",
+      "quote": "I think we're more active, more aggressive, foot forward, kind of like we did the past two years. I think our we've shifted back to that style. I think it's helped us.",
+      "verbatim_original_language": "",
+      "start_seconds": 114,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavaliers have shifted back to a more active and aggressive defensive style that mirrors the team identity from the past two years.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson reflects on the team's shift back to a more aggressive defensive style.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:26",
+      "summary_phrase": "Kenny Atkinson on the impact of moving Peyton Watson to the bench",
+      "names_mentioned": [
+        "Peyton Watson"
+      ],
+      "excerpt": "He just has fit better with one big on the floor. Allows him to roam a little more.",
+      "quote": "This is all about fit, what guys fit with each other. He just has fit better with one big on the floor. Allows him to roam a little more. He can be defensively be closer to the rim. He's an elite, elite rim protector. We've seen that the past couple of games, him making great blocks, great plays at the rim. Sometimes with the two bigs on the floor we don't get that. He's more on the perimeter, so that's been a good shift for him.",
+      "verbatim_original_language": "",
+      "start_seconds": 146,
+      "end_seconds": 179,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson explains the move to bring Peyton Watson off the bench. He says the shift allows Watson to be closer to the rim where he can be an elite rim protector rather than being stuck on the perimeter.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Peyton Watson"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson explains the reasoning behind moving Peyton Watson to the bench to improve his defensive impact.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:23",
+      "summary_phrase": "Kenny Atkinson on Neemias Queta's offensive development",
+      "names_mentioned": [
+        "Neemias Queta"
+      ],
+      "excerpt": "He just keeps getting better. Obviously athleticism is off the charts, how hard he plays, his activity.",
+      "quote": "He just keeps getting better. Obviously athleticism is off the charts, how hard he plays, his activity, more comfortable in their system. Major, major player for them right now.",
+      "verbatim_original_language": "",
+      "start_seconds": 203,
+      "end_seconds": 214,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson praises Neemias Queta ahead of tonight's game calling him a major player for the Celtics right now due to his athleticism and comfort in their system.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Neemias Queta"
+        ],
+        "teams": [
+          "CLE",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson praises the development and athleticism of Neemias Queta.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "04:04",
+      "summary_phrase": "Kenny Atkinson on Boston Celtics' defensive strengths",
+      "names_mentioned": [],
+      "excerpt": "Seems like they've made a shift, more emphasis on turning teams over like a lot of teams.",
+      "quote": "Seems like they've made a shift, more emphasis on turning teams over like a lot of teams have done. They really heavy in the gaps, active with their hands. So taking care of the ball is going to be huge for us tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 244,
+      "end_seconds": 261,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson notes that the Celtics have made a shift toward being more aggressive in the gaps to force turnovers. He says taking care of the ball will be huge for the Cavs tonight.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson analyzes the defensive pressure and ball-hawking tendencies of the Boston Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "04:46",
+      "summary_phrase": "Kenny Atkinson on team identity and rotation stability",
+      "names_mentioned": [
+        "Chris"
+      ],
+      "excerpt": "Starting to get more solid in our rotations where we want guys in their spots.",
+      "quote": "Starting to get more solid in our rotations where we want guys in their spots. I think that's that's helped. Took us a while to get there. We're still not there. We're still tinkering with some things. But I do think like you said, this time of year you have to really, really push to find your identity. We're getting closer.",
+      "verbatim_original_language": "",
+      "start_seconds": 286,
+      "end_seconds": 309,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavaliers are still tinkering with rotations but are getting closer to finding their identity as the season progresses.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the team's ongoing progress in establishing their identity and rotation stability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "Du89my6sqO0",
+  "url": "https://www.youtube.com/watch?v=Du89my6sqO0",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-29T00:09:00Z",
+  "duration_seconds": 325,
+  "processed_at": "2026-12-29T01:36:43Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,122 @@
+{
+  "video_title": "Joe Mazzulla PRAISES Jayson Tatum For Recent Form | Celtics vs Cavaliers Pregame",
+  "speakers_seen": [
+    "Joe Mazzulla"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "00:07",
+      "summary_phrase": "Joe Mazzulla on Neemias Queta's offensive development and versatility",
+      "names_mentioned": [
+        "Neemias Queta",
+        "Davion Mitchell"
+      ],
+      "excerpt": "you want to have a paint threat versus switching",
+      "quote": "One is screening is continuing to get better and better versus different coverages. I think also being a threat versus switching. There was a couple times last game that I had Davion Mitchell switched on to him and other guys and we were able to hold up seals and get him. You want to have a paint threat versus switching. So that and then obviously his perimeter shooting, finding the balance of taking the right shot versus moving the offense. I want him to have that confidence to be able to make one and to shoot it. As long as he is screening, crashing and doing the stuff in the paint when necessary, I think keeping his confidence going is being able to help stretch our offense.",
+      "verbatim_original_language": "",
+      "start_seconds": 7,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla on Neemias Queta's growth: He is continuing to get better at screening versus different coverages and becoming a real paint threat against switching defenses.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Neemias Queta",
+          "Davion Mitchell"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Joe Mazzulla discusses the offensive development and specific skill improvements of Neemias Queta during a pregame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "01:14",
+      "summary_phrase": "Joe Mazzulla on the Celtics' commitment to defensive identity",
+      "names_mentioned": [
+        "Brad Stevens",
+        "Joe Mazzulla"
+      ],
+      "excerpt": "we've always talked about trying to be just a well-balanced team on both ends of the floor",
+      "quote": "We've always talked about trying to be just a well-balanced team on both ends of the floor, making sure that we play where our offense positively impacts our defense and our defense positively impacts our offense. Since I've been here as an assistant and a head coach, defense has been the first thing that you talk about. The guys take pride in it and so you just want to take advantage of it. You have to have it, you can't win without it, and so just making sure that it just remains a staple of what we do is extremely important.",
+      "verbatim_original_language": "",
+      "start_seconds": 74,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla on the Celtics defensive identity: Defense has been the first thing we talk about since I have been here. You have to have it, you cannot win without it.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla explains the importance of maintaining a defensive identity as a staple of the Celtics team culture.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "03:16",
+      "summary_phrase": "Joe Mazzulla on Jayson Tatum's current form and growth mindset",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "I just know that he's playing like Jayson Tatum",
+      "quote": "I don't know the numbers or what run he's on. I just know that he's playing like Jayson Tatum. To me, it's just continuing to have an understanding of I'm a really good player, but I also have to get better. If we just keep that balance of give the game what it needs every single night, having an understanding of how you impact the team offensively, defensively, mentally, psychologically, having an understanding of regardless of how a game goes, if it goes well, get better, if it doesn't, get better, and just keep that mindset. Regardless of that I can get better. He enjoys that and we just got to keep that mindset.",
+      "verbatim_original_language": "",
+      "start_seconds": 196,
+      "end_seconds": 240,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Joe Mazzulla on Jayson Tatum's recent form: I do not know the numbers, I just know he is playing like Jayson Tatum. The key is just continuing to have an understanding of I am a really good player, but I also have to get better.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla discusses Jayson Tatum's current performance and his focus on maintaining a growth mindset regardless of game outcomes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "JQHCcP8rgL0",
+  "url": "https://www.youtube.com/watch?v=JQHCcP8rgL0",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-28T23:35:26Z",
+  "duration_seconds": 246,
+  "processed_at": "2026-12-29T01:36:40Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
