@@ -1,0 +1,138 @@
+{
+  "video_title": "Dejounte Murray Postgame On-Court Interview after Suns win against Golden State Warriors 110-107",
+  "speakers_seen": [
+    "Dejounte Murray",
+    "Amanda"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dejounte Murray",
+      "speakers": [
+        "Unidentified reporter",
+        "Dejounte Murray"
+      ],
+      "timestamp": "00:05",
+      "summary_phrase": "Dejounte Murray on the Suns' need to close games better",
+      "names_mentioned": [
+        "Dejounte Murray"
+      ],
+      "excerpt": "we want to be a great team, we got to understand and realize how to close basketball games",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Dejounte, great work out there. The game got a little too close for comfort. What was the message being communicated to you guys down the stretch?"
+        },
+        {
+          "speaker": "Dejounte Murray",
+          "text": "That was bad on our behalf. We got to be better. If we want to be a great team, we got to understand and realize how to close basketball games out from top to bottom."
+        }
+      ],
+      "start_seconds": 5,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Dejounte Murray admits the Suns need to improve their late game execution after the win against Golden State. He says that was bad on our behalf and they have to understand how to close basketball games out from top to bottom.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dejounte Murray discusses the Phoenix Suns' performance in the final minutes of their victory over the Golden State Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dejounte Murray",
+      "timestamp": "00:30",
+      "summary_phrase": "Dejounte Murray on his commitment to the Suns' winning culture",
+      "names_mentioned": [],
+      "excerpt": "I'm bought in to doing whatever coach and organization need me to do to win.",
+      "quote": "It's all about the win for me at the end of the day. I just want to win. I'm bought in to doing whatever coach and organization need me to do to win.",
+      "verbatim_original_language": "",
+      "start_seconds": 30,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Dejounte Murray on his role with the Suns. He says it is all about the win for him and he is bought in to doing whatever the coach and organization need him to do to win.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dejounte Murray explains his commitment to the Phoenix Suns organization and his willingness to adapt to help the team win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dejounte Murray",
+      "speakers": [
+        "Unidentified reporter",
+        "Dejounte Murray"
+      ],
+      "timestamp": "00:38",
+      "summary_phrase": "Dejounte Murray on Devin Booker's work ethic and team growth",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "He works every single day. He's a great person. He love the game.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Speaking of doing whatever it takes to win, you look at your guy Devin Booker, 32 points. He's been on a heater as of late. Since you've gotten here, how do you feel like you've been able to elevate his play?"
+        },
+        {
+          "speaker": "Dejounte Murray",
+          "text": "That's all Book, man. He works every single day. He's a great person. He love the game, and you know, we're just trying to compliment his game and make his game easier and him understanding for him to keep making them strides to the next level to make us better as well."
+        }
+      ],
+      "start_seconds": 38,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Dejounte Murray on Devin Booker. He says that is all Book and credits his work ethic. He adds that the team is just trying to compliment his game and make his game easier as he takes strides to the next level.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dejounte Murray praises Devin Booker's work ethic and discusses how the team is working to complement his play style.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "eRDlciXQKmI",
+  "url": "https://www.youtube.com/watch?v=eRDlciXQKmI",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-29T05:08:02Z",
+  "duration_seconds": 70,
+  "processed_at": "2026-12-29T05:33:42Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false
+}
