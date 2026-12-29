@@ -1,0 +1,339 @@
+{
+  "video_title": "Full Denver Nuggets Postgame Media Availability vs. MIN🎙",
+  "speakers_seen": [
+    "Michael Malone",
+    "Christian Braun",
+    "Nikola Jokic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Michael Malone",
+      "timestamp": "00:12",
+      "summary_phrase": "Michael Malone on Nuggets' missed opportunities and defensive struggles",
+      "names_mentioned": [],
+      "excerpt": "we definitely missed some wide open looks that would have obviously made the game different",
+      "quote": "No, I thought tonight was, we only had 13 turnovers. There were possessions they definitely did a good job, you know, I mean they are a good defensive team, but we definitely missed some wide open looks that would have obviously made the game different, but those nights happen. And you know, the second half, we only give up 45 points, we played a much better brand defensively. I think their first half, they got to the paint way too easy. The second half, much better, we only gave up 20 in the paint. So that's got to be better when we play them in a couple of days.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Michael Malone on the Nuggets defensive effort tonight: We only gave up 20 in the paint in the second half. That has to be better when we play them in a couple of days.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Michael Malone discusses the team's defensive performance and missed offensive opportunities following a loss to the Minnesota Timberwolves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Michael Malone",
+      "timestamp": "01:57",
+      "summary_phrase": "Michael Malone on Nuggets' lack of aggressiveness and poor ball movement",
+      "names_mentioned": [
+        "LaMelo Ball"
+      ],
+      "excerpt": "I thought we got blown by though. I didn't think guys squared the ball well enough",
+      "quote": "I thought it was there. I thought we got blown by though. I didn't think guys squared the ball well enough. I thought we were up and aggressive but not, we didn't do a good enough job stopping the first move. You have to make NBA players make a secondary move. They got into the paint, and again, I don't want to, we had a tough night. We forced 23 turnovers for 27 points. To say that we weren't aggressive tonight, I don't know. I thought we were. I don't know how many steals we forced, we had 11 steals, but I just, I just think the one-on-one had to be better. And when you get beat like we got beat early in the clock, it's tough for your secondary teammate to be there for you, they're too late.",
+      "text_blocks": [],
+      "start_seconds": 117,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Michael Malone on the defensive breakdown: When you get beat like we got beat early in the clock it is tough for your secondary teammate to be there for you. They are too late.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Michael Malone evaluates the team's defensive aggressiveness and individual defensive breakdowns during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Michael Malone",
+      "timestamp": "03:30",
+      "summary_phrase": "Michael Malone on the competitive matchup between Nikola Jokic and Rudy Gobert",
+      "names_mentioned": [
+        "Nikola Jokic",
+        "Rudy Gobert"
+      ],
+      "excerpt": "they've always been so interesting to me. It's always been about who times who",
+      "quote": "Yeah, no they are. You know, Joe, you know he ends up with 32, but you're right. He makes it challenging. They've always been so interesting to me. It's always been about who times who. You know, and there was a period there where Gobert really timed him well when he was young, and then there was a four or five year period where he could not time him, and he really kept him off balance, and that's a real battle. It reminds me of old school NBA basketball. I mean it's a lot of physicality. I didn't expect him to make a three, but the 2017, he had a great night. Yeah, and both those guys, I mean they're going to be in the Hall of Fame.",
+      "text_blocks": [],
+      "start_seconds": 210,
+      "end_seconds": 259,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Michael Malone on the Jokic vs Gobert matchup: It reminds me of old school NBA basketball. It is a lot of physicality. Both those guys are going to be in the Hall of Fame.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nikola Jokic",
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "DEN",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Michael Malone reflects on the long-standing competitive matchup between Nikola Jokic and Rudy Gobert.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Michael Malone",
+      "timestamp": "04:47",
+      "summary_phrase": "Michael Malone on Kentavious Caldwell-Pope's shooting struggles",
+      "names_mentioned": [
+        "Kentavious Caldwell-Pope",
+        "Rudy Gobert"
+      ],
+      "excerpt": "I think he's going to make shots. I do, and I thought the shots that were created for him were great looks",
+      "quote": "I think he's going to make shots. I do, and I thought the shots that were created for him were great looks. And you know, there's a, I guess you could say, well, Cam just drive the ball to the basket at Gobert. I don't, I don't think that's what you do in these games. It's easy to say that after the fact when he misses with the looks that he had, but it shows you that his teammates believe in him. I mean the ball, when he was open, they threw him the ball, and they should. He's done that over the course of his career. I mean this is a guy that's made 10 plus threes in a game. You know, and Cam, I'm sure he's disappointed in himself not making the shots, but we are who we are, you know, and he's out there, he gets paid to do that, and you have to trust guys to do that.",
+      "text_blocks": [],
+      "start_seconds": 287,
+      "end_seconds": 349,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Michael Malone on KCPs shooting struggles: I think he is going to make shots. The shots that were created for him were great looks. You have to trust guys to do that.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kentavious Caldwell-Pope"
+        ],
+        "teams": [
+          "DEN",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Michael Malone defends Kentavious Caldwell-Pope after he struggled with his shooting performance against Minnesota.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Michael Malone",
+      "timestamp": "08:23",
+      "summary_phrase": "Michael Malone on Aaron Gordon's injury status",
+      "names_mentioned": [
+        "Aaron Gordon",
+        "Steve"
+      ],
+      "excerpt": "I'll find out tomorrow. It would be, it's a lot of guys out the same spot obviously",
+      "quote": "Yeah, I'll find out tomorrow. It would be, it's a lot of guys out the same spot obviously. Hoping for the best, you know, it's one of those, he's had some of these injuries, you know, over the years, but nothing very serious. But Steve said we'd know tomorrow and we can go from there. But if he's out, you know, there's other guys that can step up and play. I know that TB's close, I know Spencer's close, obviously with Rui, hopefully coming back for the next one. So you have some depth coming back, and if they're not back, we just have to make do with who we have.",
+      "text_blocks": [],
+      "start_seconds": 503,
+      "end_seconds": 546,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Michael Malone on Aaron Gordon injury status: I will find out tomorrow. Hoping for the best. If he is out there are other guys that can step up and play.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Michael Malone provides an update on Aaron Gordon's injury status and mentions the team's depth.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Christian Braun",
+      "timestamp": "09:07",
+      "summary_phrase": "Christian Braun on the team's poor first-half performance",
+      "names_mentioned": [],
+      "excerpt": "we just didn't play well enough in the first half. I think we didn't do a lot of things right",
+      "quote": "We just didn't play well enough in the first half. I think we didn't do a lot of things right in the first half. Not enough intensity, we didn't rebound very well. I think in the second half we did a lot of things, you know, really well, but got to put it for four quarters against those guys, and I think they brought it more than we did tonight.",
+      "text_blocks": [],
+      "start_seconds": 547,
+      "end_seconds": 574,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Christian Braun on the Nuggets loss: We just did not play well enough in the first half. Not enough intensity, we did not rebound very well. They brought it more than we did tonight.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Christian Braun reflects on the team's lack of intensity and poor performance during the first half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Christian Braun",
+      "timestamp": "10:02",
+      "summary_phrase": "Christian Braun on the need to help Nikola Jokic with rebounding",
+      "names_mentioned": [
+        "Nikola Jokic",
+        "Rudy Gobert"
+      ],
+      "excerpt": "we got to go help Yoke out. I think Rudy's obviously one of the best offensive rebounders you'll find",
+      "quote": "We got to go help Yoke out. I think Rudy's obviously one of the best offensive rebounders you'll find, so we got to go help him out, put bodies on him. And then just want the ball. I think, you know, starts with me. I think that I haven't rebounded the ball near, you know, well enough this year, so I got to do a better job and I think that'll help everybody else out.",
+      "text_blocks": [],
+      "start_seconds": 602,
+      "end_seconds": 631,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Christian Braun on rebounding: We have to go help Yoke out. I think I have not rebounded the ball near well enough this year, so I have to do a better job.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic",
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "DEN",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Christian Braun discusses the need for the team to help Nikola Jokic with rebounding against Rudy Gobert.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Nikola Jokic",
+      "timestamp": "13:05",
+      "summary_phrase": "Nikola Jokic on his competitive history with Rudy Gobert",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "depends on the day, depends on the, you know, some sometimes he has a good day",
+      "quote": "Well yeah, I mean, you know, it depends on the day, depends on the, you know, some sometimes he has a good day, sometimes I have a good day, you know. It's uh, like you said, I play against him, but I'm the most in the, against any team, uh, team against any opponent, and I think we know each other pretty well and, you know, sometimes I have a good game, sometimes he has a good game, so it's uh, whatever it means.",
+      "text_blocks": [],
+      "start_seconds": 785,
+      "end_seconds": 817,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Nikola Jokic on his rivalry with Rudy Gobert: It depends on the day. Sometimes he has a good day, sometimes I have a good day. We know each other pretty well.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "DEN",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic shares his thoughts on his competitive history and individual battles against Rudy Gobert.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Nikola Jokic",
+      "timestamp": "15:22",
+      "summary_phrase": "Nikola Jokic on the league-wide trend of crashing the glass",
+      "names_mentioned": [],
+      "excerpt": "I think it's a new trend in NBA that everybody is going into the tough offensive glass",
+      "quote": "I think it's a new trend in NBA that everybody is going into the tough offensive glass in, you know, and how the league is going to shooting, shooting a lot, you know, let's say they tonight they had 90 125 shots, you know, and 35 in it's uh, everybody is crashing, everybody is going, so, you know, it's um the new trend in NBA, which uh, makes, I don't know, we didn't we didn't uh adjust as a team, or um because sometimes we do the same thing, I we do the same thing to the to the opponent.",
+      "text_blocks": [],
+      "start_seconds": 922,
+      "end_seconds": 960,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Nikola Jokic on the state of the NBA: It is a new trend in NBA that everybody is going into the tough offensive glass. We did not adjust as a team.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic comments on the league-wide trend of teams aggressively crashing the offensive glass.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Nikola Jokic",
+      "timestamp": "16:30",
+      "summary_phrase": "Nikola Jokic on the team's slow start and Minnesota's physicality",
+      "names_mentioned": [],
+      "excerpt": "we were always like step slower, we were always like one second slower",
+      "quote": "I don't know that they scored 31 and 37 points in the first two quarters, that's that's a lot, and then I think that's uh we were always like step slower, we were always like one second slower to box out, to contest, whatever pick and roll, we were even in defense and offense, so, for some reason, step slower one second step slower than them, and they were they were attacking us, they were attacking the glass, they were attacking the the closeouts, so, you know, the especially in those first five seconds I think they're really good, they're really um deadly to create that first penetration, and then second, third, they're really good in that in those drives and drives and kicks.",
+      "text_blocks": [],
+      "start_seconds": 990,
+      "end_seconds": 1038,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nikola Jokic on the slow start against Minnesota: We were always a step slower. A second slower to box out, to contest, whatever pick and roll. They were attacking us.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic explains why the team struggled to keep up with Minnesota's pace and physicality during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "oMbrMB7mZHE",
+  "url": "https://www.youtube.com/watch?v=oMbrMB7mZHE",
+  "channel_team": "Denver Nuggets",
+  "published": "2026-12-29T08:09:48Z",
+  "duration_seconds": 1214,
+  "processed_at": "2026-12-29T08:28:08Z",
+  "run_id": "2026-12-29-overnight",
+  "is_one_off": false
+}
