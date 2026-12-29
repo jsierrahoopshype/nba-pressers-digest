@@ -12,14 +12,14 @@
       "summary_phrase": "Ayo Dosunmu on maintaining team identity during a long season",
       "names_mentioned": [],
       "excerpt": "you got to just block out all the noise and just understand what got us here",
-      "quote": "Just all about finding it. Each and every game we have opportunity to do so and sometimes when you are in the fog or you are not playing the best of basketball that you want to play, you got to just block out all the noise and just understand what got us here and what's our identity. We really leaned into that tonight. It's a long season like I said, you are going to have ups and downs. You are not going to play great basketball throughout the whole season. You are going to have a little bit slippage, but it's all about making sure the slippage doesn't get too far.",
+      "quote": "It is all about finding it. Each and every game we have opportunity to do so and sometimes when you are in the fog or you are not playing the best of basketball that you want to play, you got to just block out all the noise and just understand what got us here and what is our identity. We really leaned into that tonight. It is a long season like I said, you are going to have ups, downs. You are not going to play great basketball throughout the whole season. You are going to have a little bit slippage, but it is all about making sure the slippage does not get too far.",
       "text_blocks": [],
       "start_seconds": 6,
-      "end_seconds": 49,
+      "end_seconds": 50,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Ayo Dosunmu on the team navigating the long season: You have to block out the noise and understand what your identity is. It is all about making sure the slippage does not get too far.",
+      "social_post": "Ayo Dosunmu on the team navigating a long season: It is all about finding it and understanding what our identity is. We really leaned into that tonight.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -28,7 +28,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Ayo Dosunmu discusses the importance of maintaining team identity during the ups and downs of the NBA season.",
+        "context": "Ayo Dosunmu discusses the importance of maintaining team identity and managing the natural ups and downs of a long NBA season.",
         "best": false,
         "prompt": "47544341"
       }
@@ -36,18 +36,18 @@
     {
       "rank": 2,
       "speaker": "Ayo Dosunmu",
-      "timestamp": "00:58",
-      "summary_phrase": "Ayo Dosunmu on the intensity of the rivalry with the Timberwolves",
+      "timestamp": "00:59",
+      "summary_phrase": "Ayo Dosunmu on the intensity of the Timberwolves rivalry",
       "names_mentioned": [],
-      "excerpt": "the experience is there, the battles is there, it definitely gives you a little bit more edge",
-      "quote": "For sure, for sure. The experience is there, the battles is there. For sure it definitely gives you a little bit more edge knowing that when they see us, we see them. We understand the battles we had in the playoffs so it definitely does give you an extra motivation.",
+      "excerpt": "the experience is there, the battles is there. It definitely gives you a little bit more edge",
+      "quote": "For sure, for sure. The experience is there, the battles is there. It definitely gives you a little bit more edge, knowing that when they see us, we see them, we understand the battles we had in the playoffs, so it definitely does give you an extra motivation.",
       "text_blocks": [],
-      "start_seconds": 58,
+      "start_seconds": 59,
       "end_seconds": 77,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 5,
-      "social_post": "Ayo Dosunmu admits the history with the Timberwolves adds extra motivation: The experience is there and the battles are there. It definitely gives you an extra edge knowing that when they see us we see them.",
+      "social_score": 4,
+      "social_post": "Ayo Dosunmu says the history between these teams adds an edge: We understand the battles we had in the playoffs so it definitely does give you an extra motivation.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -56,7 +56,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Ayo Dosunmu reflects on the extra motivation provided by the rivalry with the Timberwolves following their past playoff battles.",
+        "context": "Ayo Dosunmu reflects on the heightened intensity and motivation that comes from playing against a rival team with a history of playoff battles.",
         "best": false,
         "prompt": "47544341"
       }
@@ -64,20 +64,20 @@
     {
       "rank": 3,
       "speaker": "Ayo Dosunmu",
-      "timestamp": "01:19",
-      "summary_phrase": "Ayo Dosunmu praises Rudy Gobert's performance",
+      "timestamp": "01:20",
+      "summary_phrase": "Ayo Dosunmu praises Rudy Gobert's performance against the Timberwolves",
       "names_mentioned": [
         "Rudy"
       ],
       "excerpt": "Rudy played great. He made plays, block shots, on the offensive end, with the defensive end",
       "quote": "Rudy played great. He played great. He made plays, block shots, on the offensive end, with the defensive end. He made his free throws, he made great passes. I think he played A-plus tonight.",
       "text_blocks": [],
-      "start_seconds": 79,
-      "end_seconds": 92,
+      "start_seconds": 80,
+      "end_seconds": 93,
       "speaker_confidence": "named",
       "news_score": 6,
-      "social_score": 4,
-      "social_post": "Ayo Dosunmu was highly impressed with Rudy Gobert tonight: He played great. He made plays, blocked shots, and made his free throws. I think he played A-plus tonight.",
+      "social_score": 5,
+      "social_post": "Ayo Dosunmu had high praise for Rudy Gobert after tonight's performance: He made plays, blocked shots, and made his free throws. I think he played A-plus tonight.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -91,25 +91,25 @@
           "teammates"
         ],
         "context": "Ayo Dosunmu praises Rudy Gobert for his high-level performance on both ends of the floor during the game.",
-        "best": false,
+        "best": true,
         "prompt": "47544341"
       }
     },
     {
       "rank": 4,
       "speaker": "Ayo Dosunmu",
-      "timestamp": "01:40",
+      "timestamp": "01:41",
       "summary_phrase": "Ayo Dosunmu on building positive momentum after a win",
       "names_mentioned": [],
       "excerpt": "in order to get to two, you got to get to one. In order to get to three",
-      "quote": "That's what's all about. It's all about positive momentum. It's all about in order to get to two, you got to get to one. In order to get to three, you got to get to two. We played great basketball throughout the season and it took one game for us to start sliding. So now we can use the same same thing and just start going the right direction, just keep stacking wins, keep putting the team first, keep understanding that each and every game matters and over time when you keep putting great habits down, you keep building positive momentum, we have great results.",
+      "quote": "That is what it is all about. It is all about positive momentum. It is all about in order to get to two, you got to get to one. In order to get to three, you got to get to two. We played great basketball throughout the season and it took one game for us to start sliding. So now we can use the same thing and just start going the right direction, just keep stacking wins, keep putting the team first, keep understanding that each and every game matters and over time when you keep putting great habits down, you keep building positive momentum, we have great results.",
       "text_blocks": [],
-      "start_seconds": 100,
-      "end_seconds": 140,
+      "start_seconds": 101,
+      "end_seconds": 143,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 2,
-      "social_post": "Ayo Dosunmu on building momentum: In order to get to two you have to get to one. We just have to keep stacking wins, keep putting the team first, and keep understanding that each and every game matters.",
+      "social_post": "Ayo Dosunmu on building momentum: It is all about in order to get to two, you have to get to one. We just keep stacking wins and keep putting the team first.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -118,7 +118,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Ayo Dosunmu explains the importance of building positive momentum and stacking wins after a recent victory.",
+        "context": "Ayo Dosunmu explains the team's focus on building positive momentum by stacking wins and maintaining good habits after a victory.",
         "best": false,
         "prompt": "47544341"
       }
@@ -134,7 +134,7 @@
   "channel_team": "Minnesota Timberwolves",
   "published": "2026-12-29T07:36:40Z",
   "duration_seconds": 187,
-  "processed_at": "2026-12-29T08:27:57Z",
+  "processed_at": "2026-12-29T08:29:02Z",
   "run_id": "2026-12-29-overnight",
   "is_one_off": false
 }

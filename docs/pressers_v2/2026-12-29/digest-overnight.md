@@ -112,6 +112,16 @@ From: [Jaden McDaniels Postgame Interview After Win Against Denver Nuggets \| 12
 
 <small>[Clip it](presserclips://clip?v=ycooIW3ARzw&t=37&q=2) · [Send to Slack](presserclips://clip?v=ycooIW3ARzw&t=37&q=2&slack=1)</small>
 
+**11. Ayo Dosunmu — "Rudy played great. He made plays, block shots, on the offensive end, with the defensive end" — Ayo Dosunmu praises Rudy Gobert's performance against the Timberwolves** [01:20](https://www.youtube.com/watch?v=oypy_tENFlk&t=80s)
+
+Ayo Dosunmu: "**Rudy** played great. He played great. He made plays, block shots, on the offensive end, with the defensive end. He made his free throws, he made great passes. I think he played A-plus tonight."
+
+[https://www.youtube.com/watch?v=oypy_tENFlk&t=80s](https://www.youtube.com/watch?v=oypy_tENFlk&t=80s)
+
+From: [“He [Rudy] Played Phenomenal Tonight.” \| Ayo Dosunmu Postgame Sound \| 12.28.26](https://www.youtube.com/watch?v=oypy_tENFlk) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=oypy_tENFlk&t=80&q=3) · [Send to Slack](presserclips://clip?v=oypy_tENFlk&t=80&q=3&slack=1)</small>
+
 **12. Dejounte Murray — "we got to understand and realize how to close basketball games out from top to bottom." — Dejounte Murray on the Suns' need to close out games better** [00:04](https://www.youtube.com/watch?v=eRDlciXQKmI&t=4s)
 
 **Unidentified reporter:** "The game got a little too close for comfort. What was the message being communicated to you guys down the stretch?"
@@ -136,23 +146,25 @@ From: [Cody Williams Postgame Interview With Alan Horton \| 12.28.26](https://ww
 
 <small>[Clip it](presserclips://clip?v=k64qiGHDIGs&t=82&q=3) · [Send to Slack](presserclips://clip?v=k64qiGHDIGs&t=82&q=3&slack=1)</small>
 
-**14. Ayo Dosunmu — "Rudy played great. He made plays, block shots, on the offensive end, with the defensive end" — Ayo Dosunmu praises Rudy Gobert's performance** [01:19](https://www.youtube.com/watch?v=oypy_tENFlk&t=79s)
-
-Ayo Dosunmu: "**Rudy** played great. He played great. He made plays, block shots, on the offensive end, with the defensive end. He made his free throws, he made great passes. I think he played A-plus tonight."
-
-[https://www.youtube.com/watch?v=oypy_tENFlk&t=79s](https://www.youtube.com/watch?v=oypy_tENFlk&t=79s)
-
-From: [“He [Rudy] Played Phenomenal Tonight.” \| Ayo Dosunmu Postgame Sound \| 12.28.26](https://www.youtube.com/watch?v=oypy_tENFlk) · *Minnesota Timberwolves*
-
-<small>[Clip it](presserclips://clip?v=oypy_tENFlk&t=79&q=3) · [Send to Slack](presserclips://clip?v=oypy_tENFlk&t=79&q=3&slack=1)</small>
-
-**15. Neemias Queta — "He wants me to communicate the same way I would with everybody else back home." — Neemias Queta on Joe Mazzulla's challenge to be more vocal** [03:11](https://www.youtube.com/watch?v=1vQUH3OsyeE&t=191s)
+**14. Neemias Queta — "He wants me to communicate the same way I would with everybody else back home." — Neemias Queta on Joe Mazzulla's challenge to be more vocal** [03:11](https://www.youtube.com/watch?v=1vQUH3OsyeE&t=191s)
 
 Neemias Queta: "Blunt and honest, just go out there and communicate, you know. He wants me to communicate the same way I would with everybody else back home, family, friends, and just go out there and be more vocal because he thinks I can, I can help. I think I've made progress in that area."
 
 [https://www.youtube.com/watch?v=1vQUH3OsyeE&t=191s](https://www.youtube.com/watch?v=1vQUH3OsyeE&t=191s)
 
 From: [Neemias Queta: I Can STILL Improve \| Celtics vs Cavaliers Postgame](https://www.youtube.com/watch?v=1vQUH3OsyeE) · *Boston Celtics*
+
+**15. LaMelo Ball — "The main thing tonight was just defense. We wasn't really worried about offense." — LaMelo Ball emphasizes defensive focus as key to victory** [00:25](https://www.youtube.com/watch?v=3gEZJyVToC0&t=25s)
+
+**Meghan McPeak:** "When you guys look at a bounce-back game like this, you are limited with bodies and you have to do it on the road, just walk me through the mindset that you guys were necessary to try to close them out and get timely plays down the stretch."
+
+**LaMelo Ball:** "Pretty much just everybody stick together, we all we got. And the main thing tonight was just defense. That was what we was preaching the whole locker room. We wasn't really worried about offense, everyone was just say defense, defense, defense. And we play defense, we going to win, and that's what happened."
+
+[https://www.youtube.com/watch?v=3gEZJyVToC0&t=25s](https://www.youtube.com/watch?v=3gEZJyVToC0&t=25s)
+
+From: [LaMelo Ball Postgame Interview After Win Against Denver Nuggets \| 12.29.26](https://www.youtube.com/watch?v=3gEZJyVToC0) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=3gEZJyVToC0&t=25&q=2) · [Send to Slack](presserclips://clip?v=3gEZJyVToC0&t=25&q=2&slack=1)</small>
 
 ---
 
@@ -966,25 +978,25 @@ Source: [https://www.youtube.com/watch?v=oMbrMB7mZHE](https://www.youtube.com/wa
 
 _Speakers identified: Michael Malone, Christian Braun, Nikola Jokic_
 
-**1. Michael Malone — "we definitely missed some wide open looks that would have obviously made the game different" — Michael Malone on Nuggets' missed opportunities and defensive struggles** [00:12](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=12s)
+**1. Michael Malone — "we definitely missed some wide open looks that would have obviously made the game different" — Michael Malone on Nuggets' poor shooting and defensive lapses against Minnesota** [00:12](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=12s)
 
-Michael Malone: "No, I thought tonight was, we only had 13 turnovers. There were possessions they definitely did a good job, you know, I mean they are a good defensive team, but we definitely missed some wide open looks that would have obviously made the game different, but those nights happen. And you know, the second half, we only give up 45 points, we played a much better brand defensively. I think their first half, they got to the paint way too easy. The second half, much better, we only gave up 20 in the paint. So that's got to be better when we play them in a couple of days."
+Michael Malone: "I thought tonight was, we only had 13 turnovers. There were possessions they definitely did a good job, they are a good defensive team, but we definitely missed some wide open looks that would have obviously made the game different, but those nights happen. In the second half, we only gave up 45 points, we played a much better brand defensively. I think their first half, they got to the paint way too easy. The second half, much better, we only gave up 20 in the paint. So that's got to be better when we play them in a couple of days."
 
 [https://www.youtube.com/watch?v=oMbrMB7mZHE&t=12s](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=12s)
 
 <small>[Clip it](presserclips://clip?v=oMbrMB7mZHE&t=12&q=1) · [Send to Slack](presserclips://clip?v=oMbrMB7mZHE&t=12&q=1&slack=1)</small>
 
-**2. Michael Malone — "I thought we got blown by though. I didn't think guys squared the ball well enough" — Michael Malone on Nuggets' lack of aggressiveness and poor ball movement** [01:57](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=117s)
+**2. Michael Malone — "I didn't think guys moved the ball well enough. I thought we were up and aggressive" — Michael Malone on Nuggets' lack of aggressiveness and poor ball movement** [01:57](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=117s)
 
-Michael Malone: "I thought it was there. I thought we got blown by though. I didn't think guys squared the ball well enough. I thought we were up and aggressive but not, we didn't do a good enough job stopping the first move. You have to make NBA players make a secondary move. They got into the paint, and again, I don't want to, we had a tough night. We forced 23 turnovers for 27 points. To say that we weren't aggressive tonight, I don't know. I thought we were. I don't know how many steals we forced, we had 11 steals, but I just, I just think the one-on-one had to be better. And when you get beat like we got beat early in the clock, it's tough for your secondary teammate to be there for you, they're too late."
+Michael Malone: "I thought it was there, I thought we got blown by though. I didn't think guys moved the ball well enough. I thought we were up and aggressive but we didn't do a good enough job stopping the first move. You have to make NBA players make a secondary move. They got into the paint and again, I don't want to, we had a tough night. We forced 23 turnovers for 27 points. To say that we weren't aggressive tonight, I don't know. I thought we were. I don't know how many steals we forced, we had 11 steals, but I just think the one-on-one had to be better."
 
 [https://www.youtube.com/watch?v=oMbrMB7mZHE&t=117s](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=117s)
 
 <small>[Clip it](presserclips://clip?v=oMbrMB7mZHE&t=117&q=2) · [Send to Slack](presserclips://clip?v=oMbrMB7mZHE&t=117&q=2&slack=1)</small>
 
-**3. Michael Malone — "they've always been so interesting to me. It's always been about who times who" — Michael Malone on the competitive matchup between Nikola Jokic and Rudy Gobert** [03:30](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=210s)
+**3. Michael Malone — "It's always been about who times who. There was a period there where Gobert really timed him well" — Michael Malone on the physical, tactical battle between Nikola Jokic and Rudy Gobert** [03:30](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=210s)
 
-Michael Malone: "Yeah, no they are. You know, Joe, you know he ends up with 32, but you're right. He makes it challenging. They've always been so interesting to me. It's always been about who times who. You know, and there was a period there where Gobert really timed him well when he was young, and then there was a four or five year period where he could not time him, and he really kept him off balance, and that's a real battle. It reminds me of old school NBA basketball. I mean it's a lot of physicality. I didn't expect him to make a three, but the 2017, he had a great night. Yeah, and both those guys, I mean they're going to be in the Hall of Fame."
+Michael Malone: "They've always been so interesting to me. It's always been about who times who. There was a period there where Gobert really timed him well when he was young, and then there was a four or five year period where he could not time him, and he really kept him off balance. That's a real battle. It reminds me of old school NBA basketball. It's a lot of physicality. I didn't expect him to make a three, but the 2017, he had a great night. Both those guys, they are going to be in the Hall of Fame."
 
 [https://www.youtube.com/watch?v=oMbrMB7mZHE&t=210s](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=210s)
 
@@ -992,55 +1004,55 @@ Michael Malone: "Yeah, no they are. You know, Joe, you know he ends up with 32, 
 
 **4. Michael Malone — "I think he's going to make shots. I do, and I thought the shots that were created for him were great looks" — Michael Malone on Kentavious Caldwell-Pope's shooting struggles** [04:47](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=287s)
 
-Michael Malone: "I think he's going to make shots. I do, and I thought the shots that were created for him were great looks. And you know, there's a, I guess you could say, well, Cam just drive the ball to the basket at Gobert. I don't, I don't think that's what you do in these games. It's easy to say that after the fact when he misses with the looks that he had, but it shows you that his teammates believe in him. I mean the ball, when he was open, they threw him the ball, and they should. He's done that over the course of his career. I mean this is a guy that's made 10 plus threes in a game. You know, and Cam, I'm sure he's disappointed in himself not making the shots, but we are who we are, you know, and he's out there, he gets paid to do that, and you have to trust guys to do that."
+Michael Malone: "I think he's going to make shots. I do, and I thought the shots that were created for him were great looks. There's a, I guess you could say, well, **Kentavious Caldwell-Pope** just drive the ball to the basket at Gobert. I don't think that's what you do in these games. It's easy to say that after the fact when he misses, but the looks that he had, but it shows you that his teammates believe in him. The ball, when he was open, they threw him the ball, and they should. He's done that over the course of his career. This is a guy that's made 10 plus threes in a game. I'm sure he's disappointed in himself not making the shots, but we are who we are, and he's out there, he gets paid to do that, and you have to trust guys to do that."
 
 [https://www.youtube.com/watch?v=oMbrMB7mZHE&t=287s](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=287s)
 
 <small>[Clip it](presserclips://clip?v=oMbrMB7mZHE&t=287&q=4) · [Send to Slack](presserclips://clip?v=oMbrMB7mZHE&t=287&q=4&slack=1)</small>
 
-**5. Michael Malone — "I'll find out tomorrow. It would be, it's a lot of guys out the same spot obviously" — Michael Malone on Aaron Gordon's injury status** [08:23](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=503s)
+**5. Christian Braun — "we didn't do a lot of things right in the first half. Not enough intensity" — Christian Braun on Nuggets' poor first half intensity and rebounding** [09:07](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=547s)
 
-Michael Malone: "Yeah, I'll find out tomorrow. It would be, it's a lot of guys out the same spot obviously. Hoping for the best, you know, it's one of those, he's had some of these injuries, you know, over the years, but nothing very serious. But **Steve** said we'd know tomorrow and we can go from there. But if he's out, you know, there's other guys that can step up and play. I know that TB's close, I know Spencer's close, obviously with Rui, hopefully coming back for the next one. So you have some depth coming back, and if they're not back, we just have to make do with who we have."
-
-[https://www.youtube.com/watch?v=oMbrMB7mZHE&t=503s](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=503s)
-
-<small>[Clip it](presserclips://clip?v=oMbrMB7mZHE&t=503&q=5) · [Send to Slack](presserclips://clip?v=oMbrMB7mZHE&t=503&q=5&slack=1)</small>
-
-**6. Christian Braun — "we just didn't play well enough in the first half. I think we didn't do a lot of things right" — Christian Braun on the team's poor first-half performance** [09:07](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=547s)
-
-Christian Braun: "We just didn't play well enough in the first half. I think we didn't do a lot of things right in the first half. Not enough intensity, we didn't rebound very well. I think in the second half we did a lot of things, you know, really well, but got to put it for four quarters against those guys, and I think they brought it more than we did tonight."
+Christian Braun: "We just didn't play well enough in the first half. I think we didn't do a lot of things right in the first half. Not enough intensity, we didn't rebound very well. I think in the second half we did a lot of things, you know, really well, but you got to play for four quarters against those guys and I think they brought it more than we did tonight."
 
 [https://www.youtube.com/watch?v=oMbrMB7mZHE&t=547s](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=547s)
 
-<small>[Clip it](presserclips://clip?v=oMbrMB7mZHE&t=547&q=6) · [Send to Slack](presserclips://clip?v=oMbrMB7mZHE&t=547&q=6&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=oMbrMB7mZHE&t=547&q=5) · [Send to Slack](presserclips://clip?v=oMbrMB7mZHE&t=547&q=5&slack=1)</small>
 
-**7. Christian Braun — "we got to go help Yoke out. I think Rudy's obviously one of the best offensive rebounders you'll find" — Christian Braun on the need to help Nikola Jokic with rebounding** [10:02](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=602s)
+**6. Christian Braun — "I think you need to figure out how to win games without making shots" — Christian Braun on the need to win games without making shots** [09:33](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=573s)
 
-Christian Braun: "We got to go help Yoke out. I think Rudy's obviously one of the best offensive rebounders you'll find, so we got to go help him out, put bodies on him. And then just want the ball. I think, you know, starts with me. I think that I haven't rebounded the ball near, you know, well enough this year, so I got to do a better job and I think that'll help everybody else out."
+Christian Braun: "I think you need to figure out how to win games without making shots and I think in the second half we, you know, we found a way. We did miss a lot of open ones, a lot of easy ones, I missed a couple at the rim, but you know, I don't think you ever want to blame the loss just on strictly, you know, making or missing shots. I think good teams always find a way to win games when they, when they miss shots."
+
+[https://www.youtube.com/watch?v=oMbrMB7mZHE&t=573s](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=573s)
+
+<small>[Clip it](presserclips://clip?v=oMbrMB7mZHE&t=573&q=6) · [Send to Slack](presserclips://clip?v=oMbrMB7mZHE&t=573&q=6&slack=1)</small>
+
+**7. Christian Braun — "we got to go help Jokic out. I think Rudy Gobert is obviously one of the best offensive rebounders" — Christian Braun on the need to help Nikola Jokic on the glass** [10:02](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=602s)
+
+Christian Braun: "We got to go help Jokic out. I think **Rudy Gobert** is obviously one of the best offensive rebounders you'll find, so we got to go help him out, put bodies on him, and then just want the ball. I think, you know, starts with me, I think that I haven't rebounded the ball near, you know, well enough this year, so I got to do a better job and I think that'll help everybody else out."
 
 [https://www.youtube.com/watch?v=oMbrMB7mZHE&t=602s](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=602s)
 
 <small>[Clip it](presserclips://clip?v=oMbrMB7mZHE&t=602&q=7) · [Send to Slack](presserclips://clip?v=oMbrMB7mZHE&t=602&q=7&slack=1)</small>
 
-**8. Nikola Jokic — "depends on the day, depends on the, you know, some sometimes he has a good day" — Nikola Jokic on his competitive history with Rudy Gobert** [13:05](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=785s)
+**8. Nikola Jokic — "sometimes he has a good day, sometimes I have a good day" — Nikola Jokic on the competitive nature of his matchups with Rudy Gobert** [13:05](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=785s)
 
-Nikola Jokic: "Well yeah, I mean, you know, it depends on the day, depends on the, you know, some sometimes he has a good day, sometimes I have a good day, you know. It's uh, like you said, I play against him, but I'm the most in the, against any team, uh, team against any opponent, and I think we know each other pretty well and, you know, sometimes I have a good game, sometimes he has a good game, so it's uh, whatever it means."
+Nikola Jokic: "Well, yeah, I mean, it depends on the day, depends on the, you know, some, sometimes he has a good day, sometimes I have a good day, you know. It's, like you said, I play against him, but I'm the most, in the, against any team, against any opponent, and I think we know each other pretty well and, you know, sometimes I have a good game, sometimes he has a good game, so it's, whatever it means."
 
 [https://www.youtube.com/watch?v=oMbrMB7mZHE&t=785s](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=785s)
 
 <small>[Clip it](presserclips://clip?v=oMbrMB7mZHE&t=785&q=8) · [Send to Slack](presserclips://clip?v=oMbrMB7mZHE&t=785&q=8&slack=1)</small>
 
-**9. Nikola Jokic — "I think it's a new trend in NBA that everybody is going into the tough offensive glass" — Nikola Jokic on the league-wide trend of crashing the glass** [15:22](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=922s)
+**9. Nikola Jokic — "I think it's a new trend in NBA that everybody is going to the offensive glass" — Nikola Jokic on the NBA trend of sending more bodies to the offensive glass** [15:21](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=921s)
 
-Nikola Jokic: "I think it's a new trend in NBA that everybody is going into the tough offensive glass in, you know, and how the league is going to shooting, shooting a lot, you know, let's say they tonight they had 90 125 shots, you know, and 35 in it's uh, everybody is crashing, everybody is going, so, you know, it's um the new trend in NBA, which uh, makes, I don't know, we didn't we didn't uh adjust as a team, or um because sometimes we do the same thing, I we do the same thing to the to the opponent."
+Nikola Jokic: "I think it's a new trend in NBA that everybody is going to the offensive glass and, you know, and how the league is going to shooting, shooting a lot, you know, let's say they tonight they had 90, 100 and 25 shots, you know, and 35 in it's, everybody is crashing, everybody is going, so, you know, it's, the new trend in NBA which makes, I don't know, we didn't, we didn't, adjust as a team, or, because sometimes we do the same thing, I, we do the same thing to the, to the opponent."
 
-[https://www.youtube.com/watch?v=oMbrMB7mZHE&t=922s](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=922s)
+[https://www.youtube.com/watch?v=oMbrMB7mZHE&t=921s](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=921s)
 
-<small>[Clip it](presserclips://clip?v=oMbrMB7mZHE&t=922&q=9) · [Send to Slack](presserclips://clip?v=oMbrMB7mZHE&t=922&q=9&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=oMbrMB7mZHE&t=921&q=9) · [Send to Slack](presserclips://clip?v=oMbrMB7mZHE&t=921&q=9&slack=1)</small>
 
-**10. Nikola Jokic — "we were always like step slower, we were always like one second slower" — Nikola Jokic on the team's slow start and Minnesota's physicality** [16:30](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=990s)
+**10. Nikola Jokic — "we were always like step slower, we were always like one second slower" — Nikola Jokic on Nuggets' slow start and Minnesota's transition dominance** [16:30](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=990s)
 
-Nikola Jokic: "I don't know that they scored 31 and 37 points in the first two quarters, that's that's a lot, and then I think that's uh we were always like step slower, we were always like one second slower to box out, to contest, whatever pick and roll, we were even in defense and offense, so, for some reason, step slower one second step slower than them, and they were they were attacking us, they were attacking the glass, they were attacking the the closeouts, so, you know, the especially in those first five seconds I think they're really good, they're really um deadly to create that first penetration, and then second, third, they're really good in that in those drives and drives and kicks."
+Nikola Jokic: "I don't know, they scored 31 and 37 points in the first two quarters, that's, that's a lot, and then I think that's, we were always like step slower, we were always like one second slower to box out, to contest, whatever pick and roll, we were even in defense and offense, so, for some reason, step slower, one second step slower than them, and they were, they were attacking us, they were attacking the glass, they were attacking the, the close outs, so, you know, the especially in those first five seconds, I think they are really good, they are really, um, deadly to create that first, penetration, and then, second, third, they are really good in that, in those drives and drives and kicks."
 
 [https://www.youtube.com/watch?v=oMbrMB7mZHE&t=990s](https://www.youtube.com/watch?v=oMbrMB7mZHE&t=990s)
 
@@ -1056,35 +1068,35 @@ _Speakers identified: Ayo Dosunmu, Unidentified speaker_
 
 **1. Ayo Dosunmu — "you got to just block out all the noise and just understand what got us here" — Ayo Dosunmu on maintaining team identity during a long season** [00:06](https://www.youtube.com/watch?v=oypy_tENFlk&t=6s)
 
-Ayo Dosunmu: "Just all about finding it. Each and every game we have opportunity to do so and sometimes when you are in the fog or you are not playing the best of basketball that you want to play, you got to just block out all the noise and just understand what got us here and what's our identity. We really leaned into that tonight. It's a long season like I said, you are going to have ups and downs. You are not going to play great basketball throughout the whole season. You are going to have a little bit slippage, but it's all about making sure the slippage doesn't get too far."
+Ayo Dosunmu: "It is all about finding it. Each and every game we have opportunity to do so and sometimes when you are in the fog or you are not playing the best of basketball that you want to play, you got to just block out all the noise and just understand what got us here and what is our identity. We really leaned into that tonight. It is a long season like I said, you are going to have ups, downs. You are not going to play great basketball throughout the whole season. You are going to have a little bit slippage, but it is all about making sure the slippage does not get too far."
 
 [https://www.youtube.com/watch?v=oypy_tENFlk&t=6s](https://www.youtube.com/watch?v=oypy_tENFlk&t=6s)
 
 <small>[Clip it](presserclips://clip?v=oypy_tENFlk&t=6&q=1) · [Send to Slack](presserclips://clip?v=oypy_tENFlk&t=6&q=1&slack=1)</small>
 
-**2. Ayo Dosunmu — "the experience is there, the battles is there, it definitely gives you a little bit more edge" — Ayo Dosunmu on the intensity of the rivalry with the Timberwolves** [00:58](https://www.youtube.com/watch?v=oypy_tENFlk&t=58s)
+**2. Ayo Dosunmu — "the experience is there, the battles is there. It definitely gives you a little bit more edge" — Ayo Dosunmu on the intensity of the Timberwolves rivalry** [00:59](https://www.youtube.com/watch?v=oypy_tENFlk&t=59s)
 
-Ayo Dosunmu: "For sure, for sure. The experience is there, the battles is there. For sure it definitely gives you a little bit more edge knowing that when they see us, we see them. We understand the battles we had in the playoffs so it definitely does give you an extra motivation."
+Ayo Dosunmu: "For sure, for sure. The experience is there, the battles is there. It definitely gives you a little bit more edge, knowing that when they see us, we see them, we understand the battles we had in the playoffs, so it definitely does give you an extra motivation."
 
-[https://www.youtube.com/watch?v=oypy_tENFlk&t=58s](https://www.youtube.com/watch?v=oypy_tENFlk&t=58s)
+[https://www.youtube.com/watch?v=oypy_tENFlk&t=59s](https://www.youtube.com/watch?v=oypy_tENFlk&t=59s)
 
-<small>[Clip it](presserclips://clip?v=oypy_tENFlk&t=58&q=2) · [Send to Slack](presserclips://clip?v=oypy_tENFlk&t=58&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=oypy_tENFlk&t=59&q=2) · [Send to Slack](presserclips://clip?v=oypy_tENFlk&t=59&q=2&slack=1)</small>
 
-**3. Ayo Dosunmu — "Rudy played great. He made plays, block shots, on the offensive end, with the defensive end" — Ayo Dosunmu praises Rudy Gobert's performance** [01:19](https://www.youtube.com/watch?v=oypy_tENFlk&t=79s)
+**3. Ayo Dosunmu — "Rudy played great. He made plays, block shots, on the offensive end, with the defensive end" — Ayo Dosunmu praises Rudy Gobert's performance against the Timberwolves** [01:20](https://www.youtube.com/watch?v=oypy_tENFlk&t=80s)
 
 Ayo Dosunmu: "**Rudy** played great. He played great. He made plays, block shots, on the offensive end, with the defensive end. He made his free throws, he made great passes. I think he played A-plus tonight."
 
-[https://www.youtube.com/watch?v=oypy_tENFlk&t=79s](https://www.youtube.com/watch?v=oypy_tENFlk&t=79s)
+[https://www.youtube.com/watch?v=oypy_tENFlk&t=80s](https://www.youtube.com/watch?v=oypy_tENFlk&t=80s)
 
-<small>[Clip it](presserclips://clip?v=oypy_tENFlk&t=79&q=3) · [Send to Slack](presserclips://clip?v=oypy_tENFlk&t=79&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=oypy_tENFlk&t=80&q=3) · [Send to Slack](presserclips://clip?v=oypy_tENFlk&t=80&q=3&slack=1)</small>
 
-**4. Ayo Dosunmu — "in order to get to two, you got to get to one. In order to get to three" — Ayo Dosunmu on building positive momentum after a win** [01:40](https://www.youtube.com/watch?v=oypy_tENFlk&t=100s)
+**4. Ayo Dosunmu — "in order to get to two, you got to get to one. In order to get to three" — Ayo Dosunmu on building positive momentum after a win** [01:41](https://www.youtube.com/watch?v=oypy_tENFlk&t=101s)
 
-Ayo Dosunmu: "That's what's all about. It's all about positive momentum. It's all about in order to get to two, you got to get to one. In order to get to three, you got to get to two. We played great basketball throughout the season and it took one game for us to start sliding. So now we can use the same same thing and just start going the right direction, just keep stacking wins, keep putting the team first, keep understanding that each and every game matters and over time when you keep putting great habits down, you keep building positive momentum, we have great results."
+Ayo Dosunmu: "That is what it is all about. It is all about positive momentum. It is all about in order to get to two, you got to get to one. In order to get to three, you got to get to two. We played great basketball throughout the season and it took one game for us to start sliding. So now we can use the same thing and just start going the right direction, just keep stacking wins, keep putting the team first, keep understanding that each and every game matters and over time when you keep putting great habits down, you keep building positive momentum, we have great results."
 
-[https://www.youtube.com/watch?v=oypy_tENFlk&t=100s](https://www.youtube.com/watch?v=oypy_tENFlk&t=100s)
+[https://www.youtube.com/watch?v=oypy_tENFlk&t=101s](https://www.youtube.com/watch?v=oypy_tENFlk&t=101s)
 
-<small>[Clip it](presserclips://clip?v=oypy_tENFlk&t=100&q=4) · [Send to Slack](presserclips://clip?v=oypy_tENFlk&t=100&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=oypy_tENFlk&t=101&q=4) · [Send to Slack](presserclips://clip?v=oypy_tENFlk&t=101&q=4&slack=1)</small>
 
 ---
 
