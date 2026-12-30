@@ -1,0 +1,635 @@
+{
+  "video_title": "Lakers vs Rockets | Postgame Interviews x Highlights: December 29, 2026",
+  "speakers_seen": [
+    "JJ Redick",
+    "Jake Laravia",
+    "Austin Reaves",
+    "Luka Doncic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "JJ Redick",
+      "timestamp": "00:00",
+      "summary_phrase": "JJ Redick on the Lakers' improved second-half execution",
+      "names_mentioned": [],
+      "excerpt": "I thought we did a better job in the second half.",
+      "quote": "I thought we did a better job in the second half. We had five rim attempts in the first half and 11 in the second half. Some of that was the nature of them playing drop tonight, but as the game wore on, when we did have early offense opportunities, whether it was man advantage or off throw-aheads, we did a nice job of making good reads. We had some layups and some threes, so the offensive execution was really good against a good defensive team.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JJ Redick on the Lakers second half adjustments against the Rockets: We had five rim attempts in the first half and 11 in the second half. We did a nice job of making good reads.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses the Lakers offensive execution in the second half against the Rockets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "00:47",
+      "summary_phrase": "JJ Redick credits defensive intensity for turning the game around",
+      "names_mentioned": [
+        "Shingun"
+      ],
+      "excerpt": "I thought what turned the game for us was just our defensive start to that third quarter.",
+      "quote": "I thought what turned the game for us was just our defensive start to that third quarter. I challenged Shingun at halftime, not in a demonstrative way, just saying you're going to have a big second half. We were walking on the floor, and I thought he was the head of the defense again tonight. His second-half activity was great.",
+      "text_blocks": [],
+      "start_seconds": 47,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JJ Redick on the defensive turnaround: I challenged Shingun at halftime. We were walking on the floor, and I thought he was the head of the defense again tonight.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alperen Sengun"
+        ],
+        "teams": [
+          "LAL",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "JJ Redick explains how he challenged Alperen Sengun at halftime to improve the team's defensive intensity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "JJ Redick",
+      "timestamp": "01:05",
+      "summary_phrase": "JJ Redick praises rookie Shingun's defensive energy",
+      "names_mentioned": [
+        "Shingun"
+      ],
+      "excerpt": "It's not an easy task, especially for a rookie. I thought he did a fantastic job.",
+      "quote": "When Carson came in, his activity and defensive energy, standing up Shingun, it's not an easy task, especially for a rookie. I thought he did a fantastic job and his minutes tonight as well.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JJ Redick on rookie Carson: His activity and defensive energy, standing up Shingun, it is not an easy task, especially for a rookie. I thought he did a fantastic job.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Carson",
+          "Alperen Sengun"
+        ],
+        "teams": [
+          "LAL",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "JJ Redick praises the defensive effort of Carson against Alperen Sengun.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "JJ Redick",
+      "timestamp": "01:36",
+      "summary_phrase": "JJ Redick on Mamu's decisive play and defensive execution",
+      "names_mentioned": [
+        "Mamu"
+      ],
+      "excerpt": "Mamu actually did a really, really good job of executing our defensive game plan and our coverages.",
+      "quote": "Mamu actually did a really, really good job of executing our defensive game plan and our coverages. He made some nice reads, had a couple really good closeout reads, and drives to pass. Mamu was the beneficiary of not just a Mamu kickout, but a number of guys finding him, and he was patient and just taking what was there.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JJ Redick on Mamu: Mamu actually did a really, really good job of executing our defensive game plan and our coverages. He made some nice reads.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mamu"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick highlights Mamu's execution of the defensive game plan and his offensive patience.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "JJ Redick",
+      "timestamp": "02:26",
+      "summary_phrase": "JJ Redick on the importance of players staying in rhythm",
+      "names_mentioned": [
+        "Russ"
+      ],
+      "excerpt": "As long as he's cleared to be on the court, he spends time on the court.",
+      "quote": "He does a great job, even if he's injured or out of the lineup, he does a great job of being on the court. As long as he's cleared to be on the court, he spends time on the court. He spends time on his touch shots, his threes, his post fades, all that stuff. So, not surprised that he was in a pretty good rhythm tonight, even though he'd been out a few games.",
+      "text_blocks": [],
+      "start_seconds": 146,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JJ Redick on player rhythm: As long as he is cleared to be on the court, he spends time on the court. He spends time on his touch shots, his threes, his post fades, all that stuff.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses a player's ability to maintain rhythm despite missing games due to injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "JJ Redick",
+      "timestamp": "03:11",
+      "summary_phrase": "JJ Redick on the importance of being shot-ready",
+      "names_mentioned": [],
+      "excerpt": "Being decisive again on closeouts, and that starts with being shot-ready.",
+      "quote": "It's being decisive again on closeouts, and that starts with being shot-ready. He hit the early three, and they're a heavy paint-swarm team, so that's a big part of why we wanted to touch the paint so that we could get spray-out threes and create closeout opportunities. It was a really good read from him on that play.",
+      "text_blocks": [],
+      "start_seconds": 191,
+      "end_seconds": 213,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "JJ Redick on offensive execution: It is being decisive again on closeouts, and that starts with being shot-ready. We wanted to touch the paint so that we could get spray-out threes.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick explains the importance of being shot-ready to punish teams that swarm the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "JJ Redick",
+      "timestamp": "03:46",
+      "summary_phrase": "JJ Redick on limiting Durant's impact",
+      "names_mentioned": [
+        "Durant"
+      ],
+      "excerpt": "We tried our best to limit his touches and limit his ability to play in space.",
+      "quote": "He missed his first four shots, I believe. They were shots that he makes, so a little bit of off-shooting. We tried our best to limit his touches and limit his ability to play in space. It's one of those things where him pulling up from mid-range, we feel like it's a layup. There's a reason he's the sixth-leading scorer of all time.",
+      "text_blocks": [],
+      "start_seconds": 226,
+      "end_seconds": 250,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "JJ Redick on defending Kevin Durant: We tried our best to limit his touches and limit his ability to play in space. It is one of those things where him pulling up from mid-range, we feel like it is a layup.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kevin Durant"
+        ],
+        "teams": [
+          "LAL",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "JJ Redick describes the defensive strategy used to limit Kevin Durant's impact on the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "JJ Redick",
+      "timestamp": "05:21",
+      "summary_phrase": "JJ Redick on the importance of competitive joy and killer instinct",
+      "names_mentioned": [],
+      "excerpt": "He's at his best when he's got that competitive joy and he also has just that killer instinct.",
+      "quote": "I wouldn't say often or all the time, but sometimes there is reminders needed that he's at his best when he's got that competitive joy and he also has just that killer instinct. His flow state is sort of the perfect balance of those two things.",
+      "text_blocks": [],
+      "start_seconds": 321,
+      "end_seconds": 339,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "JJ Redick on player mindset: Sometimes there is reminders needed that he is at his best when he has got that competitive joy and he also has just that killer instinct.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick reflects on the balance of competitive joy and killer instinct required for a player to be at their best.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "JJ Redick",
+      "timestamp": "06:10",
+      "summary_phrase": "JJ Redick on the team's ability to build leads",
+      "names_mentioned": [],
+      "excerpt": "I'm really happy that we're able to build leads in games.",
+      "quote": "I think it's a narrative. We're building leads. I'm really happy that we're able to build leads in games.",
+      "text_blocks": [],
+      "start_seconds": 370,
+      "end_seconds": 377,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "JJ Redick on the team building leads: I think it is a narrative. We are building leads. I am really happy that we are able to build leads in games.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick addresses the narrative surrounding the team's ability to build leads during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "JJ Redick",
+      "timestamp": "06:40",
+      "summary_phrase": "JJ Redick on the importance of role players stepping up",
+      "names_mentioned": [
+        "Yocic",
+        "Shingun"
+      ],
+      "excerpt": "There's a handful of guys in the league, and Shingun's one of them, that are tough to deal with.",
+      "quote": "He's such an important part of everything we're doing on both ends of the floor. I believe he's playing the most minutes of his career. This is a new role for him, to be such an important piece of a winning team, to anchor a defense, and to be asked to do a lot. We demand a lot from him, and he's really stepped up to the task. There's a handful of guys in the league, and Shingun's one of them, that are tough to deal with. He just played against Yocic that are tough to deal with. There's a reason these guys are all NBA players.",
+      "text_blocks": [],
+      "start_seconds": 400,
+      "end_seconds": 441,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "JJ Redick on Shingun: This is a new role for him, to be such an important piece of a winning team, to anchor a defense, and to be asked to do a lot. We demand a lot from him, and he has really stepped up to the task.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alperen Sengun",
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "LAL",
+          "HOU",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses the increased role and defensive responsibilities of a player while comparing him to other tough matchups like Nikola Jokic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Jake Laravia",
+      "timestamp": "08:51",
+      "summary_phrase": "Jake Laravia on his dunk and the team's chemistry",
+      "names_mentioned": [
+        "KD"
+      ],
+      "excerpt": "I got the pass and KD kind of closed out top side, so I just drove baseline.",
+      "quote": "I got the pass and KD kind of closed out top side, so I just drove baseline. I don't really know if I went up to go dunk it, but I must have because I went up right foot, right hand, and flushed it. It's a feeling I haven't felt in a while. I haven't dunked like that in a long time, so it definitely felt good.",
+      "text_blocks": [],
+      "start_seconds": 531,
+      "end_seconds": 557,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Jake Laravia on his dunk: I do not really know if I went up to go dunk it, but I must have because I went up right foot, right hand, and flushed it. It is a feeling I have not felt in a while.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevin Durant"
+        ],
+        "teams": [
+          "LAL",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jake Laravia describes a baseline drive and dunk against Kevin Durant.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Jake Laravia",
+      "timestamp": "09:38",
+      "summary_phrase": "Jake Laravia on the team's selflessness and chemistry",
+      "names_mentioned": [],
+      "excerpt": "I feel like this is just a very connected group.",
+      "quote": "I feel like this is just a very connected group. I feel like this is a group where people want to see other people win and succeed. And when that's the case, when you play unselfishly, egoless basketball, I mean, that's kind of what it's going to look like out on the court. And I think that's kind of the identity we're trying to create and the team that we're trying to be.",
+      "text_blocks": [],
+      "start_seconds": 578,
+      "end_seconds": 606,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Jake Laravia on team chemistry: I feel like this is just a very connected group. I feel like this is a group where people want to see other people win and succeed.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jake Laravia comments on the team's connected and unselfish identity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Jake Laravia",
+      "timestamp": "10:18",
+      "summary_phrase": "Jake Laravia on the importance of role clarity",
+      "names_mentioned": [
+        "Luka"
+      ],
+      "excerpt": "I think it's also just everyone understanding their role.",
+      "quote": "I think it's also just everyone understanding their role. Understanding that Luka is who he is, and he's going to get his shots up, and he's an incredible shot-maker. So, everyone that's new, especially, is like learning how to play around him, and a game like this is kind of showing what we're capable of when, you know, we're all meshed and connected and playing well and for each other.",
+      "text_blocks": [],
+      "start_seconds": 618,
+      "end_seconds": 645,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jake Laravia on playing with Luka: Everyone is learning how to play around him, and a game like this is kind of showing what we are capable of when we are all meshed and connected.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jake Laravia discusses the importance of role clarity and playing alongside Luka Doncic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Jake Laravia",
+      "timestamp": "10:47",
+      "summary_phrase": "Jake Laravia on his offensive rhythm and transition points",
+      "names_mentioned": [
+        "Luka"
+      ],
+      "excerpt": "A lot of times I run out and get ahead of the ball and able to get those transition points.",
+      "quote": "A lot of times I run out and get ahead of the ball and able to get those transition points where Luka does his throw-aheads. Making shots helps, for sure. But yeah, I definitely had it going in the first half.",
+      "text_blocks": [],
+      "start_seconds": 647,
+      "end_seconds": 663,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jake Laravia on transition offense: A lot of times I run out and get ahead of the ball and able to get those transition points where Luka does his throw-aheads.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jake Laravia explains his transition scoring and receiving throw-ahead passes from Luka Doncic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Jake Laravia",
+      "timestamp": "11:19",
+      "summary_phrase": "Jake Laravia on the importance of trust and execution",
+      "names_mentioned": [],
+      "excerpt": "Just staying connected and trusting each other on both sides of the basketball.",
+      "quote": "Just staying connected and trusting each other on both sides of the basketball. Trusting that everyone's going to do their job and their role, and then just going out there and executing what we talked about.",
+      "text_blocks": [],
+      "start_seconds": 679,
+      "end_seconds": 693,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jake Laravia on execution: Just staying connected and trusting each other on both sides of the basketball. Trusting that everyone is going to do their job and their role.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jake Laravia emphasizes the need for trust and execution on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Jake Laravia",
+      "timestamp": "11:40",
+      "summary_phrase": "Jake Laravia on his defensive-first mindset",
+      "names_mentioned": [
+        "T",
+        "Walk"
+      ],
+      "excerpt": "I feel like I'm definitely always more defensive-minded to start the game.",
+      "quote": "I feel like I'm definitely always more defensive-minded to start the game, because I'm trying to set the tone on that end. Me and T are kind of, and Walk, I feel like are those guys that kind of have to set the tone defensively. So that's always the main mindset. And then obviously when you see like your first couple shots going in, you can kind of, you know, am I hot offensively as well? And then you can kind of get going on both ends.",
+      "text_blocks": [],
+      "start_seconds": 700,
+      "end_seconds": 733,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Jake Laravia on his mindset: I feel like I am definitely always more defensive-minded to start the game, because I am trying to set the tone on that end.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jake Laravia discusses his defensive-first mindset and how it influences his offensive rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Jake Laravia",
+      "timestamp": "12:13",
+      "summary_phrase": "Jake Laravia on the importance of adaptability",
+      "names_mentioned": [],
+      "excerpt": "You kind of just have to expect the unexpected.",
+      "quote": "You kind of just have to expect the unexpected, that there's going to be nights where he has, you know, 30 points in the first quarter, and you have to be focused on certain things. And then there's going to be nights where, you know, he might need a little bit more help. So it's really just about being adaptable and, you know, figuring out early on in the game who you're going to have to be when you're out there.",
+      "text_blocks": [],
+      "start_seconds": 733,
+      "end_seconds": 764,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jake Laravia on adaptability: You kind of just have to expect the unexpected. It is really just about being adaptable and figuring out early on in the game who you are going to have to be.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jake Laravia talks about the need for adaptability based on the flow of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Luka Doncic",
+      "timestamp": "15:47",
+      "summary_phrase": "Luka Doncic on the team's physical defensive performance",
+      "names_mentioned": [],
+      "excerpt": "Obviously we know they're a very physical team, you know. We had to be physical against them.",
+      "quote": "Obviously we know they're a very physical team, you know. We had to be physical against them, so I think we did a pretty good job. My quad feels way better than it was a couple days ago, so just got to keep treating it.",
+      "text_blocks": [],
+      "start_seconds": 947,
+      "end_seconds": 964,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Luka Doncic on his injury status: My quad feels way better than it was a couple days ago, so just got to keep treating it.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Luka Doncic provides an update on his quad injury and the team's physical performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Luka Doncic",
+      "timestamp": "16:30",
+      "summary_phrase": "Luka Doncic on missing Christmas Day basketball",
+      "names_mentioned": [],
+      "excerpt": "I was very sad, you know, to miss Christmas.",
+      "quote": "Well, I was very sad, you know, to miss Christmas. You know, as a kid you always dream to play on the on those Christmas days. You know, everybody's going to be watching all the the good teams are playing. You always want to play on Christmas, but I couldn't go at all. You know, I probably didn't move for four days, so, you know, it was very sad that I wasn't be able to part of that.",
+      "text_blocks": [],
+      "start_seconds": 990,
+      "end_seconds": 1020,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 8,
+      "social_post": "Luka Doncic on missing Christmas games: I was very sad. As a kid you always dream to play on those Christmas days. I probably did not move for four days, so it was very sad that I was not be able to part of that.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Luka Doncic shares his disappointment about missing the team's Christmas Day game due to injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 20,
+      "speaker": "Luka Doncic",
+      "timestamp": "17:56",
+      "summary_phrase": "Luka Doncic on the team's depth and next-man-up mentality",
+      "names_mentioned": [],
+      "excerpt": "I just think we have a very deep team.",
+      "quote": "I just think we have a very deep team. Obviously some guys are in different roles that they weren't before. You know, the way they adjust, you know, it's it's pretty awesome. But we always, you know, have that next-man-up mentality and everybody has been stepping up if somebody's out. So that's why I think we have a really deep team.",
+      "text_blocks": [],
+      "start_seconds": 1076,
+      "end_seconds": 1099,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Luka Doncic on team depth: We have a very deep team. We always have that next-man-up mentality and everybody has been stepping up if somebody is out.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Luka Doncic praises the team's depth and the next-man-up mentality.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "a0Cs4ifn65o",
+  "url": "https://www.youtube.com/watch?v=a0Cs4ifn65o",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-30T08:37:29Z",
+  "duration_seconds": 1176,
+  "processed_at": "2026-12-30T09:11:46Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

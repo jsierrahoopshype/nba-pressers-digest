@@ -60,7 +60,15 @@ From: [Deni Avdija Postgame Interview \| Trail Blazers 132, Brooklyn Nets 118 \|
 
 <small>[Clip it](presserclips://clip?v=_P3J94JYQQg&t=393&q=6) · [Send to Slack](presserclips://clip?v=_P3J94JYQQg&t=393&q=6&slack=1)</small>
 
-**7. Mike Woodson — "Our starters took the night off. I thought our bench came in with some energy and played." — Mike Woodson criticizes Kings starters after poor performance against 76ers** [00:15](https://www.youtube.com/watch?v=6_JDQVOQluk&t=15s)
+**7. Luka Doncic — "I was very sad, you know, to miss Christmas." — Luka Doncic on missing Christmas Day basketball** [16:30](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=990s)
+
+Luka Doncic: "Well, I was very sad, you know, to miss Christmas. You know, as a kid you always dream to play on the on those Christmas days. You know, everybody's going to be watching all the the good teams are playing. You always want to play on Christmas, but I couldn't go at all. You know, I probably didn't move for four days, so, you know, it was very sad that I wasn't be able to part of that."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=990s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=990s)
+
+From: [Lakers vs Rockets \| Postgame Interviews x Highlights: December 29, 2026](https://www.youtube.com/watch?v=a0Cs4ifn65o) · *Los Angeles Lakers*
+
+**8. Mike Woodson — "Our starters took the night off. It's kind of how I look at it." — Mike Woodson criticizes his starters' performance against the 76ers** [00:15](https://www.youtube.com/watch?v=6_JDQVOQluk&t=15s)
 
 Mike Woodson: "As a coach, I didn't see this coming. I didn't. I thought we would come out and really compete. Our starters took the night off. It's kind of how I look at it. I thought our bench came in with some energy and played. But we were so far down, it was tough to get back in a game like this against a great team with great talent. But our starters were awful. I mean, they were just awful."
 
@@ -68,7 +76,7 @@ Mike Woodson: "As a coach, I didn't see this coming. I didn't. I thought we woul
 
 From: [Mike Woodson calls Kings starters ‘awful’ in loss to 76ers \| NBC Sports California](https://www.youtube.com/watch?v=6_JDQVOQluk) · *Sacramento Kings*
 
-**8. Nickeil Alexander-Walker — "He's been amazing. I love playing with Dyson." — Nickeil Alexander-Walker on Dyson Daniels' All-Star potential** [04:48](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s)
+**9. Nickeil Alexander-Walker — "He's been amazing. I love playing with Dyson." — Nickeil Alexander-Walker on Dyson Daniels' All-Star potential** [04:48](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s)
 
 Nickeil Alexander-Walker: "Yeah, he's got my vote if I had one. Or I think I do. But he's been amazing. I love playing with Dyson. Everything he does for us, we wouldn't be here. I know it's a team effort and everyone has contributed, but for me, Dyson is, the way he competes every night, what he does is not fun. And I don't think a lot of people have understand the work that he has to do on a nightly basis and willingly does it, doesn't complain, still a great teammate, gives confidence, finds guys, connects us as a group. Yeah, I mean it's invaluable. I love him and he's been doing great and he's got my vote."
 
@@ -78,7 +86,7 @@ From: [Hawks vs. Bulls Postgame Press Conference: Nickeil Alexander-Walker](http
 
 <small>[Clip it](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4) · [Send to Slack](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4&slack=1)</small>
 
-**9. Kevin Porter Jr. — "Can you kind of envision what things will look like with those two guys back?" — Kevin Porter Jr. on impact of returning teammates** [04:50](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
+**10. Kevin Porter Jr. — "Can you kind of envision what things will look like with those two guys back?" — Kevin Porter Jr. on impact of returning teammates** [04:50](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
 
 **Unidentified reporter:** "Obviously you haven't played with **Paulo** yet here and limited time with **Franz**."
 
@@ -90,7 +98,7 @@ From: [POSTGAME SOUND: ORLANDO MAGIC VS. CHARLOTTE HORNETS \| COACH SWEENEY & KE
 
 <small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=12) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=12&slack=1)</small>
 
-**10. Pascal Siakam — "I care so much about winning, like, it's, it's, I think my whole vibe and everything." — Pascal Siakam on maintaining positivity and accountability as a leader** [17:50](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1070s)
+**11. Pascal Siakam — "I care so much about winning, like, it's, it's, I think my whole vibe and everything." — Pascal Siakam on maintaining positivity and accountability as a leader** [17:50](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1070s)
 
 Pascal Siakam: "I care so much about winning, like, it's, it's, I think my whole vibe and everything that I do is like all predicated on winning. So then sometimes like, you know, when, when you don't win, um, it can take a toll on you. And I've had multiple conversations with coach like just trying to find my way and my, you know, my voice and and figure out a way to, um, continue to breathe like positivity to the team, continue to encourage the guys and and, you know, but but also, like, holding people accountable."
 
@@ -100,7 +108,7 @@ From: [Rick Carlisle, Kelly Oubre Jr. & Pascal Siakam on Thrilling Win vs. Clipp
 
 <small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=1070&q=13) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=1070&q=13&slack=1)</small>
 
-**11. Shai Gilgeous-Alexander — "He has amazing touch, amazing feel. He knows his way around the basket." — Shai Gilgeous-Alexander on the impact of adding post-up games** [01:40](https://www.youtube.com/watch?v=G70bhVumR5E&t=100s)
+**12. Shai Gilgeous-Alexander — "He has amazing touch, amazing feel. He knows his way around the basket." — Shai Gilgeous-Alexander on the impact of adding post-up games** [01:40](https://www.youtube.com/watch?v=G70bhVumR5E&t=100s)
 
 Shai Gilgeous-Alexander: "It is great. He has amazing touch, amazing feel. He knows his way around the basket. It is something that you can tell he has worked on his whole life. It is just the way he has played, it is innate to him, it is natural, and it has become a weapon for us."
 
@@ -110,7 +118,7 @@ From: [Shai Gilgeous-Alexander on Versatility \| Postgame Media \| December 29, 
 
 <small>[Clip it](presserclips://clip?v=G70bhVumR5E&t=100&q=3) · [Send to Slack](presserclips://clip?v=G70bhVumR5E&t=100&q=3&slack=1)</small>
 
-**12. Ousmane Dieng — "we got to make him shoot tough shot and yeah, I think we did it well" — Ousmane Dieng on the challenge of defending Shai Gilgeous-Alexander** [01:22](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=82s)
+**13. Ousmane Dieng — "we got to make him shoot tough shot and yeah, I think we did it well" — Ousmane Dieng on the challenge of defending Shai Gilgeous-Alexander** [01:22](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=82s)
 
 **Unidentified speaker:** "Obviously a guy like Shai can make that tough. It seemed like every time you all got within two possessions or three possessions in the fourth, they were able to go to an MVP and get buckets. Just how difficult was that down the stretch in terms of trying to get over the hump when he's able to kind of do what he does?"
 
@@ -122,7 +130,7 @@ From: [Ousmane Dieng Postgame Media Availability \| 12.29.26](https://www.youtub
 
 <small>[Clip it](presserclips://clip?v=QIAyi_6xPNQ&t=82&q=3) · [Send to Slack](presserclips://clip?v=QIAyi_6xPNQ&t=82&q=3&slack=1)</small>
 
-**13. Brandon Miller — "having a guy like that on the floor, not even just with me, just with the Hornets in general" — Brandon Miller on his chemistry and relationship with Nick Smith Jr.** [00:45](https://www.youtube.com/watch?v=YJ64jsu33eE&t=45s)
+**14. Brandon Miller — "having a guy like that on the floor, not even just with me, just with the Hornets in general" — Brandon Miller on his chemistry and relationship with Nick Smith Jr.** [00:45](https://www.youtube.com/watch?v=YJ64jsu33eE&t=45s)
 
 Brandon Miller: "That's big bro, big Jelly. Having a guy like that on the floor with me, it's always going to be fun times. Whether we're going through a tough moment or having the most fun as we can, we're going to make fun out of the situation. Having a guy like that on the floor, not even just with me, just with the Hornets in general, I think it makes a lot of stuff easier. He's been around a long time, so just him helping the younger guys and helping the mindsets around the building has been great for us."
 
@@ -132,7 +140,7 @@ From: [Brandon Miller Talks About Big 2nd Half vs. Magic \| 12/29/2026](https://
 
 <small>[Clip it](presserclips://clip?v=YJ64jsu33eE&t=45&q=2) · [Send to Slack](presserclips://clip?v=YJ64jsu33eE&t=45&q=2&slack=1)</small>
 
-**14. Stephon Castle — "I feel like you can put his name in the group with anybody right now." — Stephon Castle on Victor Wembanyama's historic scoring run** [01:05](https://www.youtube.com/watch?v=_ghnuvp9S78&t=65s)
+**15. Stephon Castle — "I feel like you can put his name in the group with anybody right now." — Stephon Castle on Victor Wembanyama's historic scoring run** [01:05](https://www.youtube.com/watch?v=_ghnuvp9S78&t=65s)
 
 Stephon Castle: "The way Vic's been playing all season, he's been unbelievable. I feel like you can put his name in the group with anybody right now, whether it's offensively or defensively. So I think that just speaks to the season he's having."
 
@@ -142,7 +150,15 @@ From: [Stephon Castle on Spurs Playing With a High Level of Connectedness](https
 
 <small>[Clip it](presserclips://clip?v=_ghnuvp9S78&t=65&q=3) · [Send to Slack](presserclips://clip?v=_ghnuvp9S78&t=65&q=3&slack=1)</small>
 
-**15. Kelly Oubre Jr. — "He's that catalyst on the offensive end to where you need a guy like that to rely on." — Kelly Oubre Jr. on Pascal Siakam's leadership and communication** [11:00](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=660s)
+**16. Jake Laravia — "I got the pass and KD kind of closed out top side, so I just drove baseline." — Jake Laravia on his dunk and the team's chemistry** [08:51](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=531s)
+
+Jake Laravia: "I got the pass and **KD** kind of closed out top side, so I just drove baseline. I don't really know if I went up to go dunk it, but I must have because I went up right foot, right hand, and flushed it. It's a feeling I haven't felt in a while. I haven't dunked like that in a long time, so it definitely felt good."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=531s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=531s)
+
+From: [Lakers vs Rockets \| Postgame Interviews x Highlights: December 29, 2026](https://www.youtube.com/watch?v=a0Cs4ifn65o) · *Los Angeles Lakers*
+
+**17. Kelly Oubre Jr. — "He's that catalyst on the offensive end to where you need a guy like that to rely on." — Kelly Oubre Jr. on Pascal Siakam's leadership and communication** [11:00](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=660s)
 
 Kelly Oubre Jr.: "Just stay steady, you know, continue to just do what he does. Obviously, he's a scorer, but he guards as well. He's very communicative on defense and on offense. He's that catalyst on the offensive end to where you need a guy like that to rely on in moments like tonight, in moments where you need a bucket, and in moments where you need somebody to be overly communicative."
 
@@ -152,7 +168,7 @@ From: [Rick Carlisle, Kelly Oubre Jr. & Pascal Siakam on Thrilling Win vs. Clipp
 
 <small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=660&q=9) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=660&q=9&slack=1)</small>
 
-**16. Kobe Brown — "we got stagnant super early in the fourth quarter, probably when there's like eight or nine minutes left" — Kobe Brown on Clippers' late-game offensive stagnation** [02:52](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=172s)
+**18. Kobe Brown — "we got stagnant super early in the fourth quarter, probably when there's like eight or nine minutes left" — Kobe Brown on Clippers' late-game offensive stagnation** [02:52](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=172s)
 
 Kobe Brown: "For us, I just think we got to keep the ball moving. In the fourth quarter, I think we got stagnant super early in the fourth quarter, probably when there's like eight or nine minutes left and just kind of went into iso ball. It just puts a lot of stress on those players like **Amir Coffey**. I feel like every time Amir gets the ball, I feel like he's going to score, but when we're doing that for eight minutes, it's going to be hard on him."
 
@@ -162,7 +178,7 @@ From: [Postgame Interviews \| Dec. 29, 2026 \| LA Clippers](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=172&q=6) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=172&q=6&slack=1)</small>
 
-**17. VJ Edgecombe — "I feel like that's a big adjustment, but I feel like I'm ready to be a primary scorer." — VJ Edgecombe on adjusting to being a primary scorer** [00:00](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=0s)
+**19. VJ Edgecombe — "I feel like that's a big adjustment, but I feel like I'm ready to be a primary scorer." — VJ Edgecombe on adjusting to being a primary scorer** [00:00](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=0s)
 
 VJ Edgecombe: "I feel like that's a big adjustment, but I feel like I'm ready to be a primary scorer. I feel like it's a big responsibility, but that's what I need to be for this team. I'm just trying to make sure everyone on my team is going. I'm just trying to make sure everyone is going."
 
@@ -172,7 +188,7 @@ From: [Philadelphia 76ers Practice Media Availability 🎙️ \| VJ Edgecombe \|
 
 <small>[Clip it](presserclips://clip?v=yUuWGDd7O4Y&t=0&q=1) · [Send to Slack](presserclips://clip?v=yUuWGDd7O4Y&t=0&q=1&slack=1)</small>
 
-**18. Amir Coffey — "Kobe is a super talented young player, we're both still learning new to the league" — Amir Coffey on his growing chemistry with Kobe Brown** [05:27](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=327s)
+**20. Amir Coffey — "Kobe is a super talented young player, we're both still learning new to the league" — Amir Coffey on his growing chemistry with Kobe Brown** [05:27](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=327s)
 
 Amir Coffey: "It's been good. Kobe is a super talented young player, we're both still learning new to the league and I feel like it's important for us to encourage each other and to boost each other's confidence. I was telling him great shot when he made a clutch shot at the end of the game and I feel like rooting for each other is really important."
 
@@ -1091,6 +1107,134 @@ Stephon Castle: "Coming into the game, we knew that was going to be physical. We
 [https://www.youtube.com/watch?v=_ghnuvp9S78&t=100s](https://www.youtube.com/watch?v=_ghnuvp9S78&t=100s)
 
 <small>[Clip it](presserclips://clip?v=_ghnuvp9S78&t=100&q=4) · [Send to Slack](presserclips://clip?v=_ghnuvp9S78&t=100&q=4&slack=1)</small>
+
+---
+
+## Lakers vs Rockets | Postgame Interviews x Highlights: December 29, 2026 — *Los Angeles Lakers*
+
+Source: [https://www.youtube.com/watch?v=a0Cs4ifn65o](https://www.youtube.com/watch?v=a0Cs4ifn65o)
+
+_Speakers identified: JJ Redick, Jake Laravia, Austin Reaves, Luka Doncic_
+
+**1. JJ Redick — "I thought we did a better job in the second half." — JJ Redick on the Lakers' improved second-half execution** [00:00](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=0s)
+
+JJ Redick: "I thought we did a better job in the second half. We had five rim attempts in the first half and 11 in the second half. Some of that was the nature of them playing drop tonight, but as the game wore on, when we did have early offense opportunities, whether it was man advantage or off throw-aheads, we did a nice job of making good reads. We had some layups and some threes, so the offensive execution was really good against a good defensive team."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=0s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=0s)
+
+**2. JJ Redick — "I thought what turned the game for us was just our defensive start to that third quarter." — JJ Redick credits defensive intensity for turning the game around** [00:47](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=47s)
+
+JJ Redick: "I thought what turned the game for us was just our defensive start to that third quarter. I challenged **Shingun** at halftime, not in a demonstrative way, just saying you're going to have a big second half. We were walking on the floor, and I thought he was the head of the defense again tonight. His second-half activity was great."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=47s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=47s)
+
+**3. JJ Redick — "It's not an easy task, especially for a rookie. I thought he did a fantastic job." — JJ Redick praises rookie Shingun's defensive energy** [01:05](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=65s)
+
+JJ Redick: "When Carson came in, his activity and defensive energy, standing up **Shingun**, it's not an easy task, especially for a rookie. I thought he did a fantastic job and his minutes tonight as well."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=65s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=65s)
+
+**4. JJ Redick — "Mamu actually did a really, really good job of executing our defensive game plan and our coverages." — JJ Redick on Mamu's decisive play and defensive execution** [01:36](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=96s)
+
+JJ Redick: "**Mamu** actually did a really, really good job of executing our defensive game plan and our coverages. He made some nice reads, had a couple really good closeout reads, and drives to pass. **Mamu** was the beneficiary of not just a **Mamu** kickout, but a number of guys finding him, and he was patient and just taking what was there."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=96s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=96s)
+
+**5. JJ Redick — "As long as he's cleared to be on the court, he spends time on the court." — JJ Redick on the importance of players staying in rhythm** [02:26](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=146s)
+
+JJ Redick: "He does a great job, even if he's injured or out of the lineup, he does a great job of being on the court. As long as he's cleared to be on the court, he spends time on the court. He spends time on his touch shots, his threes, his post fades, all that stuff. So, not surprised that he was in a pretty good rhythm tonight, even though he'd been out a few games."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=146s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=146s)
+
+**6. JJ Redick — "Being decisive again on closeouts, and that starts with being shot-ready." — JJ Redick on the importance of being shot-ready** [03:11](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=191s)
+
+JJ Redick: "It's being decisive again on closeouts, and that starts with being shot-ready. He hit the early three, and they're a heavy paint-swarm team, so that's a big part of why we wanted to touch the paint so that we could get spray-out threes and create closeout opportunities. It was a really good read from him on that play."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=191s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=191s)
+
+**7. JJ Redick — "We tried our best to limit his touches and limit his ability to play in space." — JJ Redick on limiting Durant's impact** [03:46](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=226s)
+
+JJ Redick: "He missed his first four shots, I believe. They were shots that he makes, so a little bit of off-shooting. We tried our best to limit his touches and limit his ability to play in space. It's one of those things where him pulling up from mid-range, we feel like it's a layup. There's a reason he's the sixth-leading scorer of all time."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=226s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=226s)
+
+**8. JJ Redick — "He's at his best when he's got that competitive joy and he also has just that killer instinct." — JJ Redick on the importance of competitive joy and killer instinct** [05:21](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=321s)
+
+JJ Redick: "I wouldn't say often or all the time, but sometimes there is reminders needed that he's at his best when he's got that competitive joy and he also has just that killer instinct. His flow state is sort of the perfect balance of those two things."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=321s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=321s)
+
+**9. JJ Redick — "I'm really happy that we're able to build leads in games." — JJ Redick on the team's ability to build leads** [06:10](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=370s)
+
+JJ Redick: "I think it's a narrative. We're building leads. I'm really happy that we're able to build leads in games."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=370s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=370s)
+
+**10. JJ Redick — "There's a handful of guys in the league, and Shingun's one of them, that are tough to deal with." — JJ Redick on the importance of role players stepping up** [06:40](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=400s)
+
+JJ Redick: "He's such an important part of everything we're doing on both ends of the floor. I believe he's playing the most minutes of his career. This is a new role for him, to be such an important piece of a winning team, to anchor a defense, and to be asked to do a lot. We demand a lot from him, and he's really stepped up to the task. There's a handful of guys in the league, and **Shingun**'s one of them, that are tough to deal with. He just played against **Yocic** that are tough to deal with. There's a reason these guys are all NBA players."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=400s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=400s)
+
+**11. Jake Laravia — "I got the pass and KD kind of closed out top side, so I just drove baseline." — Jake Laravia on his dunk and the team's chemistry** [08:51](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=531s)
+
+Jake Laravia: "I got the pass and **KD** kind of closed out top side, so I just drove baseline. I don't really know if I went up to go dunk it, but I must have because I went up right foot, right hand, and flushed it. It's a feeling I haven't felt in a while. I haven't dunked like that in a long time, so it definitely felt good."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=531s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=531s)
+
+**12. Jake Laravia — "I feel like this is just a very connected group." — Jake Laravia on the team's selflessness and chemistry** [09:38](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=578s)
+
+Jake Laravia: "I feel like this is just a very connected group. I feel like this is a group where people want to see other people win and succeed. And when that's the case, when you play unselfishly, egoless basketball, I mean, that's kind of what it's going to look like out on the court. And I think that's kind of the identity we're trying to create and the team that we're trying to be."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=578s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=578s)
+
+**13. Jake Laravia — "I think it's also just everyone understanding their role." — Jake Laravia on the importance of role clarity** [10:18](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=618s)
+
+Jake Laravia: "I think it's also just everyone understanding their role. Understanding that **Luka** is who he is, and he's going to get his shots up, and he's an incredible shot-maker. So, everyone that's new, especially, is like learning how to play around him, and a game like this is kind of showing what we're capable of when, you know, we're all meshed and connected and playing well and for each other."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=618s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=618s)
+
+**14. Jake Laravia — "A lot of times I run out and get ahead of the ball and able to get those transition points." — Jake Laravia on his offensive rhythm and transition points** [10:47](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=647s)
+
+Jake Laravia: "A lot of times I run out and get ahead of the ball and able to get those transition points where **Luka** does his throw-aheads. Making shots helps, for sure. But yeah, I definitely had it going in the first half."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=647s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=647s)
+
+**15. Jake Laravia — "Just staying connected and trusting each other on both sides of the basketball." — Jake Laravia on the importance of trust and execution** [11:19](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=679s)
+
+Jake Laravia: "Just staying connected and trusting each other on both sides of the basketball. Trusting that everyone's going to do their job and their role, and then just going out there and executing what we talked about."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=679s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=679s)
+
+**16. Jake Laravia — "I feel like I'm definitely always more defensive-minded to start the game." — Jake Laravia on his defensive-first mindset** [11:40](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=700s)
+
+Jake Laravia: "I feel like I'm definitely always more defensive-minded to start the game, because I'm trying to set the tone on that end. Me and **T** are kind of, and **Walk**, I feel like are those guys that kind of have to set the tone defensively. So that's always the main mindset. And then obviously when you see like your first couple shots going in, you can kind of, you know, am I hot offensively as well? And then you can kind of get going on both ends."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=700s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=700s)
+
+**17. Jake Laravia — "You kind of just have to expect the unexpected." — Jake Laravia on the importance of adaptability** [12:13](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=733s)
+
+Jake Laravia: "You kind of just have to expect the unexpected, that there's going to be nights where he has, you know, 30 points in the first quarter, and you have to be focused on certain things. And then there's going to be nights where, you know, he might need a little bit more help. So it's really just about being adaptable and, you know, figuring out early on in the game who you're going to have to be when you're out there."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=733s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=733s)
+
+**18. Luka Doncic — "Obviously we know they're a very physical team, you know. We had to be physical against them." — Luka Doncic on the team's physical defensive performance** [15:47](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=947s)
+
+Luka Doncic: "Obviously we know they're a very physical team, you know. We had to be physical against them, so I think we did a pretty good job. My quad feels way better than it was a couple days ago, so just got to keep treating it."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=947s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=947s)
+
+**19. Luka Doncic — "I was very sad, you know, to miss Christmas." — Luka Doncic on missing Christmas Day basketball** [16:30](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=990s)
+
+Luka Doncic: "Well, I was very sad, you know, to miss Christmas. You know, as a kid you always dream to play on the on those Christmas days. You know, everybody's going to be watching all the the good teams are playing. You always want to play on Christmas, but I couldn't go at all. You know, I probably didn't move for four days, so, you know, it was very sad that I wasn't be able to part of that."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=990s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=990s)
+
+**20. Luka Doncic — "I just think we have a very deep team." — Luka Doncic on the team's depth and next-man-up mentality** [17:56](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=1076s)
+
+Luka Doncic: "I just think we have a very deep team. Obviously some guys are in different roles that they weren't before. You know, the way they adjust, you know, it's it's pretty awesome. But we always, you know, have that next-man-up mentality and everybody has been stepping up if somebody's out. So that's why I think we have a really deep team."
+
+[https://www.youtube.com/watch?v=a0Cs4ifn65o&t=1076s](https://www.youtube.com/watch?v=a0Cs4ifn65o&t=1076s)
 
 ---
 
