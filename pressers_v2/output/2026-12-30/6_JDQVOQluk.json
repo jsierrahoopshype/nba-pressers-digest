@@ -1,0 +1,215 @@
+{
+  "video_title": "Mike Woodson calls Kings starters ‘awful’ in loss to 76ers | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:15",
+      "summary_phrase": "Mike Woodson criticizes Kings starters after poor performance against 76ers",
+      "names_mentioned": [],
+      "excerpt": "Our starters took the night off. I thought our bench came in with some energy and played.",
+      "quote": "As a coach, I didn't see this coming. I didn't. I thought we would come out and really compete. Our starters took the night off. It's kind of how I look at it. I thought our bench came in with some energy and played, but we were so far down, it was tough to get back in a game like this against a great team with great talent. But our starters were awful. I mean, they were just awful.",
+      "text_blocks": [],
+      "start_seconds": 15,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "Mike Woodson did not hold back after the Kings loss to the 76ers, saying his starters took the night off and were just awful.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "PHI"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Head coach Mike Woodson criticizes the performance of his starting lineup following a loss to the Philadelphia 76ers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:56",
+      "summary_phrase": "Mike Woodson demands soul-searching from team after unacceptable loss",
+      "names_mentioned": [],
+      "excerpt": "It's unacceptable. All of us got to go home and do some soul searching to get ready.",
+      "quote": "Nobody likes sitting through something like this, but it's unacceptable. All of us got to go home and do some soul searching to get ready for Brooklyn because we just can't have games like that. Our fans come out to see us compete, and that's what I expect our guys to do, and they didn't do that tonight.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Mike Woodson says the Kings need to do some soul searching before their next game against Brooklyn after an unacceptable performance.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Mike Woodson expresses his frustration with the team's effort and looks ahead to the next game against Brooklyn.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:30",
+      "summary_phrase": "Mike Woodson blames poor shooting and defense for lopsided loss",
+      "names_mentioned": [],
+      "excerpt": "We let our offense dictate. We couldn't make shots, and they climbed up in us defensively.",
+      "quote": "We let our offense dictate. We couldn't make shots, and they climbed up in us defensively, and we went the other way. I don't like seeing that because that just shows me that you just didn't compete tonight. They kind of had their way on the other end. It was so lopsided from our defense and our ability not to make shots. We missed I think 12 layups the first half, and I'm sitting there like, 'Wow, you're right there at the rim, we got to finish.' That didn't help matters offensively, but we got to be better than this, and I got to push us to be better.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mike Woodson points to missed layups and a lack of defensive intensity as the primary reasons for the Kings lopsided loss to Philadelphia.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson explains the team's struggles with shooting and defensive intensity during the loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:32",
+      "summary_phrase": "Mike Woodson praises bench performance despite overall team loss",
+      "names_mentioned": [
+        "Dylan",
+        "Monk",
+        "Max"
+      ],
+      "excerpt": "I thought our bench competed. Dylan and Monk came in and Max, everybody that came off that bench.",
+      "quote": "I thought our bench competed. Dylan and Monk came in and Max, everybody that came off that bench, I thought they came in and competed and gave us some energy, and that starting unit didn't do much for us tonight.",
+      "text_blocks": [],
+      "start_seconds": 152,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "While the starters struggled, Mike Woodson praised the energy and effort provided by the Kings bench unit tonight.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan",
+          "Monk",
+          "Max"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mike Woodson highlights the energy provided by the bench players compared to the starters.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Woodson",
+      "timestamp": "03:03",
+      "summary_phrase": "Mike Woodson discusses Max's development and need for physical improvement",
+      "names_mentioned": [
+        "Max"
+      ],
+      "excerpt": "Max has got a good feel for the game. He's got to get stronger, there's no doubt.",
+      "quote": "Max has got a good feel for the game. He's got to get stronger, there's no doubt about that, and start playing like a seven-footer. I think eventually he'll get there, but I think the injuries that he had kind of set him back a little bit. He's not in great shape, we got to get him in better shape, but he tries. I think here in the future, if we keep working with him, he's going to be a good piece to the puzzle.",
+      "text_blocks": [],
+      "start_seconds": 183,
+      "end_seconds": 216,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Woodson says Max has a good feel for the game but needs to get stronger and improve his conditioning to play like a seven footer.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Max"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mike Woodson discusses the physical development and conditioning needs of Max following his injury setbacks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mike Woodson",
+      "timestamp": "03:35",
+      "summary_phrase": "Mike Woodson evaluates Alex Karabane's development and NBA transition",
+      "names_mentioned": [
+        "Alex Karabane"
+      ],
+      "excerpt": "I feel good about playing Alex because he's smart enough, he makes winning plays.",
+      "quote": "The fact that he's been patient, he's been down in the D-League there and has played pretty well down there. I feel good about playing Alex because he's smart enough, he makes winning plays. He's won pretty much his whole college career, so he knows what that's about, and he's not going to do anything to hurt himself. He competes, and I thought he did a hell of a job coming in tonight.",
+      "text_blocks": [],
+      "start_seconds": 215,
+      "end_seconds": 243,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Woodson says he feels good about playing Alex Karabane because he is smart and makes winning plays.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alex Karabane"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson evaluates the performance and transition of Alex Karabane after his recent stint in the G League.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "6_JDQVOQluk",
+  "url": "https://www.youtube.com/watch?v=6_JDQVOQluk",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-30T06:11:23Z",
+  "duration_seconds": 262,
+  "processed_at": "2026-12-30T06:35:08Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

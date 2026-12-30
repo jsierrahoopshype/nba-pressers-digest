@@ -1,0 +1,209 @@
+{
+  "video_title": "Jordi Fernández Postgame Press Conference vs. Portland",
+  "speakers_seen": [
+    "Jordi Fernández"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordi Fernández",
+      "timestamp": "00:09",
+      "summary_phrase": "Jordi Fernández on the Nets' bench impact and starting group performance",
+      "names_mentioned": [],
+      "excerpt": "the starting group as a group was not good enough, not good enough to our standards",
+      "quote": "It is credit to the bench especially. I think that those guys brought the energy, brought us back into the game, mixing some starters that played well, but the starting group as a group was not good enough, not good enough to our standards. We need to be better. This team needed a win and they punched and punched and punched. They were more physical than us, and we just got to be better, especially on the road if we want to have some sort of success. We play well at times, but it is not good enough. We got to play with purpose and play really hard for four quarters.",
+      "verbatim_original_language": "",
+      "start_seconds": 9,
+      "end_seconds": 52,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jordi Fernandez says the Nets starting group was not good enough against Portland: The starting group as a group was not good enough, not good enough to our standards. We need to be better.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez discusses the performance of the Nets bench and starting lineup following a loss to the Portland Trail Blazers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordi Fernández",
+      "timestamp": "00:50",
+      "summary_phrase": "Jordi Fernández on late-game turnovers and team accountability",
+      "names_mentioned": [
+        "Mikal Bridges"
+      ],
+      "excerpt": "I don't ever want to see Mikal dropping his shoulders again. Turnovers happen, I don't care.",
+      "quote": "We have the ball with down three with whatever two minutes and we just turn it over and drop our shoulders. I don't ever want to see Mikal dropping his shoulders again. Turnovers happen, I don't care. I don't care. Just keep playing, keep playing hard, be aggressive, and everybody else on that first group. It is not just one turnover, there was a 50-50 ball and we did not win it and then it was over. They kept playing and playing and playing. So, that group has got to be better, and it is because I know all of them, they are better than this.",
+      "verbatim_original_language": "",
+      "start_seconds": 50,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Jordi Fernandez on Mikal Bridges after a turnover: I do not ever want to see Mikal dropping his shoulders again. Turnovers happen, I do not care. Just keep playing, keep playing hard, be aggressive.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mikal Bridges"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez criticizes Mikal Bridges for his body language after a late-game turnover during the loss to Portland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordi Fernández",
+      "timestamp": "01:23",
+      "summary_phrase": "Jordi Fernández on the physical disparity between the Nets and Blazers",
+      "names_mentioned": [],
+      "excerpt": "the way you start the game is the way you finish it at times",
+      "quote": "We are growing. We are not there yet, we have a lot of work to do. I think we found ways to fight and the reality is we were down in the first half, kept it close enough, kept fighting and swinging and swinging and swinging, especially like I said, the bench group that gave us great energy from Jordan to Tyler to everybody. Everybody that played off the bench brought the energy. And then when we were right there close enough, we were not physical enough. The way you start the game is the way you finish it at times, and that is what happened.",
+      "verbatim_original_language": "",
+      "start_seconds": 83,
+      "end_seconds": 124,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordi Fernandez on the Nets loss: The way you start the game is the way you finish it at times, and that is what happened. We were not physical enough.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez reflects on the team's lack of physicality and the energy provided by the bench unit during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordi Fernández",
+      "timestamp": "02:26",
+      "summary_phrase": "Jordi Fernández on the impact of Damian Lillard's absence",
+      "names_mentioned": [
+        "Damian Lillard"
+      ],
+      "excerpt": "obviously you add a Hall of Famer there, so it is a big difference",
+      "quote": "Obviously you add a Hall of Famer there, so it is a big difference. But I thought that regardless of that, we should have been better. We were down three like I said with two minutes to go and right there you have to be able to fight for the game and get the win. So, we did not do it and obviously we paid for it.",
+      "verbatim_original_language": "",
+      "start_seconds": 146,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordi Fernandez on the close loss: We were down three with two minutes to go and right there you have to be able to fight for the game and get the win. So, we did not do it and obviously we paid for it.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Damian Lillard"
+        ],
+        "teams": [
+          "BKN",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez comments on how Damian Lillard's absence affected the game while emphasizing that the Nets should have performed better regardless.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordi Fernández",
+      "timestamp": "02:55",
+      "summary_phrase": "Jordi Fernández on Jordan Poole's offensive performance",
+      "names_mentioned": [
+        "Jordan Poole"
+      ],
+      "excerpt": "he played like himself with the energy, with gravity, playing pick and roll",
+      "quote": "He played like himself with the energy, with gravity, playing pick and roll, getting to the free throw line. That is the Jordan Poole that we need, and I thought that right now he felt more comfortable and he made an impact, so we need more of that.",
+      "verbatim_original_language": "",
+      "start_seconds": 175,
+      "end_seconds": 193,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jordi Fernandez on Jordan Poole: He played like himself with the energy, with gravity, playing pick and roll, getting to the free throw line. That is the Jordan Poole that we need.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jordan Poole"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez evaluates Jordan Poole's offensive performance and his comfort level on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jordi Fernández",
+      "timestamp": "03:28",
+      "summary_phrase": "Jordi Fernández on Mikal Bridges' development and consistency",
+      "names_mentioned": [
+        "Mikal Bridges"
+      ],
+      "excerpt": "I believe this kid is very special and we are going through the ups and downs",
+      "quote": "It is all experiences and like I have always said, I believe this kid is very special and we are going through the ups and downs of a regular season and facing all these teams and good defenses and so forth. I know that when he is aggressive and he touches the paint, our offense is much better. He starts the game with shooting a lefty floater outside the paint and that is not what we want, and it lingers in the game and then when you decide to try to be aggressive it is harder. I think that he understands all that, he is a smart kid right now. It is like I said, all the first experiences and he is going to be ready for the sack.",
+      "verbatim_original_language": "",
+      "start_seconds": 208,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Jordi Fernandez on Mikal Bridges: I believe this kid is very special. I know that when he is aggressive and he touches the paint, our offense is much better.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mikal Bridges"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez discusses Mikal Bridges' development and the need for him to remain aggressive throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "m4oyYyCk5nQ",
+  "url": "https://www.youtube.com/watch?v=m4oyYyCk5nQ",
+  "channel_team": "Brooklyn Nets",
+  "published": "2026-12-30T05:48:36Z",
+  "duration_seconds": 254,
+  "processed_at": "2026-12-30T06:35:12Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false,
+  "third_party": true
+}

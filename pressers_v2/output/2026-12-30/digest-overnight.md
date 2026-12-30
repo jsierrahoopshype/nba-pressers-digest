@@ -48,7 +48,15 @@ From: [Isaiah Hartenstein on Balance \| Postgame Media \| December 29, 2026](htt
 
 <small>[Clip it](presserclips://clip?v=7bXE-tTCXuo&t=133&q=4) · [Send to Slack](presserclips://clip?v=7bXE-tTCXuo&t=133&q=4&slack=1)</small>
 
-**6. Nickeil Alexander-Walker — "He's been amazing. I love playing with Dyson." — Nickeil Alexander-Walker on Dyson Daniels' All-Star potential** [04:48](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s)
+**6. Mike Woodson — "Our starters took the night off. I thought our bench came in with some energy and played." — Mike Woodson criticizes Kings starters after poor performance against 76ers** [00:15](https://www.youtube.com/watch?v=6_JDQVOQluk&t=15s)
+
+Mike Woodson: "As a coach, I didn't see this coming. I didn't. I thought we would come out and really compete. Our starters took the night off. It's kind of how I look at it. I thought our bench came in with some energy and played, but we were so far down, it was tough to get back in a game like this against a great team with great talent. But our starters were awful. I mean, they were just awful."
+
+[https://www.youtube.com/watch?v=6_JDQVOQluk&t=15s](https://www.youtube.com/watch?v=6_JDQVOQluk&t=15s)
+
+From: [Mike Woodson calls Kings starters ‘awful’ in loss to 76ers \| NBC Sports California](https://www.youtube.com/watch?v=6_JDQVOQluk) · *Sacramento Kings*
+
+**7. Nickeil Alexander-Walker — "He's been amazing. I love playing with Dyson." — Nickeil Alexander-Walker on Dyson Daniels' All-Star potential** [04:48](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s)
 
 Nickeil Alexander-Walker: "Yeah, he's got my vote if I had one. Or I think I do. But he's been amazing. I love playing with Dyson. Everything he does for us, we wouldn't be here. I know it's a team effort and everyone has contributed, but for me, Dyson is, the way he competes every night, what he does is not fun. And I don't think a lot of people have understand the work that he has to do on a nightly basis and willingly does it, doesn't complain, still a great teammate, gives confidence, finds guys, connects us as a group. Yeah, I mean it's invaluable. I love him and he's been doing great and he's got my vote."
 
@@ -58,7 +66,7 @@ From: [Hawks vs. Bulls Postgame Press Conference: Nickeil Alexander-Walker](http
 
 <small>[Clip it](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4) · [Send to Slack](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4&slack=1)</small>
 
-**7. Kevin Porter Jr. — "Can you kind of envision what things will look like with those two guys back?" — Kevin Porter Jr. on impact of returning teammates** [04:50](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
+**8. Kevin Porter Jr. — "Can you kind of envision what things will look like with those two guys back?" — Kevin Porter Jr. on impact of returning teammates** [04:50](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
 
 **Unidentified reporter:** "Obviously you haven't played with **Paulo** yet here and limited time with **Franz**."
 
@@ -70,7 +78,7 @@ From: [POSTGAME SOUND: ORLANDO MAGIC VS. CHARLOTTE HORNETS \| COACH SWEENEY & KE
 
 <small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=12) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=12&slack=1)</small>
 
-**8. Pascal Siakam — "I care so much about winning, like, it's, it's, I think my whole vibe and everything." — Pascal Siakam on maintaining positivity and accountability as a leader** [17:50](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1070s)
+**9. Pascal Siakam — "I care so much about winning, like, it's, it's, I think my whole vibe and everything." — Pascal Siakam on maintaining positivity and accountability as a leader** [17:50](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1070s)
 
 Pascal Siakam: "I care so much about winning, like, it's, it's, I think my whole vibe and everything that I do is like all predicated on winning. So then sometimes like, you know, when, when you don't win, um, it can take a toll on you. And I've had multiple conversations with coach like just trying to find my way and my, you know, my voice and and figure out a way to, um, continue to breathe like positivity to the team, continue to encourage the guys and and, you know, but but also, like, holding people accountable."
 
@@ -80,7 +88,7 @@ From: [Rick Carlisle, Kelly Oubre Jr. & Pascal Siakam on Thrilling Win vs. Clipp
 
 <small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=1070&q=13) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=1070&q=13&slack=1)</small>
 
-**9. Shai Gilgeous-Alexander — "He has amazing touch, amazing feel. He knows his way around the basket." — Shai Gilgeous-Alexander on the impact of adding post-up games** [01:40](https://www.youtube.com/watch?v=G70bhVumR5E&t=100s)
+**10. Shai Gilgeous-Alexander — "He has amazing touch, amazing feel. He knows his way around the basket." — Shai Gilgeous-Alexander on the impact of adding post-up games** [01:40](https://www.youtube.com/watch?v=G70bhVumR5E&t=100s)
 
 Shai Gilgeous-Alexander: "It is great. He has amazing touch, amazing feel. He knows his way around the basket. It is something that you can tell he has worked on his whole life. It is just the way he has played, it is innate to him, it is natural, and it has become a weapon for us."
 
@@ -90,7 +98,7 @@ From: [Shai Gilgeous-Alexander on Versatility \| Postgame Media \| December 29, 
 
 <small>[Clip it](presserclips://clip?v=G70bhVumR5E&t=100&q=3) · [Send to Slack](presserclips://clip?v=G70bhVumR5E&t=100&q=3&slack=1)</small>
 
-**10. Ousmane Dieng — "we got to make him shoot tough shot and yeah, I think we did it well" — Ousmane Dieng on the challenge of defending Shai Gilgeous-Alexander** [01:22](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=82s)
+**11. Ousmane Dieng — "we got to make him shoot tough shot and yeah, I think we did it well" — Ousmane Dieng on the challenge of defending Shai Gilgeous-Alexander** [01:22](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=82s)
 
 **Unidentified speaker:** "Obviously a guy like Shai can make that tough. It seemed like every time you all got within two possessions or three possessions in the fourth, they were able to go to an MVP and get buckets. Just how difficult was that down the stretch in terms of trying to get over the hump when he's able to kind of do what he does?"
 
@@ -102,7 +110,7 @@ From: [Ousmane Dieng Postgame Media Availability \| 12.29.26](https://www.youtub
 
 <small>[Clip it](presserclips://clip?v=QIAyi_6xPNQ&t=82&q=3) · [Send to Slack](presserclips://clip?v=QIAyi_6xPNQ&t=82&q=3&slack=1)</small>
 
-**11. Brandon Miller — "having a guy like that on the floor, not even just with me, just with the Hornets in general" — Brandon Miller on his chemistry and relationship with Nick Smith Jr.** [00:45](https://www.youtube.com/watch?v=YJ64jsu33eE&t=45s)
+**12. Brandon Miller — "having a guy like that on the floor, not even just with me, just with the Hornets in general" — Brandon Miller on his chemistry and relationship with Nick Smith Jr.** [00:45](https://www.youtube.com/watch?v=YJ64jsu33eE&t=45s)
 
 Brandon Miller: "That's big bro, big Jelly. Having a guy like that on the floor with me, it's always going to be fun times. Whether we're going through a tough moment or having the most fun as we can, we're going to make fun out of the situation. Having a guy like that on the floor, not even just with me, just with the Hornets in general, I think it makes a lot of stuff easier. He's been around a long time, so just him helping the younger guys and helping the mindsets around the building has been great for us."
 
@@ -112,7 +120,7 @@ From: [Brandon Miller Talks About Big 2nd Half vs. Magic \| 12/29/2026](https://
 
 <small>[Clip it](presserclips://clip?v=YJ64jsu33eE&t=45&q=2) · [Send to Slack](presserclips://clip?v=YJ64jsu33eE&t=45&q=2&slack=1)</small>
 
-**12. Stephon Castle — "I feel like you can put his name in the group with anybody right now." — Stephon Castle on Victor Wembanyama's historic scoring run** [01:05](https://www.youtube.com/watch?v=_ghnuvp9S78&t=65s)
+**13. Stephon Castle — "I feel like you can put his name in the group with anybody right now." — Stephon Castle on Victor Wembanyama's historic scoring run** [01:05](https://www.youtube.com/watch?v=_ghnuvp9S78&t=65s)
 
 Stephon Castle: "The way Vic's been playing all season, he's been unbelievable. I feel like you can put his name in the group with anybody right now, whether it's offensively or defensively. So I think that just speaks to the season he's having."
 
@@ -122,7 +130,7 @@ From: [Stephon Castle on Spurs Playing With a High Level of Connectedness](https
 
 <small>[Clip it](presserclips://clip?v=_ghnuvp9S78&t=65&q=3) · [Send to Slack](presserclips://clip?v=_ghnuvp9S78&t=65&q=3&slack=1)</small>
 
-**13. Kelly Oubre Jr. — "He's that catalyst on the offensive end to where you need a guy like that to rely on." — Kelly Oubre Jr. on Pascal Siakam's leadership and communication** [11:00](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=660s)
+**14. Kelly Oubre Jr. — "He's that catalyst on the offensive end to where you need a guy like that to rely on." — Kelly Oubre Jr. on Pascal Siakam's leadership and communication** [11:00](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=660s)
 
 Kelly Oubre Jr.: "Just stay steady, you know, continue to just do what he does. Obviously, he's a scorer, but he guards as well. He's very communicative on defense and on offense. He's that catalyst on the offensive end to where you need a guy like that to rely on in moments like tonight, in moments where you need a bucket, and in moments where you need somebody to be overly communicative."
 
@@ -132,7 +140,7 @@ From: [Rick Carlisle, Kelly Oubre Jr. & Pascal Siakam on Thrilling Win vs. Clipp
 
 <small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=660&q=9) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=660&q=9&slack=1)</small>
 
-**14. Kobe Brown — "we got stagnant super early in the fourth quarter, probably when there's like eight or nine minutes left" — Kobe Brown on Clippers' late-game offensive stagnation** [02:52](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=172s)
+**15. Kobe Brown — "we got stagnant super early in the fourth quarter, probably when there's like eight or nine minutes left" — Kobe Brown on Clippers' late-game offensive stagnation** [02:52](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=172s)
 
 Kobe Brown: "For us, I just think we got to keep the ball moving. In the fourth quarter, I think we got stagnant super early in the fourth quarter, probably when there's like eight or nine minutes left and just kind of went into iso ball. It just puts a lot of stress on those players like **Amir Coffey**. I feel like every time Amir gets the ball, I feel like he's going to score, but when we're doing that for eight minutes, it's going to be hard on him."
 
@@ -142,7 +150,7 @@ From: [Postgame Interviews \| Dec. 29, 2026 \| LA Clippers](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=172&q=6) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=172&q=6&slack=1)</small>
 
-**15. VJ Edgecombe — "I feel like that's a big adjustment, but I feel like I'm ready to be a primary scorer." — VJ Edgecombe on adjusting to being a primary scorer** [00:00](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=0s)
+**16. VJ Edgecombe — "I feel like that's a big adjustment, but I feel like I'm ready to be a primary scorer." — VJ Edgecombe on adjusting to being a primary scorer** [00:00](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=0s)
 
 VJ Edgecombe: "I feel like that's a big adjustment, but I feel like I'm ready to be a primary scorer. I feel like it's a big responsibility, but that's what I need to be for this team. I'm just trying to make sure everyone on my team is going. I'm just trying to make sure everyone is going."
 
@@ -151,28 +159,6 @@ VJ Edgecombe: "I feel like that's a big adjustment, but I feel like I'm ready to
 From: [Philadelphia 76ers Practice Media Availability 🎙️ \| VJ Edgecombe \| 12.29.26](https://www.youtube.com/watch?v=yUuWGDd7O4Y) · *Philadelphia 76ers*
 
 <small>[Clip it](presserclips://clip?v=yUuWGDd7O4Y&t=0&q=1) · [Send to Slack](presserclips://clip?v=yUuWGDd7O4Y&t=0&q=1&slack=1)</small>
-
-**13. Amir Coffey — "Kobe is a super talented young player, we're both still learning new to the league" — Amir Coffey on his growing chemistry with Kobe Brown** [05:27](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=327s)
-
-Amir Coffey: "It's been good. Kobe is a super talented young player, we're both still learning new to the league and I feel like it's important for us to encourage each other and to boost each other's confidence. I was telling him great shot when he made a clutch shot at the end of the game and I feel like rooting for each other is really important."
-
-[https://www.youtube.com/watch?v=mlQRkOZnhnY&t=327s](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=327s)
-
-From: [Postgame Interviews \| Dec. 29, 2026 \| LA Clippers](https://www.youtube.com/watch?v=mlQRkOZnhnY) · *LA Clippers*
-
-<small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=327&q=10) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=327&q=10&slack=1)</small>
-
-**14. Shai Gilgeous-Alexander — "Whatever it gives me, I take. If it's telling me to pass, I pass." — Shai Gilgeous-Alexander on his mindset during games** [00:00](https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=0s)
-
-**Unidentified reporter:** "Shai, you had the five early assists and then you go for 40, extremely efficient. What is it about the way that you guys continue to set up the game and the mental work that's gone into what you do?"
-
-**Shai Gilgeous-Alexander:** "Just try to take the game one play at a time. Whatever it gives me, I take. If it's telling me to pass, I pass. If it's telling me to be aggressive, I'll be aggressive. That's my mindset every night. Whether the shots go in or don't, that remains the same."
-
-[https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=0s](https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=0s)
-
-From: [Keep working 💪 // Shai and Nick Gallo check in post game 🎤 #okcthunder #nba](https://www.youtube.com/watch?v=RPrmWZ6rP_U) · *Oklahoma City Thunder*
-
-<small>[Clip it](presserclips://clip?v=RPrmWZ6rP_U&t=0&q=1) · [Send to Slack](presserclips://clip?v=RPrmWZ6rP_U&t=0&q=1&slack=1)</small>
 
 ---
 
@@ -229,6 +215,50 @@ Cooper Flagg: "I thought we did a great job showing him the gaps. I mean he has 
 Cooper Flagg: "Just stretching the defense out. It helps me, guys have to play me higher up and it gives me a little more makes it easier to get downhill and find guys. So just opening everything up, stretching out the court, playing higher and being able to get downhill more."
 
 [https://www.youtube.com/watch?v=0VHjtBf9nCc&t=361s](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=361s)
+
+---
+
+## Mike Woodson calls Kings starters ‘awful’ in loss to 76ers | NBC Sports California — *Sacramento Kings*
+
+Source: [https://www.youtube.com/watch?v=6_JDQVOQluk](https://www.youtube.com/watch?v=6_JDQVOQluk)
+
+_Speakers identified: Mike Woodson_
+
+**1. Mike Woodson — "Our starters took the night off. I thought our bench came in with some energy and played." — Mike Woodson criticizes Kings starters after poor performance against 76ers** [00:15](https://www.youtube.com/watch?v=6_JDQVOQluk&t=15s)
+
+Mike Woodson: "As a coach, I didn't see this coming. I didn't. I thought we would come out and really compete. Our starters took the night off. It's kind of how I look at it. I thought our bench came in with some energy and played, but we were so far down, it was tough to get back in a game like this against a great team with great talent. But our starters were awful. I mean, they were just awful."
+
+[https://www.youtube.com/watch?v=6_JDQVOQluk&t=15s](https://www.youtube.com/watch?v=6_JDQVOQluk&t=15s)
+
+**2. Mike Woodson — "It's unacceptable. All of us got to go home and do some soul searching to get ready." — Mike Woodson demands soul-searching from team after unacceptable loss** [00:56](https://www.youtube.com/watch?v=6_JDQVOQluk&t=56s)
+
+Mike Woodson: "Nobody likes sitting through something like this, but it's unacceptable. All of us got to go home and do some soul searching to get ready for Brooklyn because we just can't have games like that. Our fans come out to see us compete, and that's what I expect our guys to do, and they didn't do that tonight."
+
+[https://www.youtube.com/watch?v=6_JDQVOQluk&t=56s](https://www.youtube.com/watch?v=6_JDQVOQluk&t=56s)
+
+**3. Mike Woodson — "We let our offense dictate. We couldn't make shots, and they climbed up in us defensively." — Mike Woodson blames poor shooting and defense for lopsided loss** [01:30](https://www.youtube.com/watch?v=6_JDQVOQluk&t=90s)
+
+Mike Woodson: "We let our offense dictate. We couldn't make shots, and they climbed up in us defensively, and we went the other way. I don't like seeing that because that just shows me that you just didn't compete tonight. They kind of had their way on the other end. It was so lopsided from our defense and our ability not to make shots. We missed I think 12 layups the first half, and I'm sitting there like, 'Wow, you're right there at the rim, we got to finish.' That didn't help matters offensively, but we got to be better than this, and I got to push us to be better."
+
+[https://www.youtube.com/watch?v=6_JDQVOQluk&t=90s](https://www.youtube.com/watch?v=6_JDQVOQluk&t=90s)
+
+**4. Mike Woodson — "I thought our bench competed. Dylan and Monk came in and Max, everybody that came off that bench." — Mike Woodson praises bench performance despite overall team loss** [02:32](https://www.youtube.com/watch?v=6_JDQVOQluk&t=152s)
+
+Mike Woodson: "I thought our bench competed. **Dylan** and **Monk** came in and **Max**, everybody that came off that bench, I thought they came in and competed and gave us some energy, and that starting unit didn't do much for us tonight."
+
+[https://www.youtube.com/watch?v=6_JDQVOQluk&t=152s](https://www.youtube.com/watch?v=6_JDQVOQluk&t=152s)
+
+**5. Mike Woodson — "Max has got a good feel for the game. He's got to get stronger, there's no doubt." — Mike Woodson discusses Max's development and need for physical improvement** [03:03](https://www.youtube.com/watch?v=6_JDQVOQluk&t=183s)
+
+Mike Woodson: "**Max** has got a good feel for the game. He's got to get stronger, there's no doubt about that, and start playing like a seven-footer. I think eventually he'll get there, but I think the injuries that he had kind of set him back a little bit. He's not in great shape, we got to get him in better shape, but he tries. I think here in the future, if we keep working with him, he's going to be a good piece to the puzzle."
+
+[https://www.youtube.com/watch?v=6_JDQVOQluk&t=183s](https://www.youtube.com/watch?v=6_JDQVOQluk&t=183s)
+
+**6. Mike Woodson — "I feel good about playing Alex because he's smart enough, he makes winning plays." — Mike Woodson evaluates Alex Karabane's development and NBA transition** [03:35](https://www.youtube.com/watch?v=6_JDQVOQluk&t=215s)
+
+Mike Woodson: "The fact that he's been patient, he's been down in the D-League there and has played pretty well down there. I feel good about playing Alex because he's smart enough, he makes winning plays. He's won pretty much his whole college career, so he knows what that's about, and he's not going to do anything to hurt himself. He competes, and I thought he did a hell of a job coming in tonight."
+
+[https://www.youtube.com/watch?v=6_JDQVOQluk&t=215s](https://www.youtube.com/watch?v=6_JDQVOQluk&t=215s)
 
 ---
 
@@ -1173,6 +1203,90 @@ Mitch Johnson: "When you play a team like this it takes all five guys with that 
 [https://www.youtube.com/watch?v=kPeUViZFEbQ&t=105s](https://www.youtube.com/watch?v=kPeUViZFEbQ&t=105s)
 
 <small>[Clip it](presserclips://clip?v=kPeUViZFEbQ&t=105&q=4) · [Send to Slack](presserclips://clip?v=kPeUViZFEbQ&t=105&q=4&slack=1)</small>
+
+---
+
+## Mitch Johnson On Spurs Needing Total Team Effort in Win vs. Grizzlies — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=kV-WwikdSnA](https://www.youtube.com/watch?v=kV-WwikdSnA)
+
+_Speakers identified: Mitch Johnson, Unidentified speaker_
+
+**5. Unidentified speaker — "The more we play with each other, the more comfortable we get with each other." — The impact of team cohesion on Spurs' defensive performance** [02:48](https://www.youtube.com/watch?v=kV-WwikdSnA&t=168s)
+
+**Unidentified reporter:** "You just talked about just the cohesiveness that you guys have been together now for a while. How much does that play into it?"
+
+**Mitch Johnson:** "It definitely plays a big part. I think just the more we play with each other, the more comfortable we get with each other, the better we'll play and the more we'll expect out of each other. Just seeing each other do well and if you expect that out of the next man, you're going to want to put your best foot forward too. So I think just the connectedness that we've been playing with has definitely been helping us."
+
+[https://www.youtube.com/watch?v=kV-WwikdSnA&t=168s](https://www.youtube.com/watch?v=kV-WwikdSnA&t=168s)
+
+<small>[Clip it](presserclips://clip?v=kV-WwikdSnA&t=168&q=5) · [Send to Slack](presserclips://clip?v=kV-WwikdSnA&t=168&q=5&slack=1)</small>
+
+**6. Unidentified speaker — "I feel like you can put his name in the group with with anybody right now." — Reaction to Victor Wembanyama breaking George Gervin's franchise scoring record** [03:22](https://www.youtube.com/watch?v=kV-WwikdSnA&t=202s)
+
+**Unidentified reporter:** "That's 18 consecutive games with 25 or more points for **Victor Wembanyama**, breaking **George Gervin**'s franchise record. Just hearing that, you know, George was such a pure scorer, but what's your reaction to that?"
+
+**Mitch Johnson:** "I'm surprised you didn't tell me that sooner, honestly. I mean the way Vic's been playing all season, he's been unbelievable. So I feel like you can put his name in the group with with anybody right now, whether it's offensively or defensively. So I think that just speaks to the season he's having."
+
+[https://www.youtube.com/watch?v=kV-WwikdSnA&t=202s](https://www.youtube.com/watch?v=kV-WwikdSnA&t=202s)
+
+<small>[Clip it](presserclips://clip?v=kV-WwikdSnA&t=202&q=6) · [Send to Slack](presserclips://clip?v=kV-WwikdSnA&t=202&q=6&slack=1)</small>
+
+---
+
+## Jordi Fernández Postgame Press Conference vs. Portland — *Brooklyn Nets*
+
+Source: [https://www.youtube.com/watch?v=m4oyYyCk5nQ](https://www.youtube.com/watch?v=m4oyYyCk5nQ)
+
+_Speakers identified: Jordi Fernández_
+
+**1. Jordi Fernández — "the starting group as a group was not good enough, not good enough to our standards" — Jordi Fernández on the Nets' bench impact and starting group performance** [00:09](https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=9s)
+
+Jordi Fernández: "It is credit to the bench especially. I think that those guys brought the energy, brought us back into the game, mixing some starters that played well, but the starting group as a group was not good enough, not good enough to our standards. We need to be better. This team needed a win and they punched and punched and punched. They were more physical than us, and we just got to be better, especially on the road if we want to have some sort of success. We play well at times, but it is not good enough. We got to play with purpose and play really hard for four quarters."
+
+[https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=9s](https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=9s)
+
+<small>[Clip it](presserclips://clip?v=m4oyYyCk5nQ&t=9&q=1) · [Send to Slack](presserclips://clip?v=m4oyYyCk5nQ&t=9&q=1&slack=1)</small>
+
+**2. Jordi Fernández — "I don't ever want to see Mikal dropping his shoulders again. Turnovers happen, I don't care." — Jordi Fernández on late-game turnovers and team accountability** [00:50](https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=50s)
+
+Jordi Fernández: "We have the ball with down three with whatever two minutes and we just turn it over and drop our shoulders. I don't ever want to see Mikal dropping his shoulders again. Turnovers happen, I don't care. I don't care. Just keep playing, keep playing hard, be aggressive, and everybody else on that first group. It is not just one turnover, there was a 50-50 ball and we did not win it and then it was over. They kept playing and playing and playing. So, that group has got to be better, and it is because I know all of them, they are better than this."
+
+[https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=50s](https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=50s)
+
+<small>[Clip it](presserclips://clip?v=m4oyYyCk5nQ&t=50&q=2) · [Send to Slack](presserclips://clip?v=m4oyYyCk5nQ&t=50&q=2&slack=1)</small>
+
+**3. Jordi Fernández — "the way you start the game is the way you finish it at times" — Jordi Fernández on the physical disparity between the Nets and Blazers** [01:23](https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=83s)
+
+Jordi Fernández: "We are growing. We are not there yet, we have a lot of work to do. I think we found ways to fight and the reality is we were down in the first half, kept it close enough, kept fighting and swinging and swinging and swinging, especially like I said, the bench group that gave us great energy from Jordan to Tyler to everybody. Everybody that played off the bench brought the energy. And then when we were right there close enough, we were not physical enough. The way you start the game is the way you finish it at times, and that is what happened."
+
+[https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=83s](https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=83s)
+
+<small>[Clip it](presserclips://clip?v=m4oyYyCk5nQ&t=83&q=3) · [Send to Slack](presserclips://clip?v=m4oyYyCk5nQ&t=83&q=3&slack=1)</small>
+
+**4. Jordi Fernández — "obviously you add a Hall of Famer there, so it is a big difference" — Jordi Fernández on the impact of Damian Lillard's absence** [02:26](https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=146s)
+
+Jordi Fernández: "Obviously you add a Hall of Famer there, so it is a big difference. But I thought that regardless of that, we should have been better. We were down three like I said with two minutes to go and right there you have to be able to fight for the game and get the win. So, we did not do it and obviously we paid for it."
+
+[https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=146s](https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=146s)
+
+<small>[Clip it](presserclips://clip?v=m4oyYyCk5nQ&t=146&q=4) · [Send to Slack](presserclips://clip?v=m4oyYyCk5nQ&t=146&q=4&slack=1)</small>
+
+**5. Jordi Fernández — "he played like himself with the energy, with gravity, playing pick and roll" — Jordi Fernández on Jordan Poole's offensive performance** [02:55](https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=175s)
+
+Jordi Fernández: "He played like himself with the energy, with gravity, playing pick and roll, getting to the free throw line. That is the **Jordan Poole** that we need, and I thought that right now he felt more comfortable and he made an impact, so we need more of that."
+
+[https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=175s](https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=175s)
+
+<small>[Clip it](presserclips://clip?v=m4oyYyCk5nQ&t=175&q=5) · [Send to Slack](presserclips://clip?v=m4oyYyCk5nQ&t=175&q=5&slack=1)</small>
+
+**6. Jordi Fernández — "I believe this kid is very special and we are going through the ups and downs" — Jordi Fernández on Mikal Bridges' development and consistency** [03:28](https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=208s)
+
+Jordi Fernández: "It is all experiences and like I have always said, I believe this kid is very special and we are going through the ups and downs of a regular season and facing all these teams and good defenses and so forth. I know that when he is aggressive and he touches the paint, our offense is much better. He starts the game with shooting a lefty floater outside the paint and that is not what we want, and it lingers in the game and then when you decide to try to be aggressive it is harder. I think that he understands all that, he is a smart kid right now. It is like I said, all the first experiences and he is going to be ready for the sack."
+
+[https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=208s](https://www.youtube.com/watch?v=m4oyYyCk5nQ&t=208s)
+
+<small>[Clip it](presserclips://clip?v=m4oyYyCk5nQ&t=208&q=6) · [Send to Slack](presserclips://clip?v=m4oyYyCk5nQ&t=208&q=6&slack=1)</small>
 
 ---
 

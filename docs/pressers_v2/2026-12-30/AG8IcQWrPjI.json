@@ -1,0 +1,227 @@
+{
+  "video_title": "Full Spurs at Grizzlies Postgame Media Availability: Mitch Johnson and Stephon Castle",
+  "speakers_seen": [
+    "Mitch Johnson",
+    "Stephon Castle"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:06",
+      "summary_phrase": "Mitch Johnson on Spurs' defensive discipline and free throw struggles",
+      "names_mentioned": [],
+      "excerpt": "It's really hard in this league when you hold a team to 35 points then just sustain it.",
+      "quote": "Obviously some things to shore up there. Put them at the free throw line quite a bit. Some undisciplined fouls. It's really hard in this league when you hold a team to 35 points then just sustain it. It sounds good, you want to play that standard and we're going to push ourselves to. But I think the biggest thing in that quarter was just a few things that we can control more of. If you make that a 28-point quarter, it feels a whole lot differently from all the good work you did in the first half than a 41-point quarter and that's what we have to continue to strive to be.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says the Spurs need to clean up undisciplined fouls after allowing a 41 point quarter against Memphis. He notes that the team must focus on the things they can control to maintain their defensive standard.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the team's defensive performance and struggles with fouling during the postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "kV-WwikdSnA",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:12",
+      "summary_phrase": "Mitch Johnson on George Gervin's scoring record and offensive role",
+      "names_mentioned": [
+        "George Gervin"
+      ],
+      "excerpt": "Just try to continue to find his floor spots, get him the ball in advantageous situations.",
+      "quote": "Just try to continue to find his floor spots, get him the ball in advantageous situations on the floor and then in those environments understand that no matter what's being produced by the defense, there should be some type of option whether it's for Victor or one of his teammates.",
+      "text_blocks": [],
+      "start_seconds": 72,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the offensive game plan for Victor Wembanyama and the team. He says they are looking to find his floor spots and ensure there is always an option for Victor or his teammates regardless of what the defense shows.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains the offensive strategy to get Victor Wembanyama and his teammates into advantageous positions on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "kV-WwikdSnA",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:53",
+      "summary_phrase": "Mitch Johnson on team effort and physicality against Memphis",
+      "names_mentioned": [],
+      "excerpt": "When you play a team like this, it takes all five guys with that physicality.",
+      "quote": "When you play a team like this, it takes all five guys with that physicality around the rim, 50-50 loose balls, rebounds and you felt that throughout the game. They are aggressive around the paint and to the basketball. I thought we did a good job for the most part at that and it does take a total team effort. It's not one person or one matchup.",
+      "text_blocks": [],
+      "start_seconds": 113,
+      "end_seconds": 139,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson emphasizes that competing against a physical team like Memphis requires a total team effort on 50-50 balls and rebounding. He says it is not just about one person or one matchup.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on the team effort required to match the physicality of the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "kV-WwikdSnA",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Stephon Castle",
+      "timestamp": "02:29",
+      "summary_phrase": "Stephon Castle on Spurs' defensive versatility and smart play",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I feel like we have a lot of smart defenders and when we use our physicality.",
+      "quote": "I think just our versatility and our willingness to put the effort in on that end. I feel like we have a lot of smart defenders and when we use our physicality in the right way and we don't foul, I feel like we're pretty hard to score on. And then you add Victor on top of that.",
+      "text_blocks": [],
+      "start_seconds": 149,
+      "end_seconds": 171,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Stephon Castle on the Spurs defensive identity. He says the team has a lot of smart defenders and when they use their physicality without fouling they are hard to score on, especially with Victor Wembanyama on the floor.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle discusses the team's defensive versatility and the impact of having Victor Wembanyama on the court.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "kV-WwikdSnA",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Stephon Castle",
+      "timestamp": "02:54",
+      "summary_phrase": "Stephon Castle on team chemistry and growing comfort",
+      "names_mentioned": [],
+      "excerpt": "The more we play with each other, the more comfortable we get with each other.",
+      "quote": "It definitely plays a big part. I think just the more we play with each other, the more comfortable we get with each other, the better we'll play and the more we'll expect out of each other. Just seeing each other do well and if you expect that out of the next man, you're going to want to put your best foot forward too. So I think just the connectedness that we've been playing with has definitely been helping us.",
+      "text_blocks": [],
+      "start_seconds": 174,
+      "end_seconds": 205,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Stephon Castle says the Spurs are growing more comfortable with each other the more they play. He believes the connectedness of the group is helping them expect more out of each other on the court.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephon Castle talks about the importance of team chemistry and growing comfort among teammates.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "kV-WwikdSnA",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Stephon Castle",
+      "timestamp": "04:04",
+      "summary_phrase": "Stephon Castle on physical defensive mindset against Memphis",
+      "names_mentioned": [],
+      "excerpt": "Coming into the game, we knew that was going to be physical.",
+      "quote": "Coming into the game, we knew that was going to be physical. We just played here for the cup game and it was obviously a pretty physical game. So coming in here with that mindset and trying to set the tone from the jump with that is something I think we did a good job with and I feel like the first half kind of showed that.",
+      "text_blocks": [],
+      "start_seconds": 244,
+      "end_seconds": 270,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Stephon Castle says the Spurs knew they had to match the physicality of Memphis from the jump. He believes the team did a good job setting the tone in the first half.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Stephon Castle describes the team's mindset regarding the physical nature of the game against the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "kV-WwikdSnA",
+        "rank": 7
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "AG8IcQWrPjI",
+  "url": "https://www.youtube.com/watch?v=AG8IcQWrPjI",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-30T05:55:29Z",
+  "duration_seconds": 271,
+  "processed_at": "2026-12-30T06:35:08Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}
