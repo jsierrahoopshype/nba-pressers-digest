@@ -1,0 +1,97 @@
+# NBA Pressers — 2026-12-30
+
+# Best of the best
+
+**1. Mitch Johnson — "When you have five people on that end dictating, initiating, and anticipating the right things, it gives yourself a pretty good chance." — Mitch Johnson on the Spurs' defensive improvement and team connectivity** [00:27](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=27s)
+
+Mitch Johnson: "I think we've gotten a lot more sound in our coverage schemes, fundamentals, and game plan execution, which then leads to us being more connected. So, when you have five people on that end dictating, initiating, and anticipating the right things, it gives yourself a pretty good chance. We have some personnel that allow it to be above average when they do that, and I think we've done a good job of rebounding at times, which also closes out possessions."
+
+[https://www.youtube.com/watch?v=RmSxtSqxKa8&t=27s](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=27s)
+
+From: [Mitch Johnson on Spurs Being More Connected on Defense Ahead of Memphis Matchup](https://www.youtube.com/watch?v=RmSxtSqxKa8) · *San Antonio Spurs*
+
+<small>[Clip it](presserclips://clip?v=RmSxtSqxKa8&t=27&q=1) · [Send to Slack](presserclips://clip?v=RmSxtSqxKa8&t=27&q=1&slack=1)</small>
+
+**2. Mitch Johnson — "It's allowed him, in my opinion, to be ready, have the longevity, be consistent." — Mitch Johnson on Harrison Barnes' leadership and consistent daily routine** [03:02](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=182s)
+
+Mitch Johnson: "**Harrison Barnes** is typically the first one in the building. His habits, his routines, his approach, regardless if he was playing 30-plus minutes a night starting for us a couple years ago or he may not play a game the previous night and he's still in there the next morning doing the same routines. It's allowed him, in my opinion, to be ready, have the longevity, be consistent, and I think it's a heck of an example. When he's interacting and talking to our younger players, in terms of how you want a younger person to see in our business, habits, routines, things like that, there's so much we can't control that make it hard at times and potential adversity at times. If you don't have routines and habits that anchor you, you can really be lost in the win."
+
+[https://www.youtube.com/watch?v=RmSxtSqxKa8&t=182s](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=182s)
+
+From: [Mitch Johnson on Spurs Being More Connected on Defense Ahead of Memphis Matchup](https://www.youtube.com/watch?v=RmSxtSqxKa8) · *San Antonio Spurs*
+
+<small>[Clip it](presserclips://clip?v=RmSxtSqxKa8&t=182&q=4) · [Send to Slack](presserclips://clip?v=RmSxtSqxKa8&t=182&q=4&slack=1)</small>
+
+**3. Mitch Johnson — "I've just been very pleased at his poise and composure and disposition." — Mitch Johnson on Sidy Cissoko's progress and professional composure** [04:36](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=276s)
+
+Mitch Johnson: "He keeps earning more time, he keeps showing that he's worthy of the opportunity in front of him. I've just been very pleased at his poise and composure and disposition. He's looked like he's belonged. I don't know how to measure that necessarily other than just what I see, but it never looks overwhelming for him or too fast. That doesn't mean he doesn't make mistakes or doesn't mess up or can't improve in every single way, but he just looks like he's very content with where he's at and how he's executing, and that's a good feeling to have as a young player for a coach."
+
+[https://www.youtube.com/watch?v=RmSxtSqxKa8&t=276s](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=276s)
+
+From: [Mitch Johnson on Spurs Being More Connected on Defense Ahead of Memphis Matchup](https://www.youtube.com/watch?v=RmSxtSqxKa8) · *San Antonio Spurs*
+
+<small>[Clip it](presserclips://clip?v=RmSxtSqxKa8&t=276&q=5) · [Send to Slack](presserclips://clip?v=RmSxtSqxKa8&t=276&q=5&slack=1)</small>
+
+---
+
+## Mitch Johnson on Spurs Being More Connected on Defense Ahead of Memphis Matchup — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=RmSxtSqxKa8](https://www.youtube.com/watch?v=RmSxtSqxKa8)
+
+_Speakers identified: Mitch Johnson_
+
+**1. Mitch Johnson — "When you have five people on that end dictating, initiating, and anticipating the right things, it gives yourself a pretty good chance." — Mitch Johnson on the Spurs' defensive improvement and team connectivity** [00:27](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=27s)
+
+Mitch Johnson: "I think we've gotten a lot more sound in our coverage schemes, fundamentals, and game plan execution, which then leads to us being more connected. So, when you have five people on that end dictating, initiating, and anticipating the right things, it gives yourself a pretty good chance. We have some personnel that allow it to be above average when they do that, and I think we've done a good job of rebounding at times, which also closes out possessions."
+
+[https://www.youtube.com/watch?v=RmSxtSqxKa8&t=27s](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=27s)
+
+<small>[Clip it](presserclips://clip?v=RmSxtSqxKa8&t=27&q=1) · [Send to Slack](presserclips://clip?v=RmSxtSqxKa8&t=27&q=1&slack=1)</small>
+
+**2. Mitch Johnson — "When you start talking about innate chemistry, when you start talking about, I know what Bob's going to do this and then Bill's going to do that." — Mitch Johnson on the time required to build team chemistry** [01:05](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=65s)
+
+Mitch Johnson: "Every year is its own team, its own journey, but these programmatic milestones of growth or new levels of development, it can take years. When you start talking about innate chemistry, when you start talking about, I know what **Bob**'s going to do this and then **Bill**'s going to do that, and you see that in teams that have been together. Sometimes you don't even know how to articulate it, it's just that's the Warriors being the Warriors, that's the Celtics being the Celtics. It's corporate knowledge, it's experience, it's continuity, it's chemistry, it's familiarity."
+
+[https://www.youtube.com/watch?v=RmSxtSqxKa8&t=65s](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=65s)
+
+<small>[Clip it](presserclips://clip?v=RmSxtSqxKa8&t=65&q=2) · [Send to Slack](presserclips://clip?v=RmSxtSqxKa8&t=65&q=2&slack=1)</small>
+
+**3. Mitch Johnson — "Who's going to be the biggest puzzle pieces for that team that night changes more often than most teams in this league." — Mitch Johnson on preparing for the unpredictable Memphis Grizzlies** [02:09](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=129s)
+
+Mitch Johnson: "There's a holistic approach at times in terms of there's a brand of basketball that they're going to most likely play. Now, who's going to be the biggest puzzle pieces for that team that night changes more often than most teams in this league, and that's something that you have to be aware of because you see it quite often with them. It's not just when they play good versus bad, sometimes certain guys play good when teams win and certain guys don't when they lose. Memphis actually has different people on different nights step up and they still win, so it makes it that much more difficult to say, if we take this away, we put ourselves in a good opportunity to win."
+
+[https://www.youtube.com/watch?v=RmSxtSqxKa8&t=129s](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=129s)
+
+<small>[Clip it](presserclips://clip?v=RmSxtSqxKa8&t=129&q=3) · [Send to Slack](presserclips://clip?v=RmSxtSqxKa8&t=129&q=3&slack=1)</small>
+
+**4. Mitch Johnson — "It's allowed him, in my opinion, to be ready, have the longevity, be consistent." — Mitch Johnson on Harrison Barnes' leadership and consistent daily routine** [03:02](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=182s)
+
+Mitch Johnson: "**Harrison Barnes** is typically the first one in the building. His habits, his routines, his approach, regardless if he was playing 30-plus minutes a night starting for us a couple years ago or he may not play a game the previous night and he's still in there the next morning doing the same routines. It's allowed him, in my opinion, to be ready, have the longevity, be consistent, and I think it's a heck of an example. When he's interacting and talking to our younger players, in terms of how you want a younger person to see in our business, habits, routines, things like that, there's so much we can't control that make it hard at times and potential adversity at times. If you don't have routines and habits that anchor you, you can really be lost in the win."
+
+[https://www.youtube.com/watch?v=RmSxtSqxKa8&t=182s](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=182s)
+
+<small>[Clip it](presserclips://clip?v=RmSxtSqxKa8&t=182&q=4) · [Send to Slack](presserclips://clip?v=RmSxtSqxKa8&t=182&q=4&slack=1)</small>
+
+**5. Mitch Johnson — "I've just been very pleased at his poise and composure and disposition." — Mitch Johnson on Sidy Cissoko's progress and professional composure** [04:36](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=276s)
+
+Mitch Johnson: "He keeps earning more time, he keeps showing that he's worthy of the opportunity in front of him. I've just been very pleased at his poise and composure and disposition. He's looked like he's belonged. I don't know how to measure that necessarily other than just what I see, but it never looks overwhelming for him or too fast. That doesn't mean he doesn't make mistakes or doesn't mess up or can't improve in every single way, but he just looks like he's very content with where he's at and how he's executing, and that's a good feeling to have as a young player for a coach."
+
+[https://www.youtube.com/watch?v=RmSxtSqxKa8&t=276s](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=276s)
+
+<small>[Clip it](presserclips://clip?v=RmSxtSqxKa8&t=276&q=5) · [Send to Slack](presserclips://clip?v=RmSxtSqxKa8&t=276&q=5&slack=1)</small>
+
+**6. Mitch Johnson — "I think Harrison Barnes' routine, habits, conduct, approach, all those things we alluded to earlier have tied to everyone's growth." — Mitch Johnson on the Spurs' team-wide adoption of professional habits** [05:31](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=331s)
+
+Mitch Johnson: "I think **Harrison Barnes**' routine, habits, conduct, approach, all those things we alluded to earlier have tied to everyone's growth. We have a lot of young players that I think entered this league probably not knowing what their routine or habits were because they haven't been through it. Even the guys that played in college or Victor who played professionally, they didn't play three and a half games a week with this travel schedule with the circumstances we have. So there's no way to really go through it till you do. And when you have **Harrison Barnes**, when you had **Chris Paul**, when you have **Luke Kornet**, **De'Aaron Fox**, etcetera, etcetera, now **Tobias Harris**, it's just a reference point. And so some of that stuff may even be, wow, this is a great habit or part of his routine, not fit for me, but maybe it makes me think, well, what is my aspect of this routine that I can make my own or customize that works for me. So I think it all helps and works."
+
+[https://www.youtube.com/watch?v=RmSxtSqxKa8&t=331s](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=331s)
+
+<small>[Clip it](presserclips://clip?v=RmSxtSqxKa8&t=331&q=6) · [Send to Slack](presserclips://clip?v=RmSxtSqxKa8&t=331&q=6&slack=1)</small>
+
+**7. Mitch Johnson — "Feels like he has been a perfect puzzle piece for them." — Mitch Johnson on Stephon Castle's potential and early career impact** [06:55](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=415s)
+
+Mitch Johnson: "Obviously, he has good pedigree, combination of size, skill, and intelligence, and has been a big piece of their success this year when he has played. Feels like he has been a perfect puzzle piece for them in terms of we talked about earlier having different people step up for them, and he seems to have a knack for kind of being whatever they need that night. So when you have a team that plays like this and a player that can play like that, this young, there's a lot of potential growth and runway for them to probably build around, I would assume."
+
+[https://www.youtube.com/watch?v=RmSxtSqxKa8&t=415s](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=415s)
+
+<small>[Clip it](presserclips://clip?v=RmSxtSqxKa8&t=415&q=7) · [Send to Slack](presserclips://clip?v=RmSxtSqxKa8&t=415&q=7&slack=1)</small>

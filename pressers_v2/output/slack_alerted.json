@@ -282,12 +282,6 @@
    "run_id": "2026-12-22-overnight",
    "slot_date": "2026-12-22"
   },
-  "6I6HsOfvO6c": {
-   "at": "2026-12-15T20:25:10Z",
-   "quote": "jenny s name s come up a lot as a possible candidate for the fever job she will not be a candidate for the fever job she s in the nba she would be a great candidate for nba teams to talk to about head",
-   "run_id": "2026-12-15-overnight",
-   "slot_date": "2026-12-15"
-  },
   "6JLmC375ro0": {
    "at": "2026-12-21T09:08:38Z",
    "quote": "you got to give them credit they did a heck of a job blowing our actions up pushing us off our spots funneling the ball to wembanyama him sitting in the paint that s why he does that defensively puts ",
@@ -1987,12 +1981,6 @@
    "run_id": "2026-12-21-overnight",
    "slot_date": "2026-12-21"
   },
-  "i_OUs0CYiik": {
-   "at": "2026-12-15T20:25:10Z",
-   "quote": "if it mattered to us in the first half the way it mattered to us in the second half the game would have been a different story we ve got to find a consistency of competitiveness execution it s everybo",
-   "run_id": "2026-12-15-overnight",
-   "slot_date": "2026-12-15"
-  },
   "i_PkeZB20vY": {
    "at": "2026-12-21T09:08:38Z",
    "quote": "onyeka when you are going up against centers like lauri markkanen and kristaps porzingis how much of an emphasis is it for you to get the three ball going against bigger centers like that i am never r",
@@ -2781,5 +2769,22 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {}
+ "pending": {
+  "RmSxtSqxKa8": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T01:25:58Z",
+   "run_id": "2026-12-30-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-30",
+   "speaker": "Mitch Johnson",
+   "title": "Mitch Johnson on Spurs Being More Connected on Defense Ahead of Memphis Matchup",
+   "top_quote": "I think we've gotten a lot more sound in our coverage schemes, fundamentals, and game plan execution, which then leads to us being more connected. So, when you have five people on that end dictating, initiating, and anticipating the right things, it gives yourself a pretty good chance. We have some personnel that allow it to be above average when they do that, and I think we've done a good job of rebounding at times, which also closes out possessions.",
+   "video_id": "RmSxtSqxKa8"
+  }
+ }
 }
