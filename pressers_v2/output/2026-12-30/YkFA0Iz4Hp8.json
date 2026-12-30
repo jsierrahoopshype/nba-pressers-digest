@@ -1,0 +1,328 @@
+{
+  "video_title": "POSTGAME SOUND: ORLANDO MAGIC VS. CHARLOTTE HORNETS | COACH SWEENEY & KEVIN PORTER JR.",
+  "speakers_seen": [
+    "Coach Sweeney",
+    "Kevin Porter Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:07",
+      "summary_phrase": "Coach Sweeney on Orlando's offensive execution and rebounding performance",
+      "names_mentioned": [],
+      "excerpt": "I thought we did a really good job of attacking on both ends.",
+      "quote": "For the most part, I thought we did a really good job of attacking on both ends. I thought our physicality was really good, especially to start the game. I thought the intensity, awareness in the start of the third quarter could have been better. There were some drives that we had where I thought we could have had a little bit more maintaining our line as we drove the basketball. As the game went on, we lost some of that crashing that we were having in the first half. We had 10 offensive rebounds in the first half, only four in the second half. We didn't have the same level of attacking the offensive glass as the game went on.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney noted a drop in intensity from the Magic in the second half, specifically pointing to a decline in offensive rebounding after recording 10 boards in the first half.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney discusses the team's offensive execution and rebounding performance following the game against the Charlotte Hornets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:47",
+      "summary_phrase": "Coach Sweeney on team's three-point shooting and shot selection",
+      "names_mentioned": [],
+      "excerpt": "We got some really good shooters and they got to be ready to shoot them.",
+      "quote": "We got 32 threes up and the only thing I wish is like we would have gotten some more up. We got some really good shooters and they got to be ready to shoot them. If they don't like the shot, we got to drive it to make the next play. We got the best three-point shooter in the league, we got another guys in the top five, those guys get great looks, we love that, and then just keep looking to attack throughout the game.",
+      "text_blocks": [],
+      "start_seconds": 47,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Sweeney wants the Magic to be more aggressive from behind the arc, saying he wishes they had taken more than 32 three-point attempts against the Hornets.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney comments on the team's three-point shooting volume and shot selection during the postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:10",
+      "summary_phrase": "Coach Sweeney on offensive organization without top shot creators",
+      "names_mentioned": [
+        "Franz"
+      ],
+      "excerpt": "We've got to make sure we do a good job getting into our offense, getting organized.",
+      "quote": "In the eight games that Franz has been out, I think going into tonight we were in the top 10 in offense in those eight games. So, we've just got to make sure we do a good job getting into our offense, getting organized, and then looking to attack.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney highlighted the Magic's offensive consistency during Franz Wagner's absence, noting the team has maintained a top 10 offense over the last eight games.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Franz Wagner"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney discusses the team's offensive organization and performance while Franz Wagner has been sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:32",
+      "summary_phrase": "Coach Sweeney on defensive effort and limiting opponent scoring",
+      "names_mentioned": [
+        "Miller"
+      ],
+      "excerpt": "I thought we did a good job on Miller, thought we did a good job with our physicality.",
+      "quote": "I thought we did a good job on Miller, thought we did a good job with our physicality. I think we did a good job throughout the game of really playing on the dominant hand drives a little bit more than we did in the first time we played those guys a few days ago. There are certainly things that we can clean up, but overall I thought the effort and the physicality was good there.",
+      "text_blocks": [],
+      "start_seconds": 92,
+      "end_seconds": 121,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Coach Sweeney praised the team's defensive physicality against Brandon Miller, noting an improvement in how they handled dominant hand drives compared to their previous matchup.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Brandon Miller"
+        ],
+        "teams": [
+          "ORL",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney evaluates the team's defensive effort and physicality against Brandon Miller and the Charlotte Hornets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Coach Sweeney",
+      "timestamp": "02:29",
+      "summary_phrase": "Coach Sweeney on team's lack of intensity in third quarter",
+      "names_mentioned": [],
+      "excerpt": "I thought we could have been a little bit more organized and had a little bit more intensity.",
+      "quote": "I thought we could have been a little bit more organized and had a little bit more intensity to start that third quarter. I think the last few games we've come out in the second half really been ready to go with our organization, with our effort, with our intensity, and it wasn't going the way we wanted it to, so I thought we just take a quick one to get ourselves organized.",
+      "text_blocks": [],
+      "start_seconds": 149,
+      "end_seconds": 177,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Coach Sweeney admitted the Magic lacked the necessary organization and intensity to start the third quarter, forcing him to call a timeout to reset the team.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney explains the team's lack of intensity and organization at the start of the third quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Coach Sweeney",
+      "timestamp": "02:56",
+      "summary_phrase": "Coach Sweeney on Jaylen's defensive performance against Brandon Miller",
+      "names_mentioned": [
+        "Jaylen",
+        "Brandon",
+        "Miller",
+        "Wendell"
+      ],
+      "excerpt": "Elite defender who did what he does. He can wreck your offense with how he plays.",
+      "quote": "Elite defender who did what he does. He can wreck your offense with how he plays. With him and Wendell, we've got two guys that are high, high-level defenders out there a lot of the game. I thought Jaylen did a great job navigating screens, fighting through, especially when they slid on those screens. He didn't let that knock him off his line, he continued to compete on it, and I thought he did a great job of making things difficult on not just Miller, but anybody who was on.",
+      "text_blocks": [],
+      "start_seconds": 176,
+      "end_seconds": 211,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Coach Sweeney called Jaylen an elite defender who can wreck an offense, praising his ability to navigate screens and make life difficult for Brandon Miller.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaylen Suggs",
+          "Brandon Miller",
+          "Wendell Carter Jr."
+        ],
+        "teams": [
+          "ORL",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney praises Jaylen Suggs and Wendell Carter Jr. for their high-level defensive performance against Brandon Miller.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "03:41",
+      "summary_phrase": "Kevin Porter Jr. on team's second-half mistakes and energy",
+      "names_mentioned": [],
+      "excerpt": "Feel like our energy was right, but we was making a little too many mistakes.",
+      "quote": "I think the first three minutes, the ball didn't go our way. They started making shots. Feel like our energy was right, but we was making a little too many mistakes and they took advantage of it and they got that lead. We was trying to get it back, but they sustained their play.",
+      "text_blocks": [],
+      "start_seconds": 221,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kevin Porter Jr. attributed the loss to second-half mistakes, noting that while the team's energy was correct, they allowed Charlotte to capitalize on errors.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Kevin Porter Jr. reflects on the team's mistakes and energy levels during the second half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "04:05",
+      "summary_phrase": "Kevin Porter Jr. on defensive effort despite the loss",
+      "names_mentioned": [],
+      "excerpt": "I think our defense was, honestly, good, at least decently to win the game.",
+      "quote": "I think our defense was, honestly, good, at least decently to win the game. But like I said, 79 points on a O is hard to win like that.",
+      "text_blocks": [],
+      "start_seconds": 245,
+      "end_seconds": 256,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kevin Porter Jr. felt the Magic's defensive effort was good enough to win, but acknowledged that scoring only 79 points makes it very difficult to secure a victory.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Kevin Porter Jr. discusses the team's defensive effort despite the low scoring output in the loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "04:33",
+      "summary_phrase": "Kevin Porter Jr. on his recent scoring rhythm and floor vision",
+      "names_mentioned": [],
+      "excerpt": "Just seeing the floor, you know, been having some reps and everything slowing down for me.",
+      "quote": "Just seeing the floor, you know, been having some reps and everything slowing down for me. I'm starting to see the reads how I used to, so I think that's just reps coming with every game.",
+      "text_blocks": [],
+      "start_seconds": 273,
+      "end_seconds": 287,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kevin Porter Jr. says the game is starting to slow down for him again as he gets more reps, allowing him to see the floor and make reads like he used to.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Kevin Porter Jr. explains his recent improvement in floor vision and scoring rhythm due to increased playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "04:50",
+      "summary_phrase": "Kevin Porter Jr. on team improvement with returning players",
+      "names_mentioned": [
+        "Paulo",
+        "Franz"
+      ],
+      "excerpt": "Those are our front runners, so with them back, we're definitely going to be better.",
+      "quote": "I mean, yeah, those are our front runners, so with them back, we're definitely going to be better, number one. And number two, I think our defense will be tremendously better with them too. So we're waiting for them and they've been talking to us each and every game, giving us energy in every way they can. We definitely miss them, but we got to take care of business so when they get back they can just flow and not have so much pressure on them.",
+      "text_blocks": [],
+      "start_seconds": 290,
+      "end_seconds": 323,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kevin Porter Jr. says the Magic are waiting for their front runners to return, noting that the team will be tremendously better defensively once they are back in the lineup.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Porter Jr. discusses the expected impact of returning injured players on the team's performance and defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "YkFA0Iz4Hp8",
+  "url": "https://www.youtube.com/watch?v=YkFA0Iz4Hp8",
+  "channel_team": "Orlando Magic",
+  "published": "2026-12-30T03:17:52Z",
+  "duration_seconds": 326,
+  "processed_at": "2026-12-30T03:29:22Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}
