@@ -2,7 +2,17 @@
 
 # Best of the best
 
-**1. Mitch Johnson — "When you have five people on that end dictating, initiating, and anticipating the right things, it gives yourself a pretty good chance." — Mitch Johnson on the Spurs' defensive improvement and team connectivity** [00:27](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=27s)
+**1. Kelly Oubre Jr. — "Rick Carlisle is a genius and you know we are a bunch of fighters." — Kelly Oubre Jr. credits Rick Carlisle for the game-winning play** [00:38](https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=38s)
+
+Kelly Oubre Jr.: "**Rick Carlisle** is a genius and you know we are a bunch of fighters and we are going to fight to the end, man, and we willed our way to that win."
+
+[https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=38s](https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=38s)
+
+From: [Kelly Oubre Jr.’s  MUST WATCH Interview After Hitting the Game-Winner Against the Clippers](https://www.youtube.com/watch?v=Ow5wNnWYWrA) · *Indiana Pacers*
+
+<small>[Clip it](presserclips://clip?v=Ow5wNnWYWrA&t=38&q=2) · [Send to Slack](presserclips://clip?v=Ow5wNnWYWrA&t=38&q=2&slack=1)</small>
+
+**2. Mitch Johnson — "When you have five people on that end dictating, initiating, and anticipating the right things, it gives yourself a pretty good chance." — Mitch Johnson on the Spurs' defensive improvement and team connectivity** [00:27](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=27s)
 
 Mitch Johnson: "I think we've gotten a lot more sound in our coverage schemes, fundamentals, and game plan execution, which then leads to us being more connected. So, when you have five people on that end dictating, initiating, and anticipating the right things, it gives yourself a pretty good chance. We have some personnel that allow it to be above average when they do that, and I think we've done a good job of rebounding at times, which also closes out possessions."
 
@@ -12,25 +22,49 @@ From: [Mitch Johnson on Spurs Being More Connected on Defense Ahead of Memphis M
 
 <small>[Clip it](presserclips://clip?v=RmSxtSqxKa8&t=27&q=1) · [Send to Slack](presserclips://clip?v=RmSxtSqxKa8&t=27&q=1&slack=1)</small>
 
-**2. Mitch Johnson — "It's allowed him, in my opinion, to be ready, have the longevity, be consistent." — Mitch Johnson on Harrison Barnes' leadership and consistent daily routine** [03:02](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=182s)
+**3. Quin Snyder — "Patty Mills came up big late, particularly after the tough stretch that he had tonight." — Quin Snyder on Patty Mills' late-game contributions** [01:20](https://www.youtube.com/watch?v=wL9tvdb8rS8&t=80s)
 
-Mitch Johnson: "**Harrison Barnes** is typically the first one in the building. His habits, his routines, his approach, regardless if he was playing 30-plus minutes a night starting for us a couple years ago or he may not play a game the previous night and he's still in there the next morning doing the same routines. It's allowed him, in my opinion, to be ready, have the longevity, be consistent, and I think it's a heck of an example. When he's interacting and talking to our younger players, in terms of how you want a younger person to see in our business, habits, routines, things like that, there's so much we can't control that make it hard at times and potential adversity at times. If you don't have routines and habits that anchor you, you can really be lost in the win."
+Quin Snyder: "**Patty Mills** came up big late, particularly after the tough stretch that he had tonight and coming off last game too. I think the free throws late were big too. Both he and Lou hit some big free throws. So, I thought our competitive endurance was crucial."
 
-[https://www.youtube.com/watch?v=RmSxtSqxKa8&t=182s](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=182s)
+[https://www.youtube.com/watch?v=wL9tvdb8rS8&t=80s](https://www.youtube.com/watch?v=wL9tvdb8rS8&t=80s)
 
-From: [Mitch Johnson on Spurs Being More Connected on Defense Ahead of Memphis Matchup](https://www.youtube.com/watch?v=RmSxtSqxKa8) · *San Antonio Spurs*
+From: [Hawks vs. Bulls Postgame Press Conference: Head Coach Quin Snyder](https://www.youtube.com/watch?v=wL9tvdb8rS8) · *Atlanta Hawks*
 
-<small>[Clip it](presserclips://clip?v=RmSxtSqxKa8&t=182&q=4) · [Send to Slack](presserclips://clip?v=RmSxtSqxKa8&t=182&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=wL9tvdb8rS8&t=80&q=2) · [Send to Slack](presserclips://clip?v=wL9tvdb8rS8&t=80&q=2&slack=1)</small>
 
-**3. Mitch Johnson — "I've just been very pleased at his poise and composure and disposition." — Mitch Johnson on Sidy Cissoko's progress and professional composure** [04:36](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=276s)
+---
 
-Mitch Johnson: "He keeps earning more time, he keeps showing that he's worthy of the opportunity in front of him. I've just been very pleased at his poise and composure and disposition. He's looked like he's belonged. I don't know how to measure that necessarily other than just what I see, but it never looks overwhelming for him or too fast. That doesn't mean he doesn't make mistakes or doesn't mess up or can't improve in every single way, but he just looks like he's very content with where he's at and how he's executing, and that's a good feeling to have as a young player for a coach."
+## Kelly Oubre Jr.’s  MUST WATCH Interview After Hitting the Game-Winner Against the Clippers — *Indiana Pacers*
 
-[https://www.youtube.com/watch?v=RmSxtSqxKa8&t=276s](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=276s)
+Source: [https://www.youtube.com/watch?v=Ow5wNnWYWrA](https://www.youtube.com/watch?v=Ow5wNnWYWrA)
 
-From: [Mitch Johnson on Spurs Being More Connected on Defense Ahead of Memphis Matchup](https://www.youtube.com/watch?v=RmSxtSqxKa8) · *San Antonio Spurs*
+_Speakers identified: Unidentified speaker, Kelly Oubre Jr._
 
-<small>[Clip it](presserclips://clip?v=RmSxtSqxKa8&t=276&q=5) · [Send to Slack](presserclips://clip?v=RmSxtSqxKa8&t=276&q=5&slack=1)</small>
+**1. "Everybody pitched in. This was a team effort. Pascal was an All-Star. Kelly Oubre was sturdy as always." — Kelly Oubre Jr. on the Pacers' team effort and comeback win** [00:00](https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=0s)
+
+**Unidentified reporter:** "How did belief and fight propel you guys to this comeback?"
+
+**Kelly Oubre Jr.:** "It was not the game that we expected. Everybody pitched in. This was a team effort. Pascal was an All-Star. Kelly Oubre was sturdy as always. Drew, he didn't falter. He stayed confident throughout the whole game and it took everybody."
+
+[https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=0s](https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=0s)
+
+<small>[Clip it](presserclips://clip?v=Ow5wNnWYWrA&t=0&q=1) · [Send to Slack](presserclips://clip?v=Ow5wNnWYWrA&t=0&q=1&slack=1)</small>
+
+**2. Kelly Oubre Jr. — "Rick Carlisle is a genius and you know we are a bunch of fighters." — Kelly Oubre Jr. credits Rick Carlisle for the game-winning play** [00:38](https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=38s)
+
+Kelly Oubre Jr.: "**Rick Carlisle** is a genius and you know we are a bunch of fighters and we are going to fight to the end, man, and we willed our way to that win."
+
+[https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=38s](https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=38s)
+
+<small>[Clip it](presserclips://clip?v=Ow5wNnWYWrA&t=38&q=2) · [Send to Slack](presserclips://clip?v=Ow5wNnWYWrA&t=38&q=2&slack=1)</small>
+
+**3. Kelly Oubre Jr. — "We stayed with it, we stayed with our system, our game plan, we fought." — Kelly Oubre Jr. reflects on the team's resilience and system** [01:11](https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=71s)
+
+Kelly Oubre Jr.: "We didn't quit. We were down a lot of points, I don't even know how much, but we stayed with it, we stayed with our system, our game plan, we fought. Like I said, Pascal was an All-Star and is a great player, man. He works his butt off, he stays confident. Drew is the catalyst, you know, he is just smooth."
+
+[https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=71s](https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=71s)
+
+<small>[Clip it](presserclips://clip?v=Ow5wNnWYWrA&t=71&q=3) · [Send to Slack](presserclips://clip?v=Ow5wNnWYWrA&t=71&q=3&slack=1)</small>
 
 ---
 
@@ -95,3 +129,43 @@ Mitch Johnson: "Obviously, he has good pedigree, combination of size, skill, and
 [https://www.youtube.com/watch?v=RmSxtSqxKa8&t=415s](https://www.youtube.com/watch?v=RmSxtSqxKa8&t=415s)
 
 <small>[Clip it](presserclips://clip?v=RmSxtSqxKa8&t=415&q=7) · [Send to Slack](presserclips://clip?v=RmSxtSqxKa8&t=415&q=7&slack=1)</small>
+
+---
+
+## Hawks vs. Bulls Postgame Press Conference: Head Coach Quin Snyder — *Atlanta Hawks*
+
+Source: [https://www.youtube.com/watch?v=wL9tvdb8rS8](https://www.youtube.com/watch?v=wL9tvdb8rS8)
+
+_Speakers identified: Quin Snyder_
+
+**1. Quin Snyder — "we had some guys that raised their level." — Quin Snyder on the Hawks' resilience and team performance** [00:21](https://www.youtube.com/watch?v=wL9tvdb8rS8&t=21s)
+
+Quin Snyder: "That's part of how we bounce back. We had some guys that raised their level. I think the first half, we were defending reasonably well. We were discombobulated offensively. Our spacing wasn't good and we weren't getting the kind of looks that we need to get. We got back to the basics as far as getting guys space where we could recognize different actions, ball movement, and sides. We looked more like the way that we need to play. I thought our defense was just consistent and it always helps when we get some easy baskets off our defense. I think that settles us a little bit. We needed that."
+
+[https://www.youtube.com/watch?v=wL9tvdb8rS8&t=21s](https://www.youtube.com/watch?v=wL9tvdb8rS8&t=21s)
+
+<small>[Clip it](presserclips://clip?v=wL9tvdb8rS8&t=21&q=1) · [Send to Slack](presserclips://clip?v=wL9tvdb8rS8&t=21&q=1&slack=1)</small>
+
+**2. Quin Snyder — "Patty Mills came up big late, particularly after the tough stretch that he had tonight." — Quin Snyder on Patty Mills' late-game contributions** [01:20](https://www.youtube.com/watch?v=wL9tvdb8rS8&t=80s)
+
+Quin Snyder: "**Patty Mills** came up big late, particularly after the tough stretch that he had tonight and coming off last game too. I think the free throws late were big too. Both he and Lou hit some big free throws. So, I thought our competitive endurance was crucial."
+
+[https://www.youtube.com/watch?v=wL9tvdb8rS8&t=80s](https://www.youtube.com/watch?v=wL9tvdb8rS8&t=80s)
+
+<small>[Clip it](presserclips://clip?v=wL9tvdb8rS8&t=80&q=2) · [Send to Slack](presserclips://clip?v=wL9tvdb8rS8&t=80&q=2&slack=1)</small>
+
+**3. Quin Snyder — "When the ball goes in more, we get more chance for assists." — Quin Snyder on ball movement and three-point shooting** [02:01](https://www.youtube.com/watch?v=wL9tvdb8rS8&t=121s)
+
+Quin Snyder: "We were almost 35% from three. When the ball goes in more, we get more chance for assists. It wasn't just missing jump shots. We had some stuff around the rim where sometimes when you don't get those easy ones to fall, getting to the foul line and seeing the ball go in relaxes you a little bit. The ball did move more and that's important for us to be connected like that if we're trying to make plays in a five-out setting where there's nowhere to go. It's going to be hard. They may make a shot, but over the course of the game, that's not going to get us where we need to go."
+
+[https://www.youtube.com/watch?v=wL9tvdb8rS8&t=121s](https://www.youtube.com/watch?v=wL9tvdb8rS8&t=121s)
+
+<small>[Clip it](presserclips://clip?v=wL9tvdb8rS8&t=121&q=3) · [Send to Slack](presserclips://clip?v=wL9tvdb8rS8&t=121&q=3&slack=1)</small>
+
+**4. Quin Snyder — "He's such a perfectionist, and to be able to get to the next play is really important." — Quin Snyder on Patty Mills' perfectionism and leadership** [03:17](https://www.youtube.com/watch?v=wL9tvdb8rS8&t=197s)
+
+Quin Snyder: "He's such a perfectionist, and to be able to get to the next play is really important and that's really what happened over the course of the game. He's been in a... we've had **CJ** out, **Jaylen** out, **Wiggs** out, so suddenly **Patty Mills** is carrying a lot. His usage goes way up and there can be, you know, you can want to put the team on your back so to speak and come through for the group and that's good, but it's how we help him do that. He found things and guys found him. That's a big part of it where he got some cleaner looks."
+
+[https://www.youtube.com/watch?v=wL9tvdb8rS8&t=197s](https://www.youtube.com/watch?v=wL9tvdb8rS8&t=197s)
+
+<small>[Clip it](presserclips://clip?v=wL9tvdb8rS8&t=197&q=4) · [Send to Slack](presserclips://clip?v=wL9tvdb8rS8&t=197&q=4&slack=1)</small>

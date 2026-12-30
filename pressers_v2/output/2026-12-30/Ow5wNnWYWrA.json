@@ -1,0 +1,139 @@
+{
+  "video_title": "Kelly Oubre Jr.’s  MUST WATCH Interview After Hitting the Game-Winner Against the Clippers",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Kelly Oubre Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "",
+      "speakers": [
+        "Unidentified reporter",
+        "Kelly Oubre Jr."
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Kelly Oubre Jr. on the Pacers' team effort and comeback win",
+      "names_mentioned": [
+        "Pascal Siakam",
+        "Kelly Oubre Jr."
+      ],
+      "excerpt": "Everybody pitched in. This was a team effort. Pascal was an All-Star. Kelly Oubre was sturdy as always.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How did belief and fight propel you guys to this comeback?"
+        },
+        {
+          "speaker": "Kelly Oubre Jr.",
+          "text": "It was not the game that we expected. Everybody pitched in. This was a team effort. Pascal was an All-Star. Kelly Oubre was sturdy as always. Drew, he didn't falter. He stayed confident throughout the whole game and it took everybody."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 20,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kelly Oubre Jr. on the Pacers comeback win over the Clippers: It was not the game that we expected. Everybody pitched in. This was a team effort.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Pascal Siakam",
+          "Drew Eubanks"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kelly Oubre Jr. discusses the team effort and individual contributions during the comeback win against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kelly Oubre Jr.",
+      "timestamp": "00:38",
+      "summary_phrase": "Kelly Oubre Jr. credits Rick Carlisle for the game-winning play",
+      "names_mentioned": [
+        "Rick Carlisle"
+      ],
+      "excerpt": "Rick Carlisle is a genius and you know we are a bunch of fighters.",
+      "quote": "Rick Carlisle is a genius and you know we are a bunch of fighters and we are going to fight to the end, man, and we willed our way to that win.",
+      "text_blocks": [],
+      "start_seconds": 38,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Kelly Oubre Jr. on the game winning play: Rick Carlisle is a genius and you know we are a bunch of fighters and we are going to fight to the end, man, and we willed our way to that win.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rick Carlisle"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kelly Oubre Jr. praises head coach Rick Carlisle for his role in the team's victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kelly Oubre Jr.",
+      "timestamp": "01:11",
+      "summary_phrase": "Kelly Oubre Jr. reflects on the team's resilience and system",
+      "names_mentioned": [
+        "Pascal Siakam"
+      ],
+      "excerpt": "We stayed with it, we stayed with our system, our game plan, we fought.",
+      "quote": "We didn't quit. We were down a lot of points, I don't even know how much, but we stayed with it, we stayed with our system, our game plan, we fought. Like I said, Pascal was an All-Star and is a great player, man. He works his butt off, he stays confident. Drew is the catalyst, you know, he is just smooth.",
+      "text_blocks": [],
+      "start_seconds": 71,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kelly Oubre Jr. on the Pacers resilience: We didn't quit. We were down a lot of points, I don't even know how much, but we stayed with it, we stayed with our system, our game plan, we fought.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Pascal Siakam",
+          "Drew Eubanks"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kelly Oubre Jr. reflects on the team's resilience and the performance of his teammates during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "Ow5wNnWYWrA",
+  "url": "https://www.youtube.com/watch?v=Ow5wNnWYWrA",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-12-30T02:48:38Z",
+  "duration_seconds": 93,
+  "processed_at": "2026-12-30T03:08:41Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}

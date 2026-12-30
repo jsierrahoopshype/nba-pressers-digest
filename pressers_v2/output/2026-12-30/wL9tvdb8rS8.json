@@ -1,0 +1,150 @@
+{
+  "video_title": "Hawks vs. Bulls Postgame Press Conference: Head Coach Quin Snyder",
+  "speakers_seen": [
+    "Quin Snyder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:21",
+      "summary_phrase": "Quin Snyder on the Hawks' resilience and team performance",
+      "names_mentioned": [],
+      "excerpt": "we had some guys that raised their level.",
+      "quote": "That's part of how we bounce back. We had some guys that raised their level. I think the first half, we were defending reasonably well. We were discombobulated offensively. Our spacing wasn't good and we weren't getting the kind of looks that we need to get. We got back to the basics as far as getting guys space where we could recognize different actions, ball movement, and sides. We looked more like the way that we need to play. I thought our defense was just consistent and it always helps when we get some easy baskets off our defense. I think that settles us a little bit. We needed that.",
+      "verbatim_original_language": "",
+      "start_seconds": 21,
+      "end_seconds": 63,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quin Snyder on the Hawks bouncing back against the Bulls: We got back to the basics as far as getting guys space where we could recognize different actions, ball movement, and sides. We looked more like the way that we need to play.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Head coach Quin Snyder discusses the team's ability to recover from a poor offensive start during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Quin Snyder",
+      "timestamp": "01:20",
+      "summary_phrase": "Quin Snyder on Patty Mills' late-game contributions",
+      "names_mentioned": [
+        "Patty Mills"
+      ],
+      "excerpt": "Patty Mills came up big late, particularly after the tough stretch that he had tonight.",
+      "quote": "Patty Mills came up big late, particularly after the tough stretch that he had tonight and coming off last game too. I think the free throws late were big too. Both he and Lou hit some big free throws. So, I thought our competitive endurance was crucial.",
+      "verbatim_original_language": "",
+      "start_seconds": 80,
+      "end_seconds": 98,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Quin Snyder praised Patty Mills for his late game contributions: Patty Mills came up big late, particularly after the tough stretch that he had tonight and coming off last game too. I thought our competitive endurance was crucial.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Patty Mills",
+          "Lou Williams"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder praises Patty Mills and Lou Williams for their late-game contributions and free throws.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Quin Snyder",
+      "timestamp": "02:01",
+      "summary_phrase": "Quin Snyder on ball movement and three-point shooting",
+      "names_mentioned": [
+        "Patty Mills"
+      ],
+      "excerpt": "When the ball goes in more, we get more chance for assists.",
+      "quote": "We were almost 35% from three. When the ball goes in more, we get more chance for assists. It wasn't just missing jump shots. We had some stuff around the rim where sometimes when you don't get those easy ones to fall, getting to the foul line and seeing the ball go in relaxes you a little bit. The ball did move more and that's important for us to be connected like that if we're trying to make plays in a five-out setting where there's nowhere to go. It's going to be hard. They may make a shot, but over the course of the game, that's not going to get us where we need to go.",
+      "verbatim_original_language": "",
+      "start_seconds": 121,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quin Snyder on the importance of ball movement: The ball did move more and that's important for us to be connected like that if we're trying to make plays in a five-out setting where there's nowhere to go.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder explains the importance of ball movement and shooting efficiency in the team's offensive strategy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Quin Snyder",
+      "timestamp": "03:17",
+      "summary_phrase": "Quin Snyder on Patty Mills' perfectionism and leadership",
+      "names_mentioned": [
+        "Patty Mills",
+        "CJ",
+        "Jaylen",
+        "Wiggs"
+      ],
+      "excerpt": "He's such a perfectionist, and to be able to get to the next play is really important.",
+      "quote": "He's such a perfectionist, and to be able to get to the next play is really important and that's really what happened over the course of the game. He's been in a... we've had CJ out, Jaylen out, Wiggs out, so suddenly Patty Mills is carrying a lot. His usage goes way up and there can be, you know, you can want to put the team on your back so to speak and come through for the group and that's good, but it's how we help him do that. He found things and guys found him. That's a big part of it where he got some cleaner looks.",
+      "verbatim_original_language": "",
+      "start_seconds": 197,
+      "end_seconds": 239,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Quin Snyder on Patty Mills carrying a heavy load with injuries to teammates: He's such a perfectionist, and to be able to get to the next play is really important. He found things and guys found him.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Patty Mills",
+          "CJ McCollum",
+          "Jaylen Johnson",
+          "Andrew Wiggins"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder discusses Patty Mills' increased role and leadership while teammates are sidelined due to injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "wL9tvdb8rS8",
+  "url": "https://www.youtube.com/watch?v=wL9tvdb8rS8",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-30T03:01:43Z",
+  "duration_seconds": 290,
+  "processed_at": "2026-12-30T03:08:44Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}

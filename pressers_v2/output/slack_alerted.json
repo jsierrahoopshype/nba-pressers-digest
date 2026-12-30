@@ -2770,6 +2770,22 @@
   }
  },
  "pending": {
+  "Ow5wNnWYWrA": {
+   "channel": "Indiana Pacers",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T03:08:44Z",
+   "run_id": "2026-12-30-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-30",
+   "speaker": "",
+   "title": "Kelly Oubre Jr.’s  MUST WATCH Interview After Hitting the Game-Winner Against the Clippers",
+   "top_quote": "How did belief and fight propel you guys to this comeback? It was not the game that we expected. Everybody pitched in. This was a team effort. Pascal was an All-Star. Kelly Oubre was sturdy as always. Drew, he didn't falter. He stayed confident throughout the whole game and it took everybody.",
+   "video_id": "Ow5wNnWYWrA"
+  },
   "RmSxtSqxKa8": {
    "channel": "San Antonio Spurs",
    "clip_count": 7,
@@ -2785,6 +2801,22 @@
    "title": "Mitch Johnson on Spurs Being More Connected on Defense Ahead of Memphis Matchup",
    "top_quote": "I think we've gotten a lot more sound in our coverage schemes, fundamentals, and game plan execution, which then leads to us being more connected. So, when you have five people on that end dictating, initiating, and anticipating the right things, it gives yourself a pretty good chance. We have some personnel that allow it to be above average when they do that, and I think we've done a good job of rebounding at times, which also closes out possessions.",
    "video_id": "RmSxtSqxKa8"
+  },
+  "wL9tvdb8rS8": {
+   "channel": "Atlanta Hawks",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T03:08:44Z",
+   "run_id": "2026-12-30-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-30",
+   "speaker": "Quin Snyder",
+   "title": "Hawks vs. Bulls Postgame Press Conference: Head Coach Quin Snyder",
+   "top_quote": "That's part of how we bounce back. We had some guys that raised their level. I think the first half, we were defending reasonably well. We were discombobulated offensively. Our spacing wasn't good and we weren't getting the kind of looks that we need to get. We got back to the basics as far as getting guys space where we could recognize different actions, ball movement, and sides. We looked more like the way that we need to play. I thought our defense was just consistent and it always helps when we get some easy baskets off our defense. I think that settles us a little bit. We needed that.",
+   "video_id": "wL9tvdb8rS8"
   }
  }
 }
