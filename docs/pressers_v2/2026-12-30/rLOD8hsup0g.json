@@ -1,0 +1,136 @@
+{
+  "video_title": "Damian Lillard Postgame Interview | Portland Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
+  "speakers_seen": [
+    "Brooke Olzendam",
+    "Damian Lillard"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Damian Lillard",
+      "speakers": [
+        "Unidentified reporter",
+        "Damian Lillard"
+      ],
+      "timestamp": "00:09",
+      "summary_phrase": "Damian Lillard on his return from a four-month injury absence",
+      "names_mentioned": [
+        "Damian Lillard"
+      ],
+      "excerpt": "Being out for a four month, obviously it's going to be like a little bit of rust",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Welcome back Damian Lillard. So for me, welcome back. How did tonight feel?"
+        },
+        {
+          "speaker": "Damian Lillard",
+          "text": "I felt great. Being out for a four month, obviously it's going to be like a little bit of rust, getting that timing and your movements naturally back. But I'm thankful for my team."
+        }
+      ],
+      "start_seconds": 9,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "Damian Lillard says he felt great in his return to the court after a four month injury absence. He admits there was a little bit of rust but says he is thankful to be back with his team.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Damian Lillard discusses how he felt returning to the court after a four-month injury absence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Damian Lillard",
+      "timestamp": "00:25",
+      "summary_phrase": "Damian Lillard credits his teammates for his preparation during recovery",
+      "names_mentioned": [
+        "Eric Bledsoe",
+        "Chris Geron",
+        "Sim Aaron",
+        "Hank Hiebler",
+        "Aubrey"
+      ],
+      "excerpt": "I've been having them all over the place just trying to stay prepared for whenever that moment came.",
+      "quote": "I'm thankful for my team. Eric Bledsoe, Chris Geron, Sim Aaron, Hank Hiebler, my guy Aubrey. Over this month, I've been having them all over the place just trying to stay prepared for whenever that moment came. They pushed me like always, and the moment that I was cleared to play, I was ready to play and I didn't need more time.",
+      "text_blocks": [],
+      "start_seconds": 25,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Damian Lillard credits his teammates and staff for helping him stay prepared during his recovery. He says they pushed him so that the moment he was cleared to play he was ready and did not need more time.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Eric Bledsoe",
+          "Chris Geron",
+          "Sim Aaron",
+          "Hank Hiebler",
+          "Aubrey"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Damian Lillard credits his teammates and staff for helping him stay prepared during his recovery period.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Damian Lillard",
+      "timestamp": "00:56",
+      "summary_phrase": "Damian Lillard on his deep love for the game of basketball",
+      "names_mentioned": [],
+      "excerpt": "I've loved this game since I was a kid. I think every NBA player will tell you that.",
+      "quote": "I've loved this game since I was a kid. I think every NBA player will tell you that. It's a deep love, and when it's taken away from you, like I even had last year coming off a torn Achilles, you feel it more than anything. Just to be back out there and able to compete, be a part of a team, that's what I missed the most.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 82,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Damian Lillard opens up about the toll of his injury recovery. He says when the game is taken away from you you feel it more than anything and that being able to compete and be part of a team is what he missed the most.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Damian Lillard reflects on his passion for basketball and how much he missed competing while recovering from his previous Achilles injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "rLOD8hsup0g",
+  "url": "https://www.youtube.com/watch?v=rLOD8hsup0g",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-30T05:38:11Z",
+  "duration_seconds": 97,
+  "processed_at": "2026-12-30T05:44:00Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}

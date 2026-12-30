@@ -1,0 +1,145 @@
+{
+  "video_title": "Stephon Castle on Spurs Playing With a High Level of Connectedness",
+  "speakers_seen": [
+    "Stephon Castle"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Stephon Castle",
+      "timestamp": "00:03",
+      "summary_phrase": "Stephon Castle on the Spurs' defensive versatility and physicality",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "when we use our physicality in the right way and we don't foul, we're pretty hard to score on.",
+      "quote": "I think just our versatility and our willingness to put the effort in on that end. I feel like we have a lot of smart defenders and when we use our physicality in the right way and we don't foul, we're pretty hard to score on. And then you add Victor on top of that.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 24,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Stephon Castle says the Spurs are hard to score on when they play with physicality and smarts, noting that having Victor Wembanyama on the back line makes a massive difference for their defense.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle discusses the Spurs' defensive strengths and the impact of Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Stephon Castle",
+      "timestamp": "00:32",
+      "summary_phrase": "Stephon Castle on the team's growing chemistry and connectedness",
+      "names_mentioned": [],
+      "excerpt": "the more we play with each other, the more comfortable we get with each other.",
+      "quote": "The more we play with each other, the more comfortable we get with each other. The better we'll play, and the more we'll expect out of each other. Just seeing each other do well, if you expect that out of the next man, you're going to want to put your best foot forward too. The connectedness that we've been playing with has definitely been helping us.",
+      "text_blocks": [],
+      "start_seconds": 32,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Stephon Castle credits the Spurs recent success to their growing chemistry, saying the connectedness they have been playing with is helping the team put their best foot forward.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephon Castle explains how the team's chemistry and connectedness are improving through consistent play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Stephon Castle",
+      "timestamp": "01:05",
+      "summary_phrase": "Stephon Castle on Victor Wembanyama's historic scoring run",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "George Gervin"
+      ],
+      "excerpt": "I feel like you can put his name in the group with anybody right now.",
+      "quote": "The way Vic's been playing all season, he's been unbelievable. I feel like you can put his name in the group with anybody right now, whether it's offensively or defensively. So I think that just speaks to the season he's having.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Stephon Castle is putting Victor Wembanyama in the conversation with anybody in the league right now, calling the way Vic has been playing all season unbelievable.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle praises Victor Wembanyama's performance throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Stephon Castle",
+      "timestamp": "01:40",
+      "summary_phrase": "Stephon Castle on the Spurs' physical approach against Memphis",
+      "names_mentioned": [],
+      "excerpt": "coming into the game, we knew that was going to be physical.",
+      "quote": "Coming into the game, we knew that was going to be physical. We just played here for the cup game and it was obviously a pretty physical game. So coming in here with that mindset and trying to set the tone from the jump with that is something I think we did a good job with.",
+      "text_blocks": [],
+      "start_seconds": 100,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Stephon Castle says the Spurs made it a priority to set the tone early against Memphis, knowing they had to match the physicality of their previous cup game matchup.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Stephon Castle reflects on the physical nature of the game against the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "_ghnuvp9S78",
+  "url": "https://www.youtube.com/watch?v=_ghnuvp9S78",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-30T05:26:14Z",
+  "duration_seconds": 135,
+  "processed_at": "2026-12-30T05:44:07Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}

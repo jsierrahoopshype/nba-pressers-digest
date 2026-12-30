@@ -1,0 +1,139 @@
+{
+  "video_title": "Mitch Johnson On Spurs Needing Total Team Effort in Win vs. Grizzlies",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:06",
+      "summary_phrase": "Mitch Johnson on Spurs' defensive lapses and discipline against Memphis",
+      "names_mentioned": [],
+      "excerpt": "It's really hard in this league when you hold a team to 35 points then just sustain it.",
+      "quote": "Obviously some things to shore up there. Put them at the free throw line quite a bit, some undisciplined fouls. It's really hard in this league when you hold a team to 35 points then just sustain it. It sounds good, you want to play that standard and we're going to push ourselves to. But I think the biggest thing that quarter was just a few things that we can control more of. If you make that a 28-point quarter, it feels a whole lot differently from all the good work you did in the first half than a 41-point quarter and that's what we have to continue to strive to be.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says the Spurs need to clean up their discipline after giving up 41 points in a quarter against Memphis. He noted the team needs to be better at avoiding undisciplined fouls to sustain their defensive standards.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the team's defensive performance and discipline during the game against the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:50",
+      "summary_phrase": "Mitch Johnson on team mindset during the 35-game stretch",
+      "names_mentioned": [],
+      "excerpt": "Feels like we're on a plane every second or we're getting ready to play a game.",
+      "quote": "In all honesty, not a lot. Feels like we're on a plane every second or we're getting ready to play a game and then done with the game. So, testament to those guys in that locker room with the level of competitiveness, focus, effort through just the grind of the season.",
+      "text_blocks": [],
+      "start_seconds": 50,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on the grind of the NBA schedule: It feels like we are on a plane every second or getting ready to play a game. He credited the locker room for maintaining focus and competitiveness through the long season.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on the team's ability to maintain focus and effort despite a demanding travel and game schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:10",
+      "summary_phrase": "Mitch Johnson on George Gervin's scoring record and offensive impact",
+      "names_mentioned": [
+        "George Gervin"
+      ],
+      "excerpt": "Just trying to continue to find his floor spots, get him the ball in advantageous situations.",
+      "quote": "Yeah, just trying to continue to find his floor spots, get him the ball in advantageous situations on the floor and then in those environments understand that no matter what's being produced by the defense there should be some type of option whether it's for Victor or one of his teammates.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the Spurs offensive approach: We are just trying to find floor spots and get the ball in advantageous situations. No matter what the defense does there should be an option for Victor or one of his teammates.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains the offensive strategy for getting Victor Wembanyama and his teammates into advantageous scoring positions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:45",
+      "summary_phrase": "Mitch Johnson on Spurs' physical defensive effort against Memphis",
+      "names_mentioned": [],
+      "excerpt": "When you play a team like this it takes all five guys with that physicality.",
+      "quote": "When you play a team like this it takes all five guys with that physicality around the rim, 50-50 loose balls, rebounds, and you felt that throughout the game. They are aggressive around the paint and to the basketball. I thought we did a good job for the most part at that, and it does take a total team effort. It's not one person or one matchup.",
+      "text_blocks": [],
+      "start_seconds": 105,
+      "end_seconds": 131,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says defending a team like the Grizzlies takes a total team effort. He emphasized that physicality around the rim and winning 50-50 balls is not about one person or one matchup.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson emphasizes the need for a collective physical effort from all five players to defend against the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "kPeUViZFEbQ",
+  "url": "https://www.youtube.com/watch?v=kPeUViZFEbQ",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-30T05:41:28Z",
+  "duration_seconds": 137,
+  "processed_at": "2026-12-30T05:44:01Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}

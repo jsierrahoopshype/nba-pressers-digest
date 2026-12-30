@@ -2792,14 +2792,14 @@
    "content_type": "presser",
    "date": "2026-12-30",
    "is_one_off": false,
-   "queued_at": "2026-12-30T05:26:49Z",
+   "queued_at": "2026-12-30T05:44:29Z",
    "run_id": "2026-12-30-overnight",
    "run_slot": "overnight",
    "single_speaker": true,
    "slot_date": "2026-12-30",
    "speaker": "Isaiah Hartenstein",
    "title": "Isaiah Hartenstein on Balance | Postgame Media | December 29, 2026",
-   "top_quote": "Very balanced. I think he doesn't really force anything. He lets the game come to him. I think today he just did a great job doing everything. If it's defense, offense, getting us involved, scoring, we know he's going to score, and so I think he did a great job today.",
+   "top_quote": "Very balanced. I think he doesn't really force anything. He lets the game come to him. I think today he just did a great job of doing everything, if it's defense, offense, getting us involved. Scoring, we know he's going to score, and so I think he did a great job today.",
    "video_id": "7bXE-tTCXuo"
   },
   "8U_ECn7Hv8A": {
@@ -2818,20 +2818,36 @@
    "top_quote": "I think we got a good group of guys that care about the game, care about winning, want to play together. In this NBA, you're going to have some great ones, you're going to have some bad ones. You got to find the median and stay consistent, stay the course. You're not always going to like the way it feels, but sometimes that's just how it goes.",
    "video_id": "8U_ECn7Hv8A"
   },
+  "G70bhVumR5E": {
+   "channel": "Oklahoma City Thunder",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T05:44:29Z",
+   "run_id": "2026-12-30-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-30",
+   "speaker": "Shai Gilgeous-Alexander",
+   "title": "Shai Gilgeous-Alexander on Versatility | Postgame Media | December 29, 2026",
+   "top_quote": "It really just starts from my mindset and just a free-flowing mentality. I just go out there playing, not trying to predict anything and just letting the game come to me. And when you have as many opportunities as I have, you step into it confidently, things can get rolling.",
+   "video_id": "G70bhVumR5E"
+  },
   "JrlX9mo90JA": {
    "channel": "Oklahoma City Thunder",
    "clip_count": 6,
    "content_type": "presser",
    "date": "2026-12-30",
    "is_one_off": false,
-   "queued_at": "2026-12-30T05:26:49Z",
+   "queued_at": "2026-12-30T05:44:29Z",
    "run_id": "2026-12-30-overnight",
    "run_slot": "overnight",
    "single_speaker": true,
    "slot_date": "2026-12-30",
    "speaker": "Mark Daigneault",
    "title": "Coach Daigneault on Consistency | Postgame Media | December 29, 2026",
-   "top_quote": "He's a craftsman and he puts an amazing amount of not only work but intention into everything he does. It obviously shows up when the lights are on. He was in a great groove again tonight. It was just a continuation of the way he looked on Christmas. He had great pop, great tempo. He was mixing it. I actually thought he might have even overpassed a little bit early in the second half, but with great intentions, team intentions. He was brilliant tonight, that was a great performance.",
+   "top_quote": "He's a craftsman and he puts an amazing amount of not only work but intention into everything he does. It obviously shows up when the lights are on. He was in a great groove again tonight. I thought it was just a continuation of the way he looked on Christmas. He had great pop, great tempo. He was mixing it. I actually thought he might have even overpassed a little bit early in the second half, but with great intentions, team intentions, so he was brilliant tonight. That was a great performance.",
    "video_id": "JrlX9mo90JA"
   },
   "Ow5wNnWYWrA": {
@@ -2946,20 +2962,36 @@
    "top_quote": "For the most part, I thought we did a really good job of attacking on both ends. I thought our physicality was really good, especially to start the game. I thought the intensity, awareness in the start of the third quarter could have been better. There were some drives that we had where I thought we could have had a little bit more maintaining our line as we drove the basketball. As the game went on, we lost some of that crashing that we were having in the first half. We had 10 offensive rebounds in the first half, only four in the second half. We didn't have the same level of attacking the offensive glass as the game went on.",
    "video_id": "YkFA0Iz4Hp8"
   },
-  "dfjw-dLZGZU": {
-   "channel": "Dallas Mavericks",
-   "clip_count": 14,
+  "_ghnuvp9S78": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 4,
    "content_type": "presser",
    "date": "2026-12-30",
    "is_one_off": false,
-   "queued_at": "2026-12-30T05:26:49Z",
+   "queued_at": "2026-12-30T05:44:29Z",
+   "run_id": "2026-12-30-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-30",
+   "speaker": "Stephon Castle",
+   "title": "Stephon Castle on Spurs Playing With a High Level of Connectedness",
+   "top_quote": "I think just our versatility and our willingness to put the effort in on that end. I feel like we have a lot of smart defenders and when we use our physicality in the right way and we don't foul, we're pretty hard to score on. And then you add Victor on top of that.",
+   "video_id": "_ghnuvp9S78"
+  },
+  "dfjw-dLZGZU": {
+   "channel": "Dallas Mavericks",
+   "clip_count": 13,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T05:44:29Z",
    "run_id": "2026-12-30-overnight",
    "run_slot": "overnight",
    "single_speaker": true,
    "slot_date": "2026-12-30",
    "speaker": "Santi Aldama",
    "title": "Santi Aldama On Scoring 24 Off The Bench | Mavericks Postgame vs. Heat",
-   "top_quote": "We play hard. We came out killing. Coach told us how good Miami is in the first quarter and I think we took that personal and we were like, okay, we're just not going to let them impose their game. And I think that we did a great job just starting the game off like that.",
+   "top_quote": "We play hard. We came out killing. Coach told us how good Miami is in the first quarters and I think we took that personal and we were like, okay, we're just not going to let them impose their game. And I think that we did a great job just starting the game off like that.",
    "video_id": "dfjw-dLZGZU"
   },
   "gYTvFH9QZNY": {
@@ -2980,18 +3012,18 @@
   },
   "hKWy3rt3Wug": {
    "channel": "Dallas Mavericks",
-   "clip_count": 16,
+   "clip_count": 18,
    "content_type": "presser",
    "date": "2026-12-30",
    "is_one_off": false,
-   "queued_at": "2026-12-30T05:26:49Z",
+   "queued_at": "2026-12-30T05:44:29Z",
    "run_id": "2026-12-30-overnight",
    "run_slot": "overnight",
    "single_speaker": false,
    "slot_date": "2026-12-30",
    "speaker": "Dusty May",
    "title": "Cooper Flagg, Dusty May & Santi Aldama | Full Mavericks Postgame vs. Heat",
-   "top_quote": "Both halves, the second unit from both groups was the difference for us. In the first half, our second unit really came in and allowed us to stretch the lead out. And in the second half, I thought their non-starters came in and was the difference in the game for them in the second half. So, fortunately, we held on and just get to the next thing and keep getting better.",
+   "top_quote": "I think a lot of times when there is five minutes or so and a team climbs out of that type of deficit, you can play on your heels, you can lose some aggressiveness, and our guys stayed with it and tightened down defensively and cleaned up our rebounding. But both halves, the second unit from both groups was the difference for us in the first half. Our second unit really came in and allowed us to stretch the lead out.",
    "video_id": "hKWy3rt3Wug"
   },
   "hKmbxaNieyU": {
@@ -3010,21 +3042,21 @@
    "top_quote": "Every time we got to the single digit, he just hit a big-time shot or made a big-time play. That is how the whole second half went. It felt like we double-teamed him or he got to his spots and just made contested shots. Some of them were contested, but he is just making tough shots, and that is what good players do, so credit to him.",
    "video_id": "hKmbxaNieyU"
   },
-  "kV-WwikdSnA": {
+  "kPeUViZFEbQ": {
    "channel": "San Antonio Spurs",
-   "clip_count": 7,
+   "clip_count": 4,
    "content_type": "presser",
    "date": "2026-12-30",
    "is_one_off": false,
-   "queued_at": "2026-12-30T05:26:49Z",
+   "queued_at": "2026-12-30T05:44:29Z",
    "run_id": "2026-12-30-overnight",
    "run_slot": "overnight",
    "single_speaker": true,
    "slot_date": "2026-12-30",
    "speaker": "Mitch Johnson",
    "title": "Mitch Johnson On Spurs Needing Total Team Effort in Win vs. Grizzlies",
-   "top_quote": "I'm curious what you thought of the third quarter? Obviously, some things to shore up there. Put them at the free throw line quite a bit, some undisciplined fouls. It's really hard in this league when you hold a team to 35 points then just sustain it. It sounds good, you want to play that standard and we're going to push ourselves to. But I think the biggest thing in that quarter was just a few things that we can control more of. If you make that a 28-point quarter, it feels a whole lot differently from all the good work you did in the first half than a 41-point quarter and that's what we have to continue to strive to be.",
-   "video_id": "kV-WwikdSnA"
+   "top_quote": "Obviously some things to shore up there. Put them at the free throw line quite a bit, some undisciplined fouls. It's really hard in this league when you hold a team to 35 points then just sustain it. It sounds good, you want to play that standard and we're going to push ourselves to. But I think the biggest thing that quarter was just a few things that we can control more of. If you make that a 28-point quarter, it feels a whole lot differently from all the good work you did in the first half than a 41-point quarter and that's what we have to continue to strive to be.",
+   "video_id": "kPeUViZFEbQ"
   },
   "mlQRkOZnhnY": {
    "channel": "LA Clippers",
@@ -3057,6 +3089,22 @@
    "title": "Dusty May On Cooper Flagg’s Injury Update And Triple-Double | Mavericks Postgame",
    "top_quote": "X-rays came back negative. X-rays came back negative, so we'll see what as time goes by.",
    "video_id": "qdjtLR3_lyw"
+  },
+  "rLOD8hsup0g": {
+   "channel": "Portland Trail Blazers",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T05:44:29Z",
+   "run_id": "2026-12-30-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-30",
+   "speaker": "Damian Lillard",
+   "title": "Damian Lillard Postgame Interview | Portland Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
+   "top_quote": "Welcome back Damian Lillard. So for me, welcome back. How did tonight feel? I felt great. Being out for a four month, obviously it's going to be like a little bit of rust, getting that timing and your movements naturally back. But I'm thankful for my team.",
+   "video_id": "rLOD8hsup0g"
   },
   "wL9tvdb8rS8": {
    "channel": "Atlanta Hawks",

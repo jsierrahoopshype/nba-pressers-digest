@@ -1,0 +1,129 @@
+{
+  "video_title": "Shai Gilgeous-Alexander on Versatility | Postgame Media | December 29, 2026",
+  "speakers_seen": [
+    "Shai Gilgeous-Alexander"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "00:21",
+      "summary_phrase": "Shai Gilgeous-Alexander on his mindset and free-flowing playstyle",
+      "names_mentioned": [],
+      "excerpt": "I just go out there playing, not trying to predict anything and just letting the game come to",
+      "quote": "It really just starts from my mindset and just a free-flowing mentality. I just go out there playing, not trying to predict anything and just letting the game come to me. And when you have as many opportunities as I have, you step into it confidently, things can get rolling.",
+      "start_seconds": 21,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Shai Gilgeous-Alexander on his offensive approach: It starts with a free-flowing mentality. I just go out there playing, not trying to predict anything and just letting the game come to me.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander discusses his personal mindset and approach to playing with a free-flowing style during a postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "01:05",
+      "summary_phrase": "Shai Gilgeous-Alexander on his development as a versatile offensive weapon",
+      "names_mentioned": [],
+      "excerpt": "I like to ultimately be a weapon for anyone on the floor at any moment of time",
+      "quote": "It is just a spot I have been able to find myself in a lot and then just creating shots out of those spots. That is something that I worked on over the years. I like to ultimately be a weapon for anyone on the floor at any moment of time, at any action. That is my ultimate goal, to be able to be as dangerous as I am in my favorite spots everywhere.",
+      "start_seconds": 65,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Shai Gilgeous-Alexander says his ultimate goal is to be a weapon for anyone on the floor at any moment, aiming to be as dangerous in every spot on the court as he is in his favorite ones.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander explains his development as a versatile offensive player and his goal to be a dangerous weapon from any spot on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "01:40",
+      "summary_phrase": "Shai Gilgeous-Alexander on the impact of adding post-up games",
+      "names_mentioned": [],
+      "excerpt": "He has amazing touch, amazing feel. He knows his way around the basket.",
+      "quote": "It is great. He has amazing touch, amazing feel. He knows his way around the basket. It is something that you can tell he has worked on his whole life. It is just the way he has played, it is innate to him, it is natural, and it has become a weapon for us.",
+      "start_seconds": 100,
+      "end_seconds": 121,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Shai Gilgeous-Alexander praises a teammate for their post-up game, noting they have amazing touch and feel around the basket. It is something that has become a real weapon for the Thunder.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander praises a teammate for his natural touch and post-up ability during a postgame interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "02:13",
+      "summary_phrase": "Shai Gilgeous-Alexander on team resilience and championship DNA",
+      "names_mentioned": [],
+      "excerpt": "You have to remain who you are through those and not let those sway you.",
+      "quote": "We have had our ups and downs over the years. You have to remain who you are through those and not let those sway you. It is something that goes across the board, the whole organization, and it is something that we take pride in and something that we know, and we just try to go out there and do every night.",
+      "start_seconds": 133,
+      "end_seconds": 157,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Shai Gilgeous-Alexander on the Thunder organization: We have had our ups and downs over the years. You have to remain who you are through those and not let those sway you.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander reflects on the team's resilience and the organizational culture of maintaining consistency through ups and downs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "G70bhVumR5E",
+  "url": "https://www.youtube.com/watch?v=G70bhVumR5E",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-30T05:29:05Z",
+  "duration_seconds": 160,
+  "processed_at": "2026-12-30T05:44:02Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}

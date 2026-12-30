@@ -10,20 +10,17 @@
       "rank": 1,
       "speaker": "Dusty May",
       "timestamp": "00:00",
-      "summary_phrase": "Dusty May on the Mavericks' second-half defensive adjustments",
-      "names_mentioned": [
-        "Bam Adebayo",
-        "Giannis Antetokounmpo"
-      ],
-      "excerpt": "the non-starters came in and was the difference in the game for them in the second half",
-      "quote": "Both halves, the second unit from both groups was the difference for us. In the first half, our second unit really came in and allowed us to stretch the lead out. And in the second half, I thought their non-starters came in and was the difference in the game for them in the second half. So, fortunately, we held on and just get to the next thing and keep getting better.",
-      "verbatim_original_language": "",
+      "summary_phrase": "Dusty May on the Mavericks' second-unit performance against the Heat",
+      "names_mentioned": [],
+      "excerpt": "the second unit from both groups was the difference for us in the first half",
+      "quote": "I think a lot of times when there is five minutes or so and a team climbs out of that type of deficit, you can play on your heels, you can lose some aggressiveness, and our guys stayed with it and tightened down defensively and cleaned up our rebounding. But both halves, the second unit from both groups was the difference for us in the first half. Our second unit really came in and allowed us to stretch the lead out.",
+      "text_blocks": [],
       "start_seconds": 0,
-      "end_seconds": 27,
+      "end_seconds": 31,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Dusty May on the Mavericks defensive adjustments against Miami: The second unit from both groups was the difference for us. We held on and just get to the next thing and keep getting better.",
+      "social_post": "Dusty May on the Mavericks second unit performance against the Heat: The second unit from both groups was the difference for us in the first half. Our second unit really came in and allowed us to stretch the lead out.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "coach",
@@ -33,7 +30,7 @@
           "MIA"
         ],
         "topics": [],
-        "context": "Dusty May discusses the Mavericks' second-half defensive adjustments and the impact of the bench units.",
+        "context": "Dusty May discusses the performance of the second-unit players during the Mavericks' game against the Heat.",
         "best": false,
         "prompt": "47544341"
       }
@@ -44,38 +41,30 @@
       "timestamp": "01:06",
       "summary_phrase": "Dusty May on Cooper Flagg's impact and decision-making",
       "names_mentioned": [
-        "Cooper Flagg",
-        "Santi Aldama"
+        "Cooper Flagg"
       ],
       "excerpt": "if he's making threes, especially pocket threes, it just gives us another dimension out of the pick-and-roll",
-      "quote": "In the first half, if he's making threes, especially pocket threes, it just gives us another dimension out of the pick-and-roll. We didn't finish well on the short or long rolls tonight. It was an uncharacteristic night for us in that regard. Santi Aldama had one or two late, but for the most part, we didn't finish and convert and make life easier on Cooper. But in turn, we did make the threes which gave him a little bit more space. And just the decision-making of trusting his teammates, of making the right plays, of getting downhill, I thought he probably could have got to the line a few more times. But for him to walk out of here with a triple-double with that type of defensive effort and defensive attention is pretty impressive.",
-      "verbatim_original_language": "",
+      "quote": "If he's making threes, especially pocket threes, it just gives us another dimension out of the pick-and-roll. We didn't finish well on the short or long rolls tonight. It was uncharacteristic for us in that regard. But in turn, we did make the threes, which gave him a little bit more space. And just the decision-making of trusting his teammates, of making the right plays, of getting downhill, I thought he probably could have got to the line a few more times, but for him to walk out of here with a triple-double with that type of defensive effort and defensive attention is pretty impressive.",
+      "text_blocks": [],
       "start_seconds": 66,
-      "end_seconds": 118,
+      "end_seconds": 106,
       "speaker_confidence": "named",
       "news_score": 6,
-      "social_score": 5,
-      "social_post": "Dusty May on Cooper Flagg after his triple double performance: For him to walk out of here with a triple double with that type of defensive effort and defensive attention is pretty impressive.",
+      "social_score": 4,
+      "social_post": "Dusty May on Cooper Flagg after his triple-double performance: For him to walk out of here with a triple-double with that type of defensive effort and defensive attention is pretty impressive.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
-          "Cooper Flagg",
-          "Santi Aldama"
+          "Cooper Flagg"
         ],
         "teams": [
           "DAL"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Dusty May evaluates Cooper Flagg's performance and decision-making during the game.",
+        "topics": [],
+        "context": "Dusty May evaluates Cooper Flagg's decision-making and his triple-double performance against the Heat.",
         "best": false,
         "prompt": "47544341"
-      },
-      "duplicate_of": {
-        "video_id": "qdjtLR3_lyw",
-        "rank": 2
       }
     },
     {
@@ -86,29 +75,27 @@
       "names_mentioned": [
         "Giannis Antetokounmpo"
       ],
-      "excerpt": "we did allow him to throw direct passes out of the double teams and out of the traffic",
-      "quote": "It was a group effort. He missed some shots that he typically makes, but overall, at third place in Game 1, he made the threes and that was something that we went into that we would have to live with. And I thought we built a wall on and we closed up. We did allow him to throw direct passes out of the double teams and out of the traffic and that's just a credit to our guys, their hand activity, their anticipation, and just reading the game. But, you know, some of the role guys got going because of the attention we were giving Bam and Giannis and that's the trade-off. But overall, I thought we just made his catches tough and when he caught it, he saw multiple bodies and we were in early help and we were ready to build out.",
-      "verbatim_original_language": "",
+      "excerpt": "we built a wall on and we closed up, we did allow him to throw direct passes",
+      "quote": "It was a group effort. He missed some shots that he typically makes, but overall, at third place in game one, he made the threes and that was something that we went into that we would have to live with. I thought we built a wall on and we closed up, we did allow him to throw direct passes out of the double teams and out of the traffic and that's just a credit to our guys, their hand activity, their anticipation, and just reading the game.",
+      "text_blocks": [],
       "start_seconds": 112,
-      "end_seconds": 167,
+      "end_seconds": 145,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 3,
-      "social_post": "Dusty May on the defensive game plan against Giannis Antetokounmpo: We built a wall and we closed up. We made his catches tough and when he caught it he saw multiple bodies and we were in early help.",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May on the defensive plan against Giannis Antetokounmpo: We built a wall and we closed up. We did allow him to throw direct passes out of the double teams and that is just a credit to our guys, their hand activity and anticipation.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
-          "Giannis Antetokounmpo",
-          "Bam Adebayo"
+          "Giannis Antetokounmpo"
         ],
         "teams": [
           "DAL",
-          "MIL",
-          "MIA"
+          "MIL"
         ],
         "topics": [],
-        "context": "Dusty May explains the defensive strategy used to contain Giannis Antetokounmpo and Bam Adebayo.",
+        "context": "Dusty May explains the team's defensive strategy used to contain Giannis Antetokounmpo.",
         "best": false,
         "prompt": "47544341"
       },
@@ -121,26 +108,30 @@
       "rank": 4,
       "speaker": "Dusty May",
       "timestamp": "02:39",
-      "summary_phrase": "Dusty May on the growth and performance of the bench",
-      "names_mentioned": [],
-      "excerpt": "we need him to be more aggressive offensively. He's such a connector and a smart player",
-      "quote": "It's been brewing. He was really, you know, I almost took it for granted last game. He was excellent off the bench last game. I know Max played well and some other guys that did well also, but this has been brewing. We need him to be more aggressive offensively. He's such a connector and a smart player where he can do a little bit of everything. We want him to shoot more threes, he got six off tonight. We want him to to get his three-point volume up. But overall, he's just playing really sound, he's rebounding well and I thought he was really close to having a couple more baskets on the tip-ins that just didn't drop for him.",
-      "verbatim_original_language": "",
+      "summary_phrase": "Dusty May on the growth and role of Santi Aldama",
+      "names_mentioned": [
+        "Santi Aldama"
+      ],
+      "excerpt": "it's been brewing. We need him to be more aggressive offensively",
+      "quote": "It's been brewing. We need him to be more aggressive offensively. He's such a connector and a smart player where he can do a little bit of everything. We want him to shoot more threes. He got six off tonight. We want him to to get his three-point volume up. But overall, he's just playing really sound, he's rebounding well, and I thought he was really close to having a couple more baskets on the tip-ins that just didn't drop for him. He's been active, he's been aggressive, and he just looks healthy and back in rhythm.",
+      "text_blocks": [],
       "start_seconds": 159,
-      "end_seconds": 206,
+      "end_seconds": 196,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Dusty May on the bench production: We need him to be more aggressive offensively. He is such a connector and a smart player where he can do a little bit of everything. We want him to get his three point volume up.",
+      "social_post": "Dusty May on Santi Aldama: We need him to be more aggressive offensively. He is such a connector and a smart player where he can do a little bit of everything. We want him to shoot more threes.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "coach",
-        "subjects": [],
+        "subjects": [
+          "Santi Aldama"
+        ],
         "teams": [
           "DAL"
         ],
         "topics": [],
-        "context": "Dusty May discusses the growth and offensive contributions of a bench player.",
+        "context": "Dusty May discusses the recent growth and offensive role of Santi Aldama.",
         "best": false,
         "prompt": "47544341"
       },
@@ -151,19 +142,55 @@
     },
     {
       "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "03:53",
+      "summary_phrase": "Dusty May on the team's depth and collective effort",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "it seems like every game someone different, two or three, four guys play really, really well",
+      "quote": "It seems like every game someone different, two or three, four guys play really, really well. And then the guys that maybe started or maybe tonight Caleb didn't have one of his better scoring games, he was sound in other areas. But it just seems like each night the guys, they step up to whatever needs to happen, whether it's the shooting, whether it's the offensive rebounding, but they just they sense what the game needs and go make it happen and they trust and respect each other.",
+      "text_blocks": [],
+      "start_seconds": 233,
+      "end_seconds": 267,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on the team depth: It seems like every game someone different, two or three, four guys play really, really well. They sense what the game needs and go make it happen and they trust and respect each other.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb Martin"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May comments on the team's depth and collective effort, noting Caleb Martin's contribution despite his scoring.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qdjtLR3_lyw",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 6,
       "speaker": "Cooper Flagg",
-      "timestamp": "07:54",
+      "timestamp": "07:53",
       "summary_phrase": "Cooper Flagg on his injury and status",
       "names_mentioned": [],
-      "excerpt": "I remember just diving. I think I dove into his foot. He was kind of running forward",
-      "quote": "I remember just diving. I think I dove into his foot. He was kind of running forward, so kind of going two different directions and it hit into my bicep. So, you know, we'll see. Obviously, X-rays were good. Um, you know, we'll take the right precautions and and figure out what the next step is, but yeah, should be should be okay.",
-      "verbatim_original_language": "",
-      "start_seconds": 474,
-      "end_seconds": 498,
+      "excerpt": "I remember just diving, I think I dove into his foot. He was kind of running forward",
+      "quote": "I remember just diving, I think I dove into his foot. He was kind of running forward, so kind of going in two different directions and it hit into my bicep. So, we'll see. Obviously, X-rays were good, so we'll take the right precautions and figure out what the next step is, but yeah, I should be okay.",
+      "text_blocks": [],
+      "start_seconds": 473,
+      "end_seconds": 495,
       "speaker_confidence": "named",
-      "news_score": 10,
-      "social_score": 7,
-      "social_post": "Cooper Flagg provides an update on his arm injury after diving for a loose ball: X rays were good. We will take the right precautions and figure out what the next step is, but it should be okay.",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "Cooper Flagg provides an update on his arm injury: I remember just diving, I think I dove into his foot. X-rays were good, so we will take the right precautions and figure out what the next step is, but I should be okay.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
@@ -174,7 +201,7 @@
         "topics": [
           "injuries"
         ],
-        "context": "Cooper Flagg explains how he sustained an injury during the game and provides an update on his status.",
+        "context": "Cooper Flagg provides an update on his bicep injury sustained during the game against the Heat.",
         "best": false,
         "prompt": "47544341"
       },
@@ -184,36 +211,33 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "speaker": "Cooper Flagg",
       "timestamp": "08:46",
       "summary_phrase": "Cooper Flagg on his late-game assist to Santi Aldama",
       "names_mentioned": [
-        "Santi Aldama",
-        "Naji Marshall"
+        "Santi Aldama"
       ],
-      "excerpt": "Naji going through me the ball and obviously my my right arm was kind of numb",
-      "quote": "Naji going through me the ball and obviously my my right arm was kind of numb, you know, limp. So I was like, I guess I have to, you know, do something with my left hand. I was going to try and just go downhill with my left hand and take it to the rim to see what what would happen. Um, obviously, turn, kind of dribbled, lost it, you know, turned into a scrum, you know, fell on it, got it again, and just able to find Naji and Naji made a incredible shot.",
-      "verbatim_original_language": "",
+      "excerpt": "Santi going through me the ball and obviously my right arm was kind of numb",
+      "quote": "Santi going through me the ball and obviously my right arm was kind of numb, limp, so I was like, I guess I have to do something with my left hand. I was going to try and just go downhill with my left hand and take it to the rim, see what would happen. Obviously, turned, kind of dribbled, lost it, turned into a scrum, fell on it, got it again, and just able to find Santi and Santi made an incredible shot, got me the tap-assist, got the triple-double and it was really a dagger in the game.",
+      "text_blocks": [],
       "start_seconds": 526,
-      "end_seconds": 563,
+      "end_seconds": 564,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 8,
-      "social_post": "Cooper Flagg describes his late game assist while dealing with a numb arm: My right arm was kind of limp so I had to do something with my left hand. I just turned into a scrum and was able to find Naji and he made an incredible shot.",
+      "social_score": 7,
+      "social_post": "Cooper Flagg on his late-game assist to Santi Aldama while injured: My right arm was kind of numb, limp, so I was like, I guess I have to do something with my left hand. I was able to find Santi and he made an incredible shot.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "Naji Marshall"
+          "Santi Aldama"
         ],
         "teams": [
           "DAL"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Cooper Flagg describes a late-game play where he assisted Naji Marshall despite an arm injury.",
+        "topics": [],
+        "context": "Cooper Flagg describes the late-game sequence where he assisted Santi Aldama for a crucial basket.",
         "best": false,
         "prompt": "47544341"
       },
@@ -223,20 +247,84 @@
       }
     },
     {
-      "rank": 7,
-      "speaker": "Santi Aldama",
-      "timestamp": "14:02",
-      "summary_phrase": "Santi Aldama on the team's strong start",
+      "rank": 8,
+      "speaker": "Cooper Flagg",
+      "timestamp": "10:28",
+      "summary_phrase": "Cooper Flagg on the team's progress and chemistry",
       "names_mentioned": [],
-      "excerpt": "we played hard, we came out just killing. Coach told us how good Miami is",
-      "quote": "Yeah, kind of what I said last time, we played hard, we came out just killing. Coach told us how good Miami is in the first quarter tonight and I think we took that personal and we were like, okay, we're just not going to let them impose their game. And I think that we did a great job just starting the game off like that.",
-      "verbatim_original_language": "",
-      "start_seconds": 842,
-      "end_seconds": 867,
+      "excerpt": "I thought it was a great month for our team. I thought we got better all month long",
+      "quote": "I thought it was a great month for our team. I thought we got better all month long. We stayed together, stayed connected, we learned a lot, and we're going to continue to keep looking forward and trying to continue to grow and get better.",
+      "text_blocks": [],
+      "start_seconds": 628,
+      "end_seconds": 645,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 2,
-      "social_post": "Santi Aldama on the Mavericks hot start against the Heat: Coach told us how good Miami is in the first quarter and we took that personal. We were not going to let them impose their game.",
+      "social_post": "Cooper Flagg on the team progress: I thought it was a great month for our team. I thought we got better all month long. We stayed together, stayed connected, we learned a lot.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg reflects on the team's progress and chemistry over the past month.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "0VHjtBf9nCc",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Cooper Flagg",
+      "timestamp": "10:42",
+      "summary_phrase": "Cooper Flagg on his goals for improvement",
+      "names_mentioned": [],
+      "excerpt": "continuing to be smart, smarter and smarter and realizing how teams are playing me early on",
+      "quote": "I think just continuing to be smart, smarter and smarter and realizing how teams are playing me early on and taking the right shots, being patient, staying on two feet, and yeah, I think just continuing to get smarter and helping use my gravity to to help us get easy looks.",
+      "text_blocks": [],
+      "start_seconds": 642,
+      "end_seconds": 662,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on his goals for improvement: I think just continuing to be smarter and realizing how teams are playing me early on and taking the right shots, being patient, staying on two feet.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg outlines his personal goals for improving his decision-making and utilizing his gravity on the court.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "0VHjtBf9nCc",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Santi Aldama",
+      "timestamp": "14:08",
+      "summary_phrase": "Santi Aldama on the team's strong start against the Heat",
+      "names_mentioned": [],
+      "excerpt": "we played hard, we came out just killing. Coach told us how good Miami is",
+      "quote": "We played hard, we came out just killing. Coach told us how good Miami is in the first quarter tonight and I think we took that personal and we were like, okay, we're just not going to let them impose their game. And I think that we did a great job just starting the game off like that.",
+      "text_blocks": [],
+      "start_seconds": 848,
+      "end_seconds": 870,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Santi Aldama on the team start against Miami: We played hard, we came out just killing. Coach told us how good Miami is in the first quarter tonight and I think we took that personal.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
@@ -246,7 +334,7 @@
           "MIA"
         ],
         "topics": [],
-        "context": "Santi Aldama reflects on the team's strong start against the Heat.",
+        "context": "Santi Aldama discusses the team's aggressive start against the Heat following instructions from the coaching staff.",
         "best": false,
         "prompt": "47544341"
       },
@@ -256,20 +344,20 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 11,
       "speaker": "Santi Aldama",
-      "timestamp": "14:25",
-      "summary_phrase": "Santi Aldama on his shooting confidence",
+      "timestamp": "14:36",
+      "summary_phrase": "Santi Aldama on his shooting and confidence",
       "names_mentioned": [],
-      "excerpt": "basketball becomes easier when the shots fall. I'm never too high, never too low",
-      "quote": "I mean, basketball becomes easier when the shots fall. I'm never too high, never too low. Just got to just you put a lot of work and you played been played for too many years. Sample sizes is is important when you think about this. But like I said, I'm I'm confident in my shot. I work a lot in my shot. So it's like obviously you want the result to be good, but you can't you can't be thinking about the result. Do you think about all the work you put in? So for me, it's just if I'm open, I'm going to shoot. I'm going to keep shooting, be more aggressive. That's what I mean I has to do and yeah, just try and help the team win.",
-      "verbatim_original_language": "",
-      "start_seconds": 865,
-      "end_seconds": 915,
+      "excerpt": "basketball becomes easier when the shots fall. Never too high, never too low",
+      "quote": "Basketball becomes easier when the shots fall. Never too high, never too low. You just got to just you put a lot of work and you play been played for too many years. Sample size is is important when you think about this. But like I said, I'm I'm confident in my shot. I work a lot in my shot, so it's not obviously you want the result to be good, but you can't you can't be thinking about the result. Do you think about all the work you put in? So for me, it's just if I'm open, I'm going to shoot. I'm going to keep shooting, be more aggressive. That's what I mean, I have to do and yeah, just trying to help the team win.",
+      "text_blocks": [],
+      "start_seconds": 876,
+      "end_seconds": 925,
       "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 2,
-      "social_post": "Santi Aldama on his shooting confidence: Basketball becomes easier when the shots fall. I am never too high, never too low. I am confident in my shot and I work a lot on it.",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Santi Aldama on his shooting: Basketball becomes easier when the shots fall. Never too high, never too low. I am confident in my shot. I work a lot in my shot, so it is not obviously you want the result to be good.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
@@ -278,7 +366,7 @@
           "DAL"
         ],
         "topics": [],
-        "context": "Santi Aldama discusses his shooting confidence and his approach to the game.",
+        "context": "Santi Aldama talks about his shooting confidence and his approach to staying aggressive on the court.",
         "best": false,
         "prompt": "47544341"
       },
@@ -288,121 +376,23 @@
       }
     },
     {
-      "rank": 9,
-      "speaker": "Santi Aldama",
-      "timestamp": "15:30",
-      "summary_phrase": "Santi Aldama on the team's unity during tough stretches",
-      "names_mentioned": [
-        "Dusty May"
-      ],
-      "excerpt": "we're a very united group. When we were going losing by three, Dusty says, 'Mira, stay'",
-      "quote": "Creo que un poco lo que llevamos hablando, que somos un equipo muy unido. Cuando íbamos perdiendo de tres, Dusty dice, 'Mira, quedan cinco minutos, vamos ganando de tres, estamos donde queremos, ¿no?'. O sea, y creo que el equipo reconectó un poco, porque al final en estas dinámicas a veces piensas, 'es que íbamos ganando de 20 y ahora vamos ganando de tres'. Pero lo que tienes que pensar es cómo moverte y seguir pensando en lo que viene, ¿no? Y creo que hicimos un grandísimo trabajo de decir, 'vale, pues vamos a meter el próximo tiro, vamos a defender la próxima posición' y no no estar pensando en lo que puede pasar o en lo que ya ha pasado.",
-      "verbatim_original_language": "Creo que un poco lo que llevamos hablando, que somos un equipo muy unido. Cuando íbamos perdiendo de tres, Dusty dice, 'Mira, quedan cinco minutos, vamos ganando de tres, estamos donde queremos, ¿no?'. O sea, y creo que el equipo reconectó un poco, porque al final en estas dinámicas a veces piensas, 'es que íbamos ganando de 20 y ahora vamos ganando de tres'. Pero lo que tienes que pensar es cómo moverte y seguir pensando en lo que viene, ¿no? Y creo que hicimos un grandísimo trabajo de decir, 'vale, pues vamos a meter el próximo tiro, vamos a defender la próxima posición' y no no estar pensando en lo que puede pasar o en lo que ya ha pasado.",
-      "start_seconds": 930,
-      "end_seconds": 977,
-      "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 3,
-      "social_post": "Santi Aldama on the team staying united during tight games: We are a very united group. We did a grand job of saying lets just make the next shot and defend the next possession instead of thinking about what happened.",
-      "team": "Dallas Mavericks",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "DAL"
-        ],
-        "topics": [],
-        "context": "Santi Aldama describes how the team maintained focus and unity during a tight stretch in the game.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 10,
-      "speaker": "Santi Aldama",
-      "timestamp": "17:13",
-      "summary_phrase": "Santi Aldama on his aggressive mindset and shot selection",
-      "names_mentioned": [
-        "Dusty May",
-        "Jalen Brunson"
-      ],
-      "excerpt": "I was open for the three and the layup. It was just I just saw the layup",
-      "quote": "I was open for the three and the layup. It was just I just saw the layup. I should have shot the three. I mean, yeah, I should have shot it. So, yeah, glad that, you know, they they're pissed because that means, you know, they want me to take the shot and I I love that, but uh yeah, I should have just shot it.",
-      "verbatim_original_language": "",
-      "start_seconds": 1033,
-      "end_seconds": 1058,
-      "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 4,
-      "social_post": "Santi Aldama on his shot selection: I was open for the three and the layup. I saw the layup but I should have shot the three. My teammates are pissed because they want me to take the shot and I love that.",
-      "team": "Dallas Mavericks",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "DAL"
-        ],
-        "topics": [],
-        "context": "Santi Aldama discusses his shot selection and his desire to be more aggressive.",
-        "best": false,
-        "prompt": "47544341"
-      },
-      "duplicate_of": {
-        "video_id": "dfjw-dLZGZU",
-        "rank": 6
-      }
-    },
-    {
-      "rank": 11,
-      "speaker": "Santi Aldama",
-      "timestamp": "17:51",
-      "summary_phrase": "Santi Aldama on the bench's chemistry and role",
-      "names_mentioned": [],
-      "excerpt": "we're just more comfortable with each other. We get some continuity. We're trying to make the right plays",
-      "quote": "I think we're just more comfortable with each other. We get some continuity. We're I think we're just trying to make the right plays and kind of like I think we've had pretty good starts overall. So just seeing the main group like start hard and kind of like us trying to up the level if not at least maintain it, I think that's been like a key for us. And you know, Coach talks about second units, the best teams have the best second units. So for us, that's kind of what we want to do. We want to be the best second unit in the league.",
-      "verbatim_original_language": "",
-      "start_seconds": 1071,
-      "end_seconds": 1113,
-      "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 2,
-      "social_post": "Santi Aldama on the bench unit: Coach talks about second units, the best teams have the best second units. For us, that is what we want to do. We want to be the best second unit in the league.",
-      "team": "Dallas Mavericks",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "DAL"
-        ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Santi Aldama talks about the chemistry and importance of the Mavericks' second unit.",
-        "best": false,
-        "prompt": "47544341"
-      },
-      "duplicate_of": {
-        "video_id": "dfjw-dLZGZU",
-        "rank": 7
-      }
-    },
-    {
       "rank": 12,
       "speaker": "Santi Aldama",
-      "timestamp": "18:32",
-      "summary_phrase": "Santi Aldama on his chemistry with Cooper Flagg",
+      "timestamp": "15:45",
+      "summary_phrase": "Santi Aldama on the team's unity and resilience",
       "names_mentioned": [
         "Cooper Flagg"
       ],
-      "excerpt": "the more I learn him, the more I learn how he moves, his spots and everything",
-      "quote": "Like I always say, he makes it very easy. But you know, the more I learn him, the more I learn how he moves, his spots and everything, it's just easier for me to find the open pockets where, you know, I can be open but also where I can get my defender out of the way so he can be himself. Uh but yeah, I mean, playing with him is it's beautiful.",
-      "verbatim_original_language": "",
-      "start_seconds": 1112,
-      "end_seconds": 1140,
+      "excerpt": "we're a very united group. When we were losing by three, Cooper says, 'Mira, quedan cinco minutos'",
+      "quote": "We're a very united group. When we were losing by three, Cooper says, 'Mira, quedan cinco minutos, vamos ganando de tres.' We're where we want to be, no? And I think the team reconnected a little because at the end in these dynamics, sometimes you think, 'Es que íbamos ganando de 20 y ahora vamos ganando de tres.' But what you have to think is how to move and and and and seguir pensando en lo que viene. And I think we did a grandísimo trabajo de decir, 'Vale, pues vamos a meter el próximo tiro, vamos a defender la próxima posesión.'",
+      "verbatim_original_language": "Somos un equipo muy unido. Cuando íbamos perdiendo de tres, Cooper dice, 'Mira, quedan cinco minutos, vamos ganando de tres.' Estamos donde queremos estar, ¿no? Y creo que el equipo reconectó un poco porque al final en estas dinámicas a veces piensas, 'Es que íbamos ganando de 20 y ahora vamos ganando de tres.' Pero lo que tienes que pensar es cómo moverte y y y y seguir pensando en lo que viene. Y creo que hicimos un grandísimo trabajo de decir, 'Vale, pues vamos a meter el próximo tiro, vamos a defender la próxima posesión.'",
+      "text_blocks": [],
+      "start_seconds": 945,
+      "end_seconds": 984,
       "speaker_confidence": "named",
-      "news_score": 3,
+      "news_score": 4,
       "social_score": 5,
-      "social_post": "Santi Aldama on playing alongside Cooper Flagg: He makes it very easy. The more I learn how he moves and his spots, the easier it is for me to find the open pockets. Playing with him is beautiful.",
+      "social_post": "Santi Aldama on the team resilience: We are a very united group. When we were losing by three, Cooper says, Mira, quedan cinco minutos, vamos ganando de tres. We are where we want to be.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
@@ -415,32 +405,126 @@
         "topics": [
           "teammates"
         ],
-        "context": "Santi Aldama discusses his on-court chemistry with Cooper Flagg.",
+        "context": "Santi Aldama explains how the team maintained focus and unity during a tight game against the Heat.",
         "best": false,
         "prompt": "47544341"
-      },
-      "duplicate_of": {
-        "video_id": "dfjw-dLZGZU",
-        "rank": 8
       }
     },
     {
       "rank": 13,
       "speaker": "Santi Aldama",
-      "timestamp": "19:10",
-      "summary_phrase": "Santi Aldama on supporting teammates through injury",
+      "timestamp": "17:29",
+      "summary_phrase": "Santi Aldama on his decision-making during a specific play",
+      "names_mentioned": [],
+      "excerpt": "I was open for the three and the layup, it was just I just saw the layup",
+      "quote": "I was open for the three and the layup, it was just I just saw the layup. I should have shot the three. I mean, yeah, I should have shot it. So, yeah, glad that, you know, they they're pissed because that means, you know, they want me to take the shot and I I love that, but uh yeah, I should have shot it.",
+      "text_blocks": [],
+      "start_seconds": 1049,
+      "end_seconds": 1074,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Santi Aldama on a missed three-point attempt: I was open for the three and the layup, it was just I just saw the layup. I should have shot the three. Glad that they are pissed because that means they want me to take the shot.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama reflects on a specific play where he chose a layup over a three-point shot.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Santi Aldama",
+      "timestamp": "17:57",
+      "summary_phrase": "Santi Aldama on the bench unit's chemistry",
+      "names_mentioned": [],
+      "excerpt": "we're just more comfortable with each other. We get some continuity",
+      "quote": "We're just more comfortable with each other. We get some continuity. We're I think we're just trying to make the right plays and kind of like I think we've had pretty good starts overall. So just seeing the main group like start hard and kind of like us trying to up the level if not at least maintain it, I think that's been like a key for us.",
+      "text_blocks": [],
+      "start_seconds": 1077,
+      "end_seconds": 1103,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Santi Aldama on the bench chemistry: We are just more comfortable with each other. We get some continuity. We are just trying to make the right plays.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama discusses the chemistry and continuity developing within the Mavericks' bench unit.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "dfjw-dLZGZU",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Santi Aldama",
+      "timestamp": "18:33",
+      "summary_phrase": "Santi Aldama on playing with Cooper Flagg",
       "names_mentioned": [
         "Cooper Flagg"
       ],
-      "excerpt": "it's tough when you see a guy go down. You kind of like feel for them",
-      "quote": "It's tough when you see a guy go down. You kind of like feel for them because you understand, you know, how tough that is. And at the same time, you're like, 'Hey, well, holding it down for you, we'll make sure we get the win for you.' Um, yeah, it's never fun. It's the toughest part about basketball obviously, but I think it'll be all right. And like I said, we we're a very united group, so we want to have everybody available and ready to go. So anytime that, you know, something like that happens where, you know, it's a tough moment.",
-      "verbatim_original_language": "",
-      "start_seconds": 1150,
-      "end_seconds": 1190,
+      "excerpt": "he makes it very easy, but you know, the more I learn him, the more I learn how",
+      "quote": "He makes it very easy, but you know, the more I learn him, the more I learn how he moves, you know, his spots and everything. It's just easier for me to find the open pockets where, you know, I can be open, but also where I can get my defender out of the way so he can be himself. But yeah, I mean, playing with him is it's beautiful.",
+      "text_blocks": [],
+      "start_seconds": 1113,
+      "end_seconds": 1140,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Santi Aldama on playing with Cooper Flagg: He makes it very easy. The more I learn him, the more I learn how he moves, his spots and everything. Playing with him is beautiful.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Santi Aldama describes the experience of learning to play alongside Cooper Flagg.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "dfjw-dLZGZU",
+        "rank": 7
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Santi Aldama",
+      "timestamp": "19:22",
+      "summary_phrase": "Santi Aldama on the team's mindset when a teammate is injured",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "it's tough when you see a guy go down, you kind of like feel for them",
+      "quote": "It's tough when you see a guy go down, you kind of like feel for them because you understand, you know, how tough that is. And at the same time, you're like, 'Hey, well, holding it down for you, we'll make sure we get the win for you.' It's it's never fun. It's the toughest part about basketball, obviously, but I think it'll be all right and like I said, we we're a very united group, so we want to have everybody available and ready to go.",
+      "text_blocks": [],
+      "start_seconds": 1162,
+      "end_seconds": 1195,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 4,
-      "social_post": "Santi Aldama on supporting teammates through injury: It is tough when you see a guy go down. You feel for them. We are a very united group so we want to have everybody available and ready to go.",
+      "social_score": 3,
+      "social_post": "Santi Aldama on teammate injuries: It is tough when you see a guy go down. At the same time, you are like, Hey, well, holding it down for you, we will make sure we get the win for you.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
@@ -451,7 +535,39 @@
         "topics": [
           "injuries"
         ],
-        "context": "Santi Aldama discusses the team's reaction to seeing a teammate get injured.",
+        "context": "Santi Aldama shares the team's mindset regarding supporting teammates who suffer injuries during games.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "dfjw-dLZGZU",
+        "rank": 9
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Santi Aldama",
+      "timestamp": "20:04",
+      "summary_phrase": "Santi Aldama on his competitive mindset",
+      "names_mentioned": [],
+      "excerpt": "I feel like I was born with that mode. It's like a switch sometimes",
+      "quote": "I don't know. I feel like I was born with that mode. It's like a switch sometimes. I get I don't know, it's just like a switch. Sometimes I get in a zone and, you know, I black out and normally good things happen. You know, we talked about just being more aggressive in general, so just bringing it without that needing to happen, but unfortunately or fortunately, that moment comes normally at some point in the game regardless, so yeah, just trying to be aggressive regardless of, you know, if I can yell that or not.",
+      "text_blocks": [],
+      "start_seconds": 1204,
+      "end_seconds": 1241,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Santi Aldama on his competitive mindset: I feel like I was born with that mode. It is like a switch sometimes. I get in a zone and I black out and normally good things happen.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama explains his competitive mindset and how he tries to maintain aggressiveness throughout the game.",
         "best": false,
         "prompt": "47544341"
       },
@@ -461,86 +577,22 @@
       }
     },
     {
-      "rank": 14,
+      "rank": 18,
       "speaker": "Santi Aldama",
-      "timestamp": "19:48",
-      "summary_phrase": "Santi Aldama on his competitive mindset",
-      "names_mentioned": [],
-      "excerpt": "I don't know. I feel like I was born with that mode. It's like a switch sometimes",
-      "quote": "I don't know. I feel like I was born with that mode. It's like a switch sometimes. I get uh I don't know how to say it, but like I I I just get in a zone and, you know, I black out and normally good things happen. Uh you know, we talked about just being more aggressive in general. So just bringing it without that needing to happen, but unfortunately or fortunately, that the moment comes normally at some point in the game regardless. So, uh yeah, just trying to be aggressive regardless of, you know, if I can yell that or not.",
-      "verbatim_original_language": "",
-      "start_seconds": 1188,
-      "end_seconds": 1228,
-      "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 6,
-      "social_post": "Santi Aldama on his competitive fire: I feel like I was born with that mode. It is like a switch sometimes. I get in a zone and I black out and normally good things happen.",
-      "team": "Dallas Mavericks",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "DAL"
-        ],
-        "topics": [],
-        "context": "Santi Aldama explains his competitive mindset and how he approaches being aggressive on the court.",
-        "best": false,
-        "prompt": "47544341"
-      },
-      "duplicate_of": {
-        "video_id": "dfjw-dLZGZU",
-        "rank": 11
-      }
-    },
-    {
-      "rank": 15,
-      "speaker": "Santi Aldama",
-      "timestamp": "20:47",
-      "summary_phrase": "Santi Aldama on the team's strategy against double teams",
-      "names_mentioned": [],
-      "excerpt": "every time I got an open shot, you can see the coaches just put their hands up",
-      "quote": "Just in general, just making the right play. Understanding, you know, I start the game off hot, make a couple threes. Now, team tries to avoid it, you know, every time I got an open shot, you can see the coaches just put their hands up. So, just knowing that's the emphasis for the other team. So, hey, how can I use, you know, that leverage that the team doesn't want that to happen to get the guys, you know, more space? Or how can I, knowing they want to take that away, just moving the opposite direction to kind of mess with that? So, yeah, just trying to read the game as it as it comes and, you know, at the end of the day, you're you're trying to do the opposite that the other that the other team wants you to do.",
-      "verbatim_original_language": "",
-      "start_seconds": 1247,
-      "end_seconds": 1302,
-      "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 2,
-      "social_post": "Santi Aldama on handling defensive attention: Just making the right play. Understanding that teams are trying to take away my shot, how can I use that leverage to get the guys more space?",
-      "team": "Dallas Mavericks",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "DAL"
-        ],
-        "topics": [],
-        "context": "Santi Aldama discusses how he adjusts his play when opposing teams try to take away his scoring options.",
-        "best": false,
-        "prompt": "47544341"
-      },
-      "duplicate_of": {
-        "video_id": "dfjw-dLZGZU",
-        "rank": 12
-      }
-    },
-    {
-      "rank": 16,
-      "speaker": "Santi Aldama",
-      "timestamp": "21:30",
-      "summary_phrase": "Santi Aldama on the impact of Cooper Flagg's gravity",
+      "timestamp": "21:33",
+      "summary_phrase": "Santi Aldama on Cooper Flagg's gravity and playmaking",
       "names_mentioned": [
         "Cooper Flagg"
       ],
-      "excerpt": "now you have a guy that's his biggest strength is going downhill and now you can't",
-      "quote": "When those are falling, it's it's so easy because now, like, you have a guy that's his biggest strength is going downhill and now you can't, you know, get a contested three that that's like probably what they're like, 'Hey, get a contest three.' Now you can't do that. So now, like, everything's open. And you saw every time he drove, then three guys would go and that's when he would do his thing, kick out and we would swing swing and get an open shot. So, yeah, it unlocks so much for us that, you know, we love it.",
-      "verbatim_original_language": "",
-      "start_seconds": 1290,
-      "end_seconds": 1328,
+      "excerpt": "now you have a guy that's his biggest strength is going downhill",
+      "quote": "When those are falling, it's it's so easy because now, like, you have a guy that's his biggest strength is going downhill. And now you can't kind of like, you know, get a contested three. That that's like probably what they're like, 'Hey, get a contested three.' Now you can't do that. So now, like, everything's open. And you saw every time he drove, the three guys would go. And that's when he would do his thing, kick out, and we would swing-swing and get an open shot. So, yeah, it unlocks so much for us that, you know, we love it.",
+      "text_blocks": [],
+      "start_seconds": 1293,
+      "end_seconds": 1332,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 5,
       "social_score": 3,
-      "social_post": "Santi Aldama on the gravity Cooper Flagg provides: When his shots are falling it is so easy. Everything is open. Every time he drove three guys would go and he would kick it out and we would swing it for an open shot.",
+      "social_post": "Santi Aldama on Cooper Flagg gravity: When those are falling, it is so easy. Everything is open. Every time he drove, the three guys would go. That is when he would do his thing, kick out, and we would swing-swing and get an open shot.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
@@ -553,13 +605,13 @@
         "topics": [
           "teammates"
         ],
-        "context": "Santi Aldama explains how Cooper Flagg's ability to drive to the rim creates open opportunities for his teammates.",
+        "context": "Santi Aldama explains how Cooper Flagg's gravity as a playmaker creates open opportunities for his teammates.",
         "best": false,
         "prompt": "47544341"
       },
       "duplicate_of": {
         "video_id": "dfjw-dLZGZU",
-        "rank": 13
+        "rank": 12
       }
     }
   ],
@@ -573,7 +625,7 @@
   "channel_team": "Dallas Mavericks",
   "published": "2026-12-30T05:10:17Z",
   "duration_seconds": 1354,
-  "processed_at": "2026-12-30T05:26:31Z",
+  "processed_at": "2026-12-30T05:44:26Z",
   "run_id": "2026-12-30-overnight",
   "is_one_off": false,
   "no_clips": true,
