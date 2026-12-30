@@ -48,7 +48,17 @@ From: [Isaiah Hartenstein on Balance \| Postgame Media \| December 29, 2026](htt
 
 <small>[Clip it](presserclips://clip?v=7bXE-tTCXuo&t=133&q=4) · [Send to Slack](presserclips://clip?v=7bXE-tTCXuo&t=133&q=4&slack=1)</small>
 
-**6. Mike Woodson — "Our starters took the night off. It's kind of how I look at it." — Mike Woodson criticizes his starters' performance against the 76ers** [00:15](https://www.youtube.com/watch?v=6_JDQVOQluk&t=15s)
+**6. Deni Avdija — "Ja Morant has a great player, Ja Morant wants to win, Ja Morant is a great teammate." — Deni Avdija on his chemistry with Ja Morant** [06:33](https://www.youtube.com/watch?v=_P3J94JYQQg&t=393s)
+
+Deni Avdija: "The team struggling a little bit in our loop and us losing and me not being myself, it has nothing to do with **Ja Morant**. **Ja Morant** has a great player, **Ja Morant** wants to win, **Ja Morant** is a great teammate. He does the right stuff and honestly saying, he's been awesome being around. I think a lot of conspiracies going around with me and **Ja Morant**. He's great, he's so talented, he's fun to play with. I have zero, if he goes off in the night, I'm so happy for him."
+
+[https://www.youtube.com/watch?v=_P3J94JYQQg&t=393s](https://www.youtube.com/watch?v=_P3J94JYQQg&t=393s)
+
+From: [Deni Avdija Postgame Interview \| Trail Blazers 132, Brooklyn Nets 118 \| Dec. 29, 2026](https://www.youtube.com/watch?v=_P3J94JYQQg) · *Portland Trail Blazers*
+
+<small>[Clip it](presserclips://clip?v=_P3J94JYQQg&t=393&q=6) · [Send to Slack](presserclips://clip?v=_P3J94JYQQg&t=393&q=6&slack=1)</small>
+
+**7. Mike Woodson — "Our starters took the night off. I thought our bench came in with some energy and played." — Mike Woodson criticizes Kings starters after poor performance against 76ers** [00:15](https://www.youtube.com/watch?v=6_JDQVOQluk&t=15s)
 
 Mike Woodson: "As a coach, I didn't see this coming. I didn't. I thought we would come out and really compete. Our starters took the night off. It's kind of how I look at it. I thought our bench came in with some energy and played. But we were so far down, it was tough to get back in a game like this against a great team with great talent. But our starters were awful. I mean, they were just awful."
 
@@ -56,7 +66,7 @@ Mike Woodson: "As a coach, I didn't see this coming. I didn't. I thought we woul
 
 From: [Mike Woodson calls Kings starters ‘awful’ in loss to 76ers \| NBC Sports California](https://www.youtube.com/watch?v=6_JDQVOQluk) · *Sacramento Kings*
 
-**7. Nickeil Alexander-Walker — "He's been amazing. I love playing with Dyson." — Nickeil Alexander-Walker on Dyson Daniels' All-Star potential** [04:48](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s)
+**8. Nickeil Alexander-Walker — "He's been amazing. I love playing with Dyson." — Nickeil Alexander-Walker on Dyson Daniels' All-Star potential** [04:48](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s)
 
 Nickeil Alexander-Walker: "Yeah, he's got my vote if I had one. Or I think I do. But he's been amazing. I love playing with Dyson. Everything he does for us, we wouldn't be here. I know it's a team effort and everyone has contributed, but for me, Dyson is, the way he competes every night, what he does is not fun. And I don't think a lot of people have understand the work that he has to do on a nightly basis and willingly does it, doesn't complain, still a great teammate, gives confidence, finds guys, connects us as a group. Yeah, I mean it's invaluable. I love him and he's been doing great and he's got my vote."
 
@@ -66,7 +76,7 @@ From: [Hawks vs. Bulls Postgame Press Conference: Nickeil Alexander-Walker](http
 
 <small>[Clip it](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4) · [Send to Slack](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4&slack=1)</small>
 
-**8. Kevin Porter Jr. — "Can you kind of envision what things will look like with those two guys back?" — Kevin Porter Jr. on impact of returning teammates** [04:50](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
+**9. Kevin Porter Jr. — "Can you kind of envision what things will look like with those two guys back?" — Kevin Porter Jr. on impact of returning teammates** [04:50](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
 
 **Unidentified reporter:** "Obviously you haven't played with **Paulo** yet here and limited time with **Franz**."
 
@@ -77,16 +87,6 @@ From: [Hawks vs. Bulls Postgame Press Conference: Nickeil Alexander-Walker](http
 From: [POSTGAME SOUND: ORLANDO MAGIC VS. CHARLOTTE HORNETS \| COACH SWEENEY & KEVIN PORTER JR.](https://www.youtube.com/watch?v=YkFA0Iz4Hp8) · *Orlando Magic*
 
 <small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=12) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=12&slack=1)</small>
-
-**9. Deni Avdija — "Ja is a great player, Ja wants to win, Ja is a great teammate." — Deni Avdija on his chemistry with Ja Morant** [06:33](https://www.youtube.com/watch?v=_P3J94JYQQg&t=393s)
-
-Deni Avdija: "The team struggling a little bit and me not being myself has nothing to do with **Ja Morant**. Ja is a great player, Ja wants to win, Ja is a great teammate. He does the right stuff and honestly saying he's been awesome being around. I think a lot of conspiracies going around with me and Ja. He's great, he's so talented, he's fun to play with. I have zero if he goes off in the night, I'm so happy for him."
-
-[https://www.youtube.com/watch?v=_P3J94JYQQg&t=393s](https://www.youtube.com/watch?v=_P3J94JYQQg&t=393s)
-
-From: [Deni Avdija Postgame Interview \| Trail Blazers 132, Brooklyn Nets 118 \| Dec. 29, 2026](https://www.youtube.com/watch?v=_P3J94JYQQg) · *Portland Trail Blazers*
-
-<small>[Clip it](presserclips://clip?v=_P3J94JYQQg&t=393&q=4) · [Send to Slack](presserclips://clip?v=_P3J94JYQQg&t=393&q=4&slack=1)</small>
 
 **10. Pascal Siakam — "I care so much about winning, like, it's, it's, I think my whole vibe and everything." — Pascal Siakam on maintaining positivity and accountability as a leader** [17:50](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1070s)
 
@@ -169,6 +169,16 @@ VJ Edgecombe: "I feel like that's a big adjustment, but I feel like I'm ready to
 From: [Philadelphia 76ers Practice Media Availability 🎙️ \| VJ Edgecombe \| 12.29.26](https://www.youtube.com/watch?v=yUuWGDd7O4Y) · *Philadelphia 76ers*
 
 <small>[Clip it](presserclips://clip?v=yUuWGDd7O4Y&t=0&q=1) · [Send to Slack](presserclips://clip?v=yUuWGDd7O4Y&t=0&q=1&slack=1)</small>
+
+**18. Amir Coffey — "Kobe is a super talented young player, we're both still learning new to the league" — Amir Coffey on his growing chemistry with Kobe Brown** [05:27](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=327s)
+
+Amir Coffey: "It's been good. Kobe is a super talented young player, we're both still learning new to the league and I feel like it's important for us to encourage each other and to boost each other's confidence. I was telling him great shot when he made a clutch shot at the end of the game and I feel like rooting for each other is really important."
+
+[https://www.youtube.com/watch?v=mlQRkOZnhnY&t=327s](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=327s)
+
+From: [Postgame Interviews \| Dec. 29, 2026 \| LA Clippers](https://www.youtube.com/watch?v=mlQRkOZnhnY) · *LA Clippers*
+
+<small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=327&q=10) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=327&q=10&slack=1)</small>
 
 ---
 
@@ -390,33 +400,33 @@ Source: [https://www.youtube.com/watch?v=9ZVrody0Gys](https://www.youtube.com/wa
 
 _Speakers identified: Damian Lillard, Unidentified speaker_
 
-**1. Damian Lillard — "the hardest part was not being out with an injury or something that would be limiting me" — Damian Lillard on his return from injury and team recovery** [00:42](https://www.youtube.com/watch?v=9ZVrody0Gys&t=42s)
+**1. Damian Lillard — "The moment that I was cleared to play I was ready to play." — Damian Lillard on returning from injury and team preparation** [00:42](https://www.youtube.com/watch?v=9ZVrody0Gys&t=42s)
 
-Damian Lillard: "The hardest part was not being out with an injury or something that would be limiting me from being able to play in the game, but the league taking precaution and stretching that and looking into every option which was in my best interest. But for me, it was frustrating with the time that it took, coming off a year where I have already sat a full season. I was anxious and ready to go, but like I said, I was happy to be back and happy that I was preparing as if I was still going to be playing the next day every day, so the moment that I was cleared to play, I was ready to play."
+Damian Lillard: "It felt great. I spoke on it a few weeks ago and that was that. I think the hardest part was not being out with an injury or something that would be limiting me from being able to play in the game. But the league taking precaution and stretching that and looking into every option which was in my best interest, but it was frustrating with the time that it took. Coming off a year where I have already sat a full season, I was anxious and ready to go. But like I said, I was happy to be back and happy that I, during that entire time, I was preparing as if I was still going to be playing the next day every day. So the moment that I was cleared to play I was ready to play."
 
 [https://www.youtube.com/watch?v=9ZVrody0Gys&t=42s](https://www.youtube.com/watch?v=9ZVrody0Gys&t=42s)
 
 <small>[Clip it](presserclips://clip?v=9ZVrody0Gys&t=42&q=1) · [Send to Slack](presserclips://clip?v=9ZVrody0Gys&t=42&q=1&slack=1)</small>
 
-**2. Damian Lillard — "I know how to reach a team, I know how to reach guys and I know what buttons to push" — Damian Lillard on his leadership and presence while injured** [02:34](https://www.youtube.com/watch?v=9ZVrody0Gys&t=154s)
+**2. Damian Lillard — "I know how to reach a team, I know how to reach guys and I know what buttons to push." — Damian Lillard on his leadership role while sidelined** [02:34](https://www.youtube.com/watch?v=9ZVrody0Gys&t=154s)
 
-Damian Lillard: "I know how to reach a team, I know how to reach guys and I know what buttons to push. I mentioned it even last year being on this team and not playing, I watched closely. I was at every practice, every shootaround, just about every game. Being in the locker room, I was listening to every conversation and I really learned the team that I was on. When I was watching these games, that was the part that hurt me the most as I knew that I would be able to give direction and speak life and I knew what to say."
+Damian Lillard: "I think it was mostly just the presence. I know how to reach a team, I know how to reach guys and I know what buttons to push. I mentioned it even last year, being on this team and not playing, I watched closely. I was at every practice, every shootaround, just about every game. Being in the locker room, I was listening to every conversation and I really learned the team that I was on. When I was watching these games, that was the part that hurt me the most as I knew that I would be able to give direction and speak life and I knew what to say, I knew how to talk to guys."
 
 [https://www.youtube.com/watch?v=9ZVrody0Gys&t=154s](https://www.youtube.com/watch?v=9ZVrody0Gys&t=154s)
 
 <small>[Clip it](presserclips://clip?v=9ZVrody0Gys&t=154&q=2) · [Send to Slack](presserclips://clip?v=9ZVrody0Gys&t=154&q=2&slack=1)</small>
 
-**3. Damian Lillard — "when you get into the mud a little bit you find out who you really are as a team" — Damian Lillard on the team's struggles and finding their identity** [05:47](https://www.youtube.com/watch?v=9ZVrody0Gys&t=347s)
+**3. Damian Lillard — "When you get into the mud a little bit you find out who you really are as a team." — Damian Lillard on team struggles and finding identity** [05:47](https://www.youtube.com/watch?v=9ZVrody0Gys&t=347s)
 
-Damian Lillard: "As a team, when you have somebody who is one of the leaders on the team and somebody who contributes a lot to what is happening on the floor as well, especially after getting off to a good start and then having our team not be whole, you know, **Jae** had just come back from being out for a while, **Drew** was out for a few games, so just having all of those things happening, I am sure it was frustrating because I thought we did our great work early to start the season and then we let that slip away. So I am sure it was frustrating for everybody. When you get into the mud a little bit you find out who you really are as a team and you find out who guys are individually."
+Damian Lillard: "Obviously I am the one that is going through it so I think it probably affected me more. But as a team, when you have somebody who is one of the leaders on the team and somebody who contributes a lot to what is happening on the floor as well, especially after getting off to a good start and then having our team not be whole. **Jah** had just come back from being out for a while, **Drew** was out for a few games. So just having all of those things happening, I am sure it was frustrating because I thought we did our great work early to start the season and then we let that slip away. So I am sure it was frustrating for everybody. When you get into the mud a little bit you find out who you really are as a team and you find out who guys are individually."
 
 [https://www.youtube.com/watch?v=9ZVrody0Gys&t=347s](https://www.youtube.com/watch?v=9ZVrody0Gys&t=347s)
 
 <small>[Clip it](presserclips://clip?v=9ZVrody0Gys&t=347&q=3) · [Send to Slack](presserclips://clip?v=9ZVrody0Gys&t=347&q=3&slack=1)</small>
 
-**4. Damian Lillard — "one thing about him is he is a true believer, he is somebody that you can count on" — Damian Lillard on his long-term relationship and belief in Gary Trent Jr.** [08:49](https://www.youtube.com/watch?v=9ZVrody0Gys&t=529s)
+**4. Damian Lillard — "One thing about him is he is a true believer. He has supreme confidence." — Damian Lillard on Gary Trent Jr.'s confidence and belief** [08:49](https://www.youtube.com/watch?v=9ZVrody0Gys&t=529s)
 
-Damian Lillard: "I played with **Gary** in Portland and I played with him in Milwaukee, so I have been around him as a young player and I have been around him as an experienced player and a starter. I remember when he was drafted here, second round pick, and I remember talking to him one day and him like, man, I am telling you, I am better than they think I am, I am going to be able to help. One thing about him is he is a true believer. He is somebody that you can count on to have some big moments, whether that is making a shot or a play like tonight."
+Damian Lillard: "I played with **Gary** in Portland and I played with him in Milwaukee. So I have been around him as a young player, I have been around him as an experienced player and a starter. I started next to him. I remember when he was drafted here, second round pick, and I remember talking to him one day and him like, man, I am telling you, I am better than they think I am, I am going to be able to help. One thing about him is he is a true believer. He has supreme confidence. He always believes every shot is going in, he don't think nobody can stop him, he can guard anybody and mentally he is always going to be in the game."
 
 [https://www.youtube.com/watch?v=9ZVrody0Gys&t=529s](https://www.youtube.com/watch?v=9ZVrody0Gys&t=529s)
 
@@ -472,43 +482,61 @@ _Speakers identified: Micah Nori_
 
 **1. Micah Nori — "He just also provides a calming influence, a swagger, another confidence." — Damian Lillard's calming influence and impact on team performance** [01:19](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=79s)
 
-Micah Nori: "I think it's a great question. I think it would probably be understated what he does. We talked about his impact on the floor and everybody gets back into normal rotations, normal minutes and you get 30 minutes of really good play obviously out of him and spacing and all this. But he just also provides a calming influence, a swagger, another confidence. We've said it since day one, especially when you're playing offense, the more decision makers you have, the more shot making you have, and it's a problem. When you have **Damian Lillard** to it, it's a big time calming influence."
+Micah Nori: "I think it's a great question. I think it would probably be understated what he does. We talked about his impact on the floor and everybody gets back into normal rotations, normal minutes and you get 30 minutes of really good play out of him and spacing and all this. But he just also provides a calming influence, a swagger, another confidence. We've said it since day one, especially when you're playing offense, the more decision makers you have, the more shot making you have, and it's a problem. When you have **Damian Lillard** to it, it's a big time calming influence."
 
 [https://www.youtube.com/watch?v=Hf48QlTOk3M&t=79s](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=79s)
 
 <small>[Clip it](presserclips://clip?v=Hf48QlTOk3M&t=79&q=1) · [Send to Slack](presserclips://clip?v=Hf48QlTOk3M&t=79&q=1&slack=1)</small>
 
-**2. Micah Nori — "I thought he was super efficient. I thought that he played very under control." — Anfernee Simons' efficiency and defensive engagement** [02:32](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=152s)
+**2. Micah Nori — "Getting back to finding the little bit of joy." — Danny's return to form and finding joy in his game** [02:32](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=152s)
 
-Micah Nori: "I think that he played very under control and I thought that quite honestly, I think it started with his defense. I thought he was really engaged defensively on **Julius Randle** and did a good job there. Everybody has a rough patch at some point. He had a few games there and the really good ones don't have those extended periods of bad play and he's a really good one and he figured it out tonight."
+Micah Nori: "I think just talking with **Danny**, just trying to again, just getting back to finding the little bit of joy. You guys think I'm crazy, that goes back to the impact of **Damian Lillard**. It's a little bit different when he's turning corners and he's getting himself downhill and it's not a huge crowd. I just thought he was super efficient, I thought that he played very under control and quite honestly, I think it started with his defense. I thought he was really engaged defensively on Randle and did a good job there."
 
 [https://www.youtube.com/watch?v=Hf48QlTOk3M&t=152s](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=152s)
 
 <small>[Clip it](presserclips://clip?v=Hf48QlTOk3M&t=152&q=2) · [Send to Slack](presserclips://clip?v=Hf48QlTOk3M&t=152&q=2&slack=1)</small>
 
-**3. Micah Nori — "That might have been the most powerful we've seen him play." — Donovan Clingan's physical play and energy** [03:34](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=214s)
+**3. Micah Nori — "I think for the most part, he always plays hard." — Donovan Mitchell's powerful performance and high energy** [03:34](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=214s)
 
-Micah Nori: "That might have been the most powerful we've seen him play. I mean the way he was throwing those dunks down, playing with that energy. For the most part, he always plays hard. This team was a lot more switching so the roles were open. We tried to create a little bit more space and put him out in the corner which another handler and spacer like Damian Lillard allows us to do. So he was able to catch and get himself downhill. So I think it's a couple things. Number one, moving him around in space. Also just the way that they were recovering it."
+**Unidentified reporter:** "That might have been the most powerful we've seen him play. I mean the way he was throwing those dunks down, playing with that energy. How do you unlock that and get that out of him consistently?"
+
+**Micah Nori:** "I think for the most part, he always plays hard. A lot of it just is the way people are playing defense. This team was a lot more switching so the roles were open. We tried to create a little bit more space and put him out in the corner, which another handler and spacer like Damian Lillard allows us to do."
 
 [https://www.youtube.com/watch?v=Hf48QlTOk3M&t=214s](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=214s)
 
 <small>[Clip it](presserclips://clip?v=Hf48QlTOk3M&t=214&q=3) · [Send to Slack](presserclips://clip?v=Hf48QlTOk3M&t=214&q=3&slack=1)</small>
 
-**4. Micah Nori — "He's a pro, quite honestly, and we don't run a whole lot of crazy stuff." — Gary Trent Jr.'s professionalism and defensive impact** [04:24](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=264s)
+**4. Micah Nori — "He's a pro, quite honestly, and we don't run a whole lot of crazy stuff." — Gary Trent Jr.'s professionalism and impact on defense** [04:24](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=264s)
 
-Micah Nori: "He's a pro, quite honestly, and we don't run a whole lot of crazy stuff. I just felt that we needed somebody. The other thing too is the way they were playing defense, they were putting two on the ball and Gary is another guy that the fear of the ride is sometimes worse than the ride itself, meaning you're going to stay home on him. And then they have to, and then what that means is now when they put two on the ball, the guy that's got to decide between Gary or to that point even when they were small like Donovan Clingan and the crackdowns and all that, they were just afraid to leave."
+Micah Nori: "He's a pro, quite honestly, and we don't run a whole lot of crazy stuff. So he's and I just kind of felt that we needed somebody. The other thing too is the way they were playing defense, they were putting two on the ball and Gary is another guy that the fear of the ride is sometimes worse than the ride itself, meaning you're going to stay home on him. And then they have to, and then what that means is now when they put two on the ball, the guy that's got to decide between Gary or to that point even when they were small like Donovan and the crack downs and all that, they're just afraid to leave."
 
 [https://www.youtube.com/watch?v=Hf48QlTOk3M&t=264s](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=264s)
 
 <small>[Clip it](presserclips://clip?v=Hf48QlTOk3M&t=264&q=4) · [Send to Slack](presserclips://clip?v=Hf48QlTOk3M&t=264&q=4&slack=1)</small>
 
-**5. Micah Nori — "I think that those five, their net rating is as good as any five that there's been." — The impact of the starting lineup's net rating** [06:27](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=387s)
+**5. Micah Nori — "It makes us whole because now that 30 minutes that he's on the floor." — Damian Lillard's role in stabilizing the team's rotation** [05:38](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=338s)
 
-Micah Nori: "I think the way that the game started, the one where it really exemplified it to me was the first five minutes of the second quarter when that group of **Drew Eubanks**, **Julius Randle**, **Donovan Clingan**, **Anfernee Simons**, and **Damian Lillard**. You've got a mix of obviously really good defense and then a lot of floor spacing and that group right there allowed us to, I think, their net rating is as good as any five that there's been in the NBA. And so that to me, rather than just one play, it would just be able to get that group back out there."
+Micah Nori: "It makes us whole because now that 30 minutes that he's on the floor, he was on there 27 tonight, you know you're going to get great spacing, good thing. And then it kind of just puts everybody else right back in the roles that they were intended to be when we started this season and it just is everybody's fresher because everybody, you know, more minutes this and that. But he does a lot of things."
 
-[https://www.youtube.com/watch?v=Hf48QlTOk3M&t=387s](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=387s)
+[https://www.youtube.com/watch?v=Hf48QlTOk3M&t=338s](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=338s)
 
-<small>[Clip it](presserclips://clip?v=Hf48QlTOk3M&t=387&q=5) · [Send to Slack](presserclips://clip?v=Hf48QlTOk3M&t=387&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=Hf48QlTOk3M&t=338&q=5) · [Send to Slack](presserclips://clip?v=Hf48QlTOk3M&t=338&q=5&slack=1)</small>
+
+**6. Micah Nori — "The one where it really exemplified it to me was the first five minutes of the second quarter." — The effectiveness of the second quarter lineup** [06:28](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=388s)
+
+Micah Nori: "The one where it really exemplified it to me was the first five minutes of the second quarter when that group of I think it was yeah it was **Drew**, **Damian Lillard**, **Donovan**, and **Danny**. And you've got a mix of obviously really good defense and then a lot of floor spacing and that that group right there allowed us to, I think, I could be wrong but if you want to look it up, I think that those five guys, I know they don't qualify now because it's 30 plus games, but that five, their net rating is as as good of any five that there's been in the NBA."
+
+[https://www.youtube.com/watch?v=Hf48QlTOk3M&t=388s](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=388s)
+
+<small>[Clip it](presserclips://clip?v=Hf48QlTOk3M&t=388&q=6) · [Send to Slack](presserclips://clip?v=Hf48QlTOk3M&t=388&q=6&slack=1)</small>
+
+**7. Micah Nori — "I think that we will. I think that, you know, when he went out, we tried." — Navigating roster depth and player absences** [07:22](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=442s)
+
+Micah Nori: "I think that we will. I think that, you know, when he went out, we tried, we had **Scoot** started some, then we had **City**, then we had **Jason Kent** and I felt that like all of those guys did the absolute best they could and had their moments and I think that if that happens, the one thing with a guy being out is you kind of do, I know we struggled offensively, our defense I thought was still pretty good without **Damian Lillard**. But I do think that, you know, if **Damian Lillard** has to miss a game or two, now when you if you go back to a starting a **Jason Kent** or whoever it may be in those moments, they've been there, they've done that."
+
+[https://www.youtube.com/watch?v=Hf48QlTOk3M&t=442s](https://www.youtube.com/watch?v=Hf48QlTOk3M&t=442s)
+
+<small>[Clip it](presserclips://clip?v=Hf48QlTOk3M&t=442&q=7) · [Send to Slack](presserclips://clip?v=Hf48QlTOk3M&t=442&q=7&slack=1)</small>
 
 ---
 
@@ -966,45 +994,61 @@ Source: [https://www.youtube.com/watch?v=_P3J94JYQQg](https://www.youtube.com/wa
 
 _Speakers identified: Deni Avdija_
 
-**1. Deni Avdija — "He carries a lot of weight. He plays the right way. He wants to win, he's a winner." — Deni Avdija on Damian Lillard's return to the lineup** [00:07](https://www.youtube.com/watch?v=_P3J94JYQQg&t=7s)
+**1. Deni Avdija — "He carries a lot of weight. He plays the right way. He wants to win, he's a winner." — Deni Avdija on Damian Lillard's return and impact on the team** [00:08](https://www.youtube.com/watch?v=_P3J94JYQQg&t=8s)
 
-Deni Avdija: "Obviously it's **Damian Lillard**. He carries a lot of weight. He plays the right way. He wants to win, he's a winner. It's awesome to get him back. We're still down a couple bodies that are still very important to us, but today as a team I feel like everybody was sharing the ball, swinging the ball. The spirit was right. I feel like today the spirit was right. We were focused, we came to play and we responded."
+Deni Avdija: "Obviously it's **Damian Lillard**. He carries a lot of weight. He plays the right way. He wants to win, he's a winner. It's awesome to get him back. We're still down a couple bodies that are still very important to us, but today as a team, I feel like everybody was sharing the ball, swinging the ball. The spirit was right. I feel like today the spirit was right, we were focused, we came to play, and we responded."
 
-[https://www.youtube.com/watch?v=_P3J94JYQQg&t=7s](https://www.youtube.com/watch?v=_P3J94JYQQg&t=7s)
+[https://www.youtube.com/watch?v=_P3J94JYQQg&t=8s](https://www.youtube.com/watch?v=_P3J94JYQQg&t=8s)
 
-<small>[Clip it](presserclips://clip?v=_P3J94JYQQg&t=7&q=1) · [Send to Slack](presserclips://clip?v=_P3J94JYQQg&t=7&q=1&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=_P3J94JYQQg&t=8&q=1) · [Send to Slack](presserclips://clip?v=_P3J94JYQQg&t=8&q=1&slack=1)</small>
 
 **2. Deni Avdija — "I'm confident I can say I was somewhere a solid consistent. I came in every day to work." — Deni Avdija on his personal growth and team support** [01:36](https://www.youtube.com/watch?v=_P3J94JYQQg&t=96s)
 
-Deni Avdija: "I'm a human too. I've been in this team for three years now, two and a half years. I'm confident I can say I was somewhere a solid consistent. I came in every day to work. I'm giving 100% even on days that I don't make it. I'm trying and win and do the right play every single time and my heart is at the right place. I love my teammates, I love sharing the ball, I want to win."
+Deni Avdija: "I'm a human too. I've been in this team for three years now, two and a half years, and I'm confident I can say I was somewhere a solid consistent. I came in every day to work. I'm giving 100 percent even on days that I don't make it. I'm trying to win and do the right play every single time and my heart is at the right place. I love my teammates, I love sharing the ball, I want to win."
 
 [https://www.youtube.com/watch?v=_P3J94JYQQg&t=96s](https://www.youtube.com/watch?v=_P3J94JYQQg&t=96s)
 
 <small>[Clip it](presserclips://clip?v=_P3J94JYQQg&t=96&q=2) · [Send to Slack](presserclips://clip?v=_P3J94JYQQg&t=96&q=2&slack=1)</small>
 
-**3. Deni Avdija — "Regardless if people pack the paint, it's my job to figure out solutions." — Deni Avdija on adjusting to playing with Damian Lillard** [05:18](https://www.youtube.com/watch?v=_P3J94JYQQg&t=318s)
+**3. Deni Avdija — "Having the coaching staff around me, having the teammates around me that keep trusting me." — Deni Avdija on overcoming recent struggles with team support** [03:07](https://www.youtube.com/watch?v=_P3J94JYQQg&t=187s)
 
-Deni Avdija: "Regardless, it's awesome playing with **Damian Lillard** and obviously we have good shooters on the team. But regardless if people pack the paint, it's my job to figure out solutions. Sometimes **Damian Lillard** might be out or some of our shooters can be out. We got to figure out a way to be successful regardless if the paint is packed. You have to be ready for that and this is also my responsibility."
+Deni Avdija: "I'm doing better. As I said, I think talking to coach, having the coaching staff around me, having the teammates around me that keep trusting me even though they see that something was going through me. I'm better, I feel better, I'm happier. Obviously the win was awesome and as I said, regardless if it's me and if it's somebody else, tomorrow can be somebody else on the team that he's down, and our job as a team is to pick him back up."
+
+[https://www.youtube.com/watch?v=_P3J94JYQQg&t=187s](https://www.youtube.com/watch?v=_P3J94JYQQg&t=187s)
+
+<small>[Clip it](presserclips://clip?v=_P3J94JYQQg&t=187&q=3) · [Send to Slack](presserclips://clip?v=_P3J94JYQQg&t=187&q=3&slack=1)</small>
+
+**4. Deni Avdija — "We started pretty slow. Our spirit was just not there. I feel like we woke up too late." — Deni Avdija on the team's slow starts and professional growth** [04:28](https://www.youtube.com/watch?v=_P3J94JYQQg&t=268s)
+
+Deni Avdija: "The other games I feel like we started pretty slow. Our spirit was just not there. I feel like we woke up too late, and we're really good when we throw the first punch. Other than that, it's such a long season. Those things happen, injuries, time change, East Coast trips. You're 13-14 days out of home, people miss their families on Christmas Day. As I said, it's part of being humans and I feel like we need to be professional and better about it coming into games."
+
+[https://www.youtube.com/watch?v=_P3J94JYQQg&t=268s](https://www.youtube.com/watch?v=_P3J94JYQQg&t=268s)
+
+<small>[Clip it](presserclips://clip?v=_P3J94JYQQg&t=268&q=4) · [Send to Slack](presserclips://clip?v=_P3J94JYQQg&t=268&q=4&slack=1)</small>
+
+**5. Deni Avdija — "Regardless, it's awesome playing with Damian Lillard and obviously we have good shooters on the team." — Deni Avdija on adjusting to Damian Lillard's gravity on offense** [05:18](https://www.youtube.com/watch?v=_P3J94JYQQg&t=318s)
+
+Deni Avdija: "I definitely feel the difference, but regardless, it's awesome playing with **Damian Lillard** and obviously we have good shooters on the team. But regardless if people pack the paint, it's my job to figure out solutions. Sometimes **Damian Lillard** might be out or some of our shooters can be out. We got to figure out a way to be successful regardless if the paint is packed. You have to be ready for that and this is also my responsibility."
 
 [https://www.youtube.com/watch?v=_P3J94JYQQg&t=318s](https://www.youtube.com/watch?v=_P3J94JYQQg&t=318s)
 
-<small>[Clip it](presserclips://clip?v=_P3J94JYQQg&t=318&q=3) · [Send to Slack](presserclips://clip?v=_P3J94JYQQg&t=318&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=_P3J94JYQQg&t=318&q=5) · [Send to Slack](presserclips://clip?v=_P3J94JYQQg&t=318&q=5&slack=1)</small>
 
-**4. Deni Avdija — "Ja is a great player, Ja wants to win, Ja is a great teammate." — Deni Avdija on his chemistry with Ja Morant** [06:33](https://www.youtube.com/watch?v=_P3J94JYQQg&t=393s)
+**6. Deni Avdija — "Ja Morant has a great player, Ja Morant wants to win, Ja Morant is a great teammate." — Deni Avdija on his chemistry with Ja Morant** [06:33](https://www.youtube.com/watch?v=_P3J94JYQQg&t=393s)
 
-Deni Avdija: "The team struggling a little bit and me not being myself has nothing to do with **Ja Morant**. Ja is a great player, Ja wants to win, Ja is a great teammate. He does the right stuff and honestly saying he's been awesome being around. I think a lot of conspiracies going around with me and Ja. He's great, he's so talented, he's fun to play with. I have zero if he goes off in the night, I'm so happy for him."
+Deni Avdija: "The team struggling a little bit in our loop and us losing and me not being myself, it has nothing to do with **Ja Morant**. **Ja Morant** has a great player, **Ja Morant** wants to win, **Ja Morant** is a great teammate. He does the right stuff and honestly saying, he's been awesome being around. I think a lot of conspiracies going around with me and **Ja Morant**. He's great, he's so talented, he's fun to play with. I have zero, if he goes off in the night, I'm so happy for him."
 
 [https://www.youtube.com/watch?v=_P3J94JYQQg&t=393s](https://www.youtube.com/watch?v=_P3J94JYQQg&t=393s)
 
-<small>[Clip it](presserclips://clip?v=_P3J94JYQQg&t=393&q=4) · [Send to Slack](presserclips://clip?v=_P3J94JYQQg&t=393&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=_P3J94JYQQg&t=393&q=6) · [Send to Slack](presserclips://clip?v=_P3J94JYQQg&t=393&q=6&slack=1)</small>
 
-**5. Deni Avdija — "It's very easy to enter a sort of snowball to think about what will be." — Deni Avdija on maintaining a positive mindset during tough stretches** [07:35](https://www.youtube.com/watch?v=_P3J94JYQQg&t=455s)
+**7. Deni Avdija — "In difficult times that nothing goes right, it's very easy to enter to a sort of snowball." — Deni Avdija on maintaining positivity during difficult stretches** [07:35](https://www.youtube.com/watch?v=_P3J94JYQQg&t=455s)
 
-Deni Avdija: "In tough times that nothing works, it's very easy to enter a sort of snowball to think about what will be and what will be today and we weren't good. It's very, very important to continue to be positive, to rely on the hard work that you do, to believe in the teammates of the group and in that, that tough periods don't last forever. Again, you need to pass it and it designs you as a human being."
+Deni Avdija: "In difficult times that nothing goes right, it's very easy to enter to a sort of snowball to think on what will be, and what will be today, and we weren't good. It's very very important to continue to be positive, to rely on the hard work that you do, to believe in the friends of the group, and in that, that bad periods don't last forever. Again, you need to go through it and it shapes you as a human. I think he's right, I think in the end we are winners in the moments that are the most hard, instead of to sink and to be with the head in the ground, that's the moments that you actually bloom and build yourself."
 
 [https://www.youtube.com/watch?v=_P3J94JYQQg&t=455s](https://www.youtube.com/watch?v=_P3J94JYQQg&t=455s)
 
-<small>[Clip it](presserclips://clip?v=_P3J94JYQQg&t=455&q=5) · [Send to Slack](presserclips://clip?v=_P3J94JYQQg&t=455&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=_P3J94JYQQg&t=455&q=7) · [Send to Slack](presserclips://clip?v=_P3J94JYQQg&t=455&q=7&slack=1)</small>
 
 ---
 
