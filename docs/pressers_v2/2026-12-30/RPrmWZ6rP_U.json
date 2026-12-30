@@ -1,0 +1,142 @@
+{
+  "video_title": "Keep working 💪 // Shai and Nick Gallo check in post game 🎤 #okcthunder #nba",
+  "speakers_seen": [
+    "Nick Gallo",
+    "Shai Gilgeous-Alexander"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Shai Gilgeous-Alexander",
+      "speakers": [
+        "Unidentified reporter",
+        "Shai Gilgeous-Alexander"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Shai Gilgeous-Alexander on his mindset during high-scoring performances",
+      "names_mentioned": [],
+      "excerpt": "Whatever it gives me I take. If it's telling me to pass I pass, if it's telling me to be aggressive I'll be aggressive.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Shai, you had the five early assists and then you go for 40, extremely efficient. What is it about the way that you guys continue to set up the game and the mental work that's gone into what you do?"
+        },
+        {
+          "speaker": "Shai Gilgeous-Alexander",
+          "text": "Just try to take the game one play at a time. Whatever it gives me I take. If it's telling me to pass I pass, if it's telling me to be aggressive I'll be aggressive. That's my mindset every night. Whether the shots go in or don't, that remains the same."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on his scoring mindset: Just try to take the game one play at a time. Whatever it gives me I take. If it is telling me to pass I pass, if it is telling me to be aggressive I will be aggressive.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander explains his mindset of taking the game one play at a time during a postgame interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Shai Gilgeous-Alexander",
+      "speakers": [
+        "Nick Gallo",
+        "Shai Gilgeous-Alexander"
+      ],
+      "timestamp": "00:27",
+      "summary_phrase": "Shai Gilgeous-Alexander on his offseason work to improve footwork",
+      "names_mentioned": [],
+      "excerpt": "It's just a weapon that I try to have, try to keep the defense off balance.",
+      "text_blocks": [
+        {
+          "speaker": "Nick Gallo",
+          "text": "We can see the work that you put into the footwork and it was on full display tonight. Can you tell me about your process in the off-season and as the year goes on to perfect that and be so precise?"
+        },
+        {
+          "speaker": "Shai Gilgeous-Alexander",
+          "text": "It's just a weapon that I try to have, try to keep the defense off balance. Every summer I try to work on my game and add things to it and make me a better player, more complete player, and it's one of those things."
+        }
+      ],
+      "start_seconds": 27,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Shai Gilgeous-Alexander on his signature footwork: It is just a weapon that I try to have, try to keep the defense off balance. Every summer I try to work on my game and add things to it and make me a better player.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander discusses his offseason process for developing his footwork to keep defenses off balance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Shai Gilgeous-Alexander",
+      "speakers": [
+        "Unidentified reporter",
+        "Shai Gilgeous-Alexander"
+      ],
+      "timestamp": "00:50",
+      "summary_phrase": "Shai Gilgeous-Alexander on the Thunder's focus on continuous improvement",
+      "names_mentioned": [],
+      "excerpt": "We just got to keep getting better. Don't worry about the last 10, the last two, the last one.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Four straight, eight out of 10 wins for you guys. At this stage of the season, what do you feel like this group is building and continue to grow with?"
+        },
+        {
+          "speaker": "Shai Gilgeous-Alexander",
+          "text": "We just got to keep getting better. Don't worry about the last 10, the last two, the last one. Every night we got to use it to get better and take steps forward, no matter who we play, no matter the ball going in or not, no matter the outcome. We got to make sure we're getting better and that's all you can control."
+        }
+      ],
+      "start_seconds": 50,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Shai Gilgeous-Alexander on the Thunder mentality: We just got to keep getting better. Don't worry about the last 10, the last two, the last one. Every night we got to use it to get better and take steps forward.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander reflects on the team's focus on continuous improvement regardless of recent game outcomes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "RPrmWZ6rP_U",
+  "url": "https://www.youtube.com/watch?v=RPrmWZ6rP_U",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-30T04:02:18Z",
+  "duration_seconds": 84,
+  "processed_at": "2026-12-30T04:28:22Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}
