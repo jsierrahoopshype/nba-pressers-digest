@@ -1,0 +1,277 @@
+{
+  "video_title": "Dusty May On Cooper Flagg’s Injury Update And Triple-Double | Mavericks Postgame",
+  "speakers_seen": [
+    "Dusty May"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:47",
+      "summary_phrase": "Cooper Flagg's injury status following the game",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "X-rays came back negative. X-rays came back negative, so we'll see what as time goes by.",
+      "quote": "X-rays came back negative. X-rays came back negative, so we'll see what as time goes by.",
+      "text_blocks": [],
+      "start_seconds": 47,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Dusty May provides a positive update on Cooper Flagg following his injury tonight: X-rays came back negative.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Head coach Dusty May provides an update on Cooper Flagg after the player underwent X-rays following the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "01:06",
+      "summary_phrase": "Cooper Flagg's impact on the team's offensive spacing",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "making threes, especially pocket threes, it just gives us another dimension out of the pick and roll.",
+      "quote": "In the first half, at least making threes, especially pocket threes, it just gives us another dimension out of the pick and roll. We didn't finish well on the short or long rolls tonight. It was an uncharacteristic night for us in that regard. We didn't finish and convert and make life easier on Cooper, but in return we didn't make the threes which gave him a little bit more space.",
+      "text_blocks": [],
+      "start_seconds": 66,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May discusses the offensive spacing struggles tonight, noting the team failed to convert on pocket threes and pick and roll opportunities.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses how the team's offensive execution impacted Cooper Flagg's spacing during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "01:52",
+      "summary_phrase": "Defensive strategy used to contain Giannis Antetokounmpo",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "It was a group effort. He missed some shots that he typically makes, but overall, at their place in Game 1, he made the threes.",
+      "quote": "It was a group effort. He missed some shots that he typically makes, but overall, at their place in Game 1, he made the threes and that was something that we went into that we would have to live with. I thought we built a wall on and we closed out. We didn't allow him to throw direct passes out of the double teams and out of the traffic and that's just a credit to our guys, their hand activity, their anticipation and just reading the game.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May on the defensive plan against Giannis Antetokounmpo: We built a wall and focused on closing out to prevent direct passes out of double teams.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "DAL",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Dusty May explains the defensive strategy and team effort used to contain Giannis Antetokounmpo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "02:40",
+      "summary_phrase": "Factors contributing to the bench's strong performance",
+      "names_mentioned": [
+        "Bam Adebayo"
+      ],
+      "excerpt": "It's been brewing. We need him to be more aggressive offensively. He's such a connector and a smart player.",
+      "quote": "It's been brewing. We need him to be more aggressive offensively. He's such a connector and a smart player where he can do a little bit of everything. We want him to shoot more threes. He got six off tonight. We want him to get his three-point volume up, but overall he's just playing really sound. He's rebounding well and I thought he was really close to having a couple more baskets off the tip-ins that just didn't drop for him.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 191,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May wants more offensive aggression from his bench, specifically looking to increase three-point volume.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May evaluates the recent performance and offensive development of a bench player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "03:44",
+      "summary_phrase": "Team's ability to rely on different players each night",
+      "names_mentioned": [
+        "Caleb Martin"
+      ],
+      "excerpt": "It seems like every game, someone different, two or three, four guys play really, really well.",
+      "quote": "It seems like every game, someone different, two or three, four guys play really, really well. And then the guys that maybe started or maybe, you know, tonight Caleb didn't have one of his better scoring games, he was sound in other areas, but it just seems like each night the guys, they step up to whatever needs to happen, whether it's the shooting, whether it's the offensive rebounding, but they just they sense what the game needs and go make it happen.",
+      "text_blocks": [],
+      "start_seconds": 224,
+      "end_seconds": 256,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Dusty May praises the team's adaptability: It seems like every game someone different steps up to provide exactly what the team needs.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May comments on the team's ability to rely on different players to step up each night.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dusty May",
+      "timestamp": "04:53",
+      "summary_phrase": "Evaluating the ceiling of the team's star player",
+      "names_mentioned": [
+        "Bam Adebayo",
+        "Zach LaVine",
+        "Tyrese Maxey"
+      ],
+      "excerpt": "He doesn't have a ceiling. When you see how many ways he impacts the game, especially now with this rebounding.",
+      "quote": "He doesn't have a ceiling. When you see how many ways he impacts the game, especially now with this rebounding, with his anticipation defensively, making plays off the ball. And there were times in the first half when he and Zach and Tyrese and those guys were flying around, it looked like we had six players at times just because of their activity and how they were covering for each other and flying around. And that's disruptive whenever you have six, nine guys doing it.",
+      "text_blocks": [],
+      "start_seconds": 293,
+      "end_seconds": 326,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Dusty May on his star player: He does not have a ceiling. The team activity is so high at times it looks like we have six players on the floor.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach",
+          "Tyrese"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May praises the defensive activity and impact of his star players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dusty May",
+      "timestamp": "05:34",
+      "summary_phrase": "Strategic development of the team's offensive playmaking",
+      "names_mentioned": [
+        "Tyrese Maxey"
+      ],
+      "excerpt": "I think it's simplified his decision-making where he can see what's going on in front of him.",
+      "quote": "I think it's simplified his decision-making where he can see what's going on in front of him. You saw tonight, he scored cutting behind the defense, he found the seam in the zone. I think he's never really been a straight back-to-the-basket hub player like some guys do growing up. He was in the dunker a lot just playing off of penetration, off of the lobs, but I think just him being able to see the floor and see the cutting lanes and play off of and play off of these guys has allowed him to, I think just make better decisions and have a clear picture what he needs to do.",
+      "text_blocks": [],
+      "start_seconds": 334,
+      "end_seconds": 377,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May breaks down the evolution of his player's decision-making and his ability to find seams in the zone.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the evolution of a player's decision-making and offensive role.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Dusty May",
+      "timestamp": "06:32",
+      "summary_phrase": "Areas for team improvement heading into the next season",
+      "names_mentioned": [],
+      "excerpt": "We definitely have to continue to shore up our defensive rebounding. When we are playing well, causing steals.",
+      "quote": "We definitely have to continue to shore up our defensive rebounding. When we are playing well, causing steals, sometimes we get a little bit loose in transition and reckless. I love the aggressiveness and the spirit that we're playing with, but there's times whenever we've got to take a quick scan and realize there's four defenders back and just let the play develop. I think that will help us be three or four possessions better a game.",
+      "text_blocks": [],
+      "start_seconds": 392,
+      "end_seconds": 422,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May identifies areas for improvement: The team needs to shore up defensive rebounding and avoid being reckless in transition.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May identifies defensive rebounding and transition discipline as areas for team improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "qdjtLR3_lyw",
+  "url": "https://www.youtube.com/watch?v=qdjtLR3_lyw",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-30T04:41:11Z",
+  "duration_seconds": 457,
+  "processed_at": "2026-12-30T04:52:14Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

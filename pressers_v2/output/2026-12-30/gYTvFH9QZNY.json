@@ -22,18 +22,21 @@
       "end_seconds": 31,
       "speaker_confidence": "named",
       "news_score": 6,
-      "social_score": 3,
-      "social_post": "Rick Carlisle says the final six minutes against the Clippers were the hardest the Pacers have played all year. He credited the team for willing themselves to a win after a difficult start.",
+      "social_score": 2,
+      "social_post": "Rick Carlisle on the Pacers comeback win over the Clippers: The last six minutes that is the hardest we have played all year. You do not see games like this every day.",
       "team": "Indiana Pacers",
       "structured": {
         "speaker_role": "coach",
-        "subjects": [],
+        "subjects": [
+          "Pascal Siakam",
+          "Ivica Zubac"
+        ],
         "teams": [
           "IND",
           "LAC"
         ],
         "topics": [],
-        "context": "Rick Carlisle discusses the Pacers' comeback victory against the Clippers.",
+        "context": "Rick Carlisle discusses the Pacers' comeback win against the Clippers and the final play involving Pascal Siakam and Ivica Zubac.",
         "best": false,
         "prompt": "47544341"
       }
@@ -42,19 +45,19 @@
       "rank": 2,
       "speaker": "Rick Carlisle",
       "timestamp": "01:29",
-      "summary_phrase": "Rick Carlisle on Pascal Siakam's impact as the team's main catalyst",
+      "summary_phrase": "Rick Carlisle on Pascal Siakam's impact on the Pacers",
       "names_mentioned": [
         "Pascal Siakam"
       ],
-      "excerpt": "Pascal Siakam is plus-22 and he is the main impetus on our team.",
-      "quote": "You look at the stats and Pascal Siakam is plus-22 and he is the main impetus on our team. He just really is. It was a very polarizing up-and-down game. A lot of stuff going on with the officials, but our guys put aside all the distractions and really concentrated on one thing, and that was just getting a chance to win, and they pulled it off pretty miraculously.",
+      "excerpt": "Pascal Siakam is plus 22 and he is the main impetus on our team.",
+      "quote": "You look at the stats and Pascal Siakam is plus 22 and he is the main impetus on our team. He just really is. It was a very polarizing up-and-down game. A lot of stuff going on with the officials, but our guys put aside all the distractions and really concentrated on one thing, and that was just getting a chance to win, and they pulled it off pretty miraculously.",
       "verbatim_original_language": "",
       "start_seconds": 89,
       "end_seconds": 116,
       "speaker_confidence": "named",
       "news_score": 7,
       "social_score": 3,
-      "social_post": "Rick Carlisle calls Pascal Siakam the main impetus for the Pacers after his plus 22 performance in the comeback win over the Clippers.",
+      "social_post": "Rick Carlisle calls Pascal Siakam the main impetus on the Pacers team and says he is a very underrated player.",
       "team": "Indiana Pacers",
       "structured": {
         "speaker_role": "coach",
@@ -65,7 +68,7 @@
           "IND"
         ],
         "topics": [],
-        "context": "Rick Carlisle praises Pascal Siakam as the primary catalyst for the team during their game against the Clippers.",
+        "context": "Rick Carlisle praises Pascal Siakam's impact and leadership during a challenging game against the Clippers.",
         "best": false,
         "prompt": "47544341"
       }
@@ -74,17 +77,17 @@
       "rank": 3,
       "speaker": "Rick Carlisle",
       "timestamp": "02:12",
-      "summary_phrase": "Rick Carlisle on the Pacers' core group's fighting spirit",
+      "summary_phrase": "Rick Carlisle on the Pacers' core identity as fighters",
       "names_mentioned": [],
       "excerpt": "This core group has the DNA of the fighter and they keep fighting.",
-      "quote": "This core group has the DNA of the fighter and they keep fighting. Guys that are new to this team are learning about it. This game turned the wrong way in the first quarter. We were not playing with enough purpose, with enough presence, with enough force, with enough attitude, and their second unit just destroyed our team.",
+      "quote": "This core group has the DNA of the fighter and they keep fighting. Guys that are new to this team are learning about it. This game turned the wrong way in the first quarter. We were up 16 to 8 and I think they went on a 15 to 4 run. We were not playing with enough purpose, with enough presence, with enough force, with enough attitude, and their second unit just destroyed our team.",
       "verbatim_original_language": "",
       "start_seconds": 132,
-      "end_seconds": 154,
+      "end_seconds": 161,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Rick Carlisle says the Pacers were not playing with enough purpose or force in the first quarter against the Clippers, noting the second unit destroyed them early on.",
+      "social_post": "Rick Carlisle says this core group has the DNA of a fighter and they keep fighting even when games turn the wrong way.",
       "team": "Indiana Pacers",
       "structured": {
         "speaker_role": "coach",
@@ -93,7 +96,7 @@
           "IND"
         ],
         "topics": [],
-        "context": "Rick Carlisle reflects on the fighting spirit of the Pacers' core group.",
+        "context": "Rick Carlisle reflects on the Pacers' core identity as fighters and their struggles during the first quarter.",
         "best": false,
         "prompt": "47544341"
       }
@@ -102,19 +105,19 @@
       "rank": 4,
       "speaker": "Rick Carlisle",
       "timestamp": "05:27",
-      "summary_phrase": "Rick Carlisle on Pascal Siakam's steady leadership and underrated play",
+      "summary_phrase": "Rick Carlisle on Pascal Siakam's leadership and steady presence",
       "names_mentioned": [
         "Pascal Siakam"
       ],
-      "excerpt": "He is steady. When we're struggling, his verbal stuff is upbeat and encouraging.",
-      "quote": "That's the word. He is steady. When we're struggling, his verbal stuff is upbeat and encouraging. It's never negative, it's never demeaning or anything like that. He's an uplifting spirit and a great player and a very, very underrated player. I mean, very underrated. So good, so good.",
+      "excerpt": "When we're struggling, his verbal stuff is upbeat and encouraging.",
+      "quote": "That's the word. He is steady. When we're struggling, his verbal stuff is upbeat and encouraging. It's never negative, it's never demeaning or anything like that. He's an uplifting spirit and a great player and a very, very underrated player. I mean, very underrated. So good. So good.",
       "verbatim_original_language": "",
       "start_seconds": 327,
       "end_seconds": 345,
       "speaker_confidence": "named",
       "news_score": 6,
-      "social_score": 4,
-      "social_post": "Rick Carlisle is doubling down on Pascal Siakam, calling him a very underrated player and an uplifting spirit for the Pacers locker room.",
+      "social_score": 3,
+      "social_post": "Rick Carlisle on Pascal Siakam: He is steady. When we are struggling his verbal stuff is upbeat and encouraging. He is an uplifting spirit.",
       "team": "Indiana Pacers",
       "structured": {
         "speaker_role": "coach",
@@ -125,48 +128,37 @@
           "IND"
         ],
         "topics": [],
-        "context": "Rick Carlisle describes Pascal Siakam as an uplifting and underrated leader for the team.",
+        "context": "Rick Carlisle describes Pascal Siakam as a steady and uplifting presence for the team.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
       "rank": 5,
-      "speaker": "Kelly Oubre Jr.",
-      "timestamp": "08:34",
-      "summary_phrase": "Kelly Oubre Jr. on the Pacers' team-wide build-up process",
+      "speaker": "Rick Carlisle",
+      "timestamp": "06:12",
+      "summary_phrase": "Rick Carlisle on developing an identity independent of Tyrese Haliburton",
       "names_mentioned": [
-        "Pascal Siakam",
-        "Aaron Nesmith",
-        "Drew Timme",
-        "Ivica Zubac"
+        "Tyrese Haliburton"
       ],
-      "excerpt": "It's been a build-up process. We've had a couple where we lost by one, stingers.",
-      "quote": "It's been a build-up process. We've had a couple where we lost by one, stingers, and I think we were kind of due for something to break through as we did tonight. But this is the core that I've watched this team in the finals and in that playoff run where it's like a never-say-die attitude, and I think that we were able to overcome the adversity tonight and get through with it. I want to shout out to Pascal Siakam, Aaron Nesmith, Drew Timme, Ivica Zubac for getting rebounds again.",
+      "excerpt": "You're seeing a group that's leaned into grittiness, togetherness, connection.",
+      "quote": "This month, you're seeing it. You're seeing a group that's leaned into grittiness, togetherness, connection. You don't win three out of five on the West Coast without being connected. And whatever we are, we're nine and four in December. That's where this thing started to really turn. We've got to keep our eye on the ball. We've got to keep this day to day, hour to hour, minute to minute.",
       "verbatim_original_language": "",
-      "start_seconds": 514,
-      "end_seconds": 549,
+      "start_seconds": 372,
+      "end_seconds": 399,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 3,
-      "social_post": "Kelly Oubre Jr says the Pacers were due for a breakthrough win after several close losses, praising the team for maintaining a never say die attitude.",
+      "social_score": 2,
+      "social_post": "Rick Carlisle says the Pacers have leaned into grittiness and togetherness to go 9 and 4 in December.",
       "team": "Indiana Pacers",
       "structured": {
-        "speaker_role": "player",
-        "subjects": [
-          "Pascal Siakam",
-          "Aaron Nesmith",
-          "Drew Timme",
-          "Ivica Zubac"
-        ],
+        "speaker_role": "coach",
+        "subjects": [],
         "teams": [
-          "IND",
-          "LAC"
+          "IND"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Kelly Oubre Jr. discusses the team's resilience and acknowledges specific players for their rebounding efforts.",
+        "topics": [],
+        "context": "Rick Carlisle discusses the team's recent growth and identity during the month of December.",
         "best": false,
         "prompt": "47544341"
       }
@@ -174,28 +166,32 @@
     {
       "rank": 6,
       "speaker": "Kelly Oubre Jr.",
-      "timestamp": "10:21",
-      "summary_phrase": "Kelly Oubre Jr. on the team's defensive standard and locking in",
-      "names_mentioned": [],
-      "excerpt": "When we actually decide to lock in and all five of us on the court, no matter.",
-      "quote": "That's the standard. In the best-case scenario for us to have a great defensive scheme, we have great defensive players on this team all the way across the board. So when we actually decide to lock in and all five of us on the court, no matter who's on the court, I think that we're always capable of doing that. We just flip the switch. We stop looking at the score, we stop worrying about the adversity going on in the game, we stop worrying about the Clippers, we just stuck to our principles.",
+      "timestamp": "07:46",
+      "summary_phrase": "Kelly Oubre Jr. on the Pacers' team effort in the comeback",
+      "names_mentioned": [
+        "Pascal Siakam",
+        "Aaron Nesmith",
+        "Drew Timme",
+        "Ivica Zubac"
+      ],
+      "excerpt": "That was a team effort, man, and the last shot was a build-up from all those guys.",
+      "quote": "That was a team effort, man, and the last shot was a build-up from all those guys. All the gravity that they created as well. So, I'm just happy to be a part of this. It was a build-up from what all those other guys have done, all the gravity that they created as well. So, I'm just happy to be a part of this.",
       "verbatim_original_language": "",
-      "start_seconds": 621,
-      "end_seconds": 657,
+      "start_seconds": 466,
+      "end_seconds": 491,
       "speaker_confidence": "named",
-      "news_score": 5,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Kelly Oubre Jr on the Pacers defensive turnaround against the Clippers: We just flip the switch, stop looking at the score, and stick to our principles.",
+      "social_post": "Kelly Oubre Jr on the comeback win: That was a team effort and the last shot was a build up from all those guys.",
       "team": "Indiana Pacers",
       "structured": {
         "speaker_role": "player",
         "subjects": [],
         "teams": [
-          "IND",
-          "LAC"
+          "IND"
         ],
         "topics": [],
-        "context": "Kelly Oubre Jr. explains the team's defensive mindset and ability to lock in during games.",
+        "context": "Kelly Oubre Jr. comments on the collective team effort required to secure the comeback victory.",
         "best": false,
         "prompt": "47544341"
       }
@@ -203,20 +199,113 @@
     {
       "rank": 7,
       "speaker": "Kelly Oubre Jr.",
-      "timestamp": "11:37",
-      "summary_phrase": "Kelly Oubre Jr. on developing an identity independent of Tyrese Haliburton",
+      "timestamp": "08:34",
+      "summary_phrase": "Kelly Oubre Jr. on the Pacers' never-say-die attitude",
+      "names_mentioned": [],
+      "excerpt": "This is the core that I've watched this team in the finals and in that playoff run.",
+      "quote": "I think it's been a build-up process. We've had a couple where we lost by one, stingers, and I think we were kind of due for something to break through, as we did tonight. But this is the core that I've watched this team in the finals and in that playoff run where it's like a never-say-die attitude. I think that we were able to overcome the adversity tonight and get through with it.",
+      "verbatim_original_language": "",
+      "start_seconds": 514,
+      "end_seconds": 542,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kelly Oubre Jr says the Pacers have a never say die attitude that helped them overcome adversity against the Clippers.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Kelly Oubre Jr. reflects on the team's resilience and never-say-die attitude throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Kelly Oubre Jr.",
+      "timestamp": "10:22",
+      "summary_phrase": "Kelly Oubre Jr. on the Pacers' defensive standards",
+      "names_mentioned": [
+        "Clippers"
+      ],
+      "excerpt": "We just flipped the switch. I think we stopped looking at the score.",
+      "quote": "That's the standard. We have great defensive players on this team all the way across the board. So when we actually decide to lock in, and all five of us on the court, no matter who's on the court, I think that we're always capable of doing that. And we just flipped the switch. I think we stopped looking at the score, we stopped worrying about the adversity going on in the game, we stopped worrying about the Clippers, we just stuck to our principles.",
+      "verbatim_original_language": "",
+      "start_seconds": 622,
+      "end_seconds": 655,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kelly Oubre Jr on the defensive turnaround: We just flipped the switch. We stopped looking at the score and stuck to our principles.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LAC"
+        ],
+        "teams": [
+          "IND",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Kelly Oubre Jr. explains how the Pacers focused on defensive principles to overcome the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Kelly Oubre Jr.",
+      "timestamp": "11:00",
+      "summary_phrase": "Kelly Oubre Jr. on Pascal Siakam's leadership and communication",
+      "names_mentioned": [
+        "Pascal Siakam"
+      ],
+      "excerpt": "He's that catalyst on the offensive end to where you need a guy like that to rely on.",
+      "quote": "Just stay steady, you know, continue to just do what he does. Obviously, he's a scorer, but he guards as well. He's very communicative on defense and on offense. He's that catalyst on the offensive end to where you need a guy like that to rely on in moments like tonight, in moments where you need a bucket, and in moments where you need somebody to be overly communicative.",
+      "verbatim_original_language": "",
+      "start_seconds": 660,
+      "end_seconds": 687,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kelly Oubre Jr calls Pascal Siakam the catalyst on the offensive end who the team relies on when they need a bucket.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Pascal Siakam"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Kelly Oubre Jr. highlights Pascal Siakam's communicative leadership and importance on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Kelly Oubre Jr.",
+      "timestamp": "11:38",
+      "summary_phrase": "Kelly Oubre Jr. on the team's identity without Tyrese Haliburton",
       "names_mentioned": [
         "Tyrese Haliburton"
       ],
       "excerpt": "Tyrese Haliburton is a big part of this city, this team, but at the end of the day.",
-      "quote": "Tyrese Haliburton is a big part of this city, this team, but at the end of the day we're here too. We all wear that jersey, we all represent the city as well. So we have to make the city proud even when he's not around to make his job easier when he comes back. We all have to have some pride and create that identity for ourselves when he's not available.",
+      "quote": "I second that as well. Tyrese Haliburton is a big part of this city, this team, but at the end of the day, we're here too. We all wear that jersey, we all represent the city as well. So we have to make the city proud even when he's not around to make his job easier when he comes back.",
       "verbatim_original_language": "",
-      "start_seconds": 697,
-      "end_seconds": 725,
+      "start_seconds": 698,
+      "end_seconds": 721,
       "speaker_confidence": "named",
-      "news_score": 7,
-      "social_score": 6,
-      "social_post": "Kelly Oubre Jr says the Pacers need to build an identity even when Tyrese Haliburton is out: Tyrese is a big part of this team, but at the end of the day we are here too.",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Kelly Oubre Jr on playing without Tyrese Haliburton: Tyrese is a big part of this team but at the end of the day we are here too. We have to make the city proud.",
       "team": "Indiana Pacers",
       "structured": {
         "speaker_role": "player",
@@ -227,26 +316,26 @@
           "IND"
         ],
         "topics": [],
-        "context": "Kelly Oubre Jr. discusses the importance of the team building an identity while Tyrese Haliburton is unavailable.",
+        "context": "Kelly Oubre Jr. discusses the team's responsibility to perform well even in the absence of Tyrese Haliburton.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 8,
+      "rank": 11,
       "speaker": "Pascal Siakam",
       "timestamp": "13:31",
-      "summary_phrase": "Pascal Siakam on the team's collective fighting spirit",
+      "summary_phrase": "Pascal Siakam on the Pacers' identity as fighters",
       "names_mentioned": [],
       "excerpt": "We're just fighters. I think obviously the game didn't go the way we wanted to.",
-      "quote": "We're just fighters. I think obviously the game didn't go the way we wanted to. I thought we started the game well, and then we let them get a little bit too comfortable. They were making shots, and I think we weren't able to impose our will until late in the game. But for me what I liked is that everyone just kept their composure. Nobody was pointing fingers. It was just about continue to grind, continue to play together, continue to fight.",
+      "quote": "We're just fighters. I think obviously the game didn't go the way we wanted to. I thought we started the game well, and then we let them get a little bit too comfortable. They were making shots, and I think we weren't able to impose our will until late in the game. But for me, what I liked, everyone just kept their composure. Nobody was pointing fingers.",
       "verbatim_original_language": "",
       "start_seconds": 811,
-      "end_seconds": 843,
+      "end_seconds": 837,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "Pascal Siakam credits the Pacers composure for the comeback win: Nobody was pointing fingers. It was just about continuing to grind and play together.",
+      "social_post": "Pascal Siakam on the Pacers comeback: We are just fighters. Everyone kept their composure and nobody was pointing fingers.",
       "team": "Indiana Pacers",
       "structured": {
         "speaker_role": "player",
@@ -255,26 +344,26 @@
           "IND"
         ],
         "topics": [],
-        "context": "Pascal Siakam reflects on the team's collective effort and composure during their comeback win.",
+        "context": "Pascal Siakam describes the team's mindset and composure during the comeback win.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 9,
+      "rank": 12,
       "speaker": "Pascal Siakam",
-      "timestamp": "15:51",
-      "summary_phrase": "Pascal Siakam on his role and adapting to the team",
+      "timestamp": "14:39",
+      "summary_phrase": "Pascal Siakam on the Pacers' improved execution in the fourth quarter",
       "names_mentioned": [],
-      "excerpt": "You come to a system, you come to a team, you have to figure out what's going on.",
-      "quote": "You come to a system, you come to a team, you have to figure out what's going on, and I think he's accepting his role. He's playing with so much energy on defense, on offense, cutting, doing all the little things, and obviously he has the flair and he's a cool guy. We go out there playing the way he plays, just free, and again like that does well with what we do.",
+      "excerpt": "I think our execution has been better. Obviously, you got to get stops, you got to rebound.",
+      "quote": "I think our execution has been better. Obviously, you got to get stops, you got to rebound. That's a big thing for us. I think for most of the time we get stops, finishing with the rebound, I think like in those critical minutes like we need to do that. I think we did that. And also just executing, you know, knowing where we want the ball to go to, create that advantage that we want to create, and making the plays.",
       "verbatim_original_language": "",
-      "start_seconds": 951,
-      "end_seconds": 979,
+      "start_seconds": 879,
+      "end_seconds": 911,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "Pascal Siakam on the importance of playing with energy and freedom: You have to figure out what is going on and accept your role.",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Pascal Siakam says the Pacers execution has improved in the fourth quarter by focusing on getting stops and finishing with rebounds.",
       "team": "Indiana Pacers",
       "structured": {
         "speaker_role": "player",
@@ -283,26 +372,26 @@
           "IND"
         ],
         "topics": [],
-        "context": "Pascal Siakam discusses the process of adapting to a new system and team environment.",
+        "context": "Pascal Siakam explains the importance of execution and rebounding in the game's critical final minutes.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 10,
+      "rank": 13,
       "speaker": "Pascal Siakam",
-      "timestamp": "18:08",
-      "summary_phrase": "Pascal Siakam on the challenge of maintaining positivity while winning",
+      "timestamp": "17:50",
+      "summary_phrase": "Pascal Siakam on maintaining positivity and accountability as a leader",
       "names_mentioned": [],
-      "excerpt": "I care so much about winning. My whole vibe and everything that I do is all predicated.",
-      "quote": "I care so much about winning. My whole vibe and everything that I do is all predicated on winning. So then sometimes when you don't win, it can take a toll on you. I've had multiple conversations with coach like just trying to find my way and my voice and figure out a way to continue to breathe positivity to the team, continue to encourage the guys, and also holding people accountable.",
+      "excerpt": "I care so much about winning, like, it's, it's, I think my whole vibe and everything.",
+      "quote": "I care so much about winning, like, it's, it's, I think my whole vibe and everything that I do is like all predicated on winning. So then sometimes like, you know, when, when you don't win, um, it can take a toll on you. And I've had multiple conversations with coach like just trying to find my way and my, you know, my voice and and figure out a way to, um, continue to breathe like positivity to the team, continue to encourage the guys and and, you know, but but also, like, holding people accountable.",
       "verbatim_original_language": "",
-      "start_seconds": 1088,
-      "end_seconds": 1116,
+      "start_seconds": 1070,
+      "end_seconds": 1107,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 7,
       "social_score": 5,
-      "social_post": "Pascal Siakam opens up on the challenge of leadership: I have had multiple conversations with coach about finding my voice and trying to breathe positivity into the team while holding people accountable.",
+      "social_post": "Pascal Siakam on his leadership style: I care so much about winning. I am trying to find my voice and figure out a way to continue to bring positivity to the team while holding people accountable.",
       "team": "Indiana Pacers",
       "structured": {
         "speaker_role": "player",
@@ -311,7 +400,7 @@
           "IND"
         ],
         "topics": [],
-        "context": "Pascal Siakam talks about his focus on winning and his efforts to maintain a positive influence on his teammates.",
+        "context": "Pascal Siakam discusses his leadership style and his ongoing conversations with the coach regarding team accountability.",
         "best": false,
         "prompt": "47544341"
       }
@@ -327,7 +416,7 @@
   "channel_team": "Indiana Pacers",
   "published": "2026-12-30T04:04:15Z",
   "duration_seconds": 1257,
-  "processed_at": "2026-12-30T04:28:27Z",
+  "processed_at": "2026-12-30T04:52:30Z",
   "run_id": "2026-12-30-overnight",
   "is_one_off": false
 }

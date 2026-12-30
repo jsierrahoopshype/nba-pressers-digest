@@ -1,0 +1,329 @@
+{
+  "video_title": "Postgame Interviews | Dec. 29, 2026 | LA Clippers",
+  "speakers_seen": [
+    "Tyronn Lue",
+    "Kobe Brown",
+    "Amir Coffey"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:00",
+      "summary_phrase": "Tyronn Lue on Clippers' struggles playing small ball with Zubac",
+      "names_mentioned": [
+        "Ivica Zubac"
+      ],
+      "excerpt": "we haven't really gotten used to that, but they were scoring because we were big",
+      "quote": "I think on one got stagnant because we have Ivica Zubac here, playing small we haven't really gotten used to that, but they were scoring because we were big and they went small, had speed and shooting on the floor. And so we went small, we got stagnant offensively and then we couldn't get a stop.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tyronn Lue admits the Clippers struggled to adjust when the opponent went small, noting the team got stagnant offensively and could not get a stop.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ivica Zubac"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tyronn Lue explains the challenges the team faced while attempting to play small ball against their opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:33",
+      "summary_phrase": "Tyronn Lue on Kobe Brown's development and film study",
+      "names_mentioned": [
+        "Kobe Brown",
+        "Tim Grgurich"
+      ],
+      "excerpt": "the film sessions, working with Tim every single day to get him better",
+      "quote": "I think so. I think the film sessions, working with Tim Grgurich every single day to get him better, and he's receptive to getting better as well. He's only continue to keep getting better. He's smart, he understands the game, he picks things up very quick.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyronn Lue credits film sessions and work with Tim Grgurich for Kobe Brown's recent development, saying the rookie is smart and picks things up very quickly.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kobe Brown",
+          "Tim Grgurich"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue discusses the development of Kobe Brown and the impact of working with assistant coach Tim Grgurich.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyronn Lue",
+      "timestamp": "01:10",
+      "summary_phrase": "Tyronn Lue on Kobe Brown's versatility and defensive growth",
+      "names_mentioned": [
+        "Kobe Brown"
+      ],
+      "excerpt": "defensively be able to switch one through five but also being to block shots as well",
+      "quote": "His ability to push the ball in transition when he gets a rebound, ability to attack the basket, he's a great cutter, and then defensively be able to switch one through five but also being to block shots as well. He's just getting better and better, every chance he gets to play, he's getting better and better, so it's good to see our young guys getting that growth.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyronn Lue praises Kobe Brown for his defensive versatility, noting his ability to switch one through five and block shots as he continues to grow.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kobe Brown"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue highlights the versatility and defensive growth shown by Kobe Brown during recent games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kobe Brown",
+      "timestamp": "01:55",
+      "summary_phrase": "Kobe Brown on his offensive rhythm and finding open looks",
+      "names_mentioned": [],
+      "excerpt": "I just let the game come to me, had some open looks, they went down",
+      "quote": "I just let the game come to me, had some open looks, they went down and I kind of got my rhythm. Especially in the first half, I think offensively we were moving the ball really well and finding open man and that puts stress on the defense to get in rotations.",
+      "text_blocks": [],
+      "start_seconds": 115,
+      "end_seconds": 135,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kobe Brown says the Clippers found success early by moving the ball and finding the open man, which put stress on the opposing defense.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Kobe Brown describes his offensive approach and the team's ball movement during the first half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kobe Brown",
+      "timestamp": "02:26",
+      "summary_phrase": "Kobe Brown on his confidence shooting from deep",
+      "names_mentioned": [],
+      "excerpt": "I feel comfortable shooting that three, and I usually don't know how deep I am",
+      "quote": "I think it's just me kind of playing free and confident. I did that a lot last year and when someone comes to set me a screen and they back off or switch, I feel comfortable shooting that three, and I usually don't know how deep I am, but I'm comfortable shooting it.",
+      "text_blocks": [],
+      "start_seconds": 146,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kobe Brown says he is playing with more freedom and confidence this year, adding that he feels comfortable shooting the three whenever the defense switches or backs off.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Kobe Brown discusses his confidence and comfort level when shooting three-pointers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kobe Brown",
+      "timestamp": "02:52",
+      "summary_phrase": "Kobe Brown on Clippers' late-game offensive stagnation",
+      "names_mentioned": [
+        "Amir Coffey"
+      ],
+      "excerpt": "we got stagnant super early in the fourth quarter, probably when there's like eight or nine minutes left",
+      "quote": "For us, I just think we got to keep the ball moving. In the fourth quarter, I think we got stagnant super early in the fourth quarter, probably when there's like eight or nine minutes left and just kind of went into iso ball. It just puts a lot of stress on those players like Amir Coffey. I feel like every time Amir gets the ball, I feel like he's going to score, but when we're doing that for eight minutes, it's going to be hard on him.",
+      "text_blocks": [],
+      "start_seconds": 172,
+      "end_seconds": 206,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kobe Brown identifies the Clippers' late game issues, saying the team went stagnant and relied too much on iso ball in the fourth quarter.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Amir Coffey"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Kobe Brown analyzes why the team's offense became stagnant in the fourth quarter and the impact on Amir Coffey.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Amir Coffey",
+      "timestamp": "04:18",
+      "summary_phrase": "Amir Coffey on team chemistry and playing to strengths",
+      "names_mentioned": [],
+      "excerpt": "I feel like mostly the game we did a good job of just working together",
+      "quote": "I feel like mostly the game we did a good job of just working together to get each other good shots, just playing to our strengths and playing as a team.",
+      "text_blocks": [],
+      "start_seconds": 258,
+      "end_seconds": 270,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Amir Coffey says the Clippers focused on playing to their strengths and working together to generate good shots throughout the game.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Amir Coffey reflects on the team's ability to work together and play to their collective strengths.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Amir Coffey",
+      "timestamp": "04:37",
+      "summary_phrase": "Amir Coffey on his increased role and confidence",
+      "names_mentioned": [],
+      "excerpt": "getting more opportunities, more chances to be out there and playing with my teammates",
+      "quote": "Getting more opportunities, more chances to be out there and playing with my teammates is just giving me more confidence, and every time I step out there I just feel more comfortable to be myself and my coaches and teammates encourage me to do so, so it's really good.",
+      "text_blocks": [],
+      "start_seconds": 277,
+      "end_seconds": 296,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Amir Coffey credits his increased opportunities for his growing confidence, saying he feels more comfortable being himself on the floor.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Amir Coffey talks about how his increased playing time has boosted his confidence on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Amir Coffey",
+      "timestamp": "05:05",
+      "summary_phrase": "Amir Coffey on his reverse dunk and past experiences",
+      "names_mentioned": [],
+      "excerpt": "of course flashbacks of Cincinnati a little bit, that's kind of what I did last year",
+      "quote": "Of course flashbacks of Cincinnati a little bit, that's kind of what I did last year and what the team asked for me to do and it felt good to be able to impact the game in a positive way for a little bit.",
+      "text_blocks": [],
+      "start_seconds": 305,
+      "end_seconds": 322,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Amir Coffey says his reverse dunk brought back flashbacks of his time at Cincinnati and felt good to contribute to the game in a positive way.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Amir Coffey describes his reaction to a successful reverse dunk during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Amir Coffey",
+      "timestamp": "05:27",
+      "summary_phrase": "Amir Coffey on his growing chemistry with Kobe Brown",
+      "names_mentioned": [
+        "Kobe Brown"
+      ],
+      "excerpt": "Kobe is a super talented young player, we're both still learning new to the league",
+      "quote": "It's been good. Kobe is a super talented young player, we're both still learning new to the league and I feel like it's important for us to encourage each other and to boost each other's confidence. I was telling him great shot when he made a clutch shot at the end of the game and I feel like rooting for each other is really important.",
+      "text_blocks": [],
+      "start_seconds": 327,
+      "end_seconds": 350,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Amir Coffey highlights the importance of his chemistry with Kobe Brown, saying it is vital for the young players to encourage each other and boost confidence.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kobe Brown"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Amir Coffey discusses the importance of building chemistry and supporting teammate Kobe Brown.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "mlQRkOZnhnY",
+  "url": "https://www.youtube.com/watch?v=mlQRkOZnhnY",
+  "channel_team": "LA Clippers",
+  "published": "2026-12-30T04:49:08Z",
+  "duration_seconds": 350,
+  "processed_at": "2026-12-30T04:52:13Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}

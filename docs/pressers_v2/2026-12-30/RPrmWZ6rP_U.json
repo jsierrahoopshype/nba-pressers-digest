@@ -13,9 +13,9 @@
         "Shai Gilgeous-Alexander"
       ],
       "timestamp": "00:00",
-      "summary_phrase": "Shai Gilgeous-Alexander on his mindset during high-scoring performances",
+      "summary_phrase": "Shai Gilgeous-Alexander on his mindset during games",
       "names_mentioned": [],
-      "excerpt": "Whatever it gives me I take. If it's telling me to pass I pass, if it's telling me to be aggressive I'll be aggressive.",
+      "excerpt": "Whatever it gives me, I take. If it's telling me to pass, I pass.",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
@@ -23,7 +23,7 @@
         },
         {
           "speaker": "Shai Gilgeous-Alexander",
-          "text": "Just try to take the game one play at a time. Whatever it gives me I take. If it's telling me to pass I pass, if it's telling me to be aggressive I'll be aggressive. That's my mindset every night. Whether the shots go in or don't, that remains the same."
+          "text": "Just try to take the game one play at a time. Whatever it gives me, I take. If it's telling me to pass, I pass. If it's telling me to be aggressive, I'll be aggressive. That's my mindset every night. Whether the shots go in or don't, that remains the same."
         }
       ],
       "start_seconds": 0,
@@ -31,7 +31,7 @@
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Shai Gilgeous-Alexander on his scoring mindset: Just try to take the game one play at a time. Whatever it gives me I take. If it is telling me to pass I pass, if it is telling me to be aggressive I will be aggressive.",
+      "social_post": "Shai Gilgeous-Alexander on his scoring mindset: Whatever the game gives me I take. If it is telling me to pass I pass. If it is telling me to be aggressive I will be aggressive. That is my mindset every night.",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
@@ -40,7 +40,7 @@
           "OKC"
         ],
         "topics": [],
-        "context": "Shai Gilgeous-Alexander explains his mindset of taking the game one play at a time during a postgame interview.",
+        "context": "Shai Gilgeous-Alexander explains his approach to balancing playmaking and scoring during a postgame interview with a reporter.",
         "best": false,
         "prompt": "47544341"
       }
@@ -53,17 +53,17 @@
         "Shai Gilgeous-Alexander"
       ],
       "timestamp": "00:27",
-      "summary_phrase": "Shai Gilgeous-Alexander on his offseason work to improve footwork",
+      "summary_phrase": "Shai Gilgeous-Alexander on his offseason work and development",
       "names_mentioned": [],
-      "excerpt": "It's just a weapon that I try to have, try to keep the defense off balance.",
+      "excerpt": "Every summer I try to work on my game and add things to it.",
       "text_blocks": [
         {
           "speaker": "Nick Gallo",
-          "text": "We can see the work that you put into the footwork and it was on full display tonight. Can you tell me about your process in the off-season and as the year goes on to perfect that and be so precise?"
+          "text": "We can see the work that you put into the footwork and it was on full display tonight. Can you tell me about your process in the offseason and as the year goes on to perfect that and be so precise?"
         },
         {
           "speaker": "Shai Gilgeous-Alexander",
-          "text": "It's just a weapon that I try to have, try to keep the defense off balance. Every summer I try to work on my game and add things to it and make me a better player, more complete player, and it's one of those things."
+          "text": "It's just a weapon that I try to have. Try to keep the defense off balance. Every summer I try to work on my game and add things to it, make me a better player, more complete player, and it's one of those things."
         }
       ],
       "start_seconds": 27,
@@ -71,7 +71,7 @@
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 3,
-      "social_post": "Shai Gilgeous-Alexander on his signature footwork: It is just a weapon that I try to have, try to keep the defense off balance. Every summer I try to work on my game and add things to it and make me a better player.",
+      "social_post": "Shai Gilgeous-Alexander on his signature footwork: It is just a weapon that I try to have. Every summer I try to work on my game and add things to it to make me a better and more complete player.",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
@@ -80,7 +80,7 @@
           "OKC"
         ],
         "topics": [],
-        "context": "Shai Gilgeous-Alexander discusses his offseason process for developing his footwork to keep defenses off balance.",
+        "context": "Shai Gilgeous-Alexander discusses his offseason training routine and his focus on developing his footwork to keep defenders off balance.",
         "best": false,
         "prompt": "47544341"
       }
@@ -93,9 +93,9 @@
         "Shai Gilgeous-Alexander"
       ],
       "timestamp": "00:50",
-      "summary_phrase": "Shai Gilgeous-Alexander on the Thunder's focus on continuous improvement",
+      "summary_phrase": "Shai Gilgeous-Alexander on the Thunder's growth and mentality",
       "names_mentioned": [],
-      "excerpt": "We just got to keep getting better. Don't worry about the last 10, the last two, the last one.",
+      "excerpt": "We just got to keep getting better. Don't worry about the last 10, the last two.",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
@@ -111,7 +111,7 @@
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 1,
-      "social_post": "Shai Gilgeous-Alexander on the Thunder mentality: We just got to keep getting better. Don't worry about the last 10, the last two, the last one. Every night we got to use it to get better and take steps forward.",
+      "social_post": "Shai Gilgeous-Alexander on the Thunder's current winning streak: We just got to keep getting better. Don't worry about the last 10, the last two, the last one. Every night we got to use it to get better and take steps forward.",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
@@ -120,7 +120,7 @@
           "OKC"
         ],
         "topics": [],
-        "context": "Shai Gilgeous-Alexander reflects on the team's focus on continuous improvement regardless of recent game outcomes.",
+        "context": "Shai Gilgeous-Alexander reflects on the team's recent winning streak and emphasizes the importance of continuous improvement regardless of game outcomes.",
         "best": false,
         "prompt": "47544341"
       }
@@ -136,7 +136,7 @@
   "channel_team": "Oklahoma City Thunder",
   "published": "2026-12-30T04:02:18Z",
   "duration_seconds": 84,
-  "processed_at": "2026-12-30T04:28:22Z",
+  "processed_at": "2026-12-30T04:52:23Z",
   "run_id": "2026-12-30-overnight",
   "is_one_off": false
 }

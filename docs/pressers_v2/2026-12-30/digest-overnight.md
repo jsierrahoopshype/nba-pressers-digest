@@ -2,7 +2,23 @@
 
 # Best of the best
 
-**1. Nickeil Alexander-Walker — "He's been amazing. I love playing with Dyson." — Nickeil Alexander-Walker on Dyson Daniels' All-Star potential** [04:48](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s)
+**1. Cooper Flagg — "I think I dove into his foot. He was kind of running forward so we were going two different directions." — Cooper Flagg on his arm injury and next steps** [00:24](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=24s)
+
+Cooper Flagg: "I remember just diving. I think I dove into his foot. He was kind of running forward so we were going two different directions and it hit my bicep. We will see. Obviously, the X-rays were good. We will take the right precautions and figure out what the next step is, but it should be okay."
+
+[https://www.youtube.com/watch?v=0VHjtBf9nCc&t=24s](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=24s)
+
+From: [Cooper Flagg On His Right Arm And 39-Point Triple-Double \| Mavericks Postgame](https://www.youtube.com/watch?v=0VHjtBf9nCc) · *Dallas Mavericks*
+
+**2. Dusty May — "X-rays came back negative. X-rays came back negative, so we'll see what as time goes by." — Cooper Flagg's injury status following the game** [00:47](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=47s)
+
+Dusty May: "X-rays came back negative. X-rays came back negative, so we'll see what as time goes by."
+
+[https://www.youtube.com/watch?v=qdjtLR3_lyw&t=47s](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=47s)
+
+From: [Dusty May On Cooper Flagg’s Injury Update And Triple-Double \| Mavericks Postgame](https://www.youtube.com/watch?v=qdjtLR3_lyw) · *Dallas Mavericks*
+
+**3. Nickeil Alexander-Walker — "He's been amazing. I love playing with Dyson." — Nickeil Alexander-Walker on Dyson Daniels' All-Star potential** [04:48](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s)
 
 Nickeil Alexander-Walker: "Yeah, he's got my vote if I had one. Or I think I do. But he's been amazing. I love playing with Dyson. Everything he does for us, we wouldn't be here. I know it's a team effort and everyone has contributed, but for me, Dyson is, the way he competes every night, what he does is not fun. And I don't think a lot of people have understand the work that he has to do on a nightly basis and willingly does it, doesn't complain, still a great teammate, gives confidence, finds guys, connects us as a group. Yeah, I mean it's invaluable. I love him and he's been doing great and he's got my vote."
 
@@ -12,7 +28,7 @@ From: [Hawks vs. Bulls Postgame Press Conference: Nickeil Alexander-Walker](http
 
 <small>[Clip it](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4) · [Send to Slack](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4&slack=1)</small>
 
-**2. Kevin Porter Jr. — "Can you kind of envision what things will look like with those two guys back?" — Kevin Porter Jr. on impact of returning teammates** [04:50](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
+**4. Kevin Porter Jr. — "Can you kind of envision what things will look like with those two guys back?" — Kevin Porter Jr. on impact of returning teammates** [04:50](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
 
 **Unidentified reporter:** "Obviously you haven't played with **Paulo** yet here and limited time with **Franz**."
 
@@ -24,17 +40,17 @@ From: [POSTGAME SOUND: ORLANDO MAGIC VS. CHARLOTTE HORNETS \| COACH SWEENEY & KE
 
 <small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=12) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=12&slack=1)</small>
 
-**3. Kelly Oubre Jr. — "Tyrese Haliburton is a big part of this city, this team, but at the end of the day." — Kelly Oubre Jr. on developing an identity independent of Tyrese Haliburton** [11:37](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=697s)
+**5. Pascal Siakam — "I care so much about winning, like, it's, it's, I think my whole vibe and everything." — Pascal Siakam on maintaining positivity and accountability as a leader** [17:50](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1070s)
 
-Kelly Oubre Jr.: "**Tyrese Haliburton** is a big part of this city, this team, but at the end of the day we're here too. We all wear that jersey, we all represent the city as well. So we have to make the city proud even when he's not around to make his job easier when he comes back. We all have to have some pride and create that identity for ourselves when he's not available."
+Pascal Siakam: "I care so much about winning, like, it's, it's, I think my whole vibe and everything that I do is like all predicated on winning. So then sometimes like, you know, when, when you don't win, um, it can take a toll on you. And I've had multiple conversations with coach like just trying to find my way and my, you know, my voice and and figure out a way to, um, continue to breathe like positivity to the team, continue to encourage the guys and and, you know, but but also, like, holding people accountable."
 
-[https://www.youtube.com/watch?v=gYTvFH9QZNY&t=697s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=697s)
+[https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1070s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1070s)
 
 From: [Rick Carlisle, Kelly Oubre Jr. & Pascal Siakam on Thrilling Win vs. Clippers \| Postgame Media Avail](https://www.youtube.com/watch?v=gYTvFH9QZNY) · *Indiana Pacers*
 
-<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=697&q=7) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=697&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=1070&q=13) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=1070&q=13&slack=1)</small>
 
-**4. Ousmane Dieng — "we got to make him shoot tough shot and yeah, I think we did it well" — Ousmane Dieng on the challenge of defending Shai Gilgeous-Alexander** [01:22](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=82s)
+**6. Ousmane Dieng — "we got to make him shoot tough shot and yeah, I think we did it well" — Ousmane Dieng on the challenge of defending Shai Gilgeous-Alexander** [01:22](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=82s)
 
 **Unidentified speaker:** "Obviously a guy like Shai can make that tough. It seemed like every time you all got within two possessions or three possessions in the fourth, they were able to go to an MVP and get buckets. Just how difficult was that down the stretch in terms of trying to get over the hump when he's able to kind of do what he does?"
 
@@ -46,7 +62,7 @@ From: [Ousmane Dieng Postgame Media Availability \| 12.29.26](https://www.youtub
 
 <small>[Clip it](presserclips://clip?v=QIAyi_6xPNQ&t=82&q=3) · [Send to Slack](presserclips://clip?v=QIAyi_6xPNQ&t=82&q=3&slack=1)</small>
 
-**5. Brandon Miller — "having a guy like that on the floor, not even just with me, just with the Hornets in general" — Brandon Miller on his chemistry and relationship with Nick Smith Jr.** [00:45](https://www.youtube.com/watch?v=YJ64jsu33eE&t=45s)
+**7. Brandon Miller — "having a guy like that on the floor, not even just with me, just with the Hornets in general" — Brandon Miller on his chemistry and relationship with Nick Smith Jr.** [00:45](https://www.youtube.com/watch?v=YJ64jsu33eE&t=45s)
 
 Brandon Miller: "That's big bro, big Jelly. Having a guy like that on the floor with me, it's always going to be fun times. Whether we're going through a tough moment or having the most fun as we can, we're going to make fun out of the situation. Having a guy like that on the floor, not even just with me, just with the Hornets in general, I think it makes a lot of stuff easier. He's been around a long time, so just him helping the younger guys and helping the mindsets around the building has been great for us."
 
@@ -56,25 +72,91 @@ From: [Brandon Miller Talks About Big 2nd Half vs. Magic \| 12/29/2026](https://
 
 <small>[Clip it](presserclips://clip?v=YJ64jsu33eE&t=45&q=2) · [Send to Slack](presserclips://clip?v=YJ64jsu33eE&t=45&q=2&slack=1)</small>
 
-**6. Pascal Siakam — "I care so much about winning. My whole vibe and everything that I do is all predicated." — Pascal Siakam on the challenge of maintaining positivity while winning** [18:08](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1088s)
+**8. Kelly Oubre Jr. — "He's that catalyst on the offensive end to where you need a guy like that to rely on." — Kelly Oubre Jr. on Pascal Siakam's leadership and communication** [11:00](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=660s)
 
-Pascal Siakam: "I care so much about winning. My whole vibe and everything that I do is all predicated on winning. So then sometimes when you don't win, it can take a toll on you. I've had multiple conversations with coach like just trying to find my way and my voice and figure out a way to continue to breathe positivity to the team, continue to encourage the guys, and also holding people accountable."
+Kelly Oubre Jr.: "Just stay steady, you know, continue to just do what he does. Obviously, he's a scorer, but he guards as well. He's very communicative on defense and on offense. He's that catalyst on the offensive end to where you need a guy like that to rely on in moments like tonight, in moments where you need a bucket, and in moments where you need somebody to be overly communicative."
 
-[https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1088s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1088s)
+[https://www.youtube.com/watch?v=gYTvFH9QZNY&t=660s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=660s)
 
 From: [Rick Carlisle, Kelly Oubre Jr. & Pascal Siakam on Thrilling Win vs. Clippers \| Postgame Media Avail](https://www.youtube.com/watch?v=gYTvFH9QZNY) · *Indiana Pacers*
 
-<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=1088&q=10) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=1088&q=10&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=660&q=9) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=660&q=9&slack=1)</small>
 
-**7. VJ Edgecombe — "I feel like that's a new challenge, being a primary scorer at this level." — VJ Edgecombe on adjusting to his role as a primary scorer** [00:00](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=0s)
+**9. Kobe Brown — "we got stagnant super early in the fourth quarter, probably when there's like eight or nine minutes left" — Kobe Brown on Clippers' late-game offensive stagnation** [02:52](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=172s)
 
-VJ Edgecombe: "I feel like that's a new challenge, being a primary scorer at this level. I'm just trying to make sure everyone on my team is going. I'm just trying to make sure everyone on my team is going, and I'm just trying to make sure everyone on my team is going."
+Kobe Brown: "For us, I just think we got to keep the ball moving. In the fourth quarter, I think we got stagnant super early in the fourth quarter, probably when there's like eight or nine minutes left and just kind of went into iso ball. It just puts a lot of stress on those players like **Amir Coffey**. I feel like every time Amir gets the ball, I feel like he's going to score, but when we're doing that for eight minutes, it's going to be hard on him."
+
+[https://www.youtube.com/watch?v=mlQRkOZnhnY&t=172s](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=172s)
+
+From: [Postgame Interviews \| Dec. 29, 2026 \| LA Clippers](https://www.youtube.com/watch?v=mlQRkOZnhnY) · *LA Clippers*
+
+<small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=172&q=6) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=172&q=6&slack=1)</small>
+
+**10. VJ Edgecombe — "I feel like that's a big adjustment, but I feel like I'm ready to be a primary scorer." — VJ Edgecombe on adjusting to being a primary scorer** [00:00](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=0s)
+
+VJ Edgecombe: "I feel like that's a big adjustment, but I feel like I'm ready to be a primary scorer. I feel like it's a big responsibility, but that's what I need to be for this team. I'm just trying to make sure everyone on my team is going. I'm just trying to make sure everyone is going."
 
 [https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=0s](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=0s)
 
 From: [Philadelphia 76ers Practice Media Availability 🎙️ \| VJ Edgecombe \| 12.29.26](https://www.youtube.com/watch?v=yUuWGDd7O4Y) · *Philadelphia 76ers*
 
 <small>[Clip it](presserclips://clip?v=yUuWGDd7O4Y&t=0&q=1) · [Send to Slack](presserclips://clip?v=yUuWGDd7O4Y&t=0&q=1&slack=1)</small>
+
+---
+
+## Cooper Flagg On His Right Arm And 39-Point Triple-Double | Mavericks Postgame — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=0VHjtBf9nCc](https://www.youtube.com/watch?v=0VHjtBf9nCc)
+
+_Speakers identified: Cooper Flagg_
+
+**1. Cooper Flagg — "I think I dove into his foot. He was kind of running forward so we were going two different directions." — Cooper Flagg on his arm injury and next steps** [00:24](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=24s)
+
+Cooper Flagg: "I remember just diving. I think I dove into his foot. He was kind of running forward so we were going two different directions and it hit my bicep. We will see. Obviously, the X-rays were good. We will take the right precautions and figure out what the next step is, but it should be okay."
+
+[https://www.youtube.com/watch?v=0VHjtBf9nCc&t=24s](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=24s)
+
+**2. Cooper Flagg — "Naji Marshall threw me the ball and obviously my right arm was kind of numb, limp." — Cooper Flagg on his 10th assist and Naji Marshall's shot** [01:18](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=78s)
+
+Cooper Flagg: "**Naji Marshall** threw me the ball and obviously my right arm was kind of numb, limp, so I was like, I guess I have to just hold with my left hand. I was going to try and just go downhill with my left hand and take it to the rim, see what would happen. Obviously, I turned, dribbled, lost it, turned into a scrum, fell on it, got it again, and just was able to find Naji and shout out to Naji, he made an incredible shot and got me my 10th assist."
+
+[https://www.youtube.com/watch?v=0VHjtBf9nCc&t=78s](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=78s)
+
+**3. Cooper Flagg — "I thought it was a great month for our team. I thought we got better all month long." — Cooper Flagg on the team's growth and staying connected** [02:52](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=172s)
+
+Cooper Flagg: "I thought it was a great month for our team. I thought we got better all month long. We stayed together, stayed connected, and learned a lot and we are going to continue to keep looking forward and trying to continue to grow and get better."
+
+[https://www.youtube.com/watch?v=0VHjtBf9nCc&t=172s](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=172s)
+
+**4. Cooper Flagg — "I think just continuing to be smart, smarter and smarter and realizing how teams are playing me." — Cooper Flagg on improving his decision-making and patience** [03:12](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=192s)
+
+Cooper Flagg: "I think just continuing to be smart, smarter and smarter and realizing how teams are playing me early on and taking the right shots, being patient, staying on two feet. I think just continuing to get smarter and helping use my gravity to help us get easy looks."
+
+[https://www.youtube.com/watch?v=0VHjtBf9nCc&t=192s](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=192s)
+
+**5. Cooper Flagg — "Always trying to make as many winning plays and impact the game in a lot of ways." — Cooper Flagg on his old-school approach to winning plays** [03:43](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=223s)
+
+Cooper Flagg: "Always trying to make as many winning plays and impact the game in a lot of ways and I thought I was able to do that tonight and something I have been able to do this season so far. So I am going to continue just doing that and playing my game and just trying to do as much as I can to help my team win."
+
+[https://www.youtube.com/watch?v=0VHjtBf9nCc&t=223s](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=223s)
+
+**6. Cooper Flagg — "Santi Aldama is going to be a guy that ever since he got out there with us." — Cooper Flagg on his chemistry with Santi Aldama** [04:26](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=266s)
+
+Cooper Flagg: "**Santi Aldama** is going to be a guy that ever since he got out there with us, started the season, it has been great to learn to play with him just because he is so smart and he does a lot of winning things, a lot of little things that might not get noticed. It is fun to play with Santi, he is super smart, so I love playing with a guy like that."
+
+[https://www.youtube.com/watch?v=0VHjtBf9nCc&t=266s](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=266s)
+
+**7. Cooper Flagg — "I thought we did a great job showing him the gaps." — Cooper Flagg on the team's defensive execution against Giannis Antetokounmpo** [05:15](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=315s)
+
+Cooper Flagg: "I thought we did a great job showing him the gaps. I mean he has so much gravity and power getting to the rim, so I thought we just did a great job helping Rez, helping Gaf, helping Caleb, now that those guys and making sure Giannis did not get any easy looks downhill. I thought he really had to work for all of his stuff tonight, so I thought it was just a really good job kind of keeping him contained."
+
+[https://www.youtube.com/watch?v=0VHjtBf9nCc&t=315s](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=315s)
+
+**8. Cooper Flagg — "Just stretching the defense out. It helps me, guys have to play me higher up." — Cooper Flagg on how high-volume shooting opens up the offense** [06:01](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=361s)
+
+Cooper Flagg: "Just stretching the defense out. It helps me, guys have to play me higher up and it gives me a little more makes it easier to get downhill and find guys. So just opening everything up, stretching out the court, playing higher and being able to get downhill more."
+
+[https://www.youtube.com/watch?v=0VHjtBf9nCc&t=361s](https://www.youtube.com/watch?v=0VHjtBf9nCc&t=361s)
 
 ---
 
@@ -236,27 +318,27 @@ Source: [https://www.youtube.com/watch?v=RPrmWZ6rP_U](https://www.youtube.com/wa
 
 _Speakers identified: Nick Gallo, Shai Gilgeous-Alexander_
 
-**1. Shai Gilgeous-Alexander — "Whatever it gives me I take. If it's telling me to pass I pass, if it's telling me to be aggressive I'll be aggressive." — Shai Gilgeous-Alexander on his mindset during high-scoring performances** [00:00](https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=0s)
+**1. Shai Gilgeous-Alexander — "Whatever it gives me, I take. If it's telling me to pass, I pass." — Shai Gilgeous-Alexander on his mindset during games** [00:00](https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=0s)
 
 **Unidentified reporter:** "Shai, you had the five early assists and then you go for 40, extremely efficient. What is it about the way that you guys continue to set up the game and the mental work that's gone into what you do?"
 
-**Shai Gilgeous-Alexander:** "Just try to take the game one play at a time. Whatever it gives me I take. If it's telling me to pass I pass, if it's telling me to be aggressive I'll be aggressive. That's my mindset every night. Whether the shots go in or don't, that remains the same."
+**Shai Gilgeous-Alexander:** "Just try to take the game one play at a time. Whatever it gives me, I take. If it's telling me to pass, I pass. If it's telling me to be aggressive, I'll be aggressive. That's my mindset every night. Whether the shots go in or don't, that remains the same."
 
 [https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=0s](https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=0s)
 
 <small>[Clip it](presserclips://clip?v=RPrmWZ6rP_U&t=0&q=1) · [Send to Slack](presserclips://clip?v=RPrmWZ6rP_U&t=0&q=1&slack=1)</small>
 
-**2. Shai Gilgeous-Alexander — "It's just a weapon that I try to have, try to keep the defense off balance." — Shai Gilgeous-Alexander on his offseason work to improve footwork** [00:27](https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=27s)
+**2. Shai Gilgeous-Alexander — "Every summer I try to work on my game and add things to it." — Shai Gilgeous-Alexander on his offseason work and development** [00:27](https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=27s)
 
-**Nick Gallo:** "We can see the work that you put into the footwork and it was on full display tonight. Can you tell me about your process in the off-season and as the year goes on to perfect that and be so precise?"
+**Nick Gallo:** "We can see the work that you put into the footwork and it was on full display tonight. Can you tell me about your process in the offseason and as the year goes on to perfect that and be so precise?"
 
-**Shai Gilgeous-Alexander:** "It's just a weapon that I try to have, try to keep the defense off balance. Every summer I try to work on my game and add things to it and make me a better player, more complete player, and it's one of those things."
+**Shai Gilgeous-Alexander:** "It's just a weapon that I try to have. Try to keep the defense off balance. Every summer I try to work on my game and add things to it, make me a better player, more complete player, and it's one of those things."
 
 [https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=27s](https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=27s)
 
 <small>[Clip it](presserclips://clip?v=RPrmWZ6rP_U&t=27&q=2) · [Send to Slack](presserclips://clip?v=RPrmWZ6rP_U&t=27&q=2&slack=1)</small>
 
-**3. Shai Gilgeous-Alexander — "We just got to keep getting better. Don't worry about the last 10, the last two, the last one." — Shai Gilgeous-Alexander on the Thunder's focus on continuous improvement** [00:50](https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=50s)
+**3. Shai Gilgeous-Alexander — "We just got to keep getting better. Don't worry about the last 10, the last two." — Shai Gilgeous-Alexander on the Thunder's growth and mentality** [00:50](https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=50s)
 
 **Unidentified reporter:** "Four straight, eight out of 10 wins for you guys. At this stage of the season, what do you feel like this group is building and continue to grow with?"
 
@@ -524,77 +606,101 @@ Rick Carlisle: "The last six minutes, that's the hardest we've played all year. 
 
 <small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=8&q=1) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=8&q=1&slack=1)</small>
 
-**2. Rick Carlisle — "Pascal Siakam is plus-22 and he is the main impetus on our team." — Rick Carlisle on Pascal Siakam's impact as the team's main catalyst** [01:29](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=89s)
+**2. Rick Carlisle — "Pascal Siakam is plus 22 and he is the main impetus on our team." — Rick Carlisle on Pascal Siakam's impact on the Pacers** [01:29](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=89s)
 
-Rick Carlisle: "You look at the stats and **Pascal Siakam** is plus-22 and he is the main impetus on our team. He just really is. It was a very polarizing up-and-down game. A lot of stuff going on with the officials, but our guys put aside all the distractions and really concentrated on one thing, and that was just getting a chance to win, and they pulled it off pretty miraculously."
+Rick Carlisle: "You look at the stats and **Pascal Siakam** is plus 22 and he is the main impetus on our team. He just really is. It was a very polarizing up-and-down game. A lot of stuff going on with the officials, but our guys put aside all the distractions and really concentrated on one thing, and that was just getting a chance to win, and they pulled it off pretty miraculously."
 
 [https://www.youtube.com/watch?v=gYTvFH9QZNY&t=89s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=89s)
 
 <small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=89&q=2) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=89&q=2&slack=1)</small>
 
-**3. Rick Carlisle — "This core group has the DNA of the fighter and they keep fighting." — Rick Carlisle on the Pacers' core group's fighting spirit** [02:12](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=132s)
+**3. Rick Carlisle — "This core group has the DNA of the fighter and they keep fighting." — Rick Carlisle on the Pacers' core identity as fighters** [02:12](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=132s)
 
-Rick Carlisle: "This core group has the DNA of the fighter and they keep fighting. Guys that are new to this team are learning about it. This game turned the wrong way in the first quarter. We were not playing with enough purpose, with enough presence, with enough force, with enough attitude, and their second unit just destroyed our team."
+Rick Carlisle: "This core group has the DNA of the fighter and they keep fighting. Guys that are new to this team are learning about it. This game turned the wrong way in the first quarter. We were up 16 to 8 and I think they went on a 15 to 4 run. We were not playing with enough purpose, with enough presence, with enough force, with enough attitude, and their second unit just destroyed our team."
 
 [https://www.youtube.com/watch?v=gYTvFH9QZNY&t=132s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=132s)
 
 <small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=132&q=3) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=132&q=3&slack=1)</small>
 
-**4. Rick Carlisle — "He is steady. When we're struggling, his verbal stuff is upbeat and encouraging." — Rick Carlisle on Pascal Siakam's steady leadership and underrated play** [05:27](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=327s)
+**4. Rick Carlisle — "When we're struggling, his verbal stuff is upbeat and encouraging." — Rick Carlisle on Pascal Siakam's leadership and steady presence** [05:27](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=327s)
 
-Rick Carlisle: "That's the word. He is steady. When we're struggling, his verbal stuff is upbeat and encouraging. It's never negative, it's never demeaning or anything like that. He's an uplifting spirit and a great player and a very, very underrated player. I mean, very underrated. So good, so good."
+Rick Carlisle: "That's the word. He is steady. When we're struggling, his verbal stuff is upbeat and encouraging. It's never negative, it's never demeaning or anything like that. He's an uplifting spirit and a great player and a very, very underrated player. I mean, very underrated. So good. So good."
 
 [https://www.youtube.com/watch?v=gYTvFH9QZNY&t=327s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=327s)
 
 <small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=327&q=4) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=327&q=4&slack=1)</small>
 
-**5. Kelly Oubre Jr. — "It's been a build-up process. We've had a couple where we lost by one, stingers." — Kelly Oubre Jr. on the Pacers' team-wide build-up process** [08:34](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=514s)
+**5. Rick Carlisle — "You're seeing a group that's leaned into grittiness, togetherness, connection." — Rick Carlisle on developing an identity independent of Tyrese Haliburton** [06:12](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=372s)
 
-Kelly Oubre Jr.: "It's been a build-up process. We've had a couple where we lost by one, stingers, and I think we were kind of due for something to break through as we did tonight. But this is the core that I've watched this team in the finals and in that playoff run where it's like a never-say-die attitude, and I think that we were able to overcome the adversity tonight and get through with it. I want to shout out to **Pascal Siakam**, **Aaron Nesmith**, **Drew Timme**, **Ivica Zubac** for getting rebounds again."
+Rick Carlisle: "This month, you're seeing it. You're seeing a group that's leaned into grittiness, togetherness, connection. You don't win three out of five on the West Coast without being connected. And whatever we are, we're nine and four in December. That's where this thing started to really turn. We've got to keep our eye on the ball. We've got to keep this day to day, hour to hour, minute to minute."
+
+[https://www.youtube.com/watch?v=gYTvFH9QZNY&t=372s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=372s)
+
+<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=372&q=5) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=372&q=5&slack=1)</small>
+
+**6. Kelly Oubre Jr. — "That was a team effort, man, and the last shot was a build-up from all those guys." — Kelly Oubre Jr. on the Pacers' team effort in the comeback** [07:46](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=466s)
+
+Kelly Oubre Jr.: "That was a team effort, man, and the last shot was a build-up from all those guys. All the gravity that they created as well. So, I'm just happy to be a part of this. It was a build-up from what all those other guys have done, all the gravity that they created as well. So, I'm just happy to be a part of this."
+
+[https://www.youtube.com/watch?v=gYTvFH9QZNY&t=466s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=466s)
+
+<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=466&q=6) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=466&q=6&slack=1)</small>
+
+**7. Kelly Oubre Jr. — "This is the core that I've watched this team in the finals and in that playoff run." — Kelly Oubre Jr. on the Pacers' never-say-die attitude** [08:34](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=514s)
+
+Kelly Oubre Jr.: "I think it's been a build-up process. We've had a couple where we lost by one, stingers, and I think we were kind of due for something to break through, as we did tonight. But this is the core that I've watched this team in the finals and in that playoff run where it's like a never-say-die attitude. I think that we were able to overcome the adversity tonight and get through with it."
 
 [https://www.youtube.com/watch?v=gYTvFH9QZNY&t=514s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=514s)
 
-<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=514&q=5) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=514&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=514&q=7) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=514&q=7&slack=1)</small>
 
-**6. Kelly Oubre Jr. — "When we actually decide to lock in and all five of us on the court, no matter." — Kelly Oubre Jr. on the team's defensive standard and locking in** [10:21](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=621s)
+**8. Kelly Oubre Jr. — "We just flipped the switch. I think we stopped looking at the score." — Kelly Oubre Jr. on the Pacers' defensive standards** [10:22](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=622s)
 
-Kelly Oubre Jr.: "That's the standard. In the best-case scenario for us to have a great defensive scheme, we have great defensive players on this team all the way across the board. So when we actually decide to lock in and all five of us on the court, no matter who's on the court, I think that we're always capable of doing that. We just flip the switch. We stop looking at the score, we stop worrying about the adversity going on in the game, we stop worrying about the Clippers, we just stuck to our principles."
+Kelly Oubre Jr.: "That's the standard. We have great defensive players on this team all the way across the board. So when we actually decide to lock in, and all five of us on the court, no matter who's on the court, I think that we're always capable of doing that. And we just flipped the switch. I think we stopped looking at the score, we stopped worrying about the adversity going on in the game, we stopped worrying about the **Clippers**, we just stuck to our principles."
 
-[https://www.youtube.com/watch?v=gYTvFH9QZNY&t=621s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=621s)
+[https://www.youtube.com/watch?v=gYTvFH9QZNY&t=622s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=622s)
 
-<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=621&q=6) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=621&q=6&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=622&q=8) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=622&q=8&slack=1)</small>
 
-**7. Kelly Oubre Jr. — "Tyrese Haliburton is a big part of this city, this team, but at the end of the day." — Kelly Oubre Jr. on developing an identity independent of Tyrese Haliburton** [11:37](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=697s)
+**9. Kelly Oubre Jr. — "He's that catalyst on the offensive end to where you need a guy like that to rely on." — Kelly Oubre Jr. on Pascal Siakam's leadership and communication** [11:00](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=660s)
 
-Kelly Oubre Jr.: "**Tyrese Haliburton** is a big part of this city, this team, but at the end of the day we're here too. We all wear that jersey, we all represent the city as well. So we have to make the city proud even when he's not around to make his job easier when he comes back. We all have to have some pride and create that identity for ourselves when he's not available."
+Kelly Oubre Jr.: "Just stay steady, you know, continue to just do what he does. Obviously, he's a scorer, but he guards as well. He's very communicative on defense and on offense. He's that catalyst on the offensive end to where you need a guy like that to rely on in moments like tonight, in moments where you need a bucket, and in moments where you need somebody to be overly communicative."
 
-[https://www.youtube.com/watch?v=gYTvFH9QZNY&t=697s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=697s)
+[https://www.youtube.com/watch?v=gYTvFH9QZNY&t=660s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=660s)
 
-<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=697&q=7) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=697&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=660&q=9) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=660&q=9&slack=1)</small>
 
-**8. Pascal Siakam — "We're just fighters. I think obviously the game didn't go the way we wanted to." — Pascal Siakam on the team's collective fighting spirit** [13:31](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=811s)
+**10. Kelly Oubre Jr. — "Tyrese Haliburton is a big part of this city, this team, but at the end of the day." — Kelly Oubre Jr. on the team's identity without Tyrese Haliburton** [11:38](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=698s)
 
-Pascal Siakam: "We're just fighters. I think obviously the game didn't go the way we wanted to. I thought we started the game well, and then we let them get a little bit too comfortable. They were making shots, and I think we weren't able to impose our will until late in the game. But for me what I liked is that everyone just kept their composure. Nobody was pointing fingers. It was just about continue to grind, continue to play together, continue to fight."
+Kelly Oubre Jr.: "I second that as well. **Tyrese Haliburton** is a big part of this city, this team, but at the end of the day, we're here too. We all wear that jersey, we all represent the city as well. So we have to make the city proud even when he's not around to make his job easier when he comes back."
+
+[https://www.youtube.com/watch?v=gYTvFH9QZNY&t=698s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=698s)
+
+<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=698&q=10) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=698&q=10&slack=1)</small>
+
+**11. Pascal Siakam — "We're just fighters. I think obviously the game didn't go the way we wanted to." — Pascal Siakam on the Pacers' identity as fighters** [13:31](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=811s)
+
+Pascal Siakam: "We're just fighters. I think obviously the game didn't go the way we wanted to. I thought we started the game well, and then we let them get a little bit too comfortable. They were making shots, and I think we weren't able to impose our will until late in the game. But for me, what I liked, everyone just kept their composure. Nobody was pointing fingers."
 
 [https://www.youtube.com/watch?v=gYTvFH9QZNY&t=811s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=811s)
 
-<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=811&q=8) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=811&q=8&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=811&q=11) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=811&q=11&slack=1)</small>
 
-**9. Pascal Siakam — "You come to a system, you come to a team, you have to figure out what's going on." — Pascal Siakam on his role and adapting to the team** [15:51](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=951s)
+**12. Pascal Siakam — "I think our execution has been better. Obviously, you got to get stops, you got to rebound." — Pascal Siakam on the Pacers' improved execution in the fourth quarter** [14:39](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=879s)
 
-Pascal Siakam: "You come to a system, you come to a team, you have to figure out what's going on, and I think he's accepting his role. He's playing with so much energy on defense, on offense, cutting, doing all the little things, and obviously he has the flair and he's a cool guy. We go out there playing the way he plays, just free, and again like that does well with what we do."
+Pascal Siakam: "I think our execution has been better. Obviously, you got to get stops, you got to rebound. That's a big thing for us. I think for most of the time we get stops, finishing with the rebound, I think like in those critical minutes like we need to do that. I think we did that. And also just executing, you know, knowing where we want the ball to go to, create that advantage that we want to create, and making the plays."
 
-[https://www.youtube.com/watch?v=gYTvFH9QZNY&t=951s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=951s)
+[https://www.youtube.com/watch?v=gYTvFH9QZNY&t=879s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=879s)
 
-<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=951&q=9) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=951&q=9&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=879&q=12) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=879&q=12&slack=1)</small>
 
-**10. Pascal Siakam — "I care so much about winning. My whole vibe and everything that I do is all predicated." — Pascal Siakam on the challenge of maintaining positivity while winning** [18:08](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1088s)
+**13. Pascal Siakam — "I care so much about winning, like, it's, it's, I think my whole vibe and everything." — Pascal Siakam on maintaining positivity and accountability as a leader** [17:50](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1070s)
 
-Pascal Siakam: "I care so much about winning. My whole vibe and everything that I do is all predicated on winning. So then sometimes when you don't win, it can take a toll on you. I've had multiple conversations with coach like just trying to find my way and my voice and figure out a way to continue to breathe positivity to the team, continue to encourage the guys, and also holding people accountable."
+Pascal Siakam: "I care so much about winning, like, it's, it's, I think my whole vibe and everything that I do is like all predicated on winning. So then sometimes like, you know, when, when you don't win, um, it can take a toll on you. And I've had multiple conversations with coach like just trying to find my way and my, you know, my voice and and figure out a way to, um, continue to breathe like positivity to the team, continue to encourage the guys and and, you know, but but also, like, holding people accountable."
 
-[https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1088s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1088s)
+[https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1070s](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1070s)
 
-<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=1088&q=10) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=1088&q=10&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=1070&q=13) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=1070&q=13&slack=1)</small>
 
 ---
 
@@ -604,21 +710,181 @@ Source: [https://www.youtube.com/watch?v=hKmbxaNieyU](https://www.youtube.com/wa
 
 _Speakers identified: Brayden Burries_
 
-**1. Brayden Burries — "Our defense helps our offense, getting out in transition, just flowing." — Brayden Burries on the team's defensive focus and transition play** [00:00](https://www.youtube.com/watch?v=hKmbxaNieyU&t=0s)
+**1. Brayden Burries — "Every time we got to the single digit, he just hit a big-time shot or made a big-time play." — Brayden Burries on the challenge of defending a hot opponent** [00:13](https://www.youtube.com/watch?v=hKmbxaNieyU&t=13s)
 
-Brayden Burries: "That's what we're trying to emphasize right now, just defense, being in a shift, helping each other one-on-one, guarding your yard. And then from there, our defense helps our offense, getting out in transition, just flowing. So we stop, get stops on defense, then that helps us on offense, and now we're feeling good, now we're trying to build, build on stops and keep going."
+Brayden Burries: "Every time we got to the single digit, he just hit a big-time shot or made a big-time play. That is how the whole second half went. It felt like we double-teamed him or he got to his spots and just made contested shots. Some of them were contested, but he is just making tough shots, and that is what good players do, so credit to him."
 
-[https://www.youtube.com/watch?v=hKmbxaNieyU&t=0s](https://www.youtube.com/watch?v=hKmbxaNieyU&t=0s)
+[https://www.youtube.com/watch?v=hKmbxaNieyU&t=13s](https://www.youtube.com/watch?v=hKmbxaNieyU&t=13s)
 
-<small>[Clip it](presserclips://clip?v=hKmbxaNieyU&t=0&q=1) · [Send to Slack](presserclips://clip?v=hKmbxaNieyU&t=0&q=1&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=hKmbxaNieyU&t=13&q=1) · [Send to Slack](presserclips://clip?v=hKmbxaNieyU&t=13&q=1&slack=1)</small>
 
-**2. Brayden Burries — "I think I got to take care of the ball better, especially me." — Brayden Burries on the need to improve ball security and rebounding** [02:16](https://www.youtube.com/watch?v=hKmbxaNieyU&t=136s)
+**2. Brayden Burries — "We came out flat and they went on their run." — Brayden Burries on the team's slow start and defensive struggles** [01:04](https://www.youtube.com/watch?v=hKmbxaNieyU&t=64s)
 
-Brayden Burries: "I think I got to take care of the ball better, especially me. I had like two costly turnovers out there. But yeah, just taking care of the ball, maybe get more offensive rebounds, you know, I don't think I got some, so not as much as I wanted to get. So those two things right there and then I feel like we're right there. If we get more shot attempts than them, then we should be good."
+Brayden Burries: "We had a slow start and came out flat. They went on their run and he called a timeout. From there, we were pushing back and fighting back, but it just was not enough."
 
-[https://www.youtube.com/watch?v=hKmbxaNieyU&t=136s](https://www.youtube.com/watch?v=hKmbxaNieyU&t=136s)
+[https://www.youtube.com/watch?v=hKmbxaNieyU&t=64s](https://www.youtube.com/watch?v=hKmbxaNieyU&t=64s)
 
-<small>[Clip it](presserclips://clip?v=hKmbxaNieyU&t=136&q=2) · [Send to Slack](presserclips://clip?v=hKmbxaNieyU&t=136&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=hKmbxaNieyU&t=64&q=2) · [Send to Slack](presserclips://clip?v=hKmbxaNieyU&t=64&q=2&slack=1)</small>
+
+**3. Brayden Burries — "Our defense helps our offense, getting out in transition, just flowing." — Brayden Burries on the team's defensive focus and transition offense** [01:42](https://www.youtube.com/watch?v=hKmbxaNieyU&t=102s)
+
+Brayden Burries: "That is what we are trying to emphasize right now, just defense, being in the shifts, helping each other one-on-one, guarding your yard. Our defense helps our offense, getting out in transition, just flowing. So we get stops on defense, then that helps us on offense. Now we are feeling good, trying to build on stops and keep going."
+
+[https://www.youtube.com/watch?v=hKmbxaNieyU&t=102s](https://www.youtube.com/watch?v=hKmbxaNieyU&t=102s)
+
+<small>[Clip it](presserclips://clip?v=hKmbxaNieyU&t=102&q=3) · [Send to Slack](presserclips://clip?v=hKmbxaNieyU&t=102&q=3&slack=1)</small>
+
+**4. Brayden Burries — "I think we have to take care of the ball better." — Brayden Burries on the need to improve ball security** [02:17](https://www.youtube.com/watch?v=hKmbxaNieyU&t=137s)
+
+Brayden Burries: "I think we have to take care of the ball better, especially me. I had two costly turnovers out there. Just taking care of the ball, maybe get more offensive rebounds. I do not think I got some, not as much as I wanted to get. So those two things right there, and I feel like we are right there. If we get more shot attempts than them, then we should be good."
+
+[https://www.youtube.com/watch?v=hKmbxaNieyU&t=137s](https://www.youtube.com/watch?v=hKmbxaNieyU&t=137s)
+
+<small>[Clip it](presserclips://clip?v=hKmbxaNieyU&t=137&q=4) · [Send to Slack](presserclips://clip?v=hKmbxaNieyU&t=137&q=4&slack=1)</small>
+
+---
+
+## Postgame Interviews | Dec. 29, 2026 | LA Clippers — *LA Clippers*
+
+Source: [https://www.youtube.com/watch?v=mlQRkOZnhnY](https://www.youtube.com/watch?v=mlQRkOZnhnY)
+
+_Speakers identified: Tyronn Lue, Kobe Brown, Amir Coffey_
+
+**1. Tyronn Lue — "we haven't really gotten used to that, but they were scoring because we were big" — Tyronn Lue on Clippers' struggles playing small ball with Zubac** [00:00](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=0s)
+
+Tyronn Lue: "I think on one got stagnant because we have **Ivica Zubac** here, playing small we haven't really gotten used to that, but they were scoring because we were big and they went small, had speed and shooting on the floor. And so we went small, we got stagnant offensively and then we couldn't get a stop."
+
+[https://www.youtube.com/watch?v=mlQRkOZnhnY&t=0s](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=0s)
+
+<small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=0&q=1) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=0&q=1&slack=1)</small>
+
+**2. Tyronn Lue — "the film sessions, working with Tim every single day to get him better" — Tyronn Lue on Kobe Brown's development and film study** [00:33](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=33s)
+
+Tyronn Lue: "I think so. I think the film sessions, working with **Tim Grgurich** every single day to get him better, and he's receptive to getting better as well. He's only continue to keep getting better. He's smart, he understands the game, he picks things up very quick."
+
+[https://www.youtube.com/watch?v=mlQRkOZnhnY&t=33s](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=33s)
+
+<small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=33&q=2) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=33&q=2&slack=1)</small>
+
+**3. Tyronn Lue — "defensively be able to switch one through five but also being to block shots as well" — Tyronn Lue on Kobe Brown's versatility and defensive growth** [01:10](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=70s)
+
+Tyronn Lue: "His ability to push the ball in transition when he gets a rebound, ability to attack the basket, he's a great cutter, and then defensively be able to switch one through five but also being to block shots as well. He's just getting better and better, every chance he gets to play, he's getting better and better, so it's good to see our young guys getting that growth."
+
+[https://www.youtube.com/watch?v=mlQRkOZnhnY&t=70s](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=70s)
+
+<small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=70&q=3) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=70&q=3&slack=1)</small>
+
+**4. Kobe Brown — "I just let the game come to me, had some open looks, they went down" — Kobe Brown on his offensive rhythm and finding open looks** [01:55](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=115s)
+
+Kobe Brown: "I just let the game come to me, had some open looks, they went down and I kind of got my rhythm. Especially in the first half, I think offensively we were moving the ball really well and finding open man and that puts stress on the defense to get in rotations."
+
+[https://www.youtube.com/watch?v=mlQRkOZnhnY&t=115s](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=115s)
+
+<small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=115&q=4) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=115&q=4&slack=1)</small>
+
+**5. Kobe Brown — "I feel comfortable shooting that three, and I usually don't know how deep I am" — Kobe Brown on his confidence shooting from deep** [02:26](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=146s)
+
+Kobe Brown: "I think it's just me kind of playing free and confident. I did that a lot last year and when someone comes to set me a screen and they back off or switch, I feel comfortable shooting that three, and I usually don't know how deep I am, but I'm comfortable shooting it."
+
+[https://www.youtube.com/watch?v=mlQRkOZnhnY&t=146s](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=146s)
+
+<small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=146&q=5) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=146&q=5&slack=1)</small>
+
+**6. Kobe Brown — "we got stagnant super early in the fourth quarter, probably when there's like eight or nine minutes left" — Kobe Brown on Clippers' late-game offensive stagnation** [02:52](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=172s)
+
+Kobe Brown: "For us, I just think we got to keep the ball moving. In the fourth quarter, I think we got stagnant super early in the fourth quarter, probably when there's like eight or nine minutes left and just kind of went into iso ball. It just puts a lot of stress on those players like **Amir Coffey**. I feel like every time Amir gets the ball, I feel like he's going to score, but when we're doing that for eight minutes, it's going to be hard on him."
+
+[https://www.youtube.com/watch?v=mlQRkOZnhnY&t=172s](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=172s)
+
+<small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=172&q=6) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=172&q=6&slack=1)</small>
+
+**7. Amir Coffey — "I feel like mostly the game we did a good job of just working together" — Amir Coffey on team chemistry and playing to strengths** [04:18](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=258s)
+
+Amir Coffey: "I feel like mostly the game we did a good job of just working together to get each other good shots, just playing to our strengths and playing as a team."
+
+[https://www.youtube.com/watch?v=mlQRkOZnhnY&t=258s](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=258s)
+
+<small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=258&q=7) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=258&q=7&slack=1)</small>
+
+**8. Amir Coffey — "getting more opportunities, more chances to be out there and playing with my teammates" — Amir Coffey on his increased role and confidence** [04:37](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=277s)
+
+Amir Coffey: "Getting more opportunities, more chances to be out there and playing with my teammates is just giving me more confidence, and every time I step out there I just feel more comfortable to be myself and my coaches and teammates encourage me to do so, so it's really good."
+
+[https://www.youtube.com/watch?v=mlQRkOZnhnY&t=277s](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=277s)
+
+<small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=277&q=8) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=277&q=8&slack=1)</small>
+
+**9. Amir Coffey — "of course flashbacks of Cincinnati a little bit, that's kind of what I did last year" — Amir Coffey on his reverse dunk and past experiences** [05:05](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=305s)
+
+Amir Coffey: "Of course flashbacks of Cincinnati a little bit, that's kind of what I did last year and what the team asked for me to do and it felt good to be able to impact the game in a positive way for a little bit."
+
+[https://www.youtube.com/watch?v=mlQRkOZnhnY&t=305s](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=305s)
+
+<small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=305&q=9) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=305&q=9&slack=1)</small>
+
+**10. Amir Coffey — "Kobe is a super talented young player, we're both still learning new to the league" — Amir Coffey on his growing chemistry with Kobe Brown** [05:27](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=327s)
+
+Amir Coffey: "It's been good. Kobe is a super talented young player, we're both still learning new to the league and I feel like it's important for us to encourage each other and to boost each other's confidence. I was telling him great shot when he made a clutch shot at the end of the game and I feel like rooting for each other is really important."
+
+[https://www.youtube.com/watch?v=mlQRkOZnhnY&t=327s](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=327s)
+
+<small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=327&q=10) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=327&q=10&slack=1)</small>
+
+---
+
+## Dusty May On Cooper Flagg’s Injury Update And Triple-Double | Mavericks Postgame — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=qdjtLR3_lyw](https://www.youtube.com/watch?v=qdjtLR3_lyw)
+
+_Speakers identified: Dusty May_
+
+**1. Dusty May — "X-rays came back negative. X-rays came back negative, so we'll see what as time goes by." — Cooper Flagg's injury status following the game** [00:47](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=47s)
+
+Dusty May: "X-rays came back negative. X-rays came back negative, so we'll see what as time goes by."
+
+[https://www.youtube.com/watch?v=qdjtLR3_lyw&t=47s](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=47s)
+
+**2. Dusty May — "making threes, especially pocket threes, it just gives us another dimension out of the pick and roll." — Cooper Flagg's impact on the team's offensive spacing** [01:06](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=66s)
+
+Dusty May: "In the first half, at least making threes, especially pocket threes, it just gives us another dimension out of the pick and roll. We didn't finish well on the short or long rolls tonight. It was an uncharacteristic night for us in that regard. We didn't finish and convert and make life easier on Cooper, but in return we didn't make the threes which gave him a little bit more space."
+
+[https://www.youtube.com/watch?v=qdjtLR3_lyw&t=66s](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=66s)
+
+**3. Dusty May — "It was a group effort. He missed some shots that he typically makes, but overall, at their place in Game 1, he made the threes." — Defensive strategy used to contain Giannis Antetokounmpo** [01:52](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=112s)
+
+Dusty May: "It was a group effort. He missed some shots that he typically makes, but overall, at their place in Game 1, he made the threes and that was something that we went into that we would have to live with. I thought we built a wall on and we closed out. We didn't allow him to throw direct passes out of the double teams and out of the traffic and that's just a credit to our guys, their hand activity, their anticipation and just reading the game."
+
+[https://www.youtube.com/watch?v=qdjtLR3_lyw&t=112s](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=112s)
+
+**4. Dusty May — "It's been brewing. We need him to be more aggressive offensively. He's such a connector and a smart player." — Factors contributing to the bench's strong performance** [02:40](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=160s)
+
+Dusty May: "It's been brewing. We need him to be more aggressive offensively. He's such a connector and a smart player where he can do a little bit of everything. We want him to shoot more threes. He got six off tonight. We want him to get his three-point volume up, but overall he's just playing really sound. He's rebounding well and I thought he was really close to having a couple more baskets off the tip-ins that just didn't drop for him."
+
+[https://www.youtube.com/watch?v=qdjtLR3_lyw&t=160s](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=160s)
+
+**5. Dusty May — "It seems like every game, someone different, two or three, four guys play really, really well." — Team's ability to rely on different players each night** [03:44](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=224s)
+
+Dusty May: "It seems like every game, someone different, two or three, four guys play really, really well. And then the guys that maybe started or maybe, you know, tonight Caleb didn't have one of his better scoring games, he was sound in other areas, but it just seems like each night the guys, they step up to whatever needs to happen, whether it's the shooting, whether it's the offensive rebounding, but they just they sense what the game needs and go make it happen."
+
+[https://www.youtube.com/watch?v=qdjtLR3_lyw&t=224s](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=224s)
+
+**6. Dusty May — "He doesn't have a ceiling. When you see how many ways he impacts the game, especially now with this rebounding." — Evaluating the ceiling of the team's star player** [04:53](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=293s)
+
+Dusty May: "He doesn't have a ceiling. When you see how many ways he impacts the game, especially now with this rebounding, with his anticipation defensively, making plays off the ball. And there were times in the first half when he and Zach and Tyrese and those guys were flying around, it looked like we had six players at times just because of their activity and how they were covering for each other and flying around. And that's disruptive whenever you have six, nine guys doing it."
+
+[https://www.youtube.com/watch?v=qdjtLR3_lyw&t=293s](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=293s)
+
+**7. Dusty May — "I think it's simplified his decision-making where he can see what's going on in front of him." — Strategic development of the team's offensive playmaking** [05:34](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=334s)
+
+Dusty May: "I think it's simplified his decision-making where he can see what's going on in front of him. You saw tonight, he scored cutting behind the defense, he found the seam in the zone. I think he's never really been a straight back-to-the-basket hub player like some guys do growing up. He was in the dunker a lot just playing off of penetration, off of the lobs, but I think just him being able to see the floor and see the cutting lanes and play off of and play off of these guys has allowed him to, I think just make better decisions and have a clear picture what he needs to do."
+
+[https://www.youtube.com/watch?v=qdjtLR3_lyw&t=334s](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=334s)
+
+**8. Dusty May — "We definitely have to continue to shore up our defensive rebounding. When we are playing well, causing steals." — Areas for team improvement heading into the next season** [06:32](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=392s)
+
+Dusty May: "We definitely have to continue to shore up our defensive rebounding. When we are playing well, causing steals, sometimes we get a little bit loose in transition and reckless. I love the aggressiveness and the spirit that we're playing with, but there's times whenever we've got to take a quick scan and realize there's four defenders back and just let the play develop. I think that will help us be three or four possessions better a game."
+
+[https://www.youtube.com/watch?v=qdjtLR3_lyw&t=392s](https://www.youtube.com/watch?v=qdjtLR3_lyw&t=392s)
 
 ---
 
@@ -666,60 +932,52 @@ Quin Snyder: "He's such a perfectionist, and to be able to get to the next play 
 
 Source: [https://www.youtube.com/watch?v=yUuWGDd7O4Y](https://www.youtube.com/watch?v=yUuWGDd7O4Y)
 
-_Speakers identified: VJ Edgecombe_
+_Speakers identified: VJ Edgecombe, Unidentified speaker_
 
-**1. VJ Edgecombe — "I feel like that's a new challenge, being a primary scorer at this level." — VJ Edgecombe on adjusting to his role as a primary scorer** [00:00](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=0s)
+**1. VJ Edgecombe — "I feel like that's a big adjustment, but I feel like I'm ready to be a primary scorer." — VJ Edgecombe on adjusting to being a primary scorer** [00:00](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=0s)
 
-VJ Edgecombe: "I feel like that's a new challenge, being a primary scorer at this level. I'm just trying to make sure everyone on my team is going. I'm just trying to make sure everyone on my team is going, and I'm just trying to make sure everyone on my team is going."
+VJ Edgecombe: "I feel like that's a big adjustment, but I feel like I'm ready to be a primary scorer. I feel like it's a big responsibility, but that's what I need to be for this team. I'm just trying to make sure everyone on my team is going. I'm just trying to make sure everyone is going."
 
 [https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=0s](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=0s)
 
 <small>[Clip it](presserclips://clip?v=yUuWGDd7O4Y&t=0&q=1) · [Send to Slack](presserclips://clip?v=yUuWGDd7O4Y&t=0&q=1&slack=1)</small>
 
-**2. VJ Edgecombe — "Health is the most important thing, and you need everyone just out there." — VJ Edgecombe on prioritizing team health and player availability** [00:43](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=43s)
+**2. VJ Edgecombe — "Obviously, health is the most important thing." — VJ Edgecombe on team chemistry and health** [00:43](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=43s)
 
-VJ Edgecombe: "Health is the most important thing, and you need everyone just out there. You know, one leg or whatever, I'm not at 100%, just to be there for my teammates. It's important that they're healthy. It is 100%, but we're just steady progressing and trying to make sure every day that we get better somehow."
+VJ Edgecombe: "Obviously, health is the most important thing. And you never want anybody just going down there, you know, on one leg or whatever. I want 100%. Just to be able to help the others. It's important that they're healthy. It is like I said 100%, but we're just steady progressing and trying to make sure every day that we get better somehow."
 
 [https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=43s](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=43s)
 
 <small>[Clip it](presserclips://clip?v=yUuWGDd7O4Y&t=43&q=2) · [Send to Slack](presserclips://clip?v=yUuWGDd7O4Y&t=43&q=2&slack=1)</small>
 
-**3. VJ Edgecombe — "I feel like that goes a long way, especially with the team." — VJ Edgecombe on the importance of natural team bonding** [01:31](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=91s)
+**3. VJ Edgecombe — "Film is just natural bonding, and I feel like that goes a long way." — VJ Edgecombe on the importance of natural team bonding** [01:31](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=91s)
 
-VJ Edgecombe: "Film is just natural bonding. I feel like that goes a long way, especially with the team. You're going to have a group of guys that are like brothers inside each other, and that's important in the chemistry. So, I say just natural bonding, having regular conversations, just trying to build that trust and stuff like that."
+VJ Edgecombe: "Film is just natural bonding, and I feel like that goes a long way. We have a group of guys that are like brothers to each other, and that's important in the chemistry. So I say just natural bonding, having regular conversations, just trying to build, just build that trust and stuff like that."
 
 [https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=91s](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=91s)
 
 <small>[Clip it](presserclips://clip?v=yUuWGDd7O4Y&t=91&q=3) · [Send to Slack](presserclips://clip?v=yUuWGDd7O4Y&t=91&q=3&slack=1)</small>
 
-**4. VJ Edgecombe — "There's a lot of ups and downs, man. We play well with stretch and we play nasty." — VJ Edgecombe on the 76ers' recent offensive inconsistency** [02:00](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=120s)
+**4. VJ Edgecombe — "It's a lot of ups and downs, man." — VJ Edgecombe on the team's recent offensive inconsistency** [02:00](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=120s)
 
-VJ Edgecombe: "There's a lot of ups and downs, man. We play well with stretch and we play nasty, and we're just trying to make sure that we don't have those stretches too often. We're trying to make sure that we can go games without having stretches where we look super bad, and we're just trying to make sure just to get better, bro."
+VJ Edgecombe: "It's a lot of ups and downs, man. We play well with stretch, and then we have a stretch where we play nasty. And we're just trying to make sure that we don't have those stretches as often. We're trying to make sure that we can go games without having stretches where we just look super bad."
 
 [https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=120s](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=120s)
 
 <small>[Clip it](presserclips://clip?v=yUuWGDd7O4Y&t=120&q=4) · [Send to Slack](presserclips://clip?v=yUuWGDd7O4Y&t=120&q=4&slack=1)</small>
 
-**5. VJ Edgecombe — "It's tough every night. It's a lot of games and we just got to make sure." — VJ Edgecombe on the difficulty of winning in the NBA** [03:01](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=181s)
+**5. VJ Edgecombe — "It's tough every night. It's a lot of games." — VJ Edgecombe on the difficulty of winning in the NBA** [03:01](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=181s)
 
-VJ Edgecombe: "We know that stretch we had wasn't us. It's tough every night. It's a lot of games and we just got to make sure that we can, you know, put a bunch of games together where there's not a bit. We all want to win, that's our main goal."
+VJ Edgecombe: "We know that stretch we had wasn't us. We know that obviously it wasn't Sixers basketball. We know that there's going to be every night, we know every night that we're going to have to play hard. It's tough every night. It's a lot of games. It's a lot of games, and I say we just got to make sure that, you know, we can put a bunch of games together where there's not a bit."
 
 [https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=181s](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=181s)
 
 <small>[Clip it](presserclips://clip?v=yUuWGDd7O4Y&t=181&q=5) · [Send to Slack](presserclips://clip?v=yUuWGDd7O4Y&t=181&q=5&slack=1)</small>
 
-**6. VJ Edgecombe — "That can really diminish your confidence and stuff like that, but we try not to let that happen." — VJ Edgecombe on maintaining confidence during losing stretches** [04:01](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=241s)
+**6. VJ Edgecombe — "If I can get a few buckets, I'm all for it." — VJ Edgecombe on his responsibility to provide scoring** [04:40](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=280s)
 
-VJ Edgecombe: "We had a stretch where we lost, what, six out of eight or something? That's tough. That can really diminish your confidence and stuff like that, but we try not to let that happen. The past few games, I feel like we kind of just been better, and then we just still have a lot of things to clean up."
-
-[https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=241s](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=241s)
-
-<small>[Clip it](presserclips://clip?v=yUuWGDd7O4Y&t=241&q=6) · [Send to Slack](presserclips://clip?v=yUuWGDd7O4Y&t=241&q=6&slack=1)</small>
-
-**7. VJ Edgecombe — "I feel like if I can get a few buckets, I'm all for it." — VJ Edgecombe on his responsibility to provide pace and scoring** [04:40](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=280s)
-
-VJ Edgecombe: "I learned that's where I'm more, that's where I can obviously strive. That's where it's going to be easy baskets. Obviously, most of us won't have to run back, and I feel like that's where I can get a few buckets. If I can get a few buckets, I'm all for it, and I say it's just going to help our team when we're playing with pace, playing more faster, and we also just able to just get out and run. It kind of changes the game."
+VJ Edgecombe: "I learned that's where I'm more, that's where I can obviously strive. That's where it's going to be easy baskets. Obviously, most of us won't have to run back, and you know, and I feel like that's where I can get a few buckets. If I can get a few buckets, I'm all for it. And I say it's just going to help our team when we're playing with pace, playing more faster."
 
 [https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=280s](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=280s)
 
-<small>[Clip it](presserclips://clip?v=yUuWGDd7O4Y&t=280&q=7) · [Send to Slack](presserclips://clip?v=yUuWGDd7O4Y&t=280&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=yUuWGDd7O4Y&t=280&q=6) · [Send to Slack](presserclips://clip?v=yUuWGDd7O4Y&t=280&q=6&slack=1)</small>

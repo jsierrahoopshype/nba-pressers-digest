@@ -7,18 +7,18 @@
     {
       "rank": 1,
       "speaker": "Brayden Burries",
-      "timestamp": "00:00",
-      "summary_phrase": "Brayden Burries on the team's defensive focus and transition play",
+      "timestamp": "00:13",
+      "summary_phrase": "Brayden Burries on the challenge of defending a hot opponent",
       "names_mentioned": [],
-      "excerpt": "Our defense helps our offense, getting out in transition, just flowing.",
-      "quote": "That's what we're trying to emphasize right now, just defense, being in a shift, helping each other one-on-one, guarding your yard. And then from there, our defense helps our offense, getting out in transition, just flowing. So we stop, get stops on defense, then that helps us on offense, and now we're feeling good, now we're trying to build, build on stops and keep going.",
+      "excerpt": "Every time we got to the single digit, he just hit a big-time shot or made a big-time play.",
+      "quote": "Every time we got to the single digit, he just hit a big-time shot or made a big-time play. That is how the whole second half went. It felt like we double-teamed him or he got to his spots and just made contested shots. Some of them were contested, but he is just making tough shots, and that is what good players do, so credit to him.",
       "text_blocks": [],
-      "start_seconds": 0,
-      "end_seconds": 25,
+      "start_seconds": 13,
+      "end_seconds": 39,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Brayden Burries says the Bucks are focusing on defensive shifts and guarding their yard to spark their transition offense.",
+      "social_post": "Brayden Burries on the opponent's performance tonight: Every time we got to single digits he just hit a big time shot or made a big time play. That is how the whole second half went.",
       "team": "Milwaukee Bucks",
       "structured": {
         "speaker_role": "player",
@@ -27,7 +27,7 @@
           "MIL"
         ],
         "topics": [],
-        "context": "Brayden Burries discusses the team's current emphasis on defensive intensity and transition play during his postgame media availability.",
+        "context": "Brayden Burries discusses the difficulty of defending an opposing player who made several contested shots during the second half.",
         "best": false,
         "prompt": "47544341"
       }
@@ -35,18 +35,18 @@
     {
       "rank": 2,
       "speaker": "Brayden Burries",
-      "timestamp": "02:16",
-      "summary_phrase": "Brayden Burries on the need to improve ball security and rebounding",
+      "timestamp": "01:04",
+      "summary_phrase": "Brayden Burries on the team's slow start and defensive struggles",
       "names_mentioned": [],
-      "excerpt": "I think I got to take care of the ball better, especially me.",
-      "quote": "I think I got to take care of the ball better, especially me. I had like two costly turnovers out there. But yeah, just taking care of the ball, maybe get more offensive rebounds, you know, I don't think I got some, so not as much as I wanted to get. So those two things right there and then I feel like we're right there. If we get more shot attempts than them, then we should be good.",
+      "excerpt": "We came out flat and they went on their run.",
+      "quote": "We had a slow start and came out flat. They went on their run and he called a timeout. From there, we were pushing back and fighting back, but it just was not enough.",
       "text_blocks": [],
-      "start_seconds": 136,
-      "end_seconds": 165,
+      "start_seconds": 64,
+      "end_seconds": 77,
       "speaker_confidence": "named",
-      "news_score": 5,
+      "news_score": 3,
       "social_score": 2,
-      "social_post": "Brayden Burries admits he needs to improve his ball security after two costly turnovers and wants to be more active on the offensive glass.",
+      "social_post": "Brayden Burries on the slow start against the opponent: We had a slow start and came out flat. They went on their run and he called a timeout. From there we were pushing back and fighting back but it just was not enough.",
       "team": "Milwaukee Bucks",
       "structured": {
         "speaker_role": "player",
@@ -55,7 +55,63 @@
           "MIL"
         ],
         "topics": [],
-        "context": "Brayden Burries reflects on his individual performance and the team's need to improve ball security and rebounding after the game.",
+        "context": "Brayden Burries reflects on the team's slow start and their inability to overcome the deficit despite fighting back.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Brayden Burries",
+      "timestamp": "01:42",
+      "summary_phrase": "Brayden Burries on the team's defensive focus and transition offense",
+      "names_mentioned": [],
+      "excerpt": "Our defense helps our offense, getting out in transition, just flowing.",
+      "quote": "That is what we are trying to emphasize right now, just defense, being in the shifts, helping each other one-on-one, guarding your yard. Our defense helps our offense, getting out in transition, just flowing. So we get stops on defense, then that helps us on offense. Now we are feeling good, trying to build on stops and keep going.",
+      "text_blocks": [],
+      "start_seconds": 102,
+      "end_seconds": 125,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Brayden Burries on the team defensive focus: That is what we are trying to emphasize right now just defense being in the shifts helping each other one on one guarding your yard. Our defense helps our offense.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Brayden Burries explains the team's current emphasis on defensive intensity and how it fuels their transition offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Brayden Burries",
+      "timestamp": "02:17",
+      "summary_phrase": "Brayden Burries on the need to improve ball security",
+      "names_mentioned": [],
+      "excerpt": "I think we have to take care of the ball better.",
+      "quote": "I think we have to take care of the ball better, especially me. I had two costly turnovers out there. Just taking care of the ball, maybe get more offensive rebounds. I do not think I got some, not as much as I wanted to get. So those two things right there, and I feel like we are right there. If we get more shot attempts than them, then we should be good.",
+      "text_blocks": [],
+      "start_seconds": 137,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Brayden Burries on the need to improve ball security: I think we have to take care of the ball better especially me. I had two costly turnovers out there. If we get more shot attempts than them then we should be good.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Brayden Burries identifies ball security and rebounding as key areas for improvement following the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -71,7 +127,7 @@
   "channel_team": "Milwaukee Bucks",
   "published": "2026-12-30T04:15:33Z",
   "duration_seconds": 165,
-  "processed_at": "2026-12-30T04:28:11Z",
+  "processed_at": "2026-12-30T04:52:17Z",
   "run_id": "2026-12-30-overnight",
   "is_one_off": false
 }

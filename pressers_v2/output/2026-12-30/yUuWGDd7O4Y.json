@@ -1,24 +1,25 @@
 {
   "video_title": "Philadelphia 76ers Practice Media Availability 🎙️ | VJ Edgecombe | 12.29.26",
   "speakers_seen": [
-    "VJ Edgecombe"
+    "VJ Edgecombe",
+    "Unidentified speaker"
   ],
   "quotes": [
     {
       "rank": 1,
       "speaker": "VJ Edgecombe",
       "timestamp": "00:00",
-      "summary_phrase": "VJ Edgecombe on adjusting to his role as a primary scorer",
+      "summary_phrase": "VJ Edgecombe on adjusting to being a primary scorer",
       "names_mentioned": [],
-      "excerpt": "I feel like that's a new challenge, being a primary scorer at this level.",
-      "quote": "I feel like that's a new challenge, being a primary scorer at this level. I'm just trying to make sure everyone on my team is going. I'm just trying to make sure everyone on my team is going, and I'm just trying to make sure everyone on my team is going.",
+      "excerpt": "I feel like that's a big adjustment, but I feel like I'm ready to be a primary scorer.",
+      "quote": "I feel like that's a big adjustment, but I feel like I'm ready to be a primary scorer. I feel like it's a big responsibility, but that's what I need to be for this team. I'm just trying to make sure everyone on my team is going. I'm just trying to make sure everyone is going.",
       "text_blocks": [],
       "start_seconds": 0,
-      "end_seconds": 20,
+      "end_seconds": 22,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "VJ Edgecombe on his transition to a primary scoring role in the NBA: I feel like that is a new challenge. I am just trying to make sure everyone on my team is going.",
+      "social_post": "VJ Edgecombe says he is ready to embrace the responsibility of being a primary scorer for the Sixers and is focused on making sure everyone on the team is involved.",
       "team": "Philadelphia 76ers",
       "structured": {
         "speaker_role": "player",
@@ -27,7 +28,7 @@
           "PHI"
         ],
         "topics": [],
-        "context": "VJ Edgecombe discusses the challenges of transitioning into a primary scoring role for the 76ers.",
+        "context": "VJ Edgecombe discusses his transition into the role of a primary scorer for the Philadelphia 76ers.",
         "best": false,
         "prompt": "47544341"
       }
@@ -36,17 +37,17 @@
       "rank": 2,
       "speaker": "VJ Edgecombe",
       "timestamp": "00:43",
-      "summary_phrase": "VJ Edgecombe on prioritizing team health and player availability",
+      "summary_phrase": "VJ Edgecombe on team chemistry and health",
       "names_mentioned": [],
-      "excerpt": "Health is the most important thing, and you need everyone just out there.",
-      "quote": "Health is the most important thing, and you need everyone just out there. You know, one leg or whatever, I'm not at 100%, just to be there for my teammates. It's important that they're healthy. It is 100%, but we're just steady progressing and trying to make sure every day that we get better somehow.",
+      "excerpt": "Obviously, health is the most important thing.",
+      "quote": "Obviously, health is the most important thing. And you never want anybody just going down there, you know, on one leg or whatever. I want 100%. Just to be able to help the others. It's important that they're healthy. It is like I said 100%, but we're just steady progressing and trying to make sure every day that we get better somehow.",
       "text_blocks": [],
       "start_seconds": 43,
-      "end_seconds": 64,
+      "end_seconds": 67,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 3,
-      "social_post": "VJ Edgecombe emphasizes the importance of health and availability for the Sixers: Health is the most important thing and you need everyone out there. We are just steady progressing and trying to get better every day.",
+      "social_score": 2,
+      "social_post": "VJ Edgecombe emphasizes that team health is the top priority as the Sixers continue to progress and work on getting better every day.",
       "team": "Philadelphia 76ers",
       "structured": {
         "speaker_role": "player",
@@ -57,7 +58,7 @@
         "topics": [
           "injuries"
         ],
-        "context": "VJ Edgecombe emphasizes the importance of player health and availability for the team.",
+        "context": "VJ Edgecombe emphasizes the importance of team health and steady progression during practice media availability.",
         "best": false,
         "prompt": "47544341"
       }
@@ -68,15 +69,15 @@
       "timestamp": "01:31",
       "summary_phrase": "VJ Edgecombe on the importance of natural team bonding",
       "names_mentioned": [],
-      "excerpt": "I feel like that goes a long way, especially with the team.",
-      "quote": "Film is just natural bonding. I feel like that goes a long way, especially with the team. You're going to have a group of guys that are like brothers inside each other, and that's important in the chemistry. So, I say just natural bonding, having regular conversations, just trying to build that trust and stuff like that.",
+      "excerpt": "Film is just natural bonding, and I feel like that goes a long way.",
+      "quote": "Film is just natural bonding, and I feel like that goes a long way. We have a group of guys that are like brothers to each other, and that's important in the chemistry. So I say just natural bonding, having regular conversations, just trying to build, just build that trust and stuff like that.",
       "text_blocks": [],
       "start_seconds": 91,
-      "end_seconds": 113,
+      "end_seconds": 112,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 3,
-      "social_post": "VJ Edgecombe says natural bonding and regular conversations are the keys to building trust and chemistry within the Sixers locker room.",
+      "social_post": "VJ Edgecombe credits natural bonding and film sessions for the growing chemistry among the Sixers roster.",
       "team": "Philadelphia 76ers",
       "structured": {
         "speaker_role": "player",
@@ -87,7 +88,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "VJ Edgecombe explains how watching film and having regular conversations helps build team chemistry.",
+        "context": "VJ Edgecombe explains how film study and natural bonding help build trust and chemistry among his teammates.",
         "best": false,
         "prompt": "47544341"
       }
@@ -96,17 +97,17 @@
       "rank": 4,
       "speaker": "VJ Edgecombe",
       "timestamp": "02:00",
-      "summary_phrase": "VJ Edgecombe on the 76ers' recent offensive inconsistency",
+      "summary_phrase": "VJ Edgecombe on the team's recent offensive inconsistency",
       "names_mentioned": [],
-      "excerpt": "There's a lot of ups and downs, man. We play well with stretch and we play nasty.",
-      "quote": "There's a lot of ups and downs, man. We play well with stretch and we play nasty, and we're just trying to make sure that we don't have those stretches too often. We're trying to make sure that we can go games without having stretches where we look super bad, and we're just trying to make sure just to get better, bro.",
+      "excerpt": "It's a lot of ups and downs, man.",
+      "quote": "It's a lot of ups and downs, man. We play well with stretch, and then we have a stretch where we play nasty. And we're just trying to make sure that we don't have those stretches as often. We're trying to make sure that we can go games without having stretches where we just look super bad.",
       "text_blocks": [],
       "start_seconds": 120,
-      "end_seconds": 144,
+      "end_seconds": 142,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 3,
-      "social_post": "VJ Edgecombe on the Sixers recent offensive inconsistency: We play well in stretches and we play nasty. We are trying to make sure we do not have those stretches where we look super bad too often.",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "VJ Edgecombe on the Sixers offensive inconsistency: We have stretches where we play well and stretches where we look super bad. We are trying to make sure those bad stretches do not happen as often.",
       "team": "Philadelphia 76ers",
       "structured": {
         "speaker_role": "player",
@@ -115,7 +116,7 @@
           "PHI"
         ],
         "topics": [],
-        "context": "VJ Edgecombe addresses the team's recent offensive inconsistency and the need to avoid bad stretches.",
+        "context": "VJ Edgecombe addresses the team's recent offensive inconsistency and the need to avoid poor stretches during games.",
         "best": false,
         "prompt": "47544341"
       }
@@ -126,15 +127,15 @@
       "timestamp": "03:01",
       "summary_phrase": "VJ Edgecombe on the difficulty of winning in the NBA",
       "names_mentioned": [],
-      "excerpt": "It's tough every night. It's a lot of games and we just got to make sure.",
-      "quote": "We know that stretch we had wasn't us. It's tough every night. It's a lot of games and we just got to make sure that we can, you know, put a bunch of games together where there's not a bit. We all want to win, that's our main goal.",
+      "excerpt": "It's tough every night. It's a lot of games.",
+      "quote": "We know that stretch we had wasn't us. We know that obviously it wasn't Sixers basketball. We know that there's going to be every night, we know every night that we're going to have to play hard. It's tough every night. It's a lot of games. It's a lot of games, and I say we just got to make sure that, you know, we can put a bunch of games together where there's not a bit.",
       "text_blocks": [],
       "start_seconds": 181,
-      "end_seconds": 200,
+      "end_seconds": 210,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "VJ Edgecombe on the grind of the NBA season: It is tough every night. There are a lot of games and we just have to make sure we can put a bunch of games together. We all want to win, that is our main goal.",
+      "social_post": "VJ Edgecombe says the Sixers recent struggles were not representative of their identity and emphasizes the need for consistent effort every night.",
       "team": "Philadelphia 76ers",
       "structured": {
         "speaker_role": "player",
@@ -143,7 +144,7 @@
           "PHI"
         ],
         "topics": [],
-        "context": "VJ Edgecombe reflects on the difficulty of winning consistently in the NBA.",
+        "context": "VJ Edgecombe reflects on the difficulty of winning in the NBA and the need for consistent effort.",
         "best": false,
         "prompt": "47544341"
       }
@@ -151,46 +152,18 @@
     {
       "rank": 6,
       "speaker": "VJ Edgecombe",
-      "timestamp": "04:01",
-      "summary_phrase": "VJ Edgecombe on maintaining confidence during losing stretches",
-      "names_mentioned": [],
-      "excerpt": "That can really diminish your confidence and stuff like that, but we try not to let that happen.",
-      "quote": "We had a stretch where we lost, what, six out of eight or something? That's tough. That can really diminish your confidence and stuff like that, but we try not to let that happen. The past few games, I feel like we kind of just been better, and then we just still have a lot of things to clean up.",
-      "text_blocks": [],
-      "start_seconds": 241,
-      "end_seconds": 264,
-      "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "VJ Edgecombe on overcoming a recent losing streak: Losing six out of eight is tough and that can really diminish your confidence, but we try not to let that happen. We still have a lot of things to clean up.",
-      "team": "Philadelphia 76ers",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "PHI"
-        ],
-        "topics": [],
-        "context": "VJ Edgecombe discusses maintaining confidence during a difficult losing streak.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 7,
-      "speaker": "VJ Edgecombe",
       "timestamp": "04:40",
-      "summary_phrase": "VJ Edgecombe on his responsibility to provide pace and scoring",
+      "summary_phrase": "VJ Edgecombe on his responsibility to provide scoring",
       "names_mentioned": [],
-      "excerpt": "I feel like if I can get a few buckets, I'm all for it.",
-      "quote": "I learned that's where I'm more, that's where I can obviously strive. That's where it's going to be easy baskets. Obviously, most of us won't have to run back, and I feel like that's where I can get a few buckets. If I can get a few buckets, I'm all for it, and I say it's just going to help our team when we're playing with pace, playing more faster, and we also just able to just get out and run. It kind of changes the game.",
+      "excerpt": "If I can get a few buckets, I'm all for it.",
+      "quote": "I learned that's where I'm more, that's where I can obviously strive. That's where it's going to be easy baskets. Obviously, most of us won't have to run back, and you know, and I feel like that's where I can get a few buckets. If I can get a few buckets, I'm all for it. And I say it's just going to help our team when we're playing with pace, playing more faster.",
       "text_blocks": [],
       "start_seconds": 280,
-      "end_seconds": 313,
+      "end_seconds": 308,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 3,
-      "social_post": "VJ Edgecombe says playing with pace is the key to his game: If I can get a few buckets in transition, I am all for it. It helps our team when we are playing faster and it changes the game.",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "VJ Edgecombe believes playing with more pace is key to the team success and his own ability to find easy baskets.",
       "team": "Philadelphia 76ers",
       "structured": {
         "speaker_role": "player",
@@ -199,7 +172,7 @@
           "PHI"
         ],
         "topics": [],
-        "context": "VJ Edgecombe explains how playing with pace and running the floor helps his scoring and the team.",
+        "context": "VJ Edgecombe discusses how playing with pace and transition helps him create easier scoring opportunities.",
         "best": false,
         "prompt": "47544341"
       }
@@ -215,7 +188,7 @@
   "channel_team": "Philadelphia 76ers",
   "published": "2026-12-30T04:03:49Z",
   "duration_seconds": 314,
-  "processed_at": "2026-12-30T04:28:16Z",
+  "processed_at": "2026-12-30T04:52:23Z",
   "run_id": "2026-12-30-overnight",
   "is_one_off": false
 }

@@ -1,0 +1,266 @@
+{
+  "video_title": "Cooper Flagg On His Right Arm And 39-Point Triple-Double | Mavericks Postgame",
+  "speakers_seen": [
+    "Cooper Flagg"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cooper Flagg",
+      "timestamp": "00:24",
+      "summary_phrase": "Cooper Flagg on his arm injury and next steps",
+      "names_mentioned": [],
+      "excerpt": "I think I dove into his foot. He was kind of running forward so we were going two different directions.",
+      "quote": "I remember just diving. I think I dove into his foot. He was kind of running forward so we were going two different directions and it hit my bicep. We will see. Obviously, the X-rays were good. We will take the right precautions and figure out what the next step is, but it should be okay.",
+      "text_blocks": [],
+      "start_seconds": 24,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "Cooper Flagg says his bicep should be okay after an injury scare during the game. He confirmed X-rays were good and the team will take the right precautions moving forward.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Cooper Flagg discusses his arm injury sustained during the game against the Mavericks and confirms that initial X-rays were negative.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cooper Flagg",
+      "timestamp": "01:18",
+      "summary_phrase": "Cooper Flagg on his 10th assist and Naji Marshall's shot",
+      "names_mentioned": [
+        "Naji Marshall"
+      ],
+      "excerpt": "Naji Marshall threw me the ball and obviously my right arm was kind of numb, limp.",
+      "quote": "Naji Marshall threw me the ball and obviously my right arm was kind of numb, limp, so I was like, I guess I have to just hold with my left hand. I was going to try and just go downhill with my left hand and take it to the rim, see what would happen. Obviously, I turned, dribbled, lost it, turned into a scrum, fell on it, got it again, and just was able to find Naji and shout out to Naji, he made an incredible shot and got me my 10th assist.",
+      "text_blocks": [],
+      "start_seconds": 78,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Cooper Flagg describes his 10th assist of the night, noting his right arm was numb and limp after a fall, forcing him to play through the pain to find Naji Marshall for the shot.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Naji Marshall"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cooper Flagg describes a play where he assisted Naji Marshall despite dealing with a numb arm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cooper Flagg",
+      "timestamp": "02:52",
+      "summary_phrase": "Cooper Flagg on the team's growth and staying connected",
+      "names_mentioned": [],
+      "excerpt": "I thought it was a great month for our team. I thought we got better all month long.",
+      "quote": "I thought it was a great month for our team. I thought we got better all month long. We stayed together, stayed connected, and learned a lot and we are going to continue to keep looking forward and trying to continue to grow and get better.",
+      "text_blocks": [],
+      "start_seconds": 172,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cooper Flagg reflects on the team's progress over the last month, saying they stayed connected and learned a lot as they continue to grow.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg reflects on the team's growth and chemistry over the past month.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cooper Flagg",
+      "timestamp": "03:12",
+      "summary_phrase": "Cooper Flagg on improving his decision-making and patience",
+      "names_mentioned": [],
+      "excerpt": "I think just continuing to be smart, smarter and smarter and realizing how teams are playing me.",
+      "quote": "I think just continuing to be smart, smarter and smarter and realizing how teams are playing me early on and taking the right shots, being patient, staying on two feet. I think just continuing to get smarter and helping use my gravity to help us get easy looks.",
+      "text_blocks": [],
+      "start_seconds": 192,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on his development: I am continuing to get smarter, realizing how teams are playing me early on, and using my gravity to help us get easy looks.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg explains his focus on improving his decision-making and patience on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cooper Flagg",
+      "timestamp": "03:43",
+      "summary_phrase": "Cooper Flagg on his old-school approach to winning plays",
+      "names_mentioned": [],
+      "excerpt": "Always trying to make as many winning plays and impact the game in a lot of ways.",
+      "quote": "Always trying to make as many winning plays and impact the game in a lot of ways and I thought I was able to do that tonight and something I have been able to do this season so far. So I am going to continue just doing that and playing my game and just trying to do as much as I can to help my team win.",
+      "text_blocks": [],
+      "start_seconds": 223,
+      "end_seconds": 249,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cooper Flagg says he is focused on making winning plays and impacting the game in as many ways as possible to help his team win.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg discusses his mindset regarding making winning plays to help his team succeed.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Cooper Flagg",
+      "timestamp": "04:26",
+      "summary_phrase": "Cooper Flagg on his chemistry with Santi Aldama",
+      "names_mentioned": [
+        "Santi Aldama"
+      ],
+      "excerpt": "Santi Aldama is going to be a guy that ever since he got out there with us.",
+      "quote": "Santi Aldama is going to be a guy that ever since he got out there with us, started the season, it has been great to learn to play with him just because he is so smart and he does a lot of winning things, a lot of little things that might not get noticed. It is fun to play with Santi, he is super smart, so I love playing with a guy like that.",
+      "text_blocks": [],
+      "start_seconds": 266,
+      "end_seconds": 294,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Cooper Flagg praises teammate Santi Aldama, calling him a smart player who does a lot of winning things and little things that might not get noticed.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Santi Aldama"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cooper Flagg praises the basketball IQ and winning habits of his teammate Santi Aldama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Cooper Flagg",
+      "timestamp": "05:15",
+      "summary_phrase": "Cooper Flagg on the team's defensive execution against Giannis Antetokounmpo",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "I thought we did a great job showing him the gaps.",
+      "quote": "I thought we did a great job showing him the gaps. I mean he has so much gravity and power getting to the rim, so I thought we just did a great job helping Rez, helping Gaf, helping Caleb, now that those guys and making sure Giannis did not get any easy looks downhill. I thought he really had to work for all of his stuff tonight, so I thought it was just a really good job kind of keeping him contained.",
+      "text_blocks": [],
+      "start_seconds": 315,
+      "end_seconds": 347,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on the defensive effort against Giannis Antetokounmpo: We did a great job showing him the gaps and making sure he did not get any easy looks downhill.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "DAL",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg explains the team's defensive strategy used to contain Giannis Antetokounmpo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Cooper Flagg",
+      "timestamp": "06:01",
+      "summary_phrase": "Cooper Flagg on how high-volume shooting opens up the offense",
+      "names_mentioned": [],
+      "excerpt": "Just stretching the defense out. It helps me, guys have to play me higher up.",
+      "quote": "Just stretching the defense out. It helps me, guys have to play me higher up and it gives me a little more makes it easier to get downhill and find guys. So just opening everything up, stretching out the court, playing higher and being able to get downhill more.",
+      "text_blocks": [],
+      "start_seconds": 361,
+      "end_seconds": 380,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cooper Flagg explains how high-volume shooting helps the offense by stretching the defense and making it easier for him to get downhill.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg describes how his high-volume shooting creates spacing and opportunities to drive to the rim.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "0VHjtBf9nCc",
+  "url": "https://www.youtube.com/watch?v=0VHjtBf9nCc",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-30T04:37:09Z",
+  "duration_seconds": 383,
+  "processed_at": "2026-12-30T04:52:11Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
