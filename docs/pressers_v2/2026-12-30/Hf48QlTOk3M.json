@@ -1,0 +1,196 @@
+{
+  "video_title": "Micah Nori Postgame Interview | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
+  "speakers_seen": [
+    "Micah Nori"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Nori",
+      "timestamp": "01:19",
+      "summary_phrase": "Damian Lillard's calming influence and impact on team performance",
+      "names_mentioned": [
+        "Damian Lillard"
+      ],
+      "excerpt": "He just also provides a calming influence, a swagger, another confidence.",
+      "quote": "I think it's a great question. I think it would probably be understated what he does. We talked about his impact on the floor and everybody gets back into normal rotations, normal minutes and you get 30 minutes of really good play obviously out of him and spacing and all this. But he just also provides a calming influence, a swagger, another confidence. We've said it since day one, especially when you're playing offense, the more decision makers you have, the more shot making you have, and it's a problem. When you have Damian Lillard to it, it's a big time calming influence.",
+      "text_blocks": [],
+      "start_seconds": 79,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Micah Nori says Damian Lillard provides a calming influence and swagger that makes the Blazers offense a problem for opponents. He notes that having more decision makers on the floor changes everything for their rotation.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Damian Lillard"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Micah Nori discusses the impact of Damian Lillard returning to the lineup after the Trail Blazers victory over the Brooklyn Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Nori",
+      "timestamp": "02:32",
+      "summary_phrase": "Anfernee Simons' efficiency and defensive engagement",
+      "names_mentioned": [
+        "Anfernee Simons",
+        "Julius Randle"
+      ],
+      "excerpt": "I thought he was super efficient. I thought that he played very under control.",
+      "quote": "I think that he played very under control and I thought that quite honestly, I think it started with his defense. I thought he was really engaged defensively on Julius Randle and did a good job there. Everybody has a rough patch at some point. He had a few games there and the really good ones don't have those extended periods of bad play and he's a really good one and he figured it out tonight.",
+      "text_blocks": [],
+      "start_seconds": 152,
+      "end_seconds": 181,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Micah Nori credits Anfernee Simons' bounce back performance to his defensive engagement on Julius Randle. Nori says the really good players do not have extended periods of bad play and Simons figured it out tonight.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anfernee Simons",
+          "Julius Randle"
+        ],
+        "teams": [
+          "POR",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Micah Nori praises Anfernee Simons for his defensive effort against Julius Randle following a recent stretch of poor play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Nori",
+      "timestamp": "03:34",
+      "summary_phrase": "Donovan Clingan's physical play and energy",
+      "names_mentioned": [
+        "Donovan Clingan"
+      ],
+      "excerpt": "That might have been the most powerful we've seen him play.",
+      "quote": "That might have been the most powerful we've seen him play. I mean the way he was throwing those dunks down, playing with that energy. For the most part, he always plays hard. This team was a lot more switching so the roles were open. We tried to create a little bit more space and put him out in the corner which another handler and spacer like Damian Lillard allows us to do. So he was able to catch and get himself downhill. So I think it's a couple things. Number one, moving him around in space. Also just the way that they were recovering it.",
+      "text_blocks": [],
+      "start_seconds": 214,
+      "end_seconds": 255,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Micah Nori says Donovan Clingan played with the most power he has seen from him yet. Nori credits the energy to moving Clingan around in space and utilizing his ability to get downhill.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Clingan",
+          "Damian Lillard"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori explains how Donovan Clingan's physical play and energy were utilized effectively against the Nets' defensive scheme.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Micah Nori",
+      "timestamp": "04:24",
+      "summary_phrase": "Gary Trent Jr.'s professionalism and defensive impact",
+      "names_mentioned": [
+        "Gary Trent Jr."
+      ],
+      "excerpt": "He's a pro, quite honestly, and we don't run a whole lot of crazy stuff.",
+      "quote": "He's a pro, quite honestly, and we don't run a whole lot of crazy stuff. I just felt that we needed somebody. The other thing too is the way they were playing defense, they were putting two on the ball and Gary is another guy that the fear of the ride is sometimes worse than the ride itself, meaning you're going to stay home on him. And then they have to, and then what that means is now when they put two on the ball, the guy that's got to decide between Gary or to that point even when they were small like Donovan Clingan and the crackdowns and all that, they were just afraid to leave.",
+      "text_blocks": [],
+      "start_seconds": 264,
+      "end_seconds": 309,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori praises Gary Trent Jr. for his professionalism and the gravity he provides on the floor. Nori notes that opponents are afraid to leave him, which opens up the floor when teams try to put two on the ball.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Gary Trent Jr.",
+          "Donovan Clingan"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses how Gary Trent Jr.'s presence on the floor impacted the Nets' defensive coverage during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Micah Nori",
+      "timestamp": "06:27",
+      "summary_phrase": "The impact of the starting lineup's net rating",
+      "names_mentioned": [
+        "Drew Eubanks",
+        "Julius Randle",
+        "Donovan Clingan",
+        "Damian Lillard",
+        "Anfernee Simons"
+      ],
+      "excerpt": "I think that those five, their net rating is as good as any five that there's been.",
+      "quote": "I think the way that the game started, the one where it really exemplified it to me was the first five minutes of the second quarter when that group of Drew Eubanks, Julius Randle, Donovan Clingan, Anfernee Simons, and Damian Lillard. You've got a mix of obviously really good defense and then a lot of floor spacing and that group right there allowed us to, I think, their net rating is as good as any five that there's been in the NBA. And so that to me, rather than just one play, it would just be able to get that group back out there.",
+      "text_blocks": [],
+      "start_seconds": 387,
+      "end_seconds": 427,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Micah Nori highlights the effectiveness of the lineup featuring Eubanks, Randle, Clingan, Simons, and Lillard, claiming their net rating is as good as any five-man group in the NBA.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Drew Eubanks",
+          "Julius Randle",
+          "Donovan Clingan",
+          "Anfernee Simons",
+          "Damian Lillard"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori highlights the effectiveness of a specific five-man lineup combination used during the second quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "Hf48QlTOk3M",
+  "url": "https://www.youtube.com/watch?v=Hf48QlTOk3M",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-30T06:45:23Z",
+  "duration_seconds": 521,
+  "processed_at": "2026-12-30T07:27:04Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}

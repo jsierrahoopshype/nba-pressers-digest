@@ -162,12 +162,6 @@
    "run_id": "2026-12-24-overnight",
    "slot_date": "2026-12-24"
   },
-  "3Xc0CJyTXZY": {
-   "at": "2026-12-16T06:59:12Z",
-   "quote": "obviously we keep our stuff in house but just supporting victor and he s dealing with some personal things and he gave us some great minutes and got wounded last game so nice that he can rest up a lit",
-   "run_id": "2026-12-16T0657Z-14utc",
-   "slot_date": "2026-12-15"
-  },
   "3gEZJyVToC0": {
    "at": "2026-12-29T09:20:19Z",
    "quote": "melo after a tough loss last night you guys needed to bounce back but how huge was the bench in the way you guys were able to get things going to start the ball game it was big for sure i mean we need",
@@ -475,12 +469,6 @@
    "run_id": "2026-12-21-overnight",
    "slot_date": "2026-12-21"
   },
-  "B0M6pHZbXms": {
-   "at": "2026-12-16T06:59:12Z",
-   "quote": "i thought they made the big plays at the end and we didn t pretty simple joel embiid had nine straight there kind of sealed it we didn t get good looks down at the end there they played great defense ",
-   "run_id": "2026-12-16T0657Z-14utc",
-   "slot_date": "2026-12-15"
-  },
   "B71lr5yF958": {
    "at": "2026-12-17T09:15:05Z",
    "quote": "great challenge the rockets heck of a team lot of great size physicality i felt our defense was pretty solid it is just the offense really hurt us getting a shot blocked they were leaking out against ",
@@ -740,12 +728,6 @@
    "quote": "that s a playoff team they are losing their mind because kawhi and scottie are out like that team is good bro they got depth they got a little bit of everything that s a good team they were supposed t",
    "run_id": "2026-12-21-overnight",
    "slot_date": "2026-12-21"
-  },
-  "GqTgzI7ynJk": {
-   "at": "2026-12-16T06:59:12Z",
-   "quote": "four teams could want anthony davis the washington wizards say he s not going anywhere for now jake fisher and mark stein of the stein line report that the hawks raptors and warriors are all intereste",
-   "run_id": "2026-12-16T0657Z-14utc",
-   "slot_date": "2026-12-15"
   },
   "Gt9tqj7xxhQ": {
    "at": "2026-12-28T09:12:28Z",
@@ -1268,12 +1250,6 @@
    "quote": "good team win",
    "run_id": "2026-12-28-overnight",
    "slot_date": "2026-12-28"
-  },
-  "T13yQh1o5_w": {
-   "at": "2026-12-16T06:59:12Z",
-   "quote": "i thought it was just really well execution in a lot of different phases tonight was just a really fun game because of the competitiveness required because there s just a lot of new with the combinati",
-   "run_id": "2026-12-16T0657Z-14utc",
-   "slot_date": "2026-12-15"
   },
   "TEHy-Q-9Exo": {
    "at": "2026-12-19T09:54:29Z",
@@ -2035,12 +2011,6 @@
    "run_id": "2026-12-24-overnight",
    "slot_date": "2026-12-24"
   },
-  "k3gFvaHwmGQ": {
-   "at": "2026-12-16T06:59:12Z",
-   "quote": "of course growing up with a father that played professionally and seeing how a lot of the young kids looked up to him now young kids are looking up to you what does that mean to you and what does it m",
-   "run_id": "2026-12-16T0657Z-14utc",
-   "slot_date": "2026-12-15"
-  },
   "k5_gHzvb0Nc": {
    "at": "2026-12-28T09:12:28Z",
    "quote": "coming off the christmas day game about midway through that first quarter you got dante divincenzo into the game as he s heading to the scorers table you kind of pull him aside for a moment what d you",
@@ -2124,12 +2094,6 @@
    "quote": "how much are you looking forward to this marquee matchup lakers at wolves tonight i cannot tell you how excited i am my colleagues and i were talking this morning and we believe minnesota has a real s",
    "run_id": "2026-12-17-overnight",
    "slot_date": "2026-12-17"
-  },
-  "m4azLMwhwcM": {
-   "at": "2026-12-16T06:59:12Z",
-   "quote": "so they offer us some solutions some situations over the game and we chose the right answer at the end it was like we had to figure it out throughout the game but we made the right choices this is one",
-   "run_id": "2026-12-16T0657Z-14utc",
-   "slot_date": "2026-12-15"
   },
   "mBR0bn4fpEI": {
    "at": "2026-12-17T09:15:05Z",
@@ -2834,6 +2798,22 @@
    "top_quote": "I think we got a good group of guys that care about the game, care about winning, want to play together. In this NBA, you're going to have some great ones, you're going to have some bad ones. You got to find the median and stay consistent, stay the course. You're not always going to like the way it feels, but sometimes that's just how it goes.",
    "video_id": "8U_ECn7Hv8A"
   },
+  "9ZVrody0Gys": {
+   "channel": "Portland Trail Blazers",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T07:27:15Z",
+   "run_id": "2026-12-30-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-30",
+   "speaker": "Damian Lillard",
+   "title": "Damian Lillard Postgame Interview | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
+   "top_quote": "The hardest part was not being out with an injury or something that would be limiting me from being able to play in the game, but the league taking precaution and stretching that and looking into every option which was in my best interest. But for me, it was frustrating with the time that it took, coming off a year where I have already sat a full season. I was anxious and ready to go, but like I said, I was happy to be back and happy that I was preparing as if I was still going to be playing the next day every day, so the moment that I was cleared to play, I was ready to play.",
+   "video_id": "9ZVrody0Gys"
+  },
   "AG8IcQWrPjI": {
    "channel": "San Antonio Spurs",
    "clip_count": 8,
@@ -2865,6 +2845,22 @@
    "title": "Shai Gilgeous-Alexander on Versatility | Postgame Media | December 29, 2026",
    "top_quote": "It really just starts from my mindset and just a free-flowing mentality. I just go out there playing, not trying to predict anything and just letting the game come to me. And when you have as many opportunities as I have, you step into it confidently, things can get rolling.",
    "video_id": "G70bhVumR5E"
+  },
+  "Hf48QlTOk3M": {
+   "channel": "Portland Trail Blazers",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T07:27:15Z",
+   "run_id": "2026-12-30-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-30",
+   "speaker": "Micah Nori",
+   "title": "Micah Nori Postgame Interview | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
+   "top_quote": "I think it's a great question. I think it would probably be understated what he does. We talked about his impact on the floor and everybody gets back into normal rotations, normal minutes and you get 30 minutes of really good play obviously out of him and spacing and all this. But he just also provides a calming influence, a swagger, another confidence. We've said it since day one, especially when you're playing offense, the more decision makers you have, the more shot making you have, and it's a problem. When you have Damian Lillard to it, it's a big time calming influence.",
+   "video_id": "Hf48QlTOk3M"
   },
   "JrlX9mo90JA": {
    "channel": "Oklahoma City Thunder",
@@ -2993,6 +2989,22 @@
    "title": "POSTGAME SOUND: ORLANDO MAGIC VS. CHARLOTTE HORNETS | COACH SWEENEY & KEVIN PORTER JR.",
    "top_quote": "For the most part, I thought we did a really good job of attacking on both ends. I thought our physicality was really good, especially to start the game. I thought the intensity, awareness in the start of the third quarter could have been better. There were some drives that we had where I thought we could have had a little bit more maintaining our line as we drove the basketball. As the game went on, we lost some of that crashing that we were having in the first half. We had 10 offensive rebounds in the first half, only four in the second half. We didn't have the same level of attacking the offensive glass as the game went on.",
    "video_id": "YkFA0Iz4Hp8"
+  },
+  "_P3J94JYQQg": {
+   "channel": "Portland Trail Blazers",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T07:27:15Z",
+   "run_id": "2026-12-30-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-30",
+   "speaker": "Deni Avdija",
+   "title": "Deni Avdija Postgame Interview | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
+   "top_quote": "Obviously it's Damian Lillard. He carries a lot of weight. He plays the right way. He wants to win, he's a winner. It's awesome to get him back. We're still down a couple bodies that are still very important to us, but today as a team I feel like everybody was sharing the ball, swinging the ball. The spirit was right. I feel like today the spirit was right. We were focused, we came to play and we responded.",
+   "video_id": "_P3J94JYQQg"
   },
   "_ghnuvp9S78": {
    "channel": "San Antonio Spurs",

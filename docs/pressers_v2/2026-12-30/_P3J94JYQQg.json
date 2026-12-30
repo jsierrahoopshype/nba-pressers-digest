@@ -1,0 +1,179 @@
+{
+  "video_title": "Deni Avdija Postgame Interview | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
+  "speakers_seen": [
+    "Deni Avdija"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Deni Avdija",
+      "timestamp": "00:07",
+      "summary_phrase": "Deni Avdija on Damian Lillard's return to the lineup",
+      "names_mentioned": [
+        "Damian Lillard"
+      ],
+      "excerpt": "He carries a lot of weight. He plays the right way. He wants to win, he's a winner.",
+      "quote": "Obviously it's Damian Lillard. He carries a lot of weight. He plays the right way. He wants to win, he's a winner. It's awesome to get him back. We're still down a couple bodies that are still very important to us, but today as a team I feel like everybody was sharing the ball, swinging the ball. The spirit was right. I feel like today the spirit was right. We were focused, we came to play and we responded.",
+      "verbatim_original_language": "",
+      "start_seconds": 7,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Deni Avdija on the return of Damian Lillard to the lineup: It is awesome to get him back. He carries a lot of weight and he is a winner.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Damian Lillard"
+        ],
+        "teams": [
+          "POR",
+          "BKN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Deni Avdija discusses the impact of Damian Lillard returning to the Trail Blazers lineup following a win against the Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Deni Avdija",
+      "timestamp": "01:36",
+      "summary_phrase": "Deni Avdija on his personal growth and team support",
+      "names_mentioned": [],
+      "excerpt": "I'm confident I can say I was somewhere a solid consistent. I came in every day to work.",
+      "quote": "I'm a human too. I've been in this team for three years now, two and a half years. I'm confident I can say I was somewhere a solid consistent. I came in every day to work. I'm giving 100% even on days that I don't make it. I'm trying and win and do the right play every single time and my heart is at the right place. I love my teammates, I love sharing the ball, I want to win.",
+      "verbatim_original_language": "",
+      "start_seconds": 96,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Deni Avdija on his approach to the game: I am giving 100 percent even on days that I do not make it. I am trying to win and do the right play every single time.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Deni Avdija reflects on his personal work ethic and commitment to the team during his tenure in Portland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Deni Avdija",
+      "timestamp": "05:18",
+      "summary_phrase": "Deni Avdija on adjusting to playing with Damian Lillard",
+      "names_mentioned": [
+        "Damian Lillard"
+      ],
+      "excerpt": "Regardless if people pack the paint, it's my job to figure out solutions.",
+      "quote": "Regardless, it's awesome playing with Damian Lillard and obviously we have good shooters on the team. But regardless if people pack the paint, it's my job to figure out solutions. Sometimes Damian Lillard might be out or some of our shooters can be out. We got to figure out a way to be successful regardless if the paint is packed. You have to be ready for that and this is also my responsibility.",
+      "verbatim_original_language": "",
+      "start_seconds": 318,
+      "end_seconds": 346,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Deni Avdija on offensive adjustments: Regardless if people pack the paint it is my job to figure out solutions. We have to be ready for that and this is also my responsibility.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Damian Lillard"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Deni Avdija explains his responsibility to find offensive solutions when playing alongside Damian Lillard.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Deni Avdija",
+      "timestamp": "06:33",
+      "summary_phrase": "Deni Avdija on his chemistry with Ja Morant",
+      "names_mentioned": [
+        "Ja Morant"
+      ],
+      "excerpt": "Ja is a great player, Ja wants to win, Ja is a great teammate.",
+      "quote": "The team struggling a little bit and me not being myself has nothing to do with Ja Morant. Ja is a great player, Ja wants to win, Ja is a great teammate. He does the right stuff and honestly saying he's been awesome being around. I think a lot of conspiracies going around with me and Ja. He's great, he's so talented, he's fun to play with. I have zero if he goes off in the night, I'm so happy for him.",
+      "verbatim_original_language": "",
+      "start_seconds": 393,
+      "end_seconds": 425,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Deni Avdija addresses the rumors about his chemistry with Ja Morant: I think a lot of conspiracies are going around with me and Ja. He is great, he is so talented, and he is fun to play with.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ja Morant"
+        ],
+        "teams": [
+          "POR",
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Deni Avdija addresses rumors regarding his chemistry and relationship with teammate Ja Morant.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Deni Avdija",
+      "timestamp": "07:35",
+      "summary_phrase": "Deni Avdija on maintaining a positive mindset during tough stretches",
+      "names_mentioned": [],
+      "excerpt": "It's very easy to enter a sort of snowball to think about what will be.",
+      "quote": "In tough times that nothing works, it's very easy to enter a sort of snowball to think about what will be and what will be today and we weren't good. It's very, very important to continue to be positive, to rely on the hard work that you do, to believe in the teammates of the group and in that, that tough periods don't last forever. Again, you need to pass it and it designs you as a human being.",
+      "verbatim_original_language": "לא יודע, אני מרגיש שקודם כל יש הרבה אנשים סביבי שמאוד מאוד דואגים לי ואוהבים אותי, משפחה, חברים. אבל הוא צודק, כי בזמנים קשים שכלום לא הולך, מאוד קל להיכנס לסוג של כדור שלג, להיכנס לסוג של כדור שלג ולחשוב על מה יהיה ומה יהיה היום ולא היינו טובים. וזה מאוד מאוד חשוב להמשיך להיות חיוביים, לסמוך על העבודה הקשה שאתה עושה, להאמין בחברים של הקבוצה ובזה שתקופות רעות לא נמשכות לנצח. עוד פעם, צריך לעבור את זה וזה מעצב אותך כבן אדם.",
+      "start_seconds": 455,
+      "end_seconds": 485,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Deni Avdija on staying positive during a losing streak: It is very important to continue to be positive, to rely on the hard work that you do, and to believe in the group.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Deni Avdija discusses the importance of maintaining a positive mindset and trusting teammates during difficult stretches of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "_P3J94JYQQg",
+  "url": "https://www.youtube.com/watch?v=_P3J94JYQQg",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-30T06:51:12Z",
+  "duration_seconds": 557,
+  "processed_at": "2026-12-30T07:27:05Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}

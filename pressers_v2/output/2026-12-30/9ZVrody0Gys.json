@@ -1,0 +1,152 @@
+{
+  "video_title": "Damian Lillard Postgame Interview | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
+  "speakers_seen": [
+    "Damian Lillard",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Damian Lillard",
+      "timestamp": "00:42",
+      "summary_phrase": "Damian Lillard on his return from injury and team recovery",
+      "names_mentioned": [],
+      "excerpt": "the hardest part was not being out with an injury or something that would be limiting me",
+      "quote": "The hardest part was not being out with an injury or something that would be limiting me from being able to play in the game, but the league taking precaution and stretching that and looking into every option which was in my best interest. But for me, it was frustrating with the time that it took, coming off a year where I have already sat a full season. I was anxious and ready to go, but like I said, I was happy to be back and happy that I was preparing as if I was still going to be playing the next day every day, so the moment that I was cleared to play, I was ready to play.",
+      "text_blocks": [],
+      "start_seconds": 42,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Damian Lillard says the hardest part of his injury absence was the league taking precautions and the time it took to clear him to return. He says he was anxious and ready to go.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Damian Lillard discusses his frustration with the time taken to clear him for return from injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Damian Lillard",
+      "timestamp": "02:34",
+      "summary_phrase": "Damian Lillard on his leadership and presence while injured",
+      "names_mentioned": [],
+      "excerpt": "I know how to reach a team, I know how to reach guys and I know what buttons to push",
+      "quote": "I know how to reach a team, I know how to reach guys and I know what buttons to push. I mentioned it even last year being on this team and not playing, I watched closely. I was at every practice, every shootaround, just about every game. Being in the locker room, I was listening to every conversation and I really learned the team that I was on. When I was watching these games, that was the part that hurt me the most as I knew that I would be able to give direction and speak life and I knew what to say.",
+      "text_blocks": [],
+      "start_seconds": 154,
+      "end_seconds": 194,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Damian Lillard on his time spent on the sidelines: I know how to reach a team and I know what buttons to push. He says he spent his time injured listening to locker room conversations to better understand the team.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Damian Lillard reflects on his role as a leader and his observations of the team while he was sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Damian Lillard",
+      "timestamp": "05:47",
+      "summary_phrase": "Damian Lillard on the team's struggles and finding their identity",
+      "names_mentioned": [
+        "Jae",
+        "Drew"
+      ],
+      "excerpt": "when you get into the mud a little bit you find out who you really are as a team",
+      "quote": "As a team, when you have somebody who is one of the leaders on the team and somebody who contributes a lot to what is happening on the floor as well, especially after getting off to a good start and then having our team not be whole, you know, Jae had just come back from being out for a while, Drew was out for a few games, so just having all of those things happening, I am sure it was frustrating because I thought we did our great work early to start the season and then we let that slip away. So I am sure it was frustrating for everybody. When you get into the mud a little bit you find out who you really are as a team and you find out who guys are individually.",
+      "text_blocks": [],
+      "start_seconds": 347,
+      "end_seconds": 400,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Damian Lillard on the Blazers recent struggles: When you get into the mud a little bit you find out who you really are as a team and you find out who guys are individually.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jae Crowder",
+          "Drew Eubanks"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Damian Lillard discusses the team's recent struggles and the impact of injuries to teammates Jae Crowder and Drew Eubanks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Damian Lillard",
+      "timestamp": "08:49",
+      "summary_phrase": "Damian Lillard on his long-term relationship and belief in Gary Trent Jr.",
+      "names_mentioned": [
+        "Gary"
+      ],
+      "excerpt": "one thing about him is he is a true believer, he is somebody that you can count on",
+      "quote": "I played with Gary in Portland and I played with him in Milwaukee, so I have been around him as a young player and I have been around him as an experienced player and a starter. I remember when he was drafted here, second round pick, and I remember talking to him one day and him like, man, I am telling you, I am better than they think I am, I am going to be able to help. One thing about him is he is a true believer. He is somebody that you can count on to have some big moments, whether that is making a shot or a play like tonight.",
+      "text_blocks": [],
+      "start_seconds": 529,
+      "end_seconds": 572,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Damian Lillard praises Gary Trent Jr. after their history playing together in Portland and Milwaukee: One thing about him is he is a true believer. He is somebody that you can count on to have some big moments.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Gary Trent Jr."
+        ],
+        "teams": [
+          "POR",
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Damian Lillard shares his history and belief in his teammate Gary Trent Jr. following a performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "9ZVrody0Gys",
+  "url": "https://www.youtube.com/watch?v=9ZVrody0Gys",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-30T06:45:55Z",
+  "duration_seconds": 618,
+  "processed_at": "2026-12-30T07:27:09Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}
