@@ -18,7 +18,25 @@ Dusty May: "X-rays came back negative. X-rays came back negative, so we'll see w
 
 From: [Dusty May On Cooper Flagg’s Injury Update And Triple-Double \| Mavericks Postgame](https://www.youtube.com/watch?v=qdjtLR3_lyw) · *Dallas Mavericks*
 
-**3. Nickeil Alexander-Walker — "He's been amazing. I love playing with Dyson." — Nickeil Alexander-Walker on Dyson Daniels' All-Star potential** [04:48](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s)
+**3. Santi Aldama — "He seems like Cooper, good spirits, just joking around. Obviously a little bit banged up." — Santi Aldama on Cooper's spirits despite injury** [05:01](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=301s)
+
+Santi Aldama: "He seems like **Cooper**, good spirits, just joking around. Obviously a little bit banged up. Hopefully everything is fine, but he's in good spirits, so hopefully that's that."
+
+[https://www.youtube.com/watch?v=dfjw-dLZGZU&t=301s](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=301s)
+
+From: [Santi Aldama On Scoring 24 Off The Bench \| Mavericks Postgame vs. Heat](https://www.youtube.com/watch?v=dfjw-dLZGZU) · *Dallas Mavericks*
+
+**4. Isaiah Hartenstein — "I started using this app called Mastery, it's a visualization app that makes personalized visualization." — Isaiah Hartenstein on using visualization to improve shooting** [02:13](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=133s)
+
+Isaiah Hartenstein: "I started using this app called Mastery, it's a visualization app that makes personalized visualization. Your mind doesn't really know the difference between you doing it in real life or you visualizing it, and so I was able just to put myself in game scenarios, put myself in different situations through the app where I can see myself shooting the ball, I can see myself getting my floater back, and so I think that just helped a lot."
+
+[https://www.youtube.com/watch?v=7bXE-tTCXuo&t=133s](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=133s)
+
+From: [Isaiah Hartenstein on Balance \| Postgame Media \| December 29, 2026](https://www.youtube.com/watch?v=7bXE-tTCXuo) · *Oklahoma City Thunder*
+
+<small>[Clip it](presserclips://clip?v=7bXE-tTCXuo&t=133&q=4) · [Send to Slack](presserclips://clip?v=7bXE-tTCXuo&t=133&q=4&slack=1)</small>
+
+**5. Nickeil Alexander-Walker — "He's been amazing. I love playing with Dyson." — Nickeil Alexander-Walker on Dyson Daniels' All-Star potential** [04:48](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s)
 
 Nickeil Alexander-Walker: "Yeah, he's got my vote if I had one. Or I think I do. But he's been amazing. I love playing with Dyson. Everything he does for us, we wouldn't be here. I know it's a team effort and everyone has contributed, but for me, Dyson is, the way he competes every night, what he does is not fun. And I don't think a lot of people have understand the work that he has to do on a nightly basis and willingly does it, doesn't complain, still a great teammate, gives confidence, finds guys, connects us as a group. Yeah, I mean it's invaluable. I love him and he's been doing great and he's got my vote."
 
@@ -28,7 +46,7 @@ From: [Hawks vs. Bulls Postgame Press Conference: Nickeil Alexander-Walker](http
 
 <small>[Clip it](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4) · [Send to Slack](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4&slack=1)</small>
 
-**4. Kevin Porter Jr. — "Can you kind of envision what things will look like with those two guys back?" — Kevin Porter Jr. on impact of returning teammates** [04:50](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
+**6. Kevin Porter Jr. — "Can you kind of envision what things will look like with those two guys back?" — Kevin Porter Jr. on impact of returning teammates** [04:50](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
 
 **Unidentified reporter:** "Obviously you haven't played with **Paulo** yet here and limited time with **Franz**."
 
@@ -40,7 +58,7 @@ From: [POSTGAME SOUND: ORLANDO MAGIC VS. CHARLOTTE HORNETS \| COACH SWEENEY & KE
 
 <small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=12) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=12&slack=1)</small>
 
-**5. Pascal Siakam — "I care so much about winning, like, it's, it's, I think my whole vibe and everything." — Pascal Siakam on maintaining positivity and accountability as a leader** [17:50](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1070s)
+**7. Pascal Siakam — "I care so much about winning, like, it's, it's, I think my whole vibe and everything." — Pascal Siakam on maintaining positivity and accountability as a leader** [17:50](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=1070s)
 
 Pascal Siakam: "I care so much about winning, like, it's, it's, I think my whole vibe and everything that I do is like all predicated on winning. So then sometimes like, you know, when, when you don't win, um, it can take a toll on you. And I've had multiple conversations with coach like just trying to find my way and my, you know, my voice and and figure out a way to, um, continue to breathe like positivity to the team, continue to encourage the guys and and, you know, but but also, like, holding people accountable."
 
@@ -50,7 +68,7 @@ From: [Rick Carlisle, Kelly Oubre Jr. & Pascal Siakam on Thrilling Win vs. Clipp
 
 <small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=1070&q=13) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=1070&q=13&slack=1)</small>
 
-**6. Ousmane Dieng — "we got to make him shoot tough shot and yeah, I think we did it well" — Ousmane Dieng on the challenge of defending Shai Gilgeous-Alexander** [01:22](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=82s)
+**8. Ousmane Dieng — "we got to make him shoot tough shot and yeah, I think we did it well" — Ousmane Dieng on the challenge of defending Shai Gilgeous-Alexander** [01:22](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=82s)
 
 **Unidentified speaker:** "Obviously a guy like Shai can make that tough. It seemed like every time you all got within two possessions or three possessions in the fourth, they were able to go to an MVP and get buckets. Just how difficult was that down the stretch in terms of trying to get over the hump when he's able to kind of do what he does?"
 
@@ -62,7 +80,7 @@ From: [Ousmane Dieng Postgame Media Availability \| 12.29.26](https://www.youtub
 
 <small>[Clip it](presserclips://clip?v=QIAyi_6xPNQ&t=82&q=3) · [Send to Slack](presserclips://clip?v=QIAyi_6xPNQ&t=82&q=3&slack=1)</small>
 
-**7. Brandon Miller — "having a guy like that on the floor, not even just with me, just with the Hornets in general" — Brandon Miller on his chemistry and relationship with Nick Smith Jr.** [00:45](https://www.youtube.com/watch?v=YJ64jsu33eE&t=45s)
+**9. Brandon Miller — "having a guy like that on the floor, not even just with me, just with the Hornets in general" — Brandon Miller on his chemistry and relationship with Nick Smith Jr.** [00:45](https://www.youtube.com/watch?v=YJ64jsu33eE&t=45s)
 
 Brandon Miller: "That's big bro, big Jelly. Having a guy like that on the floor with me, it's always going to be fun times. Whether we're going through a tough moment or having the most fun as we can, we're going to make fun out of the situation. Having a guy like that on the floor, not even just with me, just with the Hornets in general, I think it makes a lot of stuff easier. He's been around a long time, so just him helping the younger guys and helping the mindsets around the building has been great for us."
 
@@ -72,7 +90,7 @@ From: [Brandon Miller Talks About Big 2nd Half vs. Magic \| 12/29/2026](https://
 
 <small>[Clip it](presserclips://clip?v=YJ64jsu33eE&t=45&q=2) · [Send to Slack](presserclips://clip?v=YJ64jsu33eE&t=45&q=2&slack=1)</small>
 
-**8. Kelly Oubre Jr. — "He's that catalyst on the offensive end to where you need a guy like that to rely on." — Kelly Oubre Jr. on Pascal Siakam's leadership and communication** [11:00](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=660s)
+**10. Kelly Oubre Jr. — "He's that catalyst on the offensive end to where you need a guy like that to rely on." — Kelly Oubre Jr. on Pascal Siakam's leadership and communication** [11:00](https://www.youtube.com/watch?v=gYTvFH9QZNY&t=660s)
 
 Kelly Oubre Jr.: "Just stay steady, you know, continue to just do what he does. Obviously, he's a scorer, but he guards as well. He's very communicative on defense and on offense. He's that catalyst on the offensive end to where you need a guy like that to rely on in moments like tonight, in moments where you need a bucket, and in moments where you need somebody to be overly communicative."
 
@@ -82,7 +100,7 @@ From: [Rick Carlisle, Kelly Oubre Jr. & Pascal Siakam on Thrilling Win vs. Clipp
 
 <small>[Clip it](presserclips://clip?v=gYTvFH9QZNY&t=660&q=9) · [Send to Slack](presserclips://clip?v=gYTvFH9QZNY&t=660&q=9&slack=1)</small>
 
-**9. Kobe Brown — "we got stagnant super early in the fourth quarter, probably when there's like eight or nine minutes left" — Kobe Brown on Clippers' late-game offensive stagnation** [02:52](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=172s)
+**11. Kobe Brown — "we got stagnant super early in the fourth quarter, probably when there's like eight or nine minutes left" — Kobe Brown on Clippers' late-game offensive stagnation** [02:52](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=172s)
 
 Kobe Brown: "For us, I just think we got to keep the ball moving. In the fourth quarter, I think we got stagnant super early in the fourth quarter, probably when there's like eight or nine minutes left and just kind of went into iso ball. It just puts a lot of stress on those players like **Amir Coffey**. I feel like every time Amir gets the ball, I feel like he's going to score, but when we're doing that for eight minutes, it's going to be hard on him."
 
@@ -92,7 +110,7 @@ From: [Postgame Interviews \| Dec. 29, 2026 \| LA Clippers](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=172&q=6) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=172&q=6&slack=1)</small>
 
-**10. VJ Edgecombe — "I feel like that's a big adjustment, but I feel like I'm ready to be a primary scorer." — VJ Edgecombe on adjusting to being a primary scorer** [00:00](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=0s)
+**12. VJ Edgecombe — "I feel like that's a big adjustment, but I feel like I'm ready to be a primary scorer." — VJ Edgecombe on adjusting to being a primary scorer** [00:00](https://www.youtube.com/watch?v=yUuWGDd7O4Y&t=0s)
 
 VJ Edgecombe: "I feel like that's a big adjustment, but I feel like I'm ready to be a primary scorer. I feel like it's a big responsibility, but that's what I need to be for this team. I'm just trying to make sure everyone on my team is going. I'm just trying to make sure everyone is going."
 
@@ -101,6 +119,28 @@ VJ Edgecombe: "I feel like that's a big adjustment, but I feel like I'm ready to
 From: [Philadelphia 76ers Practice Media Availability 🎙️ \| VJ Edgecombe \| 12.29.26](https://www.youtube.com/watch?v=yUuWGDd7O4Y) · *Philadelphia 76ers*
 
 <small>[Clip it](presserclips://clip?v=yUuWGDd7O4Y&t=0&q=1) · [Send to Slack](presserclips://clip?v=yUuWGDd7O4Y&t=0&q=1&slack=1)</small>
+
+**13. Amir Coffey — "Kobe is a super talented young player, we're both still learning new to the league" — Amir Coffey on his growing chemistry with Kobe Brown** [05:27](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=327s)
+
+Amir Coffey: "It's been good. Kobe is a super talented young player, we're both still learning new to the league and I feel like it's important for us to encourage each other and to boost each other's confidence. I was telling him great shot when he made a clutch shot at the end of the game and I feel like rooting for each other is really important."
+
+[https://www.youtube.com/watch?v=mlQRkOZnhnY&t=327s](https://www.youtube.com/watch?v=mlQRkOZnhnY&t=327s)
+
+From: [Postgame Interviews \| Dec. 29, 2026 \| LA Clippers](https://www.youtube.com/watch?v=mlQRkOZnhnY) · *LA Clippers*
+
+<small>[Clip it](presserclips://clip?v=mlQRkOZnhnY&t=327&q=10) · [Send to Slack](presserclips://clip?v=mlQRkOZnhnY&t=327&q=10&slack=1)</small>
+
+**14. Shai Gilgeous-Alexander — "Whatever it gives me, I take. If it's telling me to pass, I pass." — Shai Gilgeous-Alexander on his mindset during games** [00:00](https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=0s)
+
+**Unidentified reporter:** "Shai, you had the five early assists and then you go for 40, extremely efficient. What is it about the way that you guys continue to set up the game and the mental work that's gone into what you do?"
+
+**Shai Gilgeous-Alexander:** "Just try to take the game one play at a time. Whatever it gives me, I take. If it's telling me to pass, I pass. If it's telling me to be aggressive, I'll be aggressive. That's my mindset every night. Whether the shots go in or don't, that remains the same."
+
+[https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=0s](https://www.youtube.com/watch?v=RPrmWZ6rP_U&t=0s)
+
+From: [Keep working 💪 // Shai and Nick Gallo check in post game 🎤 #okcthunder #nba](https://www.youtube.com/watch?v=RPrmWZ6rP_U) · *Oklahoma City Thunder*
+
+<small>[Clip it](presserclips://clip?v=RPrmWZ6rP_U&t=0&q=1) · [Send to Slack](presserclips://clip?v=RPrmWZ6rP_U&t=0&q=1&slack=1)</small>
 
 ---
 
@@ -160,6 +200,78 @@ Cooper Flagg: "Just stretching the defense out. It helps me, guys have to play m
 
 ---
 
+## Isaiah Hartenstein on Balance | Postgame Media | December 29, 2026 — *Oklahoma City Thunder*
+
+Source: [https://www.youtube.com/watch?v=7bXE-tTCXuo](https://www.youtube.com/watch?v=7bXE-tTCXuo)
+
+_Speakers identified: Isaiah Hartenstein_
+
+**1. Isaiah Hartenstein — "I think he doesn't really force anything. He lets the game come to him." — Isaiah Hartenstein on his balanced approach to game flow** [00:19](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=19s)
+
+Isaiah Hartenstein: "Very balanced. I think he doesn't really force anything. He lets the game come to him. I think today he just did a great job doing everything. If it's defense, offense, getting us involved, scoring, we know he's going to score, and so I think he did a great job today."
+
+[https://www.youtube.com/watch?v=7bXE-tTCXuo&t=19s](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=19s)
+
+<small>[Clip it](presserclips://clip?v=7bXE-tTCXuo&t=19&q=1) · [Send to Slack](presserclips://clip?v=7bXE-tTCXuo&t=19&q=1&slack=1)</small>
+
+**2. Isaiah Hartenstein — "Jared and I have been really building that connection, him just coming off being ready to shoot." — Isaiah Hartenstein on building chemistry with teammates** [01:01](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=61s)
+
+Isaiah Hartenstein: "Especially when we play now, it's me, a guy, and then it's like **Bennett**, **Jared**, and I think one more guy. Just being able to get those guys open. **Jared** and I have been really building that connection, him just coming off being ready to shoot, and I think **Bennett**'s been doing a great job just building on that."
+
+[https://www.youtube.com/watch?v=7bXE-tTCXuo&t=61s](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=61s)
+
+<small>[Clip it](presserclips://clip?v=7bXE-tTCXuo&t=61&q=2) · [Send to Slack](presserclips://clip?v=7bXE-tTCXuo&t=61&q=2&slack=1)</small>
+
+**3. Isaiah Hartenstein — "Mark is a great coach and he knows how to give you as much confidence as you need." — Mark Daigneault's coaching style and player confidence** [01:41](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=101s)
+
+Isaiah Hartenstein: "**Mark** is a great coach and he knows how to give you as much confidence as you need. I think he does a great job just making sure we're ready, making sure we know what our role is, what we need to do on a court, and then also just give us freedom at the same time, and so he's been doing a really good job at that."
+
+[https://www.youtube.com/watch?v=7bXE-tTCXuo&t=101s](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=101s)
+
+<small>[Clip it](presserclips://clip?v=7bXE-tTCXuo&t=101&q=3) · [Send to Slack](presserclips://clip?v=7bXE-tTCXuo&t=101&q=3&slack=1)</small>
+
+**4. Isaiah Hartenstein — "I started using this app called Mastery, it's a visualization app that makes personalized visualization." — Isaiah Hartenstein on using visualization to improve shooting** [02:13](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=133s)
+
+Isaiah Hartenstein: "I started using this app called Mastery, it's a visualization app that makes personalized visualization. Your mind doesn't really know the difference between you doing it in real life or you visualizing it, and so I was able just to put myself in game scenarios, put myself in different situations through the app where I can see myself shooting the ball, I can see myself getting my floater back, and so I think that just helped a lot."
+
+[https://www.youtube.com/watch?v=7bXE-tTCXuo&t=133s](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=133s)
+
+<small>[Clip it](presserclips://clip?v=7bXE-tTCXuo&t=133&q=4) · [Send to Slack](presserclips://clip?v=7bXE-tTCXuo&t=133&q=4&slack=1)</small>
+
+**5. Isaiah Hartenstein — "He's really confident in his game and I think he reads the game a lot better now." — Isaiah Hartenstein on Jared's development and poise** [03:32](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=212s)
+
+Isaiah Hartenstein: "Just the poise. I think just like he's he's really confident in his game and I think he reads the game a lot better now. Me and him just our game, just knowing when to come off, when not to come off, when to keep curling. I know when he first got here, we had some turnovers, especially at the beginning, and yeah, I mean he plays so confident. We have a lot of confidence in him."
+
+[https://www.youtube.com/watch?v=7bXE-tTCXuo&t=212s](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=212s)
+
+<small>[Clip it](presserclips://clip?v=7bXE-tTCXuo&t=212&q=5) · [Send to Slack](presserclips://clip?v=7bXE-tTCXuo&t=212&q=5&slack=1)</small>
+
+**6. Isaiah Hartenstein — "If you look at the net rating, it's one of the best lineups we have." — Isaiah Hartenstein on the team's improved net rating** [04:51](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=291s)
+
+Isaiah Hartenstein: "I see it kind of similar to me and **Chet** when we first started. I think our first couple games everyone was like, 'This is terrible.' And so I think we're at a point now where it's, I mean if you look at the net rating, it's one of the best lineups we have. I think again, me being able to shoot now, but also me playing with him and figuring out what works, what doesn't work. We're switching a lot more with me at the four."
+
+[https://www.youtube.com/watch?v=7bXE-tTCXuo&t=291s](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=291s)
+
+<small>[Clip it](presserclips://clip?v=7bXE-tTCXuo&t=291&q=6) · [Send to Slack](presserclips://clip?v=7bXE-tTCXuo&t=291&q=6&slack=1)</small>
+
+**7. Isaiah Hartenstein — "I think I've been taking good threes, but it's like figuring out how I can mix and match." — Isaiah Hartenstein on finding his rhythm and spacing** [05:37](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=337s)
+
+Isaiah Hartenstein: "I think I've been taking good threes, but it's like figuring out how I can mix and match where it's not just I'm just staying on the perimeter, how I can still make sure like one of my strengths is offensive rebounding where that just doesn't kind of go away. And so I think you have to figure out, but that's a lot of stuff just comes with film and just watching that."
+
+[https://www.youtube.com/watch?v=7bXE-tTCXuo&t=337s](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=337s)
+
+<small>[Clip it](presserclips://clip?v=7bXE-tTCXuo&t=337&q=7) · [Send to Slack](presserclips://clip?v=7bXE-tTCXuo&t=337&q=7&slack=1)</small>
+
+**8. Isaiah Hartenstein — "I think it's two different things. With a guy, it's again more I'm playing the four." — Isaiah Hartenstein on playing different roles with different teammates** [06:21](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=381s)
+
+Isaiah Hartenstein: "I think it's two different things. With a guy, it's again more I'm playing the four, most of the time on a four, switching. And then with Chet, it's again kind of how I normally play just at the five, kind of playing against the five or playing against like a four where it's like a **Janis** or **Julius** where it's kind of a stronger four-man where I kind of have to defend. And so I think it's again just being able to adapt."
+
+[https://www.youtube.com/watch?v=7bXE-tTCXuo&t=381s](https://www.youtube.com/watch?v=7bXE-tTCXuo&t=381s)
+
+<small>[Clip it](presserclips://clip?v=7bXE-tTCXuo&t=381&q=8) · [Send to Slack](presserclips://clip?v=7bXE-tTCXuo&t=381&q=8&slack=1)</small>
+
+---
+
 ## Hawks vs. Bulls Postgame Press Conference: Nickeil Alexander-Walker — *Atlanta Hawks*
 
 Source: [https://www.youtube.com/watch?v=8U_ECn7Hv8A](https://www.youtube.com/watch?v=8U_ECn7Hv8A)
@@ -197,6 +309,62 @@ Nickeil Alexander-Walker: "Yeah, he's got my vote if I had one. Or I think I do.
 [https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s)
 
 <small>[Clip it](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4) · [Send to Slack](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4&slack=1)</small>
+
+---
+
+## Coach Daigneault on Consistency | Postgame Media | December 29, 2026 — *Oklahoma City Thunder*
+
+Source: [https://www.youtube.com/watch?v=JrlX9mo90JA](https://www.youtube.com/watch?v=JrlX9mo90JA)
+
+_Speakers identified: Mark Daigneault_
+
+**1. Mark Daigneault — "He's a craftsman and he puts an amazing amount of not only work but intention into everything he does." — Shai Gilgeous-Alexander's craftsmanship and attention to detail** [00:25](https://www.youtube.com/watch?v=JrlX9mo90JA&t=25s)
+
+Mark Daigneault: "He's a craftsman and he puts an amazing amount of not only work but intention into everything he does. It obviously shows up when the lights are on. He was in a great groove again tonight. It was just a continuation of the way he looked on Christmas. He had great pop, great tempo. He was mixing it. I actually thought he might have even overpassed a little bit early in the second half, but with great intentions, team intentions. He was brilliant tonight, that was a great performance."
+
+[https://www.youtube.com/watch?v=JrlX9mo90JA&t=25s](https://www.youtube.com/watch?v=JrlX9mo90JA&t=25s)
+
+<small>[Clip it](presserclips://clip?v=JrlX9mo90JA&t=25&q=1) · [Send to Slack](presserclips://clip?v=JrlX9mo90JA&t=25&q=1&slack=1)</small>
+
+**2. Mark Daigneault — "It's a nice dynamic for us, especially with Ousmane Dieng out there together, it just gives us the option to space him." — Chet Holmgren's rhythm and spacing impact** [01:20](https://www.youtube.com/watch?v=JrlX9mo90JA&t=80s)
+
+Mark Daigneault: "He obviously needed to see one go in and then he's in a nice little groove right now. Even the ones he's missing, he's putting a good rhythm shot on it. It's a nice dynamic for us, especially with **Ousmane Dieng** out there together, it just gives us the option to space him somewhere other than in the dunker and unlocks some things for us. I thought he was great tonight, I thought his first half minutes were outstanding. We played great with him on the court, I thought the double big minutes were really good. He was versatile defensively, so I thought that was a huge performance from him."
+
+[https://www.youtube.com/watch?v=JrlX9mo90JA&t=80s](https://www.youtube.com/watch?v=JrlX9mo90JA&t=80s)
+
+<small>[Clip it](presserclips://clip?v=JrlX9mo90JA&t=80&q=2) · [Send to Slack](presserclips://clip?v=JrlX9mo90JA&t=80&q=2&slack=1)</small>
+
+**3. Mark Daigneault — "He has a history of the scoreboard moving in his team's direction when he's on the court." — Jalen Williams' consistent impact on the scoreboard** [02:08](https://www.youtube.com/watch?v=JrlX9mo90JA&t=128s)
+
+Mark Daigneault: "He has a history of the scoreboard moving in his team's direction when he's on the court and he's pretty consistent on that. Most nights our team is really good in his minutes and when you watch him play, you understand why. He has his fingerprints all over the game on both ends. He's consistently engaged, he's always thinking a play ahead and he's always playing for the team. There's never a self-centered thought that crosses his mind, it's always about the next possession and the team. He does that with great consistency and adds that to his compete level. He's one of the best role players in the league obviously."
+
+[https://www.youtube.com/watch?v=JrlX9mo90JA&t=128s](https://www.youtube.com/watch?v=JrlX9mo90JA&t=128s)
+
+<small>[Clip it](presserclips://clip?v=JrlX9mo90JA&t=128&q=3) · [Send to Slack](presserclips://clip?v=JrlX9mo90JA&t=128&q=3&slack=1)</small>
+
+**4. Mark Daigneault — "Our ability to understand how to play with multiple bigs on the floor is going to be essential." — Integrating frontcourt players into the rotation** [03:45](https://www.youtube.com/watch?v=JrlX9mo90JA&t=225s)
+
+Mark Daigneault: "We've learned a lot since the beginning of the season, that's for sure. A lot of it is just trying to figure out how to continue to nudge forward tactically on both ends of the floor. **Jalen Williams** getting the reps of guarding the perimeter guys, or there's times where we put **Chet Holmgren** on a perimeter guy depending on the matchups. Those guys learning those dynamics on that end and then offensively, I thought the second quarter was a great example of those guys just playing off each other. It's been good just because of the size, rim protection. Those guys are really good players and it's only improving here. We're going to be adding to high-impact players that are frontcourt players and so our ability to understand how to play with multiple bigs on the floor is going to be essential for us to maximize the team when we get those guys back."
+
+[https://www.youtube.com/watch?v=JrlX9mo90JA&t=225s](https://www.youtube.com/watch?v=JrlX9mo90JA&t=225s)
+
+<small>[Clip it](presserclips://clip?v=JrlX9mo90JA&t=225&q=4) · [Send to Slack](presserclips://clip?v=JrlX9mo90JA&t=225&q=4&slack=1)</small>
+
+**5. Mark Daigneault — "He's really stable, almost too stable, and I thought his aggression in his touches tonight was pretty good." — Aaron Wiggins' stability and aggressive mindset** [05:08](https://www.youtube.com/watch?v=JrlX9mo90JA&t=308s)
+
+Mark Daigneault: "He's really stable, almost too stable, and I thought his aggression in his touches tonight was pretty good. That's kind of what we want him to look like and he's got to keep turning that up. I think **Jalen McDaniels** is a good example of the potency of a really high-gravity shooter that is in an aggressive mindset every time they touch the ball. I thought **Aaron Wiggins** had that on most of his touches tonight. He had a really nice aggression to him and it's only, he had a heart on that pocket pass that came off of him looking to score. That's how he's got to play for our team, it's not selfish if you're doing it for the team. He's got an elite skill and he's got to leverage it as much as possible."
+
+[https://www.youtube.com/watch?v=JrlX9mo90JA&t=308s](https://www.youtube.com/watch?v=JrlX9mo90JA&t=308s)
+
+<small>[Clip it](presserclips://clip?v=JrlX9mo90JA&t=308&q=5) · [Send to Slack](presserclips://clip?v=JrlX9mo90JA&t=308&q=5&slack=1)</small>
+
+**6. Mark Daigneault — "He's a guy that's really worked on it for a long time." — Chet Holmgren's development as a shooter** [06:31](https://www.youtube.com/watch?v=JrlX9mo90JA&t=391s)
+
+Mark Daigneault: "He's a guy that's really worked on it for a long time. Even when he was a young person, I think he was really working on his skill set. His coming to the NBA, figured out his niche, figured out how he can be really impactful, so obviously turned himself into a great, great center in the NBA. But he's always, he's worked on it in the backdrop for as long as I've seen him here. When he first came here, he was shooting threes in his summer workouts before he even stepped foot with the team. He needed to see one go in and now he's in a nice little groove, but this isn't like a fluke, he's put a lot of work in."
+
+[https://www.youtube.com/watch?v=JrlX9mo90JA&t=391s](https://www.youtube.com/watch?v=JrlX9mo90JA&t=391s)
+
+<small>[Clip it](presserclips://clip?v=JrlX9mo90JA&t=391&q=6) · [Send to Slack](presserclips://clip?v=JrlX9mo90JA&t=391&q=6&slack=1)</small>
 
 ---
 
@@ -592,6 +760,98 @@ Kevin Porter Jr.: "Just seeing the floor, you know, been having some reps, and e
 
 ---
 
+## Santi Aldama On Scoring 24 Off The Bench | Mavericks Postgame vs. Heat — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=dfjw-dLZGZU](https://www.youtube.com/watch?v=dfjw-dLZGZU)
+
+_Speakers identified: Santi Aldama_
+
+**1. Santi Aldama — "Coach told us how good Miami is in the first quarter and I think we took that personal." — Santi Aldama on the team's aggressive start against Miami** [00:09](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=9s)
+
+Santi Aldama: "We play hard. We came out killing. Coach told us how good Miami is in the first quarter and I think we took that personal and we were like, okay, we're just not going to let them impose their game. And I think that we did a great job just starting the game off like that."
+
+[https://www.youtube.com/watch?v=dfjw-dLZGZU&t=9s](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=9s)
+
+**2. Santi Aldama — "Basketball becomes easier when the shots fall. I'm confident in my shot. I work a lot on my shot." — Santi Aldama on maintaining confidence in his shooting** [00:37](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=37s)
+
+Santi Aldama: "Basketball becomes easier when the shots fall. I'm confident in my shot. I work a lot on my shot. Obviously, you want the results to be good, but you can't be thinking about the result. You think about all the work you put in. For me, it's just if I'm open, I'm going to shoot it. I'm going to keep shooting, be more aggressive. That's what I need to do and try to help the team win."
+
+[https://www.youtube.com/watch?v=dfjw-dLZGZU&t=37s](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=37s)
+
+**3. Santi Aldama — "Every time I shoot a three, it's a high-level, high-impact shot. I think the more the better." — Santi Aldama on his role and shooting volume** [01:14](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=74s)
+
+Santi Aldama: "Every time I shoot a three, it's a high-level, high-impact shot. I think the more the better."
+
+[https://www.youtube.com/watch?v=dfjw-dLZGZU&t=74s](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=74s)
+
+**4. Santi Aldama — "We're a very united team. When we were losing by three, that's the time to say, 'Look, five minutes left.'" — Santi Aldama on the team's resilience and chemistry** [01:31](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=91s)
+
+Santi Aldama: "We're a very united team. When we were losing by three, that's the time to say, 'Look, five minutes left, we're winning by three, we're where we want to be.' I think the team reconnected a little because in these dynamics, sometimes you think, 'Oh, we were winning by 20 and now we're winning by three.' But what you have to think is how to move and keep thinking about what's coming. We did a great job of saying, 'Let's put the next shot in, let's defend the next possession,' and not be thinking about what could happen or what already happened."
+
+[https://www.youtube.com/watch?v=dfjw-dLZGZU&t=91s](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=91s)
+
+**5. Santi Aldama — "We had the lead and we were waiting a little to see what they were doing." — Santi Aldama on the team's self-critique regarding the lead** [02:36](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=156s)
+
+Santi Aldama: "We had the lead and we were waiting a little to see what they were doing instead of being us the aggressors. So I think it's a room for to learn, to have the 48 minutes, the hand on the pedal and not relax in any moment."
+
+[https://www.youtube.com/watch?v=dfjw-dLZGZU&t=156s](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=156s)
+
+**6. Santi Aldama — "I was open for the three and the layup. I just saw the layup, I should have shot the three." — Santi Aldama on his aggressive play and coaching feedback** [03:14](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=194s)
+
+Santi Aldama: "I was open for the three and the layup. I just saw the layup, I should have shot the three. I'm glad that they're pissed because that means they want me to take the shot and I love that, but I should have just shot it."
+
+[https://www.youtube.com/watch?v=dfjw-dLZGZU&t=194s](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=194s)
+
+**7. Santi Aldama — "Coach talks about second units. The best teams have the best second units." — Santi Aldama on the bench unit's chemistry and development** [03:52](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=232s)
+
+Santi Aldama: "We're just more comfortable with each other. We're getting some continuity. We're just trying to make the right plays. Coach talks about second units. The best teams have the best second units. So for us, that's kind of what we want to do. We want to be the best second unit in the league."
+
+[https://www.youtube.com/watch?v=dfjw-dLZGZU&t=232s](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=232s)
+
+**8. Santi Aldama — "He makes it very easy. The more I learn him, the more I learn how he moves." — Santi Aldama on playing alongside Cooper** [04:27](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=267s)
+
+Santi Aldama: "He makes it very easy. The more I learn him, the more I learn how he moves, his spots and everything. It's just easier for me to find the open pockets where I can be open, but also where I can get my defender out of the way so he can be himself. But yeah, playing with him is beautiful."
+
+[https://www.youtube.com/watch?v=dfjw-dLZGZU&t=267s](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=267s)
+
+**9. Santi Aldama — "He seems like Cooper, good spirits, just joking around. Obviously a little bit banged up." — Santi Aldama on Cooper's spirits despite injury** [05:01](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=301s)
+
+Santi Aldama: "He seems like **Cooper**, good spirits, just joking around. Obviously a little bit banged up. Hopefully everything is fine, but he's in good spirits, so hopefully that's that."
+
+[https://www.youtube.com/watch?v=dfjw-dLZGZU&t=301s](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=301s)
+
+**10. Santi Aldama — "It's tough when you see a guy go down. You kind of feel for them." — Santi Aldama on supporting teammates through injuries** [05:11](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=311s)
+
+Santi Aldama: "It's tough when you see a guy go down. You kind of feel for them because you understand how tough that is. And at the same time, you're like, 'Hey, we'll hold it down for you. We'll make sure we get the win for you.' It's never fun. It's the toughest part about basketball, obviously, but I think he'll be all right."
+
+[https://www.youtube.com/watch?v=dfjw-dLZGZU&t=311s](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=311s)
+
+**11. Santi Aldama — "I feel like I was born with that mode. It's like a switch sometimes." — Santi Aldama on his competitive mindset** [05:49](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=349s)
+
+Santi Aldama: "I feel like I was born with that mode. It's like a switch sometimes. I get in the zone and I black out and normally good things happen. We talked about just being more aggressive in general, so just bringing it without that needing to happen. But unfortunately or fortunately, that moment comes normally at some point in the game regardless. So just trying to be aggressive regardless of if I get yelled at or not."
+
+[https://www.youtube.com/watch?v=dfjw-dLZGZU&t=349s](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=349s)
+
+**12. Santi Aldama — "Just in general, just making the right play. Understanding we start the game off hot." — Santi Aldama on his overall contribution and team strategy** [06:37](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=397s)
+
+Santi Aldama: "Just in general, just making the right play. Understanding we start the game off hot, make a couple threes. Now, the team tries to avoid it. Every time I got an open shot, you could see the coaches just put their hands up. So just knowing that's an emphasis for the other team, so how can I use that leverage that the team doesn't want that to happen to get the guys more space?"
+
+[https://www.youtube.com/watch?v=dfjw-dLZGZU&t=397s](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=397s)
+
+**13. Santi Aldama — "When those are falling, it's so easy because now you have a guy that's his biggest strength is going downhill." — Santi Aldama on Cooper's impact on floor spacing** [07:31](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=451s)
+
+Santi Aldama: "When those are falling, it's so easy because now you have a guy that's his biggest strength is going downhill. And now you can't get a contested three. Now everything's open. And you saw it, every time he drove, three guys would go and that's when he would do his thing, kick out and we would swing-swing and get an open shot. So it unlocks so much for us that we love it."
+
+[https://www.youtube.com/watch?v=dfjw-dLZGZU&t=451s](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=451s)
+
+**14. Santi Aldama — "It was pretty cool. I was like, 'All right, this is cool.'" — Santi Aldama on Sergio's playmaking impact** [08:11](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=491s)
+
+Santi Aldama: "It was pretty cool. I was like, 'All right, this is cool.' I wasn't sure, but probably our first assist or whatever. So that was awesome."
+
+[https://www.youtube.com/watch?v=dfjw-dLZGZU&t=491s](https://www.youtube.com/watch?v=dfjw-dLZGZU&t=491s)
+
+---
+
 ## Rick Carlisle, Kelly Oubre Jr. & Pascal Siakam on Thrilling Win vs. Clippers | Postgame Media Avail — *Indiana Pacers*
 
 Source: [https://www.youtube.com/watch?v=gYTvFH9QZNY](https://www.youtube.com/watch?v=gYTvFH9QZNY)
@@ -704,6 +964,26 @@ Pascal Siakam: "I care so much about winning, like, it's, it's, I think my whole
 
 ---
 
+## Cooper Flagg, Dusty May & Santi Aldama | Full Mavericks Postgame vs. Heat — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=hKWy3rt3Wug](https://www.youtube.com/watch?v=hKWy3rt3Wug)
+
+_Speakers identified: Dusty May, Cooper Flagg, Santi Aldama_
+
+**1. Dusty May — "the non-starters came in and was the difference in the game for them in the second half" — Dusty May on the Mavericks' second-half defensive adjustments** [00:00](https://www.youtube.com/watch?v=hKWy3rt3Wug&t=0s)
+
+Dusty May: "Both halves, the second unit from both groups was the difference for us. In the first half, our second unit really came in and allowed us to stretch the lead out. And in the second half, I thought their non-starters came in and was the difference in the game for them in the second half. So, fortunately, we held on and just get to the next thing and keep getting better."
+
+[https://www.youtube.com/watch?v=hKWy3rt3Wug&t=0s](https://www.youtube.com/watch?v=hKWy3rt3Wug&t=0s)
+
+**9. Santi Aldama — "we're a very united group. When we were going losing by three, Dusty says, 'Mira, stay'" — Santi Aldama on the team's unity during tough stretches** [15:30](https://www.youtube.com/watch?v=hKWy3rt3Wug&t=930s)
+
+Santi Aldama: "Creo que un poco lo que llevamos hablando, que somos un equipo muy unido. Cuando íbamos perdiendo de tres, Dusty dice, 'Mira, quedan cinco minutos, vamos ganando de tres, estamos donde queremos, ¿no?'. O sea, y creo que el equipo reconectó un poco, porque al final en estas dinámicas a veces piensas, 'es que íbamos ganando de 20 y ahora vamos ganando de tres'. Pero lo que tienes que pensar es cómo moverte y seguir pensando en lo que viene, ¿no? Y creo que hicimos un grandísimo trabajo de decir, 'vale, pues vamos a meter el próximo tiro, vamos a defender la próxima posición' y no no estar pensando en lo que puede pasar o en lo que ya ha pasado."
+
+[https://www.youtube.com/watch?v=hKWy3rt3Wug&t=930s](https://www.youtube.com/watch?v=hKWy3rt3Wug&t=930s)
+
+---
+
 ## Brayden Burries Postgame Media Availability | 12.29.26 — *Milwaukee Bucks*
 
 Source: [https://www.youtube.com/watch?v=hKmbxaNieyU](https://www.youtube.com/watch?v=hKmbxaNieyU)
@@ -741,6 +1021,84 @@ Brayden Burries: "I think we have to take care of the ball better, especially me
 [https://www.youtube.com/watch?v=hKmbxaNieyU&t=137s](https://www.youtube.com/watch?v=hKmbxaNieyU&t=137s)
 
 <small>[Clip it](presserclips://clip?v=hKmbxaNieyU&t=137&q=4) · [Send to Slack](presserclips://clip?v=hKmbxaNieyU&t=137&q=4&slack=1)</small>
+
+---
+
+## Mitch Johnson On Spurs Needing Total Team Effort in Win vs. Grizzlies — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=kV-WwikdSnA](https://www.youtube.com/watch?v=kV-WwikdSnA)
+
+_Speakers identified: Mitch Johnson, Unidentified speaker_
+
+**1. Mitch Johnson — "It's really hard in this league when you hold a team to 35 points then just sustain it." — Mitch Johnson on Spurs' defensive effort and discipline against Grizzlies** [00:00](https://www.youtube.com/watch?v=kV-WwikdSnA&t=0s)
+
+**Unidentified speaker:** "I'm curious what you thought of the third quarter?"
+
+**Mitch Johnson:** "Obviously, some things to shore up there. Put them at the free throw line quite a bit, some undisciplined fouls. It's really hard in this league when you hold a team to 35 points then just sustain it. It sounds good, you want to play that standard and we're going to push ourselves to. But I think the biggest thing in that quarter was just a few things that we can control more of. If you make that a 28-point quarter, it feels a whole lot differently from all the good work you did in the first half than a 41-point quarter and that's what we have to continue to strive to be."
+
+[https://www.youtube.com/watch?v=kV-WwikdSnA&t=0s](https://www.youtube.com/watch?v=kV-WwikdSnA&t=0s)
+
+<small>[Clip it](presserclips://clip?v=kV-WwikdSnA&t=0&q=1) · [Send to Slack](presserclips://clip?v=kV-WwikdSnA&t=0&q=1&slack=1)</small>
+
+**2. Mitch Johnson — "Just try to continue to find his floor spots, get him the ball in advantageous situations." — Mitch Johnson on Victor Wembanyama's offensive versatility and floor spacing** [01:10](https://www.youtube.com/watch?v=kV-WwikdSnA&t=70s)
+
+**Unidentified speaker:** "**Victor Wembanyama** tied **George Gervin**'s record for consecutive games with 25 or more points with 18. That offensive role, shooting from outside, inside, mid-range, just been dominant in this stretch."
+
+**Mitch Johnson:** "Just try to continue to find his floor spots, get him the ball in advantageous situations on the floor and then in those environments understand that no matter what's being produced by the defense, there should be some type of option whether it's for Victor or one of his teammates."
+
+[https://www.youtube.com/watch?v=kV-WwikdSnA&t=70s](https://www.youtube.com/watch?v=kV-WwikdSnA&t=70s)
+
+<small>[Clip it](presserclips://clip?v=kV-WwikdSnA&t=70&q=2) · [Send to Slack](presserclips://clip?v=kV-WwikdSnA&t=70&q=2&slack=1)</small>
+
+**3. Mitch Johnson — "When you play a team like this, it takes all five guys with that physicality around the rim." — Mitch Johnson on Spurs' team-wide physicality and defensive rebounding** [01:45](https://www.youtube.com/watch?v=kV-WwikdSnA&t=105s)
+
+**Unidentified reporter:** "11 blocks tonight against a pretty physical team. Can you just talk about bringing the physicality to Memphis tonight?"
+
+**Mitch Johnson:** "When you play a team like this, it takes all five guys with that physicality around the rim, 50-50 loose balls, rebounds, and you felt that throughout the game. They are aggressive around the paint and to the basketball. I thought we did a good job for the most part at that and it does take a total team effort. It's not one person or one matchup."
+
+[https://www.youtube.com/watch?v=kV-WwikdSnA&t=105s](https://www.youtube.com/watch?v=kV-WwikdSnA&t=105s)
+
+<small>[Clip it](presserclips://clip?v=kV-WwikdSnA&t=105&q=3) · [Send to Slack](presserclips://clip?v=kV-WwikdSnA&t=105&q=3&slack=1)</small>
+
+**4. Unidentified speaker — "I think just our versatility and our willingness to, you know, put the effort in on that end." — Spurs' defensive identity based on versatility and collective effort** [02:17](https://www.youtube.com/watch?v=kV-WwikdSnA&t=137s)
+
+**Unidentified reporter:** "You guys are on a dominant defensive run. Outside the obvious, **Victor Wembanyama** of course, what makes you guys so good defensively?"
+
+**Mitch Johnson:** "I think just our versatility and our willingness to put the effort in on that end. I feel like we have a lot of smart defenders and when we use our physicality in the right way and we don't foul, I feel like we're pretty hard to score on. And then you add Victor on top of that."
+
+[https://www.youtube.com/watch?v=kV-WwikdSnA&t=137s](https://www.youtube.com/watch?v=kV-WwikdSnA&t=137s)
+
+<small>[Clip it](presserclips://clip?v=kV-WwikdSnA&t=137&q=4) · [Send to Slack](presserclips://clip?v=kV-WwikdSnA&t=137&q=4&slack=1)</small>
+
+**5. Unidentified speaker — "The more we play with each other, the more comfortable we get with each other." — The impact of team cohesion on Spurs' defensive performance** [02:48](https://www.youtube.com/watch?v=kV-WwikdSnA&t=168s)
+
+**Unidentified reporter:** "You just talked about just the cohesiveness that you guys have been together now for a while. How much does that play into it?"
+
+**Mitch Johnson:** "It definitely plays a big part. I think just the more we play with each other, the more comfortable we get with each other, the better we'll play and the more we'll expect out of each other. Just seeing each other do well and if you expect that out of the next man, you're going to want to put your best foot forward too. So I think just the connectedness that we've been playing with has definitely been helping us."
+
+[https://www.youtube.com/watch?v=kV-WwikdSnA&t=168s](https://www.youtube.com/watch?v=kV-WwikdSnA&t=168s)
+
+<small>[Clip it](presserclips://clip?v=kV-WwikdSnA&t=168&q=5) · [Send to Slack](presserclips://clip?v=kV-WwikdSnA&t=168&q=5&slack=1)</small>
+
+**6. Unidentified speaker — "I feel like you can put his name in the group with with anybody right now." — Reaction to Victor Wembanyama breaking George Gervin's franchise scoring record** [03:22](https://www.youtube.com/watch?v=kV-WwikdSnA&t=202s)
+
+**Unidentified reporter:** "That's 18 consecutive games with 25 or more points for **Victor Wembanyama**, breaking **George Gervin**'s franchise record. Just hearing that, you know, George was such a pure scorer, but what's your reaction to that?"
+
+**Mitch Johnson:** "I'm surprised you didn't tell me that sooner, honestly. I mean the way Vic's been playing all season, he's been unbelievable. So I feel like you can put his name in the group with with anybody right now, whether it's offensively or defensively. So I think that just speaks to the season he's having."
+
+[https://www.youtube.com/watch?v=kV-WwikdSnA&t=202s](https://www.youtube.com/watch?v=kV-WwikdSnA&t=202s)
+
+<small>[Clip it](presserclips://clip?v=kV-WwikdSnA&t=202&q=6) · [Send to Slack](presserclips://clip?v=kV-WwikdSnA&t=202&q=6&slack=1)</small>
+
+**7. Unidentified speaker — "Coming into the game, we knew that was going to be physical." — Spurs' defensive mindset against physical teams like Memphis** [03:57](https://www.youtube.com/watch?v=kV-WwikdSnA&t=237s)
+
+**Unidentified reporter:** "Can you speak to 11 blocks tonight and just bringing the physicality to a physical team like Memphis tonight?"
+
+**Mitch Johnson:** "Coming into the game, we knew that was going to be physical. We just played here for the cup game and it was obviously a pretty physical game. So coming in here with that mindset and trying to set the tone from the jump with that, is something I think we did a good job with and I feel like the first half kind of showed that."
+
+[https://www.youtube.com/watch?v=kV-WwikdSnA&t=237s](https://www.youtube.com/watch?v=kV-WwikdSnA&t=237s)
+
+<small>[Clip it](presserclips://clip?v=kV-WwikdSnA&t=237&q=7) · [Send to Slack](presserclips://clip?v=kV-WwikdSnA&t=237&q=7&slack=1)</small>
 
 ---
 

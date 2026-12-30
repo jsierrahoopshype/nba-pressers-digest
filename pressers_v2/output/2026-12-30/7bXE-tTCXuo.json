@@ -1,0 +1,282 @@
+{
+  "video_title": "Isaiah Hartenstein on Balance | Postgame Media | December 29, 2026",
+  "speakers_seen": [
+    "Isaiah Hartenstein"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Isaiah Hartenstein",
+      "timestamp": "00:19",
+      "summary_phrase": "Isaiah Hartenstein on his balanced approach to game flow",
+      "names_mentioned": [],
+      "excerpt": "I think he doesn't really force anything. He lets the game come to him.",
+      "quote": "Very balanced. I think he doesn't really force anything. He lets the game come to him. I think today he just did a great job doing everything. If it's defense, offense, getting us involved, scoring, we know he's going to score, and so I think he did a great job today.",
+      "verbatim_original_language": "",
+      "start_seconds": 19,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Isaiah Hartenstein on his teammate's balanced play style: He lets the game come to him and does a great job doing everything on both ends of the floor.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Isaiah Hartenstein discusses a teammate's balanced performance during a postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Isaiah Hartenstein",
+      "timestamp": "01:01",
+      "summary_phrase": "Isaiah Hartenstein on building chemistry with teammates",
+      "names_mentioned": [
+        "Jared",
+        "Bennett"
+      ],
+      "excerpt": "Jared and I have been really building that connection, him just coming off being ready to shoot.",
+      "quote": "Especially when we play now, it's me, a guy, and then it's like Bennett, Jared, and I think one more guy. Just being able to get those guys open. Jared and I have been really building that connection, him just coming off being ready to shoot, and I think Bennett's been doing a great job just building on that.",
+      "verbatim_original_language": "",
+      "start_seconds": 61,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Isaiah Hartenstein says he is building a strong connection with Jared and Bennett, focusing on getting them open looks and staying ready to shoot.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jared McCain",
+          "Bennett"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Isaiah Hartenstein talks about building chemistry and connection with his teammates on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Isaiah Hartenstein",
+      "timestamp": "01:41",
+      "summary_phrase": "Mark Daigneault's coaching style and player confidence",
+      "names_mentioned": [
+        "Mark"
+      ],
+      "excerpt": "Mark is a great coach and he knows how to give you as much confidence as you need.",
+      "quote": "Mark is a great coach and he knows how to give you as much confidence as you need. I think he does a great job just making sure we're ready, making sure we know what our role is, what we need to do on a court, and then also just give us freedom at the same time, and so he's been doing a really good job at that.",
+      "verbatim_original_language": "",
+      "start_seconds": 101,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Isaiah Hartenstein credits Mark Daigneault for his coaching style, noting that he does a great job giving players confidence and freedom on the court.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mark Daigneault"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Isaiah Hartenstein praises head coach Mark Daigneault for his coaching style and the confidence he instills in players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Isaiah Hartenstein",
+      "timestamp": "02:13",
+      "summary_phrase": "Isaiah Hartenstein on using visualization to improve shooting",
+      "names_mentioned": [],
+      "excerpt": "I started using this app called Mastery, it's a visualization app that makes personalized visualization.",
+      "quote": "I started using this app called Mastery, it's a visualization app that makes personalized visualization. Your mind doesn't really know the difference between you doing it in real life or you visualizing it, and so I was able just to put myself in game scenarios, put myself in different situations through the app where I can see myself shooting the ball, I can see myself getting my floater back, and so I think that just helped a lot.",
+      "verbatim_original_language": "",
+      "start_seconds": 133,
+      "end_seconds": 163,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 8,
+      "social_post": "Isaiah Hartenstein reveals he uses a visualization app called Mastery to improve his shooting, saying his mind does not know the difference between visualizing and doing it in real life.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Isaiah Hartenstein explains how he uses a visualization app to improve his shooting and game performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Isaiah Hartenstein",
+      "timestamp": "03:32",
+      "summary_phrase": "Isaiah Hartenstein on Jared's development and poise",
+      "names_mentioned": [
+        "Jared"
+      ],
+      "excerpt": "He's really confident in his game and I think he reads the game a lot better now.",
+      "quote": "Just the poise. I think just like he's he's really confident in his game and I think he reads the game a lot better now. Me and him just our game, just knowing when to come off, when not to come off, when to keep curling. I know when he first got here, we had some turnovers, especially at the beginning, and yeah, I mean he plays so confident. We have a lot of confidence in him.",
+      "verbatim_original_language": "",
+      "start_seconds": 212,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Isaiah Hartenstein praises Jared's development and poise, noting that the young player is reading the game much better now and playing with high confidence.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jared McCain"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Isaiah Hartenstein discusses the development and increased confidence of his teammate Jared McCain.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Isaiah Hartenstein",
+      "timestamp": "04:51",
+      "summary_phrase": "Isaiah Hartenstein on the team's improved net rating",
+      "names_mentioned": [
+        "Chet"
+      ],
+      "excerpt": "If you look at the net rating, it's one of the best lineups we have.",
+      "quote": "I see it kind of similar to me and Chet when we first started. I think our first couple games everyone was like, 'This is terrible.' And so I think we're at a point now where it's, I mean if you look at the net rating, it's one of the best lineups we have. I think again, me being able to shoot now, but also me playing with him and figuring out what works, what doesn't work. We're switching a lot more with me at the four.",
+      "verbatim_original_language": "",
+      "start_seconds": 291,
+      "end_seconds": 324,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Isaiah Hartenstein compares his current chemistry to his early days with Chet, noting that their lineup now has one of the best net ratings on the team.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chet Holmgren"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Isaiah Hartenstein reflects on the team's improved net rating and his evolving role playing alongside Chet Holmgren.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Isaiah Hartenstein",
+      "timestamp": "05:37",
+      "summary_phrase": "Isaiah Hartenstein on finding his rhythm and spacing",
+      "names_mentioned": [],
+      "excerpt": "I think I've been taking good threes, but it's like figuring out how I can mix and match.",
+      "quote": "I think I've been taking good threes, but it's like figuring out how I can mix and match where it's not just I'm just staying on the perimeter, how I can still make sure like one of my strengths is offensive rebounding where that just doesn't kind of go away. And so I think you have to figure out, but that's a lot of stuff just comes with film and just watching that.",
+      "verbatim_original_language": "",
+      "start_seconds": 337,
+      "end_seconds": 365,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Isaiah Hartenstein on balancing perimeter shooting with his offensive rebounding: It is about figuring out how to mix and match without losing his strengths.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Isaiah Hartenstein discusses the challenge of balancing perimeter shooting with his offensive rebounding strengths.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Isaiah Hartenstein",
+      "timestamp": "06:21",
+      "summary_phrase": "Isaiah Hartenstein on playing different roles with different teammates",
+      "names_mentioned": [
+        "Janis",
+        "Julius"
+      ],
+      "excerpt": "I think it's two different things. With a guy, it's again more I'm playing the four.",
+      "quote": "I think it's two different things. With a guy, it's again more I'm playing the four, most of the time on a four, switching. And then with Chet, it's again kind of how I normally play just at the five, kind of playing against the five or playing against like a four where it's like a Janis or Julius where it's kind of a stronger four-man where I kind of have to defend. And so I think it's again just being able to adapt.",
+      "verbatim_original_language": "",
+      "start_seconds": 381,
+      "end_seconds": 413,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Isaiah Hartenstein discusses the tactical differences of playing the four versus the five, emphasizing the need to adapt his defensive approach depending on his frontcourt partner.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chet Holmgren",
+          "Giannis Antetokounmpo",
+          "Julius Randle"
+        ],
+        "teams": [
+          "OKC",
+          "MIL",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Isaiah Hartenstein explains how he adapts his defensive role when playing alongside different teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "7bXE-tTCXuo",
+  "url": "https://www.youtube.com/watch?v=7bXE-tTCXuo",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-30T05:17:19Z",
+  "duration_seconds": 441,
+  "processed_at": "2026-12-30T05:26:21Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}

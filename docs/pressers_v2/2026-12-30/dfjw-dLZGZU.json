@@ -1,0 +1,455 @@
+{
+  "video_title": "Santi Aldama On Scoring 24 Off The Bench | Mavericks Postgame vs. Heat",
+  "speakers_seen": [
+    "Santi Aldama"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Santi Aldama",
+      "timestamp": "00:09",
+      "summary_phrase": "Santi Aldama on the team's aggressive start against Miami",
+      "names_mentioned": [],
+      "excerpt": "Coach told us how good Miami is in the first quarter and I think we took that personal.",
+      "quote": "We play hard. We came out killing. Coach told us how good Miami is in the first quarter and I think we took that personal and we were like, okay, we're just not going to let them impose their game. And I think that we did a great job just starting the game off like that.",
+      "verbatim_original_language": "",
+      "start_seconds": 9,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Santi Aldama on the team's fast start against Miami: We came out killing. Coach told us how good Miami is in the first quarter and I think we took that personal and we were like okay we are just not going to let them impose their game.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Santi Aldama discusses the team's aggressive start against the Miami Heat during the postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Santi Aldama",
+      "timestamp": "00:37",
+      "summary_phrase": "Santi Aldama on maintaining confidence in his shooting",
+      "names_mentioned": [],
+      "excerpt": "Basketball becomes easier when the shots fall. I'm confident in my shot. I work a lot on my shot.",
+      "quote": "Basketball becomes easier when the shots fall. I'm confident in my shot. I work a lot on my shot. Obviously, you want the results to be good, but you can't be thinking about the result. You think about all the work you put in. For me, it's just if I'm open, I'm going to shoot it. I'm going to keep shooting, be more aggressive. That's what I need to do and try to help the team win.",
+      "verbatim_original_language": "",
+      "start_seconds": 37,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Santi Aldama on his shooting mentality: Basketball becomes easier when the shots fall. I am confident in my shot. I work a lot on my shot. For me it is just if I am open I am going to shoot it.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama explains his mindset regarding maintaining confidence in his shooting during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Santi Aldama",
+      "timestamp": "01:14",
+      "summary_phrase": "Santi Aldama on his role and shooting volume",
+      "names_mentioned": [],
+      "excerpt": "Every time I shoot a three, it's a high-level, high-impact shot. I think the more the better.",
+      "quote": "Every time I shoot a three, it's a high-level, high-impact shot. I think the more the better.",
+      "verbatim_original_language": "",
+      "start_seconds": 74,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Santi Aldama on his role: Every time I shoot a three it is a high level high impact shot. I think the more the better.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama comments on his shooting volume and the impact of his three-point attempts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Santi Aldama",
+      "timestamp": "01:31",
+      "summary_phrase": "Santi Aldama on the team's resilience and chemistry",
+      "names_mentioned": [],
+      "excerpt": "We're a very united team. When we were losing by three, that's the time to say, 'Look, five minutes left.'",
+      "quote": "We're a very united team. When we were losing by three, that's the time to say, 'Look, five minutes left, we're winning by three, we're where we want to be.' I think the team reconnected a little because in these dynamics, sometimes you think, 'Oh, we were winning by 20 and now we're winning by three.' But what you have to think is how to move and keep thinking about what's coming. We did a great job of saying, 'Let's put the next shot in, let's defend the next possession,' and not be thinking about what could happen or what already happened.",
+      "verbatim_original_language": "",
+      "start_seconds": 91,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Santi Aldama on the team's mindset during close games: We are a very united team. When we were losing by three that is the time to say look five minutes left we are winning by three we are where we want to be.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Santi Aldama discusses the team's resilience and ability to stay united during a close game against Miami.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Santi Aldama",
+      "timestamp": "02:36",
+      "summary_phrase": "Santi Aldama on the team's self-critique regarding the lead",
+      "names_mentioned": [],
+      "excerpt": "We had the lead and we were waiting a little to see what they were doing.",
+      "quote": "We had the lead and we were waiting a little to see what they were doing instead of being us the aggressors. So I think it's a room for to learn, to have the 48 minutes, the hand on the pedal and not relax in any moment.",
+      "verbatim_original_language": "",
+      "start_seconds": 156,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Santi Aldama on maintaining intensity: We had the lead and we were waiting a little to see what they were doing instead of being us the aggressors. It is room to learn to have the 48 minutes the hand on the pedal and not relax.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama reflects on the team's need to maintain intensity and not relax after building a lead.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Santi Aldama",
+      "timestamp": "03:14",
+      "summary_phrase": "Santi Aldama on his aggressive play and coaching feedback",
+      "names_mentioned": [
+        "Morrez"
+      ],
+      "excerpt": "I was open for the three and the layup. I just saw the layup, I should have shot the three.",
+      "quote": "I was open for the three and the layup. I just saw the layup, I should have shot the three. I'm glad that they're pissed because that means they want me to take the shot and I love that, but I should have just shot it.",
+      "verbatim_original_language": "",
+      "start_seconds": 194,
+      "end_seconds": 212,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Santi Aldama on coaching feedback: I was open for the three and the layup. I just saw the layup I should have shot the three. I am glad that they are pissed because that means they want me to take the shot and I love that.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Santi Aldama discusses his shot selection and feedback from the coaching staff regarding his aggressiveness.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Santi Aldama",
+      "timestamp": "03:52",
+      "summary_phrase": "Santi Aldama on the bench unit's chemistry and development",
+      "names_mentioned": [],
+      "excerpt": "Coach talks about second units. The best teams have the best second units.",
+      "quote": "We're just more comfortable with each other. We're getting some continuity. We're just trying to make the right plays. Coach talks about second units. The best teams have the best second units. So for us, that's kind of what we want to do. We want to be the best second unit in the league.",
+      "verbatim_original_language": "",
+      "start_seconds": 232,
+      "end_seconds": 253,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Santi Aldama on the bench unit: Coach talks about second units. The best teams have the best second units. For us that is kind of what we want to do. We want to be the best second unit in the league.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Santi Aldama talks about the development and chemistry of the team's second unit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Santi Aldama",
+      "timestamp": "04:27",
+      "summary_phrase": "Santi Aldama on playing alongside Cooper",
+      "names_mentioned": [
+        "Cooper"
+      ],
+      "excerpt": "He makes it very easy. The more I learn him, the more I learn how he moves.",
+      "quote": "He makes it very easy. The more I learn him, the more I learn how he moves, his spots and everything. It's just easier for me to find the open pockets where I can be open, but also where I can get my defender out of the way so he can be himself. But yeah, playing with him is beautiful.",
+      "verbatim_original_language": "",
+      "start_seconds": 267,
+      "end_seconds": 290,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Santi Aldama on playing with Cooper: He makes it very easy. The more I learn him the more I learn how he moves his spots and everything. Playing with him is beautiful.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Santi Aldama describes the experience of playing alongside teammate Cooper.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Santi Aldama",
+      "timestamp": "05:01",
+      "summary_phrase": "Santi Aldama on Cooper's spirits despite injury",
+      "names_mentioned": [
+        "Cooper"
+      ],
+      "excerpt": "He seems like Cooper, good spirits, just joking around. Obviously a little bit banged up.",
+      "quote": "He seems like Cooper, good spirits, just joking around. Obviously a little bit banged up. Hopefully everything is fine, but he's in good spirits, so hopefully that's that.",
+      "verbatim_original_language": "",
+      "start_seconds": 301,
+      "end_seconds": 312,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 4,
+      "social_post": "Santi Aldama provides an update on Cooper after the injury: He seems like Cooper good spirits just joking around. Obviously a little bit banged up. Hopefully everything is fine but he is in good spirits.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Santi Aldama provides an update on teammate Cooper's condition and spirits following an injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Santi Aldama",
+      "timestamp": "05:11",
+      "summary_phrase": "Santi Aldama on supporting teammates through injuries",
+      "names_mentioned": [
+        "Cooper"
+      ],
+      "excerpt": "It's tough when you see a guy go down. You kind of feel for them.",
+      "quote": "It's tough when you see a guy go down. You kind of feel for them because you understand how tough that is. And at the same time, you're like, 'Hey, we'll hold it down for you. We'll make sure we get the win for you.' It's never fun. It's the toughest part about basketball, obviously, but I think he'll be all right.",
+      "verbatim_original_language": "",
+      "start_seconds": 311,
+      "end_seconds": 335,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Santi Aldama on supporting injured teammates: It is tough when you see a guy go down. You kind of feel for them because you understand how tough that is. We will hold it down for you. We will make sure we get the win for you.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Santi Aldama discusses the team's support for Cooper after he left the game with an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Santi Aldama",
+      "timestamp": "05:49",
+      "summary_phrase": "Santi Aldama on his competitive mindset",
+      "names_mentioned": [],
+      "excerpt": "I feel like I was born with that mode. It's like a switch sometimes.",
+      "quote": "I feel like I was born with that mode. It's like a switch sometimes. I get in the zone and I black out and normally good things happen. We talked about just being more aggressive in general, so just bringing it without that needing to happen. But unfortunately or fortunately, that moment comes normally at some point in the game regardless. So just trying to be aggressive regardless of if I get yelled at or not.",
+      "verbatim_original_language": "",
+      "start_seconds": 349,
+      "end_seconds": 378,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Santi Aldama on his competitive mindset: I feel like I was born with that mode. It is like a switch sometimes. I get in the zone and I black out and normally good things happen.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama describes his competitive mindset and his approach to staying aggressive during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Santi Aldama",
+      "timestamp": "06:37",
+      "summary_phrase": "Santi Aldama on his overall contribution and team strategy",
+      "names_mentioned": [],
+      "excerpt": "Just in general, just making the right play. Understanding we start the game off hot.",
+      "quote": "Just in general, just making the right play. Understanding we start the game off hot, make a couple threes. Now, the team tries to avoid it. Every time I got an open shot, you could see the coaches just put their hands up. So just knowing that's an emphasis for the other team, so how can I use that leverage that the team doesn't want that to happen to get the guys more space?",
+      "verbatim_original_language": "",
+      "start_seconds": 397,
+      "end_seconds": 425,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Santi Aldama on his role: Every time I got an open shot you could see the coaches just put their hands up. So just knowing that is an emphasis for the other team so how can I use that leverage to get the guys more space.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama explains how he uses the defensive attention he receives to create space for his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Santi Aldama",
+      "timestamp": "07:31",
+      "summary_phrase": "Santi Aldama on Cooper's impact on floor spacing",
+      "names_mentioned": [
+        "Cooper"
+      ],
+      "excerpt": "When those are falling, it's so easy because now you have a guy that's his biggest strength is going downhill.",
+      "quote": "When those are falling, it's so easy because now you have a guy that's his biggest strength is going downhill. And now you can't get a contested three. Now everything's open. And you saw it, every time he drove, three guys would go and that's when he would do his thing, kick out and we would swing-swing and get an open shot. So it unlocks so much for us that we love it.",
+      "verbatim_original_language": "",
+      "start_seconds": 451,
+      "end_seconds": 479,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Santi Aldama on floor spacing: When those are falling it is so easy because now you have a guy that is his biggest strength is going downhill. It unlocks so much for us that we love it.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Santi Aldama discusses how Cooper's driving ability helps space the floor for the rest of the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Santi Aldama",
+      "timestamp": "08:11",
+      "summary_phrase": "Santi Aldama on Sergio's playmaking impact",
+      "names_mentioned": [
+        "Sergio"
+      ],
+      "excerpt": "It was pretty cool. I was like, 'All right, this is cool.'",
+      "quote": "It was pretty cool. I was like, 'All right, this is cool.' I wasn't sure, but probably our first assist or whatever. So that was awesome.",
+      "verbatim_original_language": "",
+      "start_seconds": 491,
+      "end_seconds": 501,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Santi Aldama on Sergio's playmaking: It was pretty cool. I was like alright this is cool. I was not sure but probably our first assist or whatever. So that was awesome.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Sergio"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Santi Aldama comments on Sergio's playmaking impact during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "dfjw-dLZGZU",
+  "url": "https://www.youtube.com/watch?v=dfjw-dLZGZU",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-30T05:07:48Z",
+  "duration_seconds": 515,
+  "processed_at": "2026-12-30T05:26:44Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

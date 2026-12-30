@@ -1,0 +1,321 @@
+{
+  "video_title": "Mitch Johnson On Spurs Needing Total Team Effort in Win vs. Grizzlies",
+  "speakers_seen": [
+    "Mitch Johnson",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "speakers": [
+        "Unidentified speaker",
+        "Mitch Johnson"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Mitch Johnson on Spurs' defensive effort and discipline against Grizzlies",
+      "names_mentioned": [],
+      "excerpt": "It's really hard in this league when you hold a team to 35 points then just sustain it.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "I'm curious what you thought of the third quarter?"
+        },
+        {
+          "speaker": "Mitch Johnson",
+          "text": "Obviously, some things to shore up there. Put them at the free throw line quite a bit, some undisciplined fouls. It's really hard in this league when you hold a team to 35 points then just sustain it. It sounds good, you want to play that standard and we're going to push ourselves to. But I think the biggest thing in that quarter was just a few things that we can control more of. If you make that a 28-point quarter, it feels a whole lot differently from all the good work you did in the first half than a 41-point quarter and that's what we have to continue to strive to be."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the Spurs third quarter defensive lapses against Memphis: It is really hard in this league when you hold a team to 35 points then just sustain it. We have things to shore up.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the Spurs' defensive performance and undisciplined fouls during the third quarter of their game against the Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "speakers": [
+        "Unidentified speaker",
+        "Mitch Johnson"
+      ],
+      "timestamp": "01:10",
+      "summary_phrase": "Mitch Johnson on Victor Wembanyama's offensive versatility and floor spacing",
+      "names_mentioned": [
+        "George Gervin",
+        "Victor Wembanyama"
+      ],
+      "excerpt": "Just try to continue to find his floor spots, get him the ball in advantageous situations.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Victor Wembanyama tied George Gervin's record for consecutive games with 25 or more points with 18. That offensive role, shooting from outside, inside, mid-range, just been dominant in this stretch."
+        },
+        {
+          "speaker": "Mitch Johnson",
+          "text": "Just try to continue to find his floor spots, get him the ball in advantageous situations on the floor and then in those environments understand that no matter what's being produced by the defense, there should be some type of option whether it's for Victor or one of his teammates."
+        }
+      ],
+      "start_seconds": 70,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on Victor Wembanyama's offensive role: Just try to continue to find his floor spots, get him the ball in advantageous situations on the floor and then in those environments understand that there should be some type of option.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama",
+          "George Gervin"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson comments on Victor Wembanyama's offensive versatility and his recent scoring streak that tied a franchise record.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "speakers": [
+        "Unidentified reporter",
+        "Mitch Johnson"
+      ],
+      "timestamp": "01:45",
+      "summary_phrase": "Mitch Johnson on Spurs' team-wide physicality and defensive rebounding",
+      "names_mentioned": [],
+      "excerpt": "When you play a team like this, it takes all five guys with that physicality around the rim.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "11 blocks tonight against a pretty physical team. Can you just talk about bringing the physicality to Memphis tonight?"
+        },
+        {
+          "speaker": "Mitch Johnson",
+          "text": "When you play a team like this, it takes all five guys with that physicality around the rim, 50-50 loose balls, rebounds, and you felt that throughout the game. They are aggressive around the paint and to the basketball. I thought we did a good job for the most part at that and it does take a total team effort. It's not one person or one matchup."
+        }
+      ],
+      "start_seconds": 105,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the Spurs defensive effort against the Grizzlies: When you play a team like this, it takes all five guys with that physicality around the rim. It is not one person or one matchup.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains the importance of team-wide physicality and rebounding in the Spurs' victory over the Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified reporter",
+        "Mitch Johnson"
+      ],
+      "timestamp": "02:17",
+      "summary_phrase": "Spurs' defensive identity based on versatility and collective effort",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I think just our versatility and our willingness to, you know, put the effort in on that end.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You guys are on a dominant defensive run. Outside the obvious, Victor Wembanyama of course, what makes you guys so good defensively?"
+        },
+        {
+          "speaker": "Mitch Johnson",
+          "text": "I think just our versatility and our willingness to put the effort in on that end. I feel like we have a lot of smart defenders and when we use our physicality in the right way and we don't foul, I feel like we're pretty hard to score on. And then you add Victor on top of that."
+        }
+      ],
+      "start_seconds": 137,
+      "end_seconds": 168,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on the Spurs defensive identity: I feel like we have a lot of smart defenders and when we use our physicality in the right way and we do not foul, I feel like we are pretty hard to score on.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson describes the defensive identity of the Spurs, highlighting their versatility and the impact of Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified reporter",
+        "Mitch Johnson"
+      ],
+      "timestamp": "02:48",
+      "summary_phrase": "The impact of team cohesion on Spurs' defensive performance",
+      "names_mentioned": [],
+      "excerpt": "The more we play with each other, the more comfortable we get with each other.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You just talked about just the cohesiveness that you guys have been together now for a while. How much does that play into it?"
+        },
+        {
+          "speaker": "Mitch Johnson",
+          "text": "It definitely plays a big part. I think just the more we play with each other, the more comfortable we get with each other, the better we'll play and the more we'll expect out of each other. Just seeing each other do well and if you expect that out of the next man, you're going to want to put your best foot forward too. So I think just the connectedness that we've been playing with has definitely been helping us."
+        }
+      ],
+      "start_seconds": 168,
+      "end_seconds": 208,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on team cohesion: The more we play with each other, the more comfortable we get with each other, the better we will play and the more we will expect out of each other.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses how team cohesion and familiarity among players have contributed to the Spurs' improved defensive performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified reporter",
+        "Mitch Johnson"
+      ],
+      "timestamp": "03:22",
+      "summary_phrase": "Reaction to Victor Wembanyama breaking George Gervin's franchise scoring record",
+      "names_mentioned": [
+        "George Gervin",
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I feel like you can put his name in the group with with anybody right now.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "That's 18 consecutive games with 25 or more points for Victor Wembanyama, breaking George Gervin's franchise record. Just hearing that, you know, George was such a pure scorer, but what's your reaction to that?"
+        },
+        {
+          "speaker": "Mitch Johnson",
+          "text": "I'm surprised you didn't tell me that sooner, honestly. I mean the way Vic's been playing all season, he's been unbelievable. So I feel like you can put his name in the group with with anybody right now, whether it's offensively or defensively. So I think that just speaks to the season he's having."
+        }
+      ],
+      "start_seconds": 202,
+      "end_seconds": 236,
+      "speaker_confidence": "inferred",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Mitch Johnson on Victor Wembanyama breaking George Gervin's franchise record: I feel like you can put his name in the group with anybody right now, whether it is offensively or defensively. That just speaks to the season he is having.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama",
+          "George Gervin"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reacts to Victor Wembanyama breaking George Gervin's franchise record for consecutive games with 25 or more points.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified reporter",
+        "Mitch Johnson"
+      ],
+      "timestamp": "03:57",
+      "summary_phrase": "Spurs' defensive mindset against physical teams like Memphis",
+      "names_mentioned": [],
+      "excerpt": "Coming into the game, we knew that was going to be physical.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Can you speak to 11 blocks tonight and just bringing the physicality to a physical team like Memphis tonight?"
+        },
+        {
+          "speaker": "Mitch Johnson",
+          "text": "Coming into the game, we knew that was going to be physical. We just played here for the cup game and it was obviously a pretty physical game. So coming in here with that mindset and trying to set the tone from the jump with that, is something I think we did a good job with and I feel like the first half kind of showed that."
+        }
+      ],
+      "start_seconds": 237,
+      "end_seconds": 270,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the Spurs mindset against Memphis: Coming into the game, we knew that was going to be physical. Trying to set the tone from the jump with that is something I think we did a good job with.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on the Spurs' mindset regarding physicality when facing a team like the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "kV-WwikdSnA",
+  "url": "https://www.youtube.com/watch?v=kV-WwikdSnA",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-30T05:21:17Z",
+  "duration_seconds": 271,
+  "processed_at": "2026-12-30T05:26:20Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}
