@@ -1,0 +1,295 @@
+{
+  "video_title": "“Everyone Is Going To Get Their Opportunity” | Chris Finch Practice Sound | 12.30.26",
+  "speakers_seen": [
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "timestamp": "00:05",
+      "summary_phrase": "Chris Finch on Anthony Edwards' offensive growth and confidence",
+      "names_mentioned": [
+        "Anthony Edwards"
+      ],
+      "excerpt": "being aggressive, assertive, committing to his shots, shot the three really well in Golden State",
+      "quote": "A confident offense. Being aggressive, assertive, committing to his shots, shot the three really well in Golden State. Denver, he played, made quick decisions, took people in straight-line drives, played confident offensively, things that we have been pushing him to do. Trust the shot and he has ability to get to his spots, but a lot of times he was not aggressive looking to finish those plays and he did that against Denver.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch says Anthony Edwards is playing with more confidence and aggressiveness lately, noting that the team has been pushing him to trust his shot and be more assertive on the floor.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anthony Edwards"
+        ],
+        "teams": [
+          "MIN",
+          "GSW",
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch discusses Anthony Edwards' offensive growth and recent performance against Denver and Golden State.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "00:39",
+      "summary_phrase": "Chris Finch on Anthony Edwards' coachability and need for confidence",
+      "names_mentioned": [
+        "Anthony Edwards"
+      ],
+      "excerpt": "he has got to continue to breathe more confidence into himself, you know, and he has got skills",
+      "quote": "Extremely coachable. He is great. It is literally his confidence. He has got to continue to breathe more confidence into himself, you know, and he has got skills, got tools, got size. At times I think he lets the game happen to him, you know, and I get it. He is trying to fit in and be a bit of a role player, but when you have your chances, you have to be aggressive.",
+      "text_blocks": [],
+      "start_seconds": 39,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Chris Finch on Anthony Edwards: He is extremely coachable, but he needs to stop trying to fit in as a role player. Finch says Edwards needs to breathe more confidence into himself and be aggressive when he has his chances.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anthony Edwards"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch evaluates Anthony Edwards' coachability and his need to play with more confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "01:05",
+      "summary_phrase": "Chris Finch praises Dante DiVincenzo's recent performance",
+      "names_mentioned": [
+        "Dante DiVincenzo"
+      ],
+      "excerpt": "He is flying around making all the plays he has always made.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Great. What is not to love?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "He is flying around making all the plays he has always made. There was a sequence where he got two offensive rebounds the other day. He makes so many hustle winning plays, extra effort plays, not to be denied. His shot is going to come as his legs get back. His shot still looks good, but as his legs get somewhere near mid-season shape, then it is going to be way more consistent."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Chris Finch"
+      ],
+      "reporter_split": true,
+      "start_seconds": 65,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch is loving the hustle from Donte DiVincenzo, calling him a player who makes winning plays. Finch expects his shot to become more consistent as his legs get back into mid-season shape.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch praises the hustle and recent performance of Donte DiVincenzo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "01:40",
+      "summary_phrase": "Chris Finch on Dante DiVincenzo's fearlessness and recovery",
+      "names_mentioned": [
+        "Dante DiVincenzo"
+      ],
+      "excerpt": "he is kind of dove in head first into a shallow pool. Like he is fearless",
+      "quote": "In fact, that is the opposite. He is kind of dove in head first into a shallow pool. Like he is fearless and I think that is the only way he felt comfortable attacking it. I do not think he would come back if there was any hesitancy. I know that obviously there is always anxiety before these things, you are coming back to get the confidence and all, but he was going to push it to the limits right away.",
+      "text_blocks": [],
+      "start_seconds": 100,
+      "end_seconds": 131,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Chris Finch says Donte DiVincenzo is fearless in his return to the court, noting that he did not think the guard would have come back if there was any hesitancy in his game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch describes Donte DiVincenzo's fearless approach to returning to the court after an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "02:30",
+      "summary_phrase": "Chris Finch on rotation depth and player opportunities",
+      "names_mentioned": [],
+      "excerpt": "we always preach that everyone is going to get their opportunity just through injuries or other things",
+      "quote": "We always preach that everyone is going to get their opportunity just through injuries or other things that happen with the rotation. It might be a trade, it could be people not playing well and fall out of the rotation, just lineup combinations, lots of different things. The PD staff and those guys have put the work in to stay ready and take advantage of those opportunities when they come.",
+      "text_blocks": [],
+      "start_seconds": 150,
+      "end_seconds": 177,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Chris Finch says everyone on the Timberwolves roster is going to get their opportunity this season, whether through injuries, trades, or rotation changes.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "trades",
+          "coaching decisions"
+        ],
+        "context": "Chris Finch explains how rotation changes due to injuries or trades provide opportunities for players to step up.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "03:25",
+      "summary_phrase": "Chris Finch on coaching fundamentals versus confidence",
+      "names_mentioned": [],
+      "excerpt": "it is harder to coach confidence because you can say the right things, you can be about instilling",
+      "quote": "It is harder to coach confidence because you can say the right things, you can be about instilling all the confidence, but at the end of the day they have to go out and put it into action and have the confidence in themselves. But we all know we are better when someone else believes in us, so that is what we are here for as coaches to support that journey too.",
+      "text_blocks": [],
+      "start_seconds": 205,
+      "end_seconds": 233,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch admits that it is hard to coach confidence, noting that while coaches can offer support, the players ultimately have to go out and put that belief into action themselves.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Chris Finch reflects on the difficulty of coaching confidence in players compared to teaching fundamentals.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Chris Finch",
+      "timestamp": "03:53",
+      "summary_phrase": "Chris Finch on the growth of a young player",
+      "names_mentioned": [],
+      "excerpt": "what I have seen from him is incredible maturity, growth. He came in, chip on his shoulder",
+      "quote": "What I have seen from him is incredible maturity, growth. He came in, chip on his shoulder, fall into the second round, that is totally understandable. He is really confident, he has got a lot of game. Like most young players, it is hard for them to come into somewhere and not, first time they have never played, like never played. So that is always a tough one. During training camp it was hard. He had a few moments I think with his attitude that kind of got the best of him. We addressed it, he responded, he has been really positive, he has embraced the work.",
+      "text_blocks": [],
+      "start_seconds": 233,
+      "end_seconds": 274,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch says a young player on the roster has shown incredible maturity after some early struggles in training camp where his attitude got the best of him.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch discusses the maturity and growth of a young player on the roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Chris Finch",
+      "timestamp": "05:00",
+      "summary_phrase": "Chris Finch on the importance of offensive rebounding",
+      "names_mentioned": [],
+      "excerpt": "those are the plays that those guys need to make when they are trying to get on",
+      "quote": "Those are the plays that those guys need to make when they are trying to get on the floor and stay on the floor. It is a big point of emphasis and those are things he can do without the ball, you know, and that is what you also need to do. But I really like his shot selection, I really like his defense and closed the game with him in Golden State for one reason only. I had incredible trust in his defense and the ability that he was going to not step outside of himself on offense and that is exactly what you want him to do.",
+      "text_blocks": [],
+      "start_seconds": 300,
+      "end_seconds": 342,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch explains why he closed with a specific player in Golden State: I had incredible trust in his defense and the ability that he was not going to step outside of himself on offense.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch explains why he trusted a specific player's defense to close out the game against Golden State.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "BUiC-VuZQSI",
+  "url": "https://www.youtube.com/watch?v=BUiC-VuZQSI",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-30T19:32:28Z",
+  "duration_seconds": 428,
+  "processed_at": "2026-12-30T20:19:22Z",
+  "run_id": "2026-12-30T2018Z-20utc",
+  "is_one_off": false
+}

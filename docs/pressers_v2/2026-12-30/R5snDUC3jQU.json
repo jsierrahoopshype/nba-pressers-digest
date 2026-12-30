@@ -1,0 +1,341 @@
+{
+  "video_title": "“You Have A Locker Room Full Of Good Guys” | Donte DiVincenzo Practice Sound | 12.30.26",
+  "speakers_seen": [
+    "Donte DiVincenzo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Donte DiVincenzo",
+      "timestamp": "00:08",
+      "summary_phrase": "Donte DiVincenzo on his physical recovery and rehabilitation process",
+      "names_mentioned": [],
+      "excerpt": "I'm still in rehab every day. That's my mindset, just trying to keep getting stronger, keep getting faster.",
+      "quote": "I feel good. I'm just trying to get stronger every day. I'm still in rehab every day. That's my mindset, just trying to keep getting stronger, keep getting faster and just working on my game as I'm back and forth.",
+      "verbatim_original_language": "",
+      "start_seconds": 8,
+      "end_seconds": 23,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Donte DiVincenzo says he is still in rehab every day as he works to get stronger and faster while returning to the court.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Donte DiVincenzo discusses his ongoing recovery and rehabilitation process during a practice media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Donte DiVincenzo",
+      "timestamp": "00:35",
+      "summary_phrase": "Donte DiVincenzo on maintaining confidence while returning from injury",
+      "names_mentioned": [],
+      "excerpt": "You can't be out there thinking about anything. I think that's when you get yourself in trouble.",
+      "quote": "I've been playing for a little while before I came back, so there's a sense of confidence. But you can't be out there thinking about anything. I think that's when you get yourself in trouble. So, I trust in my work, trust in the training staff, and honestly, just trust in myself.",
+      "verbatim_original_language": "",
+      "start_seconds": 35,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Donte DiVincenzo on his return from injury: I trust in my work, trust in the training staff, and honestly, just trust in myself.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Donte DiVincenzo describes his mindset and trust in the training staff while returning to play from an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Donte DiVincenzo",
+      "timestamp": "01:21",
+      "summary_phrase": "Donte DiVincenzo on building chemistry with new Timberwolves teammates",
+      "names_mentioned": [
+        "Kawhi Leonard",
+        "Isaiah Hartenstein",
+        "Mike Conley",
+        "Karl-Anthony Towns",
+        "Rudy Gobert"
+      ],
+      "excerpt": "The familiarity with those guys is the only people that I had really played with.",
+      "quote": "It's weird because playing through rehab, I was playing with Kawhi Leonard, I was playing with Isaiah Hartenstein, I was playing with Mike Conley, I was playing with Karl-Anthony Towns and Rudy Gobert. So the familiarity with those guys is the only people that I had really played with. All the new guys like Trey, I'm familiar with. We played together in Sacramento, so it's not too much different.",
+      "verbatim_original_language": "",
+      "start_seconds": 81,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Donte DiVincenzo discusses the familiarity of playing with teammates like Mike Conley and Rudy Gobert during his rehab process.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kawhi Leonard",
+          "Isaiah Hartenstein",
+          "Mike Conley",
+          "Karl-Anthony Towns",
+          "Rudy Gobert",
+          "Trey Lyles"
+        ],
+        "teams": [
+          "MIN",
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Donte DiVincenzo reflects on his familiarity with teammates he played with during his rehabilitation period.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Donte DiVincenzo",
+      "timestamp": "02:08",
+      "summary_phrase": "Donte DiVincenzo on the Timberwolves' roster construction and versatility",
+      "names_mentioned": [
+        "Anthony Edwards",
+        "Rudy Gobert"
+      ],
+      "excerpt": "We have a lot of guys where you can play big, we can play small.",
+      "quote": "The big thing is Anthony Edwards being injured, it's just a different way to play. And also when you look at the way our team was constructed last year and this year, it's just different. We have a lot of guys where you can play big, we can play small and have Rudy Gobert in the middle. There's so many different combinations that it is a different makeup.",
+      "verbatim_original_language": "",
+      "start_seconds": 128,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Donte DiVincenzo notes that the Timberwolves are playing a different way with Anthony Edwards injured and the roster construction being different from last year.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Anthony Edwards",
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Donte DiVincenzo explains how Anthony Edwards' injury and the team's roster construction impact their playing style.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Donte DiVincenzo",
+      "timestamp": "02:39",
+      "summary_phrase": "Donte DiVincenzo on the interchangeability of the Timberwolves' rotation",
+      "names_mentioned": [],
+      "excerpt": "The best thing about this year that we have is everything's interchangeable.",
+      "quote": "The best thing about this year that we have is everything's interchangeable. There's not like, oh, two plays for me coming off or whatever. It's like everybody's interchangeable, and it makes us really dangerous to go out there.",
+      "verbatim_original_language": "",
+      "start_seconds": 159,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Donte DiVincenzo says the best thing about this year is that everything is interchangeable, which makes the Timberwolves dangerous.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Donte DiVincenzo discusses the interchangeable nature of the Timberwolves' rotation and offensive system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Donte DiVincenzo",
+      "timestamp": "03:28",
+      "summary_phrase": "Donte DiVincenzo on the confidence of young Timberwolves players",
+      "names_mentioned": [
+        "Isaiah Hartenstein",
+        "Mike Conley",
+        "Rudy Gobert"
+      ],
+      "excerpt": "It's the confidence within yourself and the confidence from everybody around you.",
+      "quote": "A lot of it is just the confidence factor. It's the confidence within yourself and the confidence from everybody around you. Isaiah Hartenstein hasn't been here before. He doesn't know how the NBA season works. He doesn't understand that your time is going to come. So it's easy to get down on yourself when you believe in your ability. To see him put in the work every day and push me through my rehab, him and Mike Conley and Rudy Gobert, those three were big in guarding me.",
+      "verbatim_original_language": "",
+      "start_seconds": 208,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Donte DiVincenzo credits Isaiah Hartenstein, Mike Conley, and Rudy Gobert for helping him through his rehab process.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Isaiah Hartenstein",
+          "Mike Conley",
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Donte DiVincenzo talks about the importance of confidence and support from veteran teammates during his rehab.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Donte DiVincenzo",
+      "timestamp": "05:03",
+      "summary_phrase": "Donte DiVincenzo on why he enjoys living in Minnesota",
+      "names_mentioned": [],
+      "excerpt": "It's that balance of the love and appreciation and also just feeling like a normal resident.",
+      "quote": "It's that balance of the love and appreciation and also just feeling like a normal resident in the community. Ever since I got here, they've welcomed my family, welcomed myself. You get the love when you're out, but you don't get bothered. I think it's that perfect balance for me and that's why I wanted to be here in the summer.",
+      "verbatim_original_language": "",
+      "start_seconds": 303,
+      "end_seconds": 326,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Donte DiVincenzo on why he enjoys living in Minnesota: You get the love when you are out, but you do not get bothered. It is that perfect balance.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Donte DiVincenzo explains why he enjoys living in Minnesota and the community's reception.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Donte DiVincenzo",
+      "timestamp": "05:48",
+      "summary_phrase": "Donte DiVincenzo on the G League players' commitment to the team",
+      "names_mentioned": [],
+      "excerpt": "My appreciation goes through the roof for the G League guys.",
+      "quote": "It's a lot of love, and you know that you're in good hands at the same time. But my appreciation goes through the roof for the G League guys. They've had a grueling schedule during that week, and they still came up here and made the most out of the opportunity. It felt great to just be around them.",
+      "verbatim_original_language": "",
+      "start_seconds": 348,
+      "end_seconds": 371,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Donte DiVincenzo expresses his appreciation for the G League players who stepped up and made the most of their opportunity with the team.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Donte DiVincenzo expresses appreciation for the G League players who joined the team for practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Donte DiVincenzo",
+      "timestamp": "06:29",
+      "summary_phrase": "Donte DiVincenzo on the Timberwolves' organizational culture and commitment",
+      "names_mentioned": [
+        "Chris Finch"
+      ],
+      "excerpt": "Everybody's committed to one goal and it's winning games.",
+      "quote": "Everybody's committed to one goal and it's winning games. But also with that is the development of everybody. Chris Finch trusts in the young guys, he throws them out there, gives them the opportunity. We have a standard, and if you play that right way, you play up to that standard, you're going to get your shot, you're going to get your opportunity.",
+      "verbatim_original_language": "",
+      "start_seconds": 389,
+      "end_seconds": 413,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Donte DiVincenzo says Chris Finch trusts the young guys and gives them the opportunity to play if they meet the team standard.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chris Finch"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Donte DiVincenzo discusses the Timberwolves' organizational culture and the trust Chris Finch places in young players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Donte DiVincenzo",
+      "timestamp": "07:12",
+      "summary_phrase": "Donte DiVincenzo on the Timberwolves' system and player development",
+      "names_mentioned": [],
+      "excerpt": "The on-court stuff is programmed to what we do. It's not programmed to just get your game better.",
+      "quote": "The on-court stuff is programmed to what we do. It's not programmed to just get your game better and have a bag, per se. You can work on that stuff on your own time. But exploring your skills within our system, within our offense, within our sets, I think makes it simpler for those guys.",
+      "verbatim_original_language": "",
+      "start_seconds": 432,
+      "end_seconds": 453,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Donte DiVincenzo explains that the Timberwolves focus on exploring skills within the team system rather than just individual development.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Donte DiVincenzo explains how the team's offensive system helps young players develop their skills.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "R5snDUC3jQU",
+  "url": "https://www.youtube.com/watch?v=R5snDUC3jQU",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-30T19:34:07Z",
+  "duration_seconds": 525,
+  "processed_at": "2026-12-30T20:19:19Z",
+  "run_id": "2026-12-30T2018Z-20utc",
+  "is_one_off": false
+}

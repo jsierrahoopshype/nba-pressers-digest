@@ -2890,5 +2890,102 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {}
+ "pending": {
+  "6yhkD1zdb6k": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 10,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T20:19:42Z",
+   "run_id": "2026-12-30T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-30",
+   "speaker": "Isaiah Evans",
+   "title": "“I’ve Really Grown As A Person” | Isaiah Evans Practice Sound | 12.30.26",
+   "top_quote": "Just trusting the game plan, just following the blueprint. Just noticing the trend over here, a lot of guys got to wait their turn, so I am cool with that. As long as I know there is a plan, I am cool with following the plan.",
+   "video_id": "6yhkD1zdb6k"
+  },
+  "7bshlmB4hw0": {
+   "channel": "Cleveland Cavaliers",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T20:19:42Z",
+   "run_id": "2026-12-30T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-30",
+   "speaker": "Sam Merrill",
+   "title": "Cavs Practice | Sam Merrill Media Availability | 12.30.2026",
+   "top_quote": "I always want to continue to get better and add more and that's never going to change. And then continue to have discussions with the staff about how I can be more effective.",
+   "video_id": "7bshlmB4hw0"
+  },
+  "BUiC-VuZQSI": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T20:19:42Z",
+   "run_id": "2026-12-30T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-30",
+   "speaker": "Chris Finch",
+   "title": "“Everyone Is Going To Get Their Opportunity” | Chris Finch Practice Sound | 12.30.26",
+   "top_quote": "A confident offense. Being aggressive, assertive, committing to his shots, shot the three really well in Golden State. Denver, he played, made quick decisions, took people in straight-line drives, played confident offensively, things that we have been pushing him to do. Trust the shot and he has ability to get to his spots, but a lot of times he was not aggressive looking to finish those plays and he did that against Denver.",
+   "video_id": "BUiC-VuZQSI"
+  },
+  "Hh4H8epigfs": {
+   "channel": "Cleveland Cavaliers",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T20:19:42Z",
+   "run_id": "2026-12-30T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-30",
+   "speaker": "Kenny Atkinson",
+   "title": "Cavs Practice | Kenny Atkinson Media Availability | 12.30.2026",
+   "top_quote": "I would say a lot of it's self-driven. That's how he plays. I think second of all, we have made a little bit more of an emphasis to play more off-ball actions, even for Donovan, I think. Him and Donovan, more pin-downs, and I think we'll continue that trend because I know the efficiency numbers are really good, so going to keep exploring that.",
+   "video_id": "Hh4H8epigfs"
+  },
+  "R5snDUC3jQU": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 10,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T20:19:42Z",
+   "run_id": "2026-12-30T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-30",
+   "speaker": "Donte DiVincenzo",
+   "title": "“You Have A Locker Room Full Of Good Guys” | Donte DiVincenzo Practice Sound | 12.30.26",
+   "top_quote": "I feel good. I'm just trying to get stronger every day. I'm still in rehab every day. That's my mindset, just trying to keep getting stronger, keep getting faster and just working on my game as I'm back and forth.",
+   "video_id": "R5snDUC3jQU"
+  },
+  "YLnpA5-lExU": {
+   "channel": "HoopsHype",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T20:19:42Z",
+   "run_id": "2026-12-30T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-30",
+   "speaker": "Cyro Asseo",
+   "title": "Warriors Trade For Anthony Davis From Wizards For Draymond Green, Porzingis, 2032 First-Round Pick",
+   "top_quote": "This is an all-in move for Stephen Curry's closing championship window. After the James Wiseman years and the two-timeline plan that never worked out under Bob Myers, the Warriors have stopped worrying about picks, and rightfully so. Curry finally gets a co-star that he's longed for ever since the departure of Kevin Durant.",
+   "video_id": "YLnpA5-lExU"
+  }
+ }
 }

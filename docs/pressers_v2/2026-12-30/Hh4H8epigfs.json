@@ -1,0 +1,283 @@
+{
+  "video_title": "Cavs Practice | Kenny Atkinson Media Availability | 12.30.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:15",
+      "summary_phrase": "Kenny Atkinson on Donovan Mitchell's increased off-ball movement",
+      "names_mentioned": [
+        "Donovan Mitchell"
+      ],
+      "excerpt": "I think a lot of it's self-driven. That's how he plays.",
+      "quote": "I would say a lot of it's self-driven. That's how he plays. I think second of all, we have made a little bit more of an emphasis to play more off-ball actions, even for Donovan, I think. Him and Donovan, more pin-downs, and I think we'll continue that trend because I know the efficiency numbers are really good, so going to keep exploring that.",
+      "text_blocks": [],
+      "start_seconds": 15,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson says the Cavs are making a conscious effort to run more off-ball actions for Donovan Mitchell because the efficiency numbers are so good.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Mitchell"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the tactical adjustments made to increase Donovan Mitchell's off-ball movement during practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:03",
+      "summary_phrase": "Kenny Atkinson on Donovan Mitchell's growing confidence in taking risks",
+      "names_mentioned": [
+        "Donovan Mitchell"
+      ],
+      "excerpt": "I think he feels more confident in taking risks.",
+      "quote": "I think with him playing so many minutes now, we're just discovering things about him. I think he feels more confident in taking risks. And to me, the risks are playmaking, getting into the paint, higher usage. You're seeing, I feel like we're seeing more drives from him to the rim, so he's expanded his game really.",
+      "text_blocks": [],
+      "start_seconds": 63,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson says Donovan Mitchell is playing with more confidence and taking more risks as a playmaker, noting that the team is seeing more drives to the rim from him.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Mitchell"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson explains how Donovan Mitchell is expanding his game through increased playmaking and aggressive drives to the rim.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:49",
+      "summary_phrase": "Kenny Atkinson on Sam Merrill's defensive impact and size",
+      "names_mentioned": [
+        "Sam Merrill"
+      ],
+      "excerpt": "I think Sam plays punches higher than his weight class.",
+      "quote": "I personally think Sam plays punches higher than his weight class. I think that's first off. And that was one of the concerns, like, oh man, he's not your typical 6'8\" wing, but I think the fact that he's held his own is super important.",
+      "text_blocks": [],
+      "start_seconds": 109,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Kenny Atkinson is impressed with Sam Merrill on the defensive end, saying he plays punches higher than his weight class despite not being a typical wing size.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Sam Merrill"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson praises Sam Merrill for his defensive performance despite concerns regarding his physical size.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:47",
+      "summary_phrase": "Kenny Atkinson on managing Sam Merrill's minutes",
+      "names_mentioned": [
+        "Sam Merrill"
+      ],
+      "excerpt": "This is a new world for him, minutes-wise.",
+      "quote": "The thing with Sam is this is a new world for him, minutes-wise. We just got to keep that in mind. Can we keep running him out there 33 minutes a game, 32 minutes a game? That wasn't the plan coming in. It seems to be okay right now, but we just got to see if that's sustainable.",
+      "text_blocks": [],
+      "start_seconds": 167,
+      "end_seconds": 189,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavs are monitoring Sam Merrill's heavy minutes load, noting that playing 32 to 33 minutes a game was not the original plan for him.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Sam Merrill"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson expresses concern about the sustainability of Sam Merrill's current high minute load.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:42",
+      "summary_phrase": "Kenny Atkinson on helping young players manage their workload",
+      "names_mentioned": [],
+      "excerpt": "You can't keep working at the rate in your individual work.",
+      "quote": "Just the off-court, the extra work stuff, dosifying that. You can't keep working at the rate in your individual work. It's impossible to do both, I think, for a young guy. And then getting them to understand the importance of their habits, sleep, diet. I feel really comfortable that we are on top of that as a staff.",
+      "text_blocks": [],
+      "start_seconds": 222,
+      "end_seconds": 244,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson explains how the coaching staff helps young players manage their workload by dosifying individual work and emphasizing habits like sleep and diet.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson explains the team's approach to managing the workload and off-court habits of young players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "04:32",
+      "summary_phrase": "Kenny Atkinson on balancing player development and minutes",
+      "names_mentioned": [],
+      "excerpt": "My wish and desire is him to be in that 20 to 25 minute bucket.",
+      "quote": "My wish and desire is him to be in that 20 to 25 minute bucket. Get him there and keep him there. That's how much I believe in the talent.",
+      "text_blocks": [],
+      "start_seconds": 272,
+      "end_seconds": 284,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says his goal is to get a specific player into the 20 to 25 minute range because he believes in the talent.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson clarifies his ideal target for a player's rotation minutes based on his belief in their talent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "05:11",
+      "summary_phrase": "Kenny Atkinson on educating young players on not overtraining",
+      "names_mentioned": [
+        "Jaylen Brown"
+      ],
+      "excerpt": "Having been an assistant in that position, it's a real push-pull.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Jaylen was the same. We really had to educate him on not overtraining. It's a new world for them. How do you get them to see the big picture?"
+        },
+        {
+          "speaker": "Kenny Atkinson",
+          "text": "Having been an assistant in that position, it's a real push-pull. You have to give the players some space to work on their game too."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Kenny Atkinson"
+      ],
+      "reporter_split": true,
+      "start_seconds": 311,
+      "end_seconds": 332,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson discusses the challenge of educating young players on not overtraining, noting that it is a real push and pull to give them space to work on their game.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaylen Tyson"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the challenge of educating young players on the importance of not overtraining.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "06:03",
+      "summary_phrase": "Kenny Atkinson on Jaylen Brown's practice performance",
+      "names_mentioned": [
+        "Jaylen Brown"
+      ],
+      "excerpt": "We had a great stay ready game today.",
+      "quote": "We had a great stay ready game today, which are really game-like. We try to make them five-on-five game, and he was great. So that's trending in the right direction from what I see.",
+      "text_blocks": [],
+      "start_seconds": 363,
+      "end_seconds": 376,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson says Jaylen Brown looked great in today's five on five stay ready game and is trending in the right direction.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaylen Tyson"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson provides an update on Jaylen Tyson's performance during a simulated game session in practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "Hh4H8epigfs",
+  "url": "https://www.youtube.com/watch?v=Hh4H8epigfs",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-30T18:43:02Z",
+  "duration_seconds": 385,
+  "processed_at": "2026-12-30T20:19:33Z",
+  "run_id": "2026-12-30T2018Z-20utc",
+  "is_one_off": false
+}

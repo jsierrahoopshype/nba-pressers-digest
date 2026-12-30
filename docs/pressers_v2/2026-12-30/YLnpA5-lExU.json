@@ -1,0 +1,134 @@
+{
+  "video_title": "Warriors Trade For Anthony Davis From Wizards For Draymond Green, Porzingis, 2032 First-Round Pick",
+  "speakers_seen": [
+    "Cyro Asseo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cyro Asseo",
+      "timestamp": "00:26",
+      "summary_phrase": "Warriors go all-in on Anthony Davis for Curry's championship window",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Anthony Davis"
+      ],
+      "excerpt": "This is an all-in move for Stephen Curry's closing championship window.",
+      "quote": "This is an all-in move for Stephen Curry's closing championship window. After the James Wiseman years and the two-timeline plan that never worked out under Bob Myers, the Warriors have stopped worrying about picks, and rightfully so. Curry finally gets a co-star that he's longed for ever since the departure of Kevin Durant.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 5,
+      "social_post": "The Warriors are going all in on the Steph Curry window by trading for Anthony Davis. Cyro Asseo says this move signals the end of the two timeline plan and finally gives Curry the co star he has longed for since Kevin Durant left.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Stephen Curry",
+          "Anthony Davis",
+          "Kevin Durant"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Cyro Asseo discusses the Golden State Warriors' strategic decision to trade for Anthony Davis to support Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cyro Asseo",
+      "timestamp": "01:18",
+      "summary_phrase": "Warriors trade complexity and potential multi-team expansion for Draymond Green",
+      "names_mentioned": [
+        "Draymond Green",
+        "Jake Fischer",
+        "Marc Stein"
+      ],
+      "excerpt": "The deal is not finished yet. According to Jake Fischer, the Warriors are giving Washington a day or two.",
+      "quote": "The deal is not finished yet. According to Jake Fischer of the Marc Stein line, the Warriors are giving Washington a day or two to shop Draymond Green because the Wizards must clear two roster spots. ESPN says this could expand to three or four teams, and Green may never play a game in Washington, even though AJ Dybantsa wants him to stay and mentor him.",
+      "text_blocks": [],
+      "start_seconds": 78,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 4,
+      "social_post": "The Anthony Davis to Warriors trade is not finished yet. The Wizards are currently shopping Draymond Green to clear roster spots and the deal could expand to include up to four teams according to reports.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Draymond Green",
+          "AJ Dybantsa"
+        ],
+        "teams": [
+          "GSW",
+          "WAS"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Cyro Asseo explains the ongoing trade logistics involving Draymond Green and the Washington Wizards' need to clear roster spots.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cyro Asseo",
+      "timestamp": "02:01",
+      "summary_phrase": "Bobby Marks explains the complex rules for Draymond Green's potential return",
+      "names_mentioned": [
+        "Bobby Marks",
+        "Draymond Green",
+        "Mike Conley"
+      ],
+      "excerpt": "If Washington waives him, he can't re-sign with the Warriors.",
+      "quote": "Bobby Marks says if Washington waives him, he can't re-sign with the Warriors. But if the Wizards were to trade him in a separate deal and that team waives him, he could return to the Warriors, just like Mike Conley did with Minnesota last year.",
+      "text_blocks": [],
+      "start_seconds": 121,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Could Draymond Green return to the Warriors after being traded to Washington? Bobby Marks explains the complex rules involved and why a secondary trade might be the only path for a reunion.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Bobby Marks",
+          "Draymond Green",
+          "Mike Conley"
+        ],
+        "teams": [
+          "GSW",
+          "WAS",
+          "MIN"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Cyro Asseo outlines the potential scenarios for Draymond Green's future based on analysis from Bobby Marks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "YLnpA5-lExU",
+  "url": "https://www.youtube.com/watch?v=YLnpA5-lExU",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-30T16:37:43Z",
+  "duration_seconds": 176,
+  "processed_at": "2026-12-30T20:19:31Z",
+  "run_id": "2026-12-30T2018Z-20utc",
+  "is_one_off": false
+}

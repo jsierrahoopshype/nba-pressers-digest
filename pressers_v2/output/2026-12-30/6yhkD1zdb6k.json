@@ -1,0 +1,347 @@
+{
+  "video_title": "“I’ve Really Grown As A Person” | Isaiah Evans Practice Sound | 12.30.26",
+  "speakers_seen": [
+    "Isaiah Evans"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Isaiah Evans",
+      "timestamp": "00:33",
+      "summary_phrase": "Isaiah Evans on trusting the Timberwolves' development plan",
+      "names_mentioned": [],
+      "excerpt": "Just trusting the game plan, just following the blueprint.",
+      "quote": "Just trusting the game plan, just following the blueprint. Just noticing the trend over here, a lot of guys got to wait their turn, so I am cool with that. As long as I know there is a plan, I am cool with following the plan.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Isaiah Evans on his role with the Timberwolves: I am cool with waiting my turn as long as I know there is a plan. I am just trusting the game plan and following the blueprint.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Isaiah Evans discusses his willingness to follow the Minnesota Timberwolves development plan and wait for his opportunity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Isaiah Evans",
+      "timestamp": "00:57",
+      "summary_phrase": "Isaiah Evans on the support from veteran Timberwolves teammates",
+      "names_mentioned": [],
+      "excerpt": "It means a lot from them guys, especially some of the dudes I have been watching since a little kid.",
+      "quote": "It means a lot from them guys, especially some of the dudes I have been watching since a little kid. It definitely means a lot to me.",
+      "text_blocks": [],
+      "start_seconds": 57,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Isaiah Evans says it means a lot to play alongside Timberwolves veterans he has been watching since he was a little kid.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Isaiah Evans reflects on the support he receives from veteran teammates he grew up watching.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Isaiah Evans",
+      "timestamp": "01:21",
+      "summary_phrase": "Dante's mentorship and advice for young Timberwolves players",
+      "names_mentioned": [
+        "Dante",
+        "Zion",
+        "Cody"
+      ],
+      "excerpt": "How did he push you guys knowing that he has been in the position that you guys are trying to",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Dante talked about the work for his part in rehab of getting back on the floor, going against Zion, Cody, and the gratefulness that he has for you guys pushing him."
+        },
+        {
+          "speaker": "Isaiah Evans",
+          "text": "How did he push you guys knowing that he has been in the position that you guys are trying to get to, playing in the NBA and sticking in the NBA? Yeah, obviously Dante has been here for a minute. So even when he is trying to get back on the floor and we are figuring things out, he is still giving us little tips and tricks, things that go make the game a little bit easier, things that he has picked up along the way. So it is definitely mutually beneficial."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Isaiah Evans"
+      ],
+      "reporter_split": true,
+      "start_seconds": 81,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Isaiah Evans on learning from Dante: He is still giving us little tips and tricks that make the game a little bit easier. It is definitely mutually beneficial.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dante",
+          "Zion Williamson",
+          "Cody"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Isaiah Evans explains how Dante provides mentorship and advice to younger players while recovering from injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Isaiah Evans",
+      "timestamp": "01:51",
+      "summary_phrase": "Isaiah Evans on playing with defensive aggression",
+      "names_mentioned": [],
+      "excerpt": "They really let the dudes foul out there a lot. I am not really expecting them.",
+      "quote": "They really let the dudes foul out there a lot. I am not really expecting them. They really be letting us get away with a lot, other teams get away with a lot. So it is really just going out there and playing and being as aggressive as they are going to let you be. That is going to get you minutes, that is what they have been preaching to us since we was kids. I want to play a long time in this league and if that is what it is going to take, then that is what I am going to do.",
+      "text_blocks": [],
+      "start_seconds": 111,
+      "end_seconds": 151,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Isaiah Evans on his defensive mindset: They really let the dudes foul out there a lot. It is just going out there and being as aggressive as they are going to let you be. That is what is going to get you minutes.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Isaiah Evans discusses his approach to playing with defensive aggression and adapting to officiating standards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Isaiah Evans",
+      "timestamp": "02:35",
+      "summary_phrase": "Isaiah Evans on learning the NBA officiating standard",
+      "names_mentioned": [],
+      "excerpt": "The good part about it is I get to watch it first, so I get to see how they are going to call it.",
+      "quote": "The good part about it is I get to watch it first, so I get to see how they are going to call it. But at the same time, they let certain people get away with certain things. So it is just understanding how to play the game, kind of just seeing how it is going to play out.",
+      "text_blocks": [],
+      "start_seconds": 155,
+      "end_seconds": 178,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Isaiah Evans on NBA officiating: They let certain people get away with certain things. It is just understanding how to play the game and seeing how it is going to play out.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Isaiah Evans talks about observing officiating patterns to understand how to play effectively in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Isaiah Evans",
+      "timestamp": "02:52",
+      "summary_phrase": "Jaden McDaniels' mentorship of Isaiah Evans",
+      "names_mentioned": [
+        "Jaden"
+      ],
+      "excerpt": "For sure. It is really just verbal, he is just giving me like mental tips, but then again I just",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You look Jaden-esque out there at times. Have you gotten to build kind of a relationship with him where he is kind of teaching you how to use your length in that defense?"
+        },
+        {
+          "speaker": "Isaiah Evans",
+          "text": "For sure. It is really just verbal, he is just giving me like mental tips, but then again I just get to watch it for himself because a lot of the stuff is instincts and experience. So a lot of the time it is just taking mental notes, being locked in on the bench, and those guys are out there doing their thing. You really just pick up things by watching."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Isaiah Evans"
+      ],
+      "reporter_split": true,
+      "start_seconds": 172,
+      "end_seconds": 212,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Isaiah Evans on learning from Jaden McDaniels: A lot of the stuff is instincts and experience. You really just pick up things by watching.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Isaiah Evans discusses learning defensive techniques and using his length by observing Jaden McDaniels.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Isaiah Evans",
+      "timestamp": "03:32",
+      "summary_phrase": "Isaiah Evans on his approach to offensive rebounding",
+      "names_mentioned": [],
+      "excerpt": "I am more on the side of doing what needs to be done.",
+      "quote": "I am more on the side of doing what needs to be done. I have not really made a mark in the league yet, so a lot of people when I step on the court, they kind of just forget that I am there. So it allowed me to get those early ones, especially that first game I got in.",
+      "text_blocks": [],
+      "start_seconds": 212,
+      "end_seconds": 235,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Isaiah Evans on his rebounding: I have not really made a mark in the league yet, so people kind of just forget that I am there. It allowed me to get those early ones.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Isaiah Evans explains his mindset regarding offensive rebounding and taking advantage of being overlooked by opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Isaiah Evans",
+      "timestamp": "04:02",
+      "summary_phrase": "Isaiah Evans on his mindset as a second-round pick",
+      "names_mentioned": [],
+      "excerpt": "I knew the team, it was not I had to prove anything to the guys on the team.",
+      "quote": "It was more just like I knew the team, it was not I had to prove anything to the guys on the team. It was really everybody else, you know.",
+      "text_blocks": [],
+      "start_seconds": 242,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Isaiah Evans on his mindset as a rookie: I knew the team, it was not that I had to prove anything to the guys on the team. It was really everybody else.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Isaiah Evans reflects on his mindset as a second-round pick and his motivation to prove himself to the league.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Isaiah Evans",
+      "timestamp": "04:40",
+      "summary_phrase": "Isaiah Evans on his personal and professional growth",
+      "names_mentioned": [],
+      "excerpt": "I have really grown as a person a lot to be honest.",
+      "quote": "I have really grown as a person a lot to be honest. As far as on the court, each year since I have been in college, I have been able to just be a really good defender, just elevate myself each year. So I am just excited to see where I can take it. And as far as off the court, just you know, dealing with relationships and you know, dealing with your inner circle, a lot of that stuff matters. And then just building a routine.",
+      "text_blocks": [],
+      "start_seconds": 280,
+      "end_seconds": 313,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "I have really grown as a person a lot to be honest, says Isaiah Evans. He credits his growth to building a routine and managing his inner circle.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Isaiah Evans discusses his personal and professional growth since his time in college.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Isaiah Evans",
+      "timestamp": "05:22",
+      "summary_phrase": "Isaiah Evans on the physical demands of his rookie season",
+      "names_mentioned": [],
+      "excerpt": "Physically I had to really mature. That was the basis, I had all the skill.",
+      "quote": "Physically I had to really mature. That was the basis, I had all the skill. It was just my freshman year, the physicality was just what made the difference. And then like sophomore year, it was just I got the opportunity I was ready, you know. So that was just that.",
+      "text_blocks": [],
+      "start_seconds": 322,
+      "end_seconds": 342,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Isaiah Evans on his transition to the NBA: Physically I had to really mature. That was the basis, I had all the skill. The physicality was just what made the difference.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Isaiah Evans explains how he had to physically mature to succeed in the NBA after his college career.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "6yhkD1zdb6k",
+  "url": "https://www.youtube.com/watch?v=6yhkD1zdb6k",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-30T20:12:17Z",
+  "duration_seconds": 385,
+  "processed_at": "2026-12-30T20:19:20Z",
+  "run_id": "2026-12-30T2018Z-20utc",
+  "is_one_off": false
+}
