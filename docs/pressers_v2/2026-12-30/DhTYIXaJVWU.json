@@ -1,0 +1,163 @@
+{
+  "video_title": "Tuomas Iisalo Press Conference | Grizzlies vs. Spurs",
+  "speakers_seen": [
+    "Tuomas Iisalo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "00:14",
+      "summary_phrase": "Tuomas Iisalo on defensive lapses and transition struggles",
+      "names_mentioned": [],
+      "excerpt": "gave up way too many leak outs, transition baskets, open shots out of rotation",
+      "quote": "After very good defense, I thought in the first quarter, which kept us within seven points, in the second quarter, we gave up way too many leak outs, transition baskets, open shots out of rotation. 41 points lost that quarter by 23, and that quarter holds the keys to our improvement.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo says the second quarter was the key to the loss against the Spurs, citing too many leak outs and open shots out of rotation as the main issues for the Grizzlies.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo discusses the defensive lapses and transition baskets allowed by his team during the second quarter against the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "01:34",
+      "summary_phrase": "Tuomas Iisalo on countering high pick-and-roll defensive pressure",
+      "names_mentioned": [
+        "Stephon Castle",
+        "Devin Vassell"
+      ],
+      "excerpt": "The offense has been designed so that it doesn't have to be a particular player",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "When teams are defending with such high pick-up points as they did tonight with guys, defenders like Stephon Castle, Devin Vassell, it prevents you from getting into those second-side actions a little quicker. What are some potential adjustments?"
+        },
+        {
+          "speaker": "Tuomas Iisalo",
+          "text": "I think we have pretty good counters for that overall. The offense has been designed so that it doesn't have to be a particular player that brings the ball up, and because of this, we can go directly to what you said about the second-side actions."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Tuomas Iisalo"
+      ],
+      "reporter_split": true,
+      "start_seconds": 94,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo on facing high pick up point pressure from defenders like Stephon Castle and Devin Vassell, noting the offense is designed to bypass the primary ball handler to get into second side actions.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephon Castle",
+          "Devin Vassell"
+        ],
+        "teams": [
+          "MEM",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo explains how the defensive pressure from Stephon Castle and Devin Vassell affects his team's offensive execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "02:18",
+      "summary_phrase": "Tuomas Iisalo on the Spurs' defensive personnel and rim protection",
+      "names_mentioned": [],
+      "excerpt": "they have very good point of attack defenders on the perimeter",
+      "quote": "Overall, what I think is difficult with this team is they have very good point of attack defenders on the perimeter, and then they have a very talented rim protector behind this. But it's not just this, but they also work very hard and in sync for the rotations, and they know what they have in their team and they've gotten reps in high-stakes games, and you can see that the routine is very strong.",
+      "text_blocks": [],
+      "start_seconds": 138,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo breaks down the Spurs defensive identity, highlighting their combination of elite point of attack defenders and rim protection as a difficult challenge for the Grizzlies.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo analyzes the defensive strengths and rotation habits of the San Antonio Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "02:50",
+      "summary_phrase": "Tuomas Iisalo on the impact of Harrison Barnes and Stephon Castle",
+      "names_mentioned": [
+        "Harrison Barnes",
+        "Stephon Castle"
+      ],
+      "excerpt": "those two guys are not only talented, they're already very good",
+      "quote": "Those two guys are not only talented, they're already very good, and they're good both directions. They are two-way players in a way that they are able to guard multiple positions, really one to four, and then on top of this, they have different type of skill sets, but both guys can play on and off the ball now, especially as Stephon Castle has developed his shooting. He's no longer a real cross-match candidate for most of the teams.",
+      "text_blocks": [],
+      "start_seconds": 170,
+      "end_seconds": 200,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo praises the development of Stephon Castle, noting that with his improved shooting, he is no longer a cross match candidate for opposing defenses.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Harrison Barnes",
+          "Stephon Castle"
+        ],
+        "teams": [
+          "MEM",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo praises the two-way versatility and development of Harrison Barnes and Stephon Castle.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "DhTYIXaJVWU",
+  "url": "https://www.youtube.com/watch?v=DhTYIXaJVWU",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-30T13:29:52Z",
+  "duration_seconds": 308,
+  "processed_at": "2026-12-30T14:20:19Z",
+  "run_id": "2026-12-30T1419Z-14utc",
+  "is_one_off": false
+}

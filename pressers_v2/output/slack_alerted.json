@@ -2884,5 +2884,22 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {}
+ "pending": {
+  "DhTYIXaJVWU": {
+   "channel": "Memphis Grizzlies",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-30T14:20:25Z",
+   "run_id": "2026-12-30T1419Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-30",
+   "speaker": "Tuomas Iisalo",
+   "title": "Tuomas Iisalo Press Conference | Grizzlies vs. Spurs",
+   "top_quote": "After very good defense, I thought in the first quarter, which kept us within seven points, in the second quarter, we gave up way too many leak outs, transition baskets, open shots out of rotation. 41 points lost that quarter by 23, and that quarter holds the keys to our improvement.",
+   "video_id": "DhTYIXaJVWU"
+  }
+ }
 }
