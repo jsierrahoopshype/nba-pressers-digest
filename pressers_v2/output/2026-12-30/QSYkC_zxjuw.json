@@ -1,0 +1,150 @@
+{
+  "video_title": "Taylor Jenkins Postgame Press Conference | 12.29.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:04",
+      "summary_phrase": "Taylor Jenkins on the Grizzlies' resilience after a slow start",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "our response resilience we didn't let it slip away too much",
+      "quote": "Obviously they had a good second quarter there, down 15. A little slippage there to start the third quarter, but our response, our resilience, we didn't let it slip away too much. We got into single digits. It was a game of runs there down the stretch. Shai obviously made some big-time plays. Could have adjusted a little bit earlier, but when we did, he just had solutions. They did a great job executing against some of our defensive schemes, but just really proud of the fight from the group.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins on the Grizzlies resilience after a slow start against the Thunder: We had a little slippage to start the third quarter but our response and our resilience kept us in the game down the stretch.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the team's resilience and defensive performance following a loss to the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:43",
+      "summary_phrase": "Taylor Jenkins praises Shai Gilgeous-Alexander's aggressive offensive performance",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "he started right out of the gate. I thought he had a great start to the game",
+      "quote": "He started right out of the gate. I thought he had a great start to the game. Great pop, getting downhill, shooting it confidently from the three-point line, playing on the ball, playing off the ball, playing in space and attacking against a physical defense with the gaps. He was great orchestrating some things there, especially in the second half when we started recognizing let's lean into him being a playmaker. He made some big-time plays. Overall, great performance, but it really started from the very beginning of the game.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins on Shai Gilgeous Alexander: He had a great start to the game with great pop. When we started recognizing let us lean into him being a playmaker he made some big time plays.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "MIL",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins evaluates the offensive performance of Shai Gilgeous-Alexander during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:13",
+      "summary_phrase": "Taylor Jenkins on Cascade's impact off the bench",
+      "names_mentioned": [
+        "Cascade"
+      ],
+      "excerpt": "he just played with great pace, cashing in his opportunities, scoring but playmaking and rebounding and defending",
+      "quote": "He just played with great pace, cashing in his opportunities, scoring but playmaking and rebounding and defending. A guy that can just touch the paint for us, he was pretty good with his decision-making on the offensive side. Scraps and competes on the defensive side, but he gave us a huge boost. We needed to get into the interior of their defense tonight and I thought he did a really good job doing that when he was in the game.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins on Cascade: He just played with great pace and was pretty good with his decision making. We needed to get into the interior of their defense tonight and he did a really good job doing that.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cascade"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins comments on the contributions provided by Cascade off the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:50",
+      "summary_phrase": "Taylor Jenkins on Cal's increased physicality and defensive impact",
+      "names_mentioned": [
+        "Cal",
+        "Mara"
+      ],
+      "excerpt": "it was awesome to see. He had some big-time plays there offensively, finishes, but even translated",
+      "quote": "It was awesome to see. He had some big-time plays there offensively, finishes, but even translated into some of the defensive 50-50s or even just getting hits with a little bit more assertiveness. That's something that we're trying to stretch out of Cal a little bit more. For him to recognize that, even when we were down in the third quarter, that really helped spark us. Obviously played the entire third to have that endurance and still play with that level of activity and physicality on both sides was really important for us tonight to give us a chance there in the fourth quarter.",
+      "text_blocks": [],
+      "start_seconds": 110,
+      "end_seconds": 150,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins on Cal: It was awesome to see him play with more assertiveness. For him to recognize that even when we were down in the third quarter that really helped spark us.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cal"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the increased physicality and defensive impact shown by Cal during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "QSYkC_zxjuw",
+  "url": "https://www.youtube.com/watch?v=QSYkC_zxjuw",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-30T03:50:24Z",
+  "duration_seconds": 165,
+  "processed_at": "2026-12-30T04:00:21Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}

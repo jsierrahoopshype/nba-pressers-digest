@@ -1,0 +1,275 @@
+{
+  "video_title": "Brandon Miller Talks About Big 2nd Half vs. Magic | 12/29/2026",
+  "speakers_seen": [
+    "Brandon Miller"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Brandon Miller",
+      "timestamp": "00:15",
+      "summary_phrase": "Brandon Miller on the team's physical defensive effort against Orlando",
+      "names_mentioned": [],
+      "excerpt": "just matching their intensity, matching their physicality, got us the win tonight.",
+      "quote": "I think just the effort and the focus towards the end of the game. Obviously knowing in the first half it was going to be a physical game, a physical match. So just matching their intensity, matching their physicality, got us the win tonight.",
+      "text_blocks": [],
+      "start_seconds": 15,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Brandon Miller on the Hornets win over the Magic: Matching their intensity and physicality in the second half was the key to getting the win tonight.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Brandon Miller discusses the team's defensive effort and physicality in the second half of their victory against the Orlando Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Brandon Miller",
+      "timestamp": "00:45",
+      "summary_phrase": "Brandon Miller on his chemistry and relationship with Nick Smith Jr.",
+      "names_mentioned": [
+        "Nick Smith Jr."
+      ],
+      "excerpt": "having a guy like that on the floor, not even just with me, just with the Hornets in general",
+      "quote": "That's big bro, big Jelly. Having a guy like that on the floor with me, it's always going to be fun times. Whether we're going through a tough moment or having the most fun as we can, we're going to make fun out of the situation. Having a guy like that on the floor, not even just with me, just with the Hornets in general, I think it makes a lot of stuff easier. He's been around a long time, so just him helping the younger guys and helping the mindsets around the building has been great for us.",
+      "text_blocks": [],
+      "start_seconds": 45,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Brandon Miller on playing with Nick Smith Jr: Having big Jelly on the floor makes everything easier. He has been great for the younger guys and the mindset around the building.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nick Smith Jr."
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandon Miller describes his close relationship and on-court chemistry with teammate Nick Smith Jr.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Brandon Miller",
+      "timestamp": "01:35",
+      "summary_phrase": "Brandon Miller on team preparation and resilience without key players",
+      "names_mentioned": [
+        "Kobe Bufkin",
+        "DaQuan Jeffries"
+      ],
+      "excerpt": "I got to tell my hats off to the younger guys of just stepping up to the plate.",
+      "quote": "Just being ready. I think just being the more prepared team as we go into these games, missing Kobe, Khan. I think obviously we see that, but I got to tell my hats off to the younger guys of just stepping up to the plate. It's not an easy task of just playing NBA basketball in general. So just always having their back, keeping them positive, goes a long way in this season.",
+      "text_blocks": [],
+      "start_seconds": 95,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Brandon Miller credits the younger Hornets for stepping up while the team deals with injuries: It is not an easy task playing NBA basketball but they are stepping up to the plate.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kobe Bufkin",
+          "Khan"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Brandon Miller praises the younger players for stepping up while teammates Kobe Bufkin and Khan are sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Brandon Miller",
+      "timestamp": "02:21",
+      "summary_phrase": "Brandon Miller on the development of Christian Brown",
+      "names_mentioned": [
+        "Christian Brown",
+        "Dennis Smith Jr."
+      ],
+      "excerpt": "him coming in as a young guy, being the sponge that we need, him just wanting to learn",
+      "quote": "He's been terrific for us. Him coming in as a young guy, being the sponge that we need, him just wanting to learn everything about the game and obviously just perfect his craft. I think that's all we can ask for in this building. As long as he comes in and has fun, that goes into this season and just the positivity behind who he is.",
+      "text_blocks": [],
+      "start_seconds": 141,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Brandon Miller on the development of Christian Brown: He has been terrific for us. He is a sponge who wants to learn everything about the game and perfect his craft.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Christian Brown"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandon Miller comments on the development and positive attitude of teammate Christian Brown.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Brandon Miller",
+      "timestamp": "03:01",
+      "summary_phrase": "Brandon Miller on building confidence for when the full roster returns",
+      "names_mentioned": [],
+      "excerpt": "we just got to put the pieces of the puzzle together. When those guys come back, shouldn't be a hard task",
+      "quote": "Obviously we just got to put the pieces of the puzzle together. When those guys come back, shouldn't be a hard task. I think they'll be great and confident when they come back, just to help us pull these wins off.",
+      "text_blocks": [],
+      "start_seconds": 181,
+      "end_seconds": 197,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Brandon Miller on the Hornets roster: We just have to put the pieces of the puzzle together. When the guys come back it should not be a hard task to keep pulling these wins off.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Brandon Miller discusses the team's outlook on integrating returning players back into the rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Brandon Miller",
+      "timestamp": "03:45",
+      "summary_phrase": "Brandon Miller on his defensive mindset and screening adjustments",
+      "names_mentioned": [],
+      "excerpt": "screening better. Obviously we know he's a great defender, an effort guy, one of their guys that they look at",
+      "quote": "I think just screening better. Obviously we know he's a great defender, an effort guy, one of their guys that they look at as a leader. So just having a guy like that guard me all game, I can't do nothing but respect it. Hats off to him for checking me the whole game. But I mean just screening angles, screening people to get them off of me, or whether it's fighting with the same physicality just to get to my spots, stuff like that.",
+      "text_blocks": [],
+      "start_seconds": 225,
+      "end_seconds": 258,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Brandon Miller on his matchup against a tough defender: I can do nothing but respect it. Hats off to him for checking me the whole game. I just had to focus on screening angles and fighting to get to my spots.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Brandon Miller explains the adjustments he made to handle defensive pressure and screening during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Brandon Miller",
+      "timestamp": "04:30",
+      "summary_phrase": "Brandon Miller on Dennis Smith Jr.'s veteran leadership",
+      "names_mentioned": [
+        "Dennis Smith Jr."
+      ],
+      "excerpt": "he's probably one of our guys that encourages everybody else to pick up full court",
+      "quote": "I think that's his vet mentality. He's been around for a long time. I believe he's probably one of our guys that encourages everybody else to pick up full court. I think we seen him get a shot clock violation later down in the game. I think that brings us energy when he gets stops like that on other teams. So just having a guy like that who's willing to pick up full court the whole game gives us an advantage.",
+      "text_blocks": [],
+      "start_seconds": 270,
+      "end_seconds": 301,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Brandon Miller on Dennis Smith Jr: His vet mentality brings us energy. Having a guy willing to pick up full court the whole game gives us a real advantage.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dennis Smith Jr."
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandon Miller highlights the defensive energy and veteran leadership provided by Dennis Smith Jr.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Brandon Miller",
+      "timestamp": "05:08",
+      "summary_phrase": "Brandon Miller on the team's focus during closing stretches",
+      "names_mentioned": [],
+      "excerpt": "just being more focused as the end of the game comes to us.",
+      "quote": "Just being more focused as the end of the game comes to us. Obviously we know teams are going to pick up their physicality in the fourth. So just playing, fighting that physicality, matching their intensity, and just staying focused.",
+      "text_blocks": [],
+      "start_seconds": 308,
+      "end_seconds": 323,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Brandon Miller on closing out games: We know teams are going to pick up their physicality in the fourth quarter. It is all about matching that intensity and staying focused.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Brandon Miller reflects on the importance of maintaining focus and intensity during the closing stretches of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "YJ64jsu33eE",
+  "url": "https://www.youtube.com/watch?v=YJ64jsu33eE",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-30T03:35:09Z",
+  "duration_seconds": 324,
+  "processed_at": "2026-12-30T04:00:24Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}

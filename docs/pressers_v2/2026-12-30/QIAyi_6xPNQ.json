@@ -1,0 +1,147 @@
+{
+  "video_title": "Ousmane Dieng Postgame Media Availability | 12.29.26",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Ousmane Dieng"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ousmane Dieng",
+      "speakers": [
+        "Unidentified reporter",
+        "Ousmane Dieng"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Ousmane Dieng on team's resilience after a difficult third quarter",
+      "names_mentioned": [],
+      "excerpt": "good thing is we responded after that. Usually we just let that go and they make a run",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "The opening part of the third quarter where they were able to stretch it to 22 proved to be just a little too much to overcome. What happened coming out of the half, but then how were you guys also able to flip it and get back into it?"
+        },
+        {
+          "speaker": "Ousmane Dieng",
+          "text": "Yeah, like you say, that slow start coming out of the half. Good thing is we responded after that. Usually we just let that go and they make a run, and they make a run and then we just keep playing like we playing like the opening. But yeah, no, we responded well to that, and we just got to play 48 minutes together and that's it."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ousmane Dieng says the key for the team moving forward is to play 48 minutes together after a slow start in the third quarter proved too much to overcome against the Bucks.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ousmane Dieng discusses the team's response to a slow start in the third quarter during his postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ousmane Dieng",
+      "speakers": [
+        "Unidentified reporter",
+        "Ousmane Dieng"
+      ],
+      "timestamp": "00:44",
+      "summary_phrase": "Ousmane Dieng on team's defensive progress and need for consistency",
+      "names_mentioned": [],
+      "excerpt": "we got to be better to recognize and like correct it faster",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Taylor talked about that pregame even, how there were just little pockets where it kind of gets away either offensively or defensively. Do you feel like you guys are trending in a better direction defensively at least the last week or so?"
+        },
+        {
+          "speaker": "Ousmane Dieng",
+          "text": "Yeah, I think so. Like you say, on certain moment of the game we not playing as well as we play the rest of the game. So that's those little moment we got to correct and yeah, be better to recognize and like correct it faster."
+        }
+      ],
+      "start_seconds": 44,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ousmane Dieng believes the team is trending in the right direction defensively but admits they still need to correct the lapses that occur during certain moments of the game.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ousmane Dieng reflects on the team's defensive consistency and the need to correct lapses during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ousmane Dieng",
+      "speakers": [
+        "Unidentified speaker",
+        "Ousmane Dieng"
+      ],
+      "timestamp": "01:22",
+      "summary_phrase": "Ousmane Dieng on the challenge of defending Shai Gilgeous-Alexander",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "we got to make him shoot tough shot and yeah, I think we did it well",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Obviously a guy like Shai can make that tough. It seemed like every time you all got within two possessions or three possessions in the fourth, they were able to go to an MVP and get buckets. Just how difficult was that down the stretch in terms of trying to get over the hump when he's able to kind of do what he does?"
+        },
+        {
+          "speaker": "Ousmane Dieng",
+          "text": "I mean yeah, he's a great player, MVP for a reason. So yeah, he's going to make tough shot, but we got to make him shoot tough shot and yeah, I think we did it well some some part of the game. We did well the first game we played them, was not that good today and he made shots so."
+        }
+      ],
+      "start_seconds": 82,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Ousmane Dieng on trying to slow down Shai Gilgeous Alexander down the stretch. He says the MVP is going to make tough shots but the team needs to be better at forcing him into difficult looks.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "MIL",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ousmane Dieng explains the difficulty of defending Shai Gilgeous-Alexander during the final minutes of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "QIAyi_6xPNQ",
+  "url": "https://www.youtube.com/watch?v=QIAyi_6xPNQ",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-30T03:58:34Z",
+  "duration_seconds": 171,
+  "processed_at": "2026-12-30T04:00:19Z",
+  "run_id": "2026-12-30-overnight",
+  "is_one_off": false
+}

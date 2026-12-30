@@ -2,17 +2,51 @@
 
 # Best of the best
 
-**1. Nickeil Alexander-Walker — "he has got my vote if I had one" — Nickeil Alexander-Walker on Dyson Daniels' All-Star consideration** [04:35](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=275s)
+**1. Nickeil Alexander-Walker — "He's been amazing. I love playing with Dyson." — Nickeil Alexander-Walker on Dyson Daniels' All-Star potential** [04:48](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s)
 
-Nickeil Alexander-Walker: "Yeah, he has got my vote if I had one. I think I do. But he has been amazing. I love playing with Dyson. Everything he does for us, we wouldn't be here. I know it is a team effort and everyone has contributed, but for me, Dyson, the way he competes every night, what he does is not fun. I don't think a lot of people have understand the work that he has to do on a nightly basis, and willingly does it, doesn't complain, still a great teammate, gives confidence, finds guys, connects us as a group. Yeah, I mean it is invaluable. I love him and he has been doing great and he has got my vote."
+Nickeil Alexander-Walker: "Yeah, he's got my vote if I had one. Or I think I do. But he's been amazing. I love playing with Dyson. Everything he does for us, we wouldn't be here. I know it's a team effort and everyone has contributed, but for me, Dyson is, the way he competes every night, what he does is not fun. And I don't think a lot of people have understand the work that he has to do on a nightly basis and willingly does it, doesn't complain, still a great teammate, gives confidence, finds guys, connects us as a group. Yeah, I mean it's invaluable. I love him and he's been doing great and he's got my vote."
 
-[https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=275s](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=275s)
+[https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s)
 
 From: [Hawks vs. Bulls Postgame Press Conference: Nickeil Alexander-Walker](https://www.youtube.com/watch?v=8U_ECn7Hv8A) · *Atlanta Hawks*
 
-<small>[Clip it](presserclips://clip?v=8U_ECn7Hv8A&t=275&q=3) · [Send to Slack](presserclips://clip?v=8U_ECn7Hv8A&t=275&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4) · [Send to Slack](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4&slack=1)</small>
 
-**2. Kelly Oubre Jr. — "Rick Carlisle is a genius and you know we are a bunch of fighters." — Kelly Oubre Jr. credits Rick Carlisle for the game-winning play** [00:38](https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=38s)
+**2. Kevin Porter Jr. — "Can you kind of envision what things will look like with those two guys back?" — Kevin Porter Jr. on impact of returning teammates** [04:50](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
+
+**Unidentified reporter:** "Obviously you haven't played with **Paulo** yet here and limited time with **Franz**."
+
+**Kevin Porter Jr.:** "Can you kind of envision what things will look like with those two guys back? I mean, yeah, those are our front runners, so with them back, we're definitely going to be better number one. And number two, I think our defense will be tremendously better with them too. So we're waiting for them, and you know, they've been talking, talking to us each and every game, giving us energy in every way they can, and we definitely miss them, but we got to take care of business, so you know, when they get back, they can just flow and not have so much pressure on them."
+
+[https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
+
+From: [POSTGAME SOUND: ORLANDO MAGIC VS. CHARLOTTE HORNETS \| COACH SWEENEY & KEVIN PORTER JR.](https://www.youtube.com/watch?v=YkFA0Iz4Hp8) · *Orlando Magic*
+
+<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=12) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=12&slack=1)</small>
+
+**3. Ousmane Dieng — "we got to make him shoot tough shot and yeah, I think we did it well" — Ousmane Dieng on the challenge of defending Shai Gilgeous-Alexander** [01:22](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=82s)
+
+**Unidentified speaker:** "Obviously a guy like Shai can make that tough. It seemed like every time you all got within two possessions or three possessions in the fourth, they were able to go to an MVP and get buckets. Just how difficult was that down the stretch in terms of trying to get over the hump when he's able to kind of do what he does?"
+
+**Ousmane Dieng:** "I mean yeah, he's a great player, MVP for a reason. So yeah, he's going to make tough shot, but we got to make him shoot tough shot and yeah, I think we did it well some some part of the game. We did well the first game we played them, was not that good today and he made shots so."
+
+[https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=82s](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=82s)
+
+From: [Ousmane Dieng Postgame Media Availability \| 12.29.26](https://www.youtube.com/watch?v=QIAyi_6xPNQ) · *Milwaukee Bucks*
+
+<small>[Clip it](presserclips://clip?v=QIAyi_6xPNQ&t=82&q=3) · [Send to Slack](presserclips://clip?v=QIAyi_6xPNQ&t=82&q=3&slack=1)</small>
+
+**4. Brandon Miller — "having a guy like that on the floor, not even just with me, just with the Hornets in general" — Brandon Miller on his chemistry and relationship with Nick Smith Jr.** [00:45](https://www.youtube.com/watch?v=YJ64jsu33eE&t=45s)
+
+Brandon Miller: "That's big bro, big Jelly. Having a guy like that on the floor with me, it's always going to be fun times. Whether we're going through a tough moment or having the most fun as we can, we're going to make fun out of the situation. Having a guy like that on the floor, not even just with me, just with the Hornets in general, I think it makes a lot of stuff easier. He's been around a long time, so just him helping the younger guys and helping the mindsets around the building has been great for us."
+
+[https://www.youtube.com/watch?v=YJ64jsu33eE&t=45s](https://www.youtube.com/watch?v=YJ64jsu33eE&t=45s)
+
+From: [Brandon Miller Talks About Big 2nd Half vs. Magic \| 12/29/2026](https://www.youtube.com/watch?v=YJ64jsu33eE) · *Charlotte Hornets*
+
+<small>[Clip it](presserclips://clip?v=YJ64jsu33eE&t=45&q=2) · [Send to Slack](presserclips://clip?v=YJ64jsu33eE&t=45&q=2&slack=1)</small>
+
+**5. Kelly Oubre Jr. — "Rick Carlisle is a genius and you know we are a bunch of fighters." — Kelly Oubre Jr. credits Rick Carlisle for the game-winning play** [00:38](https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=38s)
 
 Kelly Oubre Jr.: "**Rick Carlisle** is a genius and you know we are a bunch of fighters and we are going to fight to the end, man, and we willed our way to that win."
 
@@ -22,16 +56,6 @@ From: [Kelly Oubre Jr.’s  MUST WATCH Interview After Hitting the Game-Winner A
 
 <small>[Clip it](presserclips://clip?v=Ow5wNnWYWrA&t=38&q=2) · [Send to Slack](presserclips://clip?v=Ow5wNnWYWrA&t=38&q=2&slack=1)</small>
 
-**3. Kevin Porter Jr. — "Those are our front runners, so with them back, we're definitely going to be better." — Kevin Porter Jr. on team improvement with returning players** [04:50](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
-
-Kevin Porter Jr.: "I mean, yeah, those are our front runners, so with them back, we're definitely going to be better, number one. And number two, I think our defense will be tremendously better with them too. So we're waiting for them and they've been talking to us each and every game, giving us energy in every way they can. We definitely miss them, but we got to take care of business so when they get back they can just flow and not have so much pressure on them."
-
-[https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
-
-From: [POSTGAME SOUND: ORLANDO MAGIC VS. CHARLOTTE HORNETS \| COACH SWEENEY & KEVIN PORTER JR.](https://www.youtube.com/watch?v=YkFA0Iz4Hp8) · *Orlando Magic*
-
-<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=10) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=10&slack=1)</small>
-
 ---
 
 ## Hawks vs. Bulls Postgame Press Conference: Nickeil Alexander-Walker — *Atlanta Hawks*
@@ -40,29 +64,37 @@ Source: [https://www.youtube.com/watch?v=8U_ECn7Hv8A](https://www.youtube.com/wa
 
 _Speakers identified: Nickeil Alexander-Walker_
 
-**1. Nickeil Alexander-Walker — "we got a good group of guys that care about the game, care about winning, want to play together" — Nickeil Alexander-Walker on team resilience after a tough loss** [00:10](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=10s)
+**1. Nickeil Alexander-Walker — "You're going to have some great ones, you're going to have some bad ones. You got to find the median." — Nickeil Alexander-Walker on team resilience and consistency** [00:10](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=10s)
 
-Nickeil Alexander-Walker: "I think we got a good group of guys that care about the game, care about winning, want to play together. In this NBA, you are going to have some great ones, you are going to have some bad ones. You got to find the median and be consistent, stay the course. You are not always going to like the way it feels, but sometimes that is just how it goes."
+Nickeil Alexander-Walker: "I think we got a good group of guys that care about the game, care about winning, want to play together. In this NBA, you're going to have some great ones, you're going to have some bad ones. You got to find the median and stay consistent, stay the course. You're not always going to like the way it feels, but sometimes that's just how it goes."
 
 [https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=10s](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=10s)
 
 <small>[Clip it](presserclips://clip?v=8U_ECn7Hv8A&t=10&q=1) · [Send to Slack](presserclips://clip?v=8U_ECn7Hv8A&t=10&q=1&slack=1)</small>
 
-**2. Nickeil Alexander-Walker — "he is still a rookie and hasn't even played half a NBA season yet" — Nickeil Alexander-Walker on teammate Dyson Daniels' development** [03:45](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=225s)
+**2. Nickeil Alexander-Walker — "Every now and then it's good to have reminders just to zoom out, have fun." — Nickeil Alexander-Walker on managing the pressure of the NBA season** [01:07](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=67s)
 
-Nickeil Alexander-Walker: "I don't think he lacks confidence. I think it is just about honestly understanding it, paying attention to the game. He is still a rookie and hasn't even played half a NBA season yet. For his productivity and how he has helped us, he is still playing amazing. I think it is just about slowing down, and we all could slow down a little more. Part of playing fast, but I think paying attention to the reads. He is great at getting downhill, he is great at getting to the paint, and sometimes when he is so good at something, that is probably why he doesn't shoot as many, because he is trying to do those things that really help us."
+Nickeil Alexander-Walker: "You can get caught in the thick of it or sometimes worrying about the destination so to speak or the outcomes and every now and then it's good to have reminders just to zoom out, have fun. You know, all of us are here because of a dream and we've accomplished that, but the wanting more is what keeps me here sometimes, but understanding when to like get into that, take a step back, hard to just be one way the whole time."
+
+[https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=67s](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=67s)
+
+<small>[Clip it](presserclips://clip?v=8U_ECn7Hv8A&t=67&q=2) · [Send to Slack](presserclips://clip?v=8U_ECn7Hv8A&t=67&q=2&slack=1)</small>
+
+**3. Nickeil Alexander-Walker — "He's still a rookie and hasn't even played half a NBA season yet." — Nickeil Alexander-Walker on his development and patience as a rookie** [03:45](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=225s)
+
+Nickeil Alexander-Walker: "I don't think he lacks confidence. I think it's just about honestly understanding it, paying attention to the game. He's still a rookie and hasn't even played half a NBA season yet. And for his productivity and how he's helped us, he's still playing amazing. I think it's just kind of slowing down, and we all could slow down a little more. Part of playing fast, but I think paying attention to the reads, you know, he's great at getting downhill, he's great at getting to the paint, and sometimes when he's so good at something that's probably why he doesn't shoot as many because he's trying to do those things that really help us."
 
 [https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=225s](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=225s)
 
-<small>[Clip it](presserclips://clip?v=8U_ECn7Hv8A&t=225&q=2) · [Send to Slack](presserclips://clip?v=8U_ECn7Hv8A&t=225&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=8U_ECn7Hv8A&t=225&q=3) · [Send to Slack](presserclips://clip?v=8U_ECn7Hv8A&t=225&q=3&slack=1)</small>
 
-**3. Nickeil Alexander-Walker — "he has got my vote if I had one" — Nickeil Alexander-Walker on Dyson Daniels' All-Star consideration** [04:35](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=275s)
+**4. Nickeil Alexander-Walker — "He's been amazing. I love playing with Dyson." — Nickeil Alexander-Walker on Dyson Daniels' All-Star potential** [04:48](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s)
 
-Nickeil Alexander-Walker: "Yeah, he has got my vote if I had one. I think I do. But he has been amazing. I love playing with Dyson. Everything he does for us, we wouldn't be here. I know it is a team effort and everyone has contributed, but for me, Dyson, the way he competes every night, what he does is not fun. I don't think a lot of people have understand the work that he has to do on a nightly basis, and willingly does it, doesn't complain, still a great teammate, gives confidence, finds guys, connects us as a group. Yeah, I mean it is invaluable. I love him and he has been doing great and he has got my vote."
+Nickeil Alexander-Walker: "Yeah, he's got my vote if I had one. Or I think I do. But he's been amazing. I love playing with Dyson. Everything he does for us, we wouldn't be here. I know it's a team effort and everyone has contributed, but for me, Dyson is, the way he competes every night, what he does is not fun. And I don't think a lot of people have understand the work that he has to do on a nightly basis and willingly does it, doesn't complain, still a great teammate, gives confidence, finds guys, connects us as a group. Yeah, I mean it's invaluable. I love him and he's been doing great and he's got my vote."
 
-[https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=275s](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=275s)
+[https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s](https://www.youtube.com/watch?v=8U_ECn7Hv8A&t=288s)
 
-<small>[Clip it](presserclips://clip?v=8U_ECn7Hv8A&t=275&q=3) · [Send to Slack](presserclips://clip?v=8U_ECn7Hv8A&t=275&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4) · [Send to Slack](presserclips://clip?v=8U_ECn7Hv8A&t=288&q=4&slack=1)</small>
 
 ---
 
@@ -97,6 +129,84 @@ Kelly Oubre Jr.: "We didn't quit. We were down a lot of points, I don't even kno
 [https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=71s](https://www.youtube.com/watch?v=Ow5wNnWYWrA&t=71s)
 
 <small>[Clip it](presserclips://clip?v=Ow5wNnWYWrA&t=71&q=3) · [Send to Slack](presserclips://clip?v=Ow5wNnWYWrA&t=71&q=3&slack=1)</small>
+
+---
+
+## Ousmane Dieng Postgame Media Availability | 12.29.26 — *Milwaukee Bucks*
+
+Source: [https://www.youtube.com/watch?v=QIAyi_6xPNQ](https://www.youtube.com/watch?v=QIAyi_6xPNQ)
+
+_Speakers identified: Unidentified speaker, Ousmane Dieng_
+
+**1. Ousmane Dieng — "good thing is we responded after that. Usually we just let that go and they make a run" — Ousmane Dieng on team's resilience after a difficult third quarter** [00:00](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=0s)
+
+**Unidentified reporter:** "The opening part of the third quarter where they were able to stretch it to 22 proved to be just a little too much to overcome. What happened coming out of the half, but then how were you guys also able to flip it and get back into it?"
+
+**Ousmane Dieng:** "Yeah, like you say, that slow start coming out of the half. Good thing is we responded after that. Usually we just let that go and they make a run, and they make a run and then we just keep playing like we playing like the opening. But yeah, no, we responded well to that, and we just got to play 48 minutes together and that's it."
+
+[https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=0s](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=0s)
+
+<small>[Clip it](presserclips://clip?v=QIAyi_6xPNQ&t=0&q=1) · [Send to Slack](presserclips://clip?v=QIAyi_6xPNQ&t=0&q=1&slack=1)</small>
+
+**2. Ousmane Dieng — "we got to be better to recognize and like correct it faster" — Ousmane Dieng on team's defensive progress and need for consistency** [00:44](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=44s)
+
+**Unidentified reporter:** "Taylor talked about that pregame even, how there were just little pockets where it kind of gets away either offensively or defensively. Do you feel like you guys are trending in a better direction defensively at least the last week or so?"
+
+**Ousmane Dieng:** "Yeah, I think so. Like you say, on certain moment of the game we not playing as well as we play the rest of the game. So that's those little moment we got to correct and yeah, be better to recognize and like correct it faster."
+
+[https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=44s](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=44s)
+
+<small>[Clip it](presserclips://clip?v=QIAyi_6xPNQ&t=44&q=2) · [Send to Slack](presserclips://clip?v=QIAyi_6xPNQ&t=44&q=2&slack=1)</small>
+
+**3. Ousmane Dieng — "we got to make him shoot tough shot and yeah, I think we did it well" — Ousmane Dieng on the challenge of defending Shai Gilgeous-Alexander** [01:22](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=82s)
+
+**Unidentified speaker:** "Obviously a guy like Shai can make that tough. It seemed like every time you all got within two possessions or three possessions in the fourth, they were able to go to an MVP and get buckets. Just how difficult was that down the stretch in terms of trying to get over the hump when he's able to kind of do what he does?"
+
+**Ousmane Dieng:** "I mean yeah, he's a great player, MVP for a reason. So yeah, he's going to make tough shot, but we got to make him shoot tough shot and yeah, I think we did it well some some part of the game. We did well the first game we played them, was not that good today and he made shots so."
+
+[https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=82s](https://www.youtube.com/watch?v=QIAyi_6xPNQ&t=82s)
+
+<small>[Clip it](presserclips://clip?v=QIAyi_6xPNQ&t=82&q=3) · [Send to Slack](presserclips://clip?v=QIAyi_6xPNQ&t=82&q=3&slack=1)</small>
+
+---
+
+## Taylor Jenkins Postgame Press Conference | 12.29.26 — *Milwaukee Bucks*
+
+Source: [https://www.youtube.com/watch?v=QSYkC_zxjuw](https://www.youtube.com/watch?v=QSYkC_zxjuw)
+
+_Speakers identified: Taylor Jenkins_
+
+**1. Taylor Jenkins — "our response resilience we didn't let it slip away too much" — Taylor Jenkins on the Grizzlies' resilience after a slow start** [00:04](https://www.youtube.com/watch?v=QSYkC_zxjuw&t=4s)
+
+Taylor Jenkins: "Obviously they had a good second quarter there, down 15. A little slippage there to start the third quarter, but our response, our resilience, we didn't let it slip away too much. We got into single digits. It was a game of runs there down the stretch. Shai obviously made some big-time plays. Could have adjusted a little bit earlier, but when we did, he just had solutions. They did a great job executing against some of our defensive schemes, but just really proud of the fight from the group."
+
+[https://www.youtube.com/watch?v=QSYkC_zxjuw&t=4s](https://www.youtube.com/watch?v=QSYkC_zxjuw&t=4s)
+
+<small>[Clip it](presserclips://clip?v=QSYkC_zxjuw&t=4&q=1) · [Send to Slack](presserclips://clip?v=QSYkC_zxjuw&t=4&q=1&slack=1)</small>
+
+**2. Taylor Jenkins — "he started right out of the gate. I thought he had a great start to the game" — Taylor Jenkins praises Shai Gilgeous-Alexander's aggressive offensive performance** [00:43](https://www.youtube.com/watch?v=QSYkC_zxjuw&t=43s)
+
+Taylor Jenkins: "He started right out of the gate. I thought he had a great start to the game. Great pop, getting downhill, shooting it confidently from the three-point line, playing on the ball, playing off the ball, playing in space and attacking against a physical defense with the gaps. He was great orchestrating some things there, especially in the second half when we started recognizing let's lean into him being a playmaker. He made some big-time plays. Overall, great performance, but it really started from the very beginning of the game."
+
+[https://www.youtube.com/watch?v=QSYkC_zxjuw&t=43s](https://www.youtube.com/watch?v=QSYkC_zxjuw&t=43s)
+
+<small>[Clip it](presserclips://clip?v=QSYkC_zxjuw&t=43&q=2) · [Send to Slack](presserclips://clip?v=QSYkC_zxjuw&t=43&q=2&slack=1)</small>
+
+**3. Taylor Jenkins — "he just played with great pace, cashing in his opportunities, scoring but playmaking and rebounding and defending" — Taylor Jenkins on Cascade's impact off the bench** [01:13](https://www.youtube.com/watch?v=QSYkC_zxjuw&t=73s)
+
+Taylor Jenkins: "He just played with great pace, cashing in his opportunities, scoring but playmaking and rebounding and defending. A guy that can just touch the paint for us, he was pretty good with his decision-making on the offensive side. Scraps and competes on the defensive side, but he gave us a huge boost. We needed to get into the interior of their defense tonight and I thought he did a really good job doing that when he was in the game."
+
+[https://www.youtube.com/watch?v=QSYkC_zxjuw&t=73s](https://www.youtube.com/watch?v=QSYkC_zxjuw&t=73s)
+
+<small>[Clip it](presserclips://clip?v=QSYkC_zxjuw&t=73&q=3) · [Send to Slack](presserclips://clip?v=QSYkC_zxjuw&t=73&q=3&slack=1)</small>
+
+**4. Taylor Jenkins — "it was awesome to see. He had some big-time plays there offensively, finishes, but even translated" — Taylor Jenkins on Cal's increased physicality and defensive impact** [01:50](https://www.youtube.com/watch?v=QSYkC_zxjuw&t=110s)
+
+Taylor Jenkins: "It was awesome to see. He had some big-time plays there offensively, finishes, but even translated into some of the defensive 50-50s or even just getting hits with a little bit more assertiveness. That's something that we're trying to stretch out of **Cal** a little bit more. For him to recognize that, even when we were down in the third quarter, that really helped spark us. Obviously played the entire third to have that endurance and still play with that level of activity and physicality on both sides was really important for us tonight to give us a chance there in the fourth quarter."
+
+[https://www.youtube.com/watch?v=QSYkC_zxjuw&t=110s](https://www.youtube.com/watch?v=QSYkC_zxjuw&t=110s)
+
+<small>[Clip it](presserclips://clip?v=QSYkC_zxjuw&t=110&q=4) · [Send to Slack](presserclips://clip?v=QSYkC_zxjuw&t=110&q=4&slack=1)</small>
 
 ---
 
@@ -164,13 +274,85 @@ Mitch Johnson: "Obviously, he has good pedigree, combination of size, skill, and
 
 ---
 
+## Brandon Miller Talks About Big 2nd Half vs. Magic | 12/29/2026 — *Charlotte Hornets*
+
+Source: [https://www.youtube.com/watch?v=YJ64jsu33eE](https://www.youtube.com/watch?v=YJ64jsu33eE)
+
+_Speakers identified: Brandon Miller_
+
+**1. Brandon Miller — "just matching their intensity, matching their physicality, got us the win tonight." — Brandon Miller on the team's physical defensive effort against Orlando** [00:15](https://www.youtube.com/watch?v=YJ64jsu33eE&t=15s)
+
+Brandon Miller: "I think just the effort and the focus towards the end of the game. Obviously knowing in the first half it was going to be a physical game, a physical match. So just matching their intensity, matching their physicality, got us the win tonight."
+
+[https://www.youtube.com/watch?v=YJ64jsu33eE&t=15s](https://www.youtube.com/watch?v=YJ64jsu33eE&t=15s)
+
+<small>[Clip it](presserclips://clip?v=YJ64jsu33eE&t=15&q=1) · [Send to Slack](presserclips://clip?v=YJ64jsu33eE&t=15&q=1&slack=1)</small>
+
+**2. Brandon Miller — "having a guy like that on the floor, not even just with me, just with the Hornets in general" — Brandon Miller on his chemistry and relationship with Nick Smith Jr.** [00:45](https://www.youtube.com/watch?v=YJ64jsu33eE&t=45s)
+
+Brandon Miller: "That's big bro, big Jelly. Having a guy like that on the floor with me, it's always going to be fun times. Whether we're going through a tough moment or having the most fun as we can, we're going to make fun out of the situation. Having a guy like that on the floor, not even just with me, just with the Hornets in general, I think it makes a lot of stuff easier. He's been around a long time, so just him helping the younger guys and helping the mindsets around the building has been great for us."
+
+[https://www.youtube.com/watch?v=YJ64jsu33eE&t=45s](https://www.youtube.com/watch?v=YJ64jsu33eE&t=45s)
+
+<small>[Clip it](presserclips://clip?v=YJ64jsu33eE&t=45&q=2) · [Send to Slack](presserclips://clip?v=YJ64jsu33eE&t=45&q=2&slack=1)</small>
+
+**3. Brandon Miller — "I got to tell my hats off to the younger guys of just stepping up to the plate." — Brandon Miller on team preparation and resilience without key players** [01:35](https://www.youtube.com/watch?v=YJ64jsu33eE&t=95s)
+
+Brandon Miller: "Just being ready. I think just being the more prepared team as we go into these games, missing Kobe, Khan. I think obviously we see that, but I got to tell my hats off to the younger guys of just stepping up to the plate. It's not an easy task of just playing NBA basketball in general. So just always having their back, keeping them positive, goes a long way in this season."
+
+[https://www.youtube.com/watch?v=YJ64jsu33eE&t=95s](https://www.youtube.com/watch?v=YJ64jsu33eE&t=95s)
+
+<small>[Clip it](presserclips://clip?v=YJ64jsu33eE&t=95&q=3) · [Send to Slack](presserclips://clip?v=YJ64jsu33eE&t=95&q=3&slack=1)</small>
+
+**4. Brandon Miller — "him coming in as a young guy, being the sponge that we need, him just wanting to learn" — Brandon Miller on the development of Christian Brown** [02:21](https://www.youtube.com/watch?v=YJ64jsu33eE&t=141s)
+
+Brandon Miller: "He's been terrific for us. Him coming in as a young guy, being the sponge that we need, him just wanting to learn everything about the game and obviously just perfect his craft. I think that's all we can ask for in this building. As long as he comes in and has fun, that goes into this season and just the positivity behind who he is."
+
+[https://www.youtube.com/watch?v=YJ64jsu33eE&t=141s](https://www.youtube.com/watch?v=YJ64jsu33eE&t=141s)
+
+<small>[Clip it](presserclips://clip?v=YJ64jsu33eE&t=141&q=4) · [Send to Slack](presserclips://clip?v=YJ64jsu33eE&t=141&q=4&slack=1)</small>
+
+**5. Brandon Miller — "we just got to put the pieces of the puzzle together. When those guys come back, shouldn't be a hard task" — Brandon Miller on building confidence for when the full roster returns** [03:01](https://www.youtube.com/watch?v=YJ64jsu33eE&t=181s)
+
+Brandon Miller: "Obviously we just got to put the pieces of the puzzle together. When those guys come back, shouldn't be a hard task. I think they'll be great and confident when they come back, just to help us pull these wins off."
+
+[https://www.youtube.com/watch?v=YJ64jsu33eE&t=181s](https://www.youtube.com/watch?v=YJ64jsu33eE&t=181s)
+
+<small>[Clip it](presserclips://clip?v=YJ64jsu33eE&t=181&q=5) · [Send to Slack](presserclips://clip?v=YJ64jsu33eE&t=181&q=5&slack=1)</small>
+
+**6. Brandon Miller — "screening better. Obviously we know he's a great defender, an effort guy, one of their guys that they look at" — Brandon Miller on his defensive mindset and screening adjustments** [03:45](https://www.youtube.com/watch?v=YJ64jsu33eE&t=225s)
+
+Brandon Miller: "I think just screening better. Obviously we know he's a great defender, an effort guy, one of their guys that they look at as a leader. So just having a guy like that guard me all game, I can't do nothing but respect it. Hats off to him for checking me the whole game. But I mean just screening angles, screening people to get them off of me, or whether it's fighting with the same physicality just to get to my spots, stuff like that."
+
+[https://www.youtube.com/watch?v=YJ64jsu33eE&t=225s](https://www.youtube.com/watch?v=YJ64jsu33eE&t=225s)
+
+<small>[Clip it](presserclips://clip?v=YJ64jsu33eE&t=225&q=6) · [Send to Slack](presserclips://clip?v=YJ64jsu33eE&t=225&q=6&slack=1)</small>
+
+**7. Brandon Miller — "he's probably one of our guys that encourages everybody else to pick up full court" — Brandon Miller on Dennis Smith Jr.'s veteran leadership** [04:30](https://www.youtube.com/watch?v=YJ64jsu33eE&t=270s)
+
+Brandon Miller: "I think that's his vet mentality. He's been around for a long time. I believe he's probably one of our guys that encourages everybody else to pick up full court. I think we seen him get a shot clock violation later down in the game. I think that brings us energy when he gets stops like that on other teams. So just having a guy like that who's willing to pick up full court the whole game gives us an advantage."
+
+[https://www.youtube.com/watch?v=YJ64jsu33eE&t=270s](https://www.youtube.com/watch?v=YJ64jsu33eE&t=270s)
+
+<small>[Clip it](presserclips://clip?v=YJ64jsu33eE&t=270&q=7) · [Send to Slack](presserclips://clip?v=YJ64jsu33eE&t=270&q=7&slack=1)</small>
+
+**8. Brandon Miller — "just being more focused as the end of the game comes to us." — Brandon Miller on the team's focus during closing stretches** [05:08](https://www.youtube.com/watch?v=YJ64jsu33eE&t=308s)
+
+Brandon Miller: "Just being more focused as the end of the game comes to us. Obviously we know teams are going to pick up their physicality in the fourth. So just playing, fighting that physicality, matching their intensity, and just staying focused."
+
+[https://www.youtube.com/watch?v=YJ64jsu33eE&t=308s](https://www.youtube.com/watch?v=YJ64jsu33eE&t=308s)
+
+<small>[Clip it](presserclips://clip?v=YJ64jsu33eE&t=308&q=8) · [Send to Slack](presserclips://clip?v=YJ64jsu33eE&t=308&q=8&slack=1)</small>
+
+---
+
 ## POSTGAME SOUND: ORLANDO MAGIC VS. CHARLOTTE HORNETS | COACH SWEENEY & KEVIN PORTER JR. — *Orlando Magic*
 
 Source: [https://www.youtube.com/watch?v=YkFA0Iz4Hp8](https://www.youtube.com/watch?v=YkFA0Iz4Hp8)
 
 _Speakers identified: Coach Sweeney, Kevin Porter Jr._
 
-**1. Coach Sweeney — "I thought we did a really good job of attacking on both ends." — Coach Sweeney on Orlando's offensive execution and rebounding performance** [00:07](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=7s)
+**1. Coach Sweeney — "I thought we did a really good job of attacking on both ends." — Coach Sweeney on team's offensive and defensive performance** [00:07](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=7s)
 
 Coach Sweeney: "For the most part, I thought we did a really good job of attacking on both ends. I thought our physicality was really good, especially to start the game. I thought the intensity, awareness in the start of the third quarter could have been better. There were some drives that we had where I thought we could have had a little bit more maintaining our line as we drove the basketball. As the game went on, we lost some of that crashing that we were having in the first half. We had 10 offensive rebounds in the first half, only four in the second half. We didn't have the same level of attacking the offensive glass as the game went on."
 
@@ -178,77 +360,95 @@ Coach Sweeney: "For the most part, I thought we did a really good job of attacki
 
 <small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=7&q=1) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=7&q=1&slack=1)</small>
 
-**2. Coach Sweeney — "We got some really good shooters and they got to be ready to shoot them." — Coach Sweeney on team's three-point shooting and shot selection** [00:47](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=47s)
+**2. Coach Sweeney — "We got some really good shooters and they got to be ready to shoot them." — Coach Sweeney on team's three-point shooting strategy** [00:47](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=47s)
 
-Coach Sweeney: "We got 32 threes up and the only thing I wish is like we would have gotten some more up. We got some really good shooters and they got to be ready to shoot them. If they don't like the shot, we got to drive it to make the next play. We got the best three-point shooter in the league, we got another guys in the top five, those guys get great looks, we love that, and then just keep looking to attack throughout the game."
+Coach Sweeney: "I mean I think we got 32 threes up and I thought the only thing I wish is like we would have gotten some more up. We got some really good shooters and they got to be ready to shoot them. If they don't like the shot, we got to drive it to make the next play. We got the best three-point shooter in the league, we got another guys in the top five, those guys get great looks, we love that, and then just keep looking to attack throughout the game."
 
 [https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=47s](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=47s)
 
 <small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=47&q=2) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=47&q=2&slack=1)</small>
 
-**3. Coach Sweeney — "We've got to make sure we do a good job getting into our offense, getting organized." — Coach Sweeney on offensive organization without top shot creators** [01:10](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=70s)
+**3. Coach Sweeney — "We got to make sure we do a good job getting into our offense, getting organized." — Coach Sweeney on offensive execution without top shot creators** [01:10](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=70s)
 
-Coach Sweeney: "In the eight games that **Franz** has been out, I think going into tonight we were in the top 10 in offense in those eight games. So, we've just got to make sure we do a good job getting into our offense, getting organized, and then looking to attack."
+Coach Sweeney: "I thought we've done a really good job of that in the eight games that **Franz Wagner** has been out. Going into tonight, we were in the top 10 in offense in those eight games. So, we've just got to make sure we do a good job getting into our offense, getting organized, and then looking to attack."
 
 [https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=70s](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=70s)
 
 <small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=70&q=3) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=70&q=3&slack=1)</small>
 
-**4. Coach Sweeney — "I thought we did a good job on Miller, thought we did a good job with our physicality." — Coach Sweeney on defensive effort and limiting opponent scoring** [01:32](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=92s)
+**4. Coach Sweeney — "I think you just hit on the foul trouble is probably more than anything." — Coach Sweeney on defensive effort against Brandon Miller** [01:32](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=92s)
 
-Coach Sweeney: "I thought we did a good job on **Miller**, thought we did a good job with our physicality. I think we did a good job throughout the game of really playing on the dominant hand drives a little bit more than we did in the first time we played those guys a few days ago. There are certainly things that we can clean up, but overall I thought the effort and the physicality was good there."
+Coach Sweeney: "I think you just hit on the foul trouble is probably more than anything. That was a tough thing for him, but I thought he got some good looks. We know he's going to knock them down."
 
 [https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=92s](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=92s)
 
 <small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=92&q=4) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=92&q=4&slack=1)</small>
 
-**5. Coach Sweeney — "I thought we could have been a little bit more organized and had a little bit more intensity." — Coach Sweeney on team's lack of intensity in third quarter** [02:29](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=149s)
+**5. Coach Sweeney — "I thought we did a good job on Miller, thought we did a good job with our physicality." — Coach Sweeney on team's defensive performance against Miller** [01:50](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=110s)
 
-Coach Sweeney: "I thought we could have been a little bit more organized and had a little bit more intensity to start that third quarter. I think the last few games we've come out in the second half really been ready to go with our organization, with our effort, with our intensity, and it wasn't going the way we wanted it to, so I thought we just take a quick one to get ourselves organized."
+Coach Sweeney: "I thought we did a good job on **Miller**, thought we did a good job with our physicality. I think we did a good job throughout the game of really playing on the dominant hand drives a little bit more than we did in the first time we played those guys a few days ago. There are certainly things that we can clean up, but overall I thought the effort and the physicality was good there."
 
-[https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=149s](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=149s)
+[https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=110s](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=110s)
 
-<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=149&q=5) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=149&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=110&q=5) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=110&q=5&slack=1)</small>
 
-**6. Coach Sweeney — "Elite defender who did what he does. He can wreck your offense with how he plays." — Coach Sweeney on Jaylen's defensive performance against Brandon Miller** [02:56](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=176s)
+**6. Coach Sweeney — "Anytime you play a game it's like taking a test. You study for it, you prepare." — Coach Sweeney on learning from game losses** [02:11](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=131s)
 
-Coach Sweeney: "Elite defender who did what he does. He can wreck your offense with how he plays. With him and **Wendell**, we've got two guys that are high, high-level defenders out there a lot of the game. I thought **Jaylen** did a great job navigating screens, fighting through, especially when they slid on those screens. He didn't let that knock him off his line, he continued to compete on it, and I thought he did a great job of making things difficult on not just **Miller**, but anybody who was on."
+Coach Sweeney: "I think you got to learn from every game. Anytime you play a game it's like taking a test. You study for it, you prepare, you take the test, you see what you got right, you see what you got wrong, you look to make your corrections and then you get ready for the next one."
+
+[https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=131s](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=131s)
+
+<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=131&q=6) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=131&q=6&slack=1)</small>
+
+**7. Coach Sweeney — "I thought we could have been a little bit more organized and had a little bit more intensity." — Coach Sweeney on early third-quarter timeout** [02:27](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=147s)
+
+Coach Sweeney: "I thought we could have been a little bit more organized and had a little bit more intensity to start that third quarter. I think the last few games we've come out the second half really been ready to go with our organization, with our effort, with our intensity, and it wasn't going the way we wanted it to, so I thought we'd just take a quick one to get ourselves organized."
+
+[https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=147s](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=147s)
+
+<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=147&q=7) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=147&q=7&slack=1)</small>
+
+**8. Coach Sweeney — "Elite defender who did what he does. I think he can wreck your offense with how he plays." — Coach Sweeney on Jalen Suggs' defensive performance against Brandon Miller** [02:56](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=176s)
+
+Coach Sweeney: "Elite defender who did what he does. I think he can wreck your offense with how he plays. With him and Wendell, we've got two guys that are high, high-level defenders out there a lot of the game. I thought Jalen did a great job navigating screens, fighting through, especially when they slid on those screens. He didn't let that knock him off his line, he continued to compete on it, and I thought he did a great job of making things difficult on not just Miller, but anybody who was on."
 
 [https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=176s](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=176s)
 
-<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=176&q=6) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=176&q=6&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=176&q=8) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=176&q=8&slack=1)</small>
 
-**7. Kevin Porter Jr. — "Feel like our energy was right, but we was making a little too many mistakes." — Kevin Porter Jr. on team's second-half mistakes and energy** [03:41](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=221s)
+**9. Kevin Porter Jr. — "I think the first three minutes, you know, the ball didn't go our way." — Kevin Porter Jr. on team's second-half struggles** [03:41](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=221s)
 
-Kevin Porter Jr.: "I think the first three minutes, the ball didn't go our way. They started making shots. Feel like our energy was right, but we was making a little too many mistakes and they took advantage of it and they got that lead. We was trying to get it back, but they sustained their play."
+Kevin Porter Jr.: "I think the first three minutes, you know, the ball didn't go our way. They started making shots. I feel like our energy was right, but we was making a little too many mistakes, and they took advantage of it and they got that lead. We was trying to get it back, but they sustained their play."
 
 [https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=221s](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=221s)
 
-<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=221&q=7) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=221&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=221&q=9) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=221&q=9&slack=1)</small>
 
-**8. Kevin Porter Jr. — "I think our defense was, honestly, good, at least decently to win the game." — Kevin Porter Jr. on defensive effort despite the loss** [04:05](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=245s)
+**10. Kevin Porter Jr. — "Not going to win scoring 79 points, so I think our defense was honestly good." — Kevin Porter Jr. on team's defensive performance** [04:05](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=245s)
 
-Kevin Porter Jr.: "I think our defense was, honestly, good, at least decently to win the game. But like I said, 79 points on a O is hard to win like that."
+Kevin Porter Jr.: "I mean, I feel like we was getting good looks. Score 79 points, so not going to win scoring 79 points, so I think our defense was honestly good, at least decently to win the game. But like I said, 79 points on a O is hard to win like that."
 
 [https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=245s](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=245s)
 
-<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=245&q=8) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=245&q=8&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=245&q=10) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=245&q=10&slack=1)</small>
 
-**9. Kevin Porter Jr. — "Just seeing the floor, you know, been having some reps and everything slowing down for me." — Kevin Porter Jr. on his recent scoring rhythm and floor vision** [04:33](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=273s)
+**11. Kevin Porter Jr. — "Just seeing the floor, you know, been having some reps, and everything's slowing down for me." — Kevin Porter Jr. on his recent scoring rhythm** [04:32](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=272s)
 
-Kevin Porter Jr.: "Just seeing the floor, you know, been having some reps and everything slowing down for me. I'm starting to see the reads how I used to, so I think that's just reps coming with every game."
+Kevin Porter Jr.: "Just seeing the floor, you know, been having some reps, and everything's slowing down for me. I'm starting to see the reads how I used to, so I think that's just reps coming with every game."
 
-[https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=273s](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=273s)
+[https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=272s](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=272s)
 
-<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=273&q=9) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=273&q=9&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=272&q=11) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=272&q=11&slack=1)</small>
 
-**10. Kevin Porter Jr. — "Those are our front runners, so with them back, we're definitely going to be better." — Kevin Porter Jr. on team improvement with returning players** [04:50](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
+**12. Kevin Porter Jr. — "Can you kind of envision what things will look like with those two guys back?" — Kevin Porter Jr. on impact of returning teammates** [04:50](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
 
-Kevin Porter Jr.: "I mean, yeah, those are our front runners, so with them back, we're definitely going to be better, number one. And number two, I think our defense will be tremendously better with them too. So we're waiting for them and they've been talking to us each and every game, giving us energy in every way they can. We definitely miss them, but we got to take care of business so when they get back they can just flow and not have so much pressure on them."
+**Unidentified reporter:** "Obviously you haven't played with **Paulo** yet here and limited time with **Franz**."
+
+**Kevin Porter Jr.:** "Can you kind of envision what things will look like with those two guys back? I mean, yeah, those are our front runners, so with them back, we're definitely going to be better number one. And number two, I think our defense will be tremendously better with them too. So we're waiting for them, and you know, they've been talking, talking to us each and every game, giving us energy in every way they can, and we definitely miss them, but we got to take care of business, so you know, when they get back, they can just flow and not have so much pressure on them."
 
 [https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s](https://www.youtube.com/watch?v=YkFA0Iz4Hp8&t=290s)
 
-<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=10) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=10&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=12) · [Send to Slack](presserclips://clip?v=YkFA0Iz4Hp8&t=290&q=12&slack=1)</small>
 
 ---
 

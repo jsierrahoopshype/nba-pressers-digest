@@ -8,17 +8,17 @@
       "rank": 1,
       "speaker": "Nickeil Alexander-Walker",
       "timestamp": "00:10",
-      "summary_phrase": "Nickeil Alexander-Walker on team resilience after a tough loss",
+      "summary_phrase": "Nickeil Alexander-Walker on team resilience and consistency",
       "names_mentioned": [],
-      "excerpt": "we got a good group of guys that care about the game, care about winning, want to play together",
-      "quote": "I think we got a good group of guys that care about the game, care about winning, want to play together. In this NBA, you are going to have some great ones, you are going to have some bad ones. You got to find the median and be consistent, stay the course. You are not always going to like the way it feels, but sometimes that is just how it goes.",
+      "excerpt": "You're going to have some great ones, you're going to have some bad ones. You got to find the median.",
+      "quote": "I think we got a good group of guys that care about the game, care about winning, want to play together. In this NBA, you're going to have some great ones, you're going to have some bad ones. You got to find the median and stay consistent, stay the course. You're not always going to like the way it feels, but sometimes that's just how it goes.",
       "text_blocks": [],
       "start_seconds": 10,
-      "end_seconds": 37,
+      "end_seconds": 36,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 2,
-      "social_post": "Nickeil Alexander-Walker on the Hawks mindset after a loss: You have to find the median and be consistent, stay the course. You are not always going to like the way it feels, but sometimes that is just how it goes.",
+      "social_post": "Nickeil Alexander-Walker on the Hawks finding consistency: In this NBA you are going to have some great ones and some bad ones. You have to find the median and stay the course.",
       "team": "Atlanta Hawks",
       "structured": {
         "speaker_role": "player",
@@ -28,7 +28,7 @@
           "CHI"
         ],
         "topics": [],
-        "context": "Nickeil Alexander-Walker discusses the team's mindset and resilience following a loss to the Bulls.",
+        "context": "Nickeil Alexander-Walker discusses the importance of maintaining consistency and resilience throughout the NBA season.",
         "best": false,
         "prompt": "47544341"
       }
@@ -36,33 +36,27 @@
     {
       "rank": 2,
       "speaker": "Nickeil Alexander-Walker",
-      "timestamp": "03:45",
-      "summary_phrase": "Nickeil Alexander-Walker on teammate Dyson Daniels' development",
-      "names_mentioned": [
-        "Dyson Daniels"
-      ],
-      "excerpt": "he is still a rookie and hasn't even played half a NBA season yet",
-      "quote": "I don't think he lacks confidence. I think it is just about honestly understanding it, paying attention to the game. He is still a rookie and hasn't even played half a NBA season yet. For his productivity and how he has helped us, he is still playing amazing. I think it is just about slowing down, and we all could slow down a little more. Part of playing fast, but I think paying attention to the reads. He is great at getting downhill, he is great at getting to the paint, and sometimes when he is so good at something, that is probably why he doesn't shoot as many, because he is trying to do those things that really help us.",
+      "timestamp": "01:07",
+      "summary_phrase": "Nickeil Alexander-Walker on managing the pressure of the NBA season",
+      "names_mentioned": [],
+      "excerpt": "Every now and then it's good to have reminders just to zoom out, have fun.",
+      "quote": "You can get caught in the thick of it or sometimes worrying about the destination so to speak or the outcomes and every now and then it's good to have reminders just to zoom out, have fun. You know, all of us are here because of a dream and we've accomplished that, but the wanting more is what keeps me here sometimes, but understanding when to like get into that, take a step back, hard to just be one way the whole time.",
       "text_blocks": [],
-      "start_seconds": 225,
-      "end_seconds": 272,
+      "start_seconds": 67,
+      "end_seconds": 99,
       "speaker_confidence": "named",
-      "news_score": 5,
+      "news_score": 3,
       "social_score": 3,
-      "social_post": "Nickeil Alexander-Walker on Dyson Daniels development: I don't think he lacks confidence. I think it is just about honestly understanding it, paying attention to the game. He is still a rookie and hasn't even played half a NBA season yet.",
+      "social_post": "Nickeil Alexander-Walker on the mental side of the season: You can get caught in the thick of it or worrying about the outcomes. Every now and then it is good to have reminders just to zoom out and have fun.",
       "team": "Atlanta Hawks",
       "structured": {
         "speaker_role": "player",
-        "subjects": [
-          "Dyson Daniels"
-        ],
+        "subjects": [],
         "teams": [
           "ATL"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Nickeil Alexander-Walker evaluates the development and playing style of his teammate Dyson Daniels.",
+        "topics": [],
+        "context": "Nickeil Alexander-Walker reflects on the mental challenges of the NBA season and the importance of maintaining perspective.",
         "best": false,
         "prompt": "47544341"
       }
@@ -70,20 +64,48 @@
     {
       "rank": 3,
       "speaker": "Nickeil Alexander-Walker",
-      "timestamp": "04:35",
-      "summary_phrase": "Nickeil Alexander-Walker on Dyson Daniels' All-Star consideration",
+      "timestamp": "03:45",
+      "summary_phrase": "Nickeil Alexander-Walker on his development and patience as a rookie",
+      "names_mentioned": [],
+      "excerpt": "He's still a rookie and hasn't even played half a NBA season yet.",
+      "quote": "I don't think he lacks confidence. I think it's just about honestly understanding it, paying attention to the game. He's still a rookie and hasn't even played half a NBA season yet. And for his productivity and how he's helped us, he's still playing amazing. I think it's just kind of slowing down, and we all could slow down a little more. Part of playing fast, but I think paying attention to the reads, you know, he's great at getting downhill, he's great at getting to the paint, and sometimes when he's so good at something that's probably why he doesn't shoot as many because he's trying to do those things that really help us.",
+      "text_blocks": [],
+      "start_seconds": 225,
+      "end_seconds": 269,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Nickeil Alexander-Walker on a teammate's development: He is still a rookie and hasn't even played half a season yet. For his productivity and how he has helped us he is still playing amazing.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Nickeil Alexander-Walker discusses the development and decision-making of a rookie teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Nickeil Alexander-Walker",
+      "timestamp": "04:48",
+      "summary_phrase": "Nickeil Alexander-Walker on Dyson Daniels' All-Star potential",
       "names_mentioned": [
         "Dyson Daniels"
       ],
-      "excerpt": "he has got my vote if I had one",
-      "quote": "Yeah, he has got my vote if I had one. I think I do. But he has been amazing. I love playing with Dyson. Everything he does for us, we wouldn't be here. I know it is a team effort and everyone has contributed, but for me, Dyson, the way he competes every night, what he does is not fun. I don't think a lot of people have understand the work that he has to do on a nightly basis, and willingly does it, doesn't complain, still a great teammate, gives confidence, finds guys, connects us as a group. Yeah, I mean it is invaluable. I love him and he has been doing great and he has got my vote.",
+      "excerpt": "He's been amazing. I love playing with Dyson.",
+      "quote": "Yeah, he's got my vote if I had one. Or I think I do. But he's been amazing. I love playing with Dyson. Everything he does for us, we wouldn't be here. I know it's a team effort and everyone has contributed, but for me, Dyson is, the way he competes every night, what he does is not fun. And I don't think a lot of people have understand the work that he has to do on a nightly basis and willingly does it, doesn't complain, still a great teammate, gives confidence, finds guys, connects us as a group. Yeah, I mean it's invaluable. I love him and he's been doing great and he's got my vote.",
       "text_blocks": [],
-      "start_seconds": 275,
-      "end_seconds": 321,
+      "start_seconds": 288,
+      "end_seconds": 333,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 7,
-      "social_post": "Dyson Daniels has my vote for All-Star, says Nickeil Alexander-Walker. He competes every night, does the work willingly, doesn't complain, and connects us as a group. It is invaluable.",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Nickeil Alexander-Walker is officially campaigning for Dyson Daniels to be an All-Star: He has my vote. The way he competes every night and what he does is invaluable. I love playing with him.",
       "team": "Atlanta Hawks",
       "structured": {
         "speaker_role": "player",
@@ -96,7 +118,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Nickeil Alexander-Walker expresses his support for Dyson Daniels to be considered for the All-Star game.",
+        "context": "Nickeil Alexander-Walker praises Dyson Daniels for his competitive spirit and contributions to the team.",
         "best": true,
         "prompt": "47544341"
       }
@@ -112,7 +134,7 @@
   "channel_team": "Atlanta Hawks",
   "published": "2026-12-30T03:21:00Z",
   "duration_seconds": 344,
-  "processed_at": "2026-12-30T03:29:16Z",
+  "processed_at": "2026-12-30T04:00:28Z",
   "run_id": "2026-12-30-overnight",
   "is_one_off": false
 }
