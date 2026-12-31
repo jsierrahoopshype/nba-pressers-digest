@@ -1,0 +1,173 @@
+{
+  "video_title": "Media Availability: Interim Head Coach Adam Caporn",
+  "speakers_seen": [
+    "Adam Caporn"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:00",
+      "summary_phrase": "Adam Caporn on Washington's rebounding and defensive struggles",
+      "names_mentioned": [
+        "RJ Barrett"
+      ],
+      "excerpt": "Rebounding big factor, obviously RJ Barrett getting what he wanted, which is disappointing.",
+      "quote": "Rebounding big factor, obviously RJ Barrett getting what he wanted, which is disappointing. And their switching cross-matching bothered us for stretches, particularly in the second, third quarters.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 10,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Adam Caporn says the Wizards struggled with rebounding and defensive cross-matching against the Raptors, noting that RJ Barrett was able to get what he wanted throughout the game.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "RJ Barrett"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Interim head coach Adam Caporn discusses the team's defensive struggles and rebounding issues following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:13",
+      "summary_phrase": "Adam Caporn on the challenge of playing small-ball lineups",
+      "names_mentioned": [],
+      "excerpt": "We're playing small tonight with the people we have out, so that makes it more challenging.",
+      "quote": "We're playing small tonight with the people we have out, so that makes it more challenging, but we have to find a way to get it done. And we just didn't have everyone committed to that for long enough in the game, which really needs to be all game.",
+      "verbatim_original_language": "",
+      "start_seconds": 13,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Adam Caporn admits the Wizards are struggling to maintain commitment to small-ball lineups for the full duration of games, saying they need to find a way to get it done.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Adam Caporn explains the challenges of playing small-ball lineups due to player absences.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:37",
+      "summary_phrase": "Adam Caporn on Alex Sarr's development and defensive growth",
+      "names_mentioned": [
+        "Alex Sarr"
+      ],
+      "excerpt": "He needs to keep growing his toolkit against different coverages, like when we got stagnant against their switching.",
+      "quote": "I thought generally Alex Sarr did a lot of good things. I thought he needs to keep growing his toolkit against different coverages, like when we got stagnant against their switching. He's learning that, but he's showing the variety of skill he has and that's exciting, lots to get better at. He's working hard.",
+      "verbatim_original_language": "",
+      "start_seconds": 37,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Adam Caporn on Alex Sarr: He is showing a variety of skills and is working hard, but he needs to keep growing his toolkit against different defensive coverages.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alex Sarr"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Adam Caporn evaluates Alex Sarr's performance and his ongoing development against defensive coverages.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Adam Caporn",
+      "timestamp": "01:14",
+      "summary_phrase": "Adam Caporn on recent defensive progress and execution",
+      "names_mentioned": [],
+      "excerpt": "I think we've really recently progressed defensively, but we took a step backwards tonight.",
+      "quote": "I think we've really recently progressed defensively, but we took a step backwards tonight because we weren't having everyone and we weren't executing the things that we planned to execute, so that was frustrating. I think we're rapidly improving our decision-making skill set offensively, but it's difficult in the NBA. We see tough defensive teams like this that change coverages and we've got to be able to run our offense and not let the ball get stagnant.",
+      "verbatim_original_language": "",
+      "start_seconds": 74,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Adam Caporn says the Wizards took a step backwards defensively tonight because they were not executing the game plan and allowed the offense to get stagnant.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Adam Caporn reflects on the team's recent defensive progress and their failure to execute the game plan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Adam Caporn",
+      "timestamp": "01:57",
+      "summary_phrase": "Adam Caporn on Bilal Coulibaly's impact and energy",
+      "names_mentioned": [
+        "Bilal Coulibaly"
+      ],
+      "excerpt": "I thought Bilal Coulibaly really gave us a spark in the first half when we were struggling.",
+      "quote": "I thought Bilal Coulibaly really gave us a spark in the first half when we were struggling a little bit. Unfortunately, he had the fouls. I would have liked to have him out there more the way he was playing and the aggression levels, and we needed his athleticism against this team. I thought with the rebounding and loose balls and effort areas, I thought he was really contributing at a high level and I thought he did a good job attacking offensively and getting to the next action and touching the paint.",
+      "verbatim_original_language": "",
+      "start_seconds": 117,
+      "end_seconds": 153,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Adam Caporn says Bilal Coulibaly provided a spark with his energy and aggression, but foul trouble limited his impact during the game.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bilal Coulibaly"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Adam Caporn praises Bilal Coulibaly for his energy and contribution before foul trouble limited his playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "8nqoUe5N-VI",
+  "url": "https://www.youtube.com/watch?v=8nqoUe5N-VI",
+  "channel_team": "Washington Wizards",
+  "published": "2026-12-31T13:48:50Z",
+  "duration_seconds": 171,
+  "processed_at": "2026-12-31T14:18:28Z",
+  "run_id": "2026-12-31T1417Z-14utc",
+  "is_one_off": false
+}
