@@ -4,7 +4,19 @@
 
 # Best of the best
 
-**1. Serge Ibaka — "You got to have beef penis pizza. Last time he had beef penis, he was healthy" — Serge Ibaka on the secret to keeping Kawhi Leonard healthy** [08:01](https://www.youtube.com/watch?v=luASP7XWcPs&t=481s)
+**1. Shams Charania — "Anthony Davis has been traded, it feels like in my brain, on the verge of being traded" — Anthony Davis trade to the Wizards and then to Golden State** [02:36](https://www.youtube.com/watch?v=TkBH1u6BKf0&t=156s)
+
+**Pat McAfee:** "Take me back in time. Luka traded out of Dallas, **Anthony Davis** a part of that trade nobody talks about. He gets traded to the Wizards. He is at the Wizards. He is going to get traded out of the Wizards is what everybody says. So, **Anthony Davis** has been traded, it feels like in my brain, or on the verge of being traded for like four years now, five years. How did we get to this and why Golden State at this time?"
+
+**Shams Charania:** "Four uniforms in less than two years for **Anthony Davis** now. He is becoming a Golden State Warrior now. This is a blockbuster move in the NBA. You have **Anthony Davis** and **Stephen Curry**. Why this got to where it got is you have to go all the way back to the summer, and really last year. The Wizards out of nowhere get **Anthony Davis** for a trade package that basically was a few players and basically a couple draft picks that really didn't have great value."
+
+[https://www.youtube.com/watch?v=TkBH1u6BKf0&t=156s](https://www.youtube.com/watch?v=TkBH1u6BKf0&t=156s)
+
+From: [Shams Reveals The INSANE Details Behind The Anthony Davis Trade](https://www.youtube.com/watch?v=TkBH1u6BKf0) · *The Pat McAfee Show*
+
+<small>[Clip it](presserclips://clip?v=TkBH1u6BKf0&t=156&q=1) · [Send to Slack](presserclips://clip?v=TkBH1u6BKf0&t=156&q=1&slack=1)</small>
+
+**2. Serge Ibaka — "You got to have beef penis pizza. Last time he had beef penis, he was healthy" — Serge Ibaka on the secret to keeping Kawhi Leonard healthy** [08:01](https://www.youtube.com/watch?v=luASP7XWcPs&t=481s)
 
 Serge Ibaka: "You got to have beef penis pizza. Last time he had beef penis, he was healthy all year. We won the championship. He know it too. He know it. He be asking me, texting me, bro I need that, I need that again. No more nobu, no more nobu."
 
@@ -14,7 +26,7 @@ From: [Serge Ibaka wants to feed Kawhi beef penis pizza again and shares funny K
 
 <small>[Clip it](presserclips://clip?v=luASP7XWcPs&t=481&q=9) · [Send to Slack](presserclips://clip?v=luASP7XWcPs&t=481&q=9&slack=1)</small>
 
-**2. Yossi Gozlan — "It basically amounts to Moses Moody, who we'll see, I guess he's kind of a neutral value." — Anthony Davis trade was a salary-matching move for the Warriors** [02:13](https://www.youtube.com/watch?v=TPoB3lV0Ge4&t=133s)
+**3. Yossi Gozlan — "It basically amounts to Moses Moody, who we'll see, I guess he's kind of a neutral value." — Anthony Davis trade was a salary-matching move for the Warriors** [02:13](https://www.youtube.com/watch?v=TPoB3lV0Ge4&t=133s)
 
 Yossi Gozlan: "They finally traded **Anthony Davis**. This was something that when they got him in, a lot of people felt like this might just be an asset play. He came in, he played 20-something games for them, looked amazing. Now they finally cashed in on him. They mostly got expiring contracts. They got a lot more cap flexibility when we talk about the **Kristaps Porzingis** contract and how that factors in. It basically amounts to **Moses Moody**, who we'll see, I guess he's kind of a neutral value when he plays, maybe he could help them, but that was largely salary-matching components so the Warriors didn't have to do the **Jimmy Butler** route. The main thing is they got a first-round pick, an unprotected 2032 first-round pick."
 
@@ -23,16 +35,6 @@ Yossi Gozlan: "They finally traded **Anthony Davis**. This was something that wh
 From: [Anthony Davis traded to the Warriors, Draymond Green destinations, & Kristaps Porzingis buyout](https://www.youtube.com/watch?v=TPoB3lV0Ge4) · *Yossi Gozlan*
 
 <small>[Clip it](presserclips://clip?v=TPoB3lV0Ge4&t=133&q=1) · [Send to Slack](presserclips://clip?v=TPoB3lV0Ge4&t=133&q=1&slack=1)</small>
-
-**3. Sam Quinn — "LeBron and Draymond have talked about teaming up for quite some time." — LeBron James and Draymond Green have discussed teaming up** [28:44](https://www.youtube.com/watch?v=TPoB3lV0Ge4&t=1724s)
-
-Sam Quinn: "LeBron and Draymond have talked about teaming up for quite some time. The Sixers badly need front-court depth. They could use another wing defender. Like, I don't care that they would never get a rebound if they were playing like Draymond as their primary center. I mean, I guess we'll see what Embiid's health is like in the long run. But like, Nick Nurse is a really creative coach. I think he would come up with interesting ways of deploying LeBron and Draymond as a front-court duo. It's a lot of passing, that's a very smart tandem."
-
-[https://www.youtube.com/watch?v=TPoB3lV0Ge4&t=1724s](https://www.youtube.com/watch?v=TPoB3lV0Ge4&t=1724s)
-
-From: [Anthony Davis traded to the Warriors, Draymond Green destinations, & Kristaps Porzingis buyout](https://www.youtube.com/watch?v=TPoB3lV0Ge4) · *Yossi Gozlan*
-
-<small>[Clip it](presserclips://clip?v=TPoB3lV0Ge4&t=1724&q=9) · [Send to Slack](presserclips://clip?v=TPoB3lV0Ge4&t=1724&q=9&slack=1)</small>
 
 ---
 
@@ -121,6 +123,56 @@ Yossi Gozlan: "I'm guessing AD's going to want to again still play the four. Whi
 [https://www.youtube.com/watch?v=TPoB3lV0Ge4&t=1755s](https://www.youtube.com/watch?v=TPoB3lV0Ge4&t=1755s)
 
 <small>[Clip it](presserclips://clip?v=TPoB3lV0Ge4&t=1755&q=10) · [Send to Slack](presserclips://clip?v=TPoB3lV0Ge4&t=1755&q=10&slack=1)</small>
+
+---
+
+## Shams Reveals The INSANE Details Behind The Anthony Davis Trade — *The Pat McAfee Show*
+
+Source: [https://www.youtube.com/watch?v=TkBH1u6BKf0](https://www.youtube.com/watch?v=TkBH1u6BKf0)
+
+_Speakers identified: Pat McAfee, Adam Schefter, A.J. Hawk, Shams Charania_
+
+**1. Shams Charania — "Anthony Davis has been traded, it feels like in my brain, on the verge of being traded" — Anthony Davis trade to the Wizards and then to Golden State** [02:36](https://www.youtube.com/watch?v=TkBH1u6BKf0&t=156s)
+
+**Pat McAfee:** "Take me back in time. Luka traded out of Dallas, **Anthony Davis** a part of that trade nobody talks about. He gets traded to the Wizards. He is at the Wizards. He is going to get traded out of the Wizards is what everybody says. So, **Anthony Davis** has been traded, it feels like in my brain, or on the verge of being traded for like four years now, five years. How did we get to this and why Golden State at this time?"
+
+**Shams Charania:** "Four uniforms in less than two years for **Anthony Davis** now. He is becoming a Golden State Warrior now. This is a blockbuster move in the NBA. You have **Anthony Davis** and **Stephen Curry**. Why this got to where it got is you have to go all the way back to the summer, and really last year. The Wizards out of nowhere get **Anthony Davis** for a trade package that basically was a few players and basically a couple draft picks that really didn't have great value."
+
+[https://www.youtube.com/watch?v=TkBH1u6BKf0&t=156s](https://www.youtube.com/watch?v=TkBH1u6BKf0&t=156s)
+
+<small>[Clip it](presserclips://clip?v=TkBH1u6BKf0&t=156&q=1) · [Send to Slack](presserclips://clip?v=TkBH1u6BKf0&t=156&q=1&slack=1)</small>
+
+**2. Shams Charania — "You don't give Anthony Davis an extension. Why couldn't you give Anthony Davis an extension?" — Why the Wizards did not extend Anthony Davis** [03:49](https://www.youtube.com/watch?v=TkBH1u6BKf0&t=229s)
+
+Shams Charania: "You don't give **Anthony Davis** an extension. Why couldn't you give **Anthony Davis** an extension? Well, because you really paid **Trey Young** that massive contract and also because **Anthony Davis** is 33, 34 years old. He wants to compete for championships. Are you good enough to compete for championships? The Wizards clearly were not there yet in their development. They've taken steps, but they're not there yet where they can compete for a championship. Well, **Anthony Davis** wants to compete for a championship, and that's why early part of this year, I reported it became very clear, whether it was going to be Golden State, Atlanta, Toronto, someone else potentially, Philly was talked about, Minnesota was talked about, but Golden State with Stephen Curry, they believe they can have another run with Steph to winning a championship."
+
+[https://www.youtube.com/watch?v=TkBH1u6BKf0&t=229s](https://www.youtube.com/watch?v=TkBH1u6BKf0&t=229s)
+
+<small>[Clip it](presserclips://clip?v=TkBH1u6BKf0&t=229&q=2) · [Send to Slack](presserclips://clip?v=TkBH1u6BKf0&t=229&q=2&slack=1)</small>
+
+**3. Shams Charania — "You trade away Draymond Green, who is a four-time champion. He's a legacy player for you." — Golden State's trade package for Anthony Davis** [04:43](https://www.youtube.com/watch?v=TkBH1u6BKf0&t=283s)
+
+Shams Charania: "You trade away **Draymond Green**, who is a four-time champion. He's a legacy player for you. But you have to make the money work. So you move him, you move **Kristaps Porzingis**, and **Moses Moody**, but that 2032 first-round pick, that's a costly first-round pick that they're trading away. That could be very valuable. We don't know what the Wizards are going to be."
+
+[https://www.youtube.com/watch?v=TkBH1u6BKf0&t=283s](https://www.youtube.com/watch?v=TkBH1u6BKf0&t=283s)
+
+<small>[Clip it](presserclips://clip?v=TkBH1u6BKf0&t=283&q=3) · [Send to Slack](presserclips://clip?v=TkBH1u6BKf0&t=283&q=3&slack=1)</small>
+
+**4. Shams Charania — "There's a very high probability that Draymond Green will not be playing in Washington." — Draymond Green's future after being traded to the Wizards** [06:44](https://www.youtube.com/watch?v=TkBH1u6BKf0&t=404s)
+
+Shams Charania: "**Draymond Green**, very likely on the move. There's a very high probability that **Draymond Green** will not be playing in Washington. They could expand this deal, make this a three or four-team trade still with **Draymond Green** or Porzingis, or **Draymond Green** could end up in a buyout where we'll see where he could land. Listen, there's teams that need, right? Like Philly needs a big man, there's other teams that need bigs that need to take a big man."
+
+[https://www.youtube.com/watch?v=TkBH1u6BKf0&t=404s](https://www.youtube.com/watch?v=TkBH1u6BKf0&t=404s)
+
+<small>[Clip it](presserclips://clip?v=TkBH1u6BKf0&t=404&q=4) · [Send to Slack](presserclips://clip?v=TkBH1u6BKf0&t=404&q=4&slack=1)</small>
+
+**5. Shams Charania — "He has a $62.8 million player option in the offseason." — Anthony Davis's player option and contract extension eligibility** [08:06](https://www.youtube.com/watch?v=TkBH1u6BKf0&t=486s)
+
+Shams Charania: "He has a $62.8 million player option in the offseason. The Wizards, if you let that go to the summer, he could opt out, he could leave. Honestly, he could have went to the Golden State, he could have went to Atlanta, there were other teams with the cap space that were lining up to go get **Anthony Davis** this summer. Well, now you get ahead of that and you move him, but now the Warriors, this is something they're going to have to deal with and they will have to pay **Anthony Davis**. That's a part of the consensus and all."
+
+[https://www.youtube.com/watch?v=TkBH1u6BKf0&t=486s](https://www.youtube.com/watch?v=TkBH1u6BKf0&t=486s)
+
+<small>[Clip it](presserclips://clip?v=TkBH1u6BKf0&t=486&q=5) · [Send to Slack](presserclips://clip?v=TkBH1u6BKf0&t=486&q=5&slack=1)</small>
 
 ---
 

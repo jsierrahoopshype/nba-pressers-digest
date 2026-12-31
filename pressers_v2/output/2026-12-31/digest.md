@@ -1,5 +1,7 @@
 # NBA Pressers — 2026-12-31
 
+[One-offs](oneoffs.md)
+
 # Best of the best
 
 **1. Devin Booker — "I hope he's okay, that's a tough play" — Devin Booker expresses concern for BJ's injury** [07:31](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=451s)
