@@ -1,0 +1,220 @@
+{
+  "video_title": "Jamal Shead | Post Game vs Wizards | December 30, 2026",
+  "speakers_seen": [
+    "Jamal Shead"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamal Shead",
+      "timestamp": "00:08",
+      "summary_phrase": "Jamal Shead on his aggressive start against the Wizards",
+      "names_mentioned": [],
+      "excerpt": "I think I was just trying to be aggressive out the bat. Make or miss was just going to go out there",
+      "quote": "I think those are the same shots I've been missing. I think I was just trying to be aggressive out the bat. Make or miss was just going to go out there and try to be aggressive and try to draw the defense and make them respect me a little bit more.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamal Shead on his aggressive start against the Wizards: I was just trying to be aggressive out the bat. Make or miss I was just going to go out there and try to draw the defense and make them respect me a little bit more.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Jamal Shead discusses his aggressive offensive approach during the game against the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamal Shead",
+      "timestamp": "00:26",
+      "summary_phrase": "Jamal Shead on the impact of Scottie Barnes' absence",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "I think the team feeds off of me a little bit more when Scottie is out.",
+      "quote": "It is a game changer, but I think I need to do a better job of when it doesn't go through the hoop of just trying to keep that same intensity because I think the team feeds off of me a little bit more when Scottie is out.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamal Shead on playing without Scottie Barnes: It is a game changer, but I think I need to do a better job of keeping that same intensity because I think the team feeds off of me a little bit more when Scottie is out.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamal Shead explains how the team dynamic changes when Scottie Barnes is unavailable to play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamal Shead",
+      "timestamp": "01:31",
+      "summary_phrase": "Jamal Shead praises the Raptors' bench performance",
+      "names_mentioned": [
+        "TK",
+        "Eliza"
+      ],
+      "excerpt": "I think everybody off our bench besides TK or Eliza that played nine minutes, and he is usually a plus.",
+      "quote": "Also our bench was really good. I think everybody off our bench besides TK or Eliza that played nine minutes, and he is usually a plus. So everybody on our bench was really helpful and we got good minutes. When I came back in we always had momentum, so it was easier today to just flow into it.",
+      "text_blocks": [],
+      "start_seconds": 91,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamal Shead credited the Raptors bench for their performance against the Wizards: Everybody on our bench was really helpful and we got good minutes. When I came back in we always had momentum, so it was easier today to just flow into it.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jamal Shead comments on the positive contributions provided by the Toronto Raptors bench players during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamal Shead",
+      "timestamp": "02:07",
+      "summary_phrase": "Jamal Shead on maintaining intensity regardless of playing time",
+      "names_mentioned": [
+        "IQ"
+      ],
+      "excerpt": "Regardless of its 34 minutes, 13 minutes, I think I need to have the same intensity and same mindset.",
+      "quote": "Regardless of its 34 minutes, 13 minutes, I think I need to have the same intensity and same mindset. And I am going to work on that and try to do a better job of just being more attentive to myself and the defensive side, especially when IQ is here and we are a full team again.",
+      "text_blocks": [],
+      "start_seconds": 127,
+      "end_seconds": 149,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamal Shead on his personal growth: Regardless of if it is 34 minutes or 13 minutes, I think I need to have the same intensity and same mindset. I am going to work on that and try to do a better job of being more attentive.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jamal Shead discusses maintaining his defensive intensity and mindset while waiting for Immanuel Quickley to return to the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamal Shead",
+      "timestamp": "02:36",
+      "summary_phrase": "Jamal Shead on Jaden McDaniels' defensive impact",
+      "names_mentioned": [
+        "Jaden",
+        "IQ",
+        "Colin",
+        "RJ"
+      ],
+      "excerpt": "Jaden was a defensive player of the year out of the same conference as me.",
+      "quote": "Focus on one side of the ball. Jaden was a defensive player of the year out of the same conference as me. I know that he can really guard, so just focus on that same side of the ball and then using your teammates. You have IQ, you have Colin, you have RJ. Just making sure that those guys get the ball where they need it and then just being aggressive.",
+      "text_blocks": [],
+      "start_seconds": 156,
+      "end_seconds": 183,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamal Shead on the defensive impact of Jaden McDaniels: Jaden was a defensive player of the year out of the same conference as me. I know that he can really guard, so just focus on that same side of the ball and using your teammates.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels",
+          "Immanuel Quickley",
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamal Shead talks about Jaden McDaniels' defensive skills and the importance of distributing the ball to his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamal Shead",
+      "timestamp": "03:14",
+      "summary_phrase": "Jamal Shead on RJ Barrett's playmaking and passing",
+      "names_mentioned": [
+        "RJ"
+      ],
+      "excerpt": "Him having that six assists was also a big thing for us tonight.",
+      "quote": "We all know what RJ is capable of. I think him having that six assists was also a big thing for us tonight, because once they did start to realize he got going, it started to collapse. He made a lot of great drop-offs and a lot of great kick-outs that some didn't even fall. Just him being a willing passer and him making the right pass opens up so much for him.",
+      "text_blocks": [],
+      "start_seconds": 194,
+      "end_seconds": 222,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamal Shead on RJ Barrett's playmaking: We all know what RJ is capable of. Him being a willing passer and him making the right pass opens up so much for him.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamal Shead praises RJ Barrett for his playmaking ability and willingness to pass the ball during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "i2yx_2gTGco",
+  "url": "https://www.youtube.com/watch?v=i2yx_2gTGco",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-31T04:28:45Z",
+  "duration_seconds": 225,
+  "processed_at": "2026-12-31T04:51:39Z",
+  "run_id": "2026-12-31-overnight",
+  "is_one_off": false
+}

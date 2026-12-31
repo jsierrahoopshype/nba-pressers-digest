@@ -1,0 +1,202 @@
+{
+  "video_title": "RJ Barrett | Post Game vs Wizards | December 30, 2026",
+  "speakers_seen": [
+    "RJ Barrett"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "RJ Barrett",
+      "timestamp": "00:06",
+      "summary_phrase": "RJ Barrett on scoring a season-high 35 points in a win",
+      "names_mentioned": [],
+      "excerpt": "Feel good because we won. So that makes everything better.",
+      "quote": "Feel good because we won. So that makes everything better.",
+      "verbatim_original_language": "",
+      "start_seconds": 6,
+      "end_seconds": 11,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "RJ Barrett on his 35 point performance in the win over the Wizards: Feel good because we won. So that makes everything better.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "RJ Barrett reflects on the team win against the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "RJ Barrett",
+      "timestamp": "00:15",
+      "summary_phrase": "RJ Barrett on maintaining team momentum through discipline",
+      "names_mentioned": [],
+      "excerpt": "We play hard. We've been doing better at being disciplined.",
+      "quote": "Just keep doing what we're doing. We play hard. We've been doing better at being disciplined. We started out the game well and then the crowd getting us into it, that's always amazing.",
+      "verbatim_original_language": "",
+      "start_seconds": 15,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "RJ Barrett says the Raptors are focusing on being more disciplined to keep their momentum going.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "RJ Barrett discusses the importance of team discipline and crowd energy during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "RJ Barrett",
+      "timestamp": "00:31",
+      "summary_phrase": "RJ Barrett on Jamal Shead's impact as a starting point guard",
+      "names_mentioned": [
+        "Jamal Shead"
+      ],
+      "excerpt": "He started right from the beginning of the game, kind of set the tone for us there.",
+      "quote": "That was huge. He started right from the beginning of the game, kind of set the tone for us there, got us going tonight, so that was huge by him.",
+      "verbatim_original_language": "",
+      "start_seconds": 31,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "RJ Barrett credits Jamal Shead for setting the tone early in the win: That was huge. He started right from the beginning of the game, kind of set the tone for us there.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jamal Shead"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "RJ Barrett praises Jamal Shead for his performance as the starting point guard.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "RJ Barrett",
+      "timestamp": "00:54",
+      "summary_phrase": "RJ Barrett on his recent string of 30-point performances",
+      "names_mentioned": [],
+      "excerpt": "Trying to make the right plays as best as I can, being aggressive, but being under control.",
+      "quote": "Trying to make the right plays as best as I can, being aggressive, but being under control.",
+      "verbatim_original_language": "",
+      "start_seconds": 54,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "RJ Barrett on his recent scoring tear: Trying to make the right plays as best as I can, being aggressive, but being under control.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "RJ Barrett explains his approach to maintaining his recent high-scoring performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "RJ Barrett",
+      "timestamp": "01:12",
+      "summary_phrase": "RJ Barrett on Jamal Shead's defensive contributions",
+      "names_mentioned": [
+        "Jamal Shead"
+      ],
+      "excerpt": "He drew two or three offensive fouls, so things like that, it's turnovers for the other team.",
+      "quote": "I think he drew two or three offensive fouls, so things like that, it's turnovers for the other team, gets our team hyped, things like that are big for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 72,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "RJ Barrett highlights Jamal Shead's defensive impact: I think he drew two or three offensive fouls, so things like that, it is turnovers for the other team, gets our team hyped.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jamal Shead"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "RJ Barrett highlights Jamal Shead's defensive impact through drawing offensive fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "RJ Barrett",
+      "timestamp": "01:33",
+      "summary_phrase": "RJ Barrett on the team's collective effort for success",
+      "names_mentioned": [],
+      "excerpt": "When everybody comes in, everybody plays like they did today, it's a recipe for success.",
+      "quote": "We have a whole team, so when everybody comes in, everybody plays like they did today, it's a recipe for success.",
+      "verbatim_original_language": "",
+      "start_seconds": 93,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "RJ Barrett on the Raptors team effort: When everybody comes in, everybody plays like they did today, it is a recipe for success.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "RJ Barrett emphasizes the importance of collective team effort in achieving success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "JgJqOqUfA1w",
+  "url": "https://www.youtube.com/watch?v=JgJqOqUfA1w",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-31T04:28:07Z",
+  "duration_seconds": 105,
+  "processed_at": "2026-12-31T04:51:45Z",
+  "run_id": "2026-12-31-overnight",
+  "is_one_off": false
+}

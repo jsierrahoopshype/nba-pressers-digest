@@ -1,0 +1,214 @@
+{
+  "video_title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs New Orleans Pelicans 12.30.26 #NBA",
+  "speakers_seen": [
+    "J.B. Bickerstaff"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:11",
+      "summary_phrase": "J.B. Bickerstaff on the Pistons' defensive performance against the Pelicans",
+      "names_mentioned": [],
+      "excerpt": "Everything for us starts on the defensive end of the floor.",
+      "quote": "I think the third quarter, we came out with intent, with purpose. We talked about it a little bit at halftime. 34 points in the second quarter, we thought was just too many. I was happy to see the guys respond. We know who we are. Everything for us starts on the defensive end of the floor. When we're playing our best on that end, we're tough to deal with.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "JB Bickerstaff says the Pistons defensive performance in the third quarter was a result of the team playing with intent and purpose after a rough second quarter",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff discusses the defensive performance of the Detroit Pistons during their game against the New Orleans Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:33",
+      "summary_phrase": "J.B. Bickerstaff evaluates Jalen Duren's return to the Pistons lineup",
+      "names_mentioned": [
+        "Jalen Duren"
+      ],
+      "excerpt": "I thought he showed his presence. Obviously you see he's working the conditioning piece of it.",
+      "quote": "I thought he was good. I thought he showed his presence. Obviously you see he's working the conditioning piece of it to get back to NBA basketball, which isn't easy to emulate anywhere else. But 12 points, 11 rebounds, his ability to just dominate the painted area, how he helps open up the floor for his teammates, I thought he did a great job.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "JB Bickerstaff on Jalen Durens return to the lineup: He showed his presence and his ability to dominate the painted area",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Duren"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "J.B. Bickerstaff evaluates the performance of Jalen Duren in his return to the lineup after an injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:10",
+      "summary_phrase": "J.B. Bickerstaff on the impact of Jalen Duren's offensive versatility",
+      "names_mentioned": [
+        "Jalen Duren"
+      ],
+      "excerpt": "He's dynamic in what he does and he changes the pressure on defenses.",
+      "quote": "He's dynamic in what he does and he changes the pressure on defenses. Because when you got to chase him around all night and you're worried about the catch-and-shoot threes or the off-the-dribble threes, and now that creates leverage for him to get downhill. Typically that leverage, you're in a bad position and you're probably going to end up fouling him. It's going to be one of those things that we just keep adding and keep adding and keep adding, and it's going to keep making us a better basketball team.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff believes Jalen Durens offensive versatility creates leverage for the offense: When you have to chase him around all night you are in a bad position and you are probably going to end up fouling him",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Duren"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff explains the offensive impact and versatility that Jalen Duren brings to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:52",
+      "summary_phrase": "J.B. Bickerstaff on the rehabilitation process for Jalen Duren",
+      "names_mentioned": [
+        "Jalen Duren"
+      ],
+      "excerpt": "It's how you lift weights, it's how you use the pool.",
+      "quote": "It's everything. It's how you lift weights, it's how you use the pool. There's so many different things that they do with our guys to help them get back in shape. You get to a certain point, and then you can start running more and doing more on-court stuff as well. And then you got to take the time, and that's why it takes a little bit of time, because you do get back on the court and you do start doing full-court stuff, whether it's your individual stuff or your five-on-five stuff that we have.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 149,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "JB Bickerstaff details the rehab process for players returning from injury: It is everything from how you lift weights to how you use the pool",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Duren"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "J.B. Bickerstaff details the rehabilitation and conditioning process required for Jalen Duren to return to game action.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "02:40",
+      "summary_phrase": "J.B. Bickerstaff praises the maturity and basketball IQ of Matas Buzelis",
+      "names_mentioned": [
+        "Matas Buzelis"
+      ],
+      "excerpt": "He's a brilliant kid. He's got wisdom beyond his years.",
+      "quote": "He's a brilliant kid. He's got wisdom beyond his years, and he's never ahead of himself. He's always under control, which allows him to see the game. He and I can have conversations, and he can make the switch that quick. When you can see the game, slow the game down, you can be even more effective, and I think that's what you're seeing out of him.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 186,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "JB Bickerstaff on Matas Buzelis: He is a brilliant kid with wisdom beyond his years and he is always under control which allows him to see the game",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Matas Buzelis"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff praises the maturity and basketball IQ displayed by rookie Matas Buzelis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "03:18",
+      "summary_phrase": "J.B. Bickerstaff on the offensive versatility of Cade Cunningham",
+      "names_mentioned": [
+        "Cade Cunningham"
+      ],
+      "excerpt": "He's a three-level player on the offensive end.",
+      "quote": "He's a three-level player on the offensive end. He's got that nice little bank shot, the touch off the glass. He knows how to get downhill and attack closeouts, moves well without the basketball, and I think he's one of our best facilitators in the pocket, too. So that two-man game gets really good when he has the ball in his hands with one of our big guys.",
+      "text_blocks": [],
+      "start_seconds": 198,
+      "end_seconds": 224,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "JB Bickerstaff on Cade Cunningham: He is a three level player on the offensive end and he is one of our best facilitators in the pocket",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cade Cunningham"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff breaks down the offensive skill set and playmaking ability of Cade Cunningham.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "TnstLShBgyA",
+  "url": "https://www.youtube.com/watch?v=TnstLShBgyA",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-31T04:43:01Z",
+  "duration_seconds": 232,
+  "processed_at": "2026-12-31T04:51:38Z",
+  "run_id": "2026-12-31-overnight",
+  "is_one_off": false
+}

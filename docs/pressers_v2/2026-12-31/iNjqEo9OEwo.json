@@ -1,0 +1,398 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Post Game vs Wizards | December 30, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic",
+    "Jamal Shead",
+    "RJ Barrett"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:06",
+      "summary_phrase": "Darko Rajakovic on the Raptors' offensive efficiency against the Wizards",
+      "names_mentioned": [],
+      "excerpt": "we had a good balance when we were touching the paint, also finding kickouts that created new closeouts",
+      "quote": "I think we did a really good job of attacking the rim. We did a really good job on converting on those shots. We scored 60 points in the paint and I thought that we had a good balance when we were touching the paint, also finding kickouts that created new closeouts. So we had multiple efforts on the offensive side of the ball that led to good ball movement and good quality shots.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on the Raptors offensive performance against the Wizards: We scored 60 points in the paint and I thought that we had a good balance when we were touching the paint, also finding kickouts that created new closeouts.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Head coach Darko Rajakovic discusses the team's offensive performance in their game against the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:41",
+      "summary_phrase": "Darko Rajakovic on Jamal Shead's aggressive start and playmaking",
+      "names_mentioned": [
+        "Jamal Shead"
+      ],
+      "excerpt": "he was super aggressive, he was not overthinking, he was getting to the rim",
+      "quote": "Jamal Shead was super aggressive, he was not overthinking, he was getting to the rim and he was just reading the game. What game was giving him, then he had open shot, he was shooting with confidence. Later on they adjusted and they were more focusing on him and that's when he started to pass the ball and ended up the game with 10 assists as well.",
+      "text_blocks": [],
+      "start_seconds": 41,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on Jamal Shead's 10 assist performance: Jamal was super aggressive, he was not overthinking, he was getting to the rim and he was just reading the game.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamal Shead"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic evaluates Jamal Shead's aggressive offensive approach and playmaking during the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "KquQil5O5D4",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:14",
+      "summary_phrase": "Darko Rajakovic on RJ Barrett's need to trust his work",
+      "names_mentioned": [
+        "RJ Barrett"
+      ],
+      "excerpt": "he just needs to be himself, and he needs to trust the work that he's putting in",
+      "quote": "RJ Barrett just needs to be himself, and he needs to trust the work that he's putting in. Obviously when you miss three weeks of work over season, you need a little bit of time to get back to your rhythm. We always talk about everything is going to become much easier on the offensive side of the ball if you play defense, if you rebound, if you do small things when you get lost in a competition like that, then offense comes much easier.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic says RJ Barrett needs time to find his rhythm after missing three weeks: RJ just needs to be himself, and he needs to trust the work that he is putting in.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Darko Rajakovic addresses RJ Barrett's need to regain his rhythm after missing three weeks of play.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "KquQil5O5D4",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:51",
+      "summary_phrase": "Darko Rajakovic on Jamal Shead's impact as a winning player",
+      "names_mentioned": [
+        "Jamal Shead"
+      ],
+      "excerpt": "I see Jamal Shead as a winning player who's making winning plays",
+      "quote": "I see Jamal Shead as a winning player who's making winning plays. He understands with me and our organization he does not need to force anything. Game is going to naturally come to him and he's going to take advantage of it.",
+      "text_blocks": [],
+      "start_seconds": 111,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on Jamal Shead: I see Jamal Shead as a winning player who is making winning plays. He understands with me and our organization he does not need to force anything.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamal Shead"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic shares his perspective on Jamal Shead's development as a winning player within the organization.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "KquQil5O5D4",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamal Shead",
+      "timestamp": "03:07",
+      "summary_phrase": "Jamal Shead on his aggressive start to the game",
+      "names_mentioned": [],
+      "excerpt": "I think those are the same shots I've been missing. I think I was just trying to be aggressive",
+      "quote": "I think those are the same shots I've been missing. I think I was just trying to be aggressive out the bat. Make or miss, I was going to just go out there and try to be aggressive and try to draw the defense and make them respect me a little bit more.",
+      "text_blocks": [],
+      "start_seconds": 187,
+      "end_seconds": 207,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jamal Shead on his aggressive start: Make or miss, I was going to just go out there and try to be aggressive and try to draw the defense and make them respect me a little bit more.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jamal Shead explains his mindset regarding his aggressive start to the game against the Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "i2yx_2gTGco",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamal Shead",
+      "timestamp": "03:25",
+      "summary_phrase": "Jamal Shead on the importance of team intensity without Scottie Barnes",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "I think the team feeds off of me a little bit more when Scottie is out",
+      "quote": "It's a game changer, but I think I need to do a better job of when it doesn't go through the hoop of just trying to keep that same intensity, because you know, I think the team feeds off of me a little bit more when Scottie is out.",
+      "text_blocks": [],
+      "start_seconds": 205,
+      "end_seconds": 224,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Jamal Shead admits he feels the pressure to lead with Scottie Barnes out: I think the team feeds off of me a little bit more when Scottie is out.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jamal Shead discusses the team's need for intensity while playing without Scottie Barnes.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "i2yx_2gTGco",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamal Shead",
+      "timestamp": "03:37",
+      "summary_phrase": "Jamal Shead on letting the game come to him",
+      "names_mentioned": [],
+      "excerpt": "when you're not trying to make yourself good and you're just letting the game come to you",
+      "quote": "When you're not trying to make yourself good and you're just letting the game come to you, it is a lot easier. I had a better game offensively today, but I think defensively I still did a great job and I was still focused on that and it kind of bled over into my offense.",
+      "text_blocks": [],
+      "start_seconds": 217,
+      "end_seconds": 238,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamal Shead on his offensive rhythm: When you are not trying to make yourself good and you are just letting the game come to you, it is a lot easier.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jamal Shead reflects on how focusing on defense helped his offensive performance during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jamal Shead",
+      "timestamp": "06:12",
+      "summary_phrase": "Jamal Shead on RJ Barrett's passing and playmaking",
+      "names_mentioned": [
+        "RJ Barrett"
+      ],
+      "excerpt": "him having that six assists was also a big thing for us tonight",
+      "quote": "We all know what RJ Barrett is capable of. I think him having that six assists was also a big thing for us tonight, because once they did start to realize he got going, he started to collapse. He made a lot of great drop-offs and a lot of great kick-outs. Just him being a willing passer and him making the right pass opens up so much for him.",
+      "text_blocks": [],
+      "start_seconds": 372,
+      "end_seconds": 399,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamal Shead praises RJ Barrett's playmaking: Just him being a willing passer and him making the right pass opens up so much for him.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamal Shead praises RJ Barrett's playmaking and passing ability during the win.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "i2yx_2gTGco",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "RJ Barrett",
+      "timestamp": "06:47",
+      "summary_phrase": "RJ Barrett on the importance of winning at home",
+      "names_mentioned": [],
+      "excerpt": "feel good because you know we won, so that makes everything better",
+      "quote": "Feel good because you know we won, so that makes everything better.",
+      "text_blocks": [],
+      "start_seconds": 407,
+      "end_seconds": 412,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "RJ Barrett on the win: Feel good because you know we won, so that makes everything better.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "RJ Barrett comments on the positive feeling of securing a home victory.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "JgJqOqUfA1w",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "RJ Barrett",
+      "timestamp": "06:56",
+      "summary_phrase": "RJ Barrett on maintaining team discipline and momentum",
+      "names_mentioned": [],
+      "excerpt": "we play hard, we've been doing better at being disciplined",
+      "quote": "We play hard, we've been doing better at being disciplined. We started out the game well and then you know the crowd, the crowd getting us into it and that's always amazing.",
+      "text_blocks": [],
+      "start_seconds": 416,
+      "end_seconds": 428,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "RJ Barrett on the Raptors' recent play: We play hard, we have been doing better at being disciplined. We started out the game well and then you know the crowd, the crowd getting us into it and that is always amazing.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "RJ Barrett discusses the importance of team discipline and the energy provided by the home crowd.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "JgJqOqUfA1w",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "RJ Barrett",
+      "timestamp": "07:08",
+      "summary_phrase": "RJ Barrett on Jamal Shead's performance as starting point guard",
+      "names_mentioned": [
+        "Jamal Shead"
+      ],
+      "excerpt": "that was huge, and he started right from the beginning of the game, kind of set the tone",
+      "quote": "That was huge, and he started right from the beginning of the game, kind of set the tone for us there, got us going tonight, so that was huge by him.",
+      "text_blocks": [],
+      "start_seconds": 428,
+      "end_seconds": 440,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "RJ Barrett on Jamal Shead's impact: That was huge, and he started right from the beginning of the game, kind of set the tone for us there, got us going tonight.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jamal Shead"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "RJ Barrett credits Jamal Shead for setting the tone for the team at the start of the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "JgJqOqUfA1w",
+        "rank": 3
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "iNjqEo9OEwo",
+  "url": "https://www.youtube.com/watch?v=iNjqEo9OEwo",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-31T04:39:02Z",
+  "duration_seconds": 505,
+  "processed_at": "2026-12-31T04:51:42Z",
+  "run_id": "2026-12-31-overnight",
+  "is_one_off": false
+}

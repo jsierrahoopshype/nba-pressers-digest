@@ -7,28 +7,32 @@
     {
       "rank": 1,
       "speaker": "Darko Rajakovic",
-      "timestamp": "00:06",
-      "summary_phrase": "Darko Rajakovic on the Raptors' offensive performance against the Wizards",
-      "names_mentioned": [],
-      "excerpt": "we did really good job on converting on those shots we scored 60 points in the paint",
-      "quote": "I think we did really good job of attacking the rim. We did really good job on converting on those shots we scored 60 points in the paint and I thought that we had a good balance when we were attacking the paint, also finding kick-outs that created new close-outs. So we had multiple efforts on offensive side of the ball that led to good ball movement and good quality shots.",
+      "timestamp": "00:41",
+      "summary_phrase": "Darko Rajakovic on Jamal's aggressive start and playmaking",
+      "names_mentioned": [
+        "Jamal"
+      ],
+      "excerpt": "He was super aggressive. He was not overthinking. He was getting to the rim.",
+      "quote": "He was super aggressive. He was not overthinking. He was getting to the rim and he was just reading the game, what game was giving him. When he had open shot, he was shooting with confidence. Later on, they adjusted and they were more focusing on him and that's when he started to pass the ball and ended up the game with 10 assists as well.",
       "text_blocks": [],
-      "start_seconds": 6,
-      "end_seconds": 33,
+      "start_seconds": 41,
+      "end_seconds": 66,
       "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 2,
-      "social_post": "Darko Rajakovic on the Raptors offensive success against the Wizards: We did a really good job of attacking the rim and had good ball movement that led to quality shots.",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic praised Jamal for his aggressive start and playmaking tonight saying he was not overthinking and ended up with 10 assists once the defense adjusted to him.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "coach",
-        "subjects": [],
+        "subjects": [
+          "Jamal Shead"
+        ],
         "teams": [
           "TOR",
           "WAS"
         ],
         "topics": [],
-        "context": "Darko Rajakovic discusses the offensive performance of the Toronto Raptors during their game against the Washington Wizards.",
+        "context": "Darko Rajakovic discusses Jamal Shead's aggressive performance and playmaking ability during the post-game press conference.",
         "best": false,
         "prompt": "47544341"
       }
@@ -36,20 +40,52 @@
     {
       "rank": 2,
       "speaker": "Darko Rajakovic",
-      "timestamp": "00:41",
-      "summary_phrase": "Darko Rajakovic on Jamal's aggressive start and playmaking",
+      "timestamp": "01:14",
+      "summary_phrase": "Darko Rajakovic on trusting the process after injury recovery",
+      "names_mentioned": [],
+      "excerpt": "He just needs to be himself, you know, and he needs to trust the work.",
+      "quote": "He just needs to be himself, you know, and he needs to trust the work that he's putting in. Obviously when you miss three weeks of work over season, you need a little bit of time to to get back to your rhythm. And we always talk about like, everything is going to become much easier on offensive side of the ball if you play defense, if you rebound, if you do small things. When you get lost in a competition like that, then offense comes much easier.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on Jamal returning from a three week injury layoff: He just needs to be himself and trust the work he is putting in. Everything becomes easier on the offensive side if you play defense and do the small things.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamal Shead"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Darko Rajakovic explains the process of returning to rhythm after an injury absence.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:11",
+      "summary_phrase": "Darko Rajakovic on Jamal's role as a winning player",
       "names_mentioned": [
         "Jamal"
       ],
-      "excerpt": "he was super aggressive he was not overthinking he was getting to the rim",
-      "quote": "He was super aggressive he was not overthinking he was getting to the rim and he was just reading the game what game was giving him. Then he had open shot he was shooting with confidence. Later on they adjusted and they were more focusing on him and that's when he started to pass the ball and ended up the game with 10 assists as well.",
+      "excerpt": "I see Jamal as a winning player who's making winning plays.",
+      "quote": "I see Jamal as a winning player who's making winning plays and he understands with me and our organization he does not need to force anything. Game is going to naturally come to him and he's going to take advantage of it.",
       "text_blocks": [],
-      "start_seconds": 41,
-      "end_seconds": 66,
+      "start_seconds": 131,
+      "end_seconds": 147,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "Darko Rajakovic praised Jamal for his aggressive start and playmaking tonight: He was not overthinking and was just reading the game. When they adjusted to him he started to pass the ball and ended with 10 assists.",
+      "social_post": "Darko Rajakovic says he views Jamal as a winning player who makes winning plays and does not need to force anything because the game will naturally come to him.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "coach",
@@ -60,37 +96,7 @@
           "TOR"
         ],
         "topics": [],
-        "context": "Darko Rajakovic praises Jamal Shead for his aggressive play and playmaking ability against the Washington Wizards.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 3,
-      "speaker": "Darko Rajakovic",
-      "timestamp": "01:14",
-      "summary_phrase": "Darko Rajakovic on helping a player regain their rhythm after injury",
-      "names_mentioned": [],
-      "excerpt": "he needs to be himself and he needs to trust the work that he's putting in",
-      "quote": "He needs to be himself and he needs to trust the work that he's putting in. Obviously when you miss three weeks of work over season you need a little bit of time to get back to your rhythm. And we always talk about everything is going to become much easier on offensive side of the ball if you play defense, if you rebound, if you do small things when you get lost in a competition like that, then offense comes much easier.",
-      "text_blocks": [],
-      "start_seconds": 74,
-      "end_seconds": 106,
-      "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 2,
-      "social_post": "Darko Rajakovic on helping a player return from injury: Everything is going to become much easier on the offensive side of the ball if you play defense and if you rebound.",
-      "team": "Toronto Raptors",
-      "structured": {
-        "speaker_role": "coach",
-        "subjects": [],
-        "teams": [
-          "TOR"
-        ],
-        "topics": [
-          "injuries"
-        ],
-        "context": "Darko Rajakovic explains the process of helping a player regain their rhythm after returning from a three-week injury absence.",
+        "context": "Darko Rajakovic shares his perspective on Jamal Shead's development and role within the team.",
         "best": false,
         "prompt": "47544341"
       }
@@ -98,50 +104,18 @@
     {
       "rank": 4,
       "speaker": "Darko Rajakovic",
-      "timestamp": "01:51",
-      "summary_phrase": "Darko Rajakovic on evaluating Jamal's impact beyond scoring",
-      "names_mentioned": [
-        "Jamal"
-      ],
-      "excerpt": "I see Jamal is a winning player who's making winning plays",
-      "quote": "We know the standard for him and obviously he was making shots and he was efficient tonight, but like what I always going to look at the end of the game is how many assists he had, how many turnovers he had, and when he was on the floor we were like plus or minus and how he affected the team. I see Jamal is a winning player who's making winning plays and he understands with me and our organization he does not need to force anything. Game is going to naturally come to him and he's going to take advantage of it.",
-      "text_blocks": [],
-      "start_seconds": 111,
-      "end_seconds": 151,
-      "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 3,
-      "social_post": "Darko Rajakovic on Jamal: I see him as a winning player who is making winning plays. He understands that he does not need to force anything and the game is going to naturally come to him.",
-      "team": "Toronto Raptors",
-      "structured": {
-        "speaker_role": "coach",
-        "subjects": [
-          "Jamal Shead"
-        ],
-        "teams": [
-          "TOR"
-        ],
-        "topics": [],
-        "context": "Darko Rajakovic evaluates the overall impact of Jamal Shead beyond his scoring performance.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 5,
-      "speaker": "Darko Rajakovic",
-      "timestamp": "02:24",
-      "summary_phrase": "Darko Rajakovic on maintaining high standards for players regardless of role",
+      "timestamp": "02:37",
+      "summary_phrase": "Darko Rajakovic on holding players to high standards",
       "names_mentioned": [],
-      "excerpt": "they're holding him to the highest standard and we're always reminding him what he's capable of",
-      "quote": "They're holding him to the highest standard and we're always reminding him what he's capable of to do and just reminding him to be best version of himself.",
+      "excerpt": "They're holding him to the high standard and we're always reminding him what he's capable of.",
+      "quote": "They're holding him to the high standard and we're always reminding him what he's capable of to do and just reminding him to be best version of himself.",
       "text_blocks": [],
-      "start_seconds": 144,
-      "end_seconds": 155,
+      "start_seconds": 157,
+      "end_seconds": 168,
       "speaker_confidence": "named",
-      "news_score": 3,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Darko Rajakovic on his expectations for his players: We are holding him to the highest standard and we are always reminding him what he is capable of doing.",
+      "social_post": "Darko Rajakovic on the team approach to Jamal: We are holding him to a high standard and always reminding him what he is capable of to ensure he is the best version of himself.",
       "team": "Toronto Raptors",
       "structured": {
         "speaker_role": "coach",
@@ -152,7 +126,7 @@
           "TOR"
         ],
         "topics": [],
-        "context": "Darko Rajakovic discusses the high standards the coaching staff maintains for Jamal Shead.",
+        "context": "Darko Rajakovic comments on the team's expectations and standards for Jamal Shead.",
         "best": false,
         "prompt": "47544341"
       }
@@ -168,7 +142,7 @@
   "channel_team": "Toronto Raptors",
   "published": "2026-12-31T04:25:18Z",
   "duration_seconds": 182,
-  "processed_at": "2026-12-31T04:28:15Z",
+  "processed_at": "2026-12-31T04:51:44Z",
   "run_id": "2026-12-31-overnight",
   "is_one_off": false
 }

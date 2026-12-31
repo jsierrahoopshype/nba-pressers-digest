@@ -2,35 +2,35 @@
 
 # Best of the best
 
-**1. Jamahl Mosley — "you don't give yourself much of an opportunity in those moments to keep it close" — Mosley on the impact of missed free throws and three-point shooting** [00:46](https://www.youtube.com/watch?v=1PmvKcKtK6Y&t=46s)
+**1. RJ Barrett — "He started right from the beginning of the game, kind of set the tone for us there." — RJ Barrett on Jamal Shead's impact as a starting point guard** [00:31](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=31s)
 
-Jamahl Mosley: "You miss 15 free throws and you shoot 4 for 15 from three, you don't give yourself much of an opportunity in those moments to keep it close and then actually at times to take that lead."
+RJ Barrett: "That was huge. He started right from the beginning of the game, kind of set the tone for us there, got us going tonight, so that was huge by him."
 
-[https://www.youtube.com/watch?v=1PmvKcKtK6Y&t=46s](https://www.youtube.com/watch?v=1PmvKcKtK6Y&t=46s)
+[https://www.youtube.com/watch?v=JgJqOqUfA1w&t=31s](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=31s)
 
-From: [Jamahl Mosley \| Pelicans vs. Pistons Postgame Interview 12/30/26](https://www.youtube.com/watch?v=1PmvKcKtK6Y) · *New Orleans Pelicans*
+From: [RJ Barrett \| Post Game vs Wizards \| December 30, 2026](https://www.youtube.com/watch?v=JgJqOqUfA1w) · *Toronto Raptors*
 
-<small>[Clip it](presserclips://clip?v=1PmvKcKtK6Y&t=46&q=2) · [Send to Slack](presserclips://clip?v=1PmvKcKtK6Y&t=46&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=JgJqOqUfA1w&t=31&q=3) · [Send to Slack](presserclips://clip?v=JgJqOqUfA1w&t=31&q=3&slack=1)</small>
 
-**2. Darko Rajakovic — "he was super aggressive he was not overthinking he was getting to the rim" — Darko Rajakovic on Jamal's aggressive start and playmaking** [00:41](https://www.youtube.com/watch?v=KquQil5O5D4&t=41s)
+**2. Jamal Shead — "I think the team feeds off of me a little bit more when Scottie is out." — Jamal Shead on the impact of Scottie Barnes' absence** [00:26](https://www.youtube.com/watch?v=i2yx_2gTGco&t=26s)
 
-Darko Rajakovic: "He was super aggressive he was not overthinking he was getting to the rim and he was just reading the game what game was giving him. Then he had open shot he was shooting with confidence. Later on they adjusted and they were more focusing on him and that's when he started to pass the ball and ended up the game with 10 assists as well."
+Jamal Shead: "It is a game changer, but I think I need to do a better job of when it doesn't go through the hoop of just trying to keep that same intensity because I think the team feeds off of me a little bit more when Scottie is out."
 
-[https://www.youtube.com/watch?v=KquQil5O5D4&t=41s](https://www.youtube.com/watch?v=KquQil5O5D4&t=41s)
+[https://www.youtube.com/watch?v=i2yx_2gTGco&t=26s](https://www.youtube.com/watch?v=i2yx_2gTGco&t=26s)
 
-From: [Darko Rajakovic \| Post Game vs Wizards \| December 30, 2026](https://www.youtube.com/watch?v=KquQil5O5D4) · *Toronto Raptors*
+From: [Jamal Shead \| Post Game vs Wizards \| December 30, 2026](https://www.youtube.com/watch?v=i2yx_2gTGco) · *Toronto Raptors*
 
-<small>[Clip it](presserclips://clip?v=KquQil5O5D4&t=41&q=2) · [Send to Slack](presserclips://clip?v=KquQil5O5D4&t=41&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=i2yx_2gTGco&t=26&q=2) · [Send to Slack](presserclips://clip?v=i2yx_2gTGco&t=26&q=2&slack=1)</small>
 
-**3. Darko Rajakovic — "I see Jamal is a winning player who's making winning plays" — Darko Rajakovic on evaluating Jamal's impact beyond scoring** [01:51](https://www.youtube.com/watch?v=KquQil5O5D4&t=111s)
+**3. J.B. Bickerstaff — "I thought he showed his presence. Obviously you see he's working the conditioning piece of it." — J.B. Bickerstaff evaluates Jalen Duren's return to the Pistons lineup** [00:33](https://www.youtube.com/watch?v=TnstLShBgyA&t=33s)
 
-Darko Rajakovic: "We know the standard for him and obviously he was making shots and he was efficient tonight, but like what I always going to look at the end of the game is how many assists he had, how many turnovers he had, and when he was on the floor we were like plus or minus and how he affected the team. I see **Jamal** is a winning player who's making winning plays and he understands with me and our organization he does not need to force anything. Game is going to naturally come to him and he's going to take advantage of it."
+J.B. Bickerstaff: "I thought he was good. I thought he showed his presence. Obviously you see he's working the conditioning piece of it to get back to NBA basketball, which isn't easy to emulate anywhere else. But 12 points, 11 rebounds, his ability to just dominate the painted area, how he helps open up the floor for his teammates, I thought he did a great job."
 
-[https://www.youtube.com/watch?v=KquQil5O5D4&t=111s](https://www.youtube.com/watch?v=KquQil5O5D4&t=111s)
+[https://www.youtube.com/watch?v=TnstLShBgyA&t=33s](https://www.youtube.com/watch?v=TnstLShBgyA&t=33s)
 
-From: [Darko Rajakovic \| Post Game vs Wizards \| December 30, 2026](https://www.youtube.com/watch?v=KquQil5O5D4) · *Toronto Raptors*
+From: [Post Game Press Conference l J.B. Bickerstaff l Pistons vs New Orleans Pelicans 12.30.26 #NBA](https://www.youtube.com/watch?v=TnstLShBgyA) · *Detroit Pistons*
 
-<small>[Clip it](presserclips://clip?v=KquQil5O5D4&t=111&q=4) · [Send to Slack](presserclips://clip?v=KquQil5O5D4&t=111&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=TnstLShBgyA&t=33&q=2) · [Send to Slack](presserclips://clip?v=TnstLShBgyA&t=33&q=2&slack=1)</small>
 
 ---
 
@@ -74,48 +74,232 @@ Jamahl Mosley: "Absolutely. I mean, we've got guys out, bodies down, we've got t
 
 ---
 
+## RJ Barrett | Post Game vs Wizards | December 30, 2026 — *Toronto Raptors*
+
+Source: [https://www.youtube.com/watch?v=JgJqOqUfA1w](https://www.youtube.com/watch?v=JgJqOqUfA1w)
+
+_Speakers identified: RJ Barrett_
+
+**1. RJ Barrett — "Feel good because we won. So that makes everything better." — RJ Barrett on scoring a season-high 35 points in a win** [00:06](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=6s)
+
+RJ Barrett: "Feel good because we won. So that makes everything better."
+
+[https://www.youtube.com/watch?v=JgJqOqUfA1w&t=6s](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=6s)
+
+<small>[Clip it](presserclips://clip?v=JgJqOqUfA1w&t=6&q=1) · [Send to Slack](presserclips://clip?v=JgJqOqUfA1w&t=6&q=1&slack=1)</small>
+
+**2. RJ Barrett — "We play hard. We've been doing better at being disciplined." — RJ Barrett on maintaining team momentum through discipline** [00:15](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=15s)
+
+RJ Barrett: "Just keep doing what we're doing. We play hard. We've been doing better at being disciplined. We started out the game well and then the crowd getting us into it, that's always amazing."
+
+[https://www.youtube.com/watch?v=JgJqOqUfA1w&t=15s](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=15s)
+
+<small>[Clip it](presserclips://clip?v=JgJqOqUfA1w&t=15&q=2) · [Send to Slack](presserclips://clip?v=JgJqOqUfA1w&t=15&q=2&slack=1)</small>
+
+**3. RJ Barrett — "He started right from the beginning of the game, kind of set the tone for us there." — RJ Barrett on Jamal Shead's impact as a starting point guard** [00:31](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=31s)
+
+RJ Barrett: "That was huge. He started right from the beginning of the game, kind of set the tone for us there, got us going tonight, so that was huge by him."
+
+[https://www.youtube.com/watch?v=JgJqOqUfA1w&t=31s](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=31s)
+
+<small>[Clip it](presserclips://clip?v=JgJqOqUfA1w&t=31&q=3) · [Send to Slack](presserclips://clip?v=JgJqOqUfA1w&t=31&q=3&slack=1)</small>
+
+**4. RJ Barrett — "Trying to make the right plays as best as I can, being aggressive, but being under control." — RJ Barrett on his recent string of 30-point performances** [00:54](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=54s)
+
+RJ Barrett: "Trying to make the right plays as best as I can, being aggressive, but being under control."
+
+[https://www.youtube.com/watch?v=JgJqOqUfA1w&t=54s](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=54s)
+
+<small>[Clip it](presserclips://clip?v=JgJqOqUfA1w&t=54&q=4) · [Send to Slack](presserclips://clip?v=JgJqOqUfA1w&t=54&q=4&slack=1)</small>
+
+**5. RJ Barrett — "He drew two or three offensive fouls, so things like that, it's turnovers for the other team." — RJ Barrett on Jamal Shead's defensive contributions** [01:12](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=72s)
+
+RJ Barrett: "I think he drew two or three offensive fouls, so things like that, it's turnovers for the other team, gets our team hyped, things like that are big for us."
+
+[https://www.youtube.com/watch?v=JgJqOqUfA1w&t=72s](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=72s)
+
+<small>[Clip it](presserclips://clip?v=JgJqOqUfA1w&t=72&q=5) · [Send to Slack](presserclips://clip?v=JgJqOqUfA1w&t=72&q=5&slack=1)</small>
+
+**6. RJ Barrett — "When everybody comes in, everybody plays like they did today, it's a recipe for success." — RJ Barrett on the team's collective effort for success** [01:33](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=93s)
+
+RJ Barrett: "We have a whole team, so when everybody comes in, everybody plays like they did today, it's a recipe for success."
+
+[https://www.youtube.com/watch?v=JgJqOqUfA1w&t=93s](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=93s)
+
+<small>[Clip it](presserclips://clip?v=JgJqOqUfA1w&t=93&q=6) · [Send to Slack](presserclips://clip?v=JgJqOqUfA1w&t=93&q=6&slack=1)</small>
+
+---
+
 ## Darko Rajakovic | Post Game vs Wizards | December 30, 2026 — *Toronto Raptors*
 
 Source: [https://www.youtube.com/watch?v=KquQil5O5D4](https://www.youtube.com/watch?v=KquQil5O5D4)
 
 _Speakers identified: Darko Rajakovic_
 
-**1. Darko Rajakovic — "we did really good job on converting on those shots we scored 60 points in the paint" — Darko Rajakovic on the Raptors' offensive performance against the Wizards** [00:06](https://www.youtube.com/watch?v=KquQil5O5D4&t=6s)
+**1. Darko Rajakovic — "He was super aggressive. He was not overthinking. He was getting to the rim." — Darko Rajakovic on Jamal's aggressive start and playmaking** [00:41](https://www.youtube.com/watch?v=KquQil5O5D4&t=41s)
 
-Darko Rajakovic: "I think we did really good job of attacking the rim. We did really good job on converting on those shots we scored 60 points in the paint and I thought that we had a good balance when we were attacking the paint, also finding kick-outs that created new close-outs. So we had multiple efforts on offensive side of the ball that led to good ball movement and good quality shots."
-
-[https://www.youtube.com/watch?v=KquQil5O5D4&t=6s](https://www.youtube.com/watch?v=KquQil5O5D4&t=6s)
-
-<small>[Clip it](presserclips://clip?v=KquQil5O5D4&t=6&q=1) · [Send to Slack](presserclips://clip?v=KquQil5O5D4&t=6&q=1&slack=1)</small>
-
-**2. Darko Rajakovic — "he was super aggressive he was not overthinking he was getting to the rim" — Darko Rajakovic on Jamal's aggressive start and playmaking** [00:41](https://www.youtube.com/watch?v=KquQil5O5D4&t=41s)
-
-Darko Rajakovic: "He was super aggressive he was not overthinking he was getting to the rim and he was just reading the game what game was giving him. Then he had open shot he was shooting with confidence. Later on they adjusted and they were more focusing on him and that's when he started to pass the ball and ended up the game with 10 assists as well."
+Darko Rajakovic: "He was super aggressive. He was not overthinking. He was getting to the rim and he was just reading the game, what game was giving him. When he had open shot, he was shooting with confidence. Later on, they adjusted and they were more focusing on him and that's when he started to pass the ball and ended up the game with 10 assists as well."
 
 [https://www.youtube.com/watch?v=KquQil5O5D4&t=41s](https://www.youtube.com/watch?v=KquQil5O5D4&t=41s)
 
-<small>[Clip it](presserclips://clip?v=KquQil5O5D4&t=41&q=2) · [Send to Slack](presserclips://clip?v=KquQil5O5D4&t=41&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=KquQil5O5D4&t=41&q=1) · [Send to Slack](presserclips://clip?v=KquQil5O5D4&t=41&q=1&slack=1)</small>
 
-**3. Darko Rajakovic — "he needs to be himself and he needs to trust the work that he's putting in" — Darko Rajakovic on helping a player regain their rhythm after injury** [01:14](https://www.youtube.com/watch?v=KquQil5O5D4&t=74s)
+**2. Darko Rajakovic — "He just needs to be himself, you know, and he needs to trust the work." — Darko Rajakovic on trusting the process after injury recovery** [01:14](https://www.youtube.com/watch?v=KquQil5O5D4&t=74s)
 
-Darko Rajakovic: "He needs to be himself and he needs to trust the work that he's putting in. Obviously when you miss three weeks of work over season you need a little bit of time to get back to your rhythm. And we always talk about everything is going to become much easier on offensive side of the ball if you play defense, if you rebound, if you do small things when you get lost in a competition like that, then offense comes much easier."
+Darko Rajakovic: "He just needs to be himself, you know, and he needs to trust the work that he's putting in. Obviously when you miss three weeks of work over season, you need a little bit of time to to get back to your rhythm. And we always talk about like, everything is going to become much easier on offensive side of the ball if you play defense, if you rebound, if you do small things. When you get lost in a competition like that, then offense comes much easier."
 
 [https://www.youtube.com/watch?v=KquQil5O5D4&t=74s](https://www.youtube.com/watch?v=KquQil5O5D4&t=74s)
 
-<small>[Clip it](presserclips://clip?v=KquQil5O5D4&t=74&q=3) · [Send to Slack](presserclips://clip?v=KquQil5O5D4&t=74&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=KquQil5O5D4&t=74&q=2) · [Send to Slack](presserclips://clip?v=KquQil5O5D4&t=74&q=2&slack=1)</small>
 
-**4. Darko Rajakovic — "I see Jamal is a winning player who's making winning plays" — Darko Rajakovic on evaluating Jamal's impact beyond scoring** [01:51](https://www.youtube.com/watch?v=KquQil5O5D4&t=111s)
+**3. Darko Rajakovic — "I see Jamal as a winning player who's making winning plays." — Darko Rajakovic on Jamal's role as a winning player** [02:11](https://www.youtube.com/watch?v=KquQil5O5D4&t=131s)
 
-Darko Rajakovic: "We know the standard for him and obviously he was making shots and he was efficient tonight, but like what I always going to look at the end of the game is how many assists he had, how many turnovers he had, and when he was on the floor we were like plus or minus and how he affected the team. I see **Jamal** is a winning player who's making winning plays and he understands with me and our organization he does not need to force anything. Game is going to naturally come to him and he's going to take advantage of it."
+Darko Rajakovic: "I see **Jamal** as a winning player who's making winning plays and he understands with me and our organization he does not need to force anything. Game is going to naturally come to him and he's going to take advantage of it."
 
-[https://www.youtube.com/watch?v=KquQil5O5D4&t=111s](https://www.youtube.com/watch?v=KquQil5O5D4&t=111s)
+[https://www.youtube.com/watch?v=KquQil5O5D4&t=131s](https://www.youtube.com/watch?v=KquQil5O5D4&t=131s)
 
-<small>[Clip it](presserclips://clip?v=KquQil5O5D4&t=111&q=4) · [Send to Slack](presserclips://clip?v=KquQil5O5D4&t=111&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=KquQil5O5D4&t=131&q=3) · [Send to Slack](presserclips://clip?v=KquQil5O5D4&t=131&q=3&slack=1)</small>
 
-**5. Darko Rajakovic — "they're holding him to the highest standard and we're always reminding him what he's capable of" — Darko Rajakovic on maintaining high standards for players regardless of role** [02:24](https://www.youtube.com/watch?v=KquQil5O5D4&t=144s)
+**4. Darko Rajakovic — "They're holding him to the high standard and we're always reminding him what he's capable of." — Darko Rajakovic on holding players to high standards** [02:37](https://www.youtube.com/watch?v=KquQil5O5D4&t=157s)
 
-Darko Rajakovic: "They're holding him to the highest standard and we're always reminding him what he's capable of to do and just reminding him to be best version of himself."
+Darko Rajakovic: "They're holding him to the high standard and we're always reminding him what he's capable of to do and just reminding him to be best version of himself."
 
-[https://www.youtube.com/watch?v=KquQil5O5D4&t=144s](https://www.youtube.com/watch?v=KquQil5O5D4&t=144s)
+[https://www.youtube.com/watch?v=KquQil5O5D4&t=157s](https://www.youtube.com/watch?v=KquQil5O5D4&t=157s)
 
-<small>[Clip it](presserclips://clip?v=KquQil5O5D4&t=144&q=5) · [Send to Slack](presserclips://clip?v=KquQil5O5D4&t=144&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=KquQil5O5D4&t=157&q=4) · [Send to Slack](presserclips://clip?v=KquQil5O5D4&t=157&q=4&slack=1)</small>
+
+---
+
+## Post Game Press Conference l J.B. Bickerstaff l Pistons vs New Orleans Pelicans 12.30.26 #NBA — *Detroit Pistons*
+
+Source: [https://www.youtube.com/watch?v=TnstLShBgyA](https://www.youtube.com/watch?v=TnstLShBgyA)
+
+_Speakers identified: J.B. Bickerstaff_
+
+**1. J.B. Bickerstaff — "Everything for us starts on the defensive end of the floor." — J.B. Bickerstaff on the Pistons' defensive performance against the Pelicans** [00:11](https://www.youtube.com/watch?v=TnstLShBgyA&t=11s)
+
+J.B. Bickerstaff: "I think the third quarter, we came out with intent, with purpose. We talked about it a little bit at halftime. 34 points in the second quarter, we thought was just too many. I was happy to see the guys respond. We know who we are. Everything for us starts on the defensive end of the floor. When we're playing our best on that end, we're tough to deal with."
+
+[https://www.youtube.com/watch?v=TnstLShBgyA&t=11s](https://www.youtube.com/watch?v=TnstLShBgyA&t=11s)
+
+<small>[Clip it](presserclips://clip?v=TnstLShBgyA&t=11&q=1) · [Send to Slack](presserclips://clip?v=TnstLShBgyA&t=11&q=1&slack=1)</small>
+
+**2. J.B. Bickerstaff — "I thought he showed his presence. Obviously you see he's working the conditioning piece of it." — J.B. Bickerstaff evaluates Jalen Duren's return to the Pistons lineup** [00:33](https://www.youtube.com/watch?v=TnstLShBgyA&t=33s)
+
+J.B. Bickerstaff: "I thought he was good. I thought he showed his presence. Obviously you see he's working the conditioning piece of it to get back to NBA basketball, which isn't easy to emulate anywhere else. But 12 points, 11 rebounds, his ability to just dominate the painted area, how he helps open up the floor for his teammates, I thought he did a great job."
+
+[https://www.youtube.com/watch?v=TnstLShBgyA&t=33s](https://www.youtube.com/watch?v=TnstLShBgyA&t=33s)
+
+<small>[Clip it](presserclips://clip?v=TnstLShBgyA&t=33&q=2) · [Send to Slack](presserclips://clip?v=TnstLShBgyA&t=33&q=2&slack=1)</small>
+
+**3. J.B. Bickerstaff — "He's dynamic in what he does and he changes the pressure on defenses." — J.B. Bickerstaff on the impact of Jalen Duren's offensive versatility** [01:10](https://www.youtube.com/watch?v=TnstLShBgyA&t=70s)
+
+J.B. Bickerstaff: "He's dynamic in what he does and he changes the pressure on defenses. Because when you got to chase him around all night and you're worried about the catch-and-shoot threes or the off-the-dribble threes, and now that creates leverage for him to get downhill. Typically that leverage, you're in a bad position and you're probably going to end up fouling him. It's going to be one of those things that we just keep adding and keep adding and keep adding, and it's going to keep making us a better basketball team."
+
+[https://www.youtube.com/watch?v=TnstLShBgyA&t=70s](https://www.youtube.com/watch?v=TnstLShBgyA&t=70s)
+
+<small>[Clip it](presserclips://clip?v=TnstLShBgyA&t=70&q=3) · [Send to Slack](presserclips://clip?v=TnstLShBgyA&t=70&q=3&slack=1)</small>
+
+**4. J.B. Bickerstaff — "It's how you lift weights, it's how you use the pool." — J.B. Bickerstaff on the rehabilitation process for Jalen Duren** [01:52](https://www.youtube.com/watch?v=TnstLShBgyA&t=112s)
+
+J.B. Bickerstaff: "It's everything. It's how you lift weights, it's how you use the pool. There's so many different things that they do with our guys to help them get back in shape. You get to a certain point, and then you can start running more and doing more on-court stuff as well. And then you got to take the time, and that's why it takes a little bit of time, because you do get back on the court and you do start doing full-court stuff, whether it's your individual stuff or your five-on-five stuff that we have."
+
+[https://www.youtube.com/watch?v=TnstLShBgyA&t=112s](https://www.youtube.com/watch?v=TnstLShBgyA&t=112s)
+
+<small>[Clip it](presserclips://clip?v=TnstLShBgyA&t=112&q=4) · [Send to Slack](presserclips://clip?v=TnstLShBgyA&t=112&q=4&slack=1)</small>
+
+**5. J.B. Bickerstaff — "He's a brilliant kid. He's got wisdom beyond his years." — J.B. Bickerstaff praises the maturity and basketball IQ of Matas Buzelis** [02:40](https://www.youtube.com/watch?v=TnstLShBgyA&t=160s)
+
+J.B. Bickerstaff: "He's a brilliant kid. He's got wisdom beyond his years, and he's never ahead of himself. He's always under control, which allows him to see the game. He and I can have conversations, and he can make the switch that quick. When you can see the game, slow the game down, you can be even more effective, and I think that's what you're seeing out of him."
+
+[https://www.youtube.com/watch?v=TnstLShBgyA&t=160s](https://www.youtube.com/watch?v=TnstLShBgyA&t=160s)
+
+<small>[Clip it](presserclips://clip?v=TnstLShBgyA&t=160&q=5) · [Send to Slack](presserclips://clip?v=TnstLShBgyA&t=160&q=5&slack=1)</small>
+
+**6. J.B. Bickerstaff — "He's a three-level player on the offensive end." — J.B. Bickerstaff on the offensive versatility of Cade Cunningham** [03:18](https://www.youtube.com/watch?v=TnstLShBgyA&t=198s)
+
+J.B. Bickerstaff: "He's a three-level player on the offensive end. He's got that nice little bank shot, the touch off the glass. He knows how to get downhill and attack closeouts, moves well without the basketball, and I think he's one of our best facilitators in the pocket, too. So that two-man game gets really good when he has the ball in his hands with one of our big guys."
+
+[https://www.youtube.com/watch?v=TnstLShBgyA&t=198s](https://www.youtube.com/watch?v=TnstLShBgyA&t=198s)
+
+<small>[Clip it](presserclips://clip?v=TnstLShBgyA&t=198&q=6) · [Send to Slack](presserclips://clip?v=TnstLShBgyA&t=198&q=6&slack=1)</small>
+
+---
+
+## Jamal Shead | Post Game vs Wizards | December 30, 2026 — *Toronto Raptors*
+
+Source: [https://www.youtube.com/watch?v=i2yx_2gTGco](https://www.youtube.com/watch?v=i2yx_2gTGco)
+
+_Speakers identified: Jamal Shead_
+
+**1. Jamal Shead — "I think I was just trying to be aggressive out the bat. Make or miss was just going to go out there" — Jamal Shead on his aggressive start against the Wizards** [00:08](https://www.youtube.com/watch?v=i2yx_2gTGco&t=8s)
+
+Jamal Shead: "I think those are the same shots I've been missing. I think I was just trying to be aggressive out the bat. Make or miss was just going to go out there and try to be aggressive and try to draw the defense and make them respect me a little bit more."
+
+[https://www.youtube.com/watch?v=i2yx_2gTGco&t=8s](https://www.youtube.com/watch?v=i2yx_2gTGco&t=8s)
+
+<small>[Clip it](presserclips://clip?v=i2yx_2gTGco&t=8&q=1) · [Send to Slack](presserclips://clip?v=i2yx_2gTGco&t=8&q=1&slack=1)</small>
+
+**2. Jamal Shead — "I think the team feeds off of me a little bit more when Scottie is out." — Jamal Shead on the impact of Scottie Barnes' absence** [00:26](https://www.youtube.com/watch?v=i2yx_2gTGco&t=26s)
+
+Jamal Shead: "It is a game changer, but I think I need to do a better job of when it doesn't go through the hoop of just trying to keep that same intensity because I think the team feeds off of me a little bit more when Scottie is out."
+
+[https://www.youtube.com/watch?v=i2yx_2gTGco&t=26s](https://www.youtube.com/watch?v=i2yx_2gTGco&t=26s)
+
+<small>[Clip it](presserclips://clip?v=i2yx_2gTGco&t=26&q=2) · [Send to Slack](presserclips://clip?v=i2yx_2gTGco&t=26&q=2&slack=1)</small>
+
+**3. Jamal Shead — "I think everybody off our bench besides TK or Eliza that played nine minutes, and he is usually a plus." — Jamal Shead praises the Raptors' bench performance** [01:31](https://www.youtube.com/watch?v=i2yx_2gTGco&t=91s)
+
+Jamal Shead: "Also our bench was really good. I think everybody off our bench besides **TK** or **Eliza** that played nine minutes, and he is usually a plus. So everybody on our bench was really helpful and we got good minutes. When I came back in we always had momentum, so it was easier today to just flow into it."
+
+[https://www.youtube.com/watch?v=i2yx_2gTGco&t=91s](https://www.youtube.com/watch?v=i2yx_2gTGco&t=91s)
+
+<small>[Clip it](presserclips://clip?v=i2yx_2gTGco&t=91&q=3) · [Send to Slack](presserclips://clip?v=i2yx_2gTGco&t=91&q=3&slack=1)</small>
+
+**4. Jamal Shead — "Regardless of its 34 minutes, 13 minutes, I think I need to have the same intensity and same mindset." — Jamal Shead on maintaining intensity regardless of playing time** [02:07](https://www.youtube.com/watch?v=i2yx_2gTGco&t=127s)
+
+Jamal Shead: "Regardless of its 34 minutes, 13 minutes, I think I need to have the same intensity and same mindset. And I am going to work on that and try to do a better job of just being more attentive to myself and the defensive side, especially when **IQ** is here and we are a full team again."
+
+[https://www.youtube.com/watch?v=i2yx_2gTGco&t=127s](https://www.youtube.com/watch?v=i2yx_2gTGco&t=127s)
+
+<small>[Clip it](presserclips://clip?v=i2yx_2gTGco&t=127&q=4) · [Send to Slack](presserclips://clip?v=i2yx_2gTGco&t=127&q=4&slack=1)</small>
+
+**5. Jamal Shead — "Jaden was a defensive player of the year out of the same conference as me." — Jamal Shead on Jaden McDaniels' defensive impact** [02:36](https://www.youtube.com/watch?v=i2yx_2gTGco&t=156s)
+
+Jamal Shead: "Focus on one side of the ball. **Jaden** was a defensive player of the year out of the same conference as me. I know that he can really guard, so just focus on that same side of the ball and then using your teammates. You have **IQ**, you have **Colin**, you have **RJ**. Just making sure that those guys get the ball where they need it and then just being aggressive."
+
+[https://www.youtube.com/watch?v=i2yx_2gTGco&t=156s](https://www.youtube.com/watch?v=i2yx_2gTGco&t=156s)
+
+<small>[Clip it](presserclips://clip?v=i2yx_2gTGco&t=156&q=5) · [Send to Slack](presserclips://clip?v=i2yx_2gTGco&t=156&q=5&slack=1)</small>
+
+**6. Jamal Shead — "Him having that six assists was also a big thing for us tonight." — Jamal Shead on RJ Barrett's playmaking and passing** [03:14](https://www.youtube.com/watch?v=i2yx_2gTGco&t=194s)
+
+Jamal Shead: "We all know what **RJ** is capable of. I think him having that six assists was also a big thing for us tonight, because once they did start to realize he got going, it started to collapse. He made a lot of great drop-offs and a lot of great kick-outs that some didn't even fall. Just him being a willing passer and him making the right pass opens up so much for him."
+
+[https://www.youtube.com/watch?v=i2yx_2gTGco&t=194s](https://www.youtube.com/watch?v=i2yx_2gTGco&t=194s)
+
+<small>[Clip it](presserclips://clip?v=i2yx_2gTGco&t=194&q=6) · [Send to Slack](presserclips://clip?v=i2yx_2gTGco&t=194&q=6&slack=1)</small>
+
+---
+
+## Toronto Raptors Full Media Availability | Post Game vs Wizards | December 30, 2026 — *Toronto Raptors*
+
+Source: [https://www.youtube.com/watch?v=iNjqEo9OEwo](https://www.youtube.com/watch?v=iNjqEo9OEwo)
+
+_Speakers identified: Darko Rajakovic, Jamal Shead, RJ Barrett_
+
+**1. Darko Rajakovic — "we had a good balance when we were touching the paint, also finding kickouts that created new closeouts" — Darko Rajakovic on the Raptors' offensive efficiency against the Wizards** [00:06](https://www.youtube.com/watch?v=iNjqEo9OEwo&t=6s)
+
+Darko Rajakovic: "I think we did a really good job of attacking the rim. We did a really good job on converting on those shots. We scored 60 points in the paint and I thought that we had a good balance when we were touching the paint, also finding kickouts that created new closeouts. So we had multiple efforts on the offensive side of the ball that led to good ball movement and good quality shots."
+
+[https://www.youtube.com/watch?v=iNjqEo9OEwo&t=6s](https://www.youtube.com/watch?v=iNjqEo9OEwo&t=6s)
+
+<small>[Clip it](presserclips://clip?v=iNjqEo9OEwo&t=6&q=1) · [Send to Slack](presserclips://clip?v=iNjqEo9OEwo&t=6&q=1&slack=1)</small>
+
+**7. Jamal Shead — "when you're not trying to make yourself good and you're just letting the game come to you" — Jamal Shead on letting the game come to him** [03:37](https://www.youtube.com/watch?v=iNjqEo9OEwo&t=217s)
+
+Jamal Shead: "When you're not trying to make yourself good and you're just letting the game come to you, it is a lot easier. I had a better game offensively today, but I think defensively I still did a great job and I was still focused on that and it kind of bled over into my offense."
+
+[https://www.youtube.com/watch?v=iNjqEo9OEwo&t=217s](https://www.youtube.com/watch?v=iNjqEo9OEwo&t=217s)
+
+<small>[Clip it](presserclips://clip?v=iNjqEo9OEwo&t=217&q=7) · [Send to Slack](presserclips://clip?v=iNjqEo9OEwo&t=217&q=7&slack=1)</small>
