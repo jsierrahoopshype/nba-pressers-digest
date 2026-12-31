@@ -1232,6 +1232,132 @@ class YouTubeRefusalTests(TempDirs):
         self.assertEqual(len(calls), n)
 
 
+class OneVisitTests(TempDirs):
+    V = "J5unk3vEQmk"
+
+    def test_one_visit_serves_captions_and_download(self):
+        """Real yt-dlp against a local server: the video page is opened once,
+        captions and the clip come from the saved visit, and a dead file never
+        makes yt-dlp open the page again."""
+        import functools, http.server, importlib.util, shutil, threading
+        ffmpeg = shutil.which("ffmpeg")
+        if importlib.util.find_spec("yt_dlp") is None or not ffmpeg:
+            self.skipTest("needs yt-dlp and ffmpeg")
+        site = Path(self.tmp.name) / "site"
+        site.mkdir()
+        subprocess.run([ffmpeg, "-loglevel", "error", "-f", "lavfi", "-i", "testsrc=s=320x180:d=6", "-f", "lavfi",
+                        "-i", "sine=d=6", "-shortest", "-pix_fmt", "yuv420p", str(site / "v.mp4")], check=True)
+        handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(site))
+        handler.log_message = None
+        server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        base = f"http://127.0.0.1:{server.server_port}"
+        info = {"id": self.V, "title": "t", "_type": "video", "extractor": "youtube", "extractor_key": "Youtube",
+                "webpage_url": f"https://www.youtube.com/watch?v={self.V}", "duration": 6,
+                "formats": [{"format_id": "18", "url": f"{base}/v.mp4", "ext": "mp4", "height": 180, "width": 320,
+                             "vcodec": "h264", "acodec": "aac", "protocol": "http"}]}
+        asked = []
+
+        def page(args, timeout=180):
+            asked.append(args)
+            return subprocess.CompletedProcess(args, 0, json.dumps(info), "")
+        work = Path(self.tmp.name) / "w"
+        work.mkdir()
+        with mock.patch.dict(os.environ, {"no_proxy": "127.0.0.1", "NO_PROXY": "127.0.0.1"}), \
+                mock.patch.object(mc, "_run_ytdlp", page), mock.patch.object(mc, "say"), \
+                mock.patch.object(mc.time, "sleep"):
+            self.assertIsNotNone(mc.visit_video(self.V)[0])
+            self.assertIsNotNone(mc.visit_video(self.V)[0])
+            self.assertEqual(len(asked), 1)
+            out = mc.download_section({"video_id": self.V}, 1.0, 3.0, work, ffmpeg)
+            self.assertGreater(out.stat().st_size, 1000)
+            (site / "v.mp4").unlink()
+            res = subprocess.run(mc.ytdlp_cmd() + ["-o", str(work / "z.%(ext)s"), *mc.visit_args(self.V)],
+                                 capture_output=True, text=True)
+            self.assertNotEqual(res.returncode, 0)
+            self.assertNotIn("trying with URL", res.stderr)
+
+    def test_a_failed_download_drops_the_saved_visit(self):
+        mc.save_visit(self.V, {"id": self.V})
+        work = Path(self.tmp.name) / "w"
+        work.mkdir()
+        cmds = []
+
+        def fake(cmd, **kw):
+            cmds.append(cmd)
+            if len(cmds) == 2:
+                (work / "src.mp4").write_bytes(b"x")
+            return mock.Mock(returncode=len(cmds) % 2, stderr="HTTP Error 403", stdout="")
+        with mock.patch.object(mc.subprocess, "run", side_effect=fake), mock.patch.object(mc.time, "sleep"):
+            mc.download_section({"video_id": self.V}, 0, 5, work, "ffmpeg")
+        self.assertIn("--load-info-json", cmds[0])
+        self.assertIn(f"https://www.youtube.com/watch?v={self.V}", cmds[1])
+
+    def test_an_old_visit_is_not_used(self):
+        path = mc.save_visit(self.V, {"id": self.V})
+        self.assertEqual(mc.saved_visit(self.V), path)
+        old = time.time() - mc.VISIT_TTL_SECS - 5
+        os.utime(path, (old, old))
+        self.assertIsNone(mc.saved_visit(self.V))
+
+
+class KeptClipTests(TempDirs):
+    A = "presserclips://clip?v=J5unk3vEQmk&t=118&q=2&slack=1"
+    B = "presserclips://clip?v=aY5DWYY3ce0&t=247&q=2&slack=1"
+
+    def work(self, answers, on_sleep=None):
+        """answers: per job, True = made, False = refused by YouTube. Clock and sleep are fake."""
+        jobs, clock, it = [], [1000.0], iter(answers)
+
+        def job(v, *a):
+            jobs.append((v, round((clock[0] - 1000) / 60)))
+            ok = next(it)
+            mc._REFUSED["hit"] = not ok
+            return 0 if ok else 1
+
+        def sleep(secs):
+            clock[0] += secs
+            if on_sleep:
+                on_sleep(clock[0] - 1000)
+        self.assertTrue(mc.take_lock())
+        with mock.patch.object(mc, "run_clip_job", side_effect=job), mock.patch.object(mc, "say"), \
+                mock.patch.object(mc.time, "sleep", sleep), mock.patch.object(mc.time, "time", lambda: clock[0]):
+            rc = mc.work_through_line(self.A)
+        self.assertFalse(mc._lock_path().exists())
+        return rc, jobs
+
+    def test_refused_then_made(self):
+        self.assertEqual(self.work([False, False, True]),
+                         (0, [("J5unk3vEQmk", 0), ("J5unk3vEQmk", 3), ("J5unk3vEQmk", 13)]))
+
+    def test_gives_up_after_about_an_hour(self):
+        rc, jobs = self.work([False] * 5)
+        self.assertEqual((rc, [m for _, m in jobs]), (1, [0, 3, 13, 33, 63]))
+
+    def test_a_new_click_goes_first_and_brings_the_kept_one_along(self):
+        done = []
+
+        def click(elapsed):
+            if elapsed >= 60 and not done:
+                done.append(mc.enqueue_link(self.B))
+        rc, jobs = self.work([False, True, True], click)
+        self.assertEqual((rc, jobs), (0, [("J5unk3vEQmk", 0), ("aY5DWYY3ce0", 1), ("J5unk3vEQmk", 1)]))
+
+    def test_other_failures_are_not_kept(self):
+        with mock.patch.object(mc, "run_clip_job", return_value=1), mock.patch.object(mc, "say"):
+            self.assertEqual(mc.work_through_line(self.A), 1)
+
+    def test_a_refusal_in_the_real_job_is_noticed(self):
+        settings = {"out_dir": str(self.out), "formats": ["vertical"], "keep_days": 7}
+        with mock.patch.multiple(mc, load_settings=lambda path=None: settings, check_tools=lambda s=None: "ffmpeg",
+                                 load_manifest=lambda src: {"clips": [dict(CLIP)]}, say=lambda m="": None,
+                                 housekeeping=lambda out, days: None,
+                                 make_clip=mock.Mock(side_effect=mc.YouTubeRefused())):
+            self.assertEqual(mc._run_line_link(self.A), (1, True))
+
+
 class SharedDownloadTests(TempDirs):
     def test_slack_copies_reuse_the_clip_download(self):
         src = Path(self.tmp.name) / "shared.mp4"
