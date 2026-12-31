@@ -1,0 +1,218 @@
+{
+  "video_title": "AJ Green Media Availability | 12.30.26",
+  "speakers_seen": [
+    "AJ Green"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "AJ Green",
+      "timestamp": "00:24",
+      "summary_phrase": "AJ Green on the benefits of playing with pace",
+      "names_mentioned": [
+        "Tyler Herro",
+        "Ryan",
+        "Braden"
+      ],
+      "excerpt": "When we start playing with pace and just giving those guys a little more space",
+      "quote": "I think it can be good for us. Offensively, when we start playing with pace and just giving whether it's Tyler and Ryan or Braden, those guys a little more space to get downhill and make plays. Obviously, just the threat of shooting. I think the more we play together, we're going to figure out what kind of actions and in ways that I can get involved to get them open more. So that's really all I try to do. We just got to keep talking through it, keep learning through it and finding what works.",
+      "text_blocks": [],
+      "start_seconds": 24,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "AJ Green on the Bucks offense: When we play with pace and give guys space to get downhill, it creates opportunities. We have to keep talking through it and finding what works.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyler Smith",
+          "Ryan Rollins",
+          "Braden Smith"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "AJ Green discusses the offensive benefits of playing with pace to create space for his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "AJ Green",
+      "timestamp": "01:16",
+      "summary_phrase": "AJ Green on the importance of reading the game",
+      "names_mentioned": [],
+      "excerpt": "Where are we going to get our advantages?",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Any basketball player, regardless of your role or skill set, you should be able to feel and see the game as a whole. How are they guarding? Where are they helping from?"
+        },
+        {
+          "speaker": "AJ Green",
+          "text": "Where are we going to get our advantages? So then if you're in that position, you know and you can see it. It just comes down to just playing basketball. If I have a shot, I'll take it, otherwise I'll make the next read and try to find somebody."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "AJ Green"
+      ],
+      "reporter_split": true,
+      "start_seconds": 76,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "AJ Green on his approach to the game: Any player should be able to feel and see the game as a whole. If I have a shot I will take it, otherwise I will make the next read and try to find somebody.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "AJ Green explains his approach to reading the game and making decisions on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "AJ Green",
+      "timestamp": "02:05",
+      "summary_phrase": "AJ Green on the defensive strategy against top opponents",
+      "names_mentioned": [
+        "Dyson Daniels",
+        "Akil Alexander Walker"
+      ],
+      "excerpt": "Guard and have each other's backs. I think the more we play inside out protect the paint",
+      "quote": "Guard together as a unit, all five. Regardless of who we play any night, we got to be on the same page and guard and have each other's backs. I think the more we play inside out, protect the paint and then just get out and contest shots, the better we're going to be. So it's going to take a team effort every night regardless of who we play.",
+      "text_blocks": [],
+      "start_seconds": 125,
+      "end_seconds": 152,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "AJ Green on the Bucks defensive identity: We have to guard together as a unit, all five. Protect the paint and get out and contest shots. It is going to take a team effort every night.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "AJ Green describes the team defensive philosophy of guarding as a unit and protecting the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "AJ Green",
+      "timestamp": "02:36",
+      "summary_phrase": "AJ Green on the young players' development and habits",
+      "names_mentioned": [],
+      "excerpt": "They do a good job of just sticking with it and learning through the experience.",
+      "quote": "They do a good job of just sticking with it and learning through the experience. They have such a blessing for them to get so many minutes every night to play, and they're doing a great job of learning and not getting caught up in the outcome. Continuing to trust the work, trust the process, listen well and then try to apply. That's not easy to do at such a young age and in their first year, so I just give them credit for the way they've handled that so far.",
+      "text_blocks": [],
+      "start_seconds": 156,
+      "end_seconds": 191,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "AJ Green on the development of the Bucks young players: They are doing a great job of learning and not getting caught up in the outcome. It is not easy to do at such a young age.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "AJ Green praises the young players on the team for their work ethic and ability to learn through experience.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "AJ Green",
+      "timestamp": "03:07",
+      "summary_phrase": "AJ Green on his role as a leader",
+      "names_mentioned": [],
+      "excerpt": "Continue to try to find my voice in a leadership role and teaching guys",
+      "quote": "Continue to try to find my voice in a leadership role and teaching guys and bringing guys along, keeping keeping our spirit in the right spot. Because I know it can get hard, there's a lot going on, so I'm really just trying to focus on that and do that this year.",
+      "text_blocks": [],
+      "start_seconds": 187,
+      "end_seconds": 207,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "AJ Green on his evolving role: I am continuing to try to find my voice in a leadership role and teaching guys and bringing guys along, keeping our spirit in the right spot.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "AJ Green discusses his personal goal of developing as a leader for his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "AJ Green",
+      "timestamp": "03:50",
+      "summary_phrase": "AJ Green on maintaining focus during a losing streak",
+      "names_mentioned": [
+        "Tyler"
+      ],
+      "excerpt": "What can we take from last game and build off of what was good",
+      "quote": "What can we take from last game and build off of what was good and then what do we need to be more consistent with? How can we put together a better 48 minutes? So again, it's truly is focusing on what we can get better, but then what we are doing good that we need to continue to build off of. Trust that those wins will come because they have, but it's just being consistent with it and fully giving ourselves to that process.",
+      "text_blocks": [],
+      "start_seconds": 230,
+      "end_seconds": 263,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "AJ Green on staying focused: We have to trust that those wins will come. It is about being consistent and fully giving ourselves to that process.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "AJ Green talks about maintaining focus and consistency during a difficult stretch of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "RWcXyimC6DY",
+  "url": "https://www.youtube.com/watch?v=RWcXyimC6DY",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-30T21:37:11Z",
+  "duration_seconds": 274,
+  "processed_at": "2026-12-31T01:25:55Z",
+  "run_id": "2026-12-31-overnight",
+  "is_one_off": false
+}

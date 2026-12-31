@@ -1,0 +1,363 @@
+{
+  "video_title": "Micah Nori Media Availability | Dec. 30, 2026 | Portland Trail Blazers",
+  "speakers_seen": [
+    "Micah Nori"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Nori",
+      "timestamp": "00:21",
+      "summary_phrase": "Portland's defensive strategy relies on Donovan Clingan's rim protection",
+      "names_mentioned": [
+        "Donovan Clingan"
+      ],
+      "excerpt": "We play him in a drop and we basically say, anything that comes to the rim is on you.",
+      "quote": "Our pick-and-roll defense is top three in the league. Our shot spectrum, what we allow, is number one or two in the league behind San Antonio. What that means is, do we allow shots at the rim, in the mid-range, or from the three? We do a really good job of forcing a ton of shots in the mid-range, which are low-percentage shots. We do a phenomenal job of protecting the rim and taking away threes. Donovan Clingan helps all of that. We play him in a drop and we basically say, anything that comes to the rim is on you.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 21,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Micah Nori credits Donovan Clingan for Portland's defensive success, noting the team excels at forcing mid-range shots and protecting the rim because Clingan is a phenomenal anchor in their drop coverage.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Clingan"
+        ],
+        "teams": [
+          "POR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses how Donovan Clingan anchors the Portland defensive scheme.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Nori",
+      "timestamp": "02:07",
+      "summary_phrase": "Donovan Clingan's impact on defensive and offensive rebounding",
+      "names_mentioned": [
+        "Donovan Clingan"
+      ],
+      "excerpt": "He rebounds at a high level and then at the offensive end, he is the anchor.",
+      "quote": "He rebounds at a high level and then at the offensive end, just with his screening and him being a big body down there, he is really the anchor of us from our offensive rebounding. Last year, I think Portland was number one and he is right there almost four or five a game and it is the same way this year.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 127,
+      "end_seconds": 151,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori highlights Donovan Clingan's impact on the glass, calling him the anchor of their offensive rebounding efforts.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Clingan"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori highlights Donovan Clingan's contributions to offensive rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Nori",
+      "timestamp": "02:53",
+      "summary_phrase": "Donovan Clingan's durability and availability as a skill",
+      "names_mentioned": [
+        "Donovan Clingan"
+      ],
+      "excerpt": "Availability is a skill.",
+      "quote": "I just seen even most recently in the Detroit game, he full-fledged rolled his ankle and then he is in there yesterday before the game riding the bike. I go, you all right? And he is like, absolutely. I mean, availability is a skill. He is one of those guys that always plays, whether you think he might be under the weather. Just the other night he rolls his ankle flat, his thumb has been in and out of place, but he just there is no you don't even have to ask him, he just is there.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 173,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Micah Nori praises Donovan Clingan's toughness, noting he plays through injuries like a rolled ankle and thumb issues. Nori says availability is a skill and Clingan is always there for the team.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Clingan"
+        ],
+        "teams": [
+          "POR",
+          "DET"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Micah Nori praises Donovan Clingan's durability and willingness to play through minor injuries.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Micah Nori",
+      "timestamp": "03:10",
+      "summary_phrase": "Comparing Donovan Clingan's toughness to Mason Plumlee",
+      "names_mentioned": [
+        "Donovan Clingan",
+        "Mason Plumlee",
+        "Oden"
+      ],
+      "excerpt": "The other guy that comes to mind that always seemed to play was Mason Plumlee.",
+      "quote": "The other guy that comes to mind that always seemed to play was Mason Plumlee. Another, I mean, all of your centers here have played. The unfortunate one obviously is the Oden, I don't want to bring up any bad memories for anybody in Portland. However, he is just one of those guys that always plays.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 190,
+      "end_seconds": 212,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Micah Nori compares Donovan Clingan's durability to former Blazer Mason Plumlee, noting that both players have a consistent track record of showing up to play.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Clingan",
+          "Mason Plumlee",
+          "Greg Oden"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori compares Donovan Clingan's reliability to former Portland centers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Micah Nori",
+      "timestamp": "04:14",
+      "summary_phrase": "Donovan Clingan's winning pedigree from college and high school",
+      "names_mentioned": [
+        "Donovan Clingan"
+      ],
+      "excerpt": "He is a winner. I know he won the two at UConn.",
+      "quote": "He is a winner. I know he won the two at UConn, but I think prior to that, he won three state championships in high school. So he is used to winning, he drives winning, and when winning is the most important thing and you want to be a part of it, you want to play.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 254,
+      "end_seconds": 276,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Micah Nori says Donovan Clingan is a winner who drives success, citing his two championships at UConn and three state titles in high school.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Clingan"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses the winning background Donovan Clingan brings to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Micah Nori",
+      "timestamp": "04:45",
+      "summary_phrase": "Donovan Clingan's professionalism and accountability",
+      "names_mentioned": [
+        "Donovan Clingan"
+      ],
+      "excerpt": "Even better than any family member I ever have, if I send him a text message, I get a response back sooner.",
+      "quote": "When you look about the person, you think of accountability and all this type of thing. I mean, it is funny, even better than any family member I ever have, if I send him a text message, I get a response back sooner. So to me, that stands out. That is just the professionalism, the accountability of him, and then whatever I ask him to do or coaching, we ask him to do, he gets done.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 285,
+      "end_seconds": 314,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Micah Nori jokes that Donovan Clingan is better at texting back than his own family, highlighting the center's professionalism and accountability.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Clingan"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori comments on Donovan Clingan's professionalism and communication habits.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Micah Nori",
+      "timestamp": "06:00",
+      "summary_phrase": "How Donovan Clingan has overcome playoff matchup struggles",
+      "names_mentioned": [
+        "Donovan Clingan",
+        "Wemby"
+      ],
+      "excerpt": "The guy that made Donovan struggle against might be the biggest matchup problem in the league.",
+      "quote": "The playoffs are all matchup driven. The guy that made Donovan struggle against might be the biggest matchup problem in the league. So I think where he has overcome that is the fact that the last time we played San Antonio here, the first time we kind of changed up the matchups, and then the last time we said, no, you guard Wemby and go from there. We obviously won the basketball game. It is not an individual battle and Wemby is going to get his numbers and do his things, but I think he has also gotten, even the three-point shot.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 360,
+      "end_seconds": 399,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Micah Nori discusses Donovan Clingan's growth against tough matchups like Victor Wembanyama, noting the team's defensive adjustments helped them secure a win.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Clingan",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "POR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Micah Nori explains how Donovan Clingan has adapted to difficult defensive matchups like Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Micah Nori",
+      "timestamp": "07:01",
+      "summary_phrase": "Micah Nori on Donovan Clingan's green light from three",
+      "names_mentioned": [
+        "Donovan Clingan"
+      ],
+      "excerpt": "It is yellow trending. It is not the green that just goes to yellow.",
+      "quote": "It is yellow trending. It is not the green that just goes to yellow, it is more the yellow that you are not going to get a ticket. You are not going to get a ticket, but if you do it over and over you probably get caught. But his catch and shoots, he usually takes them when they are supposed to be taken, low clock or he is wide open on the baseline out of bounds.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 421,
+      "end_seconds": 451,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Micah Nori describes Donovan Clingan's green light from three as yellow trending, saying he is not going to get a ticket for taking the right shots at the right time.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Clingan"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori clarifies the team's stance on Donovan Clingan shooting three-pointers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Micah Nori",
+      "timestamp": "07:57",
+      "summary_phrase": "Improving Donovan Clingan's finishing around the basket",
+      "names_mentioned": [
+        "Donovan Clingan"
+      ],
+      "excerpt": "He is bigger, he is strong enough, just going ahead and getting it with two hands.",
+      "quote": "The one thing that we are, especially with all young guys and young centers, it is more just taking your time. Instead of grabbing stuff with either one hand or just looking to flip stuff, he is bigger, he is strong enough, just going ahead and getting it with two hands and then going up strong and either generating a foul or finishing for sure.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 477,
+      "end_seconds": 502,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori says the focus for Donovan Clingan's development is taking his time around the basket and using two hands to finish strong.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Clingan"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses areas for improvement in Donovan Clingan's finishing around the rim.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Micah Nori",
+      "timestamp": "08:13",
+      "summary_phrase": "Donovan Clingan's development as a hub in the offense",
+      "names_mentioned": [
+        "Donovan Clingan"
+      ],
+      "excerpt": "We play a lot of him as a hub, meaning a lot of DHO.",
+      "quote": "The one thing that is really taking the next level at Donovan is we play a lot of him as a hub, meaning a lot of DHO. Last year, when a lot of guys were hurt, Danny had the ball initially in his hands. Now with more ball handlers and more decision makers, it is a lot of we throw it to Donovan and he is going on that backside. So he has been really good and come a long way of being able to play through him as a hub.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 493,
+      "end_seconds": 521,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Micah Nori says Donovan Clingan has taken his game to the next level by serving as a hub in the offense, specifically through his work in dribble handoffs.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Clingan",
+          "Danny Manning"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori explains Donovan Clingan's evolving role as an offensive hub.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "YvvzN1r8Wbc",
+  "url": "https://www.youtube.com/watch?v=YvvzN1r8Wbc",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-30T21:56:44Z",
+  "duration_seconds": 521,
+  "processed_at": "2026-12-31T01:25:38Z",
+  "run_id": "2026-12-31-overnight",
+  "is_one_off": false
+}

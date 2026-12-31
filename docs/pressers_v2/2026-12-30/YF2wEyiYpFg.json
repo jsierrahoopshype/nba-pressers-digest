@@ -1,0 +1,284 @@
+{
+  "video_title": "Denver Nuggets Full Practice Media Availability | 12.30.26",
+  "speakers_seen": [
+    "Coach Adelman",
+    "Jamal Murray",
+    "Marvin Bagley III"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Adelman",
+      "timestamp": "00:00",
+      "summary_phrase": "Derek Jones is out for tomorrow's game",
+      "names_mentioned": [
+        "Derek Jones"
+      ],
+      "excerpt": "he's out for tomorrow, but obviously it's not anything too serious, which is good news",
+      "quote": "Derek Jones is out for tomorrow, but obviously it's not anything too serious, which is good news. It's still day-to-day, you just have to work through those things. Today he didn't participate, but we'll work our way to the back-to-back at home.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 16,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Coach Adelman confirms Derek Jones is out for tomorrow's game but notes the injury is not serious and he remains day to day.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Derek Jones"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Coach Adelman provides an injury update on Derek Jones during the team's practice media availability.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Adelman",
+      "timestamp": "01:51",
+      "summary_phrase": "Rui Hachimura is dealing with a significant injury",
+      "names_mentioned": [
+        "Rui Hachimura"
+      ],
+      "excerpt": "a lot of people are really sick across the country. He got hit really hard",
+      "quote": "A lot of people are really sick across the country. He got hit really hard, so obviously thinking about him. Hopefully he feels better tonight, whatever it may be, but we could obviously really use him right now.",
+      "text_blocks": [],
+      "start_seconds": 111,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 4,
+      "social_post": "Coach Adelman says Rui Hachimura is dealing with a significant illness and the team is missing his presence on the floor.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rui Hachimura"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Coach Adelman discusses the status of Rui Hachimura who is currently dealing with an illness.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Adelman",
+      "timestamp": "04:40",
+      "summary_phrase": "Anthony Edwards' return will challenge the team's rotation",
+      "names_mentioned": [
+        "Anthony Edwards",
+        "LaMelo Ball"
+      ],
+      "excerpt": "when Anthony Edwards comes back, having a guy like LaMelo Ball off the ball with him",
+      "quote": "When Anthony Edwards comes back, having a guy like LaMelo Ball off the ball with him is going to be a challenge, but it's also going to be a very different kind of team than we saw last year in the playoffs.",
+      "text_blocks": [],
+      "start_seconds": 280,
+      "end_seconds": 296,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Coach Adelman says integrating Anthony Edwards back into the lineup alongside LaMelo Ball will be a challenge but will create a very different team than the one seen in the playoffs last year.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anthony Edwards",
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Adelman discusses how the rotation will change once Anthony Edwards returns to the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Coach Adelman",
+      "timestamp": "08:06",
+      "summary_phrase": "Coach Adelman maintains full trust in Kentavious Caldwell-Pope",
+      "names_mentioned": [
+        "Kentavious Caldwell-Pope"
+      ],
+      "excerpt": "Kentavious Caldwell-Pope shot over 40% twice in his career. He's made over 10 threes in games",
+      "quote": "Kentavious Caldwell-Pope shot over 40% twice in his career. He's made over 10 threes in games. That's his job. You don't halfway through a night decide that somebody's not something they've been. I have full trust in him.",
+      "text_blocks": [],
+      "start_seconds": 486,
+      "end_seconds": 501,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Coach Adelman says he has full trust in Kentavious Caldwell-Pope despite recent struggles, noting that you do not decide someone is not who they have been just because of a few bad nights.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kentavious Caldwell-Pope"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Coach Adelman expresses his continued confidence in Kentavious Caldwell-Pope despite recent shooting struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamal Murray",
+      "timestamp": "10:19",
+      "summary_phrase": "Jamal Murray emphasizes controlling time of possession",
+      "names_mentioned": [],
+      "excerpt": "control the time of possession a little bit more, I think our chances go up",
+      "quote": "I feel like we take care of the stuff that we can control and control the time of possession a little bit more, I think our chances go up.",
+      "text_blocks": [],
+      "start_seconds": 619,
+      "end_seconds": 630,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamal Murray says the Nuggets need to focus on controlling the time of possession to increase their chances of winning.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Jamal Murray explains his thoughts on how the team can improve their chances by controlling the time of possession.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamal Murray",
+      "timestamp": "11:35",
+      "summary_phrase": "Jamal Murray credits Rudy Gobert and Jaden McDaniels for defense",
+      "names_mentioned": [
+        "Rudy Gobert",
+        "Jaden McDaniels"
+      ],
+      "excerpt": "Rudy Gobert and Jaden McDaniels, they do a good job of protecting the paint",
+      "quote": "Rudy Gobert and Jaden McDaniels, they do a good job of protecting the paint and coming late and making it look crowded.",
+      "text_blocks": [],
+      "start_seconds": 695,
+      "end_seconds": 703,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jamal Murray praises the defensive impact of Rudy Gobert and Jaden McDaniels, noting how they crowd the paint.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert",
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "DEN",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jamal Murray praises the defensive impact of Rudy Gobert and Jaden McDaniels.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamal Murray",
+      "timestamp": "13:31",
+      "summary_phrase": "Jamal Murray discusses Derek Jones's defensive impact",
+      "names_mentioned": [
+        "Derek Jones"
+      ],
+      "excerpt": "him helping out on the weak side, blocking shots, defending their primary guy",
+      "quote": "Him helping out on the weak side, blocking shots, defending their primary guy and being able to switch one through four, one through five at times and just do everything I just said, and on top of that make the corner threes and drives and cuts in the corner like he's a version of Bruce in my eyes.",
+      "text_blocks": [],
+      "start_seconds": 811,
+      "end_seconds": 833,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Jamal Murray compares Derek Jones to Bruce Brown, highlighting his defensive versatility and ability to switch one through five.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Derek Jones"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Jamal Murray describes the defensive versatility and impact that Derek Jones brings to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Marvin Bagley III",
+      "timestamp": "17:37",
+      "summary_phrase": "Marvin Bagley III on the challenges of playing the four",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "just figuring out the spacing, just trying to figure out how I can do that",
+      "quote": "Just figuring out the spacing, just trying to figure out how I can do that. And defensively being at the four, having those different responsibilities than when I'm at the five, so just turning my mind on and off to those positions and just continuing to study them and learn them and continue to grow.",
+      "text_blocks": [],
+      "start_seconds": 1057,
+      "end_seconds": 1078,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Marvin Bagley III discusses the adjustment period of playing the four, noting the difference in defensive responsibilities compared to playing the five.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Marvin Bagley III discusses the adjustments required to play the power forward position compared to center.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "YF2wEyiYpFg",
+  "url": "https://www.youtube.com/watch?v=YF2wEyiYpFg",
+  "channel_team": "Denver Nuggets",
+  "published": "2026-12-30T22:58:54Z",
+  "duration_seconds": 1386,
+  "processed_at": "2026-12-31T01:25:41Z",
+  "run_id": "2026-12-31-overnight",
+  "is_one_off": false
+}

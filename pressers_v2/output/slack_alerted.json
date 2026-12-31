@@ -18,12 +18,6 @@
    "run_id": "2026-12-18-overnight",
    "slot_date": "2026-12-18"
   },
-  "-ilwd9ZoBlg": {
-   "at": "2026-12-16T22:12:04Z",
-   "quote": "i think just making shots early and then it allowed me to get a longer leash just staying in the game and playing my game and catching rhythm",
-   "run_id": "2026-12-16T2210Z-14utc",
-   "slot_date": "2026-12-16"
-  },
   "-q5WKXFgvOI": {
    "at": "2026-12-28T09:12:28Z",
    "quote": "carter bryant is stuck to the process and he s put a lot of hard work in that s gone before this opportunity which has allowed him to be prepared and meet this opportunity it s one of the more rewardi",
@@ -209,12 +203,6 @@
    "quote": "he s one of the greatest of all time so it s always a pleasure to go and compete against him but you know he s out tonight so we had to change the game plan and just handle business and come out and g",
    "run_id": "2026-12-23-overnight",
    "slot_date": "2026-12-23"
-  },
-  "59qdSF5dtgI": {
-   "at": "2026-12-16T22:12:04Z",
-   "quote": "there s a very good chance we re seeing the end of an era potentially in denver with the nuggets because from my understanding there s only one untouchable on this roster that s nikola jokic that s wh",
-   "run_id": "2026-12-16T2210Z-14utc",
-   "slot_date": "2026-12-16"
   },
   "5HlZESL1y8o": {
    "at": "2026-12-28T09:12:28Z",
@@ -1528,12 +1516,6 @@
    "run_id": "2026-12-24T2018Z-20utc",
    "slot_date": "2026-12-24"
   },
-  "XK3gkibsfDg": {
-   "at": "2026-12-16T22:12:04Z",
-   "quote": "being 7 3 he s very skilled and he s able to make plays so it s huge for us it s great to have him on the team obviously we know he s a rookie but he s been doing great and it s fun to see his evoluti",
-   "run_id": "2026-12-16T2210Z-14utc",
-   "slot_date": "2026-12-16"
-  },
   "XRO1yt2Y15Q": {
    "at": "2026-12-17T09:15:05Z",
    "quote": "not being satisfied on the bench sometimes we say don t get bored on doing the right thing i think those both units were on point we brought physicality we brought speed pace to the game aggressivenes",
@@ -1891,12 +1873,6 @@
    "run_id": "2026-12-17-overnight",
    "slot_date": "2026-12-17"
   },
-  "eFtbmiOBAxA": {
-   "at": "2026-12-16T22:12:04Z",
-   "quote": "the sixers have gone from being one of the east s best teams to not they get beat in orlando they ve lost a back to back home and home with orlando now by a combined 51 points which is especially not ",
-   "run_id": "2026-12-16T2210Z-14utc",
-   "slot_date": "2026-12-16"
-  },
   "eHNlzHTyAY0": {
    "at": "2026-12-23T10:27:19Z",
    "quote": "super tough initially the emotion of it and the responsibility we all felt but really enjoying it i love the challenge of it and excited about what we can do",
@@ -1967,12 +1943,6 @@
    "at": "2026-12-17T01:26:44Z",
    "quote": "i have doctors and people who are above me that think that i should take my time so i m just listening to them and gathering the knowledge that they give to me and letting that guide me in my return t",
    "run_id": "2026-12-17T0125Z-20utc",
-   "slot_date": "2026-12-16"
-  },
-  "fqed3gpLN6I": {
-   "at": "2026-12-16T22:12:04Z",
-   "quote": "for me it started with baseball i played baseball early on that was my main sport from probably six until thirteen it was my first love i was really good at it something that i worked at but living in",
-   "run_id": "2026-12-16T2210Z-14utc",
    "slot_date": "2026-12-16"
   },
   "fy4yoUS53WE": {
@@ -2926,5 +2896,102 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {}
+ "pending": {
+  "BiDFYibtVeM": {
+   "channel": "Milwaukee Bucks",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-31T01:26:07Z",
+   "run_id": "2026-12-31-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-31",
+   "speaker": "Taylor Jenkins",
+   "title": "Taylor Jenkins Media Availability | 12.30.26",
+   "top_quote": "It felt like we have had some competitive fight. I think back to the San Antonio game, even the Minnesota game, but this one was one of those situations where we are down 15, we give up a big run, but the fight that we had in the second half was the biggest takeaway. Give Oklahoma City a lot of credit. They have a lot of guys playing well right now, Shai, all-worldly, but their bigs are playing well, Hartenstein is making threes, Markkanen is a load in the pick-and-roll game and the offensive dump-offs and rebounding. McConnell, you just go down the list, Caruso, what he does, but we just had great fight.",
+   "video_id": "BiDFYibtVeM"
+  },
+  "RWcXyimC6DY": {
+   "channel": "Milwaukee Bucks",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-31T01:26:07Z",
+   "run_id": "2026-12-31-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-31",
+   "speaker": "AJ Green",
+   "title": "AJ Green Media Availability | 12.30.26",
+   "top_quote": "I think it can be good for us. Offensively, when we start playing with pace and just giving whether it's Tyler and Ryan or Braden, those guys a little more space to get downhill and make plays. Obviously, just the threat of shooting. I think the more we play together, we're going to figure out what kind of actions and in ways that I can get involved to get them open more. So that's really all I try to do. We just got to keep talking through it, keep learning through it and finding what works.",
+   "video_id": "RWcXyimC6DY"
+  },
+  "YF2wEyiYpFg": {
+   "channel": "Denver Nuggets",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-31T01:26:07Z",
+   "run_id": "2026-12-31-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-31",
+   "speaker": "Coach Adelman",
+   "title": "Denver Nuggets Full Practice Media Availability | 12.30.26",
+   "top_quote": "Derek Jones is out for tomorrow, but obviously it's not anything too serious, which is good news. It's still day-to-day, you just have to work through those things. Today he didn't participate, but we'll work our way to the back-to-back at home.",
+   "video_id": "YF2wEyiYpFg"
+  },
+  "YvvzN1r8Wbc": {
+   "channel": "Portland Trail Blazers",
+   "clip_count": 10,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-31T01:26:07Z",
+   "run_id": "2026-12-31-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-31",
+   "speaker": "Micah Nori",
+   "title": "Micah Nori Media Availability | Dec. 30, 2026 | Portland Trail Blazers",
+   "top_quote": "Our pick-and-roll defense is top three in the league. Our shot spectrum, what we allow, is number one or two in the league behind San Antonio. What that means is, do we allow shots at the rim, in the mid-range, or from the three? We do a really good job of forcing a ton of shots in the mid-range, which are low-percentage shots. We do a phenomenal job of protecting the rim and taking away threes. Donovan Clingan helps all of that. We play him in a drop and we basically say, anything that comes to the rim is on you.",
+   "video_id": "YvvzN1r8Wbc"
+  },
+  "jWsCI5Q7wnI": {
+   "channel": "New Orleans Pelicans",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-31T01:26:07Z",
+   "run_id": "2026-12-31-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-31",
+   "speaker": "Jamahl Mosley",
+   "title": "LIVE: Pelicans vs. Pistons Pregame w/ Jamahl Mosley 12/30/2026",
+   "top_quote": "There have been so many areas of growth for him and the different experiences he has had. His background, who his father is, how he has been around the game for so long, I just think he has taken so many nuggets from the game and so many people have poured into him. But his passion for making people better, his passion for being tough and hard nosed and telling the truth, getting guys to buy into the right thing and playing the right way, he is an unbelievable communicator and connector of people.",
+   "video_id": "jWsCI5Q7wnI"
+  },
+  "zBwFM_Ct6Ao": {
+   "channel": "Portland Trail Blazers",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-31T01:26:07Z",
+   "run_id": "2026-12-31-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-31",
+   "speaker": "Donovan Clingan",
+   "title": "Donovan Clingan Media Availability | Dec. 30, 2026 | Portland Trail Blazers",
+   "top_quote": "I just love to play. This is what we were raised to do. I love this game, I love this team, I love this organization, and I love what I do. I'm going to do everything I can to be able to play at my best every single night. Fans pay a lot of money to watch games and for us to go and perform, so it's my responsibility to be out there as much as I can. I worked hard to make sure I was out there last night.",
+   "video_id": "zBwFM_Ct6Ao"
+  }
+ }
 }

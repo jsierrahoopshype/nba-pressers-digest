@@ -1,0 +1,133 @@
+{
+  "video_title": "Taylor Jenkins Media Availability | 12.30.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:06",
+      "summary_phrase": "Taylor Jenkins on the team's competitive fight against Oklahoma City",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander",
+        "Isaiah Hartenstein",
+        "Lauri Markkanen",
+        "T.J. McConnell"
+      ],
+      "excerpt": "the fight that we had in the second half was the biggest takeaway.",
+      "quote": "It felt like we have had some competitive fight. I think back to the San Antonio game, even the Minnesota game, but this one was one of those situations where we are down 15, we give up a big run, but the fight that we had in the second half was the biggest takeaway. Give Oklahoma City a lot of credit. They have a lot of guys playing well right now, Shai, all-worldly, but their bigs are playing well, Hartenstein is making threes, Markkanen is a load in the pick-and-roll game and the offensive dump-offs and rebounding. McConnell, you just go down the list, Caruso, what he does, but we just had great fight.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins praised his team's competitive fight in the second half against Oklahoma City despite the loss, noting the challenge of facing a deep roster that includes Shai Gilgeous-Alexander and Alex Caruso.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander",
+          "Isaiah Hartenstein",
+          "Lauri Markkanen",
+          "T.J. McConnell",
+          "Alex Caruso"
+        ],
+        "teams": [
+          "MIL",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the team's competitive effort during a loss against the Oklahoma City Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:18",
+      "summary_phrase": "Taylor Jenkins on defensive adjustments against Dyson Daniels and Dyson Daniels",
+      "names_mentioned": [
+        "Dyson Daniels",
+        "Alexander Walker",
+        "Jalen Johnson",
+        "Onyeka Okongwu"
+      ],
+      "excerpt": "They got dynamic guards. Obviously we didn't see Jalen Johnson in the first matchup.",
+      "quote": "I thought we had a good game plan the first time we played the Hawks. It came down to some fourth-quarter action that we have to clean up. We will watch the film and figure out some things, but they got dynamic guards. Obviously we didn't see Jalen Johnson in the first matchup. Onyeka Okongwu, he poses a lot of threats now that he has been shooting the ball the last couple of years. Dyson Daniels, just his defensive pressure, we see that every single night. So, how do we execute a great offensive game plan knowing where they are going to put their resources, how we can just take what the defense gives us, play together on the offensive side, game plan, we will figure it out.",
+      "text_blocks": [],
+      "start_seconds": 78,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says the team is focusing on cleaning up fourth quarter execution ahead of their next matchup with the Hawks, specifically noting the defensive pressure Dyson Daniels brings to the floor.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Johnson",
+          "Onyeka Okongwu",
+          "Dyson Daniels"
+        ],
+        "teams": [
+          "MIL",
+          "ATL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Taylor Jenkins discusses defensive game planning and adjustments ahead of an upcoming matchup against the Atlanta Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:54",
+      "summary_phrase": "Taylor Jenkins on the growth and consistency of Casper Ware",
+      "names_mentioned": [
+        "Casper Ware"
+      ],
+      "excerpt": "I give a lot of credit to Casper, his role has changed throughout this season.",
+      "quote": "I give a lot of credit to Casper, his role has changed throughout this season in a lot of different ways. He has been in the rotation, out of the rotation, he has spent time with the Herd and had great moments there of growth. His impact can be felt in a lot of different ways. He has got an infectious play, he is competitive, he has got to continue to stay disciplined on the defensive side. I thought there were really good moments in the Oklahoma City game. Looking back in the Atlanta game, he just played really free. He was touching the paint, he was scoring, playing off the ball, knocking down shots, connecting the dots with his teammates. That was a spurt right there where he was having some high-scoring games. We just got to find consistency for him, but he has got a competitive tone that I want to see anytime he steps on the floor.",
+      "text_blocks": [],
+      "start_seconds": 114,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins on Casper Ware's development this season: We just have to find consistency for him, but he has a competitive tone that I want to see anytime he steps on the floor.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Casper Ware"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins evaluates the growth and inconsistent role of Casper Ware within the team rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "BiDFYibtVeM",
+  "url": "https://www.youtube.com/watch?v=BiDFYibtVeM",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-30T21:34:50Z",
+  "duration_seconds": 167,
+  "processed_at": "2026-12-31T01:25:51Z",
+  "run_id": "2026-12-31-overnight",
+  "is_one_off": false
+}
