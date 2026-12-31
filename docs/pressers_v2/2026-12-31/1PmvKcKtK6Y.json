@@ -1,0 +1,143 @@
+{
+  "video_title": "Jamahl Mosley | Pelicans vs. Pistons Postgame Interview 12/30/26",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:06",
+      "summary_phrase": "Jamahl Mosley on the team's third-quarter offensive struggles",
+      "names_mentioned": [],
+      "excerpt": "we got away from what was giving us success in that second quarter",
+      "quote": "The first three minutes of the third quarter was just a back and forth. They weren't getting going, we weren't getting going, and then it hit about the seven-minute mark. That's when it turned over. We turned the ball over a couple times, missed some free throws, missed some wide-open shots, and then we got away from what was giving us success in that second quarter, which was moving the ball, sharing the basketball, getting stops to get out and run. It just turned into a lot of isolation in those moments, which caused a lot of turnovers.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the team got away from their identity in the third quarter, noting that the offense turned into a lot of isolation which led to turnovers.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley explains the team's offensive struggles during the third quarter of the game against the Pistons.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:46",
+      "summary_phrase": "Mosley addresses missed free throws and poor three-point shooting",
+      "names_mentioned": [],
+      "excerpt": "you don't give yourself much of an opportunity in those moments to keep it close",
+      "quote": "You miss 15 free throws and you shoot four for 15 from three, you don't give yourself much of an opportunity in those moments to keep it close and then actually at times to take that lead.",
+      "text_blocks": [],
+      "start_seconds": 46,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley points to the team's poor shooting as the primary reason for the loss, noting they missed 15 free throws and shot 4 for 15 from three.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses how the team's poor free throw and three-point shooting negatively impacted their ability to compete in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:02",
+      "summary_phrase": "Jamahl Mosley praises Derrick's performance despite the loss",
+      "names_mentioned": [
+        "Derrick"
+      ],
+      "excerpt": "I thought Derrick was great tonight. I thought he was really good tonight.",
+      "quote": "I thought Derrick was great tonight. I thought he was really good tonight. I thought his going with his matchups, attacking the basket, getting downhill, rebounding the basketball, sharing it, moving it, I thought he was really good in that part of the game.",
+      "text_blocks": [],
+      "start_seconds": 62,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Despite the loss, Jamahl Mosley had high praise for Derrick, saying he thought he was really good tonight in his matchups, attacking the basket, and rebounding.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Derrick"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamahl Mosley praises the individual performance of Derrick following the team's loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:13",
+      "summary_phrase": "Mosley confirms the back-to-back schedule impacted rotation decisions",
+      "names_mentioned": [],
+      "excerpt": "we've got guys out, bodies down, we've got to get on this flight and get home",
+      "quote": "Absolutely. I mean we've got guys out, bodies down, we've got to get on this flight and get home to our fans and be ready to play the Lakers tomorrow.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley confirms that the team's injury situation and the upcoming back to back against the Lakers influenced his rotation decisions tonight.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jamahl Mosley confirms that the team's back-to-back schedule and player absences influenced his rotation decisions ahead of the game against the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "1PmvKcKtK6Y",
+  "url": "https://www.youtube.com/watch?v=1PmvKcKtK6Y",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-31T03:26:33Z",
+  "duration_seconds": 97,
+  "processed_at": "2026-12-31T03:28:53Z",
+  "run_id": "2026-12-31-overnight",
+  "is_one_off": false
+}

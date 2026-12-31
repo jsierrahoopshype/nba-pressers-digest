@@ -33,6 +33,10 @@
         "context": "Jamahl Mosley discusses the team's struggles with turnovers and isolation play during the third quarter of the game against the Pistons.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "1PmvKcKtK6Y",
+        "rank": 1
       }
     },
     {
@@ -63,6 +67,10 @@
         "context": "Jamahl Mosley explains how poor free throw and three-point shooting percentages hindered the team's ability to stay competitive in the game.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "1PmvKcKtK6Y",
+        "rank": 2
       }
     },
     {
@@ -99,6 +107,10 @@
         "context": "Jamahl Mosley praises the individual performance of Derrick despite the team's loss to the Pistons.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "1PmvKcKtK6Y",
+        "rank": 3
       }
     },
     {
@@ -130,6 +142,10 @@
         "context": "Jamahl Mosley addresses the challenge of managing player availability and rotations while preparing for a back-to-back game against the Lakers.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "1PmvKcKtK6Y",
+        "rank": 4
       }
     }
   ],
