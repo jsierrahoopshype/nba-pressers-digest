@@ -1,0 +1,362 @@
+{
+  "video_title": "Devin Booker Postgame Media Availability | 12-30-26",
+  "speakers_seen": [
+    "Devin Booker",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Devin Booker",
+      "timestamp": "00:00",
+      "summary_phrase": "Devin Booker on the intensity of the Suns' recent win",
+      "names_mentioned": [],
+      "excerpt": "it was high level, it was intense, the crowd was involved",
+      "quote": "It was high level, it was intense, the crowd was involved. I would probably say one of the more lit games that we had this year.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 10,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Devin Booker on the atmosphere during the Suns recent win: It was high level, it was intense, the crowd was involved. I would probably say one of the more lit games that we had this year.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker reflects on the high intensity and atmosphere of the Suns' recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Devin Booker",
+      "timestamp": "00:27",
+      "summary_phrase": "Devin Booker on the importance of contesting shots",
+      "names_mentioned": [
+        "Jaylen",
+        "Tyrese",
+        "Ryan"
+      ],
+      "excerpt": "that's the wrong guy to not contest and overrun",
+      "quote": "It was a big shot, but it felt everything was moving in slow motion. That's the wrong guy to not contest and overrun. That was a big shot, and then Ryan getting the stop on Jaylen, getting the stop in transition was also big.",
+      "text_blocks": [],
+      "start_seconds": 27,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Booker on defensive focus: That is the wrong guy to not contest and overrun. It felt like everything was moving in slow motion.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ryan",
+          "Jaylen"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker discusses a crucial defensive stop made by his teammates late in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Devin Booker",
+      "timestamp": "01:01",
+      "summary_phrase": "Devin Booker on the team's trust in his decision-making",
+      "names_mentioned": [],
+      "excerpt": "everybody trusts me on the team, they empower me in those situations",
+      "quote": "Everybody trusts me on the team, they empower me in those situations. Even a few possessions before where I pass it up to an open shot, they're still encouraging me to shoot it. That's a big help, it gives you a lot of confidence when everybody on the floor trusts you in those situations.",
+      "text_blocks": [],
+      "start_seconds": 61,
+      "end_seconds": 82,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Devin Booker on his teammates: Everybody trusts me on the team, they empower me in those situations. Even a few possessions before where I pass it up to an open shot, they are still encouraging me to shoot it.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Devin Booker discusses how his teammates empower him to make decisions and take shots in high-pressure situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Devin Booker",
+      "timestamp": "01:50",
+      "summary_phrase": "Devin Booker on adjusting to defensive pressure from opponents",
+      "names_mentioned": [],
+      "excerpt": "not really trying to use the three-point line, letting it go from further",
+      "quote": "We knew with them, watching the last couple games, they were in a hard blitz with him yesterday. When they played the Lakers, they were doing the same thing. So, not really trying to use the three-point line, letting it go from further. I've been drilling those shots from what we used to call the four-point line. It makes the big have to come even further up where I can now get around them and make plays on the backside.",
+      "text_blocks": [],
+      "start_seconds": 110,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Devin Booker on adjusting to hard blitzes: I have been drilling those shots from what we used to call the four point line. It makes the big have to come even further up where I can now get around them and make plays on the backside.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Devin Booker explains how he adjusts his offensive approach to counter the defensive blitzing strategies used by opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Devin Booker",
+      "timestamp": "02:45",
+      "summary_phrase": "Devin Booker on the team's culture of constant competition",
+      "names_mentioned": [],
+      "excerpt": "we have our stay ready group where those guys are still competing on off days",
+      "quote": "We have our stay ready group where those guys are still competing on off days. That's just the culture and the environment that coach has been setting to where it's almost plug and play, where the baseline is to play as hard as you can out there. Those guys come in and they're hoopers, and they just need an opportunity and they get an opportunity and take advantage of it like tonight.",
+      "text_blocks": [],
+      "start_seconds": 165,
+      "end_seconds": 193,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Devin Booker on the Suns culture: We have our stay ready group where those guys are still competing on off days. That is just the culture and the environment that coach has been setting.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Devin Booker describes the competitive culture established by the coaching staff that keeps reserve players ready to contribute.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Devin Booker",
+      "timestamp": "03:27",
+      "summary_phrase": "Devin Booker on Miles's high basketball IQ and impact",
+      "names_mentioned": [
+        "Miles"
+      ],
+      "excerpt": "he's a high IQ player, it's just something you don't know until you're a teammate",
+      "quote": "He's been big throughout the whole season. He's been shooting the ball really well, he's been driving closeouts and getting to the rim, getting to the free throw line. I know last game he had big offensive rebounds for us for extra possessions. He's a high IQ player, it's just something you don't know until you're a teammate with somebody, so the respect for his game and what he does out there has grown each and every day.",
+      "text_blocks": [],
+      "start_seconds": 207,
+      "end_seconds": 237,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Devin Booker on Miles: He is a high IQ player, it is just something you do not know until you are a teammate with somebody, so the respect for his game and what he does out there has grown each and every day.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Miles"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Devin Booker praises the basketball IQ and consistent contributions of his teammate Miles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Devin Booker",
+      "timestamp": "04:03",
+      "summary_phrase": "Devin Booker on his confidence with the step-back three",
+      "names_mentioned": [],
+      "excerpt": "you can never perfect anything in this game and I think that's why we love it",
+      "quote": "I've always been pretty confident. You can never perfect anything in this game and I think that's why we love it. So I go into the summer and try to target certain things, and that's definitely one of them. Looking at the high usage guys that get a lot of defense thrown at them, you have to let that go sometimes. Even if you don't make it, it forces the big to still be honest and have to guard you from outside of the three-point line.",
+      "text_blocks": [],
+      "start_seconds": 243,
+      "end_seconds": 276,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Devin Booker on his step back three: You can never perfect anything in this game and I think that is why we love it. Looking at the high usage guys that get a lot of defense thrown at them, you have to let that go sometimes.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker discusses his confidence in his step-back three-point shot and how it forces opposing big men to defend him further out.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Devin Booker",
+      "timestamp": "04:51",
+      "summary_phrase": "Devin Booker on balancing scoring with playmaking for teammates",
+      "names_mentioned": [
+        "Luke"
+      ],
+      "excerpt": "I also want to capitalize when they do throw those junk defense to get a wide open three",
+      "quote": "I also want to capitalize when they do throw those junk defense to get a wide open three for Luke or find somebody to get an easy one at the rim. Make teams pay for that, because it's going to take the whole group to win big and I understand that. I'll have my times late game where I have to make a tough shot, but throughout the game, starting off aggressive and then adjusting to that, I want to open up easier opportunities for my teammates too.",
+      "text_blocks": [],
+      "start_seconds": 291,
+      "end_seconds": 325,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Devin Booker on his playmaking role: I also want to capitalize when they do throw those junk defenses to get a wide open three for Luke or find somebody to get an easy one at the rim. Make teams pay for that.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luke"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Devin Booker explains his strategy of balancing his own scoring with creating open opportunities for teammates like Luke.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Devin Booker",
+      "timestamp": "05:47",
+      "summary_phrase": "Devin Booker on the team's focus on stacking wins",
+      "names_mentioned": [],
+      "excerpt": "get a win tomorrow, that's it, just stack wins, learning our wins and losses",
+      "quote": "Get a win tomorrow, that's it. Just stack wins, learning our wins and losses, regardless of the situation, just continue to get better. But we have to find ways to close games better and we understand that, and everybody's on the same page with that.",
+      "text_blocks": [],
+      "start_seconds": 347,
+      "end_seconds": 364,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Booker on the team focus: Get a win tomorrow, that is it. Just stack wins, learning our wins and losses, regardless of the situation, just continue to get better.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker emphasizes the team's focus on stacking wins and improving their ability to close out games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Devin Booker",
+      "timestamp": "06:29",
+      "summary_phrase": "Devin Booker on the team's growth since the trade",
+      "names_mentioned": [],
+      "excerpt": "don't get too high, don't get too low, just continue to put in the work",
+      "quote": "I've been in this league for 12 years now and I understand it's not always going to be pretty. We've had ups and downs. I always say don't get too high, don't get too low, just continue to put in the work, don't skip any steps and the game is my life, it's all I focus on. I keep the main thing the main thing and we have the right group in this locker room to elevate everybody.",
+      "text_blocks": [],
+      "start_seconds": 389,
+      "end_seconds": 419,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Devin Booker on his 12 year career: I have been in this league for 12 years now and I understand it is not always going to be pretty. I always say do not get too high, do not get too low, just continue to put in the work.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Devin Booker reflects on the team's growth and chemistry following recent roster changes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Devin Booker",
+      "timestamp": "07:31",
+      "summary_phrase": "Devin Booker on BJ's injury",
+      "names_mentioned": [
+        "BJ"
+      ],
+      "excerpt": "I hope he's okay, that's a tough play",
+      "quote": "BJ, I hope he's okay. That's a tough play. Nobody asked me about that. See young promising talent and I didn't mean to do what I did.",
+      "text_blocks": [],
+      "start_seconds": 451,
+      "end_seconds": 461,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 8,
+      "social_post": "Devin Booker on the injury to BJ: I hope he is okay. That is a tough play. See young promising talent and I did not mean to do what I did.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "BJ"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Devin Booker expresses concern for his teammate BJ following an injury sustained during the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "RIVWxJHTlfg",
+  "url": "https://www.youtube.com/watch?v=RIVWxJHTlfg",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-31T07:26:43Z",
+  "duration_seconds": 463,
+  "processed_at": "2026-12-31T07:27:25Z",
+  "run_id": "2026-12-31-overnight",
+  "is_one_off": false
+}

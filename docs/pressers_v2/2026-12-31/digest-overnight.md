@@ -2,7 +2,17 @@
 
 # Best of the best
 
-**1. Isaiah Joe — "He's been a true professional through it all. Obviously, it's very unfortunate to go through the ups and downs." — Isaiah Joe on Jalen Duren's professionalism during injury recovery** [02:39](https://www.youtube.com/watch?v=GYhRgbVoxVc&t=159s)
+**1. Devin Booker — "I hope he's okay, that's a tough play" — Devin Booker on BJ's injury** [07:31](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=451s)
+
+Devin Booker: "**BJ**, I hope he's okay. That's a tough play. Nobody asked me about that. See young promising talent and I didn't mean to do what I did."
+
+[https://www.youtube.com/watch?v=RIVWxJHTlfg&t=451s](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=451s)
+
+From: [Devin Booker Postgame Media Availability \| 12-30-26](https://www.youtube.com/watch?v=RIVWxJHTlfg) · *Phoenix Suns*
+
+<small>[Clip it](presserclips://clip?v=RIVWxJHTlfg&t=451&q=11) · [Send to Slack](presserclips://clip?v=RIVWxJHTlfg&t=451&q=11&slack=1)</small>
+
+**2. Isaiah Joe — "He's been a true professional through it all. Obviously, it's very unfortunate to go through the ups and downs." — Isaiah Joe on Jalen Duren's professionalism during injury recovery** [02:39](https://www.youtube.com/watch?v=GYhRgbVoxVc&t=159s)
 
 Isaiah Joe: "He's been a true professional through it all. Obviously, it's very unfortunate to go through the ups and downs, but it's part of the season, it's part of the job that we have. You never know whenever you're going to be out for an extended period of time, but he's handled it very maturely. His energy has been amazing. Every single day he comes in, he's the same person, it never changes."
 
@@ -12,7 +22,7 @@ From: [Post Game Press Conference l Isaiah Joe l Pistons vs New Orleans Pelicans
 
 <small>[Clip it](presserclips://clip?v=GYhRgbVoxVc&t=159&q=5) · [Send to Slack](presserclips://clip?v=GYhRgbVoxVc&t=159&q=5&slack=1)</small>
 
-**2. Miles Bridges — "We had to stay resilient. That's the type of team we are." — Miles Bridges on Suns' resilience and late-game execution against Philadelphia** [00:04](https://www.youtube.com/watch?v=8A8C3_Md8r4&t=4s)
+**3. Miles Bridges — "We had to stay resilient. That's the type of team we are." — Miles Bridges on Suns' resilience and late-game execution against Philadelphia** [00:04](https://www.youtube.com/watch?v=8A8C3_Md8r4&t=4s)
 
 **Unidentified reporter:** "Miles, what did you think of the Suns' late-game execution, both from **Tyrese Maxey** and **Devin Booker** too?"
 
@@ -24,7 +34,7 @@ From: [Miles Bridges Postgame On-Court Interview after Suns win against Philadel
 
 <small>[Clip it](presserclips://clip?v=8A8C3_Md8r4&t=4&q=1) · [Send to Slack](presserclips://clip?v=8A8C3_Md8r4&t=4&q=1&slack=1)</small>
 
-**3. RJ Barrett — "He started right from the beginning of the game, kind of set the tone for us there." — RJ Barrett on Jamal Shead's impact as a starting point guard** [00:31](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=31s)
+**4. RJ Barrett — "He started right from the beginning of the game, kind of set the tone for us there." — RJ Barrett on Jamal Shead's impact as a starting point guard** [00:31](https://www.youtube.com/watch?v=JgJqOqUfA1w&t=31s)
 
 RJ Barrett: "That was huge. He started right from the beginning of the game, kind of set the tone for us there, got us going tonight, so that was huge by him."
 
@@ -34,7 +44,7 @@ From: [RJ Barrett \| Post Game vs Wizards \| December 30, 2026](https://www.yout
 
 <small>[Clip it](presserclips://clip?v=JgJqOqUfA1w&t=31&q=3) · [Send to Slack](presserclips://clip?v=JgJqOqUfA1w&t=31&q=3&slack=1)</small>
 
-**4. Jamal Shead — "I think the team feeds off of me a little bit more when Scottie is out." — Jamal Shead on the impact of Scottie Barnes' absence** [00:26](https://www.youtube.com/watch?v=i2yx_2gTGco&t=26s)
+**5. Jamal Shead — "I think the team feeds off of me a little bit more when Scottie is out." — Jamal Shead on the impact of Scottie Barnes' absence** [00:26](https://www.youtube.com/watch?v=i2yx_2gTGco&t=26s)
 
 Jamal Shead: "It is a game changer, but I think I need to do a better job of when it doesn't go through the hoop of just trying to keep that same intensity because I think the team feeds off of me a little bit more when Scottie is out."
 
@@ -281,6 +291,102 @@ Darko Rajakovic: "They're holding him to the high standard and we're always remi
 [https://www.youtube.com/watch?v=KquQil5O5D4&t=157s](https://www.youtube.com/watch?v=KquQil5O5D4&t=157s)
 
 <small>[Clip it](presserclips://clip?v=KquQil5O5D4&t=157&q=4) · [Send to Slack](presserclips://clip?v=KquQil5O5D4&t=157&q=4&slack=1)</small>
+
+---
+
+## Devin Booker Postgame Media Availability | 12-30-26 — *Phoenix Suns*
+
+Source: [https://www.youtube.com/watch?v=RIVWxJHTlfg](https://www.youtube.com/watch?v=RIVWxJHTlfg)
+
+_Speakers identified: Devin Booker, Unidentified speaker_
+
+**1. Devin Booker — "it was high level, it was intense, the crowd was involved" — Devin Booker on the intensity of the Suns' recent win** [00:00](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=0s)
+
+Devin Booker: "It was high level, it was intense, the crowd was involved. I would probably say one of the more lit games that we had this year."
+
+[https://www.youtube.com/watch?v=RIVWxJHTlfg&t=0s](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=0s)
+
+<small>[Clip it](presserclips://clip?v=RIVWxJHTlfg&t=0&q=1) · [Send to Slack](presserclips://clip?v=RIVWxJHTlfg&t=0&q=1&slack=1)</small>
+
+**2. Devin Booker — "that's the wrong guy to not contest and overrun" — Devin Booker on the importance of contesting shots** [00:27](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=27s)
+
+Devin Booker: "It was a big shot, but it felt everything was moving in slow motion. That's the wrong guy to not contest and overrun. That was a big shot, and then **Ryan** getting the stop on **Jaylen**, getting the stop in transition was also big."
+
+[https://www.youtube.com/watch?v=RIVWxJHTlfg&t=27s](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=27s)
+
+<small>[Clip it](presserclips://clip?v=RIVWxJHTlfg&t=27&q=2) · [Send to Slack](presserclips://clip?v=RIVWxJHTlfg&t=27&q=2&slack=1)</small>
+
+**3. Devin Booker — "everybody trusts me on the team, they empower me in those situations" — Devin Booker on the team's trust in his decision-making** [01:01](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=61s)
+
+Devin Booker: "Everybody trusts me on the team, they empower me in those situations. Even a few possessions before where I pass it up to an open shot, they're still encouraging me to shoot it. That's a big help, it gives you a lot of confidence when everybody on the floor trusts you in those situations."
+
+[https://www.youtube.com/watch?v=RIVWxJHTlfg&t=61s](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=61s)
+
+<small>[Clip it](presserclips://clip?v=RIVWxJHTlfg&t=61&q=3) · [Send to Slack](presserclips://clip?v=RIVWxJHTlfg&t=61&q=3&slack=1)</small>
+
+**4. Devin Booker — "not really trying to use the three-point line, letting it go from further" — Devin Booker on adjusting to defensive pressure from opponents** [01:50](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=110s)
+
+Devin Booker: "We knew with them, watching the last couple games, they were in a hard blitz with him yesterday. When they played the Lakers, they were doing the same thing. So, not really trying to use the three-point line, letting it go from further. I've been drilling those shots from what we used to call the four-point line. It makes the big have to come even further up where I can now get around them and make plays on the backside."
+
+[https://www.youtube.com/watch?v=RIVWxJHTlfg&t=110s](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=110s)
+
+<small>[Clip it](presserclips://clip?v=RIVWxJHTlfg&t=110&q=4) · [Send to Slack](presserclips://clip?v=RIVWxJHTlfg&t=110&q=4&slack=1)</small>
+
+**5. Devin Booker — "we have our stay ready group where those guys are still competing on off days" — Devin Booker on the team's culture of constant competition** [02:45](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=165s)
+
+Devin Booker: "We have our stay ready group where those guys are still competing on off days. That's just the culture and the environment that coach has been setting to where it's almost plug and play, where the baseline is to play as hard as you can out there. Those guys come in and they're hoopers, and they just need an opportunity and they get an opportunity and take advantage of it like tonight."
+
+[https://www.youtube.com/watch?v=RIVWxJHTlfg&t=165s](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=165s)
+
+<small>[Clip it](presserclips://clip?v=RIVWxJHTlfg&t=165&q=5) · [Send to Slack](presserclips://clip?v=RIVWxJHTlfg&t=165&q=5&slack=1)</small>
+
+**6. Devin Booker — "he's a high IQ player, it's just something you don't know until you're a teammate" — Devin Booker on Miles's high basketball IQ and impact** [03:27](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=207s)
+
+Devin Booker: "He's been big throughout the whole season. He's been shooting the ball really well, he's been driving closeouts and getting to the rim, getting to the free throw line. I know last game he had big offensive rebounds for us for extra possessions. He's a high IQ player, it's just something you don't know until you're a teammate with somebody, so the respect for his game and what he does out there has grown each and every day."
+
+[https://www.youtube.com/watch?v=RIVWxJHTlfg&t=207s](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=207s)
+
+<small>[Clip it](presserclips://clip?v=RIVWxJHTlfg&t=207&q=6) · [Send to Slack](presserclips://clip?v=RIVWxJHTlfg&t=207&q=6&slack=1)</small>
+
+**7. Devin Booker — "you can never perfect anything in this game and I think that's why we love it" — Devin Booker on his confidence with the step-back three** [04:03](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=243s)
+
+Devin Booker: "I've always been pretty confident. You can never perfect anything in this game and I think that's why we love it. So I go into the summer and try to target certain things, and that's definitely one of them. Looking at the high usage guys that get a lot of defense thrown at them, you have to let that go sometimes. Even if you don't make it, it forces the big to still be honest and have to guard you from outside of the three-point line."
+
+[https://www.youtube.com/watch?v=RIVWxJHTlfg&t=243s](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=243s)
+
+<small>[Clip it](presserclips://clip?v=RIVWxJHTlfg&t=243&q=7) · [Send to Slack](presserclips://clip?v=RIVWxJHTlfg&t=243&q=7&slack=1)</small>
+
+**8. Devin Booker — "I also want to capitalize when they do throw those junk defense to get a wide open three" — Devin Booker on balancing scoring with playmaking for teammates** [04:51](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=291s)
+
+Devin Booker: "I also want to capitalize when they do throw those junk defense to get a wide open three for **Luke** or find somebody to get an easy one at the rim. Make teams pay for that, because it's going to take the whole group to win big and I understand that. I'll have my times late game where I have to make a tough shot, but throughout the game, starting off aggressive and then adjusting to that, I want to open up easier opportunities for my teammates too."
+
+[https://www.youtube.com/watch?v=RIVWxJHTlfg&t=291s](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=291s)
+
+<small>[Clip it](presserclips://clip?v=RIVWxJHTlfg&t=291&q=8) · [Send to Slack](presserclips://clip?v=RIVWxJHTlfg&t=291&q=8&slack=1)</small>
+
+**9. Devin Booker — "get a win tomorrow, that's it, just stack wins, learning our wins and losses" — Devin Booker on the team's focus on stacking wins** [05:47](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=347s)
+
+Devin Booker: "Get a win tomorrow, that's it. Just stack wins, learning our wins and losses, regardless of the situation, just continue to get better. But we have to find ways to close games better and we understand that, and everybody's on the same page with that."
+
+[https://www.youtube.com/watch?v=RIVWxJHTlfg&t=347s](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=347s)
+
+<small>[Clip it](presserclips://clip?v=RIVWxJHTlfg&t=347&q=9) · [Send to Slack](presserclips://clip?v=RIVWxJHTlfg&t=347&q=9&slack=1)</small>
+
+**10. Devin Booker — "don't get too high, don't get too low, just continue to put in the work" — Devin Booker on the team's growth since the trade** [06:29](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=389s)
+
+Devin Booker: "I've been in this league for 12 years now and I understand it's not always going to be pretty. We've had ups and downs. I always say don't get too high, don't get too low, just continue to put in the work, don't skip any steps and the game is my life, it's all I focus on. I keep the main thing the main thing and we have the right group in this locker room to elevate everybody."
+
+[https://www.youtube.com/watch?v=RIVWxJHTlfg&t=389s](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=389s)
+
+<small>[Clip it](presserclips://clip?v=RIVWxJHTlfg&t=389&q=10) · [Send to Slack](presserclips://clip?v=RIVWxJHTlfg&t=389&q=10&slack=1)</small>
+
+**11. Devin Booker — "I hope he's okay, that's a tough play" — Devin Booker on BJ's injury** [07:31](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=451s)
+
+Devin Booker: "**BJ**, I hope he's okay. That's a tough play. Nobody asked me about that. See young promising talent and I didn't mean to do what I did."
+
+[https://www.youtube.com/watch?v=RIVWxJHTlfg&t=451s](https://www.youtube.com/watch?v=RIVWxJHTlfg&t=451s)
+
+<small>[Clip it](presserclips://clip?v=RIVWxJHTlfg&t=451&q=11) · [Send to Slack](presserclips://clip?v=RIVWxJHTlfg&t=451&q=11&slack=1)</small>
 
 ---
 
