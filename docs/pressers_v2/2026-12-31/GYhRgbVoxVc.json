@@ -1,0 +1,236 @@
+{
+  "video_title": "Post Game Press Conference l Isaiah Joe l Pistons vs New Orleans Pelicans 12.30.26 #NBA",
+  "speakers_seen": [
+    "Isaiah Joe"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Isaiah Joe",
+      "timestamp": "00:08",
+      "summary_phrase": "Isaiah Joe on his aggressive offensive mindset and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "I just try to give the team what it needs to win basketball games.",
+      "quote": "I just try to be aggressive out there, trying to give the team what it needs to win basketball games. Honestly, stuff that I've worked on my entire life, just being able to go out there and play free, be myself. It's been working and the guys do a tremendous job of letting me be myself out there and they get me acclimated very well. We just try to go out there and play the best brand of basketball.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Isaiah Joe on his role with the Pistons: I just try to be aggressive out there and give the team what it needs to win. The guys do a tremendous job of letting me be myself.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Isaiah Joe discusses his offensive mindset and team chemistry following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Isaiah Joe",
+      "timestamp": "00:41",
+      "summary_phrase": "Isaiah Joe on the team's offensive flow and ball movement",
+      "names_mentioned": [],
+      "excerpt": "Once everybody gets a feel for the game, the energy transpires and it goes to all the people.",
+      "quote": "I think it just starts with first moving the ball, getting everybody involved. Once everybody gets a feel for the game, the energy transpires and it goes to all the people on the floor. Whenever we can play that way, play fast, get out in transition, first getting stops and rebounding, we're a pretty dangerous team.",
+      "text_blocks": [],
+      "start_seconds": 41,
+      "end_seconds": 63,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Isaiah Joe says the Pistons are a dangerous team when they move the ball and play fast: Whenever we can play that way and get out in transition, we are a pretty dangerous team.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Isaiah Joe explains the importance of ball movement and transition play for the team's success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Isaiah Joe",
+      "timestamp": "01:08",
+      "summary_phrase": "Isaiah Joe on staying aggressive and exploiting defensive lapses",
+      "names_mentioned": [],
+      "excerpt": "Just staying aggressive, figuring out ways to do that, the shots that the other team doesn't want you.",
+      "quote": "Just staying aggressive, figuring out ways to do that, the shots that the other team doesn't want you to take. Trying to exploit that any way that I can. Obviously, it came from the movement that we had as a unit out there. The defense was a step behind it seemed like every play and so we were able to get to the line on those plays.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Isaiah Joe on his offensive approach: I am just trying to take the shots that the other team does not want me to take and exploit that any way that I can.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Isaiah Joe describes his approach to staying aggressive and exploiting defensive lapses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Isaiah Joe",
+      "timestamp": "01:45",
+      "summary_phrase": "Isaiah Joe on Jalen Duren's impact as a screener",
+      "names_mentioned": [
+        "Jalen Duren"
+      ],
+      "excerpt": "He's a big body out there and he understands screening angles and where he can exploit defenses.",
+      "quote": "He's a big body out there and he understands screening angles and where he can exploit defenses whenever they lack something out there. He's a force. He draws a lot of attention. I think whenever he screens, the guy guarding the roller has to make a decision, whether to help up or go back with the roller, because if he doesn't, Jalen Duren is living in the paint all night.",
+      "text_blocks": [],
+      "start_seconds": 105,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Isaiah Joe praises Jalen Duren as a screener: He is a force. He draws a lot of attention. If the defense does not help, Jalen Duren is living in the paint all night.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Duren"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Isaiah Joe praises Jalen Duren for his effectiveness as a screener and his impact on the offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Isaiah Joe",
+      "timestamp": "02:39",
+      "summary_phrase": "Isaiah Joe on Jalen Duren's professionalism during injury recovery",
+      "names_mentioned": [
+        "Jalen Duren"
+      ],
+      "excerpt": "He's been a true professional through it all. Obviously, it's very unfortunate to go through the ups and downs.",
+      "quote": "He's been a true professional through it all. Obviously, it's very unfortunate to go through the ups and downs, but it's part of the season, it's part of the job that we have. You never know whenever you're going to be out for an extended period of time, but he's handled it very maturely. His energy has been amazing. Every single day he comes in, he's the same person, it never changes.",
+      "text_blocks": [],
+      "start_seconds": 159,
+      "end_seconds": 187,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Isaiah Joe on Jalen Duren during his injury recovery: He has been a true professional through it all. His energy has been amazing. Every single day he comes in, he is the same person.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Duren"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Isaiah Joe comments on Jalen Duren's professional attitude while recovering from an injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Isaiah Joe",
+      "timestamp": "03:47",
+      "summary_phrase": "Isaiah Joe on JB Bickerstaff's coaching style and player empowerment",
+      "names_mentioned": [
+        "JB Bickerstaff"
+      ],
+      "excerpt": "He allows guys to go out there and play their games.",
+      "quote": "He's always been a coach. I know I've only been here for a short period of time, but he allows guys to go out there and play their games. I think everybody on this team, and he understands this, we all have an ability to help a team win. Whenever you go out there and you play that brand of yourself, he's going to let you rock. As long as we're getting stops on the defensive end, it gives you even more of a leash.",
+      "text_blocks": [],
+      "start_seconds": 227,
+      "end_seconds": 260,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Isaiah Joe on playing for JB Bickerstaff: He allows guys to go out there and play their games. As long as we are getting stops on the defensive end, he is going to let you rock.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "JB Bickerstaff"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Isaiah Joe discusses how head coach JB Bickerstaff empowers players to play their own game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Isaiah Joe",
+      "timestamp": "04:43",
+      "summary_phrase": "Isaiah Joe on the importance of stacking wins during the holidays",
+      "names_mentioned": [],
+      "excerpt": "Whenever you do have family in town, it makes it special whenever you can stack together wins.",
+      "quote": "It's special. Depending on where you're at, city-wise, you never know whenever you're going to get to play in front of your people, but whenever you do have family in town, it makes it special whenever you can stack together wins. We're also getting to that point of the season where it gets grindy. We play 82 games and there's a point in time where you can kind of have mental lapses, but whenever you're stacking together good team wins like this, especially during the holidays, it makes it really nice.",
+      "text_blocks": [],
+      "start_seconds": 283,
+      "end_seconds": 318,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Isaiah Joe on winning during the holidays: It makes it special whenever you can stack together wins. We are getting to that point of the season where it gets grindy.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Isaiah Joe reflects on the importance of winning games during the holiday season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "GYhRgbVoxVc",
+  "url": "https://www.youtube.com/watch?v=GYhRgbVoxVc",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-31T05:37:12Z",
+  "duration_seconds": 319,
+  "processed_at": "2026-12-31T05:43:30Z",
+  "run_id": "2026-12-31-overnight",
+  "is_one_off": false
+}

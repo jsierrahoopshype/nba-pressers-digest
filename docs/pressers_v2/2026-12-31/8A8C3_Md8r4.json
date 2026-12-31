@@ -1,0 +1,157 @@
+{
+  "video_title": "Miles Bridges Postgame On-Court Interview after Suns win against Philadelphia 76ers 123-117",
+  "speakers_seen": [
+    "Miles Bridges",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Miles Bridges",
+      "speakers": [
+        "Unidentified reporter",
+        "Miles Bridges"
+      ],
+      "timestamp": "00:04",
+      "summary_phrase": "Miles Bridges on Suns' resilience and late-game execution against Philadelphia",
+      "names_mentioned": [
+        "Miles Bridges",
+        "Tyrese Maxey",
+        "Devin Booker"
+      ],
+      "excerpt": "We had to stay resilient. That's the type of team we are.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Miles, what did you think of the Suns' late-game execution, both from Tyrese Maxey and Devin Booker too?"
+        },
+        {
+          "speaker": "Miles Bridges",
+          "text": "We had to stay resilient. That's the type of team we are. It was a villain night, so Tyrese Maxey had to steal the ball and make the big play, and then Devin Booker, I think he's a villain too in his own self. They did a good job ending the game. It was tough during the end, but they made it happen."
+        }
+      ],
+      "start_seconds": 4,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Miles Bridges calls Tyrese Maxey and Devin Booker villains after their late game heroics in the Suns win. He says it was a villain night and they both made the big plays to close it out.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Maxey",
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX",
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Miles Bridges discusses the late-game execution of Tyrese Maxey and Devin Booker following the Suns' victory over the 76ers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Miles Bridges",
+      "speakers": [
+        "Unidentified reporter",
+        "Miles Bridges"
+      ],
+      "timestamp": "00:33",
+      "summary_phrase": "Miles Bridges on his season-high performance and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "My teammates setting good screens, hitting me when I'm open, and just putting up a lot of reps.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You had a season-high 33 points, 6-for-8 from deep. What allowed you to get into a flow state?"
+        },
+        {
+          "speaker": "Miles Bridges",
+          "text": "My teammates setting good screens, hitting me when I'm open, and just putting up a lot of reps."
+        }
+      ],
+      "start_seconds": 33,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Miles Bridges on his 33 point night. He credits his teammates for setting good screens and finding him when he is open.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Miles Bridges explains the factors that contributed to his season-high 33-point performance against the 76ers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Miles Bridges",
+      "speakers": [
+        "Unidentified reporter",
+        "Miles Bridges"
+      ],
+      "timestamp": "00:48",
+      "summary_phrase": "Miles Bridges on maintaining momentum during the Suns' home stand",
+      "names_mentioned": [],
+      "excerpt": "We got tough teams coming in, we got to stay resilient and keep the same energy.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Back-to-back wins now for this Suns team for this five-game home stand. How do you keep it going?"
+        },
+        {
+          "speaker": "Miles Bridges",
+          "text": "Just protect home court. We got tough teams coming in, we got to stay resilient and keep the same energy."
+        }
+      ],
+      "start_seconds": 48,
+      "end_seconds": 63,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Miles Bridges says the focus for the Suns during this home stand is simple. Just protect home court and keep the same energy.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Miles Bridges comments on the team's approach to maintaining momentum during their current five-game home stand.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "8A8C3_Md8r4",
+  "url": "https://www.youtube.com/watch?v=8A8C3_Md8r4",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-31T05:39:45Z",
+  "duration_seconds": 67,
+  "processed_at": "2026-12-31T05:43:25Z",
+  "run_id": "2026-12-31-overnight",
+  "is_one_off": false
+}
