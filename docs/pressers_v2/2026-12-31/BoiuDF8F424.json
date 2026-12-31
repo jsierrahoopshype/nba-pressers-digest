@@ -1,0 +1,371 @@
+{
+  "video_title": "Head Coach Jordan Ott Postgame Media Availability | 12-30-26",
+  "speakers_seen": [
+    "Jordan Ott"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:11",
+      "summary_phrase": "Jordan Ott on late-game execution and key plays",
+      "names_mentioned": [
+        "Ryan",
+        "Book"
+      ],
+      "excerpt": "we talk about winning time, huge plays down the stretch, really on both ends.",
+      "quote": "We talk about winning time, huge plays down the stretch, really on both ends. Offensively, the big shots. Collin on the offensive rebound, he actually gets the offensive rebound, finds a way to get Book open, and then Book's massive shot down the stretch. But it was really the defense. I think Ryan had a big one, the strip, Book's verticality. Yeah, that's what you need. End of fourth quarter, close games, NBA, you need guys to step up and they definitely did that.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the Suns late game execution against a tough opponent: We talk about winning time, huge plays down the stretch, really on both ends. It was really the defense. You need guys to step up and they definitely did that.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Collin Sexton",
+          "Devin Booker",
+          "Ryan Dunn"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Jordan Ott discusses the team's late-game execution and key plays from players during a postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:43",
+      "summary_phrase": "Jordan Ott on Mikal Bridges' aggressive performance",
+      "names_mentioned": [
+        "Mikal Bridges"
+      ],
+      "excerpt": "I feel he's really taking it to a new level in this month.",
+      "quote": "It's been a trend. I feel he's really taking it to a new level in this month. It's hard to take him out of the game, obviously playing 40 minutes is not ideal in a back-to-back. He just does so many different things. We always talk about his versatility on both ends. I thought defensively, when he was on one of those guys, he was able to keep him in front, and then he just hits big shots, especially with that second unit. We really rely on him to create some offense.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jordan Ott on Mikal Bridges playing 40 minutes: It is hard to take him out of the game. He just does so many different things. We always talk about his versatility on both ends.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mikal Bridges"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott praises Mikal Bridges for his increased aggressiveness and versatility on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Ott",
+      "timestamp": "01:27",
+      "summary_phrase": "Jordan Ott on late-game substitution decisions",
+      "names_mentioned": [
+        "Collin",
+        "Dejounte"
+      ],
+      "excerpt": "Some of those are 50-50 decisions. It's hard to say, hey, you're in, you're out.",
+      "quote": "There's so many factors in that. A little bit we went small, so they went small, so another guy that can really space the floor. We knew that they'd try to take it out of Book's hands, we've seen that lately. Some of those are 50-50 decisions. It's hard to say, hey, you're in, you're out, but in some nights it might be both of them, depending on the size of the other team. Some of those things work out sometimes, and some of those ones when you lose, you feel bad that you made a bad decision. Made a huge offensive rebound, huge play, and the next night it might be Dejounte.",
+      "text_blocks": [],
+      "start_seconds": 87,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on late game substitution decisions: Some of those are 50-50 decisions. It is hard to say, hey, you are in, you are out, but in some nights it might be both of them, depending on the size of the other team.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Booker",
+          "Dejounte Murray"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jordan Ott explains the factors behind his late-game substitution decisions and managing defensive pressure on Devin Booker.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Ott",
+      "timestamp": "02:20",
+      "summary_phrase": "Jordan Ott on the importance of the third quarter spark",
+      "names_mentioned": [
+        "Drew"
+      ],
+      "excerpt": "It was like we needed something else to spark us.",
+      "quote": "It was just juice. It was like we needed something else to spark us. We know that they were playing on the second night of a back-to-back, but sometimes it felt like we were in mud. Even at halftime we talked about it, and then the second unit that usually gives us juice, we needed it. I thought Drew, he played in Mexico City last night, hops on a commercial flight, gets here today. We're 17 strong. You never know who's going to step up when your number is called, go out there and play.",
+      "text_blocks": [],
+      "start_seconds": 140,
+      "end_seconds": 177,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jordan Ott on the team needing a spark: It was just juice. We needed something else to spark us. We are 17 strong. You never know who is going to step up when your number is called.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Drew Eubanks"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses the need for a spark in the third quarter and highlights Drew Eubanks' effort to join the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:14",
+      "summary_phrase": "Jordan Ott on building resilience through early season games",
+      "names_mentioned": [],
+      "excerpt": "You hope even in the losses that you can learn.",
+      "quote": "You hope even in the losses that you can learn. I think it's easier to talk about after some wins, some of the things that we could do better, but being adult enough and professional enough to even in those some of those losses to try to grow from. We know this league is tough. Tomorrow night got another really good team coming in, some of those lessons will be tested, but you're developing a resiliency as the season progresses and we've been through some stuff.",
+      "text_blocks": [],
+      "start_seconds": 194,
+      "end_seconds": 227,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jordan Ott on building team resilience: You hope even in the losses that you can learn. Being adult enough and professional enough to even in those some of those losses to try to grow from. We know this league is tough.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott reflects on the importance of learning from losses and developing team resilience throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:57",
+      "summary_phrase": "Jordan Ott on team system and player readiness",
+      "names_mentioned": [
+        "Drew"
+      ],
+      "excerpt": "You hope those are like system helpers or system builders.",
+      "quote": "You hope those are like system helpers or system builders, program wins that you can find. But we know he's a good player. We saw it in college, seen it early in his NBA career, when his number is called he can play. He's an NBA player. Gives us confidence even though he's not in front of us every day, knowing that we can throw him in. Love the way he plays offensively, the way he connects, his ability to pass. When he shoots that three, his first touch, that's not easy.",
+      "text_blocks": [],
+      "start_seconds": 237,
+      "end_seconds": 272,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott on player readiness: When his number is called he can play. He is an NBA player. Gives us confidence even though he is not in front of us every day, knowing that we can throw him in.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott comments on the readiness of a reserve player to contribute when called upon in the team system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jordan Ott",
+      "timestamp": "04:59",
+      "summary_phrase": "Jordan Ott on Collin's aggressive scoring",
+      "names_mentioned": [
+        "Devin",
+        "Miles",
+        "Collin"
+      ],
+      "excerpt": "Keep forcing him to be aggressive.",
+      "quote": "Keep forcing him to be aggressive. There's never a bad shot that he takes. Obviously tried to get inside the arc a little bit tonight, some of those calls didn't go his way. Do it more often, more contact will be seen, he'll get those free throws, but let it fly. That's what our whole group, be aggressive, go out there, shoot your way out of it. Every time it leaves his hands we love what it looks like. We know what other intangibles he brings when he's on the court, so be aggressive every second he's out there.",
+      "text_blocks": [],
+      "start_seconds": 299,
+      "end_seconds": 337,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jordan Ott on Collin: Keep forcing him to be aggressive. There is never a bad shot that he takes. That is what our whole group, be aggressive, go out there, shoot your way out of it.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Collin Sexton"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott encourages Collin Sexton to maintain his aggressive scoring approach and continue shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jordan Ott",
+      "timestamp": "05:42",
+      "summary_phrase": "Jordan Ott on Jaylen Brown's decision-making and team growth",
+      "names_mentioned": [
+        "Jaylen Brown"
+      ],
+      "excerpt": "We've given the guys license on some of those players, especially when they're in that score mode.",
+      "quote": "We've given the guys license on some of those players, especially when they're in that score mode, to be aggressive and reading on the floor. Obviously like to come from a loaded side to where you can have some rotation help, but one of those situations didn't work out that way in front of our bench. But we've grown in that, and I think you see that across the league right now with how teams are attacking. Some mismatches, but some just with size and the physicality of those guys getting downhill, can you send another body? We've found ways there and we'll continue to grow it.",
+      "text_blocks": [],
+      "start_seconds": 342,
+      "end_seconds": 383,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on defensive growth: We have given the guys license on some of those players, especially when they are in that score mode, to be aggressive and reading on the floor. We have grown in that.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaylen Brown"
+        ],
+        "teams": [
+          "PHX",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses the team's defensive approach to handling aggressive scorers like Jaylen Brown.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jordan Ott",
+      "timestamp": "06:27",
+      "summary_phrase": "Jordan Ott on reading defenses and spacing",
+      "names_mentioned": [
+        "Book"
+      ],
+      "excerpt": "It's just about getting him enough space.",
+      "quote": "It's just about getting him enough space, and the other couple nights, you know, they got it out of his hands. So we're just continuing to talk when the balance at. Always want him aggressive, trust his play, but we like when he shoots it too. And tonight they they had a guy there but he didn't quite come, so he was able to see the space, he knows the spacing behind, they didn't quite come and he was able to get to his spot.",
+      "text_blocks": [],
+      "start_seconds": 387,
+      "end_seconds": 420,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott on offensive spacing: It is just about getting him enough space. Always want him aggressive, trust his play, but we like when he shoots it too.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott talks about the importance of spacing and reading the defense to keep Devin Booker effective.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jordan Ott",
+      "timestamp": "07:05",
+      "summary_phrase": "Jordan Ott on team identity and defensive habits",
+      "names_mentioned": [],
+      "excerpt": "We got to continue to build our defensive habits.",
+      "quote": "We got to continue to build our defensive habits. I think our rebounding has gotten better. I think that's all part of where we want to get to. We know it's a possession game, and we know we got to be better than where we have been defensively. I think they go, they're connected. I think overall we're trending in the right direction, but every night you got to bring it. Tomorrow night it'll be tested, this home stand will be tested. We got to continue to form our identity from our defense and rebounding.",
+      "text_blocks": [],
+      "start_seconds": 425,
+      "end_seconds": 462,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on team identity: We got to continue to build our defensive habits. We know it is a possession game, and we know we got to be better than where we have been defensively.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott emphasizes the need for the team to build a defensive identity and improve rebounding habits.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Jordan Ott",
+      "timestamp": "08:03",
+      "summary_phrase": "Jordan Ott on real-time team communication",
+      "names_mentioned": [],
+      "excerpt": "We talk about communicating, but we got to do it in real time.",
+      "quote": "We talk about communicating, but we got to do it in real time. Don't wait, handle it so we can fix it so it doesn't happen again.",
+      "text_blocks": [],
+      "start_seconds": 483,
+      "end_seconds": 493,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jordan Ott on communication: We talk about communicating, but we got to do it in real time. Don't wait, handle it so we can fix it so it doesn't happen again.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott stresses the necessity of real-time communication among players to prevent recurring mistakes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "BoiuDF8F424",
+  "url": "https://www.youtube.com/watch?v=BoiuDF8F424",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-31T07:27:32Z",
+  "duration_seconds": 501,
+  "processed_at": "2026-12-31T08:17:47Z",
+  "run_id": "2026-12-31-overnight",
+  "is_one_off": false
+}
