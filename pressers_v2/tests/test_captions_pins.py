@@ -70,6 +70,11 @@ THROTTLED = ("WARNING: The info failed to download: Unable to download video sub
 class CaptionFetchTests(unittest.TestCase):
     def setUp(self):
         mc._caption_cache.clear()
+        self.app = tempfile.TemporaryDirectory()           # saved YouTube visits don't leak between tests
+        self.addCleanup(self.app.cleanup)
+        env = mock.patch.dict(os.environ, {"NBA_PRESSER_APP_DIR": self.app.name})
+        env.start()
+        self.addCleanup(env.stop)
         self.waits = mock.patch.object(mc, "CAPTION_RETRY_WAITS", (0, 0))
         self.waits.start()
 
@@ -115,6 +120,7 @@ class CaptionFetchTests(unittest.TestCase):
         _, _, reason = self.fetch(FakeYtdlp(info(auto={"es": [{}], "pt": [{}]}), {}))
         self.assertEqual(reason, "the video has no English captions (tracks: es, pt)")
         # YouTube's "not a bot" refusal: one patient retry, then a clear stop
+        mc.forget_visit("J5unk3vEQmk")
         with mock.patch.object(mc.time, "sleep"), self.assertRaises(mc.YouTubeRefused):
             self.fetch(FakeYtdlp(None, {}))
         gone = subprocess.CompletedProcess([], 1, "", "ERROR: [youtube] J5unk3vEQmk: Video unavailable")

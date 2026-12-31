@@ -620,6 +620,10 @@ class YouTubeRefused(RuntimeError):
                          "(it asked to confirm you're not a bot). Try again later")
 
 
+# Set when a clip failed only because YouTube refused it (run_link then keeps it for another try).
+_REFUSED = {"hit": False}
+REFUSED_RETRY_MINS = (3, 10, 20, 30)     # waits between tries of refused clips: about an hour in all
+
 BOT_RETRY_WAIT = 30              # asking again at once only makes YouTube more suspicious
 
 
@@ -853,6 +857,81 @@ def _run_ytdlp_patiently(args: list, timeout: int = 180) -> subprocess.Completed
     return res
 
 
+# One visit per video. Opening a video on YouTube is the step it refuses
+# ("not a bot"), and it can say yes and then no a minute later. So a
+# successful visit is saved, and captions, Whisper's audio, the clip and any
+# other quote of the same video all work from it instead of asking again.
+VISIT_TTL_SECS = 4 * 3600        # YouTube's file addresses stop working after about 6 hours
+
+
+def _visit_path(video_id: str) -> Path:
+    return app_subdir("tmp") / f"visit-{re.sub(r'[^A-Za-z0-9_-]', '_', video_id)}.json"
+
+
+def saved_visit(video_id: str) -> Path | None:
+    """The file with YouTube's answer for this video, while it's still good."""
+    path = _visit_path(video_id)
+    try:
+        if 0 <= time.time() - path.stat().st_mtime < VISIT_TTL_SECS and path.stat().st_size > 2:
+            return path
+    except OSError:
+        return None
+    remove_file(path)
+    return None
+
+
+def save_visit(video_id: str, info: dict) -> Path:
+    # Without webpage_url yt-dlp reports a failed file instead of quietly
+    # opening the video page again (one more chance to be refused).
+    path = _visit_path(video_id)
+    tmp = path.with_suffix(f".{uuid.uuid4().hex[:6]}.tmp")
+    tmp.write_text(json.dumps({k: v for k, v in info.items() if k != "webpage_url"}), encoding="utf-8")
+    with_retry(os.replace, str(tmp), str(path))
+    return path
+
+
+def forget_visit(video_id: str) -> None:
+    path = _visit_path(video_id)
+    if path.exists():
+        remove_file(path)
+
+
+def visit_args(video_id: str) -> list:
+    """What to tell yt-dlp to work on: the saved visit, else the video page."""
+    path = saved_visit(video_id)
+    if path:
+        return ["--load-info-json", str(path)]
+    log_line("link-log.txt", f"asking YouTube again for {video_id}")
+    return ["--no-playlist", f"https://www.youtube.com/watch?v={video_id}"]
+
+
+def visit_video(video_id: str) -> tuple:
+    """(YouTube's description of the video, reason). Opens the video page
+    only when there's no saved visit. info is None when it can't be read;
+    raises YouTubeRefused on a "not a bot" answer."""
+    path = saved_visit(video_id)
+    if path:
+        try:
+            info = json.loads(path.read_text(encoding="utf-8"))
+            if isinstance(info, dict):
+                log_line("link-log.txt", f"reusing the saved YouTube visit for {video_id}")
+                return info, ""
+        except (OSError, ValueError):
+            pass
+        forget_visit(video_id)
+    res = _run_ytdlp_patiently(["--no-playlist", "--skip-download", "--no-progress", "-J",
+                                f"https://www.youtube.com/watch?v={video_id}"])
+    try:
+        info = json.loads(res.stdout or "")
+    except ValueError:
+        info = None
+    if not isinstance(info, dict):
+        return None, f"yt-dlp couldn't read the video (exit {res.returncode}): {ytdlp_problem(res.stderr) or 'no output'}"
+    save_visit(video_id, info)
+    log_line("link-log.txt", f"YouTube let us in for {video_id}")
+    return info, ""
+
+
 def ytdlp_problem(output: str) -> str:
     """The informative lines of a failed yt-dlp run: its errors and the
     "info failed to download" warning that carries the first error (yt-dlp
@@ -883,24 +962,17 @@ def fetch_caption_words(video_id: str, ffmpeg: str) -> tuple:
     ("" on success). Only successes are cached."""
     if video_id in _caption_cache:
         return _caption_cache[video_id]
-    url = f"https://www.youtube.com/watch?v={video_id}"
     with WorkDir("caps_") as work:
-        res = _run_ytdlp_patiently(["--no-playlist", "--skip-download", "--no-progress", "-J", url])
-        try:
-            info = json.loads(res.stdout or "")
-        except ValueError:
-            info = None
-        if not isinstance(info, dict):
-            return [], False, (f"yt-dlp couldn't read the video (exit {res.returncode}): "
-                               f"{ytdlp_problem(res.stderr) or 'no output'}")
+        info, why = visit_video(video_id)
+        if info is None:
+            return [], False, why
         tracks = caption_tracks(info)
         if not tracks:
             langs = sorted(set(info.get("subtitles") or {}) | set(info.get("automatic_captions") or {}))
             return [], False, ("the video has no English captions"
                                + (f" (tracks: {', '.join(langs[:8])}{'...' if len(langs) > 8 else ''})"
                                   if langs else " (no caption tracks at all)"))
-        info_path = work / "info.json"
-        info_path.write_text(json.dumps(info), encoding="utf-8")
+        info_path = saved_visit(video_id) or save_visit(video_id, info)
         problems = []
         for kind, lang in tracks[:CAPTION_TRACKS_TO_TRY]:
             for attempt, wait in enumerate((0,) + CAPTION_RETRY_WAITS):
@@ -964,14 +1036,21 @@ def whisper_words(video_id: str, start: float, end: float, ffmpeg: str,
     w0 = max(0.0, start - window)
     w1 = end + window
     with WorkDir("audio_") as work:
-        res = _run_ytdlp_patiently(["--no-playlist", "--no-progress", "--quiet", "--no-warnings",
-                          "-f", "bestaudio/best",
-                          "--download-sections", f"*{w0:.2f}-{w1:.2f}",
-                          "-x", "--audio-format", "m4a",
-                          "--ffmpeg-location", ffmpeg,
-                          "-o", str(work / "aud.%(ext)s"),
-                          f"https://www.youtube.com/watch?v={video_id}"], timeout=900)
-        audio = sorted(p for p in work.glob("aud.*") if p.suffix.lower() not in (".part", ".ytdl"))
+        for attempt in (1, 2):
+            reused = saved_visit(video_id) is not None
+            res = _run_ytdlp_patiently(["--no-progress", "--quiet", "--no-warnings",
+                              "-f", "bestaudio/best",
+                              "--download-sections", f"*{w0:.2f}-{w1:.2f}",
+                              "-x", "--audio-format", "m4a",
+                              "--ffmpeg-location", ffmpeg,
+                              "-o", str(work / "aud.%(ext)s"),
+                              *visit_args(video_id)], timeout=900)
+            audio = sorted(p for p in work.glob("aud.*") if p.suffix.lower() not in (".part", ".ytdl"))
+            if (res.returncode == 0 and audio) or not reused or attempt == 2:
+                break
+            forget_visit(video_id)               # the saved addresses no longer work: open the video once more
+            for leftover in work.glob("aud.*"):
+                remove_file(leftover)
         if res.returncode != 0 or not audio:
             raise LowConfidence(f"the audio download for Whisper failed: "
                                 f"{tail(res.stderr or res.stdout) or 'no file'}")
@@ -1266,9 +1345,8 @@ def download_section(clip: dict, dl_start: float, dl_end: float, work: Path, ffm
     """The quote's slice of the video, best quality up to 1080p. A failed or
     hung try is repeated once (YouTube and ffmpeg fail now and then and work
     a few seconds later)."""
-    url = f"https://www.youtube.com/watch?v={clip['video_id']}"
     cmd = ytdlp_cmd() + [
-        "--no-playlist", "--no-progress", "--quiet", "--no-warnings",
+        "--no-progress", "--quiet", "--no-warnings",
         "-f", "bv*[height<=1080]+ba/b[height<=1080]/b",
         "-S", "res:1080,fps",
         "--download-sections", f"*{dl_start:.2f}-{dl_end:.2f}",
@@ -1276,13 +1354,12 @@ def download_section(clip: dict, dl_start: float, dl_end: float, work: Path, ffm
         "--merge-output-format", "mp4",
         "--ffmpeg-location", ffmpeg,
         "-o", str(work / "src.%(ext)s"),
-        url,
     ]
     why = ""
     for attempt in (1, 2):
         try:
-            res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace",
-                                 timeout=DOWNLOAD_TIMEOUT_SECS)
+            res = subprocess.run(cmd + visit_args(clip["video_id"]), capture_output=True, text=True,
+                                 encoding="utf-8", errors="replace", timeout=DOWNLOAD_TIMEOUT_SECS)
             files = sorted(p for p in work.glob("src.*") if p.suffix.lower() not in (".part", ".ytdl"))
             if res.returncode == 0 and files:
                 return files[0]
@@ -1293,6 +1370,7 @@ def download_section(clip: dict, dl_start: float, dl_end: float, work: Path, ffm
             log_line("link-log.txt", f"download failed for {clip['video_id']}, trying once more: {why[:300]}")
             for leftover in work.glob("src.*"):
                 remove_file(leftover)
+            forget_visit(clip["video_id"])       # its addresses may have expired: the second try asks afresh
             refused = is_bot_check(why)
             if refused:
                 say(f"    YouTube refused the download; trying once more in {BOT_RETRY_WAIT}s")
@@ -1606,6 +1684,8 @@ def send_to_slack(clip: dict, out_root: Path, formats: list, video_id: str, secs
         except LowConfidence as e:
             raise SlackSendError(f"couldn't cut the Slack copy: {e}")
         except Exception as e:
+            if isinstance(e, YouTubeRefused):
+                _REFUSED["hit"] = True
             raise SlackSendError(f"couldn't make the Slack copy: {str(e).rstrip('.')}")
         return _send_files(files, video_id, secs, rank, post, upload)
 
@@ -1963,28 +2043,92 @@ def run_link(url: str) -> int:
     try:
         with LockBeat():
             refresh_ytdlp()
-            rc = run_clip_job(video_id, secs, rank, slack)
-            while True:
-                nxt = next_queued_link()
-                if nxt is None:
-                    release_lock()
-                    if queue_has_links() and take_lock():     # a click landed as we finished
-                        continue
-                    break
-                say("\n" + "=" * 60)
-                say("Next in line")
-                try:
-                    v2, s2, r2, sl2 = parse_clip_link_opts(nxt)
-                except (BadLink, NewerLink) as e:
-                    log_line("link-log.txt", f"queued link refused: {e}")
-                    say(f"[X] Skipped a queued link that this version can't read ({e}).")
-                    rc = rc or 1
-                    continue
-                say(f"Quote {r2} of video {v2} at {s2 // 60}:{s2 % 60:02d}")
-                rc = run_clip_job(v2, s2, r2, sl2) or rc
+            rc = work_through_line(url)
     finally:
         release_lock()
     return link_close(rc)
+
+
+def _run_line_link(url: str) -> tuple:
+    """Make (and send) one clip of the line. (exit code, refused by YouTube)."""
+    try:
+        video_id, secs, rank, slack = parse_clip_link_opts(url)
+    except (BadLink, NewerLink) as e:
+        log_line("link-log.txt", f"queued link refused: {e}")
+        say(f"[X] Skipped a queued link that this version can't read ({e}).")
+        return 1, False
+    _REFUSED["hit"] = False
+    say(f"Quote {rank} of video {video_id} at {secs // 60}:{secs % 60:02d}")
+    rc = run_clip_job(video_id, secs, rank, slack)
+    return rc, bool(rc and _REFUSED["hit"])
+
+
+def work_through_line(url: str) -> int:
+    """The clicked clip, then every click that lined up meanwhile. Clips that
+    YouTube refused are kept and tried again after a few minutes (new clicks
+    still go first; one success means YouTube is letting us in, so the kept
+    ones go right after it). Ends with the lock released."""
+    rc, held, step, due = 0, [], 0, 0.0
+
+    def run(link: str) -> bool:
+        """True unless YouTube refused it."""
+        nonlocal rc
+        code, refused = _run_line_link(link)
+        if not refused:
+            rc = rc or code
+        return not refused
+
+    def hold(link: str) -> None:
+        nonlocal due
+        if not held:
+            due = time.time() + REFUSED_RETRY_MINS[step] * 60
+        held.append(link)
+        say(f"\nYouTube refused this one, so it's kept for another try at "
+            f"{time.strftime('%H:%M', time.localtime(due))}.")
+        say("Leave this window open. You can keep clicking other clips.")
+        log_line("link-log.txt", f"kept for another try: {link[:200]!r}")
+
+    nxt = url
+    while True:
+        if nxt is not None:
+            if nxt in held:                       # clicked again: one copy is enough
+                held.remove(nxt)
+            if run(nxt):
+                due = 0.0                         # YouTube is letting us in: the kept ones go now
+            else:
+                hold(nxt)
+        nxt = next_queued_link()
+        if nxt is not None:
+            say("\n" + "=" * 60)
+            say("Next in line")
+            continue
+        if not held:
+            step = 0
+            release_lock()
+            if queue_has_links() and take_lock():     # a click landed as we finished
+                continue
+            return rc
+        if time.time() < due:
+            time.sleep(2)
+            continue
+        say("\n" + "=" * 60)
+        say(f"Trying YouTube again ({len(held)} clip(s) kept)")
+        while held and run(held[0]):
+            held.pop(0)
+        if not held:
+            continue
+        step += 1                                 # refused again: don't ask for the others now
+        if step < len(REFUSED_RETRY_MINS):
+            due = time.time() + REFUSED_RETRY_MINS[step] * 60
+            say(f"\nStill refused. Next try at {time.strftime('%H:%M', time.localtime(due))}. Leave this window open.")
+            continue
+        rc, step = rc or 1, 0
+        say("\n[X] YouTube kept refusing for about an hour, so these were not made:")
+        for link in held:
+            video_id, secs, _, _ = parse_clip_link_opts(link)
+            say(f"  - https://www.youtube.com/watch?v={video_id}&t={secs}s")
+            log_line("link-log.txt", f"gave up, YouTube kept refusing: {link[:200]!r}")
+        held.clear()
 
 
 def queue_and_close(url: str) -> int:
@@ -2008,6 +2152,7 @@ def queue_and_close(url: str) -> int:
 
 def run_clip_job(video_id: str, secs: int, rank: int, slack: bool) -> int:
     """Make one quote's clips (and send them to Slack when asked). 0 = fine."""
+    _REFUSED["hit"] = False
     settings = load_settings()
     out_root = Path(os.path.expanduser(settings.get("out_dir") or str(default_out_dir())))
     housekeeping(out_root, keep_days(settings))
@@ -2119,6 +2264,8 @@ def render_all(todo: list, out_root: Path, formats: list, ffmpeg: str, pad: floa
             low_conf.append((label, str(e)))
             continue
         except Exception as e:
+            if isinstance(e, YouTubeRefused):
+                _REFUSED["hit"] = True
             say(f"    FAILED: {e}")
             log_line("link-log.txt", f"clip failed {clip.get('video_id')} {clip.get('start_seconds')}s: {str(e)[:300]}")
             failures.append((label, str(e)))

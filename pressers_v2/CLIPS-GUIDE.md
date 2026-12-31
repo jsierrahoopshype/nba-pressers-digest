@@ -73,5 +73,6 @@ On Google Drive, deleted clips go to the Drive trash, which keeps them for up to
 
 - **Clip it does nothing** or the browser can't open it: run the installer again (it registers the link), then reload the digest.
 - **Skipped (low confidence)**: the quote couldn't be found precisely in the video, so it wasn't cut. Pick a different quote.
-- **Failed** or "YouTube refused the download": run the installer again (it repairs the setup), then try again.
+- **"YouTube refused this one"**: nothing to do. Leave the window open: it tries again by itself for about an hour (after 3, 10, 20 and 30 minutes) and sends the clip as soon as YouTube allows it. Closing the window cancels it.
+- **Failed** for another reason: run the installer again (it repairs the setup), then try again.
 - On a Mac, if it asks to access Documents, Desktop or a cloud folder, click **Allow**.
