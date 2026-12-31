@@ -1,0 +1,195 @@
+{
+  "video_title": "Mitch Johnson on Focusing on One Game at a Time",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:48",
+      "summary_phrase": "Mitch Johnson on the importance of patience during team changes",
+      "names_mentioned": [
+        "Naz Reid"
+      ],
+      "excerpt": "Continuity is almost always a positive in this league. And so when there's change, I think at times we don't give the proper patience to allow something to grow.",
+      "quote": "Continuity is almost always a positive in this league. And so when there's change, I think at times we don't give the proper patience to allow something to grow, to mesh, to whatever the word is. And Charlotte had some changes and some changes from some pretty big pieces in terms of the last few years. And so when you bring in someone like a Naz Reid who can be a very unique, multi-faceted player for you, when you bring in some of the other players that they've brought in, it's going to change whether it's maybe how Coach Lee and his staff implement things or the same things they've been running and bringing an identity, but it may produce different looks based on the personnel.",
+      "verbatim_original_language": "",
+      "start_seconds": 108,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the challenge of integrating new rosters: Continuity is a positive, but when there is change, we often do not give teams the proper patience to allow something to grow and mesh.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Naz Reid"
+        ],
+        "teams": [
+          "SAS",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the challenges of team continuity and integrating new players like Naz Reid into the Charlotte roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "04:13",
+      "summary_phrase": "Mitch Johnson on the difficulty of developing young point guards",
+      "names_mentioned": [
+        "Chris Anderson"
+      ],
+      "excerpt": "The hardest thing in this league is to play with the basketball and you're going to make decisions.",
+      "quote": "I think the one thing that's probably harder now for a quote-unquote point guard more than ever is the guy that's just on the court to get guys shots and pass the ball doesn't really exist quite as often. So the mixing and the balancing is quite difficult. You got to be aggressive for yourself, well, don't forget Bobby, he's running hard over there on the lane. Hey, don't forget Roddy, he's rolling hard. Hey, Dave is playing defense, he hasn't touched the ball. It is constantly trying to mix, balance, what's the time, score, circumstance, what your coach wants. So for those young people who are constantly making decisions at high volume and then we want them to be so efficient and so accurate in those decisions, there's nothing like time. There's nothing like pattern recognition.",
+      "verbatim_original_language": "",
+      "start_seconds": 253,
+      "end_seconds": 306,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on the evolution of the point guard position: The guy who is just on the court to get others shots and pass the ball does not really exist quite as often anymore. The balancing act for young players is difficult.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains the difficulties young point guards face in balancing individual aggression with team play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "06:14",
+      "summary_phrase": "Mitch Johnson on the physical play of Victor Wembanyama",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "He's been physical, he's done a good job at times switching on defense and keeping the basketball in front of him.",
+      "quote": "He's played well against us so we can start there. We don't have to look too hard through the tape. He's been physical, he's done a good job at times switching on defense and keeping the basketball in front of him. He does, as you alluded to, have a great motor, does a phenomenal job on the offensive boards, goes without saying. And he's had success against us, so we need to do a better job of game planning and then some execution in real time.",
+      "verbatim_original_language": "",
+      "start_seconds": 374,
+      "end_seconds": 407,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on preparing to face Victor Wembanyama: He has played well against us and has a great motor. We need to do a better job of game planning and execution in real time.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on Victor Wembanyama's physical play and success against the Spurs in previous matchups.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "06:50",
+      "summary_phrase": "Mitch Johnson on the development of Dylan Harper",
+      "names_mentioned": [
+        "Dylan Harper"
+      ],
+      "excerpt": "And kind of one of those sayings sometimes where it can all be true.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "It's not very often that you have a top pick who can come in as a rookie and play valuable minutes in the finals and that's what you guys had with Dylan Harper last year. We have a few young players that are beyond their years, whether that's talent, whether that's pedigree, whether that's their perspective, from my opinion. And it can be difficult at times in terms of the standard that you hold them to, because they are that good, they are that capable. They have shown you already what they are potentially achieving consistently. And then you take a step back and you say this guy has played less than 100 games or he's this age years old or whatever it may be and you say is that fair?"
+        },
+        {
+          "speaker": "Mitch Johnson",
+          "text": "And kind of one of those sayings sometimes where it can all be true."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Mitch Johnson"
+      ],
+      "reporter_split": true,
+      "start_seconds": 410,
+      "end_seconds": 466,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on the high expectations for young stars like Dylan Harper: It can be difficult to hold them to a high standard because they are that capable, but you have to remember they have played less than 100 games.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan Harper"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the high standards and development expectations placed on young players like Dylan Harper.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "08:08",
+      "summary_phrase": "Mitch Johnson on the legacy of George Gervin",
+      "names_mentioned": [
+        "George Gervin"
+      ],
+      "excerpt": "Ice has been a staple of our organization, our city for decades, still is.",
+      "quote": "Ice has been a staple of our organization, our city for decades, still is. You drive around the city and you see his name attached to our community, not just with basketball. So he's been a forefront figure in our city now for a long, long time. Obviously one of the premier scorers this game's ever seen. I just always remember obviously seeing the the finger roll and the highlights of him scoring look like effortlessly. He's one of those guys, you know, I get a lot of stories from my dad about, I wasn't old enough to watch him play live, but just really cool to see, you know, we talk quite a bit rightfully so about our alumni and the people that used to play. And a lot of times Tim, Tony and Manu, rightfully so get a lot of discussion regarding that, but Ice is really the original.",
+      "verbatim_original_language": "",
+      "start_seconds": 488,
+      "end_seconds": 546,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Mitch Johnson on Spurs legend George Gervin: We talk a lot about Tim, Tony and Manu, but Ice is really the original. He has been a staple of our organization and city for decades.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "George Gervin"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson pays tribute to George Gervin as a foundational figure and legendary scorer for the San Antonio Spurs organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "Ydc9buggB8c",
+  "url": "https://www.youtube.com/watch?v=Ydc9buggB8c",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-31T17:16:36Z",
+  "duration_seconds": 625,
+  "processed_at": "2026-12-31T20:18:41Z",
+  "run_id": "2026-12-31T2017Z-20utc",
+  "is_one_off": false
+}

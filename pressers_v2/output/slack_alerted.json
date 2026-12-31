@@ -409,12 +409,6 @@
    "run_id": "2026-12-22T1417Z-14utc",
    "slot_date": "2026-12-22"
   },
-  "9UF_p41gNeg": {
-   "at": "2026-12-17T19:00:16Z",
-   "quote": "we need to get off to good starts everybody just being on one accord and playing the game playing hard and playing smart and playing together i think it s that simple we ve had some bad starts and i t",
-   "run_id": "2026-12-17T1859Z-14utc",
-   "slot_date": "2026-12-17"
-  },
   "9ZVrody0Gys": {
    "at": "2026-12-30T09:11:53Z",
    "quote": "it felt great i spoke on it a few weeks ago and that was that i think the hardest part was not being out with an injury or something that would be limiting me from being able to play in the game but t",
@@ -482,12 +476,6 @@
    "run_id": "2026-12-20-overnight",
    "slot_date": "2026-12-20"
   },
-  "BPqyEE7kENc": {
-   "at": "2026-12-17T14:30:35Z",
-   "quote": "rival nba executives expect that this will end in a trade outcome with anthony davis and the washington wizards there are no active extension conversations going on right now there is not expected to ",
-   "run_id": "2026-12-17-overnight",
-   "slot_date": "2026-12-17"
-  },
   "BSRyTOsv8pk": {
    "at": "2026-12-19T23:01:41Z",
    "quote": "i think just understanding what we want to do and the other team obviously wants to do the opposite so we got to beat them in that sense they did a great job trapping cooper flagg and stuff and we got",
@@ -505,12 +493,6 @@
    "quote": "a confident offense being aggressive assertive committing to his shots shot the three really well in golden state denver he played made quick decisions took people in straight line drives played confi",
    "run_id": "2026-12-30T2018Z-20utc",
    "slot_date": "2026-12-30"
-  },
-  "BXrmDP_GENI": {
-   "at": "2026-12-17T14:30:35Z",
-   "quote": "the denver nuggets are trading aaron gordon zeke nnaji a 2031 first round pick and a 2032 second round pick to the clippers for rui hachimura derrick jones jr and chris dunn",
-   "run_id": "2026-12-17-overnight",
-   "slot_date": "2026-12-17"
   },
   "Bbqio5Ugg-E": {
    "at": "2026-12-21T09:08:38Z",
@@ -1058,12 +1040,6 @@
    "run_id": "2026-12-28-overnight",
    "slot_date": "2026-12-28"
   },
-  "Nh1mnudBB74": {
-   "at": "2026-12-17T14:30:35Z",
-   "quote": "what a weird feeling this is the denver nuggets officially end the mr nugget era here in denver as aaron gordon is headed to the clippers along with zeke nnaji a first round pick that was acquired fro",
-   "run_id": "2026-12-17-overnight",
-   "slot_date": "2026-12-17"
-  },
   "Nhp_2UaHtns": {
    "at": "2026-12-28T09:12:28Z",
    "quote": "i think just everybody is staying ready and being aggressive as they can not forcing tough shots and giving what defense gives us i think that s the main thing and just be aggressive take advantage of",
@@ -1136,12 +1112,6 @@
    "quote": "i think just obviously didn t play to our standard in a lot of facets tonight give brooklyn a lot of credit they came out and really tried to establish physicality and playing really really hard and i",
    "run_id": "2026-12-24-overnight",
    "slot_date": "2026-12-24"
-  },
-  "QEPDvGqY2-g": {
-   "at": "2026-12-17T14:30:35Z",
-   "quote": "aaron gordon right now has not outplayed his contract he basically has a minus 17 million he is basically playing as a 15 million player and i think that is going to be an interesting thing to watch a",
-   "run_id": "2026-12-17-overnight",
-   "slot_date": "2026-12-17"
   },
   "QIAyi_6xPNQ": {
    "at": "2026-12-30T09:11:53Z",
@@ -2691,5 +2661,83 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {}
+ "pending": {
+  "-apTeGGBM9U": {
+   "channel": "Oklahoma City Thunder",
+   "clip_count": 12,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2026-12-31T20:19:03Z",
+   "run_id": "2026-12-31T2017Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-31",
+   "speaker": "Bennett Stirtz",
+   "title": "Shootaround Media Availability with Bennett Stirtz | December 31, 2026 | OKC Thunder",
+   "top_quote": "The togetherness on the defensive side, I think that's really what's honestly getting us good shots on offense. It's just us sticking together. Even when the other team's going on runs, we still have short-term memory and can get on and get good shots on the other end.",
+   "video_id": "-apTeGGBM9U"
+  },
+  "DN1UyDAek20": {
+   "channel": "The Philadelphia Inquirer",
+   "clip_count": 16,
+   "content_type": "oneoff",
+   "date": "2026-12-29",
+   "is_one_off": true,
+   "queued_at": "2026-12-31T20:19:03Z",
+   "run_id": "2026-12-31T2017Z-20utc",
+   "run_slot": "20utc",
+   "slot_date": "2026-12-31",
+   "speaker": "Chris Hine",
+   "title": "What New Year’s resolutions should LeBron James, Embiid and the 76ers take to heart entering 2027?",
+   "top_quote": "It was a good thing for both of us to be in LA for that Lakers game because it felt like old territory for him to cover. It is not the first time he is playing in Cleveland since he left, right? And so that one felt a little different than I think this Lakers game felt in terms of the impact and what it meant for LeBron to come back here. The first game back in Crypto.com Arena, I still call it Staples Center, but Crypto.com Arena since his Lakers tenure and all the debate around what his legacy ultimately meant to the Lakers, how fans felt about him, how he felt about the fans, all of that was on display. And I think ultimately at the end of the day, the fans were appreciative more than those that maybe let out a few boos, because at the end of the day, he hung a banner in that arena and that will be his legacy.",
+   "video_id": "DN1UyDAek20"
+  },
+  "VLA1S1QVCAA": {
+   "channel": "32 Bowties with Ernie Johnson Jr.",
+   "clip_count": 7,
+   "content_type": "oneoff",
+   "date": "2026-12-31",
+   "is_one_off": true,
+   "queued_at": "2026-12-31T20:19:03Z",
+   "run_id": "2026-12-31T2017Z-20utc",
+   "run_slot": "20utc",
+   "slot_date": "2026-12-31",
+   "speaker": "Duncan Robinson",
+   "title": "Duncan Robinson Opens Up To Ernie Johnson About Losing His Brother Eli and Honoring His Legacy",
+   "top_quote": "In many ways, I'm a very private person and there's an aspect of my life that is incredibly public. That's what I do. It's a great privilege to be a professional basketball player, but there are challenges that come with that in terms of naturally exposing yourself to the public's opinion of your play. I've always valued privacy, particularly with my personal life, maintaining privacy.",
+   "video_id": "VLA1S1QVCAA"
+  },
+  "Ydc9buggB8c": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2026-12-31T20:19:03Z",
+   "run_id": "2026-12-31T2017Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-31",
+   "speaker": "Mitch Johnson",
+   "title": "Mitch Johnson on Focusing on One Game at a Time",
+   "top_quote": "Continuity is almost always a positive in this league. And so when there's change, I think at times we don't give the proper patience to allow something to grow, to mesh, to whatever the word is. And Charlotte had some changes and some changes from some pretty big pieces in terms of the last few years. And so when you bring in someone like a Naz Reid who can be a very unique, multi-faceted player for you, when you bring in some of the other players that they've brought in, it's going to change whether it's maybe how Coach Lee and his staff implement things or the same things they've been running and bringing an identity, but it may produce different looks based on the personnel.",
+   "video_id": "Ydc9buggB8c"
+  },
+  "l0fWDRVlNYQ": {
+   "channel": "The Dawg Talk Podcast",
+   "clip_count": 13,
+   "content_type": "oneoff",
+   "date": "2026-12-30",
+   "is_one_off": true,
+   "queued_at": "2026-12-31T20:19:03Z",
+   "run_id": "2026-12-31T2017Z-20utc",
+   "run_slot": "20utc",
+   "slot_date": "2026-12-31",
+   "speaker": "Labaron Philon",
+   "title": "The LeBron of Mobile?! Labaron Philon, Jr. Talks Sixers Stories & Alabama! | Dawg Talk EP. 65",
+   "top_quote": "They thought we were throwing the game because of the Hawks. We made that up because Justin, when he was shooting, we were going to start flapping. Everybody just started flapping. But when we went to Atlanta, I guess they thought we were doing like the bird, like, Hawk against the Eagle, huh? When they score their free throw and they call that timeout, you look around the arena, everybody. We had the whole arena doing that. Oh, they were trolling.",
+   "video_id": "l0fWDRVlNYQ"
+  }
+ }
 }
