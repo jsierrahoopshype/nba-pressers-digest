@@ -12,6 +12,12 @@
    "run_id": "2026-12-23T2018Z-20utc",
    "slot_date": "2026-12-23"
   },
+  "-apTeGGBM9U": {
+   "at": "2026-12-31T20:19:03Z",
+   "quote": "the togetherness on the defensive side i think that s really what s honestly getting us good shots on offense it s just us sticking together even when the other team s going on runs we still have shor",
+   "run_id": "2026-12-31T2017Z-20utc",
+   "slot_date": "2026-12-31"
+  },
   "-d5YHyh8u4k": {
    "at": "2026-12-18T13:59:50Z",
    "quote": "i knew jj would be here i knew he would be an nba player and i knew he would do something special with his life because he was the most giving person he was the first person i ever been around outside",
@@ -596,6 +602,12 @@
    "quote": "you got to communicate early you got to be a little bit more physical at the point of the screen there is going to be times that you are going to have glitches there is going to be times that the guy ",
    "run_id": "2026-12-22-overnight",
    "slot_date": "2026-12-22"
+  },
+  "DN1UyDAek20": {
+   "at": "2026-12-31T20:19:03Z",
+   "quote": "it was a good thing for both of us to be in la for that lakers game because it felt like old territory for him to cover it is not the first time he is playing in cleveland since he left right and so t",
+   "run_id": "2026-12-31T2017Z-20utc",
+   "slot_date": "2026-12-31"
   },
   "DZgy5y1MjJ0": {
    "at": "2026-12-29T09:20:19Z",
@@ -1323,6 +1335,12 @@
    "run_id": "2026-12-18-overnight",
    "slot_date": "2026-12-18"
   },
+  "VLA1S1QVCAA": {
+   "at": "2026-12-31T20:19:03Z",
+   "quote": "in many ways i m a very private person and there s an aspect of my life that is incredibly public that s what i do it s a great privilege to be a professional basketball player but there are challenge",
+   "run_id": "2026-12-31T2017Z-20utc",
+   "slot_date": "2026-12-31"
+  },
   "V_LRnWn01Dw": {
    "at": "2026-12-19T09:54:29Z",
    "quote": "i thought there were some possessions early in the game where we were off the body at the point of attack and they were able to make a few off the dribble threes then i felt like that s a really good ",
@@ -1449,6 +1467,12 @@
    "quote": "when you look at our bench and then you see d live and pj and kai and larry and those guys you are just like man we have a good team sitting over here that s a pretty good expansion team you start wit",
    "run_id": "2026-12-20-overnight",
    "slot_date": "2026-12-20"
+  },
+  "Ydc9buggB8c": {
+   "at": "2026-12-31T20:19:03Z",
+   "quote": "continuity is almost always a positive in this league and so when there s change i think at times we don t give the proper patience to allow something to grow to mesh to whatever the word is and charl",
+   "run_id": "2026-12-31T2017Z-20utc",
+   "slot_date": "2026-12-31"
   },
   "YjYQBrg7Gc0": {
    "at": "2026-12-21T16:59:29Z",
@@ -2028,6 +2052,12 @@
    "quote": "pretty much we just lack of execution probably could have made some better plays i know i missed a couple shots down the stretch so definitely on me",
    "run_id": "2026-12-22-overnight",
    "slot_date": "2026-12-22"
+  },
+  "l0fWDRVlNYQ": {
+   "at": "2026-12-31T20:19:03Z",
+   "quote": "they thought we were throwing the game because of the hawks we made that up because justin when he was shooting we were going to start flapping everybody just started flapping but when we went to atla",
+   "run_id": "2026-12-31T2017Z-20utc",
+   "slot_date": "2026-12-31"
   },
   "l4DKB00LiR4": {
    "at": "2026-12-19T09:54:29Z",
@@ -2661,83 +2691,5 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {
-  "-apTeGGBM9U": {
-   "channel": "Oklahoma City Thunder",
-   "clip_count": 12,
-   "content_type": "presser",
-   "date": "2026-12-31",
-   "is_one_off": false,
-   "queued_at": "2026-12-31T20:19:03Z",
-   "run_id": "2026-12-31T2017Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-31",
-   "speaker": "Bennett Stirtz",
-   "title": "Shootaround Media Availability with Bennett Stirtz | December 31, 2026 | OKC Thunder",
-   "top_quote": "The togetherness on the defensive side, I think that's really what's honestly getting us good shots on offense. It's just us sticking together. Even when the other team's going on runs, we still have short-term memory and can get on and get good shots on the other end.",
-   "video_id": "-apTeGGBM9U"
-  },
-  "DN1UyDAek20": {
-   "channel": "The Philadelphia Inquirer",
-   "clip_count": 16,
-   "content_type": "oneoff",
-   "date": "2026-12-29",
-   "is_one_off": true,
-   "queued_at": "2026-12-31T20:19:03Z",
-   "run_id": "2026-12-31T2017Z-20utc",
-   "run_slot": "20utc",
-   "slot_date": "2026-12-31",
-   "speaker": "Chris Hine",
-   "title": "What New Year’s resolutions should LeBron James, Embiid and the 76ers take to heart entering 2027?",
-   "top_quote": "It was a good thing for both of us to be in LA for that Lakers game because it felt like old territory for him to cover. It is not the first time he is playing in Cleveland since he left, right? And so that one felt a little different than I think this Lakers game felt in terms of the impact and what it meant for LeBron to come back here. The first game back in Crypto.com Arena, I still call it Staples Center, but Crypto.com Arena since his Lakers tenure and all the debate around what his legacy ultimately meant to the Lakers, how fans felt about him, how he felt about the fans, all of that was on display. And I think ultimately at the end of the day, the fans were appreciative more than those that maybe let out a few boos, because at the end of the day, he hung a banner in that arena and that will be his legacy.",
-   "video_id": "DN1UyDAek20"
-  },
-  "VLA1S1QVCAA": {
-   "channel": "32 Bowties with Ernie Johnson Jr.",
-   "clip_count": 7,
-   "content_type": "oneoff",
-   "date": "2026-12-31",
-   "is_one_off": true,
-   "queued_at": "2026-12-31T20:19:03Z",
-   "run_id": "2026-12-31T2017Z-20utc",
-   "run_slot": "20utc",
-   "slot_date": "2026-12-31",
-   "speaker": "Duncan Robinson",
-   "title": "Duncan Robinson Opens Up To Ernie Johnson About Losing His Brother Eli and Honoring His Legacy",
-   "top_quote": "In many ways, I'm a very private person and there's an aspect of my life that is incredibly public. That's what I do. It's a great privilege to be a professional basketball player, but there are challenges that come with that in terms of naturally exposing yourself to the public's opinion of your play. I've always valued privacy, particularly with my personal life, maintaining privacy.",
-   "video_id": "VLA1S1QVCAA"
-  },
-  "Ydc9buggB8c": {
-   "channel": "San Antonio Spurs",
-   "clip_count": 5,
-   "content_type": "presser",
-   "date": "2026-12-31",
-   "is_one_off": false,
-   "queued_at": "2026-12-31T20:19:03Z",
-   "run_id": "2026-12-31T2017Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-31",
-   "speaker": "Mitch Johnson",
-   "title": "Mitch Johnson on Focusing on One Game at a Time",
-   "top_quote": "Continuity is almost always a positive in this league. And so when there's change, I think at times we don't give the proper patience to allow something to grow, to mesh, to whatever the word is. And Charlotte had some changes and some changes from some pretty big pieces in terms of the last few years. And so when you bring in someone like a Naz Reid who can be a very unique, multi-faceted player for you, when you bring in some of the other players that they've brought in, it's going to change whether it's maybe how Coach Lee and his staff implement things or the same things they've been running and bringing an identity, but it may produce different looks based on the personnel.",
-   "video_id": "Ydc9buggB8c"
-  },
-  "l0fWDRVlNYQ": {
-   "channel": "The Dawg Talk Podcast",
-   "clip_count": 13,
-   "content_type": "oneoff",
-   "date": "2026-12-30",
-   "is_one_off": true,
-   "queued_at": "2026-12-31T20:19:03Z",
-   "run_id": "2026-12-31T2017Z-20utc",
-   "run_slot": "20utc",
-   "slot_date": "2026-12-31",
-   "speaker": "Labaron Philon",
-   "title": "The LeBron of Mobile?! Labaron Philon, Jr. Talks Sixers Stories & Alabama! | Dawg Talk EP. 65",
-   "top_quote": "They thought we were throwing the game because of the Hawks. We made that up because Justin, when he was shooting, we were going to start flapping. Everybody just started flapping. But when we went to Atlanta, I guess they thought we were doing like the bird, like, Hawk against the Eagle, huh? When they score their free throw and they call that timeout, you look around the arena, everybody. We had the whole arena doing that. Oh, they were trolling.",
-   "video_id": "l0fWDRVlNYQ"
-  }
- }
+ "pending": {}
 }
