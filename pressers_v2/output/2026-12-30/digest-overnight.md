@@ -1,5 +1,7 @@
 # NBA Pressers — 2026-12-30
 
+[Podcasts & shows](podcasts-overnight.md)
+
 # Best of the best
 
 **1. Coach Adelman — "he's out for tomorrow, but obviously it's not anything too serious, which is good news" — Derek Jones is out for tomorrow's game** [00:00](https://www.youtube.com/watch?v=YF2wEyiYpFg&t=0s)
