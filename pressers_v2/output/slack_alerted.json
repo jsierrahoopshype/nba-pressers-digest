@@ -378,6 +378,12 @@
    "run_id": "2026-12-21-overnight",
    "slot_date": "2026-12-21"
   },
+  "8nqoUe5N-VI": {
+   "at": "2026-12-31T14:18:29Z",
+   "quote": "rebounding big factor obviously rj barrett getting what he wanted which is disappointing and their switching cross matching bothered us for stretches particularly in the second third quarters",
+   "run_id": "2026-12-31T1417Z-14utc",
+   "slot_date": "2026-12-31"
+  },
   "8qQtma-2p0g": {
    "at": "2026-12-24T09:17:10Z",
    "quote": "i can t fault effort man i thought tonight we gave effort after coming off that orlando game because we were stuck in mud there and we competed tonight when you miss guys like leaky and keegan who has",
@@ -2685,22 +2691,5 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {
-  "8nqoUe5N-VI": {
-   "channel": "Washington Wizards",
-   "clip_count": 5,
-   "content_type": "presser",
-   "date": "2026-12-31",
-   "is_one_off": false,
-   "queued_at": "2026-12-31T14:18:29Z",
-   "run_id": "2026-12-31T1417Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-31",
-   "speaker": "Adam Caporn",
-   "title": "Media Availability: Interim Head Coach Adam Caporn",
-   "top_quote": "Rebounding big factor, obviously RJ Barrett getting what he wanted, which is disappointing. And their switching cross-matching bothered us for stretches, particularly in the second, third quarters.",
-   "video_id": "8nqoUe5N-VI"
-  }
- }
+ "pending": {}
 }
