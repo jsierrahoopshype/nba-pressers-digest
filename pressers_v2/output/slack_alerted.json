@@ -670,6 +670,12 @@
    "run_id": "2026-12-21-overnight",
    "slot_date": "2026-12-21"
   },
+  "FKUGbn-dico": {
+   "at": "2026-12-31T10:26:02Z",
+   "quote": "the golden state recruitment of kevin durant actually saved michael jordan s goat argument against lebron james i also believe that golden state s recruitment of kevin durant is the reason lebron jame",
+   "run_id": "2026-12-31-overnight",
+   "slot_date": "2026-12-31"
+  },
   "FWhYIWTaMbY": {
    "at": "2026-12-26T09:10:04Z",
    "quote": "it was a surreal feeling seeing anyone who put their blood sweat and tears into this game and the magnitude of the game and how big the game was just seeing him fight each and every day from rehab fro",
@@ -1269,6 +1275,12 @@
    "run_id": "2026-12-20T2332Z-20utc",
    "slot_date": "2026-12-20"
   },
+  "TkBH1u6BKf0": {
+   "at": "2026-12-31T10:26:02Z",
+   "quote": "take me back in time luka traded out of dallas anthony davis a part of that trade nobody talks about he gets traded to the wizards he is at the wizards he is going to get traded out of the wizards is ",
+   "run_id": "2026-12-31-overnight",
+   "slot_date": "2026-12-31"
+  },
   "TnstLShBgyA": {
    "at": "2026-12-31T09:09:20Z",
    "quote": "i think the third quarter we came out with intent with purpose we talked about it a little bit at halftime 34 points in the second quarter we thought was just too many i was happy to see the guys resp",
@@ -1358,6 +1370,12 @@
    "quote": "this is the first time that the wolves are hosting christmas day what does it mean for an organization to have this game at home i think it s great it s great for the fans kesty and i were joking abou",
    "run_id": "2026-12-26-overnight",
    "slot_date": "2026-12-26"
+  },
+  "WD1Hj1ydiIs": {
+   "at": "2026-12-31T10:26:02Z",
+   "quote": "this only happens if he gets traded again and waived is if he ends up back in golden state i think everybody wants to see him back in golden state he gets to play with steph anthony davis them sell ou",
+   "run_id": "2026-12-31-overnight",
+   "slot_date": "2026-12-31"
   },
   "WHsoBMeZYQY": {
    "at": "2026-12-20T09:08:13Z",
@@ -2522,6 +2540,12 @@
    "run_id": "2026-12-19-overnight",
    "slot_date": "2026-12-19"
   },
+  "xBJ3Rhu--7U": {
+   "at": "2026-12-31T10:26:02Z",
+   "quote": "to me this trade it s a louder and more headline grabbing version of what the nuggets did i see a lot of similarities between the warriors and the nuggets basically just getting to the point of we can",
+   "run_id": "2026-12-31-overnight",
+   "slot_date": "2026-12-31"
+  },
   "xJ03ujyeCIg": {
    "at": "2026-12-22T09:55:59Z",
    "quote": "you got your guys around you this was truly a team effort tonight and yes the boys are holding up 4 0 another 40 piece for you you know this was not easy you guys knew it wasn t going to be but we re ",
@@ -2661,66 +2685,5 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {
-  "FKUGbn-dico": {
-   "channel": "Edification",
-   "clip_count": 10,
-   "content_type": "oneoff",
-   "date": "2026-12-31",
-   "is_one_off": true,
-   "queued_at": "2026-12-31T10:26:02Z",
-   "run_id": "2026-12-31-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-31",
-   "speaker": "Eddie Johnson",
-   "title": "Kevin Durant Is the Reason LeBron Isn't the GOAT | Edification with Eddie Johnson",
-   "top_quote": "The Golden State recruitment of Kevin Durant actually saved Michael Jordan's GOAT argument against LeBron James. I also believe that Golden State's recruitment of Kevin Durant is the reason LeBron James is not the definitive greatest basketball player of all time in the eyes of everybody today. Now, let that sink in for a second.",
-   "video_id": "FKUGbn-dico"
-  },
-  "TkBH1u6BKf0": {
-   "channel": "The Pat McAfee Show",
-   "clip_count": 5,
-   "content_type": "oneoff",
-   "date": "2026-12-29",
-   "is_one_off": true,
-   "queued_at": "2026-12-31T10:26:02Z",
-   "run_id": "2026-12-31-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-31",
-   "speaker": "Shams Charania",
-   "title": "Shams Reveals The INSANE Details Behind The Anthony Davis Trade",
-   "top_quote": "Take me back in time. Luka traded out of Dallas, Anthony Davis a part of that trade nobody talks about. He gets traded to the Wizards. He is at the Wizards. He is going to get traded out of the Wizards is what everybody says. So, Anthony Davis has been traded, it feels like in my brain, or on the verge of being traded for like four years now, five years. How did we get to this and why Golden State at this time? Four uniforms in less than two years for Anthony Davis now. He is becoming a Golden State Warrior now. This is a blockbuster move in the NBA. You have Anthony Davis and Stephen Curry. Why this got to where it got is you have to go all the way back to the summer, and really last year. The Wizards out of nowhere get Anthony Davis for a trade package that basically was a few players and basically a couple draft picks that really didn't have great value.",
-   "video_id": "TkBH1u6BKf0"
-  },
-  "WD1Hj1ydiIs": {
-   "channel": "Danny Green x Inside the Green Room",
-   "clip_count": 5,
-   "content_type": "oneoff",
-   "date": "2026-12-30",
-   "is_one_off": true,
-   "queued_at": "2026-12-31T10:26:02Z",
-   "run_id": "2026-12-31-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-31",
-   "speaker": "Danny Green",
-   "title": "Danny Green’s Top 5 Draymond Green Destinations! Sixers w/ LeBron, Knicks, Lakers & Timberwolves",
-   "top_quote": "This only happens if he gets traded again and waived is if he ends up back in Golden State. I think everybody wants to see him back in Golden State. He gets to play with Steph, Anthony Davis, them sell out into the night and retire as Warriors. People would love to see that storybook ending and it still can happen whether it happens this year or not, another year or so, or retire his jersey or retire a Warrior after this season.",
-   "video_id": "WD1Hj1ydiIs"
-  },
-  "xBJ3Rhu--7U": {
-   "channel": "ALL NBA Podcast",
-   "clip_count": 17,
-   "content_type": "oneoff",
-   "date": "2026-12-30",
-   "is_one_off": true,
-   "queued_at": "2026-12-31T10:26:02Z",
-   "run_id": "2026-12-31-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-31",
-   "speaker": "Mark Stein",
-   "title": "Warriors Go ALL IN With Anthony Davis + Another Draymond Trade Coming? + Flagg & Mavs Won’t Go Away",
-   "top_quote": "To me, this trade, it's a louder and more headline grabbing version of what the Nuggets did. I see a lot of similarities between the Warriors and the Nuggets basically just getting to the point of, we cannot go on the way we are. The Nuggets were 14 and 10 and you could see the strain of daily life. You could see it in Nikola Jokic's body language. You could see it on his face. And the Nuggets basically decided, we cannot continue. We can't go on. And even if that means parting with Aaron Gordon, fan favorite, beloved Nugget, Mr. Nugget, I'm told that's how you guys like to refer to him, pillar from the title team, even if we have to trade him before Christmas, we're going to do it because the Nuggets' only choices were package Aaron Gordon with that 2031 unprotected first from Cleveland, or trade Jamal Murray. Those were the only two choices really for Denver to make a change of significance. They did not want to trade Jamal Murray, so they attached that pick, their best trade asset not named Jamal Murray, attached that to Aaron Gordon and Zeke Nnaji and dramatically changed their team.",
-   "video_id": "xBJ3Rhu--7U"
-  }
- }
+ "pending": {}
 }
