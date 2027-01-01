@@ -1,0 +1,207 @@
+{
+  "video_title": "Victor Wembanyama on Having Expectations for Himself",
+  "speakers_seen": [
+    "Victor Wembanyama"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "01:13",
+      "summary_phrase": "Victor Wembanyama on managing high expectations in the NBA",
+      "names_mentioned": [],
+      "excerpt": "the expectations that matter are mine and my teammates, my coaches, and it's a very few select people.",
+      "quote": "I don't make much of them except maybe accomplishing them. It's got nothing to do with the expectations. The expectations that matter are mine and my teammates, my coaches, and it's a very few select people.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 87,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on external expectations: The only expectations that matter are mine and my teammates and my coaches. It is a very few select people.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama discusses how he manages external expectations by focusing on his own goals and those of his team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "01:48",
+      "summary_phrase": "Victor Wembanyama on his goals to dominate and lead",
+      "names_mentioned": [],
+      "excerpt": "they expect me to dominate, to play the right way, dominate the rim, be a leader.",
+      "quote": "They expect me to dominate, to play the right way, dominate the rim, be a leader, a focal leader on and off the court, be the best defender in the world, be the best player in the world, those kind of things.",
+      "text_blocks": [],
+      "start_seconds": 108,
+      "end_seconds": 124,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Victor Wembanyama on what is expected of him: They expect me to dominate, to play the right way, dominate the rim, be a leader, and be the best defender and player in the world.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama describes the specific performance and leadership expectations placed upon him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "02:23",
+      "summary_phrase": "Victor Wembanyama on the development of Sidy Cissoko and Bilal Coulibaly",
+      "names_mentioned": [
+        "Sidy Cissoko",
+        "Bilal Coulibaly"
+      ],
+      "excerpt": "two hard workers, two guys who play hard. It's no surprise for me that they have steady progress.",
+      "quote": "Two hard workers, two guys who play hard. It's no surprise for me that they have steady progress over the years. I can just envision them keep going in that direction, knowing who they are.",
+      "text_blocks": [],
+      "start_seconds": 143,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on Sidy Cissoko and Bilal Coulibaly: They are two hard workers. It is no surprise for me that they have steady progress over the years.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Sidy Cissoko",
+          "Bilal Coulibaly"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama comments on the work ethic and development of Sidy Cissoko and Bilal Coulibaly.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "04:32",
+      "summary_phrase": "Victor Wembanyama on his relationship with Gregg Popovich",
+      "names_mentioned": [
+        "Gregg Popovich"
+      ],
+      "excerpt": "As much as I try to be coachable, he tries to listen to my feedback as well.",
+      "quote": "We got a great relationship. We talk. As much as I try to be coachable, he tries to listen to my feedback as well. He always has. So I like the dynamic. I really like the dynamic.",
+      "text_blocks": [],
+      "start_seconds": 272,
+      "end_seconds": 286,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on his relationship with Gregg Popovich: As much as I try to be coachable, he tries to listen to my feedback as well. I really like the dynamic.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Gregg Popovich"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Victor Wembanyama describes the collaborative relationship and communication dynamic he has with head coach Gregg Popovich.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "05:25",
+      "summary_phrase": "Victor Wembanyama on Bilal Coulibaly's high draft status and potential",
+      "names_mentioned": [
+        "Bilal Coulibaly"
+      ],
+      "excerpt": "he definitely has a lot of expectations on him, but I know he is a crazy hard worker.",
+      "quote": "He being a very high draft pick, and I think in all honesty maybe a later bloomer than me, he definitely has a lot of expectations on him, but I know he is a crazy hard worker. He loves the game, he loves competing, and he will force his presence in the league.",
+      "text_blocks": [],
+      "start_seconds": 325,
+      "end_seconds": 345,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on Bilal Coulibaly: He is a crazy hard worker. He loves the game, he loves competing, and he will force his presence in the league.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bilal Coulibaly"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama discusses the potential and work ethic of Bilal Coulibaly following his high draft selection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "08:48",
+      "summary_phrase": "Victor Wembanyama on the Spurs' progress and team culture",
+      "names_mentioned": [],
+      "excerpt": "we're going in the right direction and we're still very young and we're having fun.",
+      "quote": "We're going in the right direction and we're still very young and we're having fun. That's the most important. And it doesn't look like it's going to end anytime soon, so everything is great in the best world.",
+      "text_blocks": [],
+      "start_seconds": 528,
+      "end_seconds": 543,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on the Spurs: We are going in the right direction and we are still very young and we are having fun. Everything is great in the best world.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama reflects on the current state of the Spurs team culture and their overall progress.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "cvdOqJmXUpg",
+  "url": "https://www.youtube.com/watch?v=cvdOqJmXUpg",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-31T22:05:47Z",
+  "duration_seconds": 577,
+  "processed_at": "2027-01-01T01:27:02Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}

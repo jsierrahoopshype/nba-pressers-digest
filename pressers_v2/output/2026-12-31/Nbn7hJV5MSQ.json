@@ -1,0 +1,414 @@
+{
+  "video_title": "LIVE: Pelicans vs. Lakers Pregame w/ Jamahl Mosley 12/31/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:16",
+      "summary_phrase": "Jamahl Mosley on Zion Williamson's status and game-time decisions",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "Zion will be out, the other guys are going through their game slots",
+      "quote": "A lot of those guys are going to be game-time decisions. Zion will be out, the other guys are going through their game slots to see how they feel going through those and then see if they can go tonight.",
+      "text_blocks": [],
+      "start_seconds": 256,
+      "end_seconds": 271,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley confirms Zion Williamson is out for tonight's game against the Lakers. Zion has been playing through a back injury that flared up following recent travel.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Head coach Jamahl Mosley announces that Zion Williamson will be out for the game against the Lakers due to injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:40",
+      "summary_phrase": "Mosley on defensive aggression and transition offense adjustments",
+      "names_mentioned": [],
+      "excerpt": "start a little bit more aggressive defensively, just to turn our engine up a little bit more",
+      "quote": "Part of it is probably get out to the locker room a little sooner, go get a good warm-up. The way we start games is very similar, so the third quarter, get out there, probably start a little bit more aggressive defensively, just to turn our engine up a little bit more, and then that can lead to easier offense to get out in transition.",
+      "text_blocks": [],
+      "start_seconds": 280,
+      "end_seconds": 305,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley on the team's slow starts: We need to get out to the locker room sooner and start more aggressive defensively to turn our engine up and lead to easier transition offense.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the need for better defensive aggression and transition offense adjustments at the start of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "05:30",
+      "summary_phrase": "Mosley on Luka Doncic's dominance and defensive focus",
+      "names_mentioned": [
+        "Luka Doncic",
+        "Austin Reaves"
+      ],
+      "excerpt": "Luka is leading the NBA in first quarter points, so that's a big portion of it",
+      "quote": "Luka is leading the NBA in first quarter points, so that's a big portion of it. So what he's able to do fuels that team, and so we've got to make sure that we keep a high focus on him, what he's doing, how you can cover him, but also not forgetting about the others that get going. Austin Reaves is having a great year, what he's able to do, so we have to just make sure that we're height and focus on those guys.",
+      "text_blocks": [],
+      "start_seconds": 330,
+      "end_seconds": 363,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on facing Luka Doncic: He is leading the NBA in first quarter points, so that is a big portion of it. We have to keep a high focus on him while not forgetting about Austin Reaves.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic",
+          "Austin Reaves"
+        ],
+        "teams": [
+          "NOP",
+          "DAL",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the defensive focus required to contain Luka Doncic and Austin Reaves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "06:11",
+      "summary_phrase": "Mosley on Derrick Lively II's development and defensive growth",
+      "names_mentioned": [
+        "Derrick Lively II"
+      ],
+      "excerpt": "Derrick's been great. If you see his improvement it's been incredible",
+      "quote": "Derrick's been great. If you see his improvement it's been incredible. I think the way he's working on his defense, how he's creating for other guys, rebounding the basketball, all those small pieces are really what he's been doing to continue to grow.",
+      "text_blocks": [],
+      "start_seconds": 371,
+      "end_seconds": 388,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley praises the development of Derrick Lively II: His improvement has been incredible. The way he is working on his defense, rebounding, and creating for others is a big part of his growth.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Derrick Lively II"
+        ],
+        "teams": [
+          "NOP",
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamahl Mosley praises the defensive growth and overall development of Derrick Lively II.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "06:33",
+      "summary_phrase": "Mosley on Derrick Lively II's role as a connector",
+      "names_mentioned": [
+        "Derrick Lively II"
+      ],
+      "excerpt": "He's such a connector, his ability to create for others",
+      "quote": "He's such a connector, his ability to create for others. As soon as he checks in the game the ball goes right through him and he's creating for those others, and I think that's just such a big part and part of his gift, what he brings to this team.",
+      "text_blocks": [],
+      "start_seconds": 393,
+      "end_seconds": 412,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley calls Derrick Lively II a connector: As soon as he checks into the game the ball goes right through him and he is creating for others. That is a big part of his gift.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Derrick Lively II"
+        ],
+        "teams": [
+          "NOP",
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamahl Mosley describes Derrick Lively II's role as a connector who creates scoring opportunities for his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "07:13",
+      "summary_phrase": "Mosley on Zion Williamson's back injury and travel fatigue",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "The travel, the wear and tear, I think it's some of it's that",
+      "quote": "You look at the travel, the wear and tear, I think it's some of it's that. It's been bothering him, he's been playing through that a little bit, and so him being able to not go tonight after the travel, getting in late, I think that flared up a bit on him last night.",
+      "text_blocks": [],
+      "start_seconds": 433,
+      "end_seconds": 454,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley says Zion Williamson's back injury has been bothering him for a while: It has been flaring up due to the wear and tear of travel and he has been playing through it.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jamahl Mosley explains that Zion Williamson's back injury was aggravated by travel and fatigue.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "07:46",
+      "summary_phrase": "Mosley on defensive and offensive struggles of the four-man unit",
+      "names_mentioned": [
+        "Jalen Green",
+        "Derrick Lively II"
+      ],
+      "excerpt": "being able to find the right person to cover, being able to share and move the basketball",
+      "quote": "There's a combination of a few things. Being able to find the right person to cover, being able to share and move the basketball the right way, and I think getting them in the right positions for where each one of them can be efficient and effective. Then I think we've got to work on playing faster with that group, so it opens up a lot more opportunities for those guys to get and move and share it easier.",
+      "text_blocks": [],
+      "start_seconds": 466,
+      "end_seconds": 496,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley on the struggles of the four-man unit: We need to find the right person to cover, move the basketball the right way, and play faster to open up more opportunities.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jamahl Mosley addresses the struggles of a specific four-man unit and the need for better positioning and pace.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "08:21",
+      "summary_phrase": "Mosley on team's paint scoring and finishing efficiency",
+      "names_mentioned": [],
+      "excerpt": "We lead the league in points in the paint as well as getting to the rim",
+      "quote": "We lead the league in points in the paint as well as getting to the rim, but then the efficiency is down. So what that tells me and our group is that when we get to the paint, we either got to be aggressively finishing through contact, or there's open perimeter, because those teams are collapsing the paint very well to stop us from finishing down there.",
+      "text_blocks": [],
+      "start_seconds": 501,
+      "end_seconds": 527,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the team's paint scoring: We lead the league in points in the paint but efficiency is down. We either have to be aggressively finishing through contact or finding the open perimeter.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley analyzes the team's inefficiency in finishing at the rim despite high paint scoring volume.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "09:08",
+      "summary_phrase": "Mosley on Derrick Lively II's development and upcoming minutes",
+      "names_mentioned": [
+        "Derrick Lively II",
+        "Randy"
+      ],
+      "excerpt": "He comes in first, he's working out with coach Randy every day",
+      "quote": "Derrick's been great. He comes in first, he's working out with coach Randy every day, working on different techniques of offense, defense, positioning on the floor, so it's just continued growth and development, and again, the uptick in his minutes is coming.",
+      "text_blocks": [],
+      "start_seconds": 548,
+      "end_seconds": 564,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says an uptick in minutes is coming for Derrick Lively II: He is working with coach Randy every day on different techniques of offense and defense.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Derrick Lively II"
+        ],
+        "teams": [
+          "NOP",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the daily development routine of Derrick Lively II and notes that his minutes will increase.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "09:31",
+      "summary_phrase": "Mosley on Bryce McGowens' professionalism and readiness",
+      "names_mentioned": [
+        "Bryce McGowens"
+      ],
+      "excerpt": "Whatever moment he's put into, he's ready for. He steps into it with confidence",
+      "quote": "Whatever moment he's put into, he's ready for. He steps into it with confidence. The guys trust him, the guys love him. He's a great point whether he's starting or he's coming off the bench. These guys trust what he does, I trust what he does, the coaches do, and so he's always ready to go no matter when and where you call him.",
+      "text_blocks": [],
+      "start_seconds": 571,
+      "end_seconds": 596,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on Bryce McGowens: Whatever moment he is put into, he is ready for. He steps into it with confidence and the guys trust him.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bryce McGowens"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley praises the professionalism and readiness of Bryce McGowens regardless of his role in the rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "10:10",
+      "summary_phrase": "Mosley on Lakers' rotation flexibility and team focus",
+      "names_mentioned": [
+        "JJ"
+      ],
+      "excerpt": "JJ being such a savvy coach can figure out different ways to do things",
+      "quote": "JJ being such a savvy coach can figure out different ways to do things. He could go with Vanderbilt, he could go with Cooper, he could go with a lot of people, so I'm not going to guess what they do. We've got to continue to focus on us getting better and where our rotation is and different guys in and out of the lineup, being make sure that we get it down pat what we're doing.",
+      "text_blocks": [],
+      "start_seconds": 610,
+      "end_seconds": 640,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the Lakers' rotation: JJ is a savvy coach who can figure out different ways to do things. I am not going to guess what they do, we have to focus on us.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "JJ Redick",
+          "Jarred Vanderbilt"
+        ],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jamahl Mosley discusses the tactical flexibility of Lakers coach JJ Redick and the need for his own team to focus on their own rotations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "11:00",
+      "summary_phrase": "Mosley on team consistency and long-term improvement goals",
+      "names_mentioned": [],
+      "excerpt": "The goal is to win the game, but it's also to improve throughout the year",
+      "quote": "The goal is to win the game, but it's also to improve throughout the year, no matter what's happening. How are we getting guys better, how are we getting them, putting them in the right position to be successful, and that's every game. Some guys have a great game one night, sometimes guys' night is off, but trying to find the level of consistency is what we're really striving for in order to get the win.",
+      "text_blocks": [],
+      "start_seconds": 660,
+      "end_seconds": 689,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley on team goals: The goal is to win the game, but it is also to improve throughout the year. We are striving for a level of consistency.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley reflects on the team's long-term goal of finding consistency and player development throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "Nbn7hJV5MSQ",
+  "url": "https://www.youtube.com/watch?v=Nbn7hJV5MSQ",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-31T23:32:49Z",
+  "duration_seconds": 754,
+  "processed_at": "2027-01-01T01:26:27Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}

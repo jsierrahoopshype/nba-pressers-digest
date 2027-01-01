@@ -1,0 +1,134 @@
+{
+  "video_title": "Kel'el Ware Media Availability | 12.31.26",
+  "speakers_seen": [],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kel'el Ware",
+      "timestamp": "00:08",
+      "summary_phrase": "Kel'el Ware on his focus on rebounding and offensive aggression",
+      "names_mentioned": [],
+      "excerpt": "making it a priority to grab the rebounds whenever I'm in there every one",
+      "quote": "I mean just making it a priority to grab the rebounds whenever I'm in there every one. Hitting first also gives me a better advantage of getting the rebound.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 19,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kel'el Ware says he is making it a priority to grab every rebound when he is on the floor and focusing on hitting his man first to gain an advantage.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware discusses his personal focus on rebounding and being aggressive on the offensive glass during his media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kel'el Ware",
+      "timestamp": "00:25",
+      "summary_phrase": "Kel'el Ware on defensive adjustments needed against Philadelphia",
+      "names_mentioned": [],
+      "excerpt": "we got to be able to stand in front, stop the rejects",
+      "quote": "We got to be able to stand in front, stop the rejects. I mean, just individually just work on guarding better.",
+      "text_blocks": [],
+      "start_seconds": 25,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kel'el Ware on defensive adjustments against Philadelphia: We have to be able to stand in front and stop the rejects. I need to work on guarding better individually.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware explains the defensive adjustments the team needs to make to better guard opponents like Philadelphia.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kel'el Ware",
+      "timestamp": "00:39",
+      "summary_phrase": "Kel'el Ware on team ball movement and shooting consistency",
+      "names_mentioned": [],
+      "excerpt": "we're sharing the ball, finding the open teammates",
+      "quote": "I feel like it was good today. We're sharing the ball, finding the open teammates. We knocked down some shots, missed some good looks, but we got to keep working on it and keep shooting.",
+      "text_blocks": [],
+      "start_seconds": 39,
+      "end_seconds": 52,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kel'el Ware says the team ball movement was good today and they just need to keep working on shooting consistency.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kel'el Ware evaluates the team's ball movement and shooting consistency during a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kel'el Ware",
+      "timestamp": "00:56",
+      "summary_phrase": "Kel'el Ware on team growth and defensive focus for 2027",
+      "names_mentioned": [],
+      "excerpt": "staying together, working more, working more defensively, just trying to figure everything out",
+      "quote": "Staying together, even through it all, just staying together, working more, working more defensively, just trying to figure everything out.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kel'el Ware on the team focus heading into 2027: We are just staying together through it all and working more on the defensive end to figure everything out.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware reflects on the team's need to maintain chemistry and improve defensively as they move into the new year.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "DSNyUUPxsQc",
+  "url": "https://www.youtube.com/watch?v=DSNyUUPxsQc",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-31T23:24:12Z",
+  "duration_seconds": 73,
+  "processed_at": "2027-01-01T01:26:32Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}

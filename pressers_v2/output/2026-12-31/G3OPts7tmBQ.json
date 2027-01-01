@@ -1,0 +1,173 @@
+{
+  "video_title": "Nate Ament Media Availability | 12.31.26",
+  "speakers_seen": [
+    "Nate Ament"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Nate Ament",
+      "timestamp": "00:03",
+      "summary_phrase": "Nate Ament on his defensive impact and team performance",
+      "names_mentioned": [],
+      "excerpt": "even though I think that's where I impacted the most, I think I still could have been better.",
+      "quote": "I would say I was pretty solid defensively. Just being in the shifts and being covering for my teammates, I think even though I think that's where I impacted the most, I think I still could have been better. And I think just defensively we could have been a whole lot better as a team.",
+      "verbatim_original_language": "",
+      "start_seconds": 3,
+      "end_seconds": 24,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nate Ament says he was solid defensively but believes the team has a lot of room to improve on that end of the floor.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Nate Ament discusses his defensive performance and the team's overall defensive effort during his media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Nate Ament",
+      "timestamp": "00:33",
+      "summary_phrase": "Nate Ament on the value of reading the game off the bench",
+      "names_mentioned": [
+        "TJ"
+      ],
+      "excerpt": "you get to see the whole game before it's starting, you get to see the physicality.",
+      "quote": "I mean I've talked with coach TJ, like coming off the bench is huge. You get to see the whole game before it's starting, you get to see the physicality, how they're guarding, and it kind of helps me come in and make an impact right away.",
+      "verbatim_original_language": "",
+      "start_seconds": 33,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Nate Ament explains the value of coming off the bench, noting that watching the game flow first helps him make an immediate impact when he checks in.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "TJ"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Nate Ament explains the benefits of coming off the bench after discussing his role with coach TJ.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Nate Ament",
+      "timestamp": "00:55",
+      "summary_phrase": "Nate Ament on his personal growth and decision-making",
+      "names_mentioned": [],
+      "excerpt": "I think just my reads, my quick decision, I think understanding the game, even if I don't have the ball.",
+      "quote": "I think just my reads, my quick decision, I think understanding the game, even if I don't have the ball in my hands, and just how I can impact our team.",
+      "verbatim_original_language": "",
+      "start_seconds": 55,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Nate Ament says his main focus for growth is his quick decision making and learning how to impact the game even when he does not have the ball.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Nate Ament reflects on his personal growth regarding decision-making and understanding the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Nate Ament",
+      "timestamp": "01:13",
+      "summary_phrase": "Nate Ament on the team's preparation for the next game",
+      "names_mentioned": [],
+      "excerpt": "we got to flush this one, get ready for that one, be physical.",
+      "quote": "We got to flush this one, get ready for that one, be physical. They got a lot of great players over there, so really be locked in on the scout and just take care of business.",
+      "verbatim_original_language": "",
+      "start_seconds": 73,
+      "end_seconds": 87,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 1,
+      "social_post": "Nate Ament on the team mindset heading into the next matchup: We have to flush this one and stay locked in on the scout.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Nate Ament talks about the team's mindset and preparation for their upcoming opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Nate Ament",
+      "timestamp": "01:30",
+      "summary_phrase": "Nate Ament on Braden's recent performance and progress",
+      "names_mentioned": [
+        "Braden"
+      ],
+      "excerpt": "he's been incredible. Just the way that he gets downhill, the way he attacks, the decisions he's making.",
+      "quote": "He's been incredible. Just the way that he gets downhill, the way he attacks, the decisions he's making. He's making a lot of the right reads, and it's just good to see how he takes what coaches are giving him and what his veteran teammates are giving him and he immediately makes that impact in the game and makes those adjustments. He's been doing a great job.",
+      "verbatim_original_language": "",
+      "start_seconds": 90,
+      "end_seconds": 116,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Nate Ament praises Braden for his recent progress, highlighting how he is making the right reads and immediately applying feedback from coaches and veterans.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Braden"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nate Ament praises his teammate Braden for his recent performance and ability to make adjustments.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "G3OPts7tmBQ",
+  "url": "https://www.youtube.com/watch?v=G3OPts7tmBQ",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-31T23:26:28Z",
+  "duration_seconds": 125,
+  "processed_at": "2027-01-01T01:26:27Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}

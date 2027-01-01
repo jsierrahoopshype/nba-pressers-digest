@@ -1,0 +1,199 @@
+{
+  "video_title": "Tobias Harris on Finding Ways to Be an Impactful Player",
+  "speakers_seen": [
+    "Tobias Harris",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tobias Harris",
+      "timestamp": "00:30",
+      "summary_phrase": "Tobias Harris on finding ways to impact winning",
+      "names_mentioned": [],
+      "excerpt": "finding ways to impact winning throughout the game",
+      "quote": "I just think game by game, finding different rhythms throughout the game. The biggest thing always that I always say is about finding ways to impact winning throughout the game and whatever opportunity or moment presents, figuring out ways to have solutions in that time. For me personally, it's being ready, assertive, and aggressive offensively, finding different ways to be impactful, but most importantly, just making sure the flow of the game is going in our favor.",
+      "text_blocks": [],
+      "start_seconds": 30,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tobias Harris on his approach to the season: My focus is on finding ways to impact winning throughout the game and being ready, assertive, and aggressive offensively to keep the flow in our favor.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tobias Harris discusses his approach to maintaining rhythm and impacting winning throughout the course of a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tobias Harris",
+      "speakers": [
+        "Unidentified speaker",
+        "Tobias Harris"
+      ],
+      "timestamp": "01:37",
+      "summary_phrase": "Tobias Harris on David Robinson's legacy in San Antonio",
+      "names_mentioned": [
+        "David Robinson"
+      ],
+      "excerpt": "David Robinson has created an ultimate legacy in San Antonio",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You know the Ice Man pretty well. Just to see a big break one of his records, how special was that?"
+        },
+        {
+          "speaker": "Tobias Harris",
+          "text": "Extremely special. I mean, David Robinson has created an ultimate legacy in San Antonio. The way that he was able to score the basketball, and I think one of the greatest things about him as a person is he's probably more excited for Vic breaking the record. He's always about sowing into the next generation of players and seeing the success of the game, success of the organization. That's always been his personality, so I know he's extremely proud and not bitter that someone has broken his record. He wants to see the growth of it, and for Vic to do that, a huge accomplishment for himself and for everything he's going through this season to play at that level on a night-to-night basis is huge."
+        }
+      ],
+      "start_seconds": 97,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Tobias Harris on David Robinson: One of the greatest things about him is he is probably more excited for Victor Wembanyama breaking his record. He is always about sowing into the next generation of players.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "David Robinson",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tobias Harris reflects on David Robinson's legacy and his reaction to Victor Wembanyama breaking his scoring record.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tobias Harris",
+      "timestamp": "02:48",
+      "summary_phrase": "Tobias Harris on imposing will and building team chemistry",
+      "names_mentioned": [],
+      "excerpt": "figuring out how we impose our will night in night out",
+      "quote": "The biggest thing is figuring out how we impose our will night in night out and just being solid with our opponent every night and figuring out our chemistry and ways we can get better. So, to implement myself in that, be involved in that and then find my rhythm, my flow, get my condition where it needs to be, I feel good and excited for the future that we have and upcoming games and ways that we can continue to get better out there as well.",
+      "text_blocks": [],
+      "start_seconds": 168,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tobias Harris on the Spurs development: The biggest thing is figuring out how we impose our will night in night out and just being solid with our opponent every night and figuring out our chemistry.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tobias Harris talks about the team's need to improve chemistry and impose their will on opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tobias Harris",
+      "speakers": [
+        "Unidentified speaker",
+        "Tobias Harris"
+      ],
+      "timestamp": "03:22",
+      "summary_phrase": "Tobias Harris on Victor Wembanyama and Harrison Barnes' book club",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "Harrison Barnes"
+      ],
+      "excerpt": "Maybe they're reading maybe a book a week, that's not at my speed of literacy",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "I know you've only been here since the start of the year, but have Victor and Harrison pitched to you their book club yet?"
+        },
+        {
+          "speaker": "Tobias Harris",
+          "text": "Yeah, they have. Yeah, I'm enjoying it. Maybe they're reading maybe a book a week, that's not at my speed of literacy, so I'm going to decline that one."
+        }
+      ],
+      "start_seconds": 202,
+      "end_seconds": 222,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 9,
+      "social_post": "Tobias Harris was asked if he joined Victor Wembanyama and Harrison Barnes' book club: They are reading maybe a book a week, that is not at my speed of literacy, so I am going to decline that one.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama",
+          "Harrison Barnes"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tobias Harris is asked if Victor Wembanyama and Harrison Barnes have invited him to join their book club.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tobias Harris",
+      "timestamp": "04:01",
+      "summary_phrase": "Tobias Harris on defensive pressure and team physicality",
+      "names_mentioned": [],
+      "excerpt": "making sure that we're up as the bigs and making sure they're seeing crowds out there",
+      "quote": "We saw in the first half just their ability, how comfortable they were, and that was a big adjustment that we made of making sure that we're up as the bigs and making sure they're seeing crowds out there, giving them a different look, a different feel, up in our physicality because they were up in their physicality too. And so, it's just the flow of the game and finding ways to impose your will and at the same time, finding ways to separate yourself in those games.",
+      "text_blocks": [],
+      "start_seconds": 241,
+      "end_seconds": 275,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tobias Harris on defensive adjustments: We made sure we were up as the bigs and making sure they were seeing crowds out there, giving them a different look and a different feel by increasing our physicality.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tobias Harris explains the defensive adjustments the team made to increase physicality and disrupt the opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "5mcwh6-duFY",
+  "url": "https://www.youtube.com/watch?v=5mcwh6-duFY",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-31T22:14:47Z",
+  "duration_seconds": 298,
+  "processed_at": "2027-01-01T01:26:51Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}

@@ -30,12 +30,6 @@
    "run_id": "2026-12-28-overnight",
    "slot_date": "2026-12-28"
   },
-  "0DTkl2pWyD8": {
-   "at": "2026-12-17T23:39:20Z",
-   "quote": "i ve just been doing treatment and i feel mentally i feel great my leg it hurts right now i m going to do some mris later so we ll see how it goes",
-   "run_id": "2026-12-17T2337Z-20utc",
-   "slot_date": "2026-12-17"
-  },
   "0FnMlXMXi-8": {
    "at": "2026-12-18T23:43:47Z",
    "quote": "the main goal is to just put your head down and not be distracted by the result of winning or losing and just stick to the process at some point you obviously have to lift your head it took on a life ",
@@ -221,12 +215,6 @@
    "quote": "they are obviously their ability to have multiple guys handle in transition they have three or four guys that can make quick outlet passes and get downhill on you try to spread you and drive you get t",
    "run_id": "2026-12-25T2018Z-20utc",
    "slot_date": "2026-12-25"
-  },
-  "5iji0fX6sc0": {
-   "at": "2026-12-17T23:39:20Z",
-   "quote": "what is the process like of trying to defend luka dončić when he is in that zone for me i am super competitive when i see two shots in a row going in i start trying to pick the pressure up when i play",
-   "run_id": "2026-12-17T2337Z-20utc",
-   "slot_date": "2026-12-17"
   },
   "5r_UiHWUfxM": {
    "at": "2026-12-19T09:54:29Z",
@@ -621,12 +609,6 @@
    "run_id": "2026-12-30T1419Z-14utc",
    "slot_date": "2026-12-30"
   },
-  "DjKmoXhLQp0": {
-   "at": "2026-12-17T23:39:20Z",
-   "quote": "the talent now is extraordinary the young kids coming through the professionalism of it has taken a massive leap i was joking with someone not long ago when i was 13 14 15 i wasn t going to the weight",
-   "run_id": "2026-12-17T2337Z-20utc",
-   "slot_date": "2026-12-17"
-  },
   "DrtK1ldJUqo": {
    "at": "2026-12-19T09:54:29Z",
    "quote": "i think we responded really well obviously we didn t get off to the start we wanted but credit to everyone on the team we didn t let that frustrate us to the point where we stopped playing or stopped ",
@@ -907,12 +889,6 @@
    "run_id": "2026-12-22-overnight",
    "slot_date": "2026-12-22"
   },
-  "JfaGqeF659o": {
-   "at": "2026-12-17T23:39:20Z",
-   "quote": "no major changes on this side last night was interesting because when you look at the clippers nuggets deal some kings fans were looking at that construction and going why couldn t we do that a handfu",
-   "run_id": "2026-12-17T2337Z-20utc",
-   "slot_date": "2026-12-17"
-  },
   "JgJqOqUfA1w": {
    "at": "2026-12-31T09:09:20Z",
    "quote": "feel good because we won so that makes everything better",
@@ -1058,23 +1034,11 @@
    "run_id": "2026-12-28-overnight",
    "slot_date": "2026-12-28"
   },
-  "OGtBsuKZZhE": {
-   "at": "2026-12-17T23:39:20Z",
-   "quote": "any time you add teams it s significant and it s something the league hasn t done for a very long time in part because people understand how valuable these franchises have become they continue to not ",
-   "run_id": "2026-12-17T2337Z-20utc",
-   "slot_date": "2026-12-17"
-  },
   "OS6P8kWoXx4": {
    "at": "2026-12-30T09:11:53Z",
    "quote": "the trade hasn t gone through yet by the way you want to know why the trade hasn t gone through oh i thought you were going to give us record keeping on your boat safety which has been an issue in the",
    "run_id": "2026-12-30-overnight",
    "slot_date": "2026-12-30"
-  },
-  "OaR_I-X1ZBQ": {
-   "at": "2026-12-17T23:39:20Z",
-   "quote": "about two weeks ago someone asked you the identity of the team and on the offensive side you mentioned passing you want to be known as a great passing team you guys had 13 assists in the first quarter",
-   "run_id": "2026-12-17T2337Z-20utc",
-   "slot_date": "2026-12-17"
   },
   "OqTuhfeyXWg": {
    "at": "2026-12-19T09:54:29Z",
@@ -1382,12 +1346,6 @@
    "quote": "just the athleticism having a rim roller like giannis antetokounmpo then isaiah jackson can do it too as well but also help us with our rebounding which has been an achilles heel for us it has been pr",
    "run_id": "2026-12-27T2018Z-20utc",
    "slot_date": "2026-12-27"
-  },
-  "WqEat_hc8b8": {
-   "at": "2026-12-17T23:39:20Z",
-   "quote": "the breaks in the schedule have adversely affected the team and i think we will get into that a little bit here as well",
-   "run_id": "2026-12-17T2337Z-20utc",
-   "slot_date": "2026-12-17"
   },
   "X50bCW5X7Eo": {
    "at": "2026-12-24T09:17:10Z",
@@ -2691,5 +2649,278 @@
    "slot_date": "2026-12-18"
   }
  },
- "pending": {}
+ "pending": {
+  "1QA1wuwCQMg": {
+   "channel": "Milwaukee Bucks",
+   "clip_count": 2,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-01",
+   "speaker": "Taylor Jenkins",
+   "title": "Taylor Jenkins Postgame Press Conference | 12.31.26",
+   "top_quote": "I thought those three guys were really good tonight. Braden for the most part throughout the game, especially in the second half, I thought he was really good. He was in attack mode, did a really good job playing off the ball, especially when we had Tyler or Cass initiating the offense. They deployed a lot of resources on Tyler, so Braden did a good job off the ball. In the second half, Cass just defensive activity, I thought was really good. He executed the game plan at a really high level, scoring inside and then obviously we needed his threes to fall. He had been missing some shots in the last couple games, so really good for him. He has been putting the work in, so seeing the ball go through the net is a product of the work he has been doing. Nate, both sides of the floor, they were moving a lot, they got a lot of guys that play with a lot of force. I thought he did a pretty good job holding his own there and just playing a clean game in transition, second-side actions, getting downhill, finishing through contact. Overall, really good to see those three guys in the same game actually have a really good game.",
+   "video_id": "1QA1wuwCQMg"
+  },
+  "326aViQPnm8": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 9,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-01",
+   "speaker": "Stephon Castle",
+   "title": "Stephon Castle on Letting the Game Come to Him",
+   "top_quote": "It means a lot. I think we're lucky to be with an organization that's obviously had a lot of greats come through here. Any time you could break a record, you try and go for it and obviously get celebrated for it, but I think some of that level is all Vic right there. He's been different since day one, so I'm happy to see that for him.",
+   "video_id": "326aViQPnm8"
+  },
+  "5mcwh6-duFY": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-01",
+   "speaker": "Tobias Harris",
+   "title": "Tobias Harris on Finding Ways to Be an Impactful Player",
+   "top_quote": "I just think game by game, finding different rhythms throughout the game. The biggest thing always that I always say is about finding ways to impact winning throughout the game and whatever opportunity or moment presents, figuring out ways to have solutions in that time. For me personally, it's being ready, assertive, and aggressive offensively, finding different ways to be impactful, but most importantly, just making sure the flow of the game is going in our favor.",
+   "video_id": "5mcwh6-duFY"
+  },
+  "5xCWZckmfVw": {
+   "channel": "Orlando Magic",
+   "clip_count": 17,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2027-01-01",
+   "speaker": "Coach Sweeney",
+   "title": "POSTGAME SOUND: ORLANDO MAGIC VS. INDIANA PACERS | COACH SWEENEY,  BLACK & BANE",
+   "top_quote": "I thought the way the ball was moving, 13 field goals in the first quarter, 13 assists, 37 for the game. When the ball moves like that and guys are willing passers, Jalen Suggs from the jump, I believe he had eight assists at halftime, did a great job there. Anthony Black with eight assists for the game. So the way the ball moved really helped us.",
+   "video_id": "5xCWZckmfVw"
+  },
+  "7MwVMG_OSek": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2027-01-01",
+   "speaker": "Chris Finch",
+   "title": "Chris Finch Pregame Interview With Alan Horton | 12.31.26",
+   "top_quote": "Great players, great teams make adjustments, you know, we expect to see some adjustments particularly around Jokic. He had a really good game against us, but I think some things that we did that they'll look to counter off of. I think that's the single biggest thing, trying to predict what those might be and having an answer for them in advance.",
+   "video_id": "7MwVMG_OSek"
+  },
+  "DSNyUUPxsQc": {
+   "channel": "Milwaukee Bucks",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-01",
+   "speaker": "Kel'el Ware",
+   "title": "Kel'el Ware Media Availability | 12.31.26",
+   "top_quote": "I mean just making it a priority to grab the rebounds whenever I'm in there every one. Hitting first also gives me a better advantage of getting the rebound.",
+   "video_id": "DSNyUUPxsQc"
+  },
+  "G3OPts7tmBQ": {
+   "channel": "Milwaukee Bucks",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-01",
+   "speaker": "Nate Ament",
+   "title": "Nate Ament Media Availability | 12.31.26",
+   "top_quote": "I would say I was pretty solid defensively. Just being in the shifts and being covering for my teammates, I think even though I think that's where I impacted the most, I think I still could have been better. And I think just defensively we could have been a whole lot better as a team.",
+   "video_id": "G3OPts7tmBQ"
+  },
+  "MDBInUdYXIs": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-01",
+   "speaker": "Mitch Johnson",
+   "title": "Mitch Johnson on the Evolution of Wemby's Creative Mindset",
+   "top_quote": "I think it speaks to a lot of things. I think that, I think he's continuing to trust his teammates to get him shots and the basketball in spots to be successful. I think he's just continuing to understand his floor spots and the way to, to be well documented, he's a chess player, continue to play chess in terms of manipulating the game without having to be the guy making the move, making the play. He can do that at times without the basketball with his gravity and just by certain things and I think it's it's a heck of an evolution.",
+   "video_id": "MDBInUdYXIs"
+  },
+  "Nbn7hJV5MSQ": {
+   "channel": "New Orleans Pelicans",
+   "clip_count": 12,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-01",
+   "speaker": "Jamahl Mosley",
+   "title": "LIVE: Pelicans vs. Lakers Pregame w/ Jamahl Mosley 12/31/2026",
+   "top_quote": "A lot of those guys are going to be game-time decisions. Zion will be out, the other guys are going through their game slots to see how they feel going through those and then see if they can go tonight.",
+   "video_id": "Nbn7hJV5MSQ"
+  },
+  "VN77Nv_HRtk": {
+   "channel": "Denver Nuggets",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2027-01-01",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2027-01-01",
+   "speaker": "Coach Adelman",
+   "title": "Full Denver Nuggets Postgame Media Availability vs. MIN🎙",
+   "top_quote": "Guys that had tough nights shooting the ball made shots. I was really proud of Julian Strawther. He had a tough night at home, here is all the crap, but comes out tonight, confident, ready to play, 8 for 13, made 4 3s, 6 assists, 27 points, just played great. That is yet to be a tough short memory in this league and he did do that tonight.",
+   "video_id": "VN77Nv_HRtk"
+  },
+  "X77WofMV6b0": {
+   "channel": "Cleveland Cavaliers",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-01",
+   "speaker": "Kenny Atkinson",
+   "title": "Cavs vs Clippers | Kenny Atkinson Post Game | 12.31.2026",
+   "top_quote": "It started with Donovan. When Donovan gets to the rim like that, when the paint like that, everyone's going to talk about the 42 points, I'm going to talk about how many paint touches he had, how many rim attempts and then how he sprayed it to open shooters. It was really a masterclass in basketball. He was he was unbelievable tonight.",
+   "video_id": "X77WofMV6b0"
+  },
+  "cvdOqJmXUpg": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-01",
+   "speaker": "Victor Wembanyama",
+   "title": "Victor Wembanyama on Having Expectations for Himself",
+   "top_quote": "I don't make much of them except maybe accomplishing them. It's got nothing to do with the expectations. The expectations that matter are mine and my teammates, my coaches, and it's a very few select people.",
+   "video_id": "cvdOqJmXUpg"
+  },
+  "irnet3BWYuE": {
+   "channel": "Atlanta Hawks",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-01",
+   "speaker": "Quin Snyder",
+   "title": "Hawks vs. Bucks Postgame Press Conference: Head Coach Quin Snyder",
+   "top_quote": "I think it's an interesting, you know, I talk about the box score a lot, and I won't go into a diatribe on that. But to the extent that people look at a stat line, if they saw this, it's impressive, but sometimes they only look at points. You just can't appreciate what he does by looking at a box score. Even when you watch the game, there's times if you watch the game and you're following the ball, you don't see him until he rebounds it or steals it. In my mind, it's almost, I don't want to go too far here and try to be philosophical about it, but to the extent that a player who just drives winning and doesn't care what that looks like, clearly the defense is hugely impactful.",
+   "video_id": "irnet3BWYuE"
+  },
+  "k4L7Q0ecVo0": {
+   "channel": "Sacramento Kings",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-01",
+   "speaker": "Mike Woodson",
+   "title": "Mike Woodson reveals Kings’ Keegan Murray to return vs. Nets | NBC Sports California",
+   "top_quote": "You might say that. I can't say it. I just got to keep coaching the players that are in uniform and Keegan will be back tonight, which is kind of nice to see and we'll put him out there and hopefully he can run up and down and do some nice things for us.",
+   "video_id": "k4L7Q0ecVo0"
+  },
+  "se8O_hWpFWY": {
+   "channel": "Cleveland Cavaliers",
+   "clip_count": 13,
+   "content_type": "presser",
+   "date": "2027-01-01",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2027-01-01",
+   "speaker": "Donovan Mitchell",
+   "title": "Cavs vs Clippers | Donovan Mitchell, Evan Mobley, & Jarrett Allen Post Game | 12.31.2026",
+   "top_quote": "The biggest thing is being intentional. There are obviously some shots you be like, man, I wish I could have that back, but at the end of the day, I'd rather you be intentional and aggressive and make a mistake, just don't second-guess yourself. That's the biggest thing. Just continue to be aggressive in all fronts and that doesn't mean just getting into the rim and scoring. It means getting there, making the right play consistently. Some nights it's scoring, some nights it's just continue to make the right pass.",
+   "video_id": "se8O_hWpFWY"
+  },
+  "wB7EAF6ruXI": {
+   "channel": "Charlotte Hornets",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-01",
+   "speaker": "Grayson Allen",
+   "title": "Grayson Allen Talks About Home Loss vs. Spurs | 12/31/2026",
+   "top_quote": "They really picked up their pressure into the ball and they were switching, they're physical in the switching, so everything was pushed out and it got tough for us. We were running all of our offense outside the three-point line and we weren't getting into the paint much, so it made it tough for us to get good looks and we had to settle for a lot of late shot clock heaves.",
+   "video_id": "wB7EAF6ruXI"
+  },
+  "zmszS8kNTHM": {
+   "channel": "Indiana Pacers",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-31",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T01:27:17Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2027-01-01",
+   "speaker": "Rick Carlisle",
+   "title": "Rick Carlisle, T.J. McConnell and Aaron Nesmith on Game vs. Magic | Postgame Media Availability",
+   "top_quote": "We have to understand that the NBA in large part is a first quarter league as much as it is a fourth quarter league, and it is 48 minutes and every minute matters. Coming into this, Orlando is a very good first quarter team. We talked about it, the need to jump into the game early, but give Orlando a lot of credit. Hard playing team, they play with a lot of force, a lot of attitude, and they defend. It is a tough game, it is a rock fight type game if you want to have any chance at all. They dictated most everything throughout the game and we have to play a lot better.",
+   "video_id": "zmszS8kNTHM"
+  }
+ }
 }

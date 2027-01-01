@@ -1,0 +1,249 @@
+{
+  "video_title": "Grayson Allen Talks About Home Loss vs. Spurs | 12/31/2026",
+  "speakers_seen": [
+    "Grayson Allen"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Grayson Allen",
+      "timestamp": "00:17",
+      "summary_phrase": "San Antonio's defensive pressure and switching caused Charlotte's offensive struggles",
+      "names_mentioned": [],
+      "excerpt": "they really picked up their pressure into the ball and they were switching, they're physical in the switching",
+      "quote": "They really picked up their pressure into the ball and they were switching, they're physical in the switching, so everything was pushed out and it got tough for us. We were running all of our offense outside the three-point line and we weren't getting into the paint much, so it made it tough for us to get good looks and we had to settle for a lot of late shot clock heaves.",
+      "text_blocks": [],
+      "start_seconds": 17,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Grayson Allen on the loss to the Spurs: They were physical in their switching and pushed our offense out, so we were running everything outside the three point line and settling for late shot clock heaves.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Grayson Allen discusses the challenges the Charlotte Hornets faced against the San Antonio Spurs' defensive pressure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Grayson Allen",
+      "timestamp": "00:58",
+      "summary_phrase": "Spurs' lob passing to Wembanyama is difficult to defend",
+      "names_mentioned": [
+        "Wembanyama"
+      ],
+      "excerpt": "they've close to mastered the lob throwing to Wembanyama, which is very, very tough to guard",
+      "quote": "They have a similar play style to a couple other teams, but offensively they've close to mastered the lob throwing to Wembanyama, which is very, very tough to guard. It puts the defense in a really tough position because they have good ball handlers, guys that are a threat in the paint to get downhill and score, and those guys have been, in games that I've watched and tonight, been really good passers too in finding him when our five steps up just a little bit to stop the ball.",
+      "text_blocks": [],
+      "start_seconds": 58,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Grayson Allen says the Spurs have close to mastered the lob to Wembanyama: It puts the defense in a really tough position because they have good ball handlers who are also really good passers.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "CHA",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Grayson Allen explains why the San Antonio Spurs' lob passing to Victor Wembanyama is difficult to defend.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Grayson Allen",
+      "timestamp": "02:09",
+      "summary_phrase": "Naz Reid's versatility and playmaking ability provide offensive mismatches",
+      "names_mentioned": [
+        "Naz Reid"
+      ],
+      "excerpt": "he's a mismatch opportunity for a lot of guys, but we're getting the ball early in possessions",
+      "quote": "He gives us some different looks offensively with what we can do. With his height, he's a mismatch opportunity for a lot of guys, but we're getting the ball early in possessions and he's driving downhill, making decisions in the paint. He's a really good finisher, but he's been passing the ball really well, so all of his versatility offensively really helps us and allows other four guys on the court to play in some different positions off of him.",
+      "text_blocks": [],
+      "start_seconds": 129,
+      "end_seconds": 160,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Grayson Allen on Naz Reid: His versatility offensively really helps us and allows the other four guys on the court to play in some different positions off of him.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Naz Reid"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Grayson Allen describes the offensive versatility and playmaking impact of teammate Naz Reid.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Grayson Allen",
+      "timestamp": "02:56",
+      "summary_phrase": "Christian Anderson Jr.'s shot-making and playmaking skills are elite",
+      "names_mentioned": [
+        "Christian Anderson Jr."
+      ],
+      "excerpt": "he's creating his own. It's not all catch and shoot open looks, he's pretty good at creating",
+      "quote": "He's very talented and he's a shot maker too. He's creating his own. It's not all catch and shoot open looks, he's pretty good at creating threes for himself off the dribble in the pick and roll or he elevates very high on some of those mid-range jumpers that he's been knocking down at a pretty good rate. Really good shooter, but it's not just catch and shoot threes, it's a little bit of everything over the court.",
+      "text_blocks": [],
+      "start_seconds": 176,
+      "end_seconds": 206,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Grayson Allen on Christian Anderson Jr: He is very talented and a shot maker. It is not all catch and shoot open looks, he is pretty good at creating threes for himself off the dribble.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Christian Anderson Jr."
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Grayson Allen praises the shot-making and playmaking abilities of teammate Christian Anderson Jr.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Grayson Allen",
+      "timestamp": "03:40",
+      "summary_phrase": "Need to improve decision-making and offensive execution against physical defenses",
+      "names_mentioned": [
+        "Naz Reid",
+        "Brandon"
+      ],
+      "excerpt": "we need to figure out in the moment and adjust to getting the ball in someone else's hands",
+      "quote": "We have been talking through some of the moments out there on the court and some of the decision making. There was a stretch where we put Naz in a tough position handling against one of their better defenders. Some things we need to figure out in the moment and adjust to getting the ball in someone else's hands, letting our five set a high screen if they're going to pressure us at half court. Offensively when teams slow us down, we need to do a better job of finding Brandon, finding him in mismatch situations.",
+      "text_blocks": [],
+      "start_seconds": 220,
+      "end_seconds": 257,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Grayson Allen on offensive adjustments: When teams slow us down, we need to do a better job of finding Brandon in mismatch situations.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Naz Reid",
+          "Brandon Miller"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Grayson Allen discusses the need for better offensive execution and decision-making by his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Grayson Allen",
+      "timestamp": "05:17",
+      "summary_phrase": "Coach Lee holds the team to a high defensive standard",
+      "names_mentioned": [
+        "Lee"
+      ],
+      "excerpt": "he's constantly calling guys out when we don't play to the level that is expected of us",
+      "quote": "A very high standard. He's constantly calling guys out when we don't play to the level that is expected of us, which is what a good coach does. He expects a lot out of all of our guys and there is nobody's hiding defensively on our team. Everyone is challenged to guard and step up and guard. He trusts us, but he also demands some of that out of us, and I think we've done a pretty good job of stepping up and meeting that.",
+      "text_blocks": [],
+      "start_seconds": 317,
+      "end_seconds": 350,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Grayson Allen on Coach Lee: He holds the team to a very high standard and is constantly calling guys out when we do not play to the level expected of us. There is nobody hiding defensively on our team.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Lee"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Grayson Allen describes the high defensive standards set by coach Lee for the Charlotte Hornets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Grayson Allen",
+      "timestamp": "06:21",
+      "summary_phrase": "Confidence in the team's ability to compete with the league's best",
+      "names_mentioned": [],
+      "excerpt": "I don't see why we can't compete with the best teams in the league",
+      "quote": "I don't see why we can't compete with the best teams in the league. Offensive talent is there, guys have been playing well defensively with how we play defensively physically, and the offensive rebounders we have puts us in a spot each game to get more possessions than the other team. That combined with three-point shooting talent that we have and guys that are playing, and guys that are hurt right now, as well as some offensive versatility, it's a good recipe to being able to hang with anyone.",
+      "text_blocks": [],
+      "start_seconds": 381,
+      "end_seconds": 415,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Grayson Allen: I do not see why we cannot compete with the best teams in the league. The offensive talent is there and we have a good recipe to be able to hang with anyone.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Grayson Allen expresses confidence in the Charlotte Hornets' ability to compete with the best teams in the league.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "wB7EAF6ruXI",
+  "url": "https://www.youtube.com/watch?v=wB7EAF6ruXI",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-31T21:42:33Z",
+  "duration_seconds": 440,
+  "processed_at": "2027-01-01T01:27:10Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}

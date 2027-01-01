@@ -1,0 +1,277 @@
+{
+  "video_title": "Chris Finch Pregame Interview With Alan Horton | 12.31.26",
+  "speakers_seen": [
+    "Alan Horton",
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "timestamp": "00:17",
+      "summary_phrase": "Chris Finch on adjusting to Nikola Jokic and the Nuggets",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "Great players, great teams make adjustments, you know, we expect to see some adjustments particularly around Jokic.",
+      "quote": "Great players, great teams make adjustments, you know, we expect to see some adjustments particularly around Jokic. He had a really good game against us, but I think some things that we did that they'll look to counter off of. I think that's the single biggest thing, trying to predict what those might be and having an answer for them in advance.",
+      "text_blocks": [],
+      "start_seconds": 17,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Chris Finch says the key to facing the Nuggets is anticipating adjustments around Nikola Jokic. He notes that great teams make changes and the Timberwolves are focused on having an answer in advance.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "MIN",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the team's strategy for preparing for adjustments made by Nikola Jokic and the Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "00:51",
+      "summary_phrase": "Chris Finch on Nikola Jokic's impact on his teammates",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "He's just so good at making everyone the best version of themselves on the floor.",
+      "quote": "He's just so good at making everyone the best version of themselves on the floor, and you got to find a way to negate that. Sometimes we try to make him score, sometimes we try to make him pass. Like again, with all great players you got to try to give them different looks all the time and not every game is going to be the same.",
+      "text_blocks": [],
+      "start_seconds": 51,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch on defending Nikola Jokic: You have to give him different looks. He is so good at making everyone the best version of themselves that you have to constantly mix up whether you make him score or make him pass.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "MIN",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Chris Finch explains the defensive challenges of trying to contain Nikola Jokic and his impact on his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "02:02",
+      "summary_phrase": "Chris Finch on Rudy Gobert's leadership and performance",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "That's really the best type of leadership you could ask from a guy like Rudy.",
+      "quote": "That's really the best type of leadership you could ask from a guy like Rudy. He's all about the right things, he's all about winning, being there for his teammates. That was huge, and not just to be there because we're extremely beat up as you all know, but just to play the way he did too was inspirational.",
+      "text_blocks": [],
+      "start_seconds": 122,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Chris Finch calls Rudy Gobert's recent play inspirational. He praised Gobert for his leadership and commitment to winning while the team deals with being extremely beat up.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch praises Rudy Gobert for his leadership and performance while the team deals with multiple injuries.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "02:36",
+      "summary_phrase": "Chris Finch on bench production and player development",
+      "names_mentioned": [
+        "Isaiah",
+        "Cody"
+      ],
+      "excerpt": "Those guys have kind of met the moment, they've stayed ready.",
+      "quote": "We've been very pleased, and those guys have kind of met the moment, they've stayed ready. Isaiah has been great as defense, I'm really pleased with, and Cody's offense has sharpened up, he's been aggressive, looks confident out there. Those are the things we've been preaching to him, and he's got the opportunity now to make the most of it.",
+      "text_blocks": [],
+      "start_seconds": 156,
+      "end_seconds": 179,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch is pleased with the bench production, noting that Isaiah has been great defensively and Cody has been aggressive and confident with his increased opportunity.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Isaiah Miller",
+          "Cody Williams"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch comments on the recent performance and development of bench players Isaiah and Cody.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "03:11",
+      "summary_phrase": "Chris Finch on the growth of Timberwolves fan support",
+      "names_mentioned": [],
+      "excerpt": "It's great, we have a lot of Wolves fans. It's been growing and growing.",
+      "quote": "It's great, we have a lot of Wolves fans. It's been growing and growing. I noticed it a few years ago, particularly in those Denver games, Phoenix games. Those teams, a lot of out West cities, and now we go to some arenas and it feels like you just see as many Wolves shirts as you do the home team.",
+      "text_blocks": [],
+      "start_seconds": 191,
+      "end_seconds": 214,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Chris Finch says he has noticed the growth of Timberwolves fan support on the road, noting that in some arenas it feels like you see as many Wolves shirts as you do for the home team.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "DEN",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Chris Finch reflects on the growth of the Timberwolves fan base during road games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "03:50",
+      "summary_phrase": "Chris Finch on LaMelo Ball's inbound play",
+      "names_mentioned": [
+        "LaMelo Ball",
+        "Jaden"
+      ],
+      "excerpt": "LaMelo did exactly what he was supposed to do.",
+      "quote": "I was trying to yell to Jaden to tip it in and he heard me, but it's a situation we have talked about in the past and doesn't come up very often, and LaMelo did exactly what he was supposed to do.",
+      "text_blocks": [],
+      "start_seconds": 230,
+      "end_seconds": 246,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Chris Finch reflects on a late inbound play involving LaMelo Ball, noting that he tried to yell to Jaden to tip it in and that the team has discussed those rare situations in the past.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaden McDaniels",
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "MIN",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses a specific inbound play involving Jaden McDaniels and LaMelo Ball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Chris Finch",
+      "timestamp": "06:07",
+      "summary_phrase": "Chris Finch on officiating inconsistency and game flow",
+      "names_mentioned": [],
+      "excerpt": "I do think there's a lot of gray area there, there's a lot of interpretation.",
+      "quote": "I do think there's a lot of gray area there, there's a lot of interpretation. I think sometimes they don't see it, I think they're trying to kind of look to see what might have happened in an effort to make sure the game stays clean. They do have the license to do that, but it's really hard sometimes to determine what is the trigger and what isn't.",
+      "text_blocks": [],
+      "start_seconds": 367,
+      "end_seconds": 393,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch discusses the gray area in officiating, noting that while referees have the license to ensure the game stays clean, it is often hard to determine what the trigger is for their interpretations.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch shares his thoughts on the inconsistency of officiating and the difficulty of interpreting rules.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Chris Finch",
+      "timestamp": "06:46",
+      "summary_phrase": "Chris Finch on the league's focus on speeding up the game",
+      "names_mentioned": [],
+      "excerpt": "There's been a lot of talk internally with coaches meetings to speed up the game.",
+      "quote": "There's been a lot of talk internally with coaches meetings to speed up the game, speed up the game, speed up the game, and these things don't speed up the game. Which I'm fine with, you know, let's if we're going to get it right then let's get it right everywhere, be consistent everywhere.",
+      "text_blocks": [],
+      "start_seconds": 406,
+      "end_seconds": 427,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Chris Finch pushes back on league efforts to speed up the game, noting that certain officiating changes do not actually speed up the game and calling for more consistency across the board.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the league's internal focus on speeding up the game and his preference for consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "7MwVMG_OSek",
+  "url": "https://www.youtube.com/watch?v=7MwVMG_OSek",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-31T21:34:43Z",
+  "duration_seconds": 440,
+  "processed_at": "2027-01-01T01:27:11Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}

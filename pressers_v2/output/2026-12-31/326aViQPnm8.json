@@ -1,0 +1,291 @@
+{
+  "video_title": "Stephon Castle on Letting the Game Come to Him",
+  "speakers_seen": [
+    "Stephon Castle"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Stephon Castle",
+      "timestamp": "00:14",
+      "summary_phrase": "Stephon Castle on the significance of breaking records with the Spurs",
+      "names_mentioned": [
+        "Vic"
+      ],
+      "excerpt": "Any time you could break a record, you try and go for it and obviously get celebrated for it.",
+      "quote": "It means a lot. I think we're lucky to be with an organization that's obviously had a lot of greats come through here. Any time you could break a record, you try and go for it and obviously get celebrated for it, but I think some of that level is all Vic right there. He's been different since day one, so I'm happy to see that for him.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Stephon Castle on breaking records with the Spurs: It means a lot to be with an organization that has had so many greats come through. He credits Victor Wembanyama for being different since day one.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephon Castle discusses the team's record-breaking performance and credits Victor Wembanyama for his impact since his debut.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Stephon Castle",
+      "timestamp": "00:58",
+      "summary_phrase": "Stephon Castle on his development as a primary ball-handler",
+      "names_mentioned": [],
+      "excerpt": "It allows me to have more reps as a primary handler.",
+      "quote": "It allows me to have more reps as a primary handler. Usually, I get into the best point-of-attack defender, but I think the guys that we have on the court just make everything so easy. When we move the ball, anybody can facilitate, anybody can create. The ball ends up in my hands a lot of the time and I just try and make the right play. We're a really talented team, so they finish it off for me.",
+      "text_blocks": [],
+      "start_seconds": 58,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Stephon Castle on his role as a primary ball handler: The guys on the court make everything easy. When we move the ball anybody can facilitate and create.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle explains how his role as a primary ball-handler is supported by his teammates' ability to facilitate and finish plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Stephon Castle",
+      "timestamp": "01:41",
+      "summary_phrase": "Stephon Castle on improving his passing and aggressiveness",
+      "names_mentioned": [],
+      "excerpt": "I think just not telegraphing things. I think trying to find my aggressiveness throughout the game.",
+      "quote": "I think just not telegraphing things. I think trying to find my aggressiveness throughout the game and allowing that to open up things for me. Most of the time, my reads are right in front of me, so just trying to keep the game as simple as possible and it makes it a lot easier for everybody.",
+      "text_blocks": [],
+      "start_seconds": 101,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Stephon Castle on his development: I am trying to find my aggressiveness throughout the game and keep things as simple as possible to make it easier for everybody.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle describes his focus on improving his passing reads and maintaining aggressiveness during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Stephon Castle",
+      "timestamp": "02:24",
+      "summary_phrase": "Stephon Castle on Victor Wembanyama's character and competitive drive",
+      "names_mentioned": [
+        "Vic"
+      ],
+      "excerpt": "He wants every challenge that gets presented to him and he attacks it head first.",
+      "quote": "He embraces all of it. He wants every challenge that gets presented to him and he attacks it head first, no matter what it is, whether he's challenging himself, challenging our team, whatever it is, he always attacks it head first. So I think that's just his character, honestly.",
+      "text_blocks": [],
+      "start_seconds": 144,
+      "end_seconds": 163,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Stephon Castle on Victor Wembanyama: He wants every challenge that gets presented to him and he attacks it head first no matter what it is. That is just his character.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle praises Victor Wembanyama for his competitive nature and his willingness to embrace challenges.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Stephon Castle",
+      "timestamp": "03:12",
+      "summary_phrase": "Stephon Castle on the team's defensive strategy against the Hornets",
+      "names_mentioned": [
+        "Naz",
+        "Brandon"
+      ],
+      "excerpt": "Trying to be as physical with them while also being smart as possible.",
+      "quote": "Trying to be as physical with them while also being smart as possible. They have a select few handlers that usually have the ball at the end of possessions, so the more we could wear them out throughout the 48 minutes, starting from the first five, would have been beneficial for us, and I think we did a good job of doing that.",
+      "text_blocks": [],
+      "start_seconds": 192,
+      "end_seconds": 216,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Stephon Castle on the defensive plan against the Hornets: We were trying to be as physical as possible and wear them out throughout the 48 minutes.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Stephon Castle explains the defensive strategy the Spurs employed to wear down the Charlotte Hornets' primary ball-handlers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Stephon Castle",
+      "timestamp": "03:43",
+      "summary_phrase": "Stephon Castle on his growth and team connections",
+      "names_mentioned": [],
+      "excerpt": "The relationships, connections, obviously playing in crazy environments, I think putting it all together.",
+      "quote": "It's been very special. The relationships, connections, obviously playing in crazy environments, I think putting it all together has definitely been a great year for me.",
+      "text_blocks": [],
+      "start_seconds": 223,
+      "end_seconds": 233,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Stephon Castle reflects on his rookie year: The relationships and connections have been very special. Putting it all together has definitely been a great year for me.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle reflects on his rookie year and the importance of building relationships and connections with his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Stephon Castle",
+      "timestamp": "04:10",
+      "summary_phrase": "Stephon Castle on imposing his will on defense",
+      "names_mentioned": [
+        "Naz"
+      ],
+      "excerpt": "I was just trying to impose my will on the game.",
+      "quote": "I was just trying to impose my will on the game. I know they had sparked a little bit of a run, had scored a couple possessions in a row, so I think we're at our best when our defense is clicking. So just trying to impose my will on that end, and when they have him initiating the offense and me on the ball, I think hitting up the ball as much as I can will help the defenders behind me.",
+      "text_blocks": [],
+      "start_seconds": 250,
+      "end_seconds": 282,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Stephon Castle on his defensive mindset: I was just trying to impose my will on the game. We are at our best when our defense is clicking.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle discusses his defensive mindset during a game run and how his pressure helps the team's overall defensive performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Stephon Castle",
+      "timestamp": "04:50",
+      "summary_phrase": "Stephon Castle on Victor Wembanyama's poise and comfort",
+      "names_mentioned": [],
+      "excerpt": "He's been real poised since his first game back.",
+      "quote": "He's been real poised since his first game back, and I think the more he plays, the more comfortable he gets, the more he understands our plays and where his spots are at with our team. Obviously, he looked great tonight, and I think he'll continue to be helpful for us.",
+      "text_blocks": [],
+      "start_seconds": 290,
+      "end_seconds": 310,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Stephon Castle on Victor Wembanyama: He has been real poised since his first game back. The more he plays the more comfortable he gets and the more he understands our spots.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle comments on Victor Wembanyama's increasing comfort and poise within the team's offensive system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Stephon Castle",
+      "timestamp": "05:28",
+      "summary_phrase": "Stephon Castle on the team's growing trust and standard",
+      "names_mentioned": [],
+      "excerpt": "I think our trust and connectedness in each other has grown so much through then.",
+      "quote": "I think our trust and connectedness in each other has grown so much through then. I think we just all love playing with each other, honestly. No matter what it's been, whether it was the playoffs, the cup, a regular Wednesday night here in Charlotte, I feel like what we expect from each other on a day-in and day-out basis is continuing to grow, and it's becoming a standard for us.",
+      "text_blocks": [],
+      "start_seconds": 328,
+      "end_seconds": 355,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Stephon Castle on the Spurs team culture: Our trust and connectedness has grown so much. What we expect from each other on a day in and day out basis is becoming a standard for us.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle discusses how the team's trust and standards have evolved throughout the season regardless of the opponent or setting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "326aViQPnm8",
+  "url": "https://www.youtube.com/watch?v=326aViQPnm8",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-31T22:12:02Z",
+  "duration_seconds": 380,
+  "processed_at": "2027-01-01T01:27:01Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}

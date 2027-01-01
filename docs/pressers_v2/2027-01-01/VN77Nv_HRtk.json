@@ -1,0 +1,258 @@
+{
+  "video_title": "Full Denver Nuggets Postgame Media Availability vs. MIN🎙",
+  "speakers_seen": [
+    "Coach Adelman",
+    "Julian Strawther",
+    "Kris Dunn"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Adelman",
+      "timestamp": "00:04",
+      "summary_phrase": "Coach Adelman praises Julian Strawther's performance after a tough shooting night",
+      "names_mentioned": [
+        "Julian Strawther"
+      ],
+      "excerpt": "Here is all the crap, but comes out tonight, confident, ready to play, 8 for 13, made 4 3s.",
+      "quote": "Guys that had tough nights shooting the ball made shots. I was really proud of Julian Strawther. He had a tough night at home, here is all the crap, but comes out tonight, confident, ready to play, 8 for 13, made 4 3s, 6 assists, 27 points, just played great. That is yet to be a tough short memory in this league and he did do that tonight.",
+      "start_seconds": 4,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Coach Adelman on Julian Strawther bouncing back after a tough shooting night: He had a tough night at home, here is all the crap, but comes out tonight, confident, ready to play. He just played great.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Julian Strawther"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Coach Adelman discusses Julian Strawther's performance following a difficult shooting game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Adelman",
+      "timestamp": "00:45",
+      "summary_phrase": "Coach Adelman on the team's offensive execution and ball movement",
+      "names_mentioned": [
+        "Christian Braun",
+        "Ryan",
+        "Jamal Murray"
+      ],
+      "excerpt": "When our two best guys are creating shots and I thought Christian Braun and CB did too.",
+      "quote": "When our two best guys are creating shots and I thought Christian Braun and CB did too, they attacked the paint and kicked. Ryan in his short stint found people. The responsibility of a player is to do what their strengths are. If guys attack and get him open, he has to let the thing fly. That is what he is supposed to do for our team. His floor game overall was really good too, the dribble handoff game, got to the basket, just really complimented everybody else and obviously Jamal had another night.",
+      "start_seconds": 45,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Adelman on the Nuggets offensive execution: The responsibility of a player is to do what their strengths are. If guys attack and get him open, he has to let the thing fly.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Christian Braun",
+          "Jamal Murray"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Coach Adelman explains the team's offensive execution and the roles of specific players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Adelman",
+      "timestamp": "01:21",
+      "summary_phrase": "Coach Adelman credits defensive intensity for forcing turnovers",
+      "names_mentioned": [
+        "Christian Braun",
+        "Luka Doncic",
+        "McDaniels"
+      ],
+      "excerpt": "Christian Braun took the challenge of Luka Doncic, he is an All-Star player.",
+      "quote": "Christian Braun took the challenge of Luka Doncic, he is an All-Star player. CB with McDaniels, the activity, guys covering for each other, it has been who we have been as of late and that is who we are going to be. This team has changed a lot since the trade. Love to get Derek back and obviously Rui to create some depth, but you have to give our guys credit. We basically played four smalls and Jokic throughout most of the game and when he got in foul trouble, Marvin came in and did his job.",
+      "start_seconds": 81,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Coach Adelman on the Nuggets defensive identity: Christian Braun took the challenge of Luka Doncic. The activity, guys covering for each other, it has been who we have been as of late and that is who we are going to be.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Christian Braun",
+          "Luka Doncic",
+          "Jaden McDaniels",
+          "Nikola Jokic",
+          "Marvin Bagley III"
+        ],
+        "teams": [
+          "DEN",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Coach Adelman discusses defensive efforts and lineup adjustments made during the game against Minnesota.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Julian Strawther",
+      "timestamp": "02:44",
+      "summary_phrase": "Julian Strawther emphasizes defensive impact as a team priority",
+      "names_mentioned": [],
+      "excerpt": "That was our biggest point of emphasis just trying to make an impact on that side of the ball.",
+      "quote": "That was our biggest point of emphasis just trying to make an impact on that side of the ball, whether it be picking up, putting our hands on somebody or just doing something to try to muck the game up a little bit. So I think we did a better job of that and we can continue to grow.",
+      "start_seconds": 164,
+      "end_seconds": 187,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Julian Strawther on the Nuggets defensive approach: That was our biggest point of emphasis just trying to make an impact on that side of the ball, whether it be picking up, putting our hands on somebody or just doing something to muck the game up.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Julian Strawther reflects on the team's defensive focus and intensity during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Julian Strawther",
+      "timestamp": "03:05",
+      "summary_phrase": "Julian Strawther on the bench unit's growing chemistry and identity",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "Lately we have been building some momentum just in terms of putting out positive outings.",
+      "quote": "Lately we have been building some momentum just in terms of putting out positive outings and bringing energy to the game. We are starting to understand, everybody is starting to understand their role and identity and what they need to do to help the team and I think the bench is going to continue to grow. On a night where Nikola was in foul trouble and did not play his typical minutes, everybody is starting to understand their role and identity.",
+      "start_seconds": 185,
+      "end_seconds": 216,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Julian Strawther on the Nuggets bench unit: Everybody is starting to understand their role and identity and what they need to do to help the team and I think the bench is going to continue to grow.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Julian Strawther discusses the bench unit's growing chemistry and identity while Nikola Jokic was in foul trouble.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kris Dunn",
+      "timestamp": "04:42",
+      "summary_phrase": "Kris Dunn identifies defensive intensity as the key to the win",
+      "names_mentioned": [],
+      "excerpt": "I think our intensity. I think everybody knew we had to raise our urgency for this one.",
+      "quote": "I think our intensity. I think everybody knew we had to raise our urgency for this one. It is kind of like a playoff vibe, being able to play the team back-to-back so quickly and I think defensively we did some good things tonight.",
+      "start_seconds": 282,
+      "end_seconds": 299,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kris Dunn on the intensity of the Nuggets win: I think everybody knew we had to raise our urgency for this one. It is kind of like a playoff vibe, being able to play the team back to back so quickly.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Kris Dunn explains the importance of defensive intensity and urgency in the win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kris Dunn",
+      "timestamp": "05:32",
+      "summary_phrase": "Kris Dunn praises the bench unit's contribution during foul trouble",
+      "names_mentioned": [
+        "Nikola Jokic",
+        "Bags",
+        "Julian Strawther",
+        "Bryce",
+        "Ryan",
+        "Ryan Nimhard"
+      ],
+      "excerpt": "Bags came in and did an unbelievable job, Julian Strawther he came in and did unbelievable job.",
+      "quote": "They came in and kept the urgency up. Bags came in and did an unbelievable job, Julian Strawther he came in and did unbelievable job with the scoring, Bryce he came in and gave us some energy and that is what we are going to need. Even even my boy Nim, Ryan Nimhard he came in, gave us some good energy. I think we got to just do that collectively as a group, everybody come in and just contribute.",
+      "start_seconds": 332,
+      "end_seconds": 362,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kris Dunn on the bench contribution: They came in and kept the urgency up. Julian Strawther did an unbelievable job with the scoring, Bryce gave us some energy and that is what we are going to need.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Marvin Bagley III",
+          "Julian Strawther",
+          "Bryce McGowens",
+          "Ryan Nembhard"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kris Dunn praises the bench unit's contributions and energy during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "VN77Nv_HRtk",
+  "url": "https://www.youtube.com/watch?v=VN77Nv_HRtk",
+  "channel_team": "Denver Nuggets",
+  "published": "2027-01-01T00:45:55Z",
+  "duration_seconds": 413,
+  "processed_at": "2027-01-01T01:26:17Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}

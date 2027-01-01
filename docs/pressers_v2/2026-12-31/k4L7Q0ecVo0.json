@@ -1,0 +1,233 @@
+{
+  "video_title": "Mike Woodson reveals Kings’ Keegan Murray to return vs. Nets | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:10",
+      "summary_phrase": "Keegan Murray returning to the lineup against the Nets",
+      "names_mentioned": [
+        "Keegan Murray"
+      ],
+      "excerpt": "Keegan will be back tonight, which is kind of nice to see",
+      "quote": "You might say that. I can't say it. I just got to keep coaching the players that are in uniform and Keegan will be back tonight, which is kind of nice to see and we'll put him out there and hopefully he can run up and down and do some nice things for us.",
+      "text_blocks": [],
+      "start_seconds": 10,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Keegan Murray is back in the lineup for the Kings tonight against the Nets. Mike Woodson says it is nice to see him back and he will be out there ready to go.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keegan Murray"
+        ],
+        "teams": [
+          "SAC",
+          "BKN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Head coach Mike Woodson announces that Keegan Murray will return to the lineup for the game against the Brooklyn Nets.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:35",
+      "summary_phrase": "No medical minute restrictions for Keegan Murray's return",
+      "names_mentioned": [
+        "Keegan Murray"
+      ],
+      "excerpt": "I wasn't given any from the medical side, you know, I mean he's free to go",
+      "quote": "No, not at all. I wasn't given any from the medical side, you know, I mean he's free to go. So, but I still got to gauge it, see how he's moving and see where his wind is in terms of conditioning running up and down.",
+      "text_blocks": [],
+      "start_seconds": 35,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "Keegan Murray will not have any medical minute restrictions in his return tonight. Mike Woodson says he is free to go but will monitor his conditioning throughout the game.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keegan Murray"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mike Woodson clarifies that Keegan Murray has no medical restrictions upon his return to the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:56",
+      "summary_phrase": "Malik Monk to lead the second unit in Gabe Vincent's absence",
+      "names_mentioned": [
+        "Malik Monk",
+        "Gabe Vincent"
+      ],
+      "excerpt": "Malik will be first man up to help run our second unit",
+      "quote": "Malik will be first man up to help run our second unit, which he's had some experience in doing that in the past. So, I'm going to put the ball in his hands and Sharp is going to have to handle it some and see what happens.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 74,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "With Gabe Vincent out, Malik Monk will be the first man up to run the second unit for the Kings. Mike Woodson plans to put the ball in his hands to see what happens.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Malik Monk",
+          "Gabe Vincent"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson discusses how Malik Monk will take over leading the second unit while Gabe Vincent is sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:23",
+      "summary_phrase": "Mike Woodson's assessment of Malik Monk's recent play",
+      "names_mentioned": [
+        "Malik Monk",
+        "Gabe Vincent"
+      ],
+      "excerpt": "He's been playing some pretty good basketball for us",
+      "quote": "He's been playing some pretty good basketball for us, but now that Gabe is out, his minutes will probably grow a lot more. So, we'll see what happens.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mike Woodson expects Malik Monk's minutes to grow significantly while Gabe Vincent is sidelined. Monk has been playing some pretty good basketball for the team lately.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Malik Monk",
+          "Gabe Vincent"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson explains that Malik Monk will see an increase in playing time due to Gabe Vincent's absence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:11",
+      "summary_phrase": "Mike Woodson on the upcoming matchup against Mikal Bridges",
+      "names_mentioned": [
+        "Darius Garland",
+        "Mikal Bridges"
+      ],
+      "excerpt": "Every night is a major matchup for him",
+      "quote": "Every night is a major matchup for him and Mikal, who I know extremely well. I recruited Mikal, I recruited Claxton, Wolf, along with A-Cuff when I was at Indiana. So, I had some dealings with all those young men and they're all talented and now they all playing at the big-time level. Mikal has played well for Brooklyn, which I expected he would, and our guys, A-Cuff has played well for us, so it should be a good matchup.",
+      "text_blocks": [],
+      "start_seconds": 131,
+      "end_seconds": 162,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Woodson reflects on his history with Mikal Bridges and Nic Claxton, noting he recruited them during his time at Indiana. He says it should be a good matchup tonight.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mikal Bridges",
+          "Nic Claxton"
+        ],
+        "teams": [
+          "SAC",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Mike Woodson reflects on his history recruiting players like Mikal Bridges and Nic Claxton ahead of the game against Brooklyn.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mike Woodson",
+      "timestamp": "03:00",
+      "summary_phrase": "Reflecting on Mike Woodson's brief tenure with the Kansas City Kings",
+      "names_mentioned": [
+        "Larry Brown",
+        "Sam Lacey"
+      ],
+      "excerpt": "I became a very good dear friend of mine, Larry Brown. He traded me",
+      "quote": "Just being able to the short time that I played for him, which he became a very good dear friend of mine, Larry Brown. He traded me and I I always I won an NBA title with him, being the mastermind behind that Piston run that we had and I I always give him a hard time because he did trade me for a guy that played for Kansas City Kings, Sam Lacey, no time legend. But it really jump-started my career once I got to Kansas City, my my career took off and I was able to stay another 10 years or so in the league and and play, but I wasn't there long, I can tell you that.",
+      "text_blocks": [],
+      "start_seconds": 180,
+      "end_seconds": 226,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Mike Woodson shares a story about being traded by Larry Brown for Sam Lacey. He says the move to the Kansas City Kings actually jump started his career and allowed him to stay in the league for another decade.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Larry Brown",
+          "Sam Lacey"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson shares a personal anecdote about his time playing for Larry Brown and being traded to the Kansas City Kings.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "k4L7Q0ecVo0",
+  "url": "https://www.youtube.com/watch?v=k4L7Q0ecVo0",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-31T22:14:07Z",
+  "duration_seconds": 245,
+  "processed_at": "2027-01-01T01:26:54Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

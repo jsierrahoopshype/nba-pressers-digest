@@ -1,0 +1,88 @@
+{
+  "video_title": "Taylor Jenkins Postgame Press Conference | 12.31.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:13",
+      "summary_phrase": "Taylor Jenkins praises the performance of young players",
+      "names_mentioned": [
+        "Braden",
+        "Tyler",
+        "Cass"
+      ],
+      "excerpt": "I thought those three guys were really good tonight.",
+      "quote": "I thought those three guys were really good tonight. Braden for the most part throughout the game, especially in the second half, I thought he was really good. He was in attack mode, did a really good job playing off the ball, especially when we had Tyler or Cass initiating the offense. They deployed a lot of resources on Tyler, so Braden did a good job off the ball. In the second half, Cass just defensive activity, I thought was really good. He executed the game plan at a really high level, scoring inside and then obviously we needed his threes to fall. He had been missing some shots in the last couple games, so really good for him. He has been putting the work in, so seeing the ball go through the net is a product of the work he has been doing. Nate, both sides of the floor, they were moving a lot, they got a lot of guys that play with a lot of force. I thought he did a pretty good job holding his own there and just playing a clean game in transition, second-side actions, getting downhill, finishing through contact. Overall, really good to see those three guys in the same game actually have a really good game.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins praised the development of Braden, Cass, and Nate after tonight's game, noting that their performance was a direct product of the work they have been putting in behind the scenes.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Braden",
+          "Tyler",
+          "Cass",
+          "Nate"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Taylor Jenkins discusses the individual performances of three young players following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:11",
+      "summary_phrase": "Taylor Jenkins on the team's defensive focus and execution",
+      "names_mentioned": [],
+      "excerpt": "It was really the defense. I mean, I thought we did a pretty decent job offensively tonight.",
+      "quote": "It was really the attention to detail on defense. They got some easy buckets. Obviously we missed some shots, they turned up their pressure, but it was really the defense. I mean, I thought we did a pretty decent job offensively tonight. They didn't really do a good job getting into the paint, that's what they take away, knocking down threes, had 30 assists, but it was the defense. Can't give up close to 130 points and it really started there after that first timeout they called.",
+      "text_blocks": [],
+      "start_seconds": 71,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins pointed to defensive lapses as the primary reason for the loss tonight, stating that the team cannot afford to give up close to 130 points if they want to be competitive.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins reflects on the team's defensive struggles and lack of attention to detail during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "1QA1wuwCQMg",
+  "url": "https://www.youtube.com/watch?v=1QA1wuwCQMg",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-31T22:59:43Z",
+  "duration_seconds": 103,
+  "processed_at": "2027-01-01T01:26:36Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}

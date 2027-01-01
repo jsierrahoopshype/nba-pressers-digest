@@ -1,0 +1,183 @@
+{
+  "video_title": "Hawks vs. Bucks Postgame Press Conference: Head Coach Quin Snyder",
+  "speakers_seen": [
+    "Quin Snyder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:13",
+      "summary_phrase": "Quin Snyder on Dyson Daniels' impact beyond the box score",
+      "names_mentioned": [
+        "Dyson Daniels"
+      ],
+      "excerpt": "You just can't appreciate what he does by looking at a box score.",
+      "quote": "I think it's an interesting, you know, I talk about the box score a lot, and I won't go into a diatribe on that. But to the extent that people look at a stat line, if they saw this, it's impressive, but sometimes they only look at points. You just can't appreciate what he does by looking at a box score. Even when you watch the game, there's times if you watch the game and you're following the ball, you don't see him until he rebounds it or steals it. In my mind, it's almost, I don't want to go too far here and try to be philosophical about it, but to the extent that a player who just drives winning and doesn't care what that looks like, clearly the defense is hugely impactful.",
+      "verbatim_original_language": "",
+      "start_seconds": 13,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Quin Snyder on Dyson Daniels: You just cannot appreciate what he does by looking at a box score. He defies the logic of how we often look at the game.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dyson Daniels"
+        ],
+        "teams": [
+          "ATL",
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Quin Snyder discusses Dyson Daniels' defensive impact and how his contributions often go beyond what is recorded in a traditional box score.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Quin Snyder",
+      "timestamp": "01:13",
+      "summary_phrase": "Quin Snyder on Dyson Daniels' unique approach to winning games",
+      "names_mentioned": [
+        "Dyson Daniels"
+      ],
+      "excerpt": "He's a player who just drives winning and doesn't care what that looks like.",
+      "quote": "To the extent that a player who just drives winning and doesn't care what that looks like, clearly the defense is hugely impactful. But if you look at any advanced metric and see what we do as a team, we've got other good players on the team, we know that, and Dyson knows that. But if you ask his teammates, they'll say the same thing that I'm saying. The ways that he impacts the game don't always show up on the stat sheet, and they don't always show up in the box score. It shows up at times when you're plus-36 on the box score and he scores four points. Explain that to me. He kind of defies the logic of how we often look at the game, and we're all guilty of it. I am too.",
+      "verbatim_original_language": "",
+      "start_seconds": 73,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Quin Snyder on Dyson Daniels being plus 36 while scoring only four points: He kind of defies the logic of how we often look at the game and we are all guilty of it.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dyson Daniels"
+        ],
+        "teams": [
+          "ATL",
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Quin Snyder explains how Dyson Daniels' influence on winning often defies standard statistical analysis and box score metrics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Quin Snyder",
+      "timestamp": "03:13",
+      "summary_phrase": "Quin Snyder on the importance of taking open three-point shots",
+      "names_mentioned": [],
+      "excerpt": "To the extent those are good open shots from three, we need to take them.",
+      "quote": "The key thing for us, and you guys know because we talk about it on occasion, is we have to get good shots. To the extent those are good open shots from three, we need to take them because it's the opportunity cost of not shooting. It gives us a chance to have each other's backs and go try to get the ball and get another one. The biggest thing for us is to take care of the ball.",
+      "verbatim_original_language": "",
+      "start_seconds": 193,
+      "end_seconds": 223,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Quin Snyder on the Hawks offense: We have to get good shots. To the extent those are good open shots from three we need to take them because it is the opportunity cost of not shooting.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder emphasizes the importance of the team taking open three-point shots and maintaining ball security during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Quin Snyder",
+      "timestamp": "04:25",
+      "summary_phrase": "Quin Snyder on the complexity of Jalen Johnson's development",
+      "names_mentioned": [
+        "Jalen Johnson"
+      ],
+      "excerpt": "He works on his game and when I say that, he doesn't just work on his shooting.",
+      "quote": "That's his efficiency. When we talk, and this is the exact conversation that he and I have, he works on his game and when I say that, he doesn't just work on his shooting. He works on his footwork, he works on passing the ball, he works on his reads. The workouts that he goes through, they're full of complexity with respect to reads. He's been in a situation where we've had guys out, and he's instinctively wanting to do more, and that's something that you can fall into because oftentimes when that's the case, you're pressing a little bit and you do get less efficient.",
+      "verbatim_original_language": "",
+      "start_seconds": 265,
+      "end_seconds": 306,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quin Snyder on Jalen Johnson: He has been in a situation where we have had guys out and he is instinctively wanting to do more and that is something you can fall into because you are pressing a little bit.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Johnson"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder discusses Jalen Johnson's development and the challenges of maintaining efficiency while taking on a larger role.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Quin Snyder",
+      "timestamp": "08:02",
+      "summary_phrase": "Quin Snyder on Jalen Johnson's comfort as a mid-range scorer",
+      "names_mentioned": [
+        "Jalen Johnson"
+      ],
+      "excerpt": "I'd rather him take five of those and miss all five of them because I know.",
+      "quote": "I'm not that concerned about that. He can make plays. What I do like that he's done recently, and it's not because he's scoring, it's because he's taking his shot versus a closeout when people aren't. He's fast enough to get by you when he doesn't shoot, but he's going into other players. For him, I'd rather him take five of those and miss all five of them because I know if he takes them, he's a good shooter and the odds are going to roll out. But the read is the important thing for him. So I'm not looking at a box score, and I don't think he is. If he is, he shouldn't. I want him to look at the film and watch how he defends.",
+      "verbatim_original_language": "",
+      "start_seconds": 482,
+      "end_seconds": 531,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Quin Snyder on Jalen Johnson: I would rather him take five mid range shots and miss all five of them because I know if he takes them he is a good shooter and the odds are going to roll out.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Johnson"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder encourages Jalen Johnson to focus on making the right reads and defensive effort rather than worrying about his scoring efficiency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "irnet3BWYuE",
+  "url": "https://www.youtube.com/watch?v=irnet3BWYuE",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-31T22:56:31Z",
+  "duration_seconds": 710,
+  "processed_at": "2027-01-01T01:26:43Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}

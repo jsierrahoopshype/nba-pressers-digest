@@ -1,0 +1,241 @@
+{
+  "video_title": "Rick Carlisle, T.J. McConnell and Aaron Nesmith on Game vs. Magic | Postgame Media Availability",
+  "speakers_seen": [
+    "Rick Carlisle",
+    "T.J. McConnell",
+    "Aron Nesmith"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:05",
+      "summary_phrase": "Rick Carlisle on the importance of starting games strong",
+      "names_mentioned": [],
+      "excerpt": "the NBA in large part is a first quarter league as much as it is a fourth quarter league",
+      "quote": "We have to understand that the NBA in large part is a first quarter league as much as it is a fourth quarter league, and it is 48 minutes and every minute matters. Coming into this, Orlando is a very good first quarter team. We talked about it, the need to jump into the game early, but give Orlando a lot of credit. Hard playing team, they play with a lot of force, a lot of attitude, and they defend. It is a tough game, it is a rock fight type game if you want to have any chance at all. They dictated most everything throughout the game and we have to play a lot better.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rick Carlisle says the Pacers need to understand that the NBA is a first quarter league as much as a fourth quarter league after a tough loss to Orlando",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle discusses the importance of starting games strong after a loss to the Orlando Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "01:08",
+      "summary_phrase": "Rick Carlisle on the team's offensive struggles and shot selection",
+      "names_mentioned": [],
+      "excerpt": "Sometimes you can get open shots that aren't necessarily in great rhythm and optimal for a shooter",
+      "quote": "We had 60 points in the paint. I have to look at it, some of it was make-miss. Sometimes you can get open shots that aren't necessarily in great rhythm and optimal for a shooter. I don't know, but there is a smash-mouth element to how you have to compete in the NBA these days. We were not good enough today.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rick Carlisle on the Pacers offensive struggles against the Magic: There is a smash mouth element to how you have to compete in the NBA these days and we were not good enough today",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle reflects on the team's offensive performance and shot selection following the loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rick Carlisle",
+      "timestamp": "02:45",
+      "summary_phrase": "Rick Carlisle on Aaron Nesmith's leadership and growth",
+      "names_mentioned": [
+        "Aaron Nesmith",
+        "Pascal Siakam",
+        "Andrew Nembhard",
+        "Myles Turner"
+      ],
+      "excerpt": "his leadership on this team is so important",
+      "quote": "He has worked very hard and continues to work. There is a significant amount of growth. The game is one thing, but his leadership on this team is so important. He is a tone setter, him, Pascal, Andrew, Myles is a veteran, and Z is a veteran. These guys have to set the tone for us in terms of our approach for each game and how we start games. I have to do a better job getting the whole team ready to play. This was very poor today and I don't dodge responsibility.",
+      "text_blocks": [],
+      "start_seconds": 165,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Rick Carlisle takes responsibility for the Pacers poor start against Orlando: I have to do a better job getting the whole team ready to play. This was very poor today and I do not dodge responsibility",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aaron Nesmith",
+          "Pascal Siakam",
+          "Andrew Nembhard",
+          "Myles Turner"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Rick Carlisle praises the leadership of Aaron Nesmith and other veterans while taking responsibility for the team's poor performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "T.J. McConnell",
+      "speakers": [
+        "T.J. McConnell",
+        "Aron Nesmith"
+      ],
+      "timestamp": "03:37",
+      "summary_phrase": "T.J. McConnell and Aron Nesmith on the need for better starts",
+      "names_mentioned": [],
+      "excerpt": "We just got to be better, you know, from the point of attack, get ourselves going earlier",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "T.J. McConnell",
+          "text": "We just got to be better, you know, from the point of attack, get ourselves going earlier, impose our will earlier, and hit first."
+        },
+        {
+          "speaker": "Aron Nesmith",
+          "text": "I think we are properly prepared, I think that is just on us, and that unit doing a better job of getting ourselves ramped up and ready to play."
+        }
+      ],
+      "start_seconds": 217,
+      "end_seconds": 237,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "TJ McConnell on the Pacers needing better starts: We just got to be better from the point of attack, get ourselves going earlier, impose our will earlier, and hit first",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "T.J. McConnell discusses the team's need to improve their starts and intensity at the beginning of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "T.J. McConnell",
+      "speakers": [
+        "T.J. McConnell",
+        "Aron Nesmith"
+      ],
+      "timestamp": "04:16",
+      "summary_phrase": "T.J. McConnell and Aron Nesmith on Orlando's physical play",
+      "names_mentioned": [
+        "Aron Nesmith"
+      ],
+      "excerpt": "they came out and played with a ton of energy, kind of punch us in the mouth",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "T.J. McConnell",
+          "text": "I just thought they came out and played with a ton of energy, kind of punch us in the mouth and as players we need to respond and I don't think we did a good job of that, just piggybacking off what Aron said. We come in feeling confident with the game plan, but some of the nuances throughout the game, when we get out hustled or be to 50-50 balls and kind of get punched in the mouth, that is on us as players to respond and our response was too late."
+        },
+        {
+          "speaker": "Aron Nesmith",
+          "text": "Yeah, you know, just continue to work on my reads, but having Z out there setting them screens makes my life a lot easier, being able to get downhill and makes the reads I am making a lot easier."
+        }
+      ],
+      "start_seconds": 256,
+      "end_seconds": 307,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "TJ McConnell on the loss to Orlando: They came out and played with a ton of energy, kind of punch us in the mouth and as players we need to respond and I do not think we did a good job of that",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Aaron Nesmith"
+        ],
+        "teams": [
+          "IND",
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "T.J. McConnell reflects on Orlando's physical play and his chemistry with teammate Myles Turner.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "T.J. McConnell",
+      "timestamp": "06:03",
+      "summary_phrase": "T.J. McConnell on the team's collective effort to stay afloat",
+      "names_mentioned": [
+        "Tyrese Haliburton"
+      ],
+      "excerpt": "we've scratched and clawed to do everything we can to get our record to where it is",
+      "quote": "It is obviously deflating, but to get back where we are now, it wasn't easy and credit everybody in the locker room, the coaching staff and all our teammates. It was a group effort to get where we were, obviously tonight wasn't ideal, but we have scratched and clawed to do everything we can to get our record to where it is before Tyrese went down and kind of just trying to keep this thing afloat for when he comes back.",
+      "text_blocks": [],
+      "start_seconds": 363,
+      "end_seconds": 394,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "TJ McConnell on keeping the Pacers afloat while Tyrese Haliburton is out: We have scratched and clawed to do everything we can to get our record to where it is and just trying to keep this thing afloat for when he comes back",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Haliburton"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "T.J. McConnell discusses the team's collective effort to maintain their record while waiting for Tyrese Haliburton to return from injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "zmszS8kNTHM",
+  "url": "https://www.youtube.com/watch?v=zmszS8kNTHM",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-12-31T23:30:02Z",
+  "duration_seconds": 400,
+  "processed_at": "2027-01-01T01:26:30Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}

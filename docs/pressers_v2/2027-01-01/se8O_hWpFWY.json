@@ -1,0 +1,440 @@
+{
+  "video_title": "Cavs vs Clippers | Donovan Mitchell, Evan Mobley, & Jarrett Allen Post Game | 12.31.2026",
+  "speakers_seen": [
+    "Donovan Mitchell",
+    "Evan Mobley",
+    "Jarrett Allen"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "01:11",
+      "summary_phrase": "Donovan Mitchell on the importance of intentionality in offensive decision-making",
+      "names_mentioned": [],
+      "excerpt": "I'd rather you be intentional and aggressive and make a mistake, just don't second-guess yourself.",
+      "quote": "The biggest thing is being intentional. There are obviously some shots you be like, man, I wish I could have that back, but at the end of the day, I'd rather you be intentional and aggressive and make a mistake, just don't second-guess yourself. That's the biggest thing. Just continue to be aggressive in all fronts and that doesn't mean just getting into the rim and scoring. It means getting there, making the right play consistently. Some nights it's scoring, some nights it's just continue to make the right pass.",
+      "text_blocks": [],
+      "start_seconds": 71,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Donovan Mitchell on offensive decision making: I would rather you be intentional and aggressive and make a mistake than second guess yourself. Just continue to be aggressive in all fronts.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell discusses the importance of being intentional and aggressive with offensive decision-making during a post-game media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "01:52",
+      "summary_phrase": "Donovan Mitchell on his enduring friendship and brotherhood with Darius Garland",
+      "names_mentioned": [
+        "Darius Garland"
+      ],
+      "excerpt": "I've said before, that's my brother. We've done a lot together here and our families are close.",
+      "quote": "I haven't seen him in a year, but the biggest thing is just catching up on life. I've said before, that's my brother. We've done a lot together here and our families are close. Our families hung out last night. It's one of those things that will forever always be love and just great to see him. Great to see him healthy, getting out there hooping and he looks like himself, getting downhill, knocking down some shots, having joy. That was kind of just the biggest thing, which is how is he, not even just about hoop, just how are you doing.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 151,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Donovan Mitchell on his bond with Darius Garland: That is my brother. We have done a lot together here and our families are close. It will forever always be love.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Donovan Mitchell reflects on his close friendship and brotherhood with Darius Garland after playing against him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "02:40",
+      "summary_phrase": "Donovan Mitchell on the off-court challenges of being traded",
+      "names_mentioned": [],
+      "excerpt": "It's the off-the-court stuff that people don't understand. At the end of the day, you get traded.",
+      "quote": "It's the off-the-court stuff that people don't understand. At the end of the day, you get traded, you figure out basketball. You figure out plays and all those different things. But it's like, all right, where do I live? Does my family go with me? Where does my family go? For us, it was flipped. He went all the way West Coast, I came all the way back to the East Coast. You come here and obviously for me it was different, but I had a short time to figure out where I was living right before camp started.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 198,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Donovan Mitchell on the reality of trades: People do not understand the off the court stuff. You figure out basketball, but you also have to figure out where to live and where your family goes.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell discusses the personal challenges of being traded and moving to a new city.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "03:52",
+      "summary_phrase": "Donovan Mitchell on Darius Garland's growth and impact on the Cavaliers",
+      "names_mentioned": [
+        "Darius Garland",
+        "Andre Drummond"
+      ],
+      "excerpt": "He's forever engraved in the city, in the city's heart. To be drafted, that first year was rough.",
+      "quote": "He's forever engraved in the city, in the city's heart. To be drafted, that first year was rough. It was a struggle. And then to see him elevate to All-Star level, All-NBA level, for me, to see that ascension out of him, it speaks to his growth. It speaks to he's been through what, three and a half head coaches? There's so much as a young player that he had to navigate. The vets were in and out. He had Drummond, then Drummond left. He had Caris, he had George, he had me, he had Max. He had so many different vets that he learned from.",
+      "text_blocks": [],
+      "start_seconds": 232,
+      "end_seconds": 273,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Donovan Mitchell on Darius Garland: He is forever engraved in the city heart. To see his ascension from that rough first year to All Star level speaks to his growth.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Donovan Mitchell praises the growth and career ascension of Darius Garland since he was drafted by the Cavaliers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "05:11",
+      "summary_phrase": "Donovan Mitchell on Darius Garland's maturity and versatile skill set",
+      "names_mentioned": [
+        "Darius Garland",
+        "Cade Cunningham"
+      ],
+      "excerpt": "He's a guy that does every little thing. It's not just him shooting, it's picking up, rebounding.",
+      "quote": "I think there was a level of maturity. Obviously, we all talk about what he brought from Miami. He's a guy that does every little thing. It's not just him shooting, it's picking up, rebounding, doing whatever it takes. The one that stands out to me is last year, Cade Cunningham takes the ball out, he jumps up and grabs it, gets a steal, makes a layup. That's game-changing plays. And then you have the fun ones where he hits the shot against Dallas, full court. So when you have a guy like that who's brought so much to our group, he's a guy I talk to just like, hey, just thank you.",
+      "text_blocks": [],
+      "start_seconds": 311,
+      "end_seconds": 354,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Donovan Mitchell praises the maturity of his teammates: It is not just shooting, it is picking up, rebounding, doing whatever it takes. That is game changing.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Donovan Mitchell discusses the maturity and versatile skill set that Darius Garland brings to his team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Evan Mobley",
+      "timestamp": "07:08",
+      "summary_phrase": "Evan Mobley on the need for increased energy after a slow start",
+      "names_mentioned": [
+        "Donovan Mitchell"
+      ],
+      "excerpt": "We had to play with more energy. I feel like we were playing the right way.",
+      "quote": "We had to play with more energy. I feel like we were playing the right way, we were just playing a little laxadaisical here and there and just playing kind of lazy, like I said. We were trying to let our talent just win us the game and I think third quarter we we kind of picked it up and and pushed the gas.",
+      "text_blocks": [],
+      "start_seconds": 428,
+      "end_seconds": 453,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Evan Mobley on the Cavs slow start: We were playing a little laxadaisical and lazy. We were trying to let our talent just win us the game.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley explains the need for the team to play with more energy after a slow start against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Evan Mobley",
+      "timestamp": "08:17",
+      "summary_phrase": "Evan Mobley on capitalizing on interior mismatches against smaller defenders",
+      "names_mentioned": [],
+      "excerpt": "They had smaller guys on me today, so I just kept going to the paint.",
+      "quote": "They had smaller guys on me today, so I just kept going to the paint. Whatever the mismatch was or whatever opportunity that I saw, I was just trying to capitalize on that and tonight it was the paint. I had a few shots that I could have probably took from the three, but I felt like the paint was was giving me money.",
+      "text_blocks": [],
+      "start_seconds": 497,
+      "end_seconds": 522,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Evan Mobley on attacking the paint: They had smaller guys on me today so I just kept going to the paint. I felt like the paint was giving me money.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Evan Mobley discusses his strategy of attacking the paint to capitalize on mismatches against smaller Clippers defenders.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Evan Mobley",
+      "timestamp": "09:25",
+      "summary_phrase": "Evan Mobley on developing patience and reading the floor",
+      "names_mentioned": [],
+      "excerpt": "I've been patient recently, driving to the rim. I feel like I was a little sped up.",
+      "quote": "I've been patient recently, driving to the rim. I feel like I was a little sped up sometimes and would throw up jump off one and try to figure it out. But I think right now I'm getting in the paint and being patient, using my pivots, using my pump fakes and just reading the game. It's a kick out or pivot and and finish or um it's just slows the game down.",
+      "text_blocks": [],
+      "start_seconds": 565,
+      "end_seconds": 593,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Evan Mobley on his development: I have been patient recently driving to the rim. I feel like I was a little sped up sometimes, but now I am using my pivots and reading the game.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley describes his development in becoming more patient and reading the floor while driving to the rim.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jarrett Allen",
+      "timestamp": "11:05",
+      "summary_phrase": "Jarrett Allen on the Cavaliers' need for better basketball execution",
+      "names_mentioned": [
+        "Donovan Mitchell"
+      ],
+      "excerpt": "That we just have to play better basketball. Donovan was the main culprit getting on everybody.",
+      "quote": "That we just have to play better basketball. Donovan was the main culprit getting on everybody, making sure that we play at the level that we know we can instead of using our talent to get by.",
+      "text_blocks": [],
+      "start_seconds": 665,
+      "end_seconds": 679,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jarrett Allen says Donovan Mitchell has been holding the team accountable: Donovan was the main culprit getting on everybody, making sure that we play at the level that we know we can.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Donovan Mitchell"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jarrett Allen explains that Donovan Mitchell has been pushing the team to improve their basketball execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jarrett Allen",
+      "timestamp": "12:07",
+      "summary_phrase": "Jarrett Allen on the team's offensive synergy and consistency",
+      "names_mentioned": [
+        "Donovan Mitchell",
+        "Evan Mobley"
+      ],
+      "excerpt": "I think it's huge. I think that just opens up like you said so many different avenues.",
+      "quote": "I think it's huge. I think that just opens up like you said so many different avenues of offense for us. I'm in the dunker, rotating around, Evan's hitting threes. When you have everybody playing at their best, we're hard to stop on offense.",
+      "text_blocks": [],
+      "start_seconds": 727,
+      "end_seconds": 744,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jarrett Allen on the Cavs offense: When you have everybody playing at their best, we are hard to stop.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jarrett Allen discusses the offensive synergy and consistency the team achieves when everyone plays at their best.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Jarrett Allen",
+      "timestamp": "12:34",
+      "summary_phrase": "Jarrett Allen on Darius Garland's off-court impact beyond his play",
+      "names_mentioned": [
+        "Darius Garland"
+      ],
+      "excerpt": "Off the court, he's made so many so much impact in people's lives.",
+      "quote": "I think they show it best in his tribute video. Obviously he's a fantastic player, obviously he's going to get you a lot of things on the court, but off the court, he's made so many so much impact in people's lives, you know, in the locker room, outside the locker room, his camps, all of that. I think people are going to remember him more so for that.",
+      "text_blocks": [],
+      "start_seconds": 754,
+      "end_seconds": 781,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Jarrett Allen on Darius Garland: He is a fantastic player, but off the court, he has made so much impact in people lives. I think people are going to remember him more so for that.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jarrett Allen reflects on the positive impact Darius Garland has made on people's lives off the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Jarrett Allen",
+      "timestamp": "13:06",
+      "summary_phrase": "Jarrett Allen on the contagious nature of high-percentage basketball",
+      "names_mentioned": [
+        "Donovan Mitchell",
+        "James"
+      ],
+      "excerpt": "First, high percentage shots getting to the rim. We saw Donovan, felt like he could get to.",
+      "quote": "First, high percentage shots getting to the rim. We saw Donovan, felt like he could get to the rim at will tonight and then he was kicking it out to James. James' last three, saw a perfect example of that. But it's one of those you just get gets everybody going. It's contagious. You know, somebody hits shots, everybody else follows in line.",
+      "text_blocks": [],
+      "start_seconds": 786,
+      "end_seconds": 810,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jarrett Allen on team momentum: High percentage shots getting to the rim is contagious. You know, somebody hits shots, everybody else follows in line.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Donovan Mitchell"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen explains how high-percentage shots and aggressive play from Donovan Mitchell become contagious for the rest of the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Jarrett Allen",
+      "timestamp": "13:32",
+      "summary_phrase": "Jarrett Allen on the difficulty of leaving behind established connections when traded",
+      "names_mentioned": [
+        "Darius Garland"
+      ],
+      "excerpt": "Probably leaving everything behind. I know a lot of people think you're going to play basketball.",
+      "quote": "Probably leaving everything behind. I know a lot of people think you're going to play basketball, but at the end of the day we're human beings and we make so many connections in one place, so many memories walking down the street every single day or sleeping in the same room at night. I think that just leaving everything behind, especially like somebody like Darius, when you get drafted to some place, it's tough to see that go and see things move on without you.",
+      "text_blocks": [],
+      "start_seconds": 812,
+      "end_seconds": 845,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Jarrett Allen on the human side of trades: We are human beings and we make so many connections in one place. It is tough to see things move on without you.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen discusses the emotional difficulty of leaving behind established connections and teammates when players are traded.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "se8O_hWpFWY",
+  "url": "https://www.youtube.com/watch?v=se8O_hWpFWY",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2027-01-01T00:55:14Z",
+  "duration_seconds": 850,
+  "processed_at": "2027-01-01T01:26:21Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}
