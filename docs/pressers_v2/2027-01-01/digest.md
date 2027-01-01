@@ -1,5 +1,7 @@
 # NBA Pressers — 2027-01-01
 
+[One-offs](oneoffs.md)
+
 # Best of the best
 
 **1. Darius Garland — "you give your all to an organization and kind of feels like they kind of gave up" — Darius Garland reflects on the difficulty of being traded** [05:32](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=332s)
