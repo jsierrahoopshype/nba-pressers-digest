@@ -1,0 +1,151 @@
+{
+  "video_title": "Jamar's Bouyea Postgame On-Court Interview after Suns win against New York Knicks 121-102",
+  "speakers_seen": [
+    "Jamarree Bouyea",
+    "Unidentified reporter"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamarree Bouyea",
+      "speakers": [
+        "Unidentified reporter",
+        "Jamarree Bouyea"
+      ],
+      "timestamp": "00:12",
+      "summary_phrase": "Jamarree Bouyea on his career-high performance and team confidence",
+      "names_mentioned": [
+        "Jamarree Bouyea"
+      ],
+      "excerpt": "The guys just believe in me, man. I knocked down shots tonight, booking miles, playing super unselfish.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Jamaree, you had a new season high tonight with 16 points. You were perfect across the board. How are you looking to impact this one?"
+        },
+        {
+          "speaker": "Jamarree Bouyea",
+          "text": "The guys just believe in me, man. I knocked down shots tonight, booking miles, playing super unselfish. They have the utmost confidence in me to shoot my shots when I get them, and that's what I did."
+        }
+      ],
+      "start_seconds": 12,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamarree Bouyea on his career high 16 points tonight: The guys just believe in me, man. I knocked down shots tonight, playing super unselfish. They have the utmost confidence in me to shoot my shots when I get them.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Jamarree Bouyea discusses his career-high 16-point performance and the confidence his teammates have in him during a postgame interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamarree Bouyea",
+      "speakers": [
+        "Unidentified reporter",
+        "Jamarree Bouyea"
+      ],
+      "timestamp": "00:36",
+      "summary_phrase": "Jamarree Bouyea on team chemistry and the second unit's performance",
+      "names_mentioned": [
+        "Jamarree Bouyea"
+      ],
+      "excerpt": "When they believe in me, I just go out there and play my game and it's the beauty.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What did you feel in terms of the overall chemistry with that second unit and it really being any guy's night depending on it?"
+        },
+        {
+          "speaker": "Jamarree Bouyea",
+          "text": "Absolutely. Coach always talks about when your number is called. Like I said, these guys believe in me, and when they believe in me, I just go out there and play my game and it's the beauty."
+        }
+      ],
+      "start_seconds": 36,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamarree Bouyea on the Suns second unit chemistry: Coach always talks about when your number is called. Like I said, these guys believe in me, and when they believe in me, I just go out there and play my game.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamarree Bouyea reflects on the chemistry of the second unit and the importance of being ready when called upon by the coaching staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamarree Bouyea",
+      "speakers": [
+        "Unidentified reporter",
+        "Jamarree Bouyea"
+      ],
+      "timestamp": "00:55",
+      "summary_phrase": "Jamarree Bouyea on closing out games and maintaining leads",
+      "names_mentioned": [
+        "Jamarree Bouyea"
+      ],
+      "excerpt": "Just focusing on closing the game for 48 minutes. You can get lost in the game a little bit.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Coach just talked about this Suns team learning to close games the right way. How did you grow in that area tonight being able to maintain the lead?"
+        },
+        {
+          "speaker": "Jamarree Bouyea",
+          "text": "Just focusing on closing the game for 48 minutes. You can get lost in the game a little bit. So just trying to finish games and staying together as a team is something we try to do, and we did it tonight."
+        }
+      ],
+      "start_seconds": 55,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamarree Bouyea on the Suns focus on closing out games: Just focusing on closing the game for 48 minutes. You can get lost in the game a little bit. So just trying to finish games and staying together as a team is something we try to do.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jamarree Bouyea explains the team's focus on maintaining leads and closing out games effectively over the full 48 minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "xigRO-HcE_E",
+  "url": "https://www.youtube.com/watch?v=xigRO-HcE_E",
+  "channel_team": "Phoenix Suns",
+  "published": "2027-01-01T05:24:21Z",
+  "duration_seconds": 81,
+  "processed_at": "2027-01-01T05:27:47Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}
