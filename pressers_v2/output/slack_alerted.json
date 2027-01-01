@@ -2794,5 +2794,21 @@
    "slot_date": "2027-01-01"
   }
  },
- "pending": {}
+ "pending": {
+  "S5mOmDSKC60": {
+   "channel": "Sports On Prime",
+   "clip_count": 6,
+   "content_type": "oneoff",
+   "date": "2026-12-31",
+   "is_one_off": true,
+   "queued_at": "2027-01-01T10:25:37Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "slot_date": "2027-01-01",
+   "speaker": "Chris Paul",
+   "title": "Warriors Will Look “Completely Different” With AD | NBA on Prime",
+   "top_quote": "It was a surprise, probably for everybody, to know how much Draymond Green means to that organization. But this is the league, it's a business, things happen. Usually when trades happen, very seldom are both players happy. You know what I mean? Usually somebody's excited, somebody's a little bit upset, but that's just part of it. Been there, been there and done that.",
+   "video_id": "S5mOmDSKC60"
+  }
+ }
 }
