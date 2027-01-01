@@ -367,7 +367,7 @@
    "slot_date": "2026-12-30"
   },
   "7dzieYo10Qw": {
-   "at": "2027-01-01T09:27:31Z",
+   "at": "2027-01-01T10:00:44Z",
    "quote": "it s a business but you know there s a human aspect to it for everybody it s not just for draymond green i mean for anthony davis you know he has a family see people don t think about the families whe",
    "run_id": "2027-01-01-overnight",
    "slot_date": "2027-01-01"
@@ -2794,21 +2794,5 @@
    "slot_date": "2027-01-01"
   }
  },
- "pending": {
-  "7dzieYo10Qw": {
-   "channel": "TMZ Clips",
-   "clip_count": 3,
-   "content_type": "oneoff",
-   "date": "2026-12-31",
-   "is_one_off": true,
-   "queued_at": "2027-01-01T10:00:44Z",
-   "run_id": "2027-01-01-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2027-01-01",
-   "speaker": "Rich Paul",
-   "title": "Rich Paul Calls Draymond Green, Anthony Davis Trade a Win-Win, Despite Family Toll | TMZ Sports",
-   "top_quote": "It's a business, but you know, there's a human aspect to it for everybody. It's not just for Draymond Green. I mean, for Anthony Davis, you know, he has a family. See, people don't think about the families when these guys get traded. We're in the middle of the school year. There's kids in school, wives have to take on this load because players just go. Wives have to take on the load. They have to explain to their children what's happening, if they make the decision that they stay in the city that they were just in, or if they take the kid out of school. There's a lot that comes with being an athlete, and I think people only look at the dollar sign next to these guys' name and think, 'Oh, they shouldn't care, everything should be rosy,' and that's not the case.",
-   "video_id": "7dzieYo10Qw"
-  }
- }
+ "pending": {}
 }
