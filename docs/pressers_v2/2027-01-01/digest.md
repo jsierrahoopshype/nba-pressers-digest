@@ -38,7 +38,17 @@ From: [“It’s Not Who We Are” \| Rudy Gobert Postgame Sound \| 12.31.26](ht
 
 <small>[Clip it](presserclips://clip?v=zyHMppFO4Ck&t=46&q=2) · [Send to Slack](presserclips://clip?v=zyHMppFO4Ck&t=46&q=2&slack=1)</small>
 
-**5. Keegan Murray — "I had to go all the way to Indiana where I had my surgery just to meet with my surgeon." — Keegan Murray on the recovery process from his recent injury** [01:31](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=91s)
+**5. Jamahl Mosley — "everything is on board right now to figure out exactly what is the best lineup" — Jamahl Mosley on finding the best rotation during a losing streak** [01:32](https://www.youtube.com/watch?v=usqPaGscYv8&t=92s)
+
+Jamahl Mosley: "I think it's something we're going to continue to look at. Losing ten in a row, everything is on board right now to figure out exactly what is the best lineup, the best rotation. The guys are going to play the hardest, that want to get out there and scrap night in and night out, are going to be on the floor."
+
+[https://www.youtube.com/watch?v=usqPaGscYv8&t=92s](https://www.youtube.com/watch?v=usqPaGscYv8&t=92s)
+
+From: [Jamahl Mosley \| Pelicans vs. Lakers Postgame Interview 12/31/26](https://www.youtube.com/watch?v=usqPaGscYv8) · *New Orleans Pelicans*
+
+<small>[Clip it](presserclips://clip?v=usqPaGscYv8&t=92&q=4) · [Send to Slack](presserclips://clip?v=usqPaGscYv8&t=92&q=4&slack=1)</small>
+
+**6. Keegan Murray — "I had to go all the way to Indiana where I had my surgery just to meet with my surgeon." — Keegan Murray on the recovery process from his recent injury** [01:31](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=91s)
 
 Keegan Murray: "I had to go all the way to Indiana where I had my surgery just to meet with my surgeon and things like that to try and get it figured out. He was able to see me physically, so that was helpful and I think we're just trying to figure it out right now."
 
@@ -46,7 +56,7 @@ Keegan Murray: "I had to go all the way to Indiana where I had my surgery just t
 
 From: [Mike Woodson, Keegan Murray analyze Kings’ mistakes vs. Nets \| NBC Sports California](https://www.youtube.com/watch?v=6u9ZLLIH3qw) · *Sacramento Kings*
 
-**6. Austin Reaves — "we all had to hold everybody accountable. I should be able to hold Matisse accountable." — Austin Reaves on the importance of team accountability** [12:38](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=758s)
+**7. Austin Reaves — "we all had to hold everybody accountable. I should be able to hold Matisse accountable." — Austin Reaves on the importance of team accountability** [12:38](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=758s)
 
 Austin Reaves: "We all had to hold everybody accountable. I should be able to hold Matisse accountable, Matisse should hold Jake accountable, Jake should hold Luka accountable, Luka hold all of us accountable. Everybody has to be held accountable within our organization. Obviously the coaching staff has got to hold us accountable and you have to find energy within the group. It's tough sometimes. I've fallen victim to it, I was a victim of it tonight as well, of not being there 100% in certain situations."
 
@@ -54,7 +64,7 @@ Austin Reaves: "We all had to hold everybody accountable. I should be able to ho
 
 From: [Lakers vs Pelicans \| Postgame Interviews x Highlights: December 31, 2026](https://www.youtube.com/watch?v=YtQvmH5qpYc) · *Los Angeles Lakers*
 
-**7. Donovan Mitchell — "I've said before, that's my brother. We've done a lot together here and our families are close." — Donovan Mitchell on his enduring friendship and brotherhood with Darius Garland** [01:52](https://www.youtube.com/watch?v=se8O_hWpFWY&t=112s)
+**8. Donovan Mitchell — "I've said before, that's my brother. We've done a lot together here and our families are close." — Donovan Mitchell on his enduring friendship and brotherhood with Darius Garland** [01:52](https://www.youtube.com/watch?v=se8O_hWpFWY&t=112s)
 
 Donovan Mitchell: "I haven't seen him in a year, but the biggest thing is just catching up on life. I've said before, that's my brother. We've done a lot together here and our families are close. Our families hung out last night. It's one of those things that will forever always be love and just great to see him. Great to see him healthy, getting out there hooping and he looks like himself, getting downhill, knocking down some shots, having joy. That was kind of just the biggest thing, which is how is he, not even just about hoop, just how are you doing."
 
@@ -64,7 +74,17 @@ From: [Cavs vs Clippers \| Donovan Mitchell, Evan Mobley, & Jarrett Allen Post G
 
 <small>[Clip it](presserclips://clip?v=se8O_hWpFWY&t=112&q=2) · [Send to Slack](presserclips://clip?v=se8O_hWpFWY&t=112&q=2&slack=1)</small>
 
-**8. Cody Williams — "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable." — Cody Williams on the Timberwolves' performance issues against the Nuggets** [02:13](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=133s)
+**9. Shai Gilgeous-Alexander — "the best thing about J-Dub is that no matter what, he's unwavering in his confidence" — Shai Gilgeous-Alexander on Jalen Williams' growth and unwavering confidence** [02:45](https://www.youtube.com/watch?v=wODHA_JaLqc&t=165s)
+
+Shai Gilgeous-Alexander: "Honestly speaking, I don't know because this is the first time seeing him in this role, so I'm not too sure to be honest. But the best thing about J-Dub is that no matter what, he's unwavering in his confidence. It's no secret he was having a tough stretch to start the season shooting the ball, and at the snap of a finger he turns it around and is one of the best shooters in the NBA. You work hard, you do the right things, and sometimes things don't go your way, but what gets you over the hump is your unwavering confidence, and he has that."
+
+[https://www.youtube.com/watch?v=wODHA_JaLqc&t=165s](https://www.youtube.com/watch?v=wODHA_JaLqc&t=165s)
+
+From: [Shai Gilgeous-Alexander on Team Mentality \| Postgame Media \| December 31, 2026](https://www.youtube.com/watch?v=wODHA_JaLqc) · *Oklahoma City Thunder*
+
+<small>[Clip it](presserclips://clip?v=wODHA_JaLqc&t=165&q=4) · [Send to Slack](presserclips://clip?v=wODHA_JaLqc&t=165&q=4&slack=1)</small>
+
+**10. Cody Williams — "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable." — Cody Williams on the Timberwolves' performance issues against the Nuggets** [02:13](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=133s)
 
 Cody Williams: "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable on offense, especially when **Jamal Murray** was getting hot. I feel like we could have turned up the temperature on him a little bit, same with **Cam Johnson**. And then you cannot let guys like **Julian Strawther** have great games either, and a lot of their role players to get off, and I think that is what hurt us."
 
@@ -74,7 +94,7 @@ From: [“We All Know Each Others Strengths And Weaknesses" \| Cody Williams Pos
 
 <small>[Clip it](presserclips://clip?v=2b6gQJU5VGo&t=133&q=6) · [Send to Slack](presserclips://clip?v=2b6gQJU5VGo&t=133&q=6&slack=1)</small>
 
-**9. Jaden McDaniels — "he's playing a lot stronger, being more patient, getting people in the air on his pump fakes" — Jaden McDaniels on Rudy Gobert's improved offensive play** [01:11](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=71s)
+**11. Jaden McDaniels — "he's playing a lot stronger, being more patient, getting people in the air on his pump fakes" — Jaden McDaniels on Rudy Gobert's improved offensive play** [01:11](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=71s)
 
 Jaden McDaniels: "I would say he's playing a lot stronger, being more patient, getting people in the air on his pump fakes, using the glass more, and he's just taking his time now. I feel like earlier he was maybe rushing a little bit, but he got like three, four seconds, they don't ever call three in the key on offense, so he's just taking his time."
 
@@ -84,7 +104,7 @@ From: [“We Just Have To Go Up There With Confidence" \| Jaden McDaniels Postga
 
 <small>[Clip it](presserclips://clip?v=ARqRx_b3XMk&t=71&q=4) · [Send to Slack](presserclips://clip?v=ARqRx_b3XMk&t=71&q=4&slack=1)</small>
 
-**10. Evan Mobley — "We had to play with more energy. I feel like we were playing the right way." — Evan Mobley on the need for increased energy after a slow start** [07:08](https://www.youtube.com/watch?v=se8O_hWpFWY&t=428s)
+**12. Evan Mobley — "We had to play with more energy. I feel like we were playing the right way." — Evan Mobley on the need for increased energy after a slow start** [07:08](https://www.youtube.com/watch?v=se8O_hWpFWY&t=428s)
 
 Evan Mobley: "We had to play with more energy. I feel like we were playing the right way, we were just playing a little laxadaisical here and there and just playing kind of lazy, like I said. We were trying to let our talent just win us the game and I think third quarter we we kind of picked it up and and pushed the gas."
 
@@ -510,6 +530,78 @@ Luka Doncic: "It's obviously for the team. We talk about it before the game, we'
 
 ---
 
+## Coach Daigneault on the Thunder's Hard-Fought Win | Postgame Media | December 31, 2026 — *Oklahoma City Thunder*
+
+Source: [https://www.youtube.com/watch?v=eGQTQzzFGdE](https://www.youtube.com/watch?v=eGQTQzzFGdE)
+
+_Speakers identified: Mark Daigneault_
+
+**1. Mark Daigneault — "we knew they were going through some adversity right now, but they're going to fight their way out of that" — Thunder's resilience and growth after recent losses** [00:09](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=9s)
+
+Mark Daigneault: "That was a great win. We really had to earn it. I thought it was a great experience for us because they had lost four straight coming in. With the way they played, they went down big against Dallas the other night on the road, and with the way they played to get themselves back in the game, it was a great indicator of their fight. You know they're going through some adversity right now, but they're going to fight their way out of that, and we knew that would be the case coming in. To be able to rise to that tonight was a really good opportunity for us."
+
+[https://www.youtube.com/watch?v=eGQTQzzFGdE&t=9s](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=9s)
+
+<small>[Clip it](presserclips://clip?v=eGQTQzzFGdE&t=9&q=1) · [Send to Slack](presserclips://clip?v=eGQTQzzFGdE&t=9&q=1&slack=1)</small>
+
+**2. Mark Daigneault — "he's obviously seen all the pictures, watched a lot of basketball, so he usually can look at an alignment" — Alex Caruso's impact on late-game defensive execution** [00:51](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=51s)
+
+Mark Daigneault: "We did a really nice job in those situations. We try to learn from the times we've been in them, and we've been in a few as recently as Minnesota. **Alex Caruso** is obviously seen all the pictures, watched a lot of basketball, so he usually can look at an alignment and have a pretty good idea of what they're trying to do. It's why he's valuable, one of the hundred reasons why he's valuable."
+
+[https://www.youtube.com/watch?v=eGQTQzzFGdE&t=51s](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=51s)
+
+<small>[Clip it](presserclips://clip?v=eGQTQzzFGdE&t=51&q=2) · [Send to Slack](presserclips://clip?v=eGQTQzzFGdE&t=51&q=2&slack=1)</small>
+
+**3. Mark Daigneault — "only seven turnovers tonight, you're playing a lot of minutes without Shai, how important is it for this group" — Importance of low turnover rate in close games** [01:37](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=97s)
+
+Mark Daigneault: "I thought that was impressive tonight because I thought Miami came, like I said off the top, with a real edge. They were going to fight for that win tonight, and they did it with defensive intensity. You could tell that they were ready to go on that end of the floor, and I thought we handled that pretty well. We had some ugly possessions, but not a lot of stuff that was live ball that really ignited them on the break. We played a pretty clean game. It wasn't perfect, and it got clunky there because I thought we went against a really prepared, tough opponent, but we held our own."
+
+[https://www.youtube.com/watch?v=eGQTQzzFGdE&t=97s](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=97s)
+
+<small>[Clip it](presserclips://clip?v=eGQTQzzFGdE&t=97&q=3) · [Send to Slack](presserclips://clip?v=eGQTQzzFGdE&t=97&q=3&slack=1)</small>
+
+**4. Mark Daigneault — "it starts on the ball, and I thought Ousmane Dieng did a nice job in that game" — Defensive strategy against Bam Adebayo and Giannis Antetokounmpo** [02:24](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=144s)
+
+Mark Daigneault: "It starts on the ball, and I thought **Ousmane Dieng** did a nice job in that game. That's **Bam Adebayo** and **Giannis Antetokounmpo**, those guys are monster players in the NBA, monster bigs, and he did a nice job. He held his own. Heart was outstanding tonight. And **Jalen Williams** being back was huge. I don't know if we win that game if he's not back in the lineup and playing the way he did. He was totally in character tonight. And then those guys require a five-man defense, so I also think we did a great job in the gaps behind the ball and forced them into crowds and made them passers on a lot of plays."
+
+[https://www.youtube.com/watch?v=eGQTQzzFGdE&t=144s](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=144s)
+
+<small>[Clip it](presserclips://clip?v=eGQTQzzFGdE&t=144&q=4) · [Send to Slack](presserclips://clip?v=eGQTQzzFGdE&t=144&q=4&slack=1)</small>
+
+**5. Mark Daigneault — "the thing that's always impressed me about our fans is how they've been with us in times of adversity" — Appreciation for Thunder fans during rebuilding and adversity** [03:30](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=210s)
+
+Mark Daigneault: "I've been here for some time now, and I'm always impressed by our fans. First of all, happy New Year to you guys and all of our fans, and thank you for all your support. The thing that's always impressed me about our fans is how they've been with us in times of adversity. I think back to when we were rebuilding, and I thought they put the wind at our back, and I thought they were part of the reason why we were able to accelerate our rebuild the way that we were. This hasn't been an easy season for some reasons, but our team is showing great fight and resilience, and our fans are behind us on that and they're showing the same type of fight and resilience."
+
+[https://www.youtube.com/watch?v=eGQTQzzFGdE&t=210s](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=210s)
+
+<small>[Clip it](presserclips://clip?v=eGQTQzzFGdE&t=210&q=5) · [Send to Slack](presserclips://clip?v=eGQTQzzFGdE&t=210&q=5&slack=1)</small>
+
+**6. Mark Daigneault — "he's young in terms of games too, because he missed a good chunk of time with an injury" — Jalen Williams' development and growth this season** [04:09](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=249s)
+
+Mark Daigneault: "He's a young player still, and he's young in terms of games too, because he missed a good chunk of time with an injury. So I mean, he's still a developing player. He's still learning the pictures of the NBA, but I think this season has thrust him into a role that he's had to level up to, and he's done that. He's done a great job of taking on the challenges, seeing his adversities as a challenge and an opportunity rather than a threat. He worked through an early shooting slump and has been in a just a great groove throughout this month and made some monster shots."
+
+[https://www.youtube.com/watch?v=eGQTQzzFGdE&t=249s](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=249s)
+
+<small>[Clip it](presserclips://clip?v=eGQTQzzFGdE&t=249&q=6) · [Send to Slack](presserclips://clip?v=eGQTQzzFGdE&t=249&q=6&slack=1)</small>
+
+**7. Mark Daigneault — "it's foul trouble against a pretty essential matchup" — Strategic value of coach's challenges in close games** [04:55](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=295s)
+
+Mark Daigneault: "It's a narrow one, but it's foul trouble against a pretty essential matchup. **Jalen Williams** is really good on **Giannis Antetokounmpo**, and so we obviously knew there was a foul and it was going to be free throws, but we thought in that particular situation, it was worth going and getting that one and moving it to a die."
+
+[https://www.youtube.com/watch?v=eGQTQzzFGdE&t=295s](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=295s)
+
+<small>[Clip it](presserclips://clip?v=eGQTQzzFGdE&t=295&q=7) · [Send to Slack](presserclips://clip?v=eGQTQzzFGdE&t=295&q=7&slack=1)</small>
+
+**8. Mark Daigneault — "I think he in particular can coach the widest range of teams of any coach in the NBA" — Erik Spoelstra's ability to coach diverse team rosters** [05:30](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=330s)
+
+Mark Daigneault: "There's no organization or coach that I have higher respect for just because of the culture that they've built and the endurance they've had with that. I think he in particular can coach the widest range of teams of any coach in the NBA. You could give him a scrappy team like he had some years back when they went on that crazy second half of the year run, you can give him that team and he'll maximize that one, and then he can also manage a high-level team through the highest pressures as he's proven in the past. I love competing against them. If you're about improving, these are precious opportunities for us to compete against that type of team and program because it's how you get better."
+
+[https://www.youtube.com/watch?v=eGQTQzzFGdE&t=330s](https://www.youtube.com/watch?v=eGQTQzzFGdE&t=330s)
+
+<small>[Clip it](presserclips://clip?v=eGQTQzzFGdE&t=330&q=8) · [Send to Slack](presserclips://clip?v=eGQTQzzFGdE&t=330&q=8&slack=1)</small>
+
+---
+
 ## Mike Woodson recounts Nets’ 20-0 run en route to Kings’ loss | NBC Sports California — *Sacramento Kings*
 
 Source: [https://www.youtube.com/watch?v=mca3DXEqRfY](https://www.youtube.com/watch?v=mca3DXEqRfY)
@@ -666,6 +758,78 @@ Jarrett Allen: "Probably leaving everything behind. I know a lot of people think
 
 ---
 
+## Jared McCain on Trust | Postgame Media | December 31, 2026 — *Oklahoma City Thunder*
+
+Source: [https://www.youtube.com/watch?v=tT-3RU6_Qxk](https://www.youtube.com/watch?v=tT-3RU6_Qxk)
+
+_Speakers identified: Jared McCain_
+
+**1. Jared McCain — "AC out there knowing everything about end of game situations, so him letting me know that Clay is probably coming off this." — Jared McCain on team connectivity and end-of-game execution** [00:09](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=9s)
+
+Jared McCain: "Just connectivity, us being focused. **AC** out there knowing everything about end of game situations, so him letting me know that **Clay** is probably coming off this, they were running like almost a football play. So just being aware, all of us were out there connected and executing what we had to."
+
+[https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=9s](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=9s)
+
+<small>[Clip it](presserclips://clip?v=tT-3RU6_Qxk&t=9&q=1) · [Send to Slack](presserclips://clip?v=tT-3RU6_Qxk&t=9&q=1&slack=1)</small>
+
+**2. Jared McCain — "I trust my teammates to find me in the right spots. I trust myself, I trust God." — Jared McCain on trusting teammates and maintaining offensive consistency** [00:45](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=45s)
+
+Jared McCain: "I trust my teammates to find me in the right spots. I trust myself, I trust God. I feel like throughout a whole game, there is so much that happens. For me to get discouraged or not take the open one the next play, that would be a disservice to me and my team. They give me the confidence to go out there. If I skip one or if I don't shoot one and they are telling me to shoot the next one, having that for our whole team and for each player individually builds confidence in everybody."
+
+[https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=45s](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=45s)
+
+<small>[Clip it](presserclips://clip?v=tT-3RU6_Qxk&t=45&q=2) · [Send to Slack](presserclips://clip?v=tT-3RU6_Qxk&t=45&q=2&slack=1)</small>
+
+**3. Jared McCain — "It is pretty cool to see up close. It is crazy how quick he can get them." — Jared McCain on Shai Gilgeous-Alexander's greatness and work ethic** [01:37](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=97s)
+
+Jared McCain: "Just greatness. It is pretty cool to see up close. Sometimes I look up and I am like, dang, he has that many points. It is crazy how quick he can get them and the ways he gets them. They are sending doubles, it doesn't really matter for him and he is just super poised throughout all four quarters. It is really cool to watch and be a part of and see his work ethic and see how he goes out there every night and just kills."
+
+[https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=97s](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=97s)
+
+<small>[Clip it](presserclips://clip?v=tT-3RU6_Qxk&t=97&q=3) · [Send to Slack](presserclips://clip?v=tT-3RU6_Qxk&t=97&q=3&slack=1)</small>
+
+**4. Jared McCain — "Having Dub out there always gives us another form of confidence." — Jared McCain on the impact of Chet Holmgren's return** [02:18](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=138s)
+
+Jared McCain: "Having **Dub** out there always gives us another form of confidence, whether he is talking to the refs helping us out or just giving us some pointers on the bench of whatever defensively, offensively. He is a vocal dude, so he helps us out and so him being out there definitely gives us a boost and gives us some energy that we need."
+
+[https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=138s](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=138s)
+
+<small>[Clip it](presserclips://clip?v=tT-3RU6_Qxk&t=138&q=4) · [Send to Slack](presserclips://clip?v=tT-3RU6_Qxk&t=138&q=4&slack=1)</small>
+
+**5. Jared McCain — "A lot of it is just getting used to different coverages, different defenses." — Jared McCain on his growth and learning from different defenses** [03:00](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=180s)
+
+Jared McCain: "A lot of it is just getting used to different coverages, different defenses. It takes time. There was a stretch there where I couldn't make a shot. There was a stretch where I felt like on defense I was just giving up buckets. So I think it takes time and I am blessed and grateful that the organization and the team and coaches have let me work through this growth. It is just continuing to work at it and watch film and see what I can do better each game because there is always something I can learn."
+
+[https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=180s](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=180s)
+
+<small>[Clip it](presserclips://clip?v=tT-3RU6_Qxk&t=180&q=5) · [Send to Slack](presserclips://clip?v=tT-3RU6_Qxk&t=180&q=5&slack=1)</small>
+
+**6. Jared McCain — "Any opportunity that comes up throughout a season, I take anything as a challenge." — Jared McCain on embracing the challenge of changing roles** [04:04](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=244s)
+
+Jared McCain: "I take it as a blessing. Obviously, we wouldn't have it the way it happened in terms of injuries for our team. I wish we were healthy and stuff, but any opportunity that comes up throughout a season, there is so many ups and downs through a season that I take anything as a challenge. How can I be the best version of myself in this situation? If I can take any step each day to be a better version of myself than I was yesterday on or off the court, then I feel like I won the day."
+
+[https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=244s](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=244s)
+
+<small>[Clip it](presserclips://clip?v=tT-3RU6_Qxk&t=244&q=6) · [Send to Slack](presserclips://clip?v=tT-3RU6_Qxk&t=244&q=6&slack=1)</small>
+
+**7. Jared McCain — "When your head coach wants you to take those shots, you have a certain swagger about you." — Jared McCain on the confidence gained from coaching staff support** [05:21](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=321s)
+
+Jared McCain: "It is all a player ever wants, to feel like you are backed by the coaches, by your teammates. It gives you so much confidence. When your head coach wants you to take those shots, you have a certain swagger about you, a certain confidence about you. And with **Bennett**, he is such an elite shooter, I feel like every time he shoots it is going in. It is a pretty shot and us giving him that confidence and just saying take those, we need you to take more of those, you are shooting an amazing percentage and we need you to take those. So I think that just helps any young player in terms of building that confidence."
+
+[https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=321s](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=321s)
+
+<small>[Clip it](presserclips://clip?v=tT-3RU6_Qxk&t=321&q=7) · [Send to Slack](presserclips://clip?v=tT-3RU6_Qxk&t=321&q=7&slack=1)</small>
+
+**8. Jared McCain — "It is us being competitive. It is us just wanting it." — Jared McCain on the team's competitive mindset despite injuries** [06:20](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=380s)
+
+Jared McCain: "It is us being competitive. It is us just wanting it. We have had a lot of injuries and I think coaches talked about not being an excuse team. No matter what the situation is, we can either lie down and let the season flush away or we can have some confidence in ourselves, have some faith in ourselves and just be like we can do this. We have the talent already, we have enough players no matter who is out there playing. So I think just for us, it is taking it one game at a time and just building."
+
+[https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=380s](https://www.youtube.com/watch?v=tT-3RU6_Qxk&t=380s)
+
+<small>[Clip it](presserclips://clip?v=tT-3RU6_Qxk&t=380&q=8) · [Send to Slack](presserclips://clip?v=tT-3RU6_Qxk&t=380&q=8&slack=1)</small>
+
+---
+
 ## Jamahl Mosley | Pelicans vs. Lakers Postgame Interview 12/31/26 — *New Orleans Pelicans*
 
 Source: [https://www.youtube.com/watch?v=usqPaGscYv8](https://www.youtube.com/watch?v=usqPaGscYv8)
@@ -743,6 +907,70 @@ Jamahl Mosley: "Our fans deserve that. That's what they come out for, they suppo
 [https://www.youtube.com/watch?v=usqPaGscYv8&t=225s](https://www.youtube.com/watch?v=usqPaGscYv8&t=225s)
 
 <small>[Clip it](presserclips://clip?v=usqPaGscYv8&t=225&q=9) · [Send to Slack](presserclips://clip?v=usqPaGscYv8&t=225&q=9&slack=1)</small>
+
+---
+
+## Shai Gilgeous-Alexander on Team Mentality | Postgame Media | December 31, 2026 — *Oklahoma City Thunder*
+
+Source: [https://www.youtube.com/watch?v=wODHA_JaLqc](https://www.youtube.com/watch?v=wODHA_JaLqc)
+
+_Speakers identified: Shai Gilgeous-Alexander_
+
+**1. Shai Gilgeous-Alexander — "over the years we've become a lot better at playing against the zone and have a plan for it" — Shai Gilgeous-Alexander on the team's improved ability to play against zone defense** [01:06](https://www.youtube.com/watch?v=wODHA_JaLqc&t=66s)
+
+Shai Gilgeous-Alexander: "Honestly speaking, I don't even remember. I remember they sprung it on us at the end of the third and in the end of the fourth. I feel like over the years we've become a lot better at playing against the zone and have a plan for it. And yeah, it was the same thing tonight. They played zone and they tried to use it to try to slow us down and we still found a way to get in the gaps and get in the creases and make plays."
+
+[https://www.youtube.com/watch?v=wODHA_JaLqc&t=66s](https://www.youtube.com/watch?v=wODHA_JaLqc&t=66s)
+
+<small>[Clip it](presserclips://clip?v=wODHA_JaLqc&t=66&q=1) · [Send to Slack](presserclips://clip?v=wODHA_JaLqc&t=66&q=1&slack=1)</small>
+
+**2. Shai Gilgeous-Alexander — "AC called out the play and he was directing us on what to do when they do it" — Shai Gilgeous-Alexander on Mark Daigneault's late-game play-calling** [01:36](https://www.youtube.com/watch?v=wODHA_JaLqc&t=96s)
+
+Shai Gilgeous-Alexander: "AC called out the play and he was directing us on what to do when they do it. And then he was able to get the steal, but typical AC."
+
+[https://www.youtube.com/watch?v=wODHA_JaLqc&t=96s](https://www.youtube.com/watch?v=wODHA_JaLqc&t=96s)
+
+<small>[Clip it](presserclips://clip?v=wODHA_JaLqc&t=96&q=2) · [Send to Slack](presserclips://clip?v=wODHA_JaLqc&t=96&q=2&slack=1)</small>
+
+**3. Shai Gilgeous-Alexander — "we understand that all you can do is the things that are in your control" — Shai Gilgeous-Alexander on the team's resilient winning mentality** [02:04](https://www.youtube.com/watch?v=wODHA_JaLqc&t=124s)
+
+Shai Gilgeous-Alexander: "I think it's just our mentality across the whole organization. We understand that all you can do is the things that are in your control, and everything else is out of your control, so there's no point in worrying on it. And I think that approach, the consistency every day, allows us to bounce back and have this winning mentality no matter what's going on. It gives us a backbone to lean on when things are going well or when things are going tough."
+
+[https://www.youtube.com/watch?v=wODHA_JaLqc&t=124s](https://www.youtube.com/watch?v=wODHA_JaLqc&t=124s)
+
+<small>[Clip it](presserclips://clip?v=wODHA_JaLqc&t=124&q=3) · [Send to Slack](presserclips://clip?v=wODHA_JaLqc&t=124&q=3&slack=1)</small>
+
+**4. Shai Gilgeous-Alexander — "the best thing about J-Dub is that no matter what, he's unwavering in his confidence" — Shai Gilgeous-Alexander on Jalen Williams' growth and unwavering confidence** [02:45](https://www.youtube.com/watch?v=wODHA_JaLqc&t=165s)
+
+Shai Gilgeous-Alexander: "Honestly speaking, I don't know because this is the first time seeing him in this role, so I'm not too sure to be honest. But the best thing about J-Dub is that no matter what, he's unwavering in his confidence. It's no secret he was having a tough stretch to start the season shooting the ball, and at the snap of a finger he turns it around and is one of the best shooters in the NBA. You work hard, you do the right things, and sometimes things don't go your way, but what gets you over the hump is your unwavering confidence, and he has that."
+
+[https://www.youtube.com/watch?v=wODHA_JaLqc&t=165s](https://www.youtube.com/watch?v=wODHA_JaLqc&t=165s)
+
+<small>[Clip it](presserclips://clip?v=wODHA_JaLqc&t=165&q=4) · [Send to Slack](presserclips://clip?v=wODHA_JaLqc&t=165&q=4&slack=1)</small>
+
+**5. Shai Gilgeous-Alexander — "Topić was a top-ten pick before he got hurt, so he knows how to play the game" — Shai Gilgeous-Alexander on Topić's development as a rookie** [04:06](https://www.youtube.com/watch?v=wODHA_JaLqc&t=246s)
+
+Shai Gilgeous-Alexander: "He's just trying to get his feet wet. Obviously it's been so unfortunate for him to start his career, and this is the first stretch where he's been able to be healthy and playing. But **Topić** was a top-ten pick before he got hurt, so he knows how to play the game. And that will only come back with the reps, but he's worked his butt off. He's super smart, and that in itself will get you a long way in the NBA, just being able to play and be ahead of the defense."
+
+[https://www.youtube.com/watch?v=wODHA_JaLqc&t=246s](https://www.youtube.com/watch?v=wODHA_JaLqc&t=246s)
+
+<small>[Clip it](presserclips://clip?v=wODHA_JaLqc&t=246&q=5) · [Send to Slack](presserclips://clip?v=wODHA_JaLqc&t=246&q=5&slack=1)</small>
+
+**6. Shai Gilgeous-Alexander — "it just allows us to be versatile defensively, mix things up, throw different looks at really good players" — Shai Gilgeous-Alexander on the defensive versatility of the team's big men** [05:11](https://www.youtube.com/watch?v=wODHA_JaLqc&t=311s)
+
+Shai Gilgeous-Alexander: "It just allows us to be versatile defensively, mix things up, throw different looks at really good players, which is most important. Trying to keep the offensive team off balance and keep them guessing. And the more that they're versatile out there, as well as the rest of us, the more we can do so and make the opposing team uncomfortable."
+
+[https://www.youtube.com/watch?v=wODHA_JaLqc&t=311s](https://www.youtube.com/watch?v=wODHA_JaLqc&t=311s)
+
+<small>[Clip it](presserclips://clip?v=wODHA_JaLqc&t=311&q=6) · [Send to Slack](presserclips://clip?v=wODHA_JaLqc&t=311&q=6&slack=1)</small>
+
+**7. Shai Gilgeous-Alexander — "Kenrich is a lot like J-Dub in his confidence, he thinks he's the best player on the floor" — Shai Gilgeous-Alexander on Kenrich Williams' impact and leadership** [06:04](https://www.youtube.com/watch?v=wODHA_JaLqc&t=364s)
+
+Shai Gilgeous-Alexander: "Kenrich is a lot like J-Dub in his confidence. No matter what it is, Kenrich thinks he's the best player on the floor at all times, no matter what gym he's in, no matter what city he's in, no matter what uniform he has on. And that just allows him to go out there and attack the opportunities. And then his steadiness, his maturity, his willingness to sacrifice for others has been something that's stood out since he's been here. He's kind of been the backbone to the organization, to the group. He set the tone mentality-wise when we first started this transformation, and he's stuck because of it."
+
+[https://www.youtube.com/watch?v=wODHA_JaLqc&t=364s](https://www.youtube.com/watch?v=wODHA_JaLqc&t=364s)
+
+<small>[Clip it](presserclips://clip?v=wODHA_JaLqc&t=364&q=7) · [Send to Slack](presserclips://clip?v=wODHA_JaLqc&t=364&q=7&slack=1)</small>
 
 ---
 
