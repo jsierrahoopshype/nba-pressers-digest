@@ -1252,6 +1252,12 @@
    "run_id": "2026-12-19T2300Z-20utc",
    "slot_date": "2026-12-19"
   },
+  "S5mOmDSKC60": {
+   "at": "2027-01-01T10:25:37Z",
+   "quote": "it was a surprise probably for everybody to know how much draymond green means to that organization but this is the league it s a business things happen usually when trades happen very seldom are both",
+   "run_id": "2027-01-01-overnight",
+   "slot_date": "2027-01-01"
+  },
   "SEeBw_FLEbE": {
    "at": "2026-12-21T09:08:38Z",
    "quote": "i think we had a good stint we were getting good looks we were missing them and then they got in transition again steph got some good looks some easy ones the yak got some easy ones i think that s wha",
@@ -2794,21 +2800,5 @@
    "slot_date": "2027-01-01"
   }
  },
- "pending": {
-  "S5mOmDSKC60": {
-   "channel": "Sports On Prime",
-   "clip_count": 6,
-   "content_type": "oneoff",
-   "date": "2026-12-31",
-   "is_one_off": true,
-   "queued_at": "2027-01-01T10:25:37Z",
-   "run_id": "2027-01-01-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2027-01-01",
-   "speaker": "Chris Paul",
-   "title": "Warriors Will Look “Completely Different” With AD | NBA on Prime",
-   "top_quote": "It was a surprise, probably for everybody, to know how much Draymond Green means to that organization. But this is the league, it's a business, things happen. Usually when trades happen, very seldom are both players happy. You know what I mean? Usually somebody's excited, somebody's a little bit upset, but that's just part of it. Been there, been there and done that.",
-   "video_id": "S5mOmDSKC60"
-  }
- }
+ "pending": {}
 }
