@@ -627,6 +627,12 @@
    "run_id": "2026-12-31T2017Z-20utc",
    "slot_date": "2026-12-31"
   },
+  "DOA3Qekj3yA": {
+   "at": "2027-01-01T20:18:36Z",
+   "quote": "there were four teams that took the same approach over the last year going back to last february the washington wizards the brooklyn nets the utah jazz and the chicago bulls what do those four teams h",
+   "run_id": "2027-01-01T2018Z-20utc",
+   "slot_date": "2027-01-01"
+  },
   "DSNyUUPxsQc": {
    "at": "2027-01-01T09:09:33Z",
    "quote": "i mean just making it a priority to grab the rebounds whenever i m in there every one hitting first also gives me a better advantage of getting the rebound",
@@ -2770,21 +2776,5 @@
    "slot_date": "2027-01-01"
   }
  },
- "pending": {
-  "DOA3Qekj3yA": {
-   "channel": "The REKAP®",
-   "clip_count": 20,
-   "content_type": "oneoff",
-   "date": "2026-12-30",
-   "is_one_off": true,
-   "queued_at": "2027-01-01T20:18:36Z",
-   "run_id": "2027-01-01T2018Z-20utc",
-   "run_slot": "20utc",
-   "slot_date": "2027-01-01",
-   "speaker": "Joe Cowley",
-   "title": "Making Sense of Anthony Davis Trade & How It Affects The Bulls | Bulls REKAP ® Podcast 🏀 (S3 - E14)",
-   "top_quote": "There were four teams that took the same approach over the last year, going back to last February: the Washington Wizards, the Brooklyn Nets, the Utah Jazz, and the Chicago Bulls. What do those four teams have in common besides being puke in the standings the last four or five years? They understood the new draft reform that was coming with the 3-2-1 draft lottery odds. They got in front of it.",
-   "video_id": "DOA3Qekj3yA"
-  }
- }
+ "pending": {}
 }
