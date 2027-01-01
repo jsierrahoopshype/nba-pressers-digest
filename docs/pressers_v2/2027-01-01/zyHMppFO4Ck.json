@@ -1,0 +1,254 @@
+{
+  "video_title": "“It’s Not Who We Are” | Rudy Gobert Postgame Sound | 12.31.26",
+  "speakers_seen": [
+    "Rudy Gobert"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rudy Gobert",
+      "timestamp": "00:08",
+      "summary_phrase": "Rudy Gobert on the team's defensive struggles in the second half",
+      "names_mentioned": [],
+      "excerpt": "I think we just couldn't get stops, and that's not who we are.",
+      "quote": "I think we just couldn't get stops, and that's not who we are. I think they finished with more than 120 points tonight, so it's just not our standards. It's not who we are. And it's not easy to win a basketball game when you, for us, when you give up 120 points.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rudy Gobert on the Timberwolves defensive struggles after giving up 120 points tonight: It is just not our standards. It is not who we are.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert discusses the team's defensive performance and failure to meet their standards after a loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rudy Gobert",
+      "timestamp": "00:46",
+      "summary_phrase": "Rudy Gobert on maintaining composure during tense moments with Chris Dunn",
+      "names_mentioned": [
+        "Chris Dunn"
+      ],
+      "excerpt": "It was more about keeping my composure, you know, and nothing to gain by reacting.",
+      "quote": "Obviously the Chris Dunn situation, it was more about keeping my composure, you know, and nothing to gain by reacting. Fighting with a little guy, I have nothing to gain by doing that, so I had to keep my composure. I was surprised that they kept him in the game after doing that, but that's out of my control.",
+      "text_blocks": [],
+      "start_seconds": 46,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Rudy Gobert on his altercation with Chris Dunn: Fighting with a little guy, I have nothing to gain by doing that, so I had to keep my composure. I was surprised they kept him in the game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chris Dunn"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert explains his decision to maintain his composure during an on-court altercation with Chris Dunn.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rudy Gobert",
+      "timestamp": "01:13",
+      "summary_phrase": "Rudy Gobert on the physical nature of the game and Bagley incident",
+      "names_mentioned": [
+        "Bagley"
+      ],
+      "excerpt": "It's a physical game, so sometimes you get physical.",
+      "quote": "The Bagley situation was just, yeah, I think he got tangled up and then, yeah, I don't know, I just hit him. But nothing crazy, just basketball. Sometimes you get physical. It's a physical game, so sometimes you get physical.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Rudy Gobert on the physical play involving Marvin Bagley: It was just tangled up and I just hit him. Nothing crazy, just basketball. Sometimes you get physical.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Marvin Bagley III"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert addresses a physical play involving Marvin Bagley III during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rudy Gobert",
+      "timestamp": "03:03",
+      "summary_phrase": "Rudy Gobert on the impact of Anthony Edwards' absence",
+      "names_mentioned": [
+        "Anthony Edwards"
+      ],
+      "excerpt": "He is obviously a big part of who we are.",
+      "quote": "Of course, of course. I mean, we always do. He is obviously a big part of who we are. But I do think that we got to win those games. Obviously, having Anthony Edwards takes us to a whole another level, but there is a lot of games that I feel like we got to win.",
+      "text_blocks": [],
+      "start_seconds": 183,
+      "end_seconds": 205,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Rudy Gobert on playing without Anthony Edwards: Having him takes us to a whole another level, but there is a lot of games that I feel like we have to win regardless.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Anthony Edwards"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rudy Gobert reflects on the team's ability to win games despite the absence of Anthony Edwards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rudy Gobert",
+      "timestamp": "04:16",
+      "summary_phrase": "Rudy Gobert on the mental aspect of shooting free throws",
+      "names_mentioned": [],
+      "excerpt": "I do think free throws are mental. I think 90% is mental.",
+      "quote": "I do think free throws are mental. I think 90% is mental. So I just think we got to keep working, keep putting the work, and then maybe stop thinking about it. Just shoot them, shoot them to make them. And I'm not the best guy to listen to right now when it comes to advice when it comes to free throws, but I do think it's, I mean, just free throws, just like shooting, just like all of these things.",
+      "text_blocks": [],
+      "start_seconds": 256,
+      "end_seconds": 287,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Rudy Gobert on his struggles at the free throw line: I do think free throws are 90 percent mental. I am not the best guy to listen to right now when it comes to advice on that.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert shares his perspective on the mental challenges associated with shooting free throws.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Rudy Gobert",
+      "timestamp": "07:08",
+      "summary_phrase": "Rudy Gobert on defensive breakdowns and film study",
+      "names_mentioned": [
+        "Jaden",
+        "Murray"
+      ],
+      "excerpt": "When you're tomorrow, when you're watching film, how does that show up from your eyes at least when the ball containment does fall off?",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Jaden mentioned he felt that the defense, the ball containment especially, kind of fell off and that Murray kept going."
+        },
+        {
+          "speaker": "Rudy Gobert",
+          "text": "When you're tomorrow, when you're watching film, how does that show up from your eyes at least when the ball containment does fall off? It just feels like they were really aggressive and they were really comfortable and they got to their spots. I feel like really comfortably. I think there is a few times when I should have been more decisive myself, maybe completely like switching a little more or being more aggressive on the ball."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Rudy Gobert"
+      ],
+      "reporter_split": true,
+      "start_seconds": 428,
+      "end_seconds": 465,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rudy Gobert on defensive breakdowns: I think there were a few times when I should have been more decisive myself, maybe switching a little more or being more aggressive on the ball.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert responds to a reporter's question about Jaden McDaniels' assessment of the team's defensive ball containment.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Rudy Gobert",
+      "timestamp": "08:28",
+      "summary_phrase": "Rudy Gobert on managing injuries and long-term health for Johan",
+      "names_mentioned": [
+        "Johan"
+      ],
+      "excerpt": "I just tell him that it's a long season, you know, and just try to understand his body.",
+      "quote": "I just tell him that it's a long season, you know, and just try to understand his body. Try to get to know, there is some injuries that you can play through and there is some injuries that you shouldn't play through, you know, and just for him to understand that, that's important. You know, he is still really young and it's good, I mean, when you go through injuries, I know for myself, all the injuries that I went through, I've learned a lot about myself. So that's the goal for him to learn and come back hopefully very soon.",
+      "text_blocks": [],
+      "start_seconds": 508,
+      "end_seconds": 547,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Rudy Gobert on advising younger teammates playing through injuries: There are some injuries that you can play through and there are some that you should not play through. It is important to understand your body.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rudy Gobert offers advice to a younger teammate regarding the importance of understanding their body while managing injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "zyHMppFO4Ck",
+  "url": "https://www.youtube.com/watch?v=zyHMppFO4Ck",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2027-01-01T01:45:51Z",
+  "duration_seconds": 572,
+  "processed_at": "2027-01-01T02:18:36Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}

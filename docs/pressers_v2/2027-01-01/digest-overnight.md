@@ -2,7 +2,17 @@
 
 # Best of the best
 
-**1. Donovan Mitchell — "I've said before, that's my brother. We've done a lot together here and our families are close." — Donovan Mitchell on his enduring friendship and brotherhood with Darius Garland** [01:52](https://www.youtube.com/watch?v=se8O_hWpFWY&t=112s)
+**1. Rudy Gobert — "It was more about keeping my composure, you know, and nothing to gain by reacting." — Rudy Gobert on maintaining composure during tense moments with Chris Dunn** [00:46](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=46s)
+
+Rudy Gobert: "Obviously the **Chris Dunn** situation, it was more about keeping my composure, you know, and nothing to gain by reacting. Fighting with a little guy, I have nothing to gain by doing that, so I had to keep my composure. I was surprised that they kept him in the game after doing that, but that's out of my control."
+
+[https://www.youtube.com/watch?v=zyHMppFO4Ck&t=46s](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=46s)
+
+From: [“It’s Not Who We Are” \| Rudy Gobert Postgame Sound \| 12.31.26](https://www.youtube.com/watch?v=zyHMppFO4Ck) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=zyHMppFO4Ck&t=46&q=2) · [Send to Slack](presserclips://clip?v=zyHMppFO4Ck&t=46&q=2&slack=1)</small>
+
+**2. Donovan Mitchell — "I've said before, that's my brother. We've done a lot together here and our families are close." — Donovan Mitchell on his enduring friendship and brotherhood with Darius Garland** [01:52](https://www.youtube.com/watch?v=se8O_hWpFWY&t=112s)
 
 Donovan Mitchell: "I haven't seen him in a year, but the biggest thing is just catching up on life. I've said before, that's my brother. We've done a lot together here and our families are close. Our families hung out last night. It's one of those things that will forever always be love and just great to see him. Great to see him healthy, getting out there hooping and he looks like himself, getting downhill, knocking down some shots, having joy. That was kind of just the biggest thing, which is how is he, not even just about hoop, just how are you doing."
 
@@ -12,7 +22,27 @@ From: [Cavs vs Clippers \| Donovan Mitchell, Evan Mobley, & Jarrett Allen Post G
 
 <small>[Clip it](presserclips://clip?v=se8O_hWpFWY&t=112&q=2) · [Send to Slack](presserclips://clip?v=se8O_hWpFWY&t=112&q=2&slack=1)</small>
 
-**2. Evan Mobley — "We had to play with more energy. I feel like we were playing the right way." — Evan Mobley on the need for increased energy after a slow start** [07:08](https://www.youtube.com/watch?v=se8O_hWpFWY&t=428s)
+**3. Cody Williams — "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable." — Cody Williams on the Timberwolves' performance issues against the Nuggets** [02:13](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=133s)
+
+Cody Williams: "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable on offense, especially when **Jamal Murray** was getting hot. I feel like we could have turned up the temperature on him a little bit, same with **Cam Johnson**. And then you cannot let guys like **Julian Strawther** have great games either, and a lot of their role players to get off, and I think that is what hurt us."
+
+[https://www.youtube.com/watch?v=2b6gQJU5VGo&t=133s](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=133s)
+
+From: [“We All Know Each Others Strengths And Weaknesses" \| Cody Williams Postgame Sound \| 12.31.26](https://www.youtube.com/watch?v=2b6gQJU5VGo) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=2b6gQJU5VGo&t=133&q=6) · [Send to Slack](presserclips://clip?v=2b6gQJU5VGo&t=133&q=6&slack=1)</small>
+
+**4. Jaden McDaniels — "he's playing a lot stronger, being more patient, getting people in the air on his pump fakes" — Jaden McDaniels on Rudy Gobert's improved offensive play** [01:11](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=71s)
+
+Jaden McDaniels: "I would say he's playing a lot stronger, being more patient, getting people in the air on his pump fakes, using the glass more, and he's just taking his time now. I feel like earlier he was maybe rushing a little bit, but he got like three, four seconds, they don't ever call three in the key on offense, so he's just taking his time."
+
+[https://www.youtube.com/watch?v=ARqRx_b3XMk&t=71s](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=71s)
+
+From: [“We Just Have To Go Up There With Confidence" \| Jaden McDaniels Postgame Sound \| 12.31.26](https://www.youtube.com/watch?v=ARqRx_b3XMk) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=ARqRx_b3XMk&t=71&q=4) · [Send to Slack](presserclips://clip?v=ARqRx_b3XMk&t=71&q=4&slack=1)</small>
+
+**5. Evan Mobley — "We had to play with more energy. I feel like we were playing the right way." — Evan Mobley on the need for increased energy after a slow start** [07:08](https://www.youtube.com/watch?v=se8O_hWpFWY&t=428s)
 
 Evan Mobley: "We had to play with more energy. I feel like we were playing the right way, we were just playing a little laxadaisical here and there and just playing kind of lazy, like I said. We were trying to let our talent just win us the game and I think third quarter we we kind of picked it up and and pushed the gas."
 
@@ -22,7 +52,7 @@ From: [Cavs vs Clippers \| Donovan Mitchell, Evan Mobley, & Jarrett Allen Post G
 
 <small>[Clip it](presserclips://clip?v=se8O_hWpFWY&t=428&q=6) · [Send to Slack](presserclips://clip?v=se8O_hWpFWY&t=428&q=6&slack=1)</small>
 
-**3. Julian Strawther — "Lately we have been building some momentum just in terms of putting out positive outings." — Julian Strawther on the bench unit's growing chemistry and identity** [03:05](https://www.youtube.com/watch?v=VN77Nv_HRtk&t=185s)
+**6. Julian Strawther — "Lately we have been building some momentum just in terms of putting out positive outings." — Julian Strawther on the bench unit's growing chemistry and identity** [03:05](https://www.youtube.com/watch?v=VN77Nv_HRtk&t=185s)
 
 Julian Strawther: "Lately we have been building some momentum just in terms of putting out positive outings and bringing energy to the game. We are starting to understand, everybody is starting to understand their role and identity and what they need to do to help the team and I think the bench is going to continue to grow. On a night where Nikola was in foul trouble and did not play his typical minutes, everybody is starting to understand their role and identity."
 
@@ -31,6 +61,158 @@ Julian Strawther: "Lately we have been building some momentum just in terms of p
 From: [Full Denver Nuggets Postgame Media Availability vs. MIN🎙](https://www.youtube.com/watch?v=VN77Nv_HRtk) · *Denver Nuggets*
 
 <small>[Clip it](presserclips://clip?v=VN77Nv_HRtk&t=185&q=5) · [Send to Slack](presserclips://clip?v=VN77Nv_HRtk&t=185&q=5&slack=1)</small>
+
+---
+
+## “We All Know Each Others Strengths And Weaknesses" | Cody Williams Postgame Sound | 12.31.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=2b6gQJU5VGo](https://www.youtube.com/watch?v=2b6gQJU5VGo)
+
+_Speakers identified: Cody Williams_
+
+**1. Cody Williams — "It really feels that every game matters. And you know we go out there with the expectation to win." — Cody Williams on the competitive nature of the Timberwolves** [00:05](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=5s)
+
+Cody Williams: "Especially being a competitive team, it really feels that with every game. It really feels that every game matters. And you know we go out there with the expectation to win, but you can definitely feel it with Denver, especially with the history of this team."
+
+[https://www.youtube.com/watch?v=2b6gQJU5VGo&t=5s](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=5s)
+
+<small>[Clip it](presserclips://clip?v=2b6gQJU5VGo&t=5&q=1) · [Send to Slack](presserclips://clip?v=2b6gQJU5VGo&t=5&q=1&slack=1)</small>
+
+**2. Cody Williams — "It is really easy to play with this group of guys because they all move the ball." — Cody Williams on the Timberwolves' unselfish team chemistry** [00:30](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=30s)
+
+Cody Williams: "It is really easy to play with this group of guys because they all move the ball, they all share it, and they are really unselfish. It goes back to having a great locker room and great team chemistry. No matter who is in the game, we all know each other's strengths and weaknesses and we just play together, and I feel like that is what gives us so much depth."
+
+[https://www.youtube.com/watch?v=2b6gQJU5VGo&t=30s](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=30s)
+
+<small>[Clip it](presserclips://clip?v=2b6gQJU5VGo&t=30&q=2) · [Send to Slack](presserclips://clip?v=2b6gQJU5VGo&t=30&q=2&slack=1)</small>
+
+**3. Cody Williams — "When your teammates believe in you and the coaching staff is believing in you, it means the world." — Cody Williams on the confidence provided by his teammates and coaches** [00:58](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=58s)
+
+Cody Williams: "When your teammates believe in you and the coaching staff is believing in you, it means the world. When he is on the floor with me telling me to shoot it every time if I am open, shoot the ball. When you have teammates giving you confidence like that, it is really easy to go out there and play hard and play free."
+
+[https://www.youtube.com/watch?v=2b6gQJU5VGo&t=58s](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=58s)
+
+<small>[Clip it](presserclips://clip?v=2b6gQJU5VGo&t=58&q=3) · [Send to Slack](presserclips://clip?v=2b6gQJU5VGo&t=58&q=3&slack=1)</small>
+
+**4. Cody Williams — "I think it was more so just getting comfortable with the feel and the system of this team." — Cody Williams on adjusting to playing with stars like Anthony Edwards and LaMelo Ball** [01:20](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=80s)
+
+Cody Williams: "I think it was more so just getting comfortable with the feel and the system of this team. Coming into a competitive team and just playing with stars like **Anthony Edwards** and **LaMelo Ball**, **Jaden McDaniels**, **Rudy Gobert**, and I/O. I think just getting the feel for how they play, especially with a point guard like **LaMelo Ball**. I have never played with a wing like **Jaden McDaniels** or someone like **Anthony Edwards** or a rim protector like **Rudy Gobert**. It was just getting a feel for where I fit in on the floor with these guys and just playing to my strengths."
+
+[https://www.youtube.com/watch?v=2b6gQJU5VGo&t=80s](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=80s)
+
+<small>[Clip it](presserclips://clip?v=2b6gQJU5VGo&t=80&q=4) · [Send to Slack](presserclips://clip?v=2b6gQJU5VGo&t=80&q=4&slack=1)</small>
+
+**5. Cody Williams — "I think it is just a lot of communication going on which allows me to figure it out." — Cody Williams on the importance of communication and film study** [01:55](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=115s)
+
+Cody Williams: "I think just film and then getting game reps, honestly. Talking with these guys, they tell me things they see, things I could do better, things I am doing good, things that they look for on the court. I think it is just a lot of communication going on which allows me to figure it out."
+
+[https://www.youtube.com/watch?v=2b6gQJU5VGo&t=115s](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=115s)
+
+<small>[Clip it](presserclips://clip?v=2b6gQJU5VGo&t=115&q=5) · [Send to Slack](presserclips://clip?v=2b6gQJU5VGo&t=115&q=5&slack=1)</small>
+
+**6. Cody Williams — "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable." — Cody Williams on the Timberwolves' performance issues against the Nuggets** [02:13](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=133s)
+
+Cody Williams: "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable on offense, especially when **Jamal Murray** was getting hot. I feel like we could have turned up the temperature on him a little bit, same with **Cam Johnson**. And then you cannot let guys like **Julian Strawther** have great games either, and a lot of their role players to get off, and I think that is what hurt us."
+
+[https://www.youtube.com/watch?v=2b6gQJU5VGo&t=133s](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=133s)
+
+<small>[Clip it](presserclips://clip?v=2b6gQJU5VGo&t=133&q=6) · [Send to Slack](presserclips://clip?v=2b6gQJU5VGo&t=133&q=6&slack=1)</small>
+
+**7. Cody Williams — "I know a constant is being able to defend and rebound on both ends." — Cody Williams on his role and contributions to the team** [02:47](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=167s)
+
+Cody Williams: "I can do a lot of things on the floor, so just depending on the lineups and the team we are playing, what they need might be different every night. But I know a constant is being able to defend and rebound on both ends. And I think just my energy and effort takes care of a lot of things. Tonight, a lot of it was cutting and hitting open shots and just being aggressive and making the right plays."
+
+[https://www.youtube.com/watch?v=2b6gQJU5VGo&t=167s](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=167s)
+
+<small>[Clip it](presserclips://clip?v=2b6gQJU5VGo&t=167&q=7) · [Send to Slack](presserclips://clip?v=2b6gQJU5VGo&t=167&q=7&slack=1)</small>
+
+**8. Cody Williams — "I think it is just a slump. We all shoot a bunch of free throws outside practice." — Cody Williams on the team's free throw shooting slump** [03:23](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=203s)
+
+Cody Williams: "I think it is just a slump. We all shoot a bunch of free throws outside practice. I think it might take an extra step and just really locking in and focusing on making free throws. I am not too worried about it, but it is also something we have to address and keep hammering down."
+
+[https://www.youtube.com/watch?v=2b6gQJU5VGo&t=203s](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=203s)
+
+<small>[Clip it](presserclips://clip?v=2b6gQJU5VGo&t=203&q=8) · [Send to Slack](presserclips://clip?v=2b6gQJU5VGo&t=203&q=8&slack=1)</small>
+
+**9. Cody Williams — "Learning the plays is a big part of it, learning what they kind of work for." — Cody Williams on learning the system and playing with Dante DiVincenzo** [04:04](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=244s)
+
+Cody Williams: "Learning the plays is a big part of it, learning what they kind of work for, what they needed. We need a lot of cutting to give a lot of our playmakers space to kind of read the floor and make decisions. Playing in those games, learning the plays, and learning where I can be effective in those plays, especially with playing with guys like **Dante DiVincenzo**, kind of getting a feel for how he plays and what he likes to do."
+
+[https://www.youtube.com/watch?v=2b6gQJU5VGo&t=244s](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=244s)
+
+<small>[Clip it](presserclips://clip?v=2b6gQJU5VGo&t=244&q=9) · [Send to Slack](presserclips://clip?v=2b6gQJU5VGo&t=244&q=9&slack=1)</small>
+
+**10. Cody Williams — "That has always been my approach is winning and doing whatever I can to win." — Cody Williams on his winning mindset** [04:53](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=293s)
+
+Cody Williams: "That has always been my approach is winning and doing whatever I can to win and make winning plays. I do like how it is every week, expect to win every single game, and we come out with that confidence and that energy. It is nice to be a part of a team like that. It is always more fun when you are winning games and you expect to win, so especially with the group of guys like this, it just makes winning even more fun."
+
+[https://www.youtube.com/watch?v=2b6gQJU5VGo&t=293s](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=293s)
+
+<small>[Clip it](presserclips://clip?v=2b6gQJU5VGo&t=293&q=10) · [Send to Slack](presserclips://clip?v=2b6gQJU5VGo&t=293&q=10&slack=1)</small>
+
+---
+
+## “We Just Have To Go Up There With Confidence" | Jaden McDaniels Postgame Sound | 12.31.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=ARqRx_b3XMk](https://www.youtube.com/watch?v=ARqRx_b3XMk)
+
+_Speakers identified: Jaden McDaniels_
+
+**1. Jaden McDaniels — "they scored like 30 points off our turnovers so that was probably a big part of it" — Jaden McDaniels on Minnesota's defensive struggles and transition points** [00:07](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=7s)
+
+Jaden McDaniels: "Probably just our ball pressure and then they had a bunch of transition points off our turnovers. They scored like 30 points off our turnovers so that was probably a big part of it."
+
+[https://www.youtube.com/watch?v=ARqRx_b3XMk&t=7s](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=7s)
+
+<small>[Clip it](presserclips://clip?v=ARqRx_b3XMk&t=7&q=1) · [Send to Slack](presserclips://clip?v=ARqRx_b3XMk&t=7&q=1&slack=1)</small>
+
+**2. Jaden McDaniels — "we just got to keep shooting them, keep working at it because they're just going to foul" — Jaden McDaniels on the team's ongoing struggle with free throws** [00:26](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=26s)
+
+Jaden McDaniels: "We be practicing. I be seeing this practice. I be practicing mine. I miss a few that don't really happen, but I really don't know to be honest. We just got to keep shooting them, keep working at it because they're just going to foul, teams are just going to foul us, so we got to get better."
+
+[https://www.youtube.com/watch?v=ARqRx_b3XMk&t=26s](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=26s)
+
+<small>[Clip it](presserclips://clip?v=ARqRx_b3XMk&t=26&q=2) · [Send to Slack](presserclips://clip?v=ARqRx_b3XMk&t=26&q=2&slack=1)</small>
+
+**3. Jaden McDaniels — "you just got to go up there with confidence" — Jaden McDaniels on the mental aspect of shooting free throws** [00:47](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=47s)
+
+Jaden McDaniels: "It's probably mental a little bit. You might miss the first one, you get to thinking about it, but you just got to go up there with confidence. Every time I go there, I say I'm going to make it, so we just got to have that ultra confidence when you get to the line."
+
+[https://www.youtube.com/watch?v=ARqRx_b3XMk&t=47s](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=47s)
+
+<small>[Clip it](presserclips://clip?v=ARqRx_b3XMk&t=47&q=3) · [Send to Slack](presserclips://clip?v=ARqRx_b3XMk&t=47&q=3&slack=1)</small>
+
+**4. Jaden McDaniels — "he's playing a lot stronger, being more patient, getting people in the air on his pump fakes" — Jaden McDaniels on Rudy Gobert's improved offensive play** [01:11](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=71s)
+
+Jaden McDaniels: "I would say he's playing a lot stronger, being more patient, getting people in the air on his pump fakes, using the glass more, and he's just taking his time now. I feel like earlier he was maybe rushing a little bit, but he got like three, four seconds, they don't ever call three in the key on offense, so he's just taking his time."
+
+[https://www.youtube.com/watch?v=ARqRx_b3XMk&t=71s](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=71s)
+
+<small>[Clip it](presserclips://clip?v=ARqRx_b3XMk&t=71&q=4) · [Send to Slack](presserclips://clip?v=ARqRx_b3XMk&t=71&q=4&slack=1)</small>
+
+**5. Jaden McDaniels — "he can make any team better, any team way better" — Jaden McDaniels on the impact of missing Kyle Anderson** [01:30](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=90s)
+
+Jaden McDaniels: "We've been missing Ant for a minute now. We love Ant, we all know the caliber player he is, and he can make any team better, any team way better. We still holding it down for him. I don't think we're doing bad."
+
+[https://www.youtube.com/watch?v=ARqRx_b3XMk&t=90s](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=90s)
+
+<small>[Clip it](presserclips://clip?v=ARqRx_b3XMk&t=90&q=5) · [Send to Slack](presserclips://clip?v=ARqRx_b3XMk&t=90&q=5&slack=1)</small>
+
+**6. Jaden McDaniels — "I try to encourage them as much as I can, even when they're not playing" — Jaden McDaniels on his role as a veteran mentor** [03:25](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=205s)
+
+Jaden McDaniels: "I try to encourage them as much as I can, even when they're not playing, and just making sure they're locked in on the game plan because you can get thrown in at any time. Just trying to be a good vet, be there for them. They got any questions, they can ask. He knows he can talk to me whenever and just making sure he's always ready."
+
+[https://www.youtube.com/watch?v=ARqRx_b3XMk&t=205s](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=205s)
+
+<small>[Clip it](presserclips://clip?v=ARqRx_b3XMk&t=205&q=6) · [Send to Slack](presserclips://clip?v=ARqRx_b3XMk&t=205&q=6&slack=1)</small>
+
+**7. Jaden McDaniels — "the way he moves, the way he acts, I feel like it's younger me as well" — Jaden McDaniels on his similarities with younger players** [03:57](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=237s)
+
+Jaden McDaniels: "Everybody going to say the body type and stuff, but just the way he moves, the way he acts, I feel like it's younger me as well. To himself, he talks as well though. He's not super quiet how I was, but yeah."
+
+[https://www.youtube.com/watch?v=ARqRx_b3XMk&t=237s](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=237s)
+
+<small>[Clip it](presserclips://clip?v=ARqRx_b3XMk&t=237&q=7) · [Send to Slack](presserclips://clip?v=ARqRx_b3XMk&t=237&q=7&slack=1)</small>
 
 ---
 
@@ -207,3 +389,133 @@ Jarrett Allen: "Probably leaving everything behind. I know a lot of people think
 [https://www.youtube.com/watch?v=se8O_hWpFWY&t=812s](https://www.youtube.com/watch?v=se8O_hWpFWY&t=812s)
 
 <small>[Clip it](presserclips://clip?v=se8O_hWpFWY&t=812&q=13) · [Send to Slack](presserclips://clip?v=se8O_hWpFWY&t=812&q=13&slack=1)</small>
+
+---
+
+## “It’s Our Ability To Finish That’s Let Us Down” | Chris Finch Postgame Sound | 12.31.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=xRd7JtESRxE](https://www.youtube.com/watch?v=xRd7JtESRxE)
+
+_Speakers identified: Chris Finch_
+
+**1. Chris Finch — "It's just certainly not a recipe to win a game." — Chris Finch on Timberwolves' struggles with free throws and turnovers** [00:00](https://www.youtube.com/watch?v=xRd7JtESRxE&t=0s)
+
+Chris Finch: "I don't know if it's confidence issues or just not locked in mentally ready. It's something we've been dealing with all year. Tonight, Rudy was two for six, but everyone else is just not good enough. They have 15 more makes from the free throw line than us. We have 17 turnovers, 30 points. It's just certainly not a recipe to win a game."
+
+[https://www.youtube.com/watch?v=xRd7JtESRxE&t=0s](https://www.youtube.com/watch?v=xRd7JtESRxE&t=0s)
+
+<small>[Clip it](presserclips://clip?v=xRd7JtESRxE&t=0&q=1) · [Send to Slack](presserclips://clip?v=xRd7JtESRxE&t=0&q=1&slack=1)</small>
+
+**2. Chris Finch — "He's picking a direction, he goes in it, makes the play that's in front of him." — Chris Finch praises Cody Williams' confident and direct play** [00:38](https://www.youtube.com/watch?v=xRd7JtESRxE&t=38s)
+
+Chris Finch: "**Cody Williams** was a bright spot. He's shooting the ball well, playing very confident and very direct. He's picking a direction, he goes in it, makes the play that's in front of him. He's doing a really good job."
+
+[https://www.youtube.com/watch?v=xRd7JtESRxE&t=38s](https://www.youtube.com/watch?v=xRd7JtESRxE&t=38s)
+
+<small>[Clip it](presserclips://clip?v=xRd7JtESRxE&t=38&q=2) · [Send to Slack](presserclips://clip?v=xRd7JtESRxE&t=38&q=2&slack=1)</small>
+
+**3. Chris Finch — "We were 34 for 62 in the paint, so that's brutal." — Chris Finch critiques Timberwolves' poor finishing and paint scoring** [01:01](https://www.youtube.com/watch?v=xRd7JtESRxE&t=61s)
+
+Chris Finch: "We were getting to the rim. We missed a lot of layups there, too. Again, put it in the pile of things that's not going to help you win. We were 34 for 62 in the paint, so that's brutal. We had 62 shots in the paint."
+
+[https://www.youtube.com/watch?v=xRd7JtESRxE&t=61s](https://www.youtube.com/watch?v=xRd7JtESRxE&t=61s)
+
+<small>[Clip it](presserclips://clip?v=xRd7JtESRxE&t=61&q=3) · [Send to Slack](presserclips://clip?v=xRd7JtESRxE&t=61&q=3&slack=1)</small>
+
+**4. Chris Finch — "At halftime we were really pleased, I thought we had Jamal Murray under control." — Chris Finch assesses Timberwolves' defensive lapses in the second half** [01:46](https://www.youtube.com/watch?v=xRd7JtESRxE&t=106s)
+
+Chris Finch: "It was not good. **Jamal Murray** got loose. At halftime we were really pleased, I thought we had **Jamal Murray** under control. Murray got loose and got to some easy looks and everybody pitched in there as a result. The floor looked really open tonight. We weren't really in our good help spots, but 38 points in the third quarter is again not going to get it done for a team that needs to score in the 100s to win."
+
+[https://www.youtube.com/watch?v=xRd7JtESRxE&t=106s](https://www.youtube.com/watch?v=xRd7JtESRxE&t=106s)
+
+<small>[Clip it](presserclips://clip?v=xRd7JtESRxE&t=106&q=4) · [Send to Slack](presserclips://clip?v=xRd7JtESRxE&t=106&q=4&slack=1)</small>
+
+**5. Chris Finch — "We want to attack them all the time anyway." — Chris Finch on attacking players in foul trouble** [02:36](https://www.youtube.com/watch?v=xRd7JtESRxE&t=156s)
+
+Chris Finch: "We want to attack them all the time anyway. I felt like we did a good job. In the second quarter, I thought we tried to take some shots up over **Nikola Jokic** when he was dealing with foul trouble, and then later on, I thought we got to the rim and the backboard well, we just didn't finish those. I didn't have a problem with the times we took him on; I didn't think that was the issue to our offense."
+
+[https://www.youtube.com/watch?v=xRd7JtESRxE&t=156s](https://www.youtube.com/watch?v=xRd7JtESRxE&t=156s)
+
+<small>[Clip it](presserclips://clip?v=xRd7JtESRxE&t=156&q=5) · [Send to Slack](presserclips://clip?v=xRd7JtESRxE&t=156&q=5&slack=1)</small>
+
+**6. Chris Finch — "We've tried to get back to some things with him that have been good to him." — Chris Finch on Rudy Gobert's increased offensive aggression** [03:13](https://www.youtube.com/watch?v=xRd7JtESRxE&t=193s)
+
+Chris Finch: "We've tried to get back to some things with him that have been good to him. That is balance, playing with that force, momentum rolls, getting him the ball when he's got a head of steam. He's doing a really good job of collecting down there and finishing through contact. This is exactly what we need, and he's done a good job of getting back to the basics."
+
+[https://www.youtube.com/watch?v=xRd7JtESRxE&t=193s](https://www.youtube.com/watch?v=xRd7JtESRxE&t=193s)
+
+<small>[Clip it](presserclips://clip?v=xRd7JtESRxE&t=193&q=6) · [Send to Slack](presserclips://clip?v=xRd7JtESRxE&t=193&q=6&slack=1)</small>
+
+**7. Chris Finch — "There's always a great boost when they know the team absolutely needs you to go out there." — Chris Finch on building confidence in Cody Williams** [04:44](https://www.youtube.com/watch?v=xRd7JtESRxE&t=284s)
+
+Chris Finch: "There's always a great boost when they know the team absolutely needs you to go out there and play. I think that's the first start. He's done a great job there. We need him to take those shots, we need him to be aggressive. I can't have an offense where you're playing four on five. A lot of his turnovers and a lot of his poor play was rooted in not being aggressive. We had stuff to point to there in the teaching element."
+
+[https://www.youtube.com/watch?v=xRd7JtESRxE&t=284s](https://www.youtube.com/watch?v=xRd7JtESRxE&t=284s)
+
+<small>[Clip it](presserclips://clip?v=xRd7JtESRxE&t=284&q=7) · [Send to Slack](presserclips://clip?v=xRd7JtESRxE&t=284&q=7&slack=1)</small>
+
+---
+
+## “It’s Not Who We Are” | Rudy Gobert Postgame Sound | 12.31.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=zyHMppFO4Ck](https://www.youtube.com/watch?v=zyHMppFO4Ck)
+
+_Speakers identified: Rudy Gobert_
+
+**1. Rudy Gobert — "I think we just couldn't get stops, and that's not who we are." — Rudy Gobert on the team's defensive struggles in the second half** [00:08](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=8s)
+
+Rudy Gobert: "I think we just couldn't get stops, and that's not who we are. I think they finished with more than 120 points tonight, so it's just not our standards. It's not who we are. And it's not easy to win a basketball game when you, for us, when you give up 120 points."
+
+[https://www.youtube.com/watch?v=zyHMppFO4Ck&t=8s](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=8s)
+
+<small>[Clip it](presserclips://clip?v=zyHMppFO4Ck&t=8&q=1) · [Send to Slack](presserclips://clip?v=zyHMppFO4Ck&t=8&q=1&slack=1)</small>
+
+**2. Rudy Gobert — "It was more about keeping my composure, you know, and nothing to gain by reacting." — Rudy Gobert on maintaining composure during tense moments with Chris Dunn** [00:46](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=46s)
+
+Rudy Gobert: "Obviously the **Chris Dunn** situation, it was more about keeping my composure, you know, and nothing to gain by reacting. Fighting with a little guy, I have nothing to gain by doing that, so I had to keep my composure. I was surprised that they kept him in the game after doing that, but that's out of my control."
+
+[https://www.youtube.com/watch?v=zyHMppFO4Ck&t=46s](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=46s)
+
+<small>[Clip it](presserclips://clip?v=zyHMppFO4Ck&t=46&q=2) · [Send to Slack](presserclips://clip?v=zyHMppFO4Ck&t=46&q=2&slack=1)</small>
+
+**3. Rudy Gobert — "It's a physical game, so sometimes you get physical." — Rudy Gobert on the physical nature of the game and Bagley incident** [01:13](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=73s)
+
+Rudy Gobert: "The **Bagley** situation was just, yeah, I think he got tangled up and then, yeah, I don't know, I just hit him. But nothing crazy, just basketball. Sometimes you get physical. It's a physical game, so sometimes you get physical."
+
+[https://www.youtube.com/watch?v=zyHMppFO4Ck&t=73s](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=73s)
+
+<small>[Clip it](presserclips://clip?v=zyHMppFO4Ck&t=73&q=3) · [Send to Slack](presserclips://clip?v=zyHMppFO4Ck&t=73&q=3&slack=1)</small>
+
+**4. Rudy Gobert — "He is obviously a big part of who we are." — Rudy Gobert on the impact of Anthony Edwards' absence** [03:03](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=183s)
+
+Rudy Gobert: "Of course, of course. I mean, we always do. He is obviously a big part of who we are. But I do think that we got to win those games. Obviously, having **Anthony Edwards** takes us to a whole another level, but there is a lot of games that I feel like we got to win."
+
+[https://www.youtube.com/watch?v=zyHMppFO4Ck&t=183s](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=183s)
+
+<small>[Clip it](presserclips://clip?v=zyHMppFO4Ck&t=183&q=4) · [Send to Slack](presserclips://clip?v=zyHMppFO4Ck&t=183&q=4&slack=1)</small>
+
+**5. Rudy Gobert — "I do think free throws are mental. I think 90% is mental." — Rudy Gobert on the mental aspect of shooting free throws** [04:16](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=256s)
+
+Rudy Gobert: "I do think free throws are mental. I think 90% is mental. So I just think we got to keep working, keep putting the work, and then maybe stop thinking about it. Just shoot them, shoot them to make them. And I'm not the best guy to listen to right now when it comes to advice when it comes to free throws, but I do think it's, I mean, just free throws, just like shooting, just like all of these things."
+
+[https://www.youtube.com/watch?v=zyHMppFO4Ck&t=256s](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=256s)
+
+<small>[Clip it](presserclips://clip?v=zyHMppFO4Ck&t=256&q=5) · [Send to Slack](presserclips://clip?v=zyHMppFO4Ck&t=256&q=5&slack=1)</small>
+
+**6. Rudy Gobert — "When you're tomorrow, when you're watching film, how does that show up from your eyes at least when the ball containment does fall off?" — Rudy Gobert on defensive breakdowns and film study** [07:08](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=428s)
+
+**Unidentified reporter:** "**Jaden** mentioned he felt that the defense, the ball containment especially, kind of fell off and that **Murray** kept going."
+
+**Rudy Gobert:** "When you're tomorrow, when you're watching film, how does that show up from your eyes at least when the ball containment does fall off? It just feels like they were really aggressive and they were really comfortable and they got to their spots. I feel like really comfortably. I think there is a few times when I should have been more decisive myself, maybe completely like switching a little more or being more aggressive on the ball."
+
+[https://www.youtube.com/watch?v=zyHMppFO4Ck&t=428s](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=428s)
+
+<small>[Clip it](presserclips://clip?v=zyHMppFO4Ck&t=428&q=6) · [Send to Slack](presserclips://clip?v=zyHMppFO4Ck&t=428&q=6&slack=1)</small>
+
+**7. Rudy Gobert — "I just tell him that it's a long season, you know, and just try to understand his body." — Rudy Gobert on managing injuries and long-term health for Johan** [08:28](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=508s)
+
+Rudy Gobert: "I just tell him that it's a long season, you know, and just try to understand his body. Try to get to know, there is some injuries that you can play through and there is some injuries that you shouldn't play through, you know, and just for him to understand that, that's important. You know, he is still really young and it's good, I mean, when you go through injuries, I know for myself, all the injuries that I went through, I've learned a lot about myself. So that's the goal for him to learn and come back hopefully very soon."
+
+[https://www.youtube.com/watch?v=zyHMppFO4Ck&t=508s](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=508s)
+
+<small>[Clip it](presserclips://clip?v=zyHMppFO4Ck&t=508&q=7) · [Send to Slack](presserclips://clip?v=zyHMppFO4Ck&t=508&q=7&slack=1)</small>

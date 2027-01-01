@@ -1,0 +1,354 @@
+{
+  "video_title": "“We All Know Each Others Strengths And Weaknesses\" | Cody Williams Postgame Sound | 12.31.26",
+  "speakers_seen": [
+    "Cody Williams"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cody Williams",
+      "speakers": [],
+      "timestamp": "00:05",
+      "summary_phrase": "Cody Williams on the competitive nature of the Timberwolves",
+      "names_mentioned": [],
+      "excerpt": "It really feels that every game matters. And you know we go out there with the expectation to win.",
+      "quote": "Especially being a competitive team, it really feels that with every game. It really feels that every game matters. And you know we go out there with the expectation to win, but you can definitely feel it with Denver, especially with the history of this team.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 23,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cody Williams on the intensity of the Timberwolves rivalry with Denver: It really feels that every game matters and you can definitely feel it with Denver especially with the history of this team.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Cody Williams discusses the competitive nature of the Timberwolves and the history of their rivalry with the Denver Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cody Williams",
+      "speakers": [],
+      "timestamp": "00:30",
+      "summary_phrase": "Cody Williams on the Timberwolves' unselfish team chemistry",
+      "names_mentioned": [],
+      "excerpt": "It is really easy to play with this group of guys because they all move the ball.",
+      "quote": "It is really easy to play with this group of guys because they all move the ball, they all share it, and they are really unselfish. It goes back to having a great locker room and great team chemistry. No matter who is in the game, we all know each other's strengths and weaknesses and we just play together, and I feel like that is what gives us so much depth.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 30,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cody Williams on the Timberwolves chemistry: It is really easy to play with this group of guys because they all move the ball and they are really unselfish. We all know each others strengths and weaknesses.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cody Williams describes the unselfish team chemistry and depth of the Minnesota Timberwolves roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cody Williams",
+      "speakers": [],
+      "timestamp": "00:58",
+      "summary_phrase": "Cody Williams on the confidence provided by his teammates and coaches",
+      "names_mentioned": [],
+      "excerpt": "When your teammates believe in you and the coaching staff is believing in you, it means the world.",
+      "quote": "When your teammates believe in you and the coaching staff is believing in you, it means the world. When he is on the floor with me telling me to shoot it every time if I am open, shoot the ball. When you have teammates giving you confidence like that, it is really easy to go out there and play hard and play free.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 58,
+      "end_seconds": 82,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Cody Williams on the confidence he gets from his coaches: When he is on the floor with me telling me to shoot it every time if I am open it means the world. When you have teammates giving you confidence like that it is easy to play free.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates",
+          "coaching decisions"
+        ],
+        "context": "Cody Williams explains how the support and confidence from his teammates and coaches help him play freely.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cody Williams",
+      "speakers": [],
+      "timestamp": "01:20",
+      "summary_phrase": "Cody Williams on adjusting to playing with stars like Anthony Edwards and LaMelo Ball",
+      "names_mentioned": [
+        "Anthony Edwards",
+        "LaMelo Ball",
+        "Jaden McDaniels",
+        "Rudy Gobert"
+      ],
+      "excerpt": "I think it was more so just getting comfortable with the feel and the system of this team.",
+      "quote": "I think it was more so just getting comfortable with the feel and the system of this team. Coming into a competitive team and just playing with stars like Anthony Edwards and LaMelo Ball, Jaden McDaniels, Rudy Gobert, and I/O. I think just getting the feel for how they play, especially with a point guard like LaMelo Ball. I have never played with a wing like Jaden McDaniels or someone like Anthony Edwards or a rim protector like Rudy Gobert. It was just getting a feel for where I fit in on the floor with these guys and just playing to my strengths.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 80,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cody Williams on adjusting to playing with stars like Anthony Edwards and LaMelo Ball: It was just getting a feel for where I fit in on the floor with these guys and just playing to my strengths.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Anthony Edwards",
+          "LaMelo Ball",
+          "Jaden McDaniels",
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cody Williams discusses the process of adjusting to the team system while playing alongside star teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cody Williams",
+      "speakers": [],
+      "timestamp": "01:55",
+      "summary_phrase": "Cody Williams on the importance of communication and film study",
+      "names_mentioned": [],
+      "excerpt": "I think it is just a lot of communication going on which allows me to figure it out.",
+      "quote": "I think just film and then getting game reps, honestly. Talking with these guys, they tell me things they see, things I could do better, things I am doing good, things that they look for on the court. I think it is just a lot of communication going on which allows me to figure it out.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 115,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Cody Williams on his development: I think it is just a lot of communication going on which allows me to figure it out.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Cody Williams highlights the importance of communication and film study in his development with the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Cody Williams",
+      "speakers": [],
+      "timestamp": "02:13",
+      "summary_phrase": "Cody Williams on the Timberwolves' performance issues against the Nuggets",
+      "names_mentioned": [
+        "Jamal Murray",
+        "Cam Johnson",
+        "Julian Strawther"
+      ],
+      "excerpt": "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable.",
+      "quote": "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable on offense, especially when Jamal Murray was getting hot. I feel like we could have turned up the temperature on him a little bit, same with Cam Johnson. And then you cannot let guys like Julian Strawther have great games either, and a lot of their role players to get off, and I think that is what hurt us.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 133,
+      "end_seconds": 163,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Cody Williams on the loss to Denver: Turnovers were a big part, free throws, and I think we let them be comfortable on offense. We could have turned up the temperature on Jamal Murray a little bit.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jamal Murray",
+          "Cam Johnson",
+          "Julian Strawther"
+        ],
+        "teams": [
+          "MIN",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Cody Williams identifies turnovers, missed free throws, and defensive lapses as reasons for the team's performance against Denver.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Cody Williams",
+      "speakers": [],
+      "timestamp": "02:47",
+      "summary_phrase": "Cody Williams on his role and contributions to the team",
+      "names_mentioned": [],
+      "excerpt": "I know a constant is being able to defend and rebound on both ends.",
+      "quote": "I can do a lot of things on the floor, so just depending on the lineups and the team we are playing, what they need might be different every night. But I know a constant is being able to defend and rebound on both ends. And I think just my energy and effort takes care of a lot of things. Tonight, a lot of it was cutting and hitting open shots and just being aggressive and making the right plays.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 167,
+      "end_seconds": 198,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cody Williams on his role: I can do a lot of things on the floor, so just depending on the lineups and the team we are playing, what they need might be different every night.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Cody Williams explains his role and how he contributes to the team through defense, rebounding, and energy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Cody Williams",
+      "speakers": [],
+      "timestamp": "03:23",
+      "summary_phrase": "Cody Williams on the team's free throw shooting slump",
+      "names_mentioned": [],
+      "excerpt": "I think it is just a slump. We all shoot a bunch of free throws outside practice.",
+      "quote": "I think it is just a slump. We all shoot a bunch of free throws outside practice. I think it might take an extra step and just really locking in and focusing on making free throws. I am not too worried about it, but it is also something we have to address and keep hammering down.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 203,
+      "end_seconds": 225,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Cody Williams on the Timberwolves free throw struggles: I think it is just a slump. I am not too worried about it, but it is also something we have to address and keep hammering down.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Cody Williams addresses the team's recent struggles with free throw shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Cody Williams",
+      "speakers": [],
+      "timestamp": "04:04",
+      "summary_phrase": "Cody Williams on learning the system and playing with Dante DiVincenzo",
+      "names_mentioned": [
+        "Dante DiVincenzo"
+      ],
+      "excerpt": "Learning the plays is a big part of it, learning what they kind of work for.",
+      "quote": "Learning the plays is a big part of it, learning what they kind of work for, what they needed. We need a lot of cutting to give a lot of our playmakers space to kind of read the floor and make decisions. Playing in those games, learning the plays, and learning where I can be effective in those plays, especially with playing with guys like Dante DiVincenzo, kind of getting a feel for how he plays and what he likes to do.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 244,
+      "end_seconds": 276,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cody Williams on learning the Timberwolves system: We need a lot of cutting to give a lot of our playmakers space to kind of read the floor and make decisions.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cody Williams discusses learning the team's offensive system and finding chemistry with Donte DiVincenzo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Cody Williams",
+      "speakers": [],
+      "timestamp": "04:53",
+      "summary_phrase": "Cody Williams on his winning mindset",
+      "names_mentioned": [],
+      "excerpt": "That has always been my approach is winning and doing whatever I can to win.",
+      "quote": "That has always been my approach is winning and doing whatever I can to win and make winning plays. I do like how it is every week, expect to win every single game, and we come out with that confidence and that energy. It is nice to be a part of a team like that. It is always more fun when you are winning games and you expect to win, so especially with the group of guys like this, it just makes winning even more fun.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 293,
+      "end_seconds": 326,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Cody Williams on his approach: That has always been my approach is winning and doing whatever I can to win and make winning plays. It is always more fun when you are winning games and you expect to win.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Cody Williams reflects on his winning mindset and the enjoyment of playing for a competitive team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "2b6gQJU5VGo",
+  "url": "https://www.youtube.com/watch?v=2b6gQJU5VGo",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2027-01-01T01:46:14Z",
+  "duration_seconds": 336,
+  "processed_at": "2027-01-01T02:18:39Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}

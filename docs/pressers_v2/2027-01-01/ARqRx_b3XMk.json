@@ -1,0 +1,229 @@
+{
+  "video_title": "“We Just Have To Go Up There With Confidence\" | Jaden McDaniels Postgame Sound | 12.31.26",
+  "speakers_seen": [
+    "Jaden McDaniels"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "00:07",
+      "summary_phrase": "Jaden McDaniels on Minnesota's defensive struggles and transition points",
+      "names_mentioned": [],
+      "excerpt": "they scored like 30 points off our turnovers so that was probably a big part of it",
+      "quote": "Probably just our ball pressure and then they had a bunch of transition points off our turnovers. They scored like 30 points off our turnovers so that was probably a big part of it.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 20,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jaden McDaniels points to ball pressure and transition points off turnovers as the primary reasons for the Timberwolves defensive struggles.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels discusses the defensive lapses and high turnover rate during a postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "00:26",
+      "summary_phrase": "Jaden McDaniels on the team's ongoing struggle with free throws",
+      "names_mentioned": [],
+      "excerpt": "we just got to keep shooting them, keep working at it because they're just going to foul",
+      "quote": "We be practicing. I be seeing this practice. I be practicing mine. I miss a few that don't really happen, but I really don't know to be honest. We just got to keep shooting them, keep working at it because they're just going to foul, teams are just going to foul us, so we got to get better.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jaden McDaniels admits the team is struggling to find answers for their free throw shooting issues despite putting in the work at practice.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels addresses the team's ongoing struggles with free throw shooting after a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "00:47",
+      "summary_phrase": "Jaden McDaniels on the mental aspect of shooting free throws",
+      "names_mentioned": [],
+      "excerpt": "you just got to go up there with confidence",
+      "quote": "It's probably mental a little bit. You might miss the first one, you get to thinking about it, but you just got to go up there with confidence. Every time I go there, I say I'm going to make it, so we just got to have that ultra confidence when you get to the line.",
+      "text_blocks": [],
+      "start_seconds": 47,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jaden McDaniels says the key to fixing the team free throw woes is mental as they just have to go up there with confidence every time.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels explains the mental approach required to improve free throw performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "01:11",
+      "summary_phrase": "Jaden McDaniels on Rudy Gobert's improved offensive play",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "he's playing a lot stronger, being more patient, getting people in the air on his pump fakes",
+      "quote": "I would say he's playing a lot stronger, being more patient, getting people in the air on his pump fakes, using the glass more, and he's just taking his time now. I feel like earlier he was maybe rushing a little bit, but he got like three, four seconds, they don't ever call three in the key on offense, so he's just taking his time.",
+      "text_blocks": [],
+      "start_seconds": 71,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jaden McDaniels credits Rudy Gobert for playing with more patience and strength on offense noting he is finally taking his time in the paint.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaden McDaniels evaluates the offensive improvements made by his teammate Rudy Gobert.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "01:30",
+      "summary_phrase": "Jaden McDaniels on the impact of missing Kyle Anderson",
+      "names_mentioned": [
+        "Kyle Anderson"
+      ],
+      "excerpt": "he can make any team better, any team way better",
+      "quote": "We've been missing Ant for a minute now. We love Ant, we all know the caliber player he is, and he can make any team better, any team way better. We still holding it down for him. I don't think we're doing bad.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jaden McDaniels says the Timberwolves are holding it down while missing Kyle Anderson but acknowledges the team knows the caliber of player he is.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kyle Anderson"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaden McDaniels comments on the impact of Kyle Anderson's absence from the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "03:25",
+      "summary_phrase": "Jaden McDaniels on his role as a veteran mentor",
+      "names_mentioned": [],
+      "excerpt": "I try to encourage them as much as I can, even when they're not playing",
+      "quote": "I try to encourage them as much as I can, even when they're not playing, and just making sure they're locked in on the game plan because you can get thrown in at any time. Just trying to be a good vet, be there for them. They got any questions, they can ask. He knows he can talk to me whenever and just making sure he's always ready.",
+      "text_blocks": [],
+      "start_seconds": 205,
+      "end_seconds": 231,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jaden McDaniels discusses his evolving role as a veteran mentor for the younger players on the Timberwolves roster.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels describes his approach to mentoring younger teammates on the roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "03:57",
+      "summary_phrase": "Jaden McDaniels on his similarities with younger players",
+      "names_mentioned": [],
+      "excerpt": "the way he moves, the way he acts, I feel like it's younger me as well",
+      "quote": "Everybody going to say the body type and stuff, but just the way he moves, the way he acts, I feel like it's younger me as well. To himself, he talks as well though. He's not super quiet how I was, but yeah.",
+      "text_blocks": [],
+      "start_seconds": 237,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Jaden McDaniels sees a younger version of himself in a teammate but notes one key difference in their personalities as he is not super quiet like I was.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels compares his own playing style and personality to a younger teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "ARqRx_b3XMk",
+  "url": "https://www.youtube.com/watch?v=ARqRx_b3XMk",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2027-01-01T02:17:02Z",
+  "duration_seconds": 284,
+  "processed_at": "2027-01-01T02:18:36Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}
