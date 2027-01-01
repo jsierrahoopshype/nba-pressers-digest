@@ -1,0 +1,149 @@
+{
+  "video_title": "Mike Woodson, Keegan Murray analyze Kings’ mistakes vs. Nets | NBC Sports California",
+  "speakers_seen": [
+    "Keegan Murray",
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Keegan Murray",
+      "timestamp": "00:56",
+      "summary_phrase": "Keegan Murray on the Kings' stagnant offensive flow",
+      "names_mentioned": [],
+      "excerpt": "I feel like we're real stagnant. There's a lot of pick-and-rolls, one-on-one, trying to take their man.",
+      "quote": "I feel like we're real stagnant. There's a lot of pick-and-rolls, one-on-one, trying to take their man and I obviously get lost in that. I'm a lot better when the ball is moving and we are playing good basketball.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Keegan Murray says the Kings offense has become too stagnant. I feel like we are real stagnant. There is a lot of pick and rolls, one on one, trying to take their man and I obviously get lost in that.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Keegan Murray discusses the Sacramento Kings' lack of offensive ball movement during their game against the Brooklyn Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "04:18",
+      "summary_phrase": "Mike Woodson on Kings' turnovers fueling Nets' runs",
+      "names_mentioned": [],
+      "excerpt": "A lot of it was I thought our turnovers, put them in a different light.",
+      "quote": "It was 10 and 10 because I called a timeout to stop the first run and then they hit another run. A lot of it was I thought our turnovers, put them in a different light where they could just go down and do what they do in terms of making the three-ball, and they shot it well tonight.",
+      "text_blocks": [],
+      "start_seconds": 258,
+      "end_seconds": 281,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson points to turnovers as the primary reason the Nets were able to get going from three point range. A lot of it was I thought our turnovers put them in a different light where they could just go down and do what they do.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Mike Woodson explains how the Sacramento Kings' turnovers allowed the Brooklyn Nets to capitalize and hit three-pointers.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "mca3DXEqRfY",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "05:41",
+      "summary_phrase": "Mike Woodson on the difficulty of playing against switching defenses",
+      "names_mentioned": [],
+      "excerpt": "When teams switch, you know, I mean switch across the board, they switch sometimes the five.",
+      "quote": "When teams switch, I mean switch across the board, they switch sometimes the five, then everybody becomes stale in terms of movement because they think that's the mismatch. We got to get off of that. We got to get where we still get movement and sacrifice the ball. When we do move the ball from side to side, normally good things happen for us and we didn't do that tonight.",
+      "text_blocks": [],
+      "start_seconds": 341,
+      "end_seconds": 368,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson on why the Kings struggle against switching defenses. When teams switch across the board, everybody becomes stale in terms of movement because they think that is the mismatch. We got to get off of that.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson analyzes the difficulties the Sacramento Kings faced when playing against a switching defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Woodson",
+      "timestamp": "07:53",
+      "summary_phrase": "Mike Woodson on the challenge of executing against switching defenses",
+      "names_mentioned": [],
+      "excerpt": "You can still move and cut and things like that on teams, but they still switch everything.",
+      "quote": "You can still move and cut and things like that on teams, but they still switch everything. A lot of teams don't do what they do. They switch basically one through five and you can cut and move, but any interchange or any down screen or back screen, they're switching. Those are the toughest ones to execute against because now you cut into the clock and now somebody's got to be able to make a basketball play, not only for himself but for somebody around them.",
+      "text_blocks": [],
+      "start_seconds": 473,
+      "end_seconds": 506,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson explains the difficulty of facing a team that switches one through five. Those are the toughest ones to execute against because now you cut into the clock and now somebody has to be able to make a basketball play.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson details the tactical challenges of executing an offense against a team that switches one through five.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "mca3DXEqRfY",
+        "rank": 5
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "6u9ZLLIH3qw",
+  "url": "https://www.youtube.com/watch?v=6u9ZLLIH3qw",
+  "channel_team": "Sacramento Kings",
+  "published": "2027-01-01T02:18:43Z",
+  "duration_seconds": 554,
+  "processed_at": "2027-01-01T02:29:17Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
