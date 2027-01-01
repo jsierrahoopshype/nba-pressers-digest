@@ -8,26 +8,27 @@
       "rank": 1,
       "speaker": "Mike Woodson",
       "timestamp": "00:16",
-      "summary_phrase": "Mike Woodson on the Kings' defensive lapses and turnovers",
+      "summary_phrase": "Mike Woodson on the Kings' turnovers and defensive struggles",
       "names_mentioned": [],
       "excerpt": "A lot of it was I thought our turnovers put them in a different light.",
-      "quote": "It was 10 and 10 because I called a timeout to stop the first run and then they hit another run. A lot of it was I thought our turnovers put them in a different light where they could just go down and do what they do in terms of making the three-ball and they shot it well tonight. And we knew coming into the game we couldn't turn it over because then you set yourself up to have to defend three scrambling and we paid for it.",
+      "quote": "It was 10 and 10 because I called a timeout to stop the first run and then they hit another run. A lot of it was I thought our turnovers put them in a different light where they could just go down and do what they do in terms of making the three-ball and they shot it well tonight. We knew coming into the game we couldn't turn it over because then you set yourself up to have to defend three scrambling and we paid for it.",
       "text_blocks": [],
       "start_seconds": 16,
-      "end_seconds": 50,
+      "end_seconds": 49,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Mike Woodson on the Kings loss to the Nets: We knew coming into the game we could not turn it over because then you set yourself up to have to defend three scrambling and we paid for it.",
+      "social_post": "Mike Woodson says the Kings turnovers were the primary reason for the Nets run tonight. He noted that the team failed to defend the three ball effectively after giving up the ball.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
         "subjects": [],
         "teams": [
-          "SAC"
+          "SAC",
+          "BKN"
         ],
         "topics": [],
-        "context": "Mike Woodson explains the defensive lapses and turnovers that allowed the opponent to go on a scoring run.",
+        "context": "Mike Woodson discusses the team's turnovers and defensive struggles during the loss to the Nets.",
         "best": false,
         "prompt": "47544341"
       }
@@ -36,17 +37,19 @@
       "rank": 2,
       "speaker": "Mike Woodson",
       "timestamp": "01:14",
-      "summary_phrase": "Mike Woodson on the team's offensive struggles against defensive switches",
-      "names_mentioned": [],
+      "summary_phrase": "Mike Woodson on team movement and the impact of switching defenses",
+      "names_mentioned": [
+        "A-Cuff"
+      ],
       "excerpt": "When teams switch, then everybody becomes stale in terms of movement because they think that's the mismatch.",
-      "quote": "We tried to mix it up tonight and when we took the lead at nine, everything was going pretty well. They didn't change, they were switching, sometimes putting two on the ball. When teams switch, then everybody becomes stale in terms of movement because they think that's the mismatch and we got to get off of that. We got to get where we still get movement and sacrifice the ball. I haven't looked at the tape yet, but it wasn't much movement. When we got into our flow stuff, we got some pretty good stuff out of it, but when we started to ISO, we got nothing. I got to clean that up because when we do move the ball from side to side, normally good things happen for us and we didn't do that tonight.",
+      "quote": "We tried to mix it up tonight and when we took the lead at nine, everything was going pretty well. They didn't change, they were switching, sometimes putting two on the ball and A-Cuff has to sacrifice the ball when they put two on the ball, but he was beating the double team early on and that's how we got the lead. When teams switch, then everybody becomes stale in terms of movement because they think that's the mismatch and we got to get off of that. We got to get where we still get movement and sacrifice the ball. I haven't looked at the film yet, but it wasn't much movement. When we got into our flow stuff, we got some pretty good stuff out of it, but when we started to ISO, we got nothing.",
       "text_blocks": [],
       "start_seconds": 74,
-      "end_seconds": 126,
+      "end_seconds": 127,
       "speaker_confidence": "named",
-      "news_score": 5,
+      "news_score": 6,
       "social_score": 2,
-      "social_post": "Mike Woodson on the Kings offensive struggles: When teams switch, then everybody becomes stale in terms of movement because they think that is the mismatch. When we started to ISO, we got nothing.",
+      "social_post": "Mike Woodson on the Kings offensive struggles against switching defenses. He says the team became stale and relied too much on isolation plays instead of moving the ball.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
@@ -57,7 +60,7 @@
         "topics": [
           "coaching decisions"
         ],
-        "context": "Mike Woodson discusses the team's offensive struggles against a switching defense and the need for better ball movement.",
+        "context": "Mike Woodson explains the difficulties the team faced against the Nets' switching defense.",
         "best": false,
         "prompt": "47544341"
       }
@@ -66,19 +69,19 @@
       "rank": 3,
       "speaker": "Mike Woodson",
       "timestamp": "02:25",
-      "summary_phrase": "Mike Woodson confirms Domantas Sabonis was unavailable due to injury",
+      "summary_phrase": "Mike Woodson confirms Domantas Sabonis is out with a mouth injury",
       "names_mentioned": [
-        "Domantas Sabonis"
+        "Domantas"
       ],
       "excerpt": "He had to go in and get stitches in his mouth, so he was out.",
-      "quote": "I was told he couldn't come back. He had to go in and get stitches in his mouth, so he was out. When he left the floor, he was done.",
+      "quote": "He couldn't come back. I was told he couldn't come back. He had to go in and get stitches in his mouth, so he was out. When he left the floor, he was done.",
       "text_blocks": [],
       "start_seconds": 145,
-      "end_seconds": 157,
+      "end_seconds": 158,
       "speaker_confidence": "named",
       "news_score": 9,
       "social_score": 3,
-      "social_post": "Mike Woodson confirms Domantas Sabonis was ruled out during the game after needing stitches in his mouth: When he left the floor, he was done.",
+      "social_post": "Mike Woodson confirms Domantas Sabonis was ruled out for the remainder of the game after needing stitches in his mouth.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
@@ -91,7 +94,7 @@
         "topics": [
           "injuries"
         ],
-        "context": "Mike Woodson confirms that Domantas Sabonis was ruled out for the remainder of the game after requiring stitches in his mouth.",
+        "context": "Mike Woodson confirms that Domantas Sabonis could not return to the game due to a mouth injury requiring stitches.",
         "best": true,
         "prompt": "47544341"
       }
@@ -99,20 +102,20 @@
     {
       "rank": 4,
       "speaker": "Mike Woodson",
-      "timestamp": "02:44",
-      "summary_phrase": "Mike Woodson praises Keegan Murray's performance despite ankle injury",
+      "timestamp": "02:45",
+      "summary_phrase": "Mike Woodson evaluates Keegan Murray's performance and ankle injury",
       "names_mentioned": [
-        "Keegan Murray"
+        "Keegan"
       ],
       "excerpt": "I thought he played with a lot of force in that first quarter.",
-      "quote": "I thought he played with a lot of force in that first quarter and we were up six after the end of the first quarter. Everything, our game plan was working, everything was working, our switches, us beating the double teams and making shots, getting defensive stops. And then we just went stale again in that second quarter, but speaking of Keegan, I thought he played well and we are going to need him to continue to stay healthy and play well for us.",
+      "quote": "I thought he played with a lot of force in that first quarter and we were up six after the end of the first quarter. Everything was working, our game plan was working, our switches, us beating the double teams and making shots, getting defensive stops, and then we just went stale again in that second quarter. Speaking of Keegan, I thought he played well and we are going to need him to continue to stay healthy and play well for us.",
       "text_blocks": [],
-      "start_seconds": 164,
-      "end_seconds": 196,
+      "start_seconds": 165,
+      "end_seconds": 197,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "Mike Woodson on Keegan Murray: I thought he played with a lot of force in that first quarter. We are going to need him to continue to stay healthy and play well for us.",
+      "social_post": "Mike Woodson praised Keegan Murray for playing with force in the first quarter but emphasized the need for him to stay healthy as the season continues.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
@@ -125,7 +128,7 @@
         "topics": [
           "injuries"
         ],
-        "context": "Mike Woodson praises Keegan Murray's performance despite the player dealing with an ankle injury.",
+        "context": "Mike Woodson evaluates Keegan Murray's performance and emphasizes the need for him to stay healthy.",
         "best": false,
         "prompt": "47544341"
       }
@@ -136,15 +139,15 @@
       "timestamp": "03:40",
       "summary_phrase": "Mike Woodson on the difficulty of executing against switching defenses",
       "names_mentioned": [],
-      "excerpt": "Those are the toughest ones to execute against because now you cut into the clock.",
-      "quote": "You can still move and cut on teams, but they still switch everything. A lot of teams don't do what they do, they switch basically one through five. And you can cut and move, but any interchange or any down screen or back screen, they're just switching. Those are the toughest ones to execute against because now you cut into the clock and now somebody's got to be able to make a basketball play, not only for himself but for somebody around them.",
+      "excerpt": "Any interchange or any down-screen or back-screen, they're just switching.",
+      "quote": "You can still move and cut on teams, but they still switch everything. A lot of teams don't do what they do, they switch basically one through five and you can cut and move, but any interchange or any down-screen or back-screen, they're just switching. Those are the toughest ones to execute against because now you cut into the clock and now somebody's got to be able to make a basketball play, not only for himself but for somebody around them.",
       "text_blocks": [],
       "start_seconds": 220,
-      "end_seconds": 252,
+      "end_seconds": 251,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Mike Woodson on the difficulty of playing against switching defenses: Those are the toughest ones to execute against because now you cut into the clock and now somebody has to be able to make a basketball play.",
+      "social_post": "Mike Woodson explains why switching defenses are the toughest to execute against. He says they force players to make individual basketball plays late in the shot clock.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
@@ -155,7 +158,7 @@
         "topics": [
           "coaching decisions"
         ],
-        "context": "Mike Woodson explains the tactical difficulty of executing an offense against teams that switch on every defensive assignment.",
+        "context": "Mike Woodson elaborates on the tactical challenges of executing an offense against teams that switch on every screen.",
         "best": false,
         "prompt": "47544341"
       }
@@ -164,17 +167,17 @@
       "rank": 6,
       "speaker": "Mike Woodson",
       "timestamp": "04:28",
-      "summary_phrase": "Mike Woodson reflects on his gratitude for his long NBA career",
+      "summary_phrase": "Mike Woodson reflects on his gratitude and personal life in Sacramento",
       "names_mentioned": [],
       "excerpt": "I wake up every day grateful to be able to say that I've been in this league.",
-      "quote": "I wake up every day grateful to be able to say that I've been in this league for 35 years and be able to do something that I love and enjoy doing all these years, man. I can't be more grateful. And to have my first grandbaby boy here in my back pocket here in Sacramento, that makes life pretty damn good.",
+      "quote": "I wake up every day grateful to be able to say that I've been in this league for 35 years and be able to do something that I love and enjoy doing all these years. I can't be more grateful and to have my first grandbaby boy here in my back pocket here in Sacramento, that makes life pretty damn good.",
       "text_blocks": [],
       "start_seconds": 268,
-      "end_seconds": 292,
+      "end_seconds": 291,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 9,
-      "social_post": "Mike Woodson reflects on 35 years in the NBA: I wake up every day grateful to be able to do something that I love. And to have my first grandbaby boy here in my back pocket here in Sacramento, that makes life pretty damn good.",
+      "social_post": "Mike Woodson shares a heartwarming moment on his life in Sacramento, saying he is grateful for his 35 years in the league and the arrival of his first grandson.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
@@ -183,7 +186,7 @@
           "SAC"
         ],
         "topics": [],
-        "context": "Mike Woodson reflects on his long career in the NBA and his personal life in Sacramento.",
+        "context": "Mike Woodson reflects on his long career and personal happiness living in Sacramento.",
         "best": false,
         "prompt": "47544341"
       }
@@ -199,7 +202,7 @@
   "channel_team": "Sacramento Kings",
   "published": "2027-01-01T02:17:54Z",
   "duration_seconds": 312,
-  "processed_at": "2027-01-01T02:29:15Z",
+  "processed_at": "2027-01-01T03:10:06Z",
   "run_id": "2027-01-01-overnight",
   "is_one_off": false,
   "no_clips": true,

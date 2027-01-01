@@ -2,9 +2,9 @@
 
 # Best of the best
 
-**1. Mike Woodson — "He had to go in and get stitches in his mouth, so he was out." — Mike Woodson confirms Domantas Sabonis was unavailable due to injury** [02:25](https://www.youtube.com/watch?v=mca3DXEqRfY&t=145s)
+**1. Mike Woodson — "He had to go in and get stitches in his mouth, so he was out." — Mike Woodson confirms Domantas Sabonis is out with a mouth injury** [02:25](https://www.youtube.com/watch?v=mca3DXEqRfY&t=145s)
 
-Mike Woodson: "I was told he couldn't come back. He had to go in and get stitches in his mouth, so he was out. When he left the floor, he was done."
+Mike Woodson: "He couldn't come back. I was told he couldn't come back. He had to go in and get stitches in his mouth, so he was out. When he left the floor, he was done."
 
 [https://www.youtube.com/watch?v=mca3DXEqRfY&t=145s](https://www.youtube.com/watch?v=mca3DXEqRfY&t=145s)
 
@@ -20,7 +20,15 @@ From: [“It’s Not Who We Are” \| Rudy Gobert Postgame Sound \| 12.31.26](ht
 
 <small>[Clip it](presserclips://clip?v=zyHMppFO4Ck&t=46&q=2) · [Send to Slack](presserclips://clip?v=zyHMppFO4Ck&t=46&q=2&slack=1)</small>
 
-**3. Donovan Mitchell — "I've said before, that's my brother. We've done a lot together here and our families are close." — Donovan Mitchell on his enduring friendship and brotherhood with Darius Garland** [01:52](https://www.youtube.com/watch?v=se8O_hWpFWY&t=112s)
+**3. Keegan Murray — "I had to go all the way to Indiana where I had my surgery just to meet with my surgeon." — Keegan Murray on the recovery process from his recent injury** [01:31](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=91s)
+
+Keegan Murray: "I had to go all the way to Indiana where I had my surgery just to meet with my surgeon and things like that to try and get it figured out. He was able to see me physically, so that was helpful and I think we're just trying to figure it out right now."
+
+[https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=91s](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=91s)
+
+From: [Mike Woodson, Keegan Murray analyze Kings’ mistakes vs. Nets \| NBC Sports California](https://www.youtube.com/watch?v=6u9ZLLIH3qw) · *Sacramento Kings*
+
+**4. Donovan Mitchell — "I've said before, that's my brother. We've done a lot together here and our families are close." — Donovan Mitchell on his enduring friendship and brotherhood with Darius Garland** [01:52](https://www.youtube.com/watch?v=se8O_hWpFWY&t=112s)
 
 Donovan Mitchell: "I haven't seen him in a year, but the biggest thing is just catching up on life. I've said before, that's my brother. We've done a lot together here and our families are close. Our families hung out last night. It's one of those things that will forever always be love and just great to see him. Great to see him healthy, getting out there hooping and he looks like himself, getting downhill, knocking down some shots, having joy. That was kind of just the biggest thing, which is how is he, not even just about hoop, just how are you doing."
 
@@ -30,7 +38,7 @@ From: [Cavs vs Clippers \| Donovan Mitchell, Evan Mobley, & Jarrett Allen Post G
 
 <small>[Clip it](presserclips://clip?v=se8O_hWpFWY&t=112&q=2) · [Send to Slack](presserclips://clip?v=se8O_hWpFWY&t=112&q=2&slack=1)</small>
 
-**4. Cody Williams — "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable." — Cody Williams on the Timberwolves' performance issues against the Nuggets** [02:13](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=133s)
+**5. Cody Williams — "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable." — Cody Williams on the Timberwolves' performance issues against the Nuggets** [02:13](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=133s)
 
 Cody Williams: "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable on offense, especially when **Jamal Murray** was getting hot. I feel like we could have turned up the temperature on him a little bit, same with **Cam Johnson**. And then you cannot let guys like **Julian Strawther** have great games either, and a lot of their role players to get off, and I think that is what hurt us."
 
@@ -39,14 +47,6 @@ Cody Williams: "Turnovers were a big part, free throws, missing free throws, and
 From: [“We All Know Each Others Strengths And Weaknesses" \| Cody Williams Postgame Sound \| 12.31.26](https://www.youtube.com/watch?v=2b6gQJU5VGo) · *Minnesota Timberwolves*
 
 <small>[Clip it](presserclips://clip?v=2b6gQJU5VGo&t=133&q=6) · [Send to Slack](presserclips://clip?v=2b6gQJU5VGo&t=133&q=6&slack=1)</small>
-
-**5. Keegan Murray — "I feel like we're real stagnant. There's a lot of pick-and-rolls, one-on-one, trying to take their man." — Keegan Murray on the Kings' stagnant offensive flow** [00:56](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=56s)
-
-Keegan Murray: "I feel like we're real stagnant. There's a lot of pick-and-rolls, one-on-one, trying to take their man and I obviously get lost in that. I'm a lot better when the ball is moving and we are playing good basketball."
-
-[https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=56s](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=56s)
-
-From: [Mike Woodson, Keegan Murray analyze Kings’ mistakes vs. Nets \| NBC Sports California](https://www.youtube.com/watch?v=6u9ZLLIH3qw) · *Sacramento Kings*
 
 **6. Jaden McDaniels — "he's playing a lot stronger, being more patient, getting people in the air on his pump fakes" — Jaden McDaniels on Rudy Gobert's improved offensive play** [01:11](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=71s)
 
@@ -57,6 +57,16 @@ Jaden McDaniels: "I would say he's playing a lot stronger, being more patient, g
 From: [“We Just Have To Go Up There With Confidence" \| Jaden McDaniels Postgame Sound \| 12.31.26](https://www.youtube.com/watch?v=ARqRx_b3XMk) · *Minnesota Timberwolves*
 
 <small>[Clip it](presserclips://clip?v=ARqRx_b3XMk&t=71&q=4) · [Send to Slack](presserclips://clip?v=ARqRx_b3XMk&t=71&q=4&slack=1)</small>
+
+**7. Evan Mobley — "We had to play with more energy. I feel like we were playing the right way." — Evan Mobley on the need for increased energy after a slow start** [07:08](https://www.youtube.com/watch?v=se8O_hWpFWY&t=428s)
+
+Evan Mobley: "We had to play with more energy. I feel like we were playing the right way, we were just playing a little laxadaisical here and there and just playing kind of lazy, like I said. We were trying to let our talent just win us the game and I think third quarter we we kind of picked it up and and pushed the gas."
+
+[https://www.youtube.com/watch?v=se8O_hWpFWY&t=428s](https://www.youtube.com/watch?v=se8O_hWpFWY&t=428s)
+
+From: [Cavs vs Clippers \| Donovan Mitchell, Evan Mobley, & Jarrett Allen Post Game \| 12.31.2026](https://www.youtube.com/watch?v=se8O_hWpFWY) · *Cleveland Cavaliers*
+
+<small>[Clip it](presserclips://clip?v=se8O_hWpFWY&t=428&q=6) · [Send to Slack](presserclips://clip?v=se8O_hWpFWY&t=428&q=6&slack=1)</small>
 
 ---
 
@@ -154,11 +164,29 @@ Source: [https://www.youtube.com/watch?v=6u9ZLLIH3qw](https://www.youtube.com/wa
 
 _Speakers identified: Keegan Murray, Mike Woodson_
 
-**1. Keegan Murray — "I feel like we're real stagnant. There's a lot of pick-and-rolls, one-on-one, trying to take their man." — Keegan Murray on the Kings' stagnant offensive flow** [00:56](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=56s)
+**1. Keegan Murray — "I feel like we're real stagnant. There's a lot of pick and rolls, one-on-one, trying to take their man." — Keegan Murray on the Kings' stagnant offensive flow and turnovers** [00:56](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=56s)
 
-Keegan Murray: "I feel like we're real stagnant. There's a lot of pick-and-rolls, one-on-one, trying to take their man and I obviously get lost in that. I'm a lot better when the ball is moving and we are playing good basketball."
+Keegan Murray: "I feel like we're real stagnant. There's a lot of pick and rolls, one-on-one, trying to take their man and obviously I get lost in that. I'm a lot better when the ball is moving and we are playing good basketball."
 
 [https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=56s](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=56s)
+
+**2. Keegan Murray — "I had to go all the way to Indiana where I had my surgery just to meet with my surgeon." — Keegan Murray on the recovery process from his recent injury** [01:31](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=91s)
+
+Keegan Murray: "I had to go all the way to Indiana where I had my surgery just to meet with my surgeon and things like that to try and get it figured out. He was able to see me physically, so that was helpful and I think we're just trying to figure it out right now."
+
+[https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=91s](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=91s)
+
+**3. Keegan Murray — "I'm as good as I can be. I've gone a lot of stretches the latter half of last year." — Keegan Murray on his physical and mental state during injury rehab** [02:12](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=132s)
+
+Keegan Murray: "I'm as good as I can be. I've gone a lot of stretches the latter half of last year than early on this year, just playing a little bit and then going through a rehab process and coming back and playing. I'm just hoping that I can string together more than 12-13 games at a time and hopefully have a good season this latter half of the year."
+
+[https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=132s](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=132s)
+
+**4. Keegan Murray — "When you're stagnant, especially in this league and when the defense is set and everyone's just watching the ball." — Keegan Murray on the difficulty of playing against set defenses** [03:30](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=210s)
+
+Keegan Murray: "When you're stagnant, especially in this league and when the defense is set and everyone's just watching the ball, it's tough to pass, it's tough to score. You're going to have to make a tough shot and it's tough to win this league taking tough shots all the time."
+
+[https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=210s](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=210s)
 
 ---
 
@@ -296,39 +324,39 @@ Source: [https://www.youtube.com/watch?v=mca3DXEqRfY](https://www.youtube.com/wa
 
 _Speakers identified: Mike Woodson_
 
-**1. Mike Woodson — "A lot of it was I thought our turnovers put them in a different light." — Mike Woodson on the Kings' defensive lapses and turnovers** [00:16](https://www.youtube.com/watch?v=mca3DXEqRfY&t=16s)
+**1. Mike Woodson — "A lot of it was I thought our turnovers put them in a different light." — Mike Woodson on the Kings' turnovers and defensive struggles** [00:16](https://www.youtube.com/watch?v=mca3DXEqRfY&t=16s)
 
-Mike Woodson: "It was 10 and 10 because I called a timeout to stop the first run and then they hit another run. A lot of it was I thought our turnovers put them in a different light where they could just go down and do what they do in terms of making the three-ball and they shot it well tonight. And we knew coming into the game we couldn't turn it over because then you set yourself up to have to defend three scrambling and we paid for it."
+Mike Woodson: "It was 10 and 10 because I called a timeout to stop the first run and then they hit another run. A lot of it was I thought our turnovers put them in a different light where they could just go down and do what they do in terms of making the three-ball and they shot it well tonight. We knew coming into the game we couldn't turn it over because then you set yourself up to have to defend three scrambling and we paid for it."
 
 [https://www.youtube.com/watch?v=mca3DXEqRfY&t=16s](https://www.youtube.com/watch?v=mca3DXEqRfY&t=16s)
 
-**2. Mike Woodson — "When teams switch, then everybody becomes stale in terms of movement because they think that's the mismatch." — Mike Woodson on the team's offensive struggles against defensive switches** [01:14](https://www.youtube.com/watch?v=mca3DXEqRfY&t=74s)
+**2. Mike Woodson — "When teams switch, then everybody becomes stale in terms of movement because they think that's the mismatch." — Mike Woodson on team movement and the impact of switching defenses** [01:14](https://www.youtube.com/watch?v=mca3DXEqRfY&t=74s)
 
-Mike Woodson: "We tried to mix it up tonight and when we took the lead at nine, everything was going pretty well. They didn't change, they were switching, sometimes putting two on the ball. When teams switch, then everybody becomes stale in terms of movement because they think that's the mismatch and we got to get off of that. We got to get where we still get movement and sacrifice the ball. I haven't looked at the tape yet, but it wasn't much movement. When we got into our flow stuff, we got some pretty good stuff out of it, but when we started to ISO, we got nothing. I got to clean that up because when we do move the ball from side to side, normally good things happen for us and we didn't do that tonight."
+Mike Woodson: "We tried to mix it up tonight and when we took the lead at nine, everything was going pretty well. They didn't change, they were switching, sometimes putting two on the ball and **A-Cuff** has to sacrifice the ball when they put two on the ball, but he was beating the double team early on and that's how we got the lead. When teams switch, then everybody becomes stale in terms of movement because they think that's the mismatch and we got to get off of that. We got to get where we still get movement and sacrifice the ball. I haven't looked at the film yet, but it wasn't much movement. When we got into our flow stuff, we got some pretty good stuff out of it, but when we started to ISO, we got nothing."
 
 [https://www.youtube.com/watch?v=mca3DXEqRfY&t=74s](https://www.youtube.com/watch?v=mca3DXEqRfY&t=74s)
 
-**3. Mike Woodson — "He had to go in and get stitches in his mouth, so he was out." — Mike Woodson confirms Domantas Sabonis was unavailable due to injury** [02:25](https://www.youtube.com/watch?v=mca3DXEqRfY&t=145s)
+**3. Mike Woodson — "He had to go in and get stitches in his mouth, so he was out." — Mike Woodson confirms Domantas Sabonis is out with a mouth injury** [02:25](https://www.youtube.com/watch?v=mca3DXEqRfY&t=145s)
 
-Mike Woodson: "I was told he couldn't come back. He had to go in and get stitches in his mouth, so he was out. When he left the floor, he was done."
+Mike Woodson: "He couldn't come back. I was told he couldn't come back. He had to go in and get stitches in his mouth, so he was out. When he left the floor, he was done."
 
 [https://www.youtube.com/watch?v=mca3DXEqRfY&t=145s](https://www.youtube.com/watch?v=mca3DXEqRfY&t=145s)
 
-**4. Mike Woodson — "I thought he played with a lot of force in that first quarter." — Mike Woodson praises Keegan Murray's performance despite ankle injury** [02:44](https://www.youtube.com/watch?v=mca3DXEqRfY&t=164s)
+**4. Mike Woodson — "I thought he played with a lot of force in that first quarter." — Mike Woodson evaluates Keegan Murray's performance and ankle injury** [02:45](https://www.youtube.com/watch?v=mca3DXEqRfY&t=165s)
 
-Mike Woodson: "I thought he played with a lot of force in that first quarter and we were up six after the end of the first quarter. Everything, our game plan was working, everything was working, our switches, us beating the double teams and making shots, getting defensive stops. And then we just went stale again in that second quarter, but speaking of Keegan, I thought he played well and we are going to need him to continue to stay healthy and play well for us."
+Mike Woodson: "I thought he played with a lot of force in that first quarter and we were up six after the end of the first quarter. Everything was working, our game plan was working, our switches, us beating the double teams and making shots, getting defensive stops, and then we just went stale again in that second quarter. Speaking of **Keegan**, I thought he played well and we are going to need him to continue to stay healthy and play well for us."
 
-[https://www.youtube.com/watch?v=mca3DXEqRfY&t=164s](https://www.youtube.com/watch?v=mca3DXEqRfY&t=164s)
+[https://www.youtube.com/watch?v=mca3DXEqRfY&t=165s](https://www.youtube.com/watch?v=mca3DXEqRfY&t=165s)
 
-**5. Mike Woodson — "Those are the toughest ones to execute against because now you cut into the clock." — Mike Woodson on the difficulty of executing against switching defenses** [03:40](https://www.youtube.com/watch?v=mca3DXEqRfY&t=220s)
+**5. Mike Woodson — "Any interchange or any down-screen or back-screen, they're just switching." — Mike Woodson on the difficulty of executing against switching defenses** [03:40](https://www.youtube.com/watch?v=mca3DXEqRfY&t=220s)
 
-Mike Woodson: "You can still move and cut on teams, but they still switch everything. A lot of teams don't do what they do, they switch basically one through five. And you can cut and move, but any interchange or any down screen or back screen, they're just switching. Those are the toughest ones to execute against because now you cut into the clock and now somebody's got to be able to make a basketball play, not only for himself but for somebody around them."
+Mike Woodson: "You can still move and cut on teams, but they still switch everything. A lot of teams don't do what they do, they switch basically one through five and you can cut and move, but any interchange or any down-screen or back-screen, they're just switching. Those are the toughest ones to execute against because now you cut into the clock and now somebody's got to be able to make a basketball play, not only for himself but for somebody around them."
 
 [https://www.youtube.com/watch?v=mca3DXEqRfY&t=220s](https://www.youtube.com/watch?v=mca3DXEqRfY&t=220s)
 
-**6. Mike Woodson — "I wake up every day grateful to be able to say that I've been in this league." — Mike Woodson reflects on his gratitude for his long NBA career** [04:28](https://www.youtube.com/watch?v=mca3DXEqRfY&t=268s)
+**6. Mike Woodson — "I wake up every day grateful to be able to say that I've been in this league." — Mike Woodson reflects on his gratitude and personal life in Sacramento** [04:28](https://www.youtube.com/watch?v=mca3DXEqRfY&t=268s)
 
-Mike Woodson: "I wake up every day grateful to be able to say that I've been in this league for 35 years and be able to do something that I love and enjoy doing all these years, man. I can't be more grateful. And to have my first grandbaby boy here in my back pocket here in Sacramento, that makes life pretty damn good."
+Mike Woodson: "I wake up every day grateful to be able to say that I've been in this league for 35 years and be able to do something that I love and enjoy doing all these years. I can't be more grateful and to have my first grandbaby boy here in my back pocket here in Sacramento, that makes life pretty damn good."
 
 [https://www.youtube.com/watch?v=mca3DXEqRfY&t=268s](https://www.youtube.com/watch?v=mca3DXEqRfY&t=268s)
 

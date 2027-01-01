@@ -9,17 +9,17 @@
       "rank": 1,
       "speaker": "Keegan Murray",
       "timestamp": "00:56",
-      "summary_phrase": "Keegan Murray on the Kings' stagnant offensive flow",
+      "summary_phrase": "Keegan Murray on the Kings' stagnant offensive flow and turnovers",
       "names_mentioned": [],
-      "excerpt": "I feel like we're real stagnant. There's a lot of pick-and-rolls, one-on-one, trying to take their man.",
-      "quote": "I feel like we're real stagnant. There's a lot of pick-and-rolls, one-on-one, trying to take their man and I obviously get lost in that. I'm a lot better when the ball is moving and we are playing good basketball.",
+      "excerpt": "I feel like we're real stagnant. There's a lot of pick and rolls, one-on-one, trying to take their man.",
+      "quote": "I feel like we're real stagnant. There's a lot of pick and rolls, one-on-one, trying to take their man and obviously I get lost in that. I'm a lot better when the ball is moving and we are playing good basketball.",
       "text_blocks": [],
       "start_seconds": 56,
-      "end_seconds": 71,
+      "end_seconds": 72,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "Keegan Murray says the Kings offense has become too stagnant. I feel like we are real stagnant. There is a lot of pick and rolls, one on one, trying to take their man and I obviously get lost in that.",
+      "social_post": "Keegan Murray admits the Kings offense has been stagnant lately. He says he is much better when the ball is moving and the team is playing good basketball.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "player",
@@ -28,26 +28,114 @@
           "SAC"
         ],
         "topics": [],
-        "context": "Keegan Murray discusses the Sacramento Kings' lack of offensive ball movement during their game against the Brooklyn Nets.",
+        "context": "Keegan Murray discusses the team's stagnant offensive performance and high turnover rate during a post-game media availability.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
       "rank": 2,
-      "speaker": "Mike Woodson",
-      "timestamp": "04:18",
-      "summary_phrase": "Mike Woodson on Kings' turnovers fueling Nets' runs",
+      "speaker": "Keegan Murray",
+      "timestamp": "01:31",
+      "summary_phrase": "Keegan Murray on the recovery process from his recent injury",
       "names_mentioned": [],
-      "excerpt": "A lot of it was I thought our turnovers, put them in a different light.",
-      "quote": "It was 10 and 10 because I called a timeout to stop the first run and then they hit another run. A lot of it was I thought our turnovers, put them in a different light where they could just go down and do what they do in terms of making the three-ball, and they shot it well tonight.",
+      "excerpt": "I had to go all the way to Indiana where I had my surgery just to meet with my surgeon.",
+      "quote": "I had to go all the way to Indiana where I had my surgery just to meet with my surgeon and things like that to try and get it figured out. He was able to see me physically, so that was helpful and I think we're just trying to figure it out right now.",
       "text_blocks": [],
-      "start_seconds": 258,
-      "end_seconds": 281,
+      "start_seconds": 91,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Keegan Murray details his recent trip to Indiana to meet with his surgeon as he works through his injury recovery process.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Keegan Murray explains his recent trip to Indiana to consult with his surgeon regarding his ongoing injury recovery process.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Keegan Murray",
+      "timestamp": "02:12",
+      "summary_phrase": "Keegan Murray on his physical and mental state during injury rehab",
+      "names_mentioned": [],
+      "excerpt": "I'm as good as I can be. I've gone a lot of stretches the latter half of last year.",
+      "quote": "I'm as good as I can be. I've gone a lot of stretches the latter half of last year than early on this year, just playing a little bit and then going through a rehab process and coming back and playing. I'm just hoping that I can string together more than 12-13 games at a time and hopefully have a good season this latter half of the year.",
+      "text_blocks": [],
+      "start_seconds": 132,
+      "end_seconds": 158,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Keegan Murray is hoping to finally stay on the floor for a long stretch. He says he just wants to string together more than 12 or 13 games at a time to have a productive second half of the season.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Keegan Murray reflects on his physical health and his desire to remain on the court for a longer stretch of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Keegan Murray",
+      "timestamp": "03:30",
+      "summary_phrase": "Keegan Murray on the difficulty of playing against set defenses",
+      "names_mentioned": [],
+      "excerpt": "When you're stagnant, especially in this league and when the defense is set and everyone's just watching the ball.",
+      "quote": "When you're stagnant, especially in this league and when the defense is set and everyone's just watching the ball, it's tough to pass, it's tough to score. You're going to have to make a tough shot and it's tough to win this league taking tough shots all the time.",
+      "text_blocks": [],
+      "start_seconds": 210,
+      "end_seconds": 229,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Mike Woodson points to turnovers as the primary reason the Nets were able to get going from three point range. A lot of it was I thought our turnovers put them in a different light where they could just go down and do what they do.",
+      "social_post": "Keegan Murray on the difficulty of playing against set defenses: You are going to have to make a tough shot and it is tough to win in this league taking tough shots all the time.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Keegan Murray describes the challenges of scoring against set defenses when the team's ball movement becomes stagnant.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Woodson",
+      "timestamp": "04:18",
+      "summary_phrase": "Mike Woodson on how turnovers fueled the Nets' scoring runs",
+      "names_mentioned": [],
+      "excerpt": "A lot of it was I thought our turnovers, you know, put them in a different light.",
+      "quote": "A lot of it was I thought our turnovers, you know, put them in a different light where they could just go down and do what they do in terms of making the three ball and they shot it well tonight. We knew coming into the game we couldn't turn it over because then you set yourself up to have to defend three scrambling and we paid for it.",
+      "text_blocks": [],
+      "start_seconds": 258,
+      "end_seconds": 285,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mike Woodson says the Kings paid for their turnovers against the Nets. He noted that giving up the ball allowed Brooklyn to get into a rhythm from three point range.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
@@ -57,7 +145,7 @@
           "BKN"
         ],
         "topics": [],
-        "context": "Mike Woodson explains how the Sacramento Kings' turnovers allowed the Brooklyn Nets to capitalize and hit three-pointers.",
+        "context": "Mike Woodson analyzes how the team's turnovers allowed the Brooklyn Nets to capitalize on three-point shooting opportunities.",
         "best": false,
         "prompt": "47544341"
       },
@@ -67,20 +155,20 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 6,
       "speaker": "Mike Woodson",
       "timestamp": "05:41",
-      "summary_phrase": "Mike Woodson on the difficulty of playing against switching defenses",
+      "summary_phrase": "Mike Woodson on the team's struggles against switching defenses",
       "names_mentioned": [],
-      "excerpt": "When teams switch, you know, I mean switch across the board, they switch sometimes the five.",
-      "quote": "When teams switch, I mean switch across the board, they switch sometimes the five, then everybody becomes stale in terms of movement because they think that's the mismatch. We got to get off of that. We got to get where we still get movement and sacrifice the ball. When we do move the ball from side to side, normally good things happen for us and we didn't do that tonight.",
+      "excerpt": "When teams switch, you know, I mean switch across the board, they will switch sometimes the five.",
+      "quote": "When teams switch, you know, I mean switch across the board, they will switch sometimes the five. Then everybody becomes stale in terms of movement because they think that's the mismatch and we got to get off of that. We got to get where we still get movement and sacrifice the ball. When we do move the ball from side to side, normally good things happen for us and we didn't do that tonight.",
       "text_blocks": [],
       "start_seconds": 341,
-      "end_seconds": 368,
+      "end_seconds": 369,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Mike Woodson on why the Kings struggle against switching defenses. When teams switch across the board, everybody becomes stale in terms of movement because they think that is the mismatch. We got to get off of that.",
+      "social_post": "Mike Woodson says the Kings become stale when teams switch across the board because players hunt for mismatches instead of moving the ball.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
@@ -91,43 +179,83 @@
         "topics": [
           "coaching decisions"
         ],
-        "context": "Mike Woodson analyzes the difficulties the Sacramento Kings faced when playing against a switching defense.",
+        "context": "Mike Woodson discusses the team's struggle to maintain offensive movement when facing switching defensive schemes.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 4,
+      "rank": 7,
       "speaker": "Mike Woodson",
-      "timestamp": "07:53",
-      "summary_phrase": "Mike Woodson on the challenge of executing against switching defenses",
-      "names_mentioned": [],
-      "excerpt": "You can still move and cut and things like that on teams, but they still switch everything.",
-      "quote": "You can still move and cut and things like that on teams, but they still switch everything. A lot of teams don't do what they do. They switch basically one through five and you can cut and move, but any interchange or any down screen or back screen, they're switching. Those are the toughest ones to execute against because now you cut into the clock and now somebody's got to be able to make a basketball play, not only for himself but for somebody around them.",
+      "timestamp": "06:27",
+      "summary_phrase": "Mike Woodson on Domantas Sabonis's injury status",
+      "names_mentioned": [
+        "Domantas Sabonis"
+      ],
+      "excerpt": "I was told he couldn't come back. He had to go in and get stitches in his mouth.",
+      "quote": "I was told he couldn't come back. He had to go in and get stitches in his mouth, so that he was out. When he left the floor, he was done.",
       "text_blocks": [],
-      "start_seconds": 473,
-      "end_seconds": 506,
+      "start_seconds": 387,
+      "end_seconds": 399,
       "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 2,
-      "social_post": "Mike Woodson explains the difficulty of facing a team that switches one through five. Those are the toughest ones to execute against because now you cut into the clock and now somebody has to be able to make a basketball play.",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Mike Woodson confirms Domantas Sabonis was done for the night after leaving the floor to get stitches in his mouth.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
-        "subjects": [],
+        "subjects": [
+          "Domantas Sabonis"
+        ],
         "teams": [
           "SAC"
         ],
         "topics": [
-          "coaching decisions"
+          "injuries"
         ],
-        "context": "Mike Woodson details the tactical challenges of executing an offense against a team that switches one through five.",
+        "context": "Mike Woodson provides an update on Domantas Sabonis leaving the game to receive stitches in his mouth.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "mca3DXEqRfY",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Mike Woodson",
+      "timestamp": "07:01",
+      "summary_phrase": "Mike Woodson on Keegan Murray's performance and confidence",
+      "names_mentioned": [
+        "Keegan Murray"
+      ],
+      "excerpt": "I thought he played with a lot of force, you know, in that first quarter.",
+      "quote": "I thought he played with a lot of force, you know, in that first quarter and we were up six after the end of the first quarter. Everything, you know, our game plan was working, everything was working, our switches, us beating the double teams and making shots, getting defensive stops, and then we just went stale again in that second quarter. Speaking of Keegan, I thought he played well and we're going to need him to continue to stay healthy and play well for us.",
+      "text_blocks": [],
+      "start_seconds": 421,
+      "end_seconds": 454,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Woodson liked the force Keegan Murray played with in the first quarter but says the team went stale again in the second.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keegan Murray"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson evaluates Keegan Murray's performance and emphasizes the importance of his health for the team's success.",
         "best": false,
         "prompt": "47544341"
       },
       "duplicate_of": {
         "video_id": "mca3DXEqRfY",
-        "rank": 5
+        "rank": 4
       }
     }
   ],
@@ -141,7 +269,7 @@
   "channel_team": "Sacramento Kings",
   "published": "2027-01-01T02:18:43Z",
   "duration_seconds": 554,
-  "processed_at": "2027-01-01T02:29:17Z",
+  "processed_at": "2027-01-01T03:10:08Z",
   "run_id": "2027-01-01-overnight",
   "is_one_off": false,
   "no_clips": true,
