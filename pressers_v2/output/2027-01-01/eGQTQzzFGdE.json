@@ -8,27 +8,28 @@
       "rank": 1,
       "speaker": "Mark Daigneault",
       "timestamp": "00:09",
-      "summary_phrase": "Thunder's resilience and growth after recent losses",
+      "summary_phrase": "Mark Daigneault on the Thunder's resilience after losing four straight",
       "names_mentioned": [],
-      "excerpt": "we knew they were going through some adversity right now, but they're going to fight their way out of that",
-      "quote": "That was a great win. We really had to earn it. I thought it was a great experience for us because they had lost four straight coming in. With the way they played, they went down big against Dallas the other night on the road, and with the way they played to get themselves back in the game, it was a great indicator of their fight. You know they're going through some adversity right now, but they're going to fight their way out of that, and we knew that would be the case coming in. To be able to rise to that tonight was a really good opportunity for us.",
-      "text_blocks": [],
+      "excerpt": "they're going to fight their way out of that",
+      "quote": "It was a great win. We really had to earn it. I thought it was a great experience for us because they had lost four straight coming in. With the way they played, they went down big against Dallas the other night on the road. With the way they played to get themselves back in the game, it was a great indicator of their fight. You just know they're going through some adversity right now, but they're going to fight their way out of that. We knew that would be the case coming in, so to be able to rise to that tonight was a really good opportunity for us.",
+      "verbatim_original_language": "",
       "start_seconds": 9,
       "end_seconds": 51,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Mark Daigneault on the Thunder win against Miami: It was a great indicator of their fight. We knew they were going to fight their way out of that adversity.",
+      "social_post": "Mark Daigneault on the Thunder's win over Miami: It was a great indicator of their fight. We knew they were going through some adversity and would fight their way out of that.",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "coach",
         "subjects": [],
         "teams": [
           "OKC",
-          "DAL"
+          "DAL",
+          "MIA"
         ],
         "topics": [],
-        "context": "Mark Daigneault discusses the Thunder's hard-fought victory and the resilience shown by their opponent.",
+        "context": "Mark Daigneault discusses the Thunder's win and the resilience of their opponent after the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -36,32 +37,45 @@
     {
       "rank": 2,
       "speaker": "Mark Daigneault",
-      "timestamp": "00:51",
-      "summary_phrase": "Alex Caruso's impact on late-game defensive execution",
-      "names_mentioned": [
-        "Alex Caruso"
+      "timestamp": "01:37",
+      "summary_phrase": "Mark Daigneault praises team's low turnover performance against Miami",
+      "names_mentioned": [],
+      "excerpt": "I thought that was impressive tonight because I thought Miami came with a real edge",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Only seven turnovers tonight. You're playing a lot of minutes without Shai."
+        },
+        {
+          "speaker": "Mark Daigneault",
+          "text": "How important is it for this particular group to be so low turnover? I thought that was impressive tonight because I thought Miami came with a real edge, and they were going to fight for that win tonight. They did it with defensive intensity. You could tell that they were ready to go on that end of the floor, and I thought we handled that pretty well. We had some ugly possessions, but not a lot of stuff that was live ball that really ignited them on the break. We played a pretty clean game."
+        }
       ],
-      "excerpt": "he's obviously seen all the pictures, watched a lot of basketball, so he usually can look at an alignment",
-      "quote": "We did a really nice job in those situations. We try to learn from the times we've been in them, and we've been in a few as recently as Minnesota. Alex Caruso is obviously seen all the pictures, watched a lot of basketball, so he usually can look at an alignment and have a pretty good idea of what they're trying to do. It's why he's valuable, one of the hundred reasons why he's valuable.",
-      "text_blocks": [],
-      "start_seconds": 51,
-      "end_seconds": 80,
+      "speakers": [
+        "Unidentified reporter",
+        "Mark Daigneault"
+      ],
+      "reporter_split": true,
+      "start_seconds": 97,
+      "end_seconds": 138,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 3,
-      "social_post": "Mark Daigneault on Alex Caruso: He has seen all the pictures and watched a lot of basketball, so he usually can look at an alignment and have a pretty good idea of what they are trying to do. It is one of the hundred reasons why he is valuable.",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on the Thunder keeping turnovers to just seven against Miami: I thought we handled their defensive intensity pretty well. We had some ugly possessions but played a pretty clean game.",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
-          "Alex Caruso"
+          "Shai Gilgeous-Alexander"
         ],
         "teams": [
           "OKC",
-          "MIN"
+          "MIA"
         ],
         "topics": [],
-        "context": "Mark Daigneault explains why Alex Caruso is valuable for the team's late-game defensive execution.",
+        "context": "Mark Daigneault explains the importance of low turnovers while playing without Shai Gilgeous-Alexander against Miami.",
         "best": false,
         "prompt": "47544341"
       }
@@ -69,59 +83,25 @@
     {
       "rank": 3,
       "speaker": "Mark Daigneault",
-      "timestamp": "01:37",
-      "summary_phrase": "Importance of low turnover rate in close games",
-      "names_mentioned": [
-        "Shai Gilgeous-Alexander"
-      ],
-      "excerpt": "only seven turnovers tonight, you're playing a lot of minutes without Shai, how important is it for this group",
-      "quote": "I thought that was impressive tonight because I thought Miami came, like I said off the top, with a real edge. They were going to fight for that win tonight, and they did it with defensive intensity. You could tell that they were ready to go on that end of the floor, and I thought we handled that pretty well. We had some ugly possessions, but not a lot of stuff that was live ball that really ignited them on the break. We played a pretty clean game. It wasn't perfect, and it got clunky there because I thought we went against a really prepared, tough opponent, but we held our own.",
-      "text_blocks": [],
-      "start_seconds": 97,
-      "end_seconds": 140,
-      "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 2,
-      "social_post": "Mark Daigneault on the Thunder ball security: We had some ugly possessions, but not a lot of stuff that was live ball that really ignited them on the break. We played a pretty clean game.",
-      "team": "Oklahoma City Thunder",
-      "structured": {
-        "speaker_role": "coach",
-        "subjects": [],
-        "teams": [
-          "OKC",
-          "MIA"
-        ],
-        "topics": [],
-        "context": "Mark Daigneault reflects on the team's ability to handle defensive pressure from Miami during a close game.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 4,
-      "speaker": "Mark Daigneault",
       "timestamp": "02:24",
-      "summary_phrase": "Defensive strategy against Bam Adebayo and Giannis Antetokounmpo",
+      "summary_phrase": "Mark Daigneault evaluates defensive efforts against Bam Adebayo and Giannis Antetokounmpo",
       "names_mentioned": [
         "Bam Adebayo",
-        "Giannis Antetokounmpo",
-        "Ousmane Dieng",
-        "Jalen Williams"
+        "Giannis Antetokounmpo"
       ],
-      "excerpt": "it starts on the ball, and I thought Ousmane Dieng did a nice job in that game",
-      "quote": "It starts on the ball, and I thought Ousmane Dieng did a nice job in that game. That's Bam Adebayo and Giannis Antetokounmpo, those guys are monster players in the NBA, monster bigs, and he did a nice job. He held his own. Heart was outstanding tonight. And Jalen Williams being back was huge. I don't know if we win that game if he's not back in the lineup and playing the way he did. He was totally in character tonight. And then those guys require a five-man defense, so I also think we did a great job in the gaps behind the ball and forced them into crowds and made them passers on a lot of plays.",
-      "text_blocks": [],
+      "excerpt": "Bam and Giannis, those guys are monster players in the NBA",
+      "quote": "It starts on the ball. I thought Adie did a nice job in that game. Bam and Giannis, those guys are monster players in the NBA, monster bigs. He did a nice job, he held his own. His heart was outstanding tonight. And J-Will being back was huge. I don't know if we win that game if he's not back in the lineup and playing the way he did. He was totally in character tonight. Those guys require a five-man defense, so I also think we did a great job in the gaps behind the ball and forced them into crowds and made them passers on a lot of plays.",
+      "verbatim_original_language": "",
       "start_seconds": 144,
-      "end_seconds": 189,
+      "end_seconds": 186,
       "speaker_confidence": "named",
-      "news_score": 7,
-      "social_score": 4,
-      "social_post": "Mark Daigneault on Jalen Williams returning to the lineup: I do not know if we win that game if he is not back in the lineup and playing the way he did. He was totally in character tonight.",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mark Daigneault credits Jalen Williams for his impact in the win: I do not know if we win that game if he is not back in the lineup and playing the way he did. He was totally in character tonight.",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
-          "Ousmane Dieng",
           "Bam Adebayo",
           "Giannis Antetokounmpo",
           "Jalen Williams"
@@ -134,56 +114,28 @@
         "topics": [
           "injuries"
         ],
-        "context": "Mark Daigneault praises Ousmane Dieng's defense and highlights the impact of Jalen Williams returning to the lineup.",
+        "context": "Mark Daigneault praises the defensive performance against Bam Adebayo and Giannis Antetokounmpo and notes the impact of Jalen Williams returning from injury.",
         "best": true,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 5,
-      "speaker": "Mark Daigneault",
-      "timestamp": "03:30",
-      "summary_phrase": "Appreciation for Thunder fans during rebuilding and adversity",
-      "names_mentioned": [],
-      "excerpt": "the thing that's always impressed me about our fans is how they've been with us in times of adversity",
-      "quote": "I've been here for some time now, and I'm always impressed by our fans. First of all, happy New Year to you guys and all of our fans, and thank you for all your support. The thing that's always impressed me about our fans is how they've been with us in times of adversity. I think back to when we were rebuilding, and I thought they put the wind at our back, and I thought they were part of the reason why we were able to accelerate our rebuild the way that we were. This hasn't been an easy season for some reasons, but our team is showing great fight and resilience, and our fans are behind us on that and they're showing the same type of fight and resilience.",
-      "text_blocks": [],
-      "start_seconds": 210,
-      "end_seconds": 260,
-      "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 3,
-      "social_post": "Mark Daigneault on the OKC fanbase: I think back to when we were rebuilding, and I thought they put the wind at our back, and I thought they were part of the reason why we were able to accelerate our rebuild the way that we were.",
-      "team": "Oklahoma City Thunder",
-      "structured": {
-        "speaker_role": "coach",
-        "subjects": [],
-        "teams": [
-          "OKC"
-        ],
-        "topics": [],
-        "context": "Mark Daigneault expresses gratitude for the support of Thunder fans during the team's rebuilding and current season.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "speaker": "Mark Daigneault",
       "timestamp": "04:09",
-      "summary_phrase": "Jalen Williams' development and growth this season",
+      "summary_phrase": "Mark Daigneault on Jalen Williams' development and role this season",
       "names_mentioned": [
         "Jalen Williams"
       ],
-      "excerpt": "he's young in terms of games too, because he missed a good chunk of time with an injury",
-      "quote": "He's a young player still, and he's young in terms of games too, because he missed a good chunk of time with an injury. So I mean, he's still a developing player. He's still learning the pictures of the NBA, but I think this season has thrust him into a role that he's had to level up to, and he's done that. He's done a great job of taking on the challenges, seeing his adversities as a challenge and an opportunity rather than a threat. He worked through an early shooting slump and has been in a just a great groove throughout this month and made some monster shots.",
-      "text_blocks": [],
+      "excerpt": "he's still a developing player. He's still learning the pictures of the NBA",
+      "quote": "He's a young player still, and he's young in terms of games too because he missed a good chunk of time with an injury. He's still a developing player. He's still learning the pictures of the NBA, but I think this season has thrust him into a role that he's had to level up to. He's done a great job of taking on the challenges, seeing his adversities as a challenge and an opportunity rather than a threat. He worked through an early shooting slump and has been in a great groove throughout this month and made some monster shots tonight.",
+      "verbatim_original_language": "",
       "start_seconds": 249,
-      "end_seconds": 291,
+      "end_seconds": 288,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 5,
       "social_score": 3,
-      "social_post": "Mark Daigneault on Jalen Williams: He has done a great job of taking on the challenges, seeing his adversities as a challenge and an opportunity rather than a threat.",
+      "social_post": "Mark Daigneault on Jalen Williams' growth: He is still learning the pictures of the NBA but this season has thrust him into a role that he has had to level up to. He has done a great job of seeing his adversities as a challenge.",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "coach",
@@ -196,63 +148,26 @@
         "topics": [
           "injuries"
         ],
-        "context": "Mark Daigneault discusses the development of Jalen Williams following his return from an injury.",
+        "context": "Mark Daigneault reflects on Jalen Williams' development and his ability to overcome an early season injury.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 7,
-      "speaker": "Mark Daigneault",
-      "timestamp": "04:55",
-      "summary_phrase": "Strategic value of coach's challenges in close games",
-      "names_mentioned": [
-        "Giannis Antetokounmpo",
-        "Jalen Williams"
-      ],
-      "excerpt": "it's foul trouble against a pretty essential matchup",
-      "quote": "It's a narrow one, but it's foul trouble against a pretty essential matchup. Jalen Williams is really good on Giannis Antetokounmpo, and so we obviously knew there was a foul and it was going to be free throws, but we thought in that particular situation, it was worth going and getting that one and moving it to a die.",
-      "text_blocks": [],
-      "start_seconds": 295,
-      "end_seconds": 318,
-      "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 2,
-      "social_post": "Mark Daigneault on his decision to use a coach challenge: Jalen Williams is really good on Giannis Antetokounmpo, and so we obviously knew there was a foul, but we thought it was worth going and getting that one.",
-      "team": "Oklahoma City Thunder",
-      "structured": {
-        "speaker_role": "coach",
-        "subjects": [
-          "Jalen Williams",
-          "Giannis Antetokounmpo"
-        ],
-        "teams": [
-          "OKC",
-          "MIL"
-        ],
-        "topics": [
-          "coaching decisions"
-        ],
-        "context": "Mark Daigneault explains the strategic reasoning behind using a coach's challenge to manage Jalen Williams' foul trouble.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "speaker": "Mark Daigneault",
       "timestamp": "05:30",
-      "summary_phrase": "Erik Spoelstra's ability to coach diverse team rosters",
+      "summary_phrase": "Mark Daigneault on Erik Spoelstra's coaching consistency and adaptability",
       "names_mentioned": [
         "Erik Spoelstra"
       ],
       "excerpt": "I think he in particular can coach the widest range of teams of any coach in the NBA",
-      "quote": "There's no organization or coach that I have higher respect for just because of the culture that they've built and the endurance they've had with that. I think he in particular can coach the widest range of teams of any coach in the NBA. You could give him a scrappy team like he had some years back when they went on that crazy second half of the year run, you can give him that team and he'll maximize that one, and then he can also manage a high-level team through the highest pressures as he's proven in the past. I love competing against them. If you're about improving, these are precious opportunities for us to compete against that type of team and program because it's how you get better.",
-      "text_blocks": [],
+      "quote": "There's no organization or coach that I have higher respect for just because of the culture that they've built and the endurance they've had. I think he in particular can coach the widest range of teams of any coach in the NBA. You could give him a scrappy team like he had some years back when they went on that crazy second half of the year run, and he'll maximize that one. He can also manage a high-level team through the highest pressures as he's proven in the past. I love competing against them.",
+      "verbatim_original_language": "",
       "start_seconds": 330,
-      "end_seconds": 380,
+      "end_seconds": 366,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 7,
       "social_score": 5,
       "social_post": "Mark Daigneault on Erik Spoelstra: I think he in particular can coach the widest range of teams of any coach in the NBA. There is no organization or coach that I have higher respect for.",
       "team": "Oklahoma City Thunder",
@@ -266,7 +181,7 @@
           "MIA"
         ],
         "topics": [],
-        "context": "Mark Daigneault shares his high level of respect for Erik Spoelstra and the culture he has built in Miami.",
+        "context": "Mark Daigneault shares his high level of respect for Erik Spoelstra and the Miami Heat organization.",
         "best": false,
         "prompt": "47544341"
       }
@@ -282,7 +197,7 @@
   "channel_team": "Oklahoma City Thunder",
   "published": "2027-01-01T05:49:07Z",
   "duration_seconds": 396,
-  "processed_at": "2027-01-01T06:35:32Z",
+  "processed_at": "2027-01-01T06:36:20Z",
   "run_id": "2027-01-01-overnight",
   "is_one_off": false
 }

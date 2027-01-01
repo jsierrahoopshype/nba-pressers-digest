@@ -13,15 +13,15 @@
         "AC",
         "Clay"
       ],
-      "excerpt": "AC out there knowing everything about end of game situations, so him letting me know that Clay is probably coming off this.",
-      "quote": "Just connectivity, us being focused. AC out there knowing everything about end of game situations, so him letting me know that Clay is probably coming off this, they were running like almost a football play. So just being aware, all of us were out there connected and executing what we had to.",
+      "excerpt": "AC out there knowing everything about end of game situations, so him letting me know",
+      "quote": "Just connectivity, us being focused. AC out there knowing everything about end of game situations, so him letting me know that Clay is probably coming off this, they are running like an almost like a football play. So just being aware, all of us were out there connected and executing what we had to.",
       "text_blocks": [],
       "start_seconds": 9,
-      "end_seconds": 29,
+      "end_seconds": 30,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Jared McCain credits the Thunder team connectivity and defensive awareness for their late game execution against specific plays.",
+      "social_post": "Jared McCain credits the Thunder team connectivity and defensive awareness for their late game execution against the opposition",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
@@ -30,7 +30,7 @@
           "OKC"
         ],
         "topics": [],
-        "context": "Jared McCain discusses the team's defensive awareness and execution during end-of-game situations.",
+        "context": "Jared McCain discusses the team's connectivity and execution during end-of-game situations.",
         "best": false,
         "prompt": "47544341"
       }
@@ -38,18 +38,18 @@
     {
       "rank": 2,
       "speaker": "Jared McCain",
-      "timestamp": "00:45",
-      "summary_phrase": "Jared McCain on trusting teammates and maintaining offensive consistency",
+      "timestamp": "00:46",
+      "summary_phrase": "Jared McCain on trusting teammates and playing with confidence",
       "names_mentioned": [],
       "excerpt": "I trust my teammates to find me in the right spots. I trust myself, I trust God.",
-      "quote": "I trust my teammates to find me in the right spots. I trust myself, I trust God. I feel like throughout a whole game, there is so much that happens. For me to get discouraged or not take the open one the next play, that would be a disservice to me and my team. They give me the confidence to go out there. If I skip one or if I don't shoot one and they are telling me to shoot the next one, having that for our whole team and for each player individually builds confidence in everybody.",
+      "quote": "I trust my teammates to find me in the right spots. I trust myself, I trust God. I feel like throughout a whole game, there is so much that happens, and for me to get discouraged or not take the open one the next play, that would be a disservice to me and my team. They give me the confidence to go out there. If I skip one or if I don't shoot one and they are telling me to shoot the next one, having that for our whole team and for each player individually builds confidence in everybody, and that allows me to go out there and just play free.",
       "text_blocks": [],
-      "start_seconds": 45,
-      "end_seconds": 83,
+      "start_seconds": 46,
+      "end_seconds": 89,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 3,
-      "social_post": "Jared McCain on his shooting mentality: I trust my teammates to find me in the right spots and I trust myself. If I skip one or do not shoot one they are telling me to shoot the next one.",
+      "social_post": "Jared McCain on his shooting mentality: I trust my teammates to find me in the right spots. If I skip one or if I do not shoot one and they are telling me to shoot the next one, that builds confidence in everybody",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
@@ -60,7 +60,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Jared McCain explains how trusting his teammates and maintaining confidence helps him stay consistent throughout a game.",
+        "context": "Jared McCain talks about the importance of trusting his teammates and maintaining confidence throughout the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -74,14 +74,14 @@
         "Shai"
       ],
       "excerpt": "It is pretty cool to see up close. It is crazy how quick he can get them.",
-      "quote": "Just greatness. It is pretty cool to see up close. Sometimes I look up and I am like, dang, he has that many points. It is crazy how quick he can get them and the ways he gets them. They are sending doubles, it doesn't really matter for him and he is just super poised throughout all four quarters. It is really cool to watch and be a part of and see his work ethic and see how he goes out there every night and just kills.",
+      "quote": "It is pretty cool to see up close. Sometimes I look up and I am like, dang, he has that many points. It is crazy how quick he can get them and the ways he gets them. They are sending doubles, it does not really matter for him, and he is just super poised throughout all four quarters. It is really cool to watch and be a part of and see his work ethic and see how he goes out there every night and just kills.",
       "text_blocks": [],
       "start_seconds": 97,
       "end_seconds": 130,
       "speaker_confidence": "named",
       "news_score": 6,
-      "social_score": 6,
-      "social_post": "Jared McCain on watching Shai Gilgeous-Alexander up close: It is crazy how quick he can get points and the ways he gets them. They are sending doubles and it does not really matter for him.",
+      "social_score": 5,
+      "social_post": "Jared McCain on watching Shai Gilgeous-Alexander: Sometimes I look up and I am like dang he has that many points. It is crazy how quick he can get them and the ways he gets them",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
@@ -91,10 +91,8 @@
         "teams": [
           "OKC"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Jared McCain praises the poise, work ethic, and scoring ability of his teammate Shai Gilgeous-Alexander.",
+        "topics": [],
+        "context": "Jared McCain reflects on watching Shai Gilgeous-Alexander's performance and work ethic.",
         "best": false,
         "prompt": "47544341"
       }
@@ -103,25 +101,24 @@
       "rank": 4,
       "speaker": "Jared McCain",
       "timestamp": "02:18",
-      "summary_phrase": "Jared McCain on the impact of Chet Holmgren's return",
+      "summary_phrase": "Jared McCain on the impact of Dub's return to the bench",
       "names_mentioned": [
-        "Chet",
         "Dub"
       ],
       "excerpt": "Having Dub out there always gives us another form of confidence.",
-      "quote": "Having Dub out there always gives us another form of confidence, whether he is talking to the refs helping us out or just giving us some pointers on the bench of whatever defensively, offensively. He is a vocal dude, so he helps us out and so him being out there definitely gives us a boost and gives us some energy that we need.",
+      "quote": "Having Dub out there always gives us another form of confidence, whether he is talking to the refs helping us out or just giving us some pointers on the bench of whatever defensively, offensively. He is a vocal dude, so he helps us out, and so him being out there definitely gives us a boost and gives us some energy that we need.",
       "text_blocks": [],
       "start_seconds": 138,
       "end_seconds": 162,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "Jared McCain says having Chet Holmgren back provides a major boost for the Thunder because he is a vocal leader who helps with defensive and offensive adjustments.",
+      "social_post": "Jared McCain says having Jalen Williams back on the bench provides a major boost for the Thunder: He is a vocal dude, so he helps us out and gives us some energy that we need",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "Chet Holmgren"
+          "Jalen Williams"
         ],
         "teams": [
           "OKC"
@@ -129,7 +126,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Jared McCain describes the positive impact of Chet Holmgren returning to the lineup and his vocal leadership.",
+        "context": "Jared McCain explains the positive impact of Jalen Williams returning to the bench and providing vocal leadership.",
         "best": false,
         "prompt": "47544341"
       }
@@ -137,18 +134,18 @@
     {
       "rank": 5,
       "speaker": "Jared McCain",
-      "timestamp": "03:00",
+      "timestamp": "03:01",
       "summary_phrase": "Jared McCain on his growth and learning from different defenses",
       "names_mentioned": [],
       "excerpt": "A lot of it is just getting used to different coverages, different defenses.",
-      "quote": "A lot of it is just getting used to different coverages, different defenses. It takes time. There was a stretch there where I couldn't make a shot. There was a stretch where I felt like on defense I was just giving up buckets. So I think it takes time and I am blessed and grateful that the organization and the team and coaches have let me work through this growth. It is just continuing to work at it and watch film and see what I can do better each game because there is always something I can learn.",
+      "quote": "A lot of it is just getting used to different coverages, different defenses. It takes time. There is a stretch there where I could not make a shot. There is a stretch where I felt like on defense I was just giving up buckets. So I think it takes time and I am blessed and grateful that the organization and the team and coaches have let me work through this growth. It is just the confidence, it is the reps, it is just continuing to work at it and watch film and see what I can do better each game.",
       "text_blocks": [],
-      "start_seconds": 180,
-      "end_seconds": 218,
+      "start_seconds": 181,
+      "end_seconds": 219,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Jared McCain on his rookie growth: There was a stretch where I could not make a shot and I was giving up buckets. I am grateful the organization has let me work through this.",
+      "social_post": "Jared McCain reflects on his rookie growth: There is a stretch there where I could not make a shot. There is a stretch where I felt like on defense I was just giving up buckets. It takes time",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
@@ -157,7 +154,7 @@
           "OKC"
         ],
         "topics": [],
-        "context": "Jared McCain reflects on his personal growth and learning to navigate different defensive coverages.",
+        "context": "Jared McCain discusses his personal growth and learning process while adjusting to different defensive coverages.",
         "best": false,
         "prompt": "47544341"
       }
@@ -169,14 +166,14 @@
       "summary_phrase": "Jared McCain on embracing the challenge of changing roles",
       "names_mentioned": [],
       "excerpt": "Any opportunity that comes up throughout a season, I take anything as a challenge.",
-      "quote": "I take it as a blessing. Obviously, we wouldn't have it the way it happened in terms of injuries for our team. I wish we were healthy and stuff, but any opportunity that comes up throughout a season, there is so many ups and downs through a season that I take anything as a challenge. How can I be the best version of myself in this situation? If I can take any step each day to be a better version of myself than I was yesterday on or off the court, then I feel like I won the day.",
+      "quote": "I take it as a blessing. Obviously we would not have it the way it happened in terms of injuries for our team, but any opportunity that comes up throughout a season, there is so many ups and downs through a season that I take anything as a challenge. How can I be the best version of myself in this situation? If I can take any step each day to be a better version of myself than I was yesterday on or off the court, then I feel like I won the day.",
       "text_blocks": [],
       "start_seconds": 244,
-      "end_seconds": 282,
+      "end_seconds": 280,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 3,
-      "social_post": "Jared McCain on the Thunder dealing with injuries: I take any opportunity that comes up as a challenge. How can I be the best version of myself in this situation.",
+      "social_post": "Jared McCain on navigating the Thunder injury woes: Any opportunity that comes up throughout a season, I take anything as a challenge. How can I be the best version of myself in this situation",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
@@ -187,7 +184,7 @@
         "topics": [
           "injuries"
         ],
-        "context": "Jared McCain discusses how he approaches changing roles and opportunities resulting from team injuries.",
+        "context": "Jared McCain discusses how he views changing roles and challenges resulting from team injuries.",
         "best": false,
         "prompt": "47544341"
       }
@@ -196,19 +193,19 @@
       "rank": 7,
       "speaker": "Jared McCain",
       "timestamp": "05:21",
-      "summary_phrase": "Jared McCain on the confidence gained from coaching staff support",
+      "summary_phrase": "Jared McCain on having a coach who encourages aggressive shooting",
       "names_mentioned": [
         "Bennett"
       ],
       "excerpt": "When your head coach wants you to take those shots, you have a certain swagger about you.",
-      "quote": "It is all a player ever wants, to feel like you are backed by the coaches, by your teammates. It gives you so much confidence. When your head coach wants you to take those shots, you have a certain swagger about you, a certain confidence about you. And with Bennett, he is such an elite shooter, I feel like every time he shoots it is going in. It is a pretty shot and us giving him that confidence and just saying take those, we need you to take more of those, you are shooting an amazing percentage and we need you to take those. So I think that just helps any young player in terms of building that confidence.",
+      "quote": "It is all a player ever wants, to feel like you are backed by the coaches, by your teammates. It gives you so much confidence. When your head coach wants you to take those shots, you have a certain swagger about you, a certain confidence about you. And with Bennett, he is such an elite shooter, I feel like every time he shoots it is going in. It is a pretty shot, and us giving him that confidence and just saying take those, we need you to take more of those, you are shooting an amazing percentage, and we need you to take those. That just helps any young player in terms of building that confidence.",
       "text_blocks": [],
       "start_seconds": 321,
-      "end_seconds": 367,
+      "end_seconds": 366,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 5,
       "social_score": 3,
-      "social_post": "Jared McCain says having the confidence of the coaching staff is all a player ever wants. When your head coach wants you to take those shots you have a certain swagger about you.",
+      "social_post": "Jared McCain on the importance of coaching support: When your head coach wants you to take those shots, you have a certain swagger about you, a certain confidence about you",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
@@ -219,9 +216,9 @@
           "OKC"
         ],
         "topics": [
-          "teammates"
+          "coaching decisions"
         ],
-        "context": "Jared McCain explains how coaching support and teammate encouragement build confidence for young players like Bennett.",
+        "context": "Jared McCain discusses the importance of coaching support and encourages teammate Bennett to shoot more.",
         "best": false,
         "prompt": "47544341"
       }
@@ -233,14 +230,14 @@
       "summary_phrase": "Jared McCain on the team's competitive mindset despite injuries",
       "names_mentioned": [],
       "excerpt": "It is us being competitive. It is us just wanting it.",
-      "quote": "It is us being competitive. It is us just wanting it. We have had a lot of injuries and I think coaches talked about not being an excuse team. No matter what the situation is, we can either lie down and let the season flush away or we can have some confidence in ourselves, have some faith in ourselves and just be like we can do this. We have the talent already, we have enough players no matter who is out there playing. So I think just for us, it is taking it one game at a time and just building.",
+      "quote": "It is us being competitive. It is us just wanting it. We have had a lot of injuries and I think coaches talked about not being an excuse team. No matter what the situation is, we can either lie down and let the season flush away or we can have some confidence in ourselves, have some faith in ourselves and just be like we can do this. We have the talent already, we have enough players no matter who is out there playing. So I think for us it is just taking it one game at a time and just building.",
       "text_blocks": [],
       "start_seconds": 380,
       "end_seconds": 419,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 2,
-      "social_post": "Jared McCain on the Thunder mindset despite injuries: We can either lie down and let the season flush away or we can have some confidence in ourselves and just be like we can do this.",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jared McCain says the Thunder are refusing to use injuries as an excuse: We can either lie down and let the season flush away or we can have some confidence in ourselves and just be like we can do this",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
@@ -251,7 +248,7 @@
         "topics": [
           "injuries"
         ],
-        "context": "Jared McCain discusses the team's competitive mindset and refusal to use injuries as an excuse for their performance.",
+        "context": "Jared McCain explains the team's competitive mindset and refusal to use injuries as an excuse.",
         "best": false,
         "prompt": "47544341"
       }
@@ -267,7 +264,7 @@
   "channel_team": "Oklahoma City Thunder",
   "published": "2027-01-01T06:04:54Z",
   "duration_seconds": 440,
-  "processed_at": "2027-01-01T06:35:29Z",
+  "processed_at": "2027-01-01T06:36:18Z",
   "run_id": "2027-01-01-overnight",
   "is_one_off": false
 }

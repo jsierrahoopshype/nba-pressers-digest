@@ -7,18 +7,18 @@
     {
       "rank": 1,
       "speaker": "Shai Gilgeous-Alexander",
-      "timestamp": "01:06",
-      "summary_phrase": "Shai Gilgeous-Alexander on the team's improved ability to play against zone defense",
+      "timestamp": "01:05",
+      "summary_phrase": "Shai Gilgeous-Alexander on the team's improved ability to play against zone defenses",
       "names_mentioned": [],
       "excerpt": "over the years we've become a lot better at playing against the zone and have a plan for it",
-      "quote": "Honestly speaking, I don't even remember. I remember they sprung it on us at the end of the third and in the end of the fourth. I feel like over the years we've become a lot better at playing against the zone and have a plan for it. And yeah, it was the same thing tonight. They played zone and they tried to use it to try to slow us down and we still found a way to get in the gaps and get in the creases and make plays.",
+      "quote": "Honestly speaking, I don't even remember. I remember they sprung it on us at the end of the third and the end of the fourth. I feel like over the years we've become a lot better at playing against the zone and have a plan for it. It was the same thing tonight. They played zone and tried to use it to slow us down, and we still found a way to get in the gaps, get in the creases, and make plays.",
       "verbatim_original_language": "",
-      "start_seconds": 66,
-      "end_seconds": 101,
+      "start_seconds": 65,
+      "end_seconds": 97,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Shai Gilgeous-Alexander says the Thunder have become much better at handling zone defenses over the years and now have a consistent plan to attack it when teams try to slow them down.",
+      "social_post": "Shai Gilgeous-Alexander says the Thunder have improved their ability to handle zone defenses over the years, noting that the team now has a clear plan to find gaps and make plays when opponents try to slow them down.",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
@@ -27,7 +27,7 @@
           "OKC"
         ],
         "topics": [],
-        "context": "Shai Gilgeous-Alexander discusses the team's improved ability to execute against zone defenses during a postgame media availability.",
+        "context": "Shai Gilgeous-Alexander discusses how the Thunder have improved at executing their offensive game plan against zone defenses.",
         "best": false,
         "prompt": "47544341"
       }
@@ -35,52 +35,18 @@
     {
       "rank": 2,
       "speaker": "Shai Gilgeous-Alexander",
-      "timestamp": "01:36",
-      "summary_phrase": "Shai Gilgeous-Alexander on Mark Daigneault's late-game play-calling",
-      "names_mentioned": [
-        "Mark Daigneault"
-      ],
-      "excerpt": "AC called out the play and he was directing us on what to do when they do it",
-      "quote": "AC called out the play and he was directing us on what to do when they do it. And then he was able to get the steal, but typical AC.",
-      "verbatim_original_language": "",
-      "start_seconds": 96,
-      "end_seconds": 108,
-      "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "Shai Gilgeous-Alexander credits Alex Caruso for his late game awareness and defensive impact, calling the clutch steal typical AC.",
-      "team": "Oklahoma City Thunder",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [
-          "Alex Caruso"
-        ],
-        "teams": [
-          "OKC"
-        ],
-        "topics": [
-          "coaching decisions"
-        ],
-        "context": "Shai Gilgeous-Alexander praises Alex Caruso for his late-game defensive play and his ability to execute instructions from the coaching staff.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 3,
-      "speaker": "Shai Gilgeous-Alexander",
-      "timestamp": "02:04",
+      "timestamp": "02:03",
       "summary_phrase": "Shai Gilgeous-Alexander on the team's resilient winning mentality",
       "names_mentioned": [],
-      "excerpt": "we understand that all you can do is the things that are in your control",
-      "quote": "I think it's just our mentality across the whole organization. We understand that all you can do is the things that are in your control, and everything else is out of your control, so there's no point in worrying on it. And I think that approach, the consistency every day, allows us to bounce back and have this winning mentality no matter what's going on. It gives us a backbone to lean on when things are going well or when things are going tough.",
+      "excerpt": "all you can do is the things that are in your control",
+      "quote": "I think it's just our mentality across the whole organization. We understand that all you can do is the things that are in your control, and everything else is out of your control, so there's no point in worrying on it. That approach, the consistency every day, allows us to bounce back and have this winning mentality no matter what's going on. It gives us a backbone to lean on when things are going well or when things are going tough.",
       "verbatim_original_language": "",
-      "start_seconds": 124,
-      "end_seconds": 156,
+      "start_seconds": 123,
+      "end_seconds": 154,
       "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 2,
-      "social_post": "Shai Gilgeous-Alexander on the Thunder winning mentality: We understand that all you can do is the things that are in your control, and everything else is out of your control.",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Shai Gilgeous-Alexander credits the Thunder winning mentality to a focus on what is in their control, saying that consistency gives the team a backbone to lean on whether things are going well or tough.",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
@@ -89,13 +55,13 @@
           "OKC"
         ],
         "topics": [],
-        "context": "Shai Gilgeous-Alexander explains the resilient winning mentality that defines the Oklahoma City Thunder organization.",
+        "context": "Shai Gilgeous-Alexander explains the team's organizational mentality regarding consistency and controlling what they can control.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 4,
+      "rank": 3,
       "speaker": "Shai Gilgeous-Alexander",
       "timestamp": "02:45",
       "summary_phrase": "Shai Gilgeous-Alexander on Jalen Williams' growth and unwavering confidence",
@@ -103,14 +69,14 @@
         "Jalen Williams"
       ],
       "excerpt": "the best thing about J-Dub is that no matter what, he's unwavering in his confidence",
-      "quote": "Honestly speaking, I don't know because this is the first time seeing him in this role, so I'm not too sure to be honest. But the best thing about J-Dub is that no matter what, he's unwavering in his confidence. It's no secret he was having a tough stretch to start the season shooting the ball, and at the snap of a finger he turns it around and is one of the best shooters in the NBA. You work hard, you do the right things, and sometimes things don't go your way, but what gets you over the hump is your unwavering confidence, and he has that.",
+      "quote": "The best thing about J-Dub is that no matter what, he's unwavering in his confidence. It's no secret he was having a tough stretch to start the season shooting the ball, and at the snap of a finger, he turns it around and is one of the best shooters in the NBA. You work hard, you do the right things, and sometimes things don't go your way, but what gets you over the hump is your unwavering confidence, and he has that.",
       "verbatim_original_language": "",
       "start_seconds": 165,
-      "end_seconds": 206,
+      "end_seconds": 197,
       "speaker_confidence": "named",
-      "news_score": 7,
-      "social_score": 5,
-      "social_post": "Shai Gilgeous-Alexander praises Jalen Williams for his unwavering confidence, noting how he turned his shooting slump around at the snap of a finger to become one of the best shooters in the NBA.",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "Shai Gilgeous-Alexander praises Jalen Williams for his unwavering confidence, noting that even after a tough shooting start to the season, he turned it around to become one of the best shooters in the NBA.",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
@@ -123,7 +89,41 @@
         "topics": [
           "teammates"
         ],
-        "context": "Shai Gilgeous-Alexander discusses the growth and unwavering confidence of teammate Jalen Williams during a postgame interview.",
+        "context": "Shai Gilgeous-Alexander praises Jalen Williams for maintaining his confidence despite a difficult shooting stretch early in the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "04:06",
+      "summary_phrase": "Shai Gilgeous-Alexander on Jalen Williams' potential and basketball IQ",
+      "names_mentioned": [
+        "Jalen Williams"
+      ],
+      "excerpt": "he's super smart and that in itself will get you a long ways in the NBA",
+      "quote": "He's trying to get his feet wet. Obviously it's been so unfortunate for him to start his career, and this is the first stretch where he's been able to be healthy and playing. J-Dub was a top-10 pick before he got hurt, so he knows how to play the game. That'll only come back with the reps, but he's worked his butt off. He's super smart and that in itself will get you a long ways in the NBA, just being able to play and be ahead of the defense.",
+      "verbatim_original_language": "",
+      "start_seconds": 246,
+      "end_seconds": 281,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Shai Gilgeous-Alexander says Jalen Williams is super smart and that his high basketball IQ will take him a long way in the NBA as he continues to get healthy and rack up reps.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Williams"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Shai Gilgeous-Alexander discusses Jalen Williams' development and basketball IQ as he gains health and playing time.",
         "best": false,
         "prompt": "47544341"
       }
@@ -131,55 +131,21 @@
     {
       "rank": 5,
       "speaker": "Shai Gilgeous-Alexander",
-      "timestamp": "04:06",
-      "summary_phrase": "Shai Gilgeous-Alexander on Topić's development as a rookie",
-      "names_mentioned": [
-        "Topić"
-      ],
-      "excerpt": "Topić was a top-ten pick before he got hurt, so he knows how to play the game",
-      "quote": "He's just trying to get his feet wet. Obviously it's been so unfortunate for him to start his career, and this is the first stretch where he's been able to be healthy and playing. But Topić was a top-ten pick before he got hurt, so he knows how to play the game. And that will only come back with the reps, but he's worked his butt off. He's super smart, and that in itself will get you a long way in the NBA, just being able to play and be ahead of the defense.",
-      "verbatim_original_language": "",
-      "start_seconds": 246,
-      "end_seconds": 282,
-      "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "Shai Gilgeous-Alexander on rookie Topic: He is super smart and that in itself will get you a long way in the NBA, just being able to play and be ahead of the defense.",
-      "team": "Oklahoma City Thunder",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [
-          "Nikola Topic"
-        ],
-        "teams": [
-          "OKC"
-        ],
-        "topics": [
-          "injuries"
-        ],
-        "context": "Shai Gilgeous-Alexander comments on rookie Nikola Topic's development and his return to the court after dealing with injuries.",
-        "best": true,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 6,
-      "speaker": "Shai Gilgeous-Alexander",
       "timestamp": "05:11",
       "summary_phrase": "Shai Gilgeous-Alexander on the defensive versatility of the team's big men",
       "names_mentioned": [
         "Jalen Williams",
-        "Hartenstein"
+        "Chet Holmgren"
       ],
       "excerpt": "it just allows us to be versatile defensively, mix things up, throw different looks at really good players",
-      "quote": "It just allows us to be versatile defensively, mix things up, throw different looks at really good players, which is most important. Trying to keep the offensive team off balance and keep them guessing. And the more that they're versatile out there, as well as the rest of us, the more we can do so and make the opposing team uncomfortable.",
+      "quote": "It just allows us to be versatile defensively, mix things up, throw different looks at really good players, which is most important. Trying to keep the offensive team off balance and keep them guessing. The more that they're versatile out there, as well as the rest of us, the more we can do so and make the opposing team uncomfortable.",
       "verbatim_original_language": "",
       "start_seconds": 311,
       "end_seconds": 334,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 1,
-      "social_post": "Shai Gilgeous-Alexander explains that the defensive versatility of the Thunder big men allows the team to mix things up and keep opposing offenses off balance.",
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander explains that the defensive versatility of the Thunder big men is key to keeping opposing offenses off balance and making them uncomfortable.",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
@@ -188,28 +154,28 @@
           "OKC"
         ],
         "topics": [],
-        "context": "Shai Gilgeous-Alexander talks about how the defensive versatility of the team's big men helps keep opposing offenses off balance.",
+        "context": "Shai Gilgeous-Alexander explains how the defensive versatility of the team's big men helps keep opposing offenses off balance.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 7,
+      "rank": 6,
       "speaker": "Shai Gilgeous-Alexander",
-      "timestamp": "06:04",
-      "summary_phrase": "Shai Gilgeous-Alexander on Kenrich Williams' impact and leadership",
+      "timestamp": "06:03",
+      "summary_phrase": "Shai Gilgeous-Alexander on Kenrich Williams' leadership and team impact",
       "names_mentioned": [
         "Kenrich Williams"
       ],
-      "excerpt": "Kenrich is a lot like J-Dub in his confidence, he thinks he's the best player on the floor",
-      "quote": "Kenrich is a lot like J-Dub in his confidence. No matter what it is, Kenrich thinks he's the best player on the floor at all times, no matter what gym he's in, no matter what city he's in, no matter what uniform he has on. And that just allows him to go out there and attack the opportunities. And then his steadiness, his maturity, his willingness to sacrifice for others has been something that's stood out since he's been here. He's kind of been the backbone to the organization, to the group. He set the tone mentality-wise when we first started this transformation, and he's stuck because of it.",
+      "excerpt": "Kenrich is a lot like Jared in his confidence. No matter what, Kenrich thinks he's the best player",
+      "quote": "Kenrich is a lot like Jared in his confidence. No matter what, Kenrich thinks he's the best player on the floor at all times, no matter what gym he's in, no matter what city he's in, no matter what uniform he has on. That just allows him to go out there and attack the opportunities. His steadiness, his maturity, his willingness to sacrifice for others has been something that's stood out since he's been here. He's kind of been the backbone to the organization, to the group. He set the tone mentality-wise when we first started this transformation, and he's stuck because of it.",
       "verbatim_original_language": "",
-      "start_seconds": 364,
-      "end_seconds": 406,
+      "start_seconds": 363,
+      "end_seconds": 403,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 5,
-      "social_post": "Shai Gilgeous-Alexander calls Kenrich Williams the backbone of the Thunder organization, noting that Kenrich thinks he is the best player on the floor at all times regardless of the situation.",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Shai Gilgeous-Alexander calls Kenrich Williams the backbone of the Thunder, saying that no matter the situation, Kenrich always thinks he is the best player on the floor.",
       "team": "Oklahoma City Thunder",
       "structured": {
         "speaker_role": "player",
@@ -222,7 +188,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Shai Gilgeous-Alexander highlights the leadership, maturity, and confidence of teammate Kenrich Williams.",
+        "context": "Shai Gilgeous-Alexander highlights the leadership, confidence, and maturity that Kenrich Williams brings to the team.",
         "best": false,
         "prompt": "47544341"
       }
@@ -238,7 +204,7 @@
   "channel_team": "Oklahoma City Thunder",
   "published": "2027-01-01T06:16:34Z",
   "duration_seconds": 514,
-  "processed_at": "2027-01-01T06:35:29Z",
+  "processed_at": "2027-01-01T06:36:17Z",
   "run_id": "2027-01-01-overnight",
   "is_one_off": false
 }
