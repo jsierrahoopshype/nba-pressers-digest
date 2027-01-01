@@ -2,186 +2,200 @@
 
 # Best of the best
 
-**1. Labaron Philon — "Only thing you see is eyes and teeth." — Labaron Philon on Tacko Fall's height** [17:47](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=1067s)
+**1. Joe Cowley — "there were four teams that took the same approach over the last year" — Four teams took the same approach to the draft lottery** [01:36](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=96s)
 
-**Labaron Philon:** "It was one time, I don't know what we were playing at. We were in the huddle, Tacko was standing in the back of the huddle, but they had like the lights off. But you could just see him in the background. So, Bron took this picture in the group chat like, Tacko look like the Boogie Man. I swear. It was just like, only thing you see is eyes and teeth."
+Joe Cowley: "There were four teams that took the same approach over the last year, going back to last February: the Washington Wizards, the Brooklyn Nets, the Utah Jazz, and the Chicago Bulls. What do those four teams have in common besides being puke in the standings the last four or five years? They understood the new draft reform that was coming with the 3-2-1 draft lottery odds. They got in front of it."
 
-**Jay Mac:** "I saw this picture. All you can see was eyes and teeth. Oh my god."
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=96s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=96s)
 
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=1067s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=1067s)
+From: [Making Sense of Anthony Davis Trade & How It Affects The Bulls \| Bulls REKAP ® Podcast 🏀 (S3 - E14)](https://www.youtube.com/watch?v=DOA3Qekj3yA) · *The REKAP®*
 
-From: [The LeBron of Mobile?! Labaron Philon, Jr. Talks Sixers Stories & Alabama! \| Dawg Talk EP. 65](https://www.youtube.com/watch?v=l0fWDRVlNYQ) · *The Dawg Talk Podcast*
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=96&q=1) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=96&q=1&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=1067&q=11) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=1067&q=11&slack=1)</small>
+**2. Joe Cowley — "Utah trades for Jarred Jackson Jr. and everyone is like, why would they do that?" — Utah's trade for Jarred Vanderbilt was a calculated move** [02:08](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=128s)
 
-**2. Labaron Philon — "You will never see a person lose two shoes in a basketball game." — Labaron Philon and Kentavious Caldwell-Pope on losing shoes during a game** [16:00](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=960s)
+Joe Cowley: "Last February, if you recall, all of a sudden, Utah trades for **Jarred Jackson Jr.** and everyone is like, why would they do that? They are a bum-ass team. Getting in front of it."
 
-**Labaron Philon:** "When that happened, like, I never seen that happen. Like, you will never see a person lose two shoes in a basketball game."
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=128s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=128s)
 
-**Kiran Rehal:** "Have we confirmed that it's because the shoes were size 17 and he's a 14?"
+From: [Making Sense of Anthony Davis Trade & How It Affects The Bulls \| Bulls REKAP ® Podcast 🏀 (S3 - E14)](https://www.youtube.com/watch?v=DOA3Qekj3yA) · *The REKAP®*
 
-**Kentavious Caldwell-Pope:** "That's what the story is."
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=128&q=2) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=128&q=2&slack=1)</small>
 
-**Labaron Philon:** "That's what Joe told me."
+**3. Joe Cowley — "Brooklyn, Michael Porter Jr., you got to trade him, you got to trade him. They don't trade him." — Brooklyn's trade strategy and the addition of Julius Randle** [02:18](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=138s)
 
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=960s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=960s)
+Joe Cowley: "Brooklyn, **Michael Porter Jr.**, you got to trade him, you got to trade him. They don't trade him. And then in the offseason, they add **Julius Randle**. Why would they do that? Bum-ass team. Getting in front of it."
 
-From: [The LeBron of Mobile?! Labaron Philon, Jr. Talks Sixers Stories & Alabama! \| Dawg Talk EP. 65](https://www.youtube.com/watch?v=l0fWDRVlNYQ) · *The Dawg Talk Podcast*
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=138s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=138s)
 
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=960&q=10) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=960&q=10&slack=1)</small>
+From: [Making Sense of Anthony Davis Trade & How It Affects The Bulls \| Bulls REKAP ® Podcast 🏀 (S3 - E14)](https://www.youtube.com/watch?v=DOA3Qekj3yA) · *The REKAP®*
 
-**3. Labaron Philon — "When they score their free throw and they call that timeout, you look around the arena, everybody." — Labaron Philon on the Sixers' viral 'flapping' celebration in Atlanta** [00:00](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=0s)
-
-**Labaron Philon:** "They thought we were throwing the game because of the Hawks. We made that up because **Justin**, when he was shooting, we were going to start flapping. Everybody just started flapping. But when we went to Atlanta, I guess they thought we were doing like the bird, like, Hawk against the Eagle, huh? When they score their free throw and they call that timeout, you look around the arena, everybody. We had the whole arena doing that."
-
-**Kiran Rehal:** "Oh, they were trolling."
-
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=0s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=0s)
-
-From: [The LeBron of Mobile?! Labaron Philon, Jr. Talks Sixers Stories & Alabama! \| Dawg Talk EP. 65](https://www.youtube.com/watch?v=l0fWDRVlNYQ) · *The Dawg Talk Podcast*
-
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=0&q=1) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=0&q=1&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=138&q=3) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=138&q=3&slack=1)</small>
 
 ---
 
-## The LeBron of Mobile?! Labaron Philon, Jr. Talks Sixers Stories & Alabama! | Dawg Talk EP. 65 — *The Dawg Talk Podcast*
+## Making Sense of Anthony Davis Trade & How It Affects The Bulls | Bulls REKAP ® Podcast 🏀 (S3 - E14) — *The REKAP®*
 
-Source: [https://www.youtube.com/watch?v=l0fWDRVlNYQ](https://www.youtube.com/watch?v=l0fWDRVlNYQ)
+Source: [https://www.youtube.com/watch?v=DOA3Qekj3yA](https://www.youtube.com/watch?v=DOA3Qekj3yA)
 
-_Speakers identified: Jay Mac, Kiran Rehal, Kentavious Caldwell-Pope, Labaron Philon_
+_Speakers identified: Joe Cowley_
 
-**1. Labaron Philon — "When they score their free throw and they call that timeout, you look around the arena, everybody." — Labaron Philon on the Sixers' viral 'flapping' celebration in Atlanta** [00:00](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=0s)
+**1. Joe Cowley — "there were four teams that took the same approach over the last year" — Four teams took the same approach to the draft lottery** [01:36](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=96s)
 
-**Labaron Philon:** "They thought we were throwing the game because of the Hawks. We made that up because **Justin**, when he was shooting, we were going to start flapping. Everybody just started flapping. But when we went to Atlanta, I guess they thought we were doing like the bird, like, Hawk against the Eagle, huh? When they score their free throw and they call that timeout, you look around the arena, everybody. We had the whole arena doing that."
+Joe Cowley: "There were four teams that took the same approach over the last year, going back to last February: the Washington Wizards, the Brooklyn Nets, the Utah Jazz, and the Chicago Bulls. What do those four teams have in common besides being puke in the standings the last four or five years? They understood the new draft reform that was coming with the 3-2-1 draft lottery odds. They got in front of it."
 
-**Kiran Rehal:** "Oh, they were trolling."
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=96s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=96s)
 
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=0s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=0s)
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=96&q=1) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=96&q=1&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=0&q=1) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=0&q=1&slack=1)</small>
+**2. Joe Cowley — "Utah trades for Jarred Jackson Jr. and everyone is like, why would they do that?" — Utah's trade for Jarred Vanderbilt was a calculated move** [02:08](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=128s)
 
-**2. Labaron Philon — "He go like, he go Big Eagle. That first, that, he go Big Eagle with that." — Labaron Philon on LeBron James' 'Big Eagle' celebration** [00:53](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=53s)
+Joe Cowley: "Last February, if you recall, all of a sudden, Utah trades for **Jarred Jackson Jr.** and everyone is like, why would they do that? They are a bum-ass team. Getting in front of it."
 
-**Labaron Philon:** "He go like, he go Big Eagle. That first, that, he go Big Eagle with that."
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=128s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=128s)
 
-**Kentavious Caldwell-Pope:** "He do go Big Eagle."
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=128&q=2) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=128&q=2&slack=1)</small>
 
-**Jay Mac:** "He do go Big Eagle."
+**3. Joe Cowley — "Brooklyn, Michael Porter Jr., you got to trade him, you got to trade him. They don't trade him." — Brooklyn's trade strategy and the addition of Julius Randle** [02:18](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=138s)
 
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=53s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=53s)
+Joe Cowley: "Brooklyn, **Michael Porter Jr.**, you got to trade him, you got to trade him. They don't trade him. And then in the offseason, they add **Julius Randle**. Why would they do that? Bum-ass team. Getting in front of it."
 
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=53&q=2) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=53&q=2&slack=1)</small>
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=138s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=138s)
 
-**3. Labaron Philon — "I think LeBron in Ohio or in the NBA, really." — Labaron Philon on being called the 'LeBron of Mobile'** [02:20](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=140s)
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=138&q=3) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=138&q=3&slack=1)</small>
 
-**Jay Mac:** "I know you from Mobile, Alabama, but they call you the LeBron of Mobile. Have you seen that?"
+**4. Joe Cowley — "there's got to be a big market for AD last year, last February at the trade deadline." — The Wizards' decision to acquire Anthony Davis** [02:30](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=150s)
 
-**Labaron Philon:** "I think LeBron in Ohio or in the NBA, really."
+Joe Cowley: "The Wizards, oh, there's got to be a big market for AD last year, last February at the trade deadline. There was, and the Wizards grabbed him. Why would they do that? Bum-ass team. **Trae Young**, why would they do that? Bum-ass team."
 
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=140s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=140s)
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=150s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=150s)
 
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=140&q=3) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=140&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=150&q=4) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=150&q=4&slack=1)</small>
 
-**4. Labaron Philon — "Almost every game I played, it was sold out like my 10th through 11th grade year." — Labaron Philon on the basketball culture in Mobile, Alabama** [02:57](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=177s)
+**5. Joe Cowley — "Bulls trade for Nick Claxton with the Julius Randle deal, sign a big free agent in Norman Powell." — The Bulls' trade for Nick Claxton and signing Norman Powell** [02:44](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=164s)
 
-**Labaron Philon:** "Almost every game I played, it was sold out like my 10th through 11th grade year. So it was smooth. My mom was front row, my parents, my grandparents, my brothers, like, everybody played a part in it. So that made it so special just being down South. It was fun to me. Then I went to my senior year, I went to Link Academy, so that kind of opened up for me like, you know, just seeing the real, the real spill of basketball."
+Joe Cowley: "Bulls trade for **Nick Claxton** with the **Julius Randle** deal, sign a big free agent in **Norman Powell**. Why would they do that? They are a bum-ass team. They are picking number four for a reason. Those four teams, credit to all their front offices because they kind of understood what was coming."
 
-**Jay Mac:** "I can relate to that country basketball feel, like the family being there, front row, everybody there."
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=164s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=164s)
 
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=177s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=177s)
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=164&q=5) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=164&q=5&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=177&q=4) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=177&q=4&slack=1)</small>
+**6. Joe Cowley — "Golden State, the window still open on them. I don't think it really is, but they still feel like it is." — Golden State's trade window and the need for a big** [03:28](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=208s)
 
-**5. Labaron Philon — "I do the same. I do it like I talk to myself." — Labaron Philon and Kentavious Caldwell-Pope on talking to themselves during games** [05:11](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=311s)
+Joe Cowley: "Golden State, the window still open on them. I don't think it really is, but they still feel like it is, with Steph doing what he does. **Jimmy Butler** coming back soon from an injury. They needed a big. Porzingis was, who knows what's going on with Porzingis. So you need a dumping ground for Porzingis's contract, and you need to go and grab AD. Wizards, that's a great trade."
 
-**Labaron Philon:** "I was working out with him and he missed a shot, he was cussing at the ball. But I was like, I was legit then, so I wasn't paying any mind until I got older and realized that me and him worked out and he was really cussing at the ball because he was missing shots. And I was like, yeah."
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=208s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=208s)
 
-**Kentavious Caldwell-Pope:** "You got to talk to it. I do the same. I do it like I talk to myself."
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=208&q=6) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=208&q=6&slack=1)</small>
 
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=311s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=311s)
+**7. Joe Cowley — "I don't care that you got Moses Moody and he's coming off an ACL and you don't know." — Evaluating the Moses Moody trade fit** [03:53](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=233s)
 
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=311&q=5) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=311&q=5&slack=1)</small>
+Joe Cowley: "I don't care that you got **Moses Moody** and he's coming off an ACL and you don't know. He's only 24. He fits in your wave of what you're trying to do. Porzingis is the bad contract that you have to take back. **Draymond Green**, another tradeable asset, whether you whatever you do with him, tradeable asset. But the key was you got a 32 unprotected first-round pick."
 
-**6. Labaron Philon — "This man took me to every fast food restaurant on the block." — Labaron Philon on his first job at Taco Bell** [06:44](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=404s)
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=233s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=233s)
 
-**Jay Mac:** "This man took me to every fast food restaurant on the block. I sit, I go into Taco Bell, he's talking to the manager. She walks up to me, she's just starting, you know, asking me questions. She hired me right on the damn spot."
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=233&q=7) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=233&q=7&slack=1)</small>
 
-**Labaron Philon:** "That's how I know that's true because like, that lady hiring me and my homeboys is like, quick. We didn't have to do nothing."
+**8. Joe Cowley — "you move AD out of the way, you confident that AJ DeBonza is ready to eat and become the main guy." — The Bulls' strategy with AJ DeBonza and the roster** [05:07](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=307s)
 
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=404s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=404s)
+Joe Cowley: "You move AD out of the way, you confident that **AJ DeBonza** is ready to eat and become the main guy. Anybody that's watched **AJ DeBonza** and what he's done the last month, the way he's playing, you have less mouths to feed now that AD is out of the picture. They believe in **Saar** and what he's doing in year three, so they're going to move him in as their big. That is the blueprint, people."
 
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=404&q=6) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=404&q=6&slack=1)</small>
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=307s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=307s)
 
-**7. Labaron Philon — "29 points, eight rebounds, seven assists, three steals." — Labaron Philon on his 29-point game against Hofstra** [09:18](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=558s)
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=307&q=8) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=307&q=8&slack=1)</small>
 
-**Kiran Rehal:** "Yeah, the Hofstra one where you went crazy. Dropped what, 40?"
+**9. Joe Cowley — "Can they get an unprotected first-round pick by just trading Norman Powell? Probably not." — The difficulty of acquiring an unprotected first-round pick** [05:43](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=343s)
 
-**Labaron Philon:** "No, it was like, that game I probably had like 20 something, probably 29. 29 points, eight rebounds, seven assists, three steals."
+Joe Cowley: "Can they get an unprotected first-round pick by just trading **Norman Powell**? Probably not. You need one dumb GM, but right now, probably not. Can you package **Norman Powell**, whether it's with Claxton, **Jaylen Smith**, however you want to do it, and try and get someone's unprotected? Maybe. There's the crack."
 
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=558s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=558s)
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=343s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=343s)
 
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=558&q=7) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=558&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=343&q=9) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=343&q=9&slack=1)</small>
 
-**8. Labaron Philon — "I came in the game, I had like 23 points, zero assists." — Labaron Philon on his 23-point performance against Tennessee** [10:46](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=646s)
+**10. Joe Cowley — "Utah unfortunately kind of got screwed in this thing because Jaren Jackson Jr. got hurt." — The impact of Jaren Jackson Jr.'s injury on Utah** [07:10](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=430s)
 
-**Labaron Philon:** "I didn't even start. I came in the game, I had like 23 points, zero assists."
+Joe Cowley: "Utah unfortunately kind of got screwed in this thing because **Jaren Jackson Jr.** got hurt. So, but does that make **Lauri Markkanen** more tradeable now? Could you trade **Jaren Jackson Jr.** for a team that feels like they can kick that can down the road next year? That one's a little tougher."
 
-**Kiran Rehal:** "I was like, I was like, fuck. Then we were already losing."
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=430s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=430s)
 
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=646s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=646s)
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=430&q=10) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=430&q=10&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=646&q=8) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=646&q=8&slack=1)</small>
+**11. Joe Cowley — "Is Norman Powell a legit trade candidate? Yes, 100% yes." — Norman Powell as a legitimate trade candidate** [08:29](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=509s)
 
-**9. Labaron Philon — "I got a shot like that. Bama did me a shot like that, three-quarter court." — Labaron Philon and Kentavious Caldwell-Pope on hitting clutch shots** [11:13](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=673s)
+Joe Cowley: "Is **Norman Powell** a legit trade candidate? Yes, 100% yes. They will be listening, and I have already been listening to **Norman Powell** possibilities."
 
-**Kentavious Caldwell-Pope:** "I got a shot like that. Bama did me a shot like that, three-quarter court. I just come down, hit a three, go up two."
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=509s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=509s)
 
-**Labaron Philon:** "When I tell you, don't that hurt more than anything? This nigga took the ball, I mean, we talking about three-quarter, threw it, almost ripped the nets off the rim. And it hit no rim."
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=509&q=11) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=509&q=11&slack=1)</small>
 
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=673s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=673s)
+**12. Joe Cowley — "Jaylen Smith probably is at top the list." — Jaylen Smith's value and trade interest** [08:41](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=521s)
 
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=673&q=9) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=673&q=9&slack=1)</small>
+Joe Cowley: "**Jaylen Smith** probably is at top the list. He's a stretch five or four, however you want to use him. He's a big. He's playing some really solid defense, too. He's been good plus-minus. His hurt right now with the calf, that's my big concern, but there is a line of teams. People I've talked to said anywhere from seven, eight, nine, ten teams that would covet **Jaylen Smith**."
 
-**10. Labaron Philon — "You will never see a person lose two shoes in a basketball game." — Labaron Philon and Kentavious Caldwell-Pope on losing shoes during a game** [16:00](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=960s)
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=521s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=521s)
 
-**Labaron Philon:** "When that happened, like, I never seen that happen. Like, you will never see a person lose two shoes in a basketball game."
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=521&q=12) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=521&q=12&slack=1)</small>
 
-**Kiran Rehal:** "Have we confirmed that it's because the shoes were size 17 and he's a 14?"
+**13. Joe Cowley — "I think they're going to try extending a curl for right now." — The Bulls' potential extension for Isaac Okoro** [09:18](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=558s)
 
-**Kentavious Caldwell-Pope:** "That's what the story is."
+Joe Cowley: "I feel like, I've said this before, written it before, been told this, I think they're going to try extending a curl for right now. **Isaac Okoro**, he's a trade rumor. I mean, if it's something that you have to package and you can't say no to because the draft asset is at such a high value, then you have to think about it."
 
-**Labaron Philon:** "That's what Joe told me."
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=558s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=558s)
 
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=960s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=960s)
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=558&q=13) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=558&q=13&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=960&q=10) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=960&q=10&slack=1)</small>
+**14. Joe Cowley — "Nola is interesting. Would Zion bring you something back?" — Zion Williamson's trade rumors and team status** [10:46](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=646s)
 
-**11. Labaron Philon — "Only thing you see is eyes and teeth." — Labaron Philon on Tacko Fall's height** [17:47](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=1067s)
+Joe Cowley: "Nola is interesting. Would **Zion** bring you something back? They've been rumored to be looking to move **Zion** at several times the last year and then they come out and say, no, we're not moving **Zion**. So, that one's at least interesting."
 
-**Labaron Philon:** "It was one time, I don't know what we were playing at. We were in the huddle, Tacko was standing in the back of the huddle, but they had like the lights off. But you could just see him in the background. So, Bron took this picture in the group chat like, Tacko look like the Boogie Man. I swear. It was just like, only thing you see is eyes and teeth."
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=646s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=646s)
 
-**Jay Mac:** "I saw this picture. All you can see was eyes and teeth. Oh my god."
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=646&q=14) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=646&q=14&slack=1)</small>
 
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=1067s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=1067s)
+**15. Joe Cowley — "I think Norm's great. He is their one true finisher." — Norman Powell's performance and value as a finisher** [11:10](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=670s)
 
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=1067&q=11) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=1067&q=11&slack=1)</small>
+Joe Cowley: "I think Norm's great. He is their one true finisher. The game was it Tuesday night in Atlanta? He had a terrible shooting night. Fourth quarter though, they fall behind, they go to Norm, he hits a big three, then he hits a two. He had a three like right before the horn went like 2.8 seconds left, they couldn't get the foul to to, you know, play the the the foul game and the free throw game."
 
-**12. Labaron Philon — "Nike was one of the best circuits and they had all the best kids." — Labaron Philon on the competitiveness of the EYBL circuit** [27:42](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=1662s)
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=670s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=670s)
 
-**Jay Mac:** "You played on the EYBL circuit, man. Let's talk about how that competition was for you."
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=670&q=15) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=670&q=15&slack=1)</small>
 
-**Labaron Philon:** "It was great. I feel like then, like Nike was one of the best circuits and they had all the best kids. So like, every game you playing somebody that's really good and all these guys in the NBA now. So it's like, you playing against the same people, really, and it's good basketball because most of us are like, really from the, you know, United States and really just got that natural-born, like, kind of playstyle. So I feel like everybody from that class really just take a leap every year just because, you know, they're going to continue to grow and, you know, it's a lot of great players, though. Like, if you look up and down, it's a lot of great players for sure."
+**16. Joe Cowley — "In Miami, we saw that he was their closer. I mean, he's a matchup, he's a tough matchup." — Norman Powell's role as a closer and matchup advantage** [11:38](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=698s)
 
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=1662s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=1662s)
+Joe Cowley: "In Miami, we saw that he was their closer. I mean, he's a matchup, he's a tough matchup. So, you definitely want him there, but does he change your long-term outcome this season? I don't think he does. I don't think he's a difference maker enough where you can't part with him."
 
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=1662&q=12) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=1662&q=12&slack=1)</small>
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=698s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=698s)
 
-**13. Labaron Philon — "I committed to Kansas and then like, before the season started, like, I left Kansas and committed to Alabama." — Labaron Philon on his recruitment process and choosing Alabama** [37:47](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=2267s)
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=698&q=16) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=698&q=16&slack=1)</small>
 
-**Jay Mac:** "What led first of all, what led to you decommitting, then Kansas, then to Alabama for you?"
+**17. Joe Cowley — "Thiago is shown to be too good of a coach. They have too many good other pieces." — Thiago Splitter's coaching and team depth** [12:23](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=743s)
 
-**Labaron Philon:** "Well, like at Auburn, the coach that recruited me left. So really then I, I committed to Kansas and then like, before the season started, like, I left Kansas and committed to Alabama. So like, **Coach Oats** and the coaching staff there, they were just like, really, it was going to give me a fair chance. So I really just took it. And then like, I was already back home, so it was like, going back to school wasn't a bad thing really for me. Then like the school environment, too, going to Alabama, yeah."
+Joe Cowley: "**Thiago** is shown to be too good of a coach. They have too many good other pieces. The bench is too deep. They're they're they're almost idiot-proof from falling down to one, two, or three in the bottom."
 
-[https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=2267s](https://www.youtube.com/watch?v=l0fWDRVlNYQ&t=2267s)
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=743s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=743s)
 
-<small>[Clip it](presserclips://clip?v=l0fWDRVlNYQ&t=2267&q=13) · [Send to Slack](presserclips://clip?v=l0fWDRVlNYQ&t=2267&q=13&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=743&q=17) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=743&q=17&slack=1)</small>
+
+**18. Joe Cowley — "I'm starting to hear some talking heads, I'm starting to hear some murmurs, they're a worse team with Caleb Wilson." — Addressing the criticism of Caleb Wilson's impact** [15:15](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=915s)
+
+Joe Cowley: "I'm starting to hear some talking heads, I'm starting to hear some murmurs, they're a worse team with **Caleb Wilson**. Are you nuts? Are you all freaking nuts? First of all, the teams they've lost to with **Caleb Wilson**, I don't think **Caleb Wilson** has seen but one bum-ass team and that was Milwaukee and they beat Milwaukee."
+
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=915s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=915s)
+
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=915&q=18) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=915&q=18&slack=1)</small>
+
+**19. Joe Cowley — "he hasn't been playing that way. He's been coming off the bench and I think his focus." — Caleb Wilson's focus on defense and development** [16:07](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=967s)
+
+Joe Cowley: "He hasn't been playing that way. He's been coming off the bench and I think his focus has been on the defensive end, blocking shots and trying to get steals. I think he's focused the right way and that was what he told us. He said, I'm going to come back, my first thing is I got to get my legs underneath me and I'm going to do that on the defensive end."
+
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=967s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=967s)
+
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=967&q=19) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=967&q=19&slack=1)</small>
+
+**20. Joe Cowley — "Go watch his North Carolina tape. They were like, you're a big man, you're going to play like a center." — Caleb Wilson's transition to the NBA and position change** [19:45](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=1185s)
+
+Joe Cowley: "Go watch his North Carolina tape. They were like, you're a big man, you're going to play like a center and you're not shooting threes, your ass is going to be in the post, you're going to dunk and block shots and that's it. Now he's coming in the NBA and he basically has the skill set of a three. That's a big jump to go from a college five where the the the paint is packed and everything is crowded to an NBA three with all that space."
+
+[https://www.youtube.com/watch?v=DOA3Qekj3yA&t=1185s](https://www.youtube.com/watch?v=DOA3Qekj3yA&t=1185s)
+
+<small>[Clip it](presserclips://clip?v=DOA3Qekj3yA&t=1185&q=20) · [Send to Slack](presserclips://clip?v=DOA3Qekj3yA&t=1185&q=20&slack=1)</small>

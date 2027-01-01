@@ -150,12 +150,6 @@
    "run_id": "2026-12-22-overnight",
    "slot_date": "2026-12-22"
   },
-  "3KNe4uU6mJU": {
-   "at": "2026-12-18T18:52:22Z",
-   "quote": "it s a business in the end and when we got the news i think everybody was a little bit shocked i was actually talking to my brothers and they were like he s definitely going to stay in our family and ",
-   "run_id": "2026-12-18T1851Z-14utc",
-   "slot_date": "2026-12-18"
-  },
   "3TD1gV0stzw": {
    "at": "2026-12-24T09:17:10Z",
    "quote": "derik i noticed home standing didn t go like y all wanted what do you think kind of went wrong on this homestand a lot not closing games little mistakes not finishing plays defense just all of that i ",
@@ -705,12 +699,6 @@
    "quote": "it was a surreal feeling seeing anyone who put their blood sweat and tears into this game and the magnitude of the game and how big the game was just seeing him fight each and every day from rehab fro",
    "run_id": "2026-12-26-overnight",
    "slot_date": "2026-12-26"
-  },
-  "FiE8KbJmJcM": {
-   "at": "2026-12-18T18:52:22Z",
-   "quote": "i don t pay attention to it i m here i ve been here for a long time i ve always said i want to play for one team we got a great opportunity to win it so that s what i m focused on i had to get better ",
-   "run_id": "2026-12-18T1851Z-14utc",
-   "slot_date": "2026-12-18"
   },
   "G3OPts7tmBQ": {
    "at": "2027-01-01T09:09:33Z",
@@ -2307,12 +2295,6 @@
    "run_id": "2026-12-29-overnight",
    "slot_date": "2026-12-29"
   },
-  "qgPeRpr6e68": {
-   "at": "2026-12-18T18:52:22Z",
-   "quote": "just playing defense as five it s never one on one or two on two or three on three it s always five guys against five guys and they probably are the same way out there as long as we bring the thunder ",
-   "run_id": "2026-12-18T1851Z-14utc",
-   "slot_date": "2026-12-18"
-  },
   "qgq_9CbeLxs": {
    "at": "2026-12-19T09:54:29Z",
    "quote": "it was solid from the beginning to the end they made their runs when they had to but we answered the runs i thought precious set the tone at the beginning of the game and was just solid all the way th",
@@ -2788,5 +2770,21 @@
    "slot_date": "2027-01-01"
   }
  },
- "pending": {}
+ "pending": {
+  "DOA3Qekj3yA": {
+   "channel": "The REKAP®",
+   "clip_count": 20,
+   "content_type": "oneoff",
+   "date": "2026-12-30",
+   "is_one_off": true,
+   "queued_at": "2027-01-01T20:18:36Z",
+   "run_id": "2027-01-01T2018Z-20utc",
+   "run_slot": "20utc",
+   "slot_date": "2027-01-01",
+   "speaker": "Joe Cowley",
+   "title": "Making Sense of Anthony Davis Trade & How It Affects The Bulls | Bulls REKAP ® Podcast 🏀 (S3 - E14)",
+   "top_quote": "There were four teams that took the same approach over the last year, going back to last February: the Washington Wizards, the Brooklyn Nets, the Utah Jazz, and the Chicago Bulls. What do those four teams have in common besides being puke in the standings the last four or five years? They understood the new draft reform that was coming with the 3-2-1 draft lottery odds. They got in front of it.",
+   "video_id": "DOA3Qekj3yA"
+  }
+ }
 }
