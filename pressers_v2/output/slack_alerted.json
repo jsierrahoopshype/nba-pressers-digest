@@ -1862,6 +1862,12 @@
    "run_id": "2026-12-22-overnight",
    "slot_date": "2026-12-22"
   },
+  "h5XCYt2MH_Y": {
+   "at": "2027-01-01T14:17:48Z",
+   "quote": "it is revealing that in the wake of the anthony davis stuff i have made the point to people that let s say if you are a warriors fan who doesn t like it because you are worried about his health and yo",
+   "run_id": "2027-01-01T1417Z-14utc",
+   "slot_date": "2027-01-01"
+  },
   "hKWy3rt3Wug": {
    "at": "2026-12-30T09:11:53Z",
    "quote": "i think a lot of times when there is five minutes or so and a team climbs out of that type of deficit you can play on your heels you can lose some aggressiveness and our guys stayed with it and tighte",
@@ -2782,21 +2788,5 @@
    "slot_date": "2027-01-01"
   }
  },
- "pending": {
-  "h5XCYt2MH_Y": {
-   "channel": "Sactown Sports 1140",
-   "clip_count": 5,
-   "content_type": "oneoff",
-   "date": "2026-12-31",
-   "is_one_off": true,
-   "queued_at": "2027-01-01T14:17:48Z",
-   "run_id": "2027-01-01T1417Z-14utc",
-   "run_slot": "14utc",
-   "slot_date": "2027-01-01",
-   "speaker": "Sam Amick",
-   "title": "Sam Amick on the Kings’ Trade Problem: “Their Market’s Gone Down”",
-   "top_quote": "It is revealing that in the wake of the Anthony Davis stuff, I have made the point to people that let's say if you are a Warriors fan who doesn't like it because you are worried about his health, and you just think that they should have gone for another big guy. We talk about Anthony Davis, we talk about Pascal Siakam potentially, and then we talk about Lauri Markkanen. It seems like five minutes ago that Domantas Sabonis should have been in that sort of a conversation in terms of the market and what it might yield, but that has just changed. He hasn't played well, so his market has gone down. The Malik Monk stuff, I think there was a report yesterday saying that the people expect the Kings certainly have to attach assets to him if they want to get off his contract.",
-   "video_id": "h5XCYt2MH_Y"
-  }
- }
+ "pending": {}
 }
