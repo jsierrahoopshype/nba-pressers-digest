@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:27:31Z",
+  "generated_at": "2027-01-01T10:00:44Z",
   "latest_run_id": "2027-01-01-overnight",
   "run_slot": "overnight",
   "window_hours": 48,
@@ -2931,7 +2931,7 @@
       "gemini_start_seconds": 29,
       "gemini_end_seconds": 85,
       "run_id": "2027-01-01-overnight",
-      "processed_at": "2027-01-01T09:27:27Z",
+      "processed_at": "2027-01-01T10:00:39Z",
       "content_type": "oneoff"
     },
     {
@@ -2960,7 +2960,7 @@
       "gemini_start_seconds": 73,
       "gemini_end_seconds": 112,
       "run_id": "2027-01-01-overnight",
-      "processed_at": "2027-01-01T09:27:27Z",
+      "processed_at": "2027-01-01T10:00:39Z",
       "content_type": "oneoff"
     },
     {
@@ -2989,7 +2989,7 @@
       "gemini_start_seconds": 114,
       "gemini_end_seconds": 137,
       "run_id": "2027-01-01-overnight",
-      "processed_at": "2027-01-01T09:27:27Z",
+      "processed_at": "2027-01-01T10:00:39Z",
       "content_type": "oneoff"
     },
     {
