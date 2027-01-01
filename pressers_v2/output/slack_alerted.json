@@ -18,12 +18,6 @@
    "run_id": "2026-12-31T2017Z-20utc",
    "slot_date": "2026-12-31"
   },
-  "-d5YHyh8u4k": {
-   "at": "2026-12-18T13:59:50Z",
-   "quote": "i knew jj would be here i knew he would be an nba player and i knew he would do something special with his life because he was the most giving person he was the first person i ever been around outside",
-   "run_id": "2026-12-18-overnight",
-   "slot_date": "2026-12-18"
-  },
   "-q5WKXFgvOI": {
    "at": "2026-12-28T09:12:28Z",
    "quote": "carter bryant is stuck to the process and he s put a lot of hard work in that s gone before this opportunity which has allowed him to be prepared and meet this opportunity it s one of the more rewardi",
@@ -47,12 +41,6 @@
    "quote": "overall very pleased with our effort and we re continuing to find different ways to win we got to the line at a high rate tonight we made timely plays and then our defense in the first and fourth quar",
    "run_id": "2026-12-24-overnight",
    "slot_date": "2026-12-24"
-  },
-  "0cUMiodKekI": {
-   "at": "2026-12-18T13:59:50Z",
-   "quote": "la parte principal del equipo tiene menos de 23 entonces estamos ahí como un recurso más en caso de que necesiten la opinión de un exjugador que estuvo 16 años ahí y no es que estén en otra categoría ",
-   "run_id": "2026-12-18-overnight",
-   "slot_date": "2026-12-18"
   },
   "0i7WXEDuLeI": {
    "at": "2026-12-19T23:01:41Z",
@@ -317,12 +305,6 @@
    "quote": "just trusting the game plan just following the blueprint just noticing the trend over here a lot of guys got to wait their turn so i am cool with that as long as i know there is a plan i am cool with ",
    "run_id": "2026-12-30T2018Z-20utc",
    "slot_date": "2026-12-30"
-  },
-  "73VORnaicuA": {
-   "at": "2026-12-18T13:59:50Z",
-   "quote": "kyrie is extremely exceptionally talented but has been able to prove in his career that he s been able to play with players who are extremely ball dominant whether it s been lebron or kevin durant or ",
-   "run_id": "2026-12-18-overnight",
-   "slot_date": "2026-12-18"
   },
   "74iN3PVwQbw": {
    "at": "2026-12-19T09:54:29Z",
@@ -2800,5 +2782,21 @@
    "slot_date": "2027-01-01"
   }
  },
- "pending": {}
+ "pending": {
+  "h5XCYt2MH_Y": {
+   "channel": "Sactown Sports 1140",
+   "clip_count": 5,
+   "content_type": "oneoff",
+   "date": "2026-12-31",
+   "is_one_off": true,
+   "queued_at": "2027-01-01T14:17:48Z",
+   "run_id": "2027-01-01T1417Z-14utc",
+   "run_slot": "14utc",
+   "slot_date": "2027-01-01",
+   "speaker": "Sam Amick",
+   "title": "Sam Amick on the Kings’ Trade Problem: “Their Market’s Gone Down”",
+   "top_quote": "It is revealing that in the wake of the Anthony Davis stuff, I have made the point to people that let's say if you are a Warriors fan who doesn't like it because you are worried about his health, and you just think that they should have gone for another big guy. We talk about Anthony Davis, we talk about Pascal Siakam potentially, and then we talk about Lauri Markkanen. It seems like five minutes ago that Domantas Sabonis should have been in that sort of a conversation in terms of the market and what it might yield, but that has just changed. He hasn't played well, so his market has gone down. The Malik Monk stuff, I think there was a report yesterday saying that the people expect the Kings certainly have to attach assets to him if they want to get off his contract.",
+   "video_id": "h5XCYt2MH_Y"
+  }
+ }
 }
