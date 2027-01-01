@@ -1,0 +1,309 @@
+{
+  "video_title": "Lakers vs Pelicans | Postgame Interviews x Highlights: December 31, 2026",
+  "speakers_seen": [
+    "Luka Doncic",
+    "JJ Redick",
+    "Carson Cooper",
+    "Austin Reaves"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Luka Doncic",
+      "timestamp": "00:12",
+      "summary_phrase": "Luka Doncic on the Lakers' poor defensive performance",
+      "names_mentioned": [],
+      "excerpt": "we didn't play great defense but we got to win. That's all that matters.",
+      "quote": "We didn't play great defense but we got to win. That's all that matters.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 17,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Luka Doncic on the Lakers win despite defensive struggles: We did not play great defense but we got to win. That is all that matters.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Luka Doncic discusses the team's defensive performance following the game against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "01:31",
+      "summary_phrase": "JJ Redick criticizes the Lakers' lack of defensive effort",
+      "names_mentioned": [],
+      "excerpt": "we just didn't have any attention to detail, really any effort.",
+      "quote": "We just didn't have any attention to detail, really any effort. There were some guys that gave effort, but for them to score 68 points in the paint, we emphasized throughout the game, this morning, pregame, just no ball containment, no low man, no shifts. They just got to the rim whenever they wanted.",
+      "text_blocks": [],
+      "start_seconds": 91,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "JJ Redick was not happy with the Lakers defensive effort against the Pelicans: They just got to the rim whenever they wanted.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL",
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick expresses frustration regarding the team's lack of defensive effort and execution against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "JJ Redick",
+      "timestamp": "02:28",
+      "summary_phrase": "JJ Redick on the Lakers' failure to execute defensive principles",
+      "names_mentioned": [
+        "Walker Kessler"
+      ],
+      "excerpt": "we didn't grab and hold off ball, we weren't in shifts, we didn't have a low man.",
+      "quote": "We didn't grab and hold off ball, we weren't in shifts, we didn't have a low man. Our shell principles were dog shit. It was a joke.",
+      "text_blocks": [],
+      "start_seconds": 148,
+      "end_seconds": 158,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 9,
+      "social_post": "JJ Redick did not hold back on the Lakers defensive execution: Our shell principles were dog shit. It was a joke.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick criticizes the team's failure to execute defensive shell principles during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Carson Cooper",
+      "timestamp": "04:55",
+      "summary_phrase": "Carson Cooper on his defensive goals as a rim protector",
+      "names_mentioned": [
+        "Walker Kessler"
+      ],
+      "excerpt": "I'm averaging five fouls a game right now, so I think right now it's just continuing to be",
+      "quote": "I'm averaging five fouls a game right now, so I think right now it's just continuing to be an effective rim protector without fouling. I think I'm continuing to try to get better at that, try to follow Walker Kessler a little bit and try to learn as much as I can.",
+      "text_blocks": [],
+      "start_seconds": 295,
+      "end_seconds": 315,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Carson Cooper on his defensive development: I am averaging five fouls a game right now, so I think right now it is just continuing to be an effective rim protector without fouling.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Walker Kessler"
+        ],
+        "teams": [
+          "LAL",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Carson Cooper discusses his personal goal of improving as a rim protector while studying Walker Kessler.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Carson Cooper",
+      "timestamp": "05:22",
+      "summary_phrase": "Carson Cooper on the simplicity of setting screens",
+      "names_mentioned": [
+        "Austin Reaves",
+        "Luka Doncic"
+      ],
+      "excerpt": "it actually makes it easy for me. I feel like it makes my job kind of simple.",
+      "quote": "It actually makes it easy for me. I feel like it makes my job kind of simple. It's difficult but simple because it's just to set a good screen and I've always been a pretty physical player. So, I always understand that if I set a good screen, I'm probably getting open or I'm getting somebody else open.",
+      "text_blocks": [],
+      "start_seconds": 322,
+      "end_seconds": 344,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Carson Cooper on his role setting screens: It is difficult but simple because it is just to set a good screen and I have always been a pretty physical player.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Carson Cooper explains his approach to setting screens and playing physically on offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Austin Reaves",
+      "timestamp": "10:37",
+      "summary_phrase": "Austin Reaves on the difficulty of winning in the NBA",
+      "names_mentioned": [],
+      "excerpt": "it's hard to win in the NBA regardless of who you're playing any time of the year.",
+      "quote": "It's hard to win in the NBA regardless of who you're playing any time of the year. Obviously we need to tighten up some things in certain situations and defensively tonight, that's not the standard that we want to hold ourselves to.",
+      "text_blocks": [],
+      "start_seconds": 637,
+      "end_seconds": 653,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Austin Reaves on the Lakers defensive performance: We need to tighten up some things in certain situations and defensively tonight, that is not the standard that we want to hold ourselves to.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves reflects on the difficulty of winning in the NBA and the need for better defensive standards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Austin Reaves",
+      "timestamp": "12:38",
+      "summary_phrase": "Austin Reaves on the importance of team accountability",
+      "names_mentioned": [
+        "Matisse Thybulle",
+        "Jake LaRavia",
+        "Luka Doncic"
+      ],
+      "excerpt": "we all had to hold everybody accountable. I should be able to hold Matisse accountable.",
+      "quote": "We all had to hold everybody accountable. I should be able to hold Matisse accountable, Matisse should hold Jake accountable, Jake should hold Luka accountable, Luka hold all of us accountable. Everybody has to be held accountable within our organization. Obviously the coaching staff has got to hold us accountable and you have to find energy within the group. It's tough sometimes. I've fallen victim to it, I was a victim of it tonight as well, of not being there 100% in certain situations.",
+      "text_blocks": [],
+      "start_seconds": 758,
+      "end_seconds": 790,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Austin Reaves on the need for team accountability: Everybody has to be held accountable within our organization. I have fallen victim to it, I was a victim of it tonight as well, of not being there 100 percent in certain situations.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Matisse Thybulle",
+          "Jake Layman",
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves emphasizes the importance of team-wide accountability and admits his own lapses during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Luka Doncic",
+      "timestamp": "19:27",
+      "summary_phrase": "Luka Doncic on the team's ability to move past mistakes",
+      "names_mentioned": [],
+      "excerpt": "we all are going to make mistakes, but the good thing about him is he moves on.",
+      "quote": "We all are going to make mistakes. I make a bunch of mistakes and it's my eighth year, ninth maybe, I don't know. We all are going to make mistakes, but the good thing about him is he moves on, he goes to the next play. At the end of the day, everybody makes mistakes, it's just how you fix it.",
+      "text_blocks": [],
+      "start_seconds": 1167,
+      "end_seconds": 1190,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Luka Doncic on moving past mistakes: We all are going to make mistakes. I make a bunch of mistakes and it is my eighth year. At the end of the day, everybody makes mistakes, it is just how you fix it.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Luka Doncic discusses the importance of moving past mistakes and maintaining a positive mindset.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Luka Doncic",
+      "timestamp": "20:11",
+      "summary_phrase": "Luka Doncic on the team's defensive strategy without Walker Kessler",
+      "names_mentioned": [
+        "Walker Kessler"
+      ],
+      "excerpt": "we're not going to have that much protection on the rim, so we have to be early",
+      "quote": "It's obviously for the team. We talk about it before the game, we're not going to have that much protection on the rim, so we have to be early low man, everything a little bit earlier. You know, without Walker, we really miss him out there, but it's like always, you know, so somebody's out, this next man up mentality.",
+      "text_blocks": [],
+      "start_seconds": 1211,
+      "end_seconds": 1234,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Luka Doncic on playing without Walker Kessler: Without Walker, we really miss him out there, but it is like always, somebody is out, this next man up mentality.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Walker Kessler"
+        ],
+        "teams": [
+          "LAL",
+          "UTA"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Luka Doncic explains the team's defensive adjustments necessitated by the absence of Walker Kessler.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "YtQvmH5qpYc",
+  "url": "https://www.youtube.com/watch?v=YtQvmH5qpYc",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2027-01-01T05:11:40Z",
+  "duration_seconds": 1293,
+  "processed_at": "2027-01-01T05:44:15Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

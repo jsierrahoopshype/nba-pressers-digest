@@ -20,7 +20,15 @@ Mike Woodson: "He couldn't come back. I was told he couldn't come back. He had t
 
 From: [Mike Woodson recounts Nets’ 20-0 run en route to Kings’ loss \| NBC Sports California](https://www.youtube.com/watch?v=mca3DXEqRfY) · *Sacramento Kings*
 
-**3. Rudy Gobert — "It was more about keeping my composure, you know, and nothing to gain by reacting." — Rudy Gobert on maintaining composure during tense moments with Chris Dunn** [00:46](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=46s)
+**3. JJ Redick — "we didn't grab and hold off ball, we weren't in shifts, we didn't have a low man." — JJ Redick on the Lakers' failure to execute defensive principles** [02:28](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=148s)
+
+JJ Redick: "We didn't grab and hold off ball, we weren't in shifts, we didn't have a low man. Our shell principles were dog shit. It was a joke."
+
+[https://www.youtube.com/watch?v=YtQvmH5qpYc&t=148s](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=148s)
+
+From: [Lakers vs Pelicans \| Postgame Interviews x Highlights: December 31, 2026](https://www.youtube.com/watch?v=YtQvmH5qpYc) · *Los Angeles Lakers*
+
+**4. Rudy Gobert — "It was more about keeping my composure, you know, and nothing to gain by reacting." — Rudy Gobert on maintaining composure during tense moments with Chris Dunn** [00:46](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=46s)
 
 Rudy Gobert: "Obviously the **Chris Dunn** situation, it was more about keeping my composure, you know, and nothing to gain by reacting. Fighting with a little guy, I have nothing to gain by doing that, so I had to keep my composure. I was surprised that they kept him in the game after doing that, but that's out of my control."
 
@@ -30,16 +38,6 @@ From: [“It’s Not Who We Are” \| Rudy Gobert Postgame Sound \| 12.31.26](ht
 
 <small>[Clip it](presserclips://clip?v=zyHMppFO4Ck&t=46&q=2) · [Send to Slack](presserclips://clip?v=zyHMppFO4Ck&t=46&q=2&slack=1)</small>
 
-**4. Jamahl Mosley — "everything is on board right now to figure out exactly what is the best lineup" — Jamahl Mosley on finding the best rotation during a losing streak** [01:32](https://www.youtube.com/watch?v=usqPaGscYv8&t=92s)
-
-Jamahl Mosley: "I think it's something we're going to continue to look at. Losing ten in a row, everything is on board right now to figure out exactly what is the best lineup, the best rotation. The guys are going to play the hardest, that want to get out there and scrap night in and night out, are going to be on the floor."
-
-[https://www.youtube.com/watch?v=usqPaGscYv8&t=92s](https://www.youtube.com/watch?v=usqPaGscYv8&t=92s)
-
-From: [Jamahl Mosley \| Pelicans vs. Lakers Postgame Interview 12/31/26](https://www.youtube.com/watch?v=usqPaGscYv8) · *New Orleans Pelicans*
-
-<small>[Clip it](presserclips://clip?v=usqPaGscYv8&t=92&q=4) · [Send to Slack](presserclips://clip?v=usqPaGscYv8&t=92&q=4&slack=1)</small>
-
 **5. Keegan Murray — "I had to go all the way to Indiana where I had my surgery just to meet with my surgeon." — Keegan Murray on the recovery process from his recent injury** [01:31](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=91s)
 
 Keegan Murray: "I had to go all the way to Indiana where I had my surgery just to meet with my surgeon and things like that to try and get it figured out. He was able to see me physically, so that was helpful and I think we're just trying to figure it out right now."
@@ -48,7 +46,15 @@ Keegan Murray: "I had to go all the way to Indiana where I had my surgery just t
 
 From: [Mike Woodson, Keegan Murray analyze Kings’ mistakes vs. Nets \| NBC Sports California](https://www.youtube.com/watch?v=6u9ZLLIH3qw) · *Sacramento Kings*
 
-**6. Donovan Mitchell — "I've said before, that's my brother. We've done a lot together here and our families are close." — Donovan Mitchell on his enduring friendship and brotherhood with Darius Garland** [01:52](https://www.youtube.com/watch?v=se8O_hWpFWY&t=112s)
+**6. Austin Reaves — "we all had to hold everybody accountable. I should be able to hold Matisse accountable." — Austin Reaves on the importance of team accountability** [12:38](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=758s)
+
+Austin Reaves: "We all had to hold everybody accountable. I should be able to hold Matisse accountable, Matisse should hold Jake accountable, Jake should hold Luka accountable, Luka hold all of us accountable. Everybody has to be held accountable within our organization. Obviously the coaching staff has got to hold us accountable and you have to find energy within the group. It's tough sometimes. I've fallen victim to it, I was a victim of it tonight as well, of not being there 100% in certain situations."
+
+[https://www.youtube.com/watch?v=YtQvmH5qpYc&t=758s](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=758s)
+
+From: [Lakers vs Pelicans \| Postgame Interviews x Highlights: December 31, 2026](https://www.youtube.com/watch?v=YtQvmH5qpYc) · *Los Angeles Lakers*
+
+**7. Donovan Mitchell — "I've said before, that's my brother. We've done a lot together here and our families are close." — Donovan Mitchell on his enduring friendship and brotherhood with Darius Garland** [01:52](https://www.youtube.com/watch?v=se8O_hWpFWY&t=112s)
 
 Donovan Mitchell: "I haven't seen him in a year, but the biggest thing is just catching up on life. I've said before, that's my brother. We've done a lot together here and our families are close. Our families hung out last night. It's one of those things that will forever always be love and just great to see him. Great to see him healthy, getting out there hooping and he looks like himself, getting downhill, knocking down some shots, having joy. That was kind of just the biggest thing, which is how is he, not even just about hoop, just how are you doing."
 
@@ -58,7 +64,7 @@ From: [Cavs vs Clippers \| Donovan Mitchell, Evan Mobley, & Jarrett Allen Post G
 
 <small>[Clip it](presserclips://clip?v=se8O_hWpFWY&t=112&q=2) · [Send to Slack](presserclips://clip?v=se8O_hWpFWY&t=112&q=2&slack=1)</small>
 
-**7. Cody Williams — "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable." — Cody Williams on the Timberwolves' performance issues against the Nuggets** [02:13](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=133s)
+**8. Cody Williams — "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable." — Cody Williams on the Timberwolves' performance issues against the Nuggets** [02:13](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=133s)
 
 Cody Williams: "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable on offense, especially when **Jamal Murray** was getting hot. I feel like we could have turned up the temperature on him a little bit, same with **Cam Johnson**. And then you cannot let guys like **Julian Strawther** have great games either, and a lot of their role players to get off, and I think that is what hurt us."
 
@@ -68,7 +74,7 @@ From: [“We All Know Each Others Strengths And Weaknesses" \| Cody Williams Pos
 
 <small>[Clip it](presserclips://clip?v=2b6gQJU5VGo&t=133&q=6) · [Send to Slack](presserclips://clip?v=2b6gQJU5VGo&t=133&q=6&slack=1)</small>
 
-**8. Jaden McDaniels — "he's playing a lot stronger, being more patient, getting people in the air on his pump fakes" — Jaden McDaniels on Rudy Gobert's improved offensive play** [01:11](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=71s)
+**9. Jaden McDaniels — "he's playing a lot stronger, being more patient, getting people in the air on his pump fakes" — Jaden McDaniels on Rudy Gobert's improved offensive play** [01:11](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=71s)
 
 Jaden McDaniels: "I would say he's playing a lot stronger, being more patient, getting people in the air on his pump fakes, using the glass more, and he's just taking his time now. I feel like earlier he was maybe rushing a little bit, but he got like three, four seconds, they don't ever call three in the key on offense, so he's just taking his time."
 
@@ -78,7 +84,7 @@ From: [“We Just Have To Go Up There With Confidence" \| Jaden McDaniels Postga
 
 <small>[Clip it](presserclips://clip?v=ARqRx_b3XMk&t=71&q=4) · [Send to Slack](presserclips://clip?v=ARqRx_b3XMk&t=71&q=4&slack=1)</small>
 
-**9. Evan Mobley — "We had to play with more energy. I feel like we were playing the right way." — Evan Mobley on the need for increased energy after a slow start** [07:08](https://www.youtube.com/watch?v=se8O_hWpFWY&t=428s)
+**10. Evan Mobley — "We had to play with more energy. I feel like we were playing the right way." — Evan Mobley on the need for increased energy after a slow start** [07:08](https://www.youtube.com/watch?v=se8O_hWpFWY&t=428s)
 
 Evan Mobley: "We had to play with more energy. I feel like we were playing the right way, we were just playing a little laxadaisical here and there and just playing kind of lazy, like I said. We were trying to let our talent just win us the game and I think third quarter we we kind of picked it up and and pushed the gas."
 
@@ -442,6 +448,68 @@ Kris Dunn: "They came in and kept the urgency up. **Bags** came in and did an un
 
 ---
 
+## Lakers vs Pelicans | Postgame Interviews x Highlights: December 31, 2026 — *Los Angeles Lakers*
+
+Source: [https://www.youtube.com/watch?v=YtQvmH5qpYc](https://www.youtube.com/watch?v=YtQvmH5qpYc)
+
+_Speakers identified: Luka Doncic, JJ Redick, Carson Cooper, Austin Reaves_
+
+**1. Luka Doncic — "we didn't play great defense but we got to win. That's all that matters." — Luka Doncic on the Lakers' poor defensive performance** [00:12](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=12s)
+
+Luka Doncic: "We didn't play great defense but we got to win. That's all that matters."
+
+[https://www.youtube.com/watch?v=YtQvmH5qpYc&t=12s](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=12s)
+
+**2. JJ Redick — "we just didn't have any attention to detail, really any effort." — JJ Redick criticizes the Lakers' lack of defensive effort** [01:31](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=91s)
+
+JJ Redick: "We just didn't have any attention to detail, really any effort. There were some guys that gave effort, but for them to score 68 points in the paint, we emphasized throughout the game, this morning, pregame, just no ball containment, no low man, no shifts. They just got to the rim whenever they wanted."
+
+[https://www.youtube.com/watch?v=YtQvmH5qpYc&t=91s](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=91s)
+
+**3. JJ Redick — "we didn't grab and hold off ball, we weren't in shifts, we didn't have a low man." — JJ Redick on the Lakers' failure to execute defensive principles** [02:28](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=148s)
+
+JJ Redick: "We didn't grab and hold off ball, we weren't in shifts, we didn't have a low man. Our shell principles were dog shit. It was a joke."
+
+[https://www.youtube.com/watch?v=YtQvmH5qpYc&t=148s](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=148s)
+
+**4. Carson Cooper — "I'm averaging five fouls a game right now, so I think right now it's just continuing to be" — Carson Cooper on his defensive goals as a rim protector** [04:55](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=295s)
+
+Carson Cooper: "I'm averaging five fouls a game right now, so I think right now it's just continuing to be an effective rim protector without fouling. I think I'm continuing to try to get better at that, try to follow **Walker Kessler** a little bit and try to learn as much as I can."
+
+[https://www.youtube.com/watch?v=YtQvmH5qpYc&t=295s](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=295s)
+
+**5. Carson Cooper — "it actually makes it easy for me. I feel like it makes my job kind of simple." — Carson Cooper on the simplicity of setting screens** [05:22](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=322s)
+
+Carson Cooper: "It actually makes it easy for me. I feel like it makes my job kind of simple. It's difficult but simple because it's just to set a good screen and I've always been a pretty physical player. So, I always understand that if I set a good screen, I'm probably getting open or I'm getting somebody else open."
+
+[https://www.youtube.com/watch?v=YtQvmH5qpYc&t=322s](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=322s)
+
+**6. Austin Reaves — "it's hard to win in the NBA regardless of who you're playing any time of the year." — Austin Reaves on the difficulty of winning in the NBA** [10:37](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=637s)
+
+Austin Reaves: "It's hard to win in the NBA regardless of who you're playing any time of the year. Obviously we need to tighten up some things in certain situations and defensively tonight, that's not the standard that we want to hold ourselves to."
+
+[https://www.youtube.com/watch?v=YtQvmH5qpYc&t=637s](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=637s)
+
+**7. Austin Reaves — "we all had to hold everybody accountable. I should be able to hold Matisse accountable." — Austin Reaves on the importance of team accountability** [12:38](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=758s)
+
+Austin Reaves: "We all had to hold everybody accountable. I should be able to hold Matisse accountable, Matisse should hold Jake accountable, Jake should hold Luka accountable, Luka hold all of us accountable. Everybody has to be held accountable within our organization. Obviously the coaching staff has got to hold us accountable and you have to find energy within the group. It's tough sometimes. I've fallen victim to it, I was a victim of it tonight as well, of not being there 100% in certain situations."
+
+[https://www.youtube.com/watch?v=YtQvmH5qpYc&t=758s](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=758s)
+
+**8. Luka Doncic — "we all are going to make mistakes, but the good thing about him is he moves on." — Luka Doncic on the team's ability to move past mistakes** [19:27](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=1167s)
+
+Luka Doncic: "We all are going to make mistakes. I make a bunch of mistakes and it's my eighth year, ninth maybe, I don't know. We all are going to make mistakes, but the good thing about him is he moves on, he goes to the next play. At the end of the day, everybody makes mistakes, it's just how you fix it."
+
+[https://www.youtube.com/watch?v=YtQvmH5qpYc&t=1167s](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=1167s)
+
+**9. Luka Doncic — "we're not going to have that much protection on the rim, so we have to be early" — Luka Doncic on the team's defensive strategy without Walker Kessler** [20:11](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=1211s)
+
+Luka Doncic: "It's obviously for the team. We talk about it before the game, we're not going to have that much protection on the rim, so we have to be early low man, everything a little bit earlier. You know, without Walker, we really miss him out there, but it's like always, you know, so somebody's out, this next man up mentality."
+
+[https://www.youtube.com/watch?v=YtQvmH5qpYc&t=1211s](https://www.youtube.com/watch?v=YtQvmH5qpYc&t=1211s)
+
+---
+
 ## Mike Woodson recounts Nets’ 20-0 run en route to Kings’ loss | NBC Sports California — *Sacramento Kings*
 
 Source: [https://www.youtube.com/watch?v=mca3DXEqRfY](https://www.youtube.com/watch?v=mca3DXEqRfY)
@@ -746,37 +814,31 @@ Chris Finch: "There's always a great boost when they know the team absolutely ne
 
 Source: [https://www.youtube.com/watch?v=xigRO-HcE_E](https://www.youtube.com/watch?v=xigRO-HcE_E)
 
-_Speakers identified: Jamarree Bouyea, Unidentified reporter_
+_Speakers identified: Jamarree Bouyea, Unidentified speaker_
 
-**1. Jamarree Bouyea — "The guys just believe in me, man. I knocked down shots tonight, booking miles, playing super unselfish." — Jamarree Bouyea on his career-high performance and team confidence** [00:12](https://www.youtube.com/watch?v=xigRO-HcE_E&t=12s)
+**1. Jamarree Bouyea — "The guys just believe in me, man. I knocked down shots tonight, looking for my teammates." — Jamarree Bouyea on his confidence and performance against the Knicks** [00:20](https://www.youtube.com/watch?v=xigRO-HcE_E&t=20s)
 
-**Unidentified reporter:** "Jamaree, you had a new season high tonight with 16 points. You were perfect across the board. How are you looking to impact this one?"
+Jamarree Bouyea: "The guys just believe in me, man. I knocked down shots tonight, looking for my teammates. They have the utmost confidence in me to shoot my shots when I get them, and that's what I did."
 
-**Jamarree Bouyea:** "The guys just believe in me, man. I knocked down shots tonight, booking miles, playing super unselfish. They have the utmost confidence in me to shoot my shots when I get them, and that's what I did."
+[https://www.youtube.com/watch?v=xigRO-HcE_E&t=20s](https://www.youtube.com/watch?v=xigRO-HcE_E&t=20s)
 
-[https://www.youtube.com/watch?v=xigRO-HcE_E&t=12s](https://www.youtube.com/watch?v=xigRO-HcE_E&t=12s)
+<small>[Clip it](presserclips://clip?v=xigRO-HcE_E&t=20&q=1) · [Send to Slack](presserclips://clip?v=xigRO-HcE_E&t=20&q=1&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=xigRO-HcE_E&t=12&q=1) · [Send to Slack](presserclips://clip?v=xigRO-HcE_E&t=12&q=1&slack=1)</small>
+**2. Jamarree Bouyea — "When they believe in me, I just go out there and play my game." — Jamarree Bouyea on team chemistry and the Suns' second unit** [00:44](https://www.youtube.com/watch?v=xigRO-HcE_E&t=44s)
 
-**2. Jamarree Bouyea — "When they believe in me, I just go out there and play my game and it's the beauty." — Jamarree Bouyea on team chemistry and the second unit's performance** [00:36](https://www.youtube.com/watch?v=xigRO-HcE_E&t=36s)
+Jamarree Bouyea: "Coach always talks about the next man up, and when your name is called, you have to be ready. Like I said, these guys believe in me, and when they believe in me, I just go out there and play my game and it's a beauty."
 
-**Unidentified reporter:** "What did you feel in terms of the overall chemistry with that second unit and it really being any guy's night depending on it?"
+[https://www.youtube.com/watch?v=xigRO-HcE_E&t=44s](https://www.youtube.com/watch?v=xigRO-HcE_E&t=44s)
 
-**Jamarree Bouyea:** "Absolutely. Coach always talks about when your number is called. Like I said, these guys believe in me, and when they believe in me, I just go out there and play my game and it's the beauty."
+<small>[Clip it](presserclips://clip?v=xigRO-HcE_E&t=44&q=2) · [Send to Slack](presserclips://clip?v=xigRO-HcE_E&t=44&q=2&slack=1)</small>
 
-[https://www.youtube.com/watch?v=xigRO-HcE_E&t=36s](https://www.youtube.com/watch?v=xigRO-HcE_E&t=36s)
+**3. Jamarree Bouyea — "Just focusing on closing the game for 48 minutes." — Jamarree Bouyea on the Suns' focus on closing out games** [01:04](https://www.youtube.com/watch?v=xigRO-HcE_E&t=64s)
 
-<small>[Clip it](presserclips://clip?v=xigRO-HcE_E&t=36&q=2) · [Send to Slack](presserclips://clip?v=xigRO-HcE_E&t=36&q=2&slack=1)</small>
+Jamarree Bouyea: "Just focusing on closing the game for 48 minutes. I think you can get lost in the game a little bit, so just trying to finish games and staying together as a team is something we try to do, and we did it tonight."
 
-**3. Jamarree Bouyea — "Just focusing on closing the game for 48 minutes. You can get lost in the game a little bit." — Jamarree Bouyea on closing out games and maintaining leads** [00:55](https://www.youtube.com/watch?v=xigRO-HcE_E&t=55s)
+[https://www.youtube.com/watch?v=xigRO-HcE_E&t=64s](https://www.youtube.com/watch?v=xigRO-HcE_E&t=64s)
 
-**Unidentified reporter:** "Coach just talked about this Suns team learning to close games the right way. How did you grow in that area tonight being able to maintain the lead?"
-
-**Jamarree Bouyea:** "Just focusing on closing the game for 48 minutes. You can get lost in the game a little bit. So just trying to finish games and staying together as a team is something we try to do, and we did it tonight."
-
-[https://www.youtube.com/watch?v=xigRO-HcE_E&t=55s](https://www.youtube.com/watch?v=xigRO-HcE_E&t=55s)
-
-<small>[Clip it](presserclips://clip?v=xigRO-HcE_E&t=55&q=3) · [Send to Slack](presserclips://clip?v=xigRO-HcE_E&t=55&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=xigRO-HcE_E&t=64&q=3) · [Send to Slack](presserclips://clip?v=xigRO-HcE_E&t=64&q=3&slack=1)</small>
 
 ---
 
