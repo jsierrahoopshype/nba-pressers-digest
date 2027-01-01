@@ -2,7 +2,17 @@
 
 # Best of the best
 
-**1. Mike Woodson — "He had to go in and get stitches in his mouth, so he was out." — Mike Woodson confirms Domantas Sabonis is out with a mouth injury** [02:25](https://www.youtube.com/watch?v=mca3DXEqRfY&t=145s)
+**1. Darius Garland — "you give your all to an organization and kind of feels like they kind of gave up" — Darius Garland reflects on the difficulty of being traded** [05:32](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=332s)
+
+Darius Garland: "Not good, but it's the business. Had to deal with it, got to live with it, and try to make this the best situation possible. Obviously we haven't been winning games, but there's good here and there's good people here and we're trying to make the most of it and just doing the best I can to to help us try to win games night in and night out and you know, try to keep pushing forward. I mean you give your all to an organization and kind of feels like they kind of gave up on you and gave up on the team that you were like building something with after, you know, three good years of continuing to level up in the playoffs. So, it just kind of sucks, but again, it's the business and can't do anything about it now."
+
+[https://www.youtube.com/watch?v=SKWKJIWhHEU&t=332s](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=332s)
+
+From: [Postgame Interviews \| Dec. 31, 2026 \| LA Clippers](https://www.youtube.com/watch?v=SKWKJIWhHEU) · *LA Clippers*
+
+<small>[Clip it](presserclips://clip?v=SKWKJIWhHEU&t=332&q=10) · [Send to Slack](presserclips://clip?v=SKWKJIWhHEU&t=332&q=10&slack=1)</small>
+
+**2. Mike Woodson — "He had to go in and get stitches in his mouth, so he was out." — Mike Woodson confirms Domantas Sabonis is out with a mouth injury** [02:25](https://www.youtube.com/watch?v=mca3DXEqRfY&t=145s)
 
 Mike Woodson: "He couldn't come back. I was told he couldn't come back. He had to go in and get stitches in his mouth, so he was out. When he left the floor, he was done."
 
@@ -10,7 +20,7 @@ Mike Woodson: "He couldn't come back. I was told he couldn't come back. He had t
 
 From: [Mike Woodson recounts Nets’ 20-0 run en route to Kings’ loss \| NBC Sports California](https://www.youtube.com/watch?v=mca3DXEqRfY) · *Sacramento Kings*
 
-**2. Rudy Gobert — "It was more about keeping my composure, you know, and nothing to gain by reacting." — Rudy Gobert on maintaining composure during tense moments with Chris Dunn** [00:46](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=46s)
+**3. Rudy Gobert — "It was more about keeping my composure, you know, and nothing to gain by reacting." — Rudy Gobert on maintaining composure during tense moments with Chris Dunn** [00:46](https://www.youtube.com/watch?v=zyHMppFO4Ck&t=46s)
 
 Rudy Gobert: "Obviously the **Chris Dunn** situation, it was more about keeping my composure, you know, and nothing to gain by reacting. Fighting with a little guy, I have nothing to gain by doing that, so I had to keep my composure. I was surprised that they kept him in the game after doing that, but that's out of my control."
 
@@ -20,7 +30,17 @@ From: [“It’s Not Who We Are” \| Rudy Gobert Postgame Sound \| 12.31.26](ht
 
 <small>[Clip it](presserclips://clip?v=zyHMppFO4Ck&t=46&q=2) · [Send to Slack](presserclips://clip?v=zyHMppFO4Ck&t=46&q=2&slack=1)</small>
 
-**3. Keegan Murray — "I had to go all the way to Indiana where I had my surgery just to meet with my surgeon." — Keegan Murray on the recovery process from his recent injury** [01:31](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=91s)
+**4. Jamahl Mosley — "everything is on board right now to figure out exactly what is the best lineup" — Jamahl Mosley on finding the best rotation during a losing streak** [01:32](https://www.youtube.com/watch?v=usqPaGscYv8&t=92s)
+
+Jamahl Mosley: "I think it's something we're going to continue to look at. Losing ten in a row, everything is on board right now to figure out exactly what is the best lineup, the best rotation. The guys are going to play the hardest, that want to get out there and scrap night in and night out, are going to be on the floor."
+
+[https://www.youtube.com/watch?v=usqPaGscYv8&t=92s](https://www.youtube.com/watch?v=usqPaGscYv8&t=92s)
+
+From: [Jamahl Mosley \| Pelicans vs. Lakers Postgame Interview 12/31/26](https://www.youtube.com/watch?v=usqPaGscYv8) · *New Orleans Pelicans*
+
+<small>[Clip it](presserclips://clip?v=usqPaGscYv8&t=92&q=4) · [Send to Slack](presserclips://clip?v=usqPaGscYv8&t=92&q=4&slack=1)</small>
+
+**5. Keegan Murray — "I had to go all the way to Indiana where I had my surgery just to meet with my surgeon." — Keegan Murray on the recovery process from his recent injury** [01:31](https://www.youtube.com/watch?v=6u9ZLLIH3qw&t=91s)
 
 Keegan Murray: "I had to go all the way to Indiana where I had my surgery just to meet with my surgeon and things like that to try and get it figured out. He was able to see me physically, so that was helpful and I think we're just trying to figure it out right now."
 
@@ -28,7 +48,7 @@ Keegan Murray: "I had to go all the way to Indiana where I had my surgery just t
 
 From: [Mike Woodson, Keegan Murray analyze Kings’ mistakes vs. Nets \| NBC Sports California](https://www.youtube.com/watch?v=6u9ZLLIH3qw) · *Sacramento Kings*
 
-**4. Donovan Mitchell — "I've said before, that's my brother. We've done a lot together here and our families are close." — Donovan Mitchell on his enduring friendship and brotherhood with Darius Garland** [01:52](https://www.youtube.com/watch?v=se8O_hWpFWY&t=112s)
+**6. Donovan Mitchell — "I've said before, that's my brother. We've done a lot together here and our families are close." — Donovan Mitchell on his enduring friendship and brotherhood with Darius Garland** [01:52](https://www.youtube.com/watch?v=se8O_hWpFWY&t=112s)
 
 Donovan Mitchell: "I haven't seen him in a year, but the biggest thing is just catching up on life. I've said before, that's my brother. We've done a lot together here and our families are close. Our families hung out last night. It's one of those things that will forever always be love and just great to see him. Great to see him healthy, getting out there hooping and he looks like himself, getting downhill, knocking down some shots, having joy. That was kind of just the biggest thing, which is how is he, not even just about hoop, just how are you doing."
 
@@ -38,7 +58,7 @@ From: [Cavs vs Clippers \| Donovan Mitchell, Evan Mobley, & Jarrett Allen Post G
 
 <small>[Clip it](presserclips://clip?v=se8O_hWpFWY&t=112&q=2) · [Send to Slack](presserclips://clip?v=se8O_hWpFWY&t=112&q=2&slack=1)</small>
 
-**5. Cody Williams — "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable." — Cody Williams on the Timberwolves' performance issues against the Nuggets** [02:13](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=133s)
+**7. Cody Williams — "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable." — Cody Williams on the Timberwolves' performance issues against the Nuggets** [02:13](https://www.youtube.com/watch?v=2b6gQJU5VGo&t=133s)
 
 Cody Williams: "Turnovers were a big part, free throws, missing free throws, and I think we let them be comfortable on offense, especially when **Jamal Murray** was getting hot. I feel like we could have turned up the temperature on him a little bit, same with **Cam Johnson**. And then you cannot let guys like **Julian Strawther** have great games either, and a lot of their role players to get off, and I think that is what hurt us."
 
@@ -48,7 +68,7 @@ From: [“We All Know Each Others Strengths And Weaknesses" \| Cody Williams Pos
 
 <small>[Clip it](presserclips://clip?v=2b6gQJU5VGo&t=133&q=6) · [Send to Slack](presserclips://clip?v=2b6gQJU5VGo&t=133&q=6&slack=1)</small>
 
-**6. Jaden McDaniels — "he's playing a lot stronger, being more patient, getting people in the air on his pump fakes" — Jaden McDaniels on Rudy Gobert's improved offensive play** [01:11](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=71s)
+**8. Jaden McDaniels — "he's playing a lot stronger, being more patient, getting people in the air on his pump fakes" — Jaden McDaniels on Rudy Gobert's improved offensive play** [01:11](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=71s)
 
 Jaden McDaniels: "I would say he's playing a lot stronger, being more patient, getting people in the air on his pump fakes, using the glass more, and he's just taking his time now. I feel like earlier he was maybe rushing a little bit, but he got like three, four seconds, they don't ever call three in the key on offense, so he's just taking his time."
 
@@ -58,7 +78,7 @@ From: [“We Just Have To Go Up There With Confidence" \| Jaden McDaniels Postga
 
 <small>[Clip it](presserclips://clip?v=ARqRx_b3XMk&t=71&q=4) · [Send to Slack](presserclips://clip?v=ARqRx_b3XMk&t=71&q=4&slack=1)</small>
 
-**7. Evan Mobley — "We had to play with more energy. I feel like we were playing the right way." — Evan Mobley on the need for increased energy after a slow start** [07:08](https://www.youtube.com/watch?v=se8O_hWpFWY&t=428s)
+**9. Evan Mobley — "We had to play with more energy. I feel like we were playing the right way." — Evan Mobley on the need for increased energy after a slow start** [07:08](https://www.youtube.com/watch?v=se8O_hWpFWY&t=428s)
 
 Evan Mobley: "We had to play with more energy. I feel like we were playing the right way, we were just playing a little laxadaisical here and there and just playing kind of lazy, like I said. We were trying to let our talent just win us the game and I think third quarter we we kind of picked it up and and pushed the gas."
 
@@ -251,6 +271,110 @@ Jaden McDaniels: "Everybody going to say the body type and stuff, but just the w
 [https://www.youtube.com/watch?v=ARqRx_b3XMk&t=237s](https://www.youtube.com/watch?v=ARqRx_b3XMk&t=237s)
 
 <small>[Clip it](presserclips://clip?v=ARqRx_b3XMk&t=237&q=7) · [Send to Slack](presserclips://clip?v=ARqRx_b3XMk&t=237&q=7&slack=1)</small>
+
+---
+
+## Postgame Interviews | Dec. 31, 2026 | LA Clippers — *LA Clippers*
+
+Source: [https://www.youtube.com/watch?v=SKWKJIWhHEU](https://www.youtube.com/watch?v=SKWKJIWhHEU)
+
+_Speakers identified: Tyronn Lue, Darius Garland_
+
+**1. Tyronn Lue — "his pace and his pop really gives some energy and some life offensively" — Tyronn Lue praises Darius Garland's impact in his return game** [00:04](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=4s)
+
+Tyronn Lue: "Just his pace, I thought ability to get into the paint, make plays for his teammates before himself, but I thought just his pace and his pop really gives some energy and some life offensively."
+
+[https://www.youtube.com/watch?v=SKWKJIWhHEU&t=4s](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=4s)
+
+<small>[Clip it](presserclips://clip?v=SKWKJIWhHEU&t=4&q=1) · [Send to Slack](presserclips://clip?v=SKWKJIWhHEU&t=4&q=1&slack=1)</small>
+
+**2. Tyronn Lue — "they just attacked whatever matchup they wanted and got whatever they wanted and we couldn't stop them" — Tyronn Lue identifies defensive lapses as the cause of the loss** [00:22](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=22s)
+
+Tyronn Lue: "Transition defense, then I just thought individual defense. They just attacked whatever matchup they wanted and got whatever they wanted and we couldn't stop them. Put up the resistance to take the challenge one-on-one, we didn't do that."
+
+[https://www.youtube.com/watch?v=SKWKJIWhHEU&t=22s](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=22s)
+
+<small>[Clip it](presserclips://clip?v=SKWKJIWhHEU&t=22&q=2) · [Send to Slack](presserclips://clip?v=SKWKJIWhHEU&t=22&q=2&slack=1)</small>
+
+**3. Tyronn Lue — "just tell him just practice on finishing his roles if they switch you can't post up" — Tyronn Lue discusses Darius Garland's physical progression and role** [00:44](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=44s)
+
+Tyronn Lue: "He got tired early, I think in that first half, but as the game went along, he got better. Just tell him just practice on finishing his roles if they switch, you can't post up at the free throw line, wait till the ball swings around then duck in, which he did a good job of. I just thought like you said, his energy, ability to catch lobs around the rim, offensive rebound, block shots, that's who he has to be, and I thought tonight he did a better job with that."
+
+[https://www.youtube.com/watch?v=SKWKJIWhHEU&t=44s](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=44s)
+
+<small>[Clip it](presserclips://clip?v=SKWKJIWhHEU&t=44&q=3) · [Send to Slack](presserclips://clip?v=SKWKJIWhHEU&t=44&q=3&slack=1)</small>
+
+**4. Darius Garland — "just the connections I built outside of basketball really, just around the neighborhood, the community" — Darius Garland reflects on his return to Cleveland and the community** [01:13](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=73s)
+
+Darius Garland: "Just the connections I built outside of basketball really, just around the neighborhood, the community. I think that's probably the coolest thing about Cleveland, that super close-knit people. Community is just always really big in my family, so it was cool just being out there with them and building a relationship with them."
+
+[https://www.youtube.com/watch?v=SKWKJIWhHEU&t=73s](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=73s)
+
+<small>[Clip it](presserclips://clip?v=SKWKJIWhHEU&t=73&q=4) · [Send to Slack](presserclips://clip?v=SKWKJIWhHEU&t=73&q=4&slack=1)</small>
+
+**5. Darius Garland — "it's super cool that people even think of me like that" — Darius Garland on the impact of his early career in Cleveland** [02:24](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=144s)
+
+Darius Garland: "It's super cool that people even think of me like that. Really wasn't, I didn't expect that to happen to be honest with you, but especially getting drafted at 19, didn't expect that to happen at all. But looking back, it's super cool just all the memories that we have and really from bottom to just keep climbing every year, that was super cool for me and even the teammates that I had, just going through that growing pain and from losing just to winning, getting to playoff appearances, it's always fun just having that in the back of my mind every time I come here now."
+
+[https://www.youtube.com/watch?v=SKWKJIWhHEU&t=144s](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=144s)
+
+<small>[Clip it](presserclips://clip?v=SKWKJIWhHEU&t=144&q=5) · [Send to Slack](presserclips://clip?v=SKWKJIWhHEU&t=144&q=5&slack=1)</small>
+
+**6. Darius Garland — "win a chip and that's the only thing" — Darius Garland admits he wanted to win a championship in Cleveland** [03:36](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=216s)
+
+Darius Garland: "Win a chip and that's the only thing, but other than that, I'm super happy about the time that I had here."
+
+[https://www.youtube.com/watch?v=SKWKJIWhHEU&t=216s](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=216s)
+
+<small>[Clip it](presserclips://clip?v=SKWKJIWhHEU&t=216&q=6) · [Send to Slack](presserclips://clip?v=SKWKJIWhHEU&t=216&q=6&slack=1)</small>
+
+**7. Darius Garland — "it was like the right decision for both both parties" — Darius Garland on the mutual decision to part ways with Cleveland** [03:51](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=231s)
+
+Darius Garland: "It was tough at the time, made it a lot easier because we was already in LA, so I didn't really have to do too much. But other than that, I mean I think it was it was like the right decision for both both parties. I think it was time just to go our separate ways and try something new and me and **Kobe**, we both came in agreement with that and that was that. But like I said, I'm super happy with the situation."
+
+[https://www.youtube.com/watch?v=SKWKJIWhHEU&t=231s](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=231s)
+
+<small>[Clip it](presserclips://clip?v=SKWKJIWhHEU&t=231&q=7) · [Send to Slack](presserclips://clip?v=SKWKJIWhHEU&t=231&q=7&slack=1)</small>
+
+**8. Darius Garland — "the pains that we was going through, I was kind of in and out the lineup" — Darius Garland explains why it was the right time to leave** [04:37](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=277s)
+
+Darius Garland: "The pains that we was going through, I was kind of in and out the lineup at the time. They wanted to go a different direction and go older a little bit and that's what they did. I wanted to do something different, had the ball in my hand a lot more, have a team of my own, and just try to experience that."
+
+[https://www.youtube.com/watch?v=SKWKJIWhHEU&t=277s](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=277s)
+
+<small>[Clip it](presserclips://clip?v=SKWKJIWhHEU&t=277&q=8) · [Send to Slack](presserclips://clip?v=SKWKJIWhHEU&t=277&q=8&slack=1)</small>
+
+**9. Darius Garland — "seeing it from like a different jersey, it was cool to experience" — Darius Garland on playing against former teammates** [05:12](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=312s)
+
+Darius Garland: "Seeing it from like a different jersey, it was cool to experience. It was competitive out there though. I was talking they was talking so it was fun. Never get to experience that so I mean it was super cool just just having that battle with everybody, it was good."
+
+[https://www.youtube.com/watch?v=SKWKJIWhHEU&t=312s](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=312s)
+
+<small>[Clip it](presserclips://clip?v=SKWKJIWhHEU&t=312&q=9) · [Send to Slack](presserclips://clip?v=SKWKJIWhHEU&t=312&q=9&slack=1)</small>
+
+**10. Darius Garland — "you give your all to an organization and kind of feels like they kind of gave up" — Darius Garland reflects on the difficulty of being traded** [05:32](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=332s)
+
+Darius Garland: "Not good, but it's the business. Had to deal with it, got to live with it, and try to make this the best situation possible. Obviously we haven't been winning games, but there's good here and there's good people here and we're trying to make the most of it and just doing the best I can to to help us try to win games night in and night out and you know, try to keep pushing forward. I mean you give your all to an organization and kind of feels like they kind of gave up on you and gave up on the team that you were like building something with after, you know, three good years of continuing to level up in the playoffs. So, it just kind of sucks, but again, it's the business and can't do anything about it now."
+
+[https://www.youtube.com/watch?v=SKWKJIWhHEU&t=332s](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=332s)
+
+<small>[Clip it](presserclips://clip?v=SKWKJIWhHEU&t=332&q=10) · [Send to Slack](presserclips://clip?v=SKWKJIWhHEU&t=332&q=10&slack=1)</small>
+
+**11. Darius Garland — "he makes me better I make him better so it's my little brother" — Darius Garland on his relationship with Tyronn Lue** [06:34](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=394s)
+
+Darius Garland: "It's awesome. Love that dude to death. It's good to be back with him. He makes me better I make him better so it's my little brother. Just trying to take care of him, trying to make each other better and and trying to make this team better as much as we can and it's good to be back with **TG**."
+
+[https://www.youtube.com/watch?v=SKWKJIWhHEU&t=394s](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=394s)
+
+<small>[Clip it](presserclips://clip?v=SKWKJIWhHEU&t=394&q=11) · [Send to Slack](presserclips://clip?v=SKWKJIWhHEU&t=394&q=11&slack=1)</small>
+
+**12. Darius Garland — "he started out from day one and the team wasn't good and when he left they were very good" — Darius Garland reflects on his legacy in Cleveland** [06:54](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=414s)
+
+Darius Garland: "He started out from day one and the team wasn't good and when he left they were very good. So that doesn't go without saying of what he did daily every day to build that up to go through the bad to get to the good. That's not as easy as it looks and not as easy as as it sounds. He worked the tail off, he fought every single day, he showed up, continued to show up, did everything he could for this city and for this team and it was nice for him to get rewarded by that."
+
+[https://www.youtube.com/watch?v=SKWKJIWhHEU&t=414s](https://www.youtube.com/watch?v=SKWKJIWhHEU&t=414s)
+
+<small>[Clip it](presserclips://clip?v=SKWKJIWhHEU&t=414&q=12) · [Send to Slack](presserclips://clip?v=SKWKJIWhHEU&t=414&q=12&slack=1)</small>
 
 ---
 
@@ -480,63 +604,63 @@ Source: [https://www.youtube.com/watch?v=usqPaGscYv8](https://www.youtube.com/wa
 
 _Speakers identified: Jamahl Mosley_
 
-**1. Jamahl Mosley — "the 23 transition points by them that really kills you" — Jamahl Mosley on the team's defensive transition struggles** [00:11](https://www.youtube.com/watch?v=usqPaGscYv8&t=11s)
+**1. Jamahl Mosley — "called a timeout and talked about learning from the lessons in Detroit" — Jamahl Mosley on learning from the loss in Detroit** [00:10](https://www.youtube.com/watch?v=usqPaGscYv8&t=10s)
 
-Jamahl Mosley: "I called the timeout and talked about learning from the lessons in Detroit. There was a lull part of the game, we turned it over, didn't get back a couple times. It's the 23 transition points by them that really kills you, understanding that they're going to just get it and launch it. So we either got to crash the glass or sprint back to close those gaps up."
+Jamahl Mosley: "I called a timeout and talked about learning from the lessons in Detroit. There was a lull part of the game, we turned it over, didn't get back a couple times. It's the 23 transition points by them that really kills you, understanding that they're going to just get it and launch it. So we either got to crash the glass or sprint back to close those gaps up."
 
-[https://www.youtube.com/watch?v=usqPaGscYv8&t=11s](https://www.youtube.com/watch?v=usqPaGscYv8&t=11s)
+[https://www.youtube.com/watch?v=usqPaGscYv8&t=10s](https://www.youtube.com/watch?v=usqPaGscYv8&t=10s)
 
-<small>[Clip it](presserclips://clip?v=usqPaGscYv8&t=11&q=1) · [Send to Slack](presserclips://clip?v=usqPaGscYv8&t=11&q=1&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=usqPaGscYv8&t=10&q=1) · [Send to Slack](presserclips://clip?v=usqPaGscYv8&t=10&q=1&slack=1)</small>
 
-**2. Jamahl Mosley — "his defensive aggressiveness. That's what I really like the most" — Jamahl Mosley on Benedict Mathurin's defensive aggression** [00:40](https://www.youtube.com/watch?v=usqPaGscYv8&t=40s)
+**2. Jamahl Mosley — "his defensive aggressiveness. That's what I really like the most like how physical he was with Luka" — Jamahl Mosley praises Benedict Mathurin's defensive aggression against Luka Doncic** [00:40](https://www.youtube.com/watch?v=usqPaGscYv8&t=40s)
 
-Jamahl Mosley: "His defensive aggressiveness. That's what I really like the most, how physical he was with Luka. I thought he got into the basketball, turned him a couple times, and then getting downhill, attacking the basket, all those things were very good for him. But just his ability to sit down and guard as much as he was doing, that was great to see with the energy and effort that he put forth."
+Jamahl Mosley: "His defensive aggressiveness. That's what I really like the most like how physical he was with Luka. I thought he got into the basketball, turned him a couple times, and then getting downhill, attacking the basket, all those things were very good for him. But just his ability to sit down and guard as much as he was doing, that was great to see with the energy and effort that he put forth."
 
 [https://www.youtube.com/watch?v=usqPaGscYv8&t=40s](https://www.youtube.com/watch?v=usqPaGscYv8&t=40s)
 
 <small>[Clip it](presserclips://clip?v=usqPaGscYv8&t=40&q=2) · [Send to Slack](presserclips://clip?v=usqPaGscYv8&t=40&q=2&slack=1)</small>
 
-**3. Jamahl Mosley — "He plays with that fire, that passion, I thought that was good for us" — Jamahl Mosley on D.Q.'s performance and role** [01:06](https://www.youtube.com/watch?v=usqPaGscYv8&t=66s)
+**3. Jamahl Mosley — "He plays with that fire, that passion. I thought that was good for us" — Jamahl Mosley evaluates D.Q.'s playmaking and defensive impact** [01:06](https://www.youtube.com/watch?v=usqPaGscYv8&t=66s)
 
-Jamahl Mosley: "I thought **D.Q.** was very good. Playmaking, getting downhill, attacking the basket. He plays with that fire, that passion, I thought that was good for us. We used him as a hub a ton. There's times he's coming across as the low man, blocked a couple shots. I thought that was good for him to be able to get those minutes and be able to produce the way that he did."
+Jamahl Mosley: "I thought **D.Q.** was very good. Playmaking, getting downhill, attacking the basket. He plays with that fire, that passion. I thought that was good for us. We used him as a hub a ton. There's times he's coming across as the low man, blocked a couple shots. I thought that was good for him to be able to get those minutes and be able to produce the way that he did."
 
 [https://www.youtube.com/watch?v=usqPaGscYv8&t=66s](https://www.youtube.com/watch?v=usqPaGscYv8&t=66s)
 
 <small>[Clip it](presserclips://clip?v=usqPaGscYv8&t=66&q=3) · [Send to Slack](presserclips://clip?v=usqPaGscYv8&t=66&q=3&slack=1)</small>
 
-**4. Jamahl Mosley — "everything is on board right now to figure out exactly what is the best lineup" — Jamahl Mosley on evaluating the best rotation** [01:32](https://www.youtube.com/watch?v=usqPaGscYv8&t=92s)
+**4. Jamahl Mosley — "everything is on board right now to figure out exactly what is the best lineup" — Jamahl Mosley on finding the best rotation during a losing streak** [01:32](https://www.youtube.com/watch?v=usqPaGscYv8&t=92s)
 
-Jamahl Mosley: "I think it's something we're going to continue to look at. Losing 10 in a row, everything is on board right now to figure out exactly what is the best lineup, the best rotation. The guys are going to play the hardest, that want to get out there and scrap night in and night out, are going to be on the floor."
+Jamahl Mosley: "I think it's something we're going to continue to look at. Losing ten in a row, everything is on board right now to figure out exactly what is the best lineup, the best rotation. The guys are going to play the hardest, that want to get out there and scrap night in and night out, are going to be on the floor."
 
 [https://www.youtube.com/watch?v=usqPaGscYv8&t=92s](https://www.youtube.com/watch?v=usqPaGscYv8&t=92s)
 
 <small>[Clip it](presserclips://clip?v=usqPaGscYv8&t=92&q=4) · [Send to Slack](presserclips://clip?v=usqPaGscYv8&t=92&q=4&slack=1)</small>
 
-**5. Jamahl Mosley — "I'm going to go back and look at the film and see where we turned them down" — Jamahl Mosley on addressing the team's three-point shooting** [01:53](https://www.youtube.com/watch?v=usqPaGscYv8&t=113s)
+**5. Jamahl Mosley — "I'm going to go back and look at the film and see where we turned them down" — Jamahl Mosley on the team's struggles with three-point shooting** [01:53](https://www.youtube.com/watch?v=usqPaGscYv8&t=113s)
 
-Jamahl Mosley: "I'm going to go back and look at the film and see where we turned them down. I think that's a big key. We had a few sprays where we end up getting to it and then didn't put the ball, just didn't put it up. We got to trust ourselves enough that when that ball hits your hands and you're ready to go, let it fly."
+Jamahl Mosley: "I'm going to go back and look at the film and see where we turned them down. I think that's a big key. We had a few sprays where we end up getting to it and then didn't put the ball just didn't put it up. We got to trust ourselves enough that when that ball hits your hands and you're ready to go, let it fly."
 
 [https://www.youtube.com/watch?v=usqPaGscYv8&t=113s](https://www.youtube.com/watch?v=usqPaGscYv8&t=113s)
 
 <small>[Clip it](presserclips://clip?v=usqPaGscYv8&t=113&q=5) · [Send to Slack](presserclips://clip?v=usqPaGscYv8&t=113&q=5&slack=1)</small>
 
-**6. Jamahl Mosley — "I thought they did a lot of good things down the stretch" — Jamahl Mosley on Jeremiah and D.Q. in clutch minutes** [02:24](https://www.youtube.com/watch?v=usqPaGscYv8&t=144s)
+**6. Jamahl Mosley — "I thought they did a lot of good things down the stretch" — Jamahl Mosley on Jeremiah and D.Q.'s growth in clutch minutes** [02:24](https://www.youtube.com/watch?v=usqPaGscYv8&t=144s)
 
-Jamahl Mosley: "I thought they were good. I thought they did a lot of good things down the stretch and I think that's the experience that they're going to continue to grow with and learn from. That's what we're going to ask them to do in moments. So just getting that experience and coming up short is not what we're trying to do, but learning and growing from each one of these moments is what we're going to have to keep doing."
+Jamahl Mosley: "I thought they were good. I thought they did a lot of good things down the stretch and I think that's the experience that they're going to continue to grow with and learn from. Getting that experience and coming up short is not what we're trying to do, but learning and growing from each one of these moments is what we're going to have to keep doing."
 
 [https://www.youtube.com/watch?v=usqPaGscYv8&t=144s](https://www.youtube.com/watch?v=usqPaGscYv8&t=144s)
 
 <small>[Clip it](presserclips://clip?v=usqPaGscYv8&t=144&q=6) · [Send to Slack](presserclips://clip?v=usqPaGscYv8&t=144&q=6&slack=1)</small>
 
-**7. Jamahl Mosley — "He was aggressive early. I do know that we talked about getting guys involved" — Jamahl Mosley on Jeremiah's aggressive play** [02:49](https://www.youtube.com/watch?v=usqPaGscYv8&t=169s)
+**7. Jamahl Mosley — "He was aggressive early. I do know that we talked about getting guys involved" — Jamahl Mosley on Jeremiah's aggressive play against the Lakers** [02:49](https://www.youtube.com/watch?v=usqPaGscYv8&t=169s)
 
-Jamahl Mosley: "He was aggressive early. I do know that we talked about getting guys involved. The thing about the Lakers, they're switching their zone. They had us stalling out too many times, but our ability to get downhill and then finding the open man. He was trying to be aggressive, his speed, his quickness was allowing him to get down there. We got to continue to find the pockets so he can spray so guys will step into their shots."
+Jamahl Mosley: "He was aggressive early. I do know that we talked about getting guys involved and the thing about the Lakers, they're switching their zone. They had us stalling out too many times, but our ability to get downhill and then finding the open man. He was trying to be aggressive, his speed, his quickness was allowing him to get down there."
 
 [https://www.youtube.com/watch?v=usqPaGscYv8&t=169s](https://www.youtube.com/watch?v=usqPaGscYv8&t=169s)
 
 <small>[Clip it](presserclips://clip?v=usqPaGscYv8&t=169&q=7) · [Send to Slack](presserclips://clip?v=usqPaGscYv8&t=169&q=7&slack=1)</small>
 
-**8. Jamahl Mosley — "we have to continue to fight. We have to continue to improve to get better" — Jamahl Mosley on maintaining team morale** [03:21](https://www.youtube.com/watch?v=usqPaGscYv8&t=201s)
+**8. Jamahl Mosley — "we have to continue to fight. We have to continue to improve to get better" — Jamahl Mosley on maintaining team morale after a difficult December** [03:21](https://www.youtube.com/watch?v=usqPaGscYv8&t=201s)
 
 Jamahl Mosley: "It's a very rough month. No one likes this streak, no one likes losing. There's things that you just tell them, we have to continue to fight. We have to continue to improve to get better, to find a way to get over this hump. We'll say that as long as we need to, but we got to dig deep in order to find a way to get a win because no one's going to hand it to you."
 
@@ -544,13 +668,13 @@ Jamahl Mosley: "It's a very rough month. No one likes this streak, no one likes 
 
 <small>[Clip it](presserclips://clip?v=usqPaGscYv8&t=201&q=8) · [Send to Slack](presserclips://clip?v=usqPaGscYv8&t=201&q=8&slack=1)</small>
 
-**9. Jamahl Mosley — "Our fans deserve that. That's what they come out for, they support us no matter what" — Jamahl Mosley on the importance of winning at home** [03:48](https://www.youtube.com/watch?v=usqPaGscYv8&t=228s)
+**9. Jamahl Mosley — "Our fans deserve that. That's what they come out for, they support us no matter what" — Jamahl Mosley on the importance of winning at home for the fans** [03:45](https://www.youtube.com/watch?v=usqPaGscYv8&t=225s)
 
-Jamahl Mosley: "Our fans deserve that. That's what they come out for, they support us no matter what, and that's what they deserve. We got to come out here and fight tooth and nail, scrap, get it out the mud, however we need to do it, whatever it looks like, to go find a way to get one down the stretch on this home stretch."
+Jamahl Mosley: "Our fans deserve that. That's what they come out for, they support us no matter what, and that's what they deserve. And so we got to come out here and fight tooth and nail, scrap, get it out the mud, however we need to do it, whatever it looks like, to go find a way to get one during this home stretch."
 
-[https://www.youtube.com/watch?v=usqPaGscYv8&t=228s](https://www.youtube.com/watch?v=usqPaGscYv8&t=228s)
+[https://www.youtube.com/watch?v=usqPaGscYv8&t=225s](https://www.youtube.com/watch?v=usqPaGscYv8&t=225s)
 
-<small>[Clip it](presserclips://clip?v=usqPaGscYv8&t=228&q=9) · [Send to Slack](presserclips://clip?v=usqPaGscYv8&t=228&q=9&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=usqPaGscYv8&t=225&q=9) · [Send to Slack](presserclips://clip?v=usqPaGscYv8&t=225&q=9&slack=1)</small>
 
 ---
 

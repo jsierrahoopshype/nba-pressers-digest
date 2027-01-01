@@ -1,0 +1,394 @@
+{
+  "video_title": "Postgame Interviews | Dec. 31, 2026 | LA Clippers",
+  "speakers_seen": [
+    "Tyronn Lue",
+    "Darius Garland"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:04",
+      "summary_phrase": "Tyronn Lue praises Darius Garland's impact in his return game",
+      "names_mentioned": [
+        "Darius Garland"
+      ],
+      "excerpt": "his pace and his pop really gives some energy and some life offensively",
+      "quote": "Just his pace, I thought ability to get into the paint, make plays for his teammates before himself, but I thought just his pace and his pop really gives some energy and some life offensively.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 17,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tyronn Lue says Darius Garland brought immediate energy in his return to the floor, noting that his pace and pop gave the team life offensively.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "LAC",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue discusses the impact of Darius Garland's offensive performance in his return game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:22",
+      "summary_phrase": "Tyronn Lue identifies defensive lapses as the cause of the loss",
+      "names_mentioned": [],
+      "excerpt": "they just attacked whatever matchup they wanted and got whatever they wanted and we couldn't stop them",
+      "quote": "Transition defense, then I just thought individual defense. They just attacked whatever matchup they wanted and got whatever they wanted and we couldn't stop them. Put up the resistance to take the challenge one-on-one, we didn't do that.",
+      "text_blocks": [],
+      "start_seconds": 22,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Tyronn Lue was critical of his team's defensive effort tonight, saying they failed to put up resistance and allowed the opponent to get whatever they wanted.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue identifies defensive lapses as the primary reason for the team's loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:44",
+      "summary_phrase": "Tyronn Lue discusses Darius Garland's physical progression and role",
+      "names_mentioned": [
+        "Darius Garland"
+      ],
+      "excerpt": "just tell him just practice on finishing his roles if they switch you can't post up",
+      "quote": "He got tired early, I think in that first half, but as the game went along, he got better. Just tell him just practice on finishing his roles if they switch, you can't post up at the free throw line, wait till the ball swings around then duck in, which he did a good job of. I just thought like you said, his energy, ability to catch lobs around the rim, offensive rebound, block shots, that's who he has to be, and I thought tonight he did a better job with that.",
+      "text_blocks": [],
+      "start_seconds": 44,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tyronn Lue on Darius Garland's role: he needs to focus on finishing his rolls, catching lobs, and crashing the glass to be the player this team needs.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "LAC",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue evaluates the physical progression and on-court role of Darius Garland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darius Garland",
+      "timestamp": "01:13",
+      "summary_phrase": "Darius Garland reflects on his return to Cleveland and the community",
+      "names_mentioned": [],
+      "excerpt": "just the connections I built outside of basketball really, just around the neighborhood, the community",
+      "quote": "Just the connections I built outside of basketball really, just around the neighborhood, the community. I think that's probably the coolest thing about Cleveland, that super close-knit people. Community is just always really big in my family, so it was cool just being out there with them and building a relationship with them.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Darius Garland reflects on his time in Cleveland, saying the connections he built with the community outside of basketball were the coolest part of his experience there.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Darius Garland reflects on his personal connections and experiences within the Cleveland community.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darius Garland",
+      "timestamp": "02:24",
+      "summary_phrase": "Darius Garland on the impact of his early career in Cleveland",
+      "names_mentioned": [],
+      "excerpt": "it's super cool that people even think of me like that",
+      "quote": "It's super cool that people even think of me like that. Really wasn't, I didn't expect that to happen to be honest with you, but especially getting drafted at 19, didn't expect that to happen at all. But looking back, it's super cool just all the memories that we have and really from bottom to just keep climbing every year, that was super cool for me and even the teammates that I had, just going through that growing pain and from losing just to winning, getting to playoff appearances, it's always fun just having that in the back of my mind every time I come here now.",
+      "text_blocks": [],
+      "start_seconds": 144,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Darius Garland says he never expected the growth he experienced in Cleveland, from being drafted at 19 to climbing the ranks and reaching the playoffs.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Darius Garland discusses his growth and memories from his early career years in Cleveland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Darius Garland",
+      "timestamp": "03:36",
+      "summary_phrase": "Darius Garland admits he wanted to win a championship in Cleveland",
+      "names_mentioned": [],
+      "excerpt": "win a chip and that's the only thing",
+      "quote": "Win a chip and that's the only thing, but other than that, I'm super happy about the time that I had here.",
+      "text_blocks": [],
+      "start_seconds": 216,
+      "end_seconds": 224,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Darius Garland admits his one regret from his time in Cleveland: I wanted to win a chip.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Darius Garland admits that his primary goal while playing for Cleveland was to win a championship.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Darius Garland",
+      "timestamp": "03:51",
+      "summary_phrase": "Darius Garland on the mutual decision to part ways with Cleveland",
+      "names_mentioned": [
+        "Kobe"
+      ],
+      "excerpt": "it was like the right decision for both both parties",
+      "quote": "It was tough at the time, made it a lot easier because we was already in LA, so I didn't really have to do too much. But other than that, I mean I think it was it was like the right decision for both both parties. I think it was time just to go our separate ways and try something new and me and Kobe, we both came in agreement with that and that was that. But like I said, I'm super happy with the situation.",
+      "text_blocks": [],
+      "start_seconds": 231,
+      "end_seconds": 264,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Darius Garland says the decision to leave Cleveland was mutual, noting it was time for both parties to go their separate ways and try something new.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Koby Altman"
+        ],
+        "teams": [
+          "CLE",
+          "LAC"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Darius Garland discusses the mutual agreement between him and Koby Altman to part ways.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Darius Garland",
+      "timestamp": "04:37",
+      "summary_phrase": "Darius Garland explains why it was the right time to leave",
+      "names_mentioned": [],
+      "excerpt": "the pains that we was going through, I was kind of in and out the lineup",
+      "quote": "The pains that we was going through, I was kind of in and out the lineup at the time. They wanted to go a different direction and go older a little bit and that's what they did. I wanted to do something different, had the ball in my hand a lot more, have a team of my own, and just try to experience that.",
+      "text_blocks": [],
+      "start_seconds": 277,
+      "end_seconds": 302,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Darius Garland explains his departure from Cleveland: The team wanted to go older, and I wanted to have the ball in my hand more and have a team of my own.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "LAC"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Darius Garland explains the reasoning behind his departure from Cleveland and his desire for a new role.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Darius Garland",
+      "timestamp": "05:12",
+      "summary_phrase": "Darius Garland on playing against former teammates",
+      "names_mentioned": [
+        "Donovan",
+        "Devin"
+      ],
+      "excerpt": "seeing it from like a different jersey, it was cool to experience",
+      "quote": "Seeing it from like a different jersey, it was cool to experience. It was competitive out there though. I was talking they was talking so it was fun. Never get to experience that so I mean it was super cool just just having that battle with everybody, it was good.",
+      "text_blocks": [],
+      "start_seconds": 312,
+      "end_seconds": 331,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Darius Garland on playing against his former teammates: It was competitive out there. I was talking, they were talking, so it was fun.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darius Garland describes the experience of playing against his former Cleveland teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Darius Garland",
+      "timestamp": "05:32",
+      "summary_phrase": "Darius Garland reflects on the difficulty of being traded",
+      "names_mentioned": [],
+      "excerpt": "you give your all to an organization and kind of feels like they kind of gave up",
+      "quote": "Not good, but it's the business. Had to deal with it, got to live with it, and try to make this the best situation possible. Obviously we haven't been winning games, but there's good here and there's good people here and we're trying to make the most of it and just doing the best I can to to help us try to win games night in and night out and you know, try to keep pushing forward. I mean you give your all to an organization and kind of feels like they kind of gave up on you and gave up on the team that you were like building something with after, you know, three good years of continuing to level up in the playoffs. So, it just kind of sucks, but again, it's the business and can't do anything about it now.",
+      "text_blocks": [],
+      "start_seconds": 332,
+      "end_seconds": 387,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 9,
+      "social_post": "Darius Garland on being traded from Cleveland: You give your all to an organization and it feels like they gave up on you after three years of leveling up. It just kind of sucks.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "LAC"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Darius Garland reflects on the emotional difficulty of being traded after building a team in Cleveland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Darius Garland",
+      "timestamp": "06:34",
+      "summary_phrase": "Darius Garland on his relationship with Tyronn Lue",
+      "names_mentioned": [
+        "Darius",
+        "TG"
+      ],
+      "excerpt": "he makes me better I make him better so it's my little brother",
+      "quote": "It's awesome. Love that dude to death. It's good to be back with him. He makes me better I make him better so it's my little brother. Just trying to take care of him, trying to make each other better and and trying to make this team better as much as we can and it's good to be back with TG.",
+      "text_blocks": [],
+      "start_seconds": 394,
+      "end_seconds": 417,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Darius Garland on reuniting with Tyronn Lue: Love that dude to death. It is good to be back with TG.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyronn Lue"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Darius Garland discusses his positive relationship with head coach Tyronn Lue.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Darius Garland",
+      "timestamp": "06:54",
+      "summary_phrase": "Darius Garland reflects on his legacy in Cleveland",
+      "names_mentioned": [
+        "Darius"
+      ],
+      "excerpt": "he started out from day one and the team wasn't good and when he left they were very good",
+      "quote": "He started out from day one and the team wasn't good and when he left they were very good. So that doesn't go without saying of what he did daily every day to build that up to go through the bad to get to the good. That's not as easy as it looks and not as easy as as it sounds. He worked the tail off, he fought every single day, he showed up, continued to show up, did everything he could for this city and for this team and it was nice for him to get rewarded by that.",
+      "text_blocks": [],
+      "start_seconds": 414,
+      "end_seconds": 452,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Darius Garland praises the work ethic of his former teammates in Cleveland, noting that building a winning culture from the ground up is not as easy as it looks.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Darius Garland reflects on the legacy and hard work of a former teammate in Cleveland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "SKWKJIWhHEU",
+  "url": "https://www.youtube.com/watch?v=SKWKJIWhHEU",
+  "channel_team": "LA Clippers",
+  "published": "2027-01-01T02:21:49Z",
+  "duration_seconds": 472,
+  "processed_at": "2027-01-01T04:52:44Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}

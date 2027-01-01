@@ -2812,18 +2812,18 @@
   },
   "JgQtF8JIUW4": {
    "channel": "New Orleans Pelicans",
-   "clip_count": 5,
+   "clip_count": 6,
    "content_type": "presser",
    "date": "2027-01-01",
    "is_one_off": false,
-   "queued_at": "2027-01-01T04:28:13Z",
+   "queued_at": "2027-01-01T04:52:46Z",
    "run_id": "2027-01-01-overnight",
    "run_slot": "overnight",
    "single_speaker": false,
    "slot_date": "2027-01-01",
    "speaker": "Jamahl Mosley",
    "title": "LIVE: Pelicans vs. Lakers Postgame Interviews 12/31/2026",
-   "top_quote": "I called the timeout and talked about learning from the lessons in Detroit. There was a low part of the game, we turned it over, didn't get back a couple times. It's the 23 transition points by them that that really kills you. Understanding that they're going to just get it and launch it, so we either got to crash the glass or sprint back to close those gaps up.",
+   "top_quote": "I called the timeout and talked about learning from the lessons in Detroit. There was a low part of the game, we turned it over, didn't get back a couple times. It's the 23 transition points by them that that really kills you. Understanding that they are going to just get it and launch it, so we either got to crash the glass or sprint back to close those gaps up.",
    "video_id": "JgQtF8JIUW4"
   },
   "MDBInUdYXIs": {
@@ -2857,6 +2857,22 @@
    "title": "LIVE: Pelicans vs. Lakers Pregame w/ Jamahl Mosley 12/31/2026",
    "top_quote": "A lot of those guys are going to be game-time decisions. Zion will be out, the other guys are going through their game slots to see how they feel going through those and then see if they can go tonight.",
    "video_id": "Nbn7hJV5MSQ"
+  },
+  "SKWKJIWhHEU": {
+   "channel": "LA Clippers",
+   "clip_count": 12,
+   "content_type": "presser",
+   "date": "2027-01-01",
+   "is_one_off": false,
+   "queued_at": "2027-01-01T04:52:46Z",
+   "run_id": "2027-01-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2027-01-01",
+   "speaker": "Tyronn Lue",
+   "title": "Postgame Interviews | Dec. 31, 2026 | LA Clippers",
+   "top_quote": "Just his pace, I thought ability to get into the paint, make plays for his teammates before himself, but I thought just his pace and his pop really gives some energy and some life offensively.",
+   "video_id": "SKWKJIWhHEU"
   },
   "VN77Nv_HRtk": {
    "channel": "Denver Nuggets",
@@ -2976,14 +2992,14 @@
    "content_type": "presser",
    "date": "2027-01-01",
    "is_one_off": false,
-   "queued_at": "2027-01-01T04:28:13Z",
+   "queued_at": "2027-01-01T04:52:46Z",
    "run_id": "2027-01-01-overnight",
    "run_slot": "overnight",
    "single_speaker": true,
    "slot_date": "2027-01-01",
    "speaker": "Jamahl Mosley",
    "title": "Jamahl Mosley | Pelicans vs. Lakers Postgame Interview 12/31/26",
-   "top_quote": "I called the timeout and talked about learning from the lessons in Detroit. There was a lull part of the game, we turned it over, didn't get back a couple times. It's the 23 transition points by them that really kills you, understanding that they're going to just get it and launch it. So we either got to crash the glass or sprint back to close those gaps up.",
+   "top_quote": "I called a timeout and talked about learning from the lessons in Detroit. There was a lull part of the game, we turned it over, didn't get back a couple times. It's the 23 transition points by them that really kills you, understanding that they're going to just get it and launch it. So we either got to crash the glass or sprint back to close those gaps up.",
    "video_id": "usqPaGscYv8"
   },
   "wB7EAF6ruXI": {
