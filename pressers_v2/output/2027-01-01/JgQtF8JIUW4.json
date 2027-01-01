@@ -1,0 +1,204 @@
+{
+  "video_title": "LIVE: Pelicans vs. Lakers Postgame Interviews 12/31/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "11:41",
+      "summary_phrase": "Jamahl Mosley on the team's defensive transition struggles",
+      "names_mentioned": [],
+      "excerpt": "it's the 23 transition points by them that that really kills you",
+      "quote": "I called the timeout and talked about learning from the lessons in Detroit. There was a low part of the game, we turned it over, didn't get back a couple times. It's the 23 transition points by them that that really kills you. Understanding that they're going to just get it and launch it, so we either got to crash the glass or sprint back to close those gaps up.",
+      "text_blocks": [],
+      "start_seconds": 701,
+      "end_seconds": 728,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the 23 transition points allowed against the Lakers were the difference in the game. He emphasized that the team must either crash the glass or sprint back to close gaps against fast-paced opponents.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley discusses the team's defensive transition issues and high turnover rate against the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "usqPaGscYv8",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "12:11",
+      "summary_phrase": "Jamahl Mosley praises Benedict Mathurin's defensive aggression",
+      "names_mentioned": [
+        "Benedict Mathurin",
+        "Luka Doncic"
+      ],
+      "excerpt": "his defensive aggressiveness, that's what I really like the most",
+      "quote": "His defensive aggressiveness, that's what I really like the most. How physical he was with Luka. I thought he got into the basketball, turned him a couple times, and getting downhill, attacking the basket, all those things were very good for him. But just his ability to sit down and guard as much as he was doing was great to see with the energy and effort that he put forth.",
+      "text_blocks": [],
+      "start_seconds": 731,
+      "end_seconds": 758,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jamahl Mosley praised Benedict Mathurin for his defensive effort against Luka Doncic. Mosley highlighted Mathurins ability to sit down and guard with energy as a major positive for the team.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Benedict Mathurin",
+          "Luka Doncic"
+        ],
+        "teams": [
+          "NOP",
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Jamahl Mosley praises Benedict Mathurin for his defensive effort and physicality while guarding Luka Doncic.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "usqPaGscYv8",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "12:37",
+      "summary_phrase": "Jamahl Mosley evaluates Jalen Queen's performance",
+      "names_mentioned": [
+        "Jalen Queen"
+      ],
+      "excerpt": "he plays with that fire, that passion, I thought that was good for us",
+      "quote": "I thought Jalen Queen was very good. Playmaking, getting downhill, attacking the basket. He plays with that fire, that passion, I thought that was good for us. We used him as a hub a ton. There were times he's coming across as the low man, blocked a couple shots. I thought that was good for him to be able to get those minutes and be able to produce the way that he did.",
+      "text_blocks": [],
+      "start_seconds": 757,
+      "end_seconds": 785,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley liked what he saw from Jalen Queen tonight, noting his playmaking and defensive presence. Mosley said they used Queen as a hub and were pleased with his ability to produce when given the minutes.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Queen"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Jamahl Mosley evaluates Jalen Queen's performance, highlighting his playmaking and defensive contributions during the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "usqPaGscYv8",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "13:23",
+      "summary_phrase": "Jamahl Mosley on the team's missed three-point opportunities",
+      "names_mentioned": [],
+      "excerpt": "I'm going to go back and look at the film and see where we turned them down",
+      "quote": "That's the interesting part. I'm going to go back and look at the film and see where we turned them down. I think that's a big key. I think we had a few sprays where we end up getting to it and then didn't put the ball just didn't put it up. And I think we got to trust ourselves enough that when that ball hits your hands and you're ready to go, let it fly.",
+      "text_blocks": [],
+      "start_seconds": 803,
+      "end_seconds": 832,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the team needs to trust their shot more. He noted that there were several instances where players turned down open looks and said they need to let it fly when the ball hits their hands.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley addresses the team's hesitation to shoot open three-pointers during the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "usqPaGscYv8",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "14:19",
+      "summary_phrase": "Jamahl Mosley on Jeremiah's aggressive play against the Lakers",
+      "names_mentioned": [
+        "Jeremiah"
+      ],
+      "excerpt": "he was aggressive early, his speed, his quickness was allowing him to get down there",
+      "quote": "He was aggressive early. I do know that we talked about getting guys involved and the thing about the Lakers, they're switching their zone. They had us stalling out too many times, but our ability to get downhill and then find the open man. But he was trying to be aggressive, his speed, his quickness was allowing him to get down there. And then the other side of is that we got to continue to find the pockets so he can spray so guys will step into their shots.",
+      "text_blocks": [],
+      "start_seconds": 859,
+      "end_seconds": 893,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on the offensive struggles against the Lakers zone defense. He noted that while they were able to get downhill, the team needs to do a better job of finding the pockets to spray the ball out to shooters.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jeremiah"
+        ],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Jamahl Mosley discusses Jeremiah's aggressive play and the team's strategy against the Lakers' zone defense.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "usqPaGscYv8",
+        "rank": 7
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "JgQtF8JIUW4",
+  "url": "https://www.youtube.com/watch?v=JgQtF8JIUW4",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2027-01-01T04:04:10Z",
+  "duration_seconds": 964,
+  "processed_at": "2027-01-01T04:28:12Z",
+  "run_id": "2027-01-01-overnight",
+  "is_one_off": false
+}
