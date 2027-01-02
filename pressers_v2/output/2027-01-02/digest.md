@@ -22,7 +22,17 @@ Dusty May: "**Tari Eason** is going to play tonight. Yes, not just because we're
 
 From: [Dusty May on Cooper Flagg’s Dive and Dallas’ Guard Rotation \| Mavericks Pregame vs. Rockets](https://www.youtube.com/watch?v=_Q3Z2mbKEnQ) · *Dallas Mavericks*
 
-**3. Dylan Harper — "Kelden is the loudest guy in the room. If I was sitting here doing an interview, you'd probably hear his music." — Dylan Harper on missing the energy of Kelden and Dieran** [02:35](https://www.youtube.com/watch?v=tACeYgfxd4o&t=155s)
+**3. Jaylin Williams — "Having my brother back out there with us, sharing those opportunities, cheering, talking, doing things like that." — Jaylin Williams on the return of Luguentz Dort to the bench** [02:45](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=165s)
+
+Jaylin Williams: "It's fun. For me, I'm a terrible person to sit next to on the bench if you want to like lock in because I'm always like joking and saying stuff that I probably should not say, and Dort's also a person that's like that. Having somebody out there where I'm able to talk bad about people or say crazy things and do things like that with is always enjoyable. It's my brother, so having my brother back out there with us, sharing those opportunities, cheering, talking, doing things like that, you miss those things, and I'm just happy for him to get a step of what his normal life was back."
+
+[https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=165s](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=165s)
+
+From: [Shootaround Media Availability with Jaylin Williams \| January 2, 2027 \| OKC Thunder](https://www.youtube.com/watch?v=d2Tjs-KO_1Q) · *Oklahoma City Thunder*
+
+<small>[Clip it](presserclips://clip?v=d2Tjs-KO_1Q&t=165&q=5) · [Send to Slack](presserclips://clip?v=d2Tjs-KO_1Q&t=165&q=5&slack=1)</small>
+
+**4. Dylan Harper — "Kelden is the loudest guy in the room. If I was sitting here doing an interview, you'd probably hear his music." — Dylan Harper on missing the energy of Kelden and Dieran** [02:35](https://www.youtube.com/watch?v=tACeYgfxd4o&t=155s)
 
 Dylan Harper: "Definitely **Kelden**. He's the loudest guy in the room. If I was sitting here doing an interview, you'd probably hear his music and him just yelling. So we definitely miss that energy and vibe and we try to match it, but you kind of can't match that energy. And then with **Foch**, just his veteran presence on the court and off the court, he understands the NBA. He's been through the NBA, so for me personally, he's been someone who's guided me and helped me get to where I am now."
 
@@ -32,7 +42,7 @@ From: [Dylan Harper On Spurs Putting Depth on Display During Win Streak](https:/
 
 <small>[Clip it](presserclips://clip?v=tACeYgfxd4o&t=155&q=5) · [Send to Slack](presserclips://clip?v=tACeYgfxd4o&t=155&q=5&slack=1)</small>
 
-**4. Victor Wembanyama — "I appreciate the good questions." — Victor Wembanyama on his appreciation for thoughtful media questions** [06:19](https://www.youtube.com/watch?v=yPHDDHD9e58&t=379s)
+**5. Victor Wembanyama — "I appreciate the good questions." — Victor Wembanyama on his appreciation for thoughtful media questions** [06:19](https://www.youtube.com/watch?v=yPHDDHD9e58&t=379s)
 
 Victor Wembanyama: "I appreciate the good questions. I appreciate the interesting lists, the questions that are more profound. Sometimes I am just too tired and I just want to leave."
 
@@ -42,7 +52,7 @@ From: [Victor Wembanyama on Spurs Youth Seizing Every Opportunity During Win Str
 
 <small>[Clip it](presserclips://clip?v=yPHDDHD9e58&t=379&q=9) · [Send to Slack](presserclips://clip?v=yPHDDHD9e58&t=379&q=9&slack=1)</small>
 
-**5. Collin Murray-Boyles — "Me developing an offensive game, being able to get to the rim, being able to space out." — Murray-Boyles on developing his offensive game and spacing** [02:47](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=167s)
+**6. Collin Murray-Boyles — "Me developing an offensive game, being able to get to the rim, being able to space out." — Murray-Boyles on developing his offensive game and spacing** [02:47](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=167s)
 
 Collin Murray-Boyles: "Definitely, definitely being able to relieve pressure off of them. Me developing an offensive game, being able to get to the rim, being able to space out on the three-point line. Me playing more as a wing, especially when it is me, Scottie, and Kawhi, being able to be viable and user-friendly in that lineup. Just creating habits, obviously Coach has been putting in a lot of work with me, creating this regimen that we have going on, me being better on-ball and off-ball, me holding my spots and stuff like that. So, it is just a lot of work going into it, but I think when Scottie comes back, me being viable on that side and then relieving pressure off of him and Kawhi when he comes back is going to be very crucial."
 
@@ -52,7 +62,7 @@ From: [Collin Murray-Boyles \| Post Game vs Clippers \| January 01, 2027](https:
 
 <small>[Clip it](presserclips://clip?v=Yn7Vn2vCqqE&t=167&q=3) · [Send to Slack](presserclips://clip?v=Yn7Vn2vCqqE&t=167&q=3&slack=1)</small>
 
-**6. Wendell Carter Jr. — "he's also fitting into our system too while doing that, which is hard to do" — Wendell Carter Jr. on Kevin Porter Jr.'s impact and fit** [03:48](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=228s)
+**7. Wendell Carter Jr. — "he's also fitting into our system too while doing that, which is hard to do" — Wendell Carter Jr. on Kevin Porter Jr.'s impact and fit** [03:48](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=228s)
 
 Wendell Carter Jr.: "Man, I've always loved his game since he first got in the league. I've always been a fan of his game and you know, he's very free-spirited. He plays his game the way he plays it and you know, he's also fitting into our system too while doing that, which is hard to do. And you know, he's one of those guys, instant offense, a lot of intensity, a lot of attention to detail, very high IQ player, very crafty. So he's one of those guys you love to have on your team for sure."
 
@@ -62,7 +72,7 @@ From: [POSTGAME SOUND: ORLANDO MAGIC VS. DETROIT PISTONS \| COACH SWEENEY & WEND
 
 <small>[Clip it](presserclips://clip?v=aEzDRSoCRQI&t=228&q=5) · [Send to Slack](presserclips://clip?v=aEzDRSoCRQI&t=228&q=5&slack=1)</small>
 
-**7. Brady Manek — "I love life, I love living life, and I think it's so fun to kind of have" — Brady Manek on his off-court personality** [06:31](https://www.youtube.com/watch?v=rhpeosY-G78&t=391s)
+**8. Brady Manek — "I love life, I love living life, and I think it's so fun to kind of have" — Brady Manek on his off-court personality** [06:31](https://www.youtube.com/watch?v=rhpeosY-G78&t=391s)
 
 Brady Manek: "I love life, I love living life, and I think it's so fun to kind of have, I wouldn't really say two different identities, but it's kind of that competitor, competing, competing edge where it's, you have, when you're on the court, you're a whole different, you know, person. Off the court, I have that goofy side, excuse me."
 
@@ -72,7 +82,7 @@ From: [Postgame Interviews \| Jan. 1, 2027 \| LA Clippers](https://www.youtube.c
 
 <small>[Clip it](presserclips://clip?v=rhpeosY-G78&t=391&q=10) · [Send to Slack](presserclips://clip?v=rhpeosY-G78&t=391&q=10&slack=1)</small>
 
-**8. Ja'Kobi Walter — "His hands are just so active that you really always got to be on high alert" — Ja'Kobi Walter on the defensive impact of his teammate** [00:15](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=15s)
+**9. Ja'Kobi Walter — "His hands are just so active that you really always got to be on high alert" — Ja'Kobi Walter on the defensive impact of his teammate** [00:15](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=15s)
 
 Ja'Kobi Walter: "His hands are just so active that you really always got to be on high alert to get out in transition. He brings a lot of energy defensively. You know that you can ride the hip, get him to the basket, and he is always going to come clean it up. That is what he has been doing lately, and he really found that niche. He is really using every ability he has at a high level right now. It is insane."
 
@@ -82,7 +92,7 @@ From: [Ja'Kobi Walter \| Post Game vs Wizards \| January 1, 2027](https://www.yo
 
 <small>[Clip it](presserclips://clip?v=7lf7PJPDwZI&t=15&q=1) · [Send to Slack](presserclips://clip?v=7lf7PJPDwZI&t=15&q=1&slack=1)</small>
 
-**9. Kevin Huerter — "Offensively I feel like we've been pretty good in this homestand. Defensively I think we're putting together pretty good patches." — Kevin Huerter on the Pistons' improved offensive and defensive play** [00:04](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=4s)
+**10. Kevin Huerter — "Offensively I feel like we've been pretty good in this homestand. Defensively I think we're putting together pretty good patches." — Kevin Huerter on the Pistons' improved offensive and defensive play** [00:04](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=4s)
 
 Kevin Huerter: "Offensively I feel like we've been pretty good in this homestand. Defensively I think we're putting together pretty good patches throughout the game. I still think everyone in the locker room would tell you we think there's another level we can get to. Offensively we're playing for each other. You look at the shots every night, they're evenly distributed. We were talking about this the other day, how many teams in the league play that way, and right now it gets everyone going, clearly with two out, and that's how we got to play and we've been doing well at it."
 
@@ -92,7 +102,17 @@ From: [Post Game Press Conference l Kevin Huerter l Pistons vs. Orlando Magic I 
 
 <small>[Clip it](presserclips://clip?v=Br2ExpA4Srs&t=4&q=1) · [Send to Slack](presserclips://clip?v=Br2ExpA4Srs&t=4&q=1&slack=1)</small>
 
-**10. AJ Dybantsa — "You want somebody that's been in the game for 15 plus years who wanted a championship, who's" — AJ Dybantsa on Anthony Davis's impact as a veteran teammate** [13:31](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=811s)
+**11. Oso Ighodaro — "He coaches me extremely hard. I was say probably one of the hardest on the team." — Oso Ighodaro on his relationship with his coach and constructive criticism** [02:40](https://www.youtube.com/watch?v=UZeQVWMoJiw&t=160s)
+
+Oso Ighodaro: "He coaches me extremely hard. I was say probably one of the hardest on the team, but that's what I want. I want to be a great player in this league, and I know that I'm not playing to my standard and he's going to remind me of that. I know I can be a special player and I feel like I haven't shown that as consistently as I would have liked."
+
+[https://www.youtube.com/watch?v=UZeQVWMoJiw&t=160s](https://www.youtube.com/watch?v=UZeQVWMoJiw&t=160s)
+
+From: [Oso Ighodaro Shootaround Media Availability \| 1-2-27](https://www.youtube.com/watch?v=UZeQVWMoJiw) · *Phoenix Suns*
+
+<small>[Clip it](presserclips://clip?v=UZeQVWMoJiw&t=160&q=3) · [Send to Slack](presserclips://clip?v=UZeQVWMoJiw&t=160&q=3&slack=1)</small>
+
+**12. AJ Dybantsa — "You want somebody that's been in the game for 15 plus years who wanted a championship, who's" — AJ Dybantsa on Anthony Davis's impact as a veteran teammate** [13:31](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=811s)
 
 AJ Dybantsa: "You want somebody that's been in the game for 15 plus years who wanted a championship, who's top 75 all time. Like he was like the perfect vet for me, kind of taught me the ins and outs, taught me like a little routine that I'm going to keep probably throughout my whole NBA career. Taught me easy ways to score, easy way to get rebounds, like that's somebody you want."
 
@@ -102,7 +122,7 @@ From: [Media Availability: Coach Caporn, Trae Young, and AJ Dybantsa \| 1.1.27](
 
 <small>[Clip it](presserclips://clip?v=XqEVMZd6jDs&t=811&q=6) · [Send to Slack](presserclips://clip?v=XqEVMZd6jDs&t=811&q=6&slack=1)</small>
 
-**11. Santi Aldama — "I don't think I've been with a coach that's so methodical and tries to exploit every single action" — Santi Aldama on the coach's direct and methodical approach** [03:37](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=217s)
+**13. Santi Aldama — "I don't think I've been with a coach that's so methodical and tries to exploit every single action" — Santi Aldama on the coach's direct and methodical approach** [03:37](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=217s)
 
 Santi Aldama: "The way he goes about everything, he's just direct. He knows what he wants. He embraces whatever principles he wants to instill in us. He's like, 'Hey, this is what I want,' and we just kind of figure it out. That's why I think we're far away from our best version, because the more we learn the system, the more we're going to just exploit the other team. I don't think I've been with a coach that's so methodical and tries to exploit every single action. For us, it's just how can we put that to our advantage and kind of just do it every single time."
 
@@ -110,7 +130,7 @@ Santi Aldama: "The way he goes about everything, he's just direct. He knows what
 
 From: [Santi Aldama on Reading Houston’s Switches After 23 Points \| Mavericks Postgame vs. Rockets](https://www.youtube.com/watch?v=hOzCx9lG9GY) · *Dallas Mavericks*
 
-**12. Marcus Sasser — "He gets you going for sure. You need a coach like that though." — Marcus Sasser on Jason Kidd's coaching style** [01:41](https://www.youtube.com/watch?v=vKi9eob_u_E&t=101s)
+**14. Marcus Sasser — "He gets you going for sure. You need a coach like that though." — Marcus Sasser on Jason Kidd's coaching style** [01:41](https://www.youtube.com/watch?v=vKi9eob_u_E&t=101s)
 
 Marcus Sasser: "Fire. He gets you going for sure. You need a coach like that though. With 82 games, you are going to have games where you have low energy. He brings that same energy every day. So, being consistent like that as the leader he is, we need that."
 
@@ -118,7 +138,7 @@ Marcus Sasser: "Fire. He gets you going for sure. You need a coach like that tho
 
 From: [Marcus Sasser on His Houston Return, 20 Points and 5 Steals \| Mavericks Postgame vs. Rockets](https://www.youtube.com/watch?v=vKi9eob_u_E) · *Dallas Mavericks*
 
-**13. Kel'el Ware — "He likes to shoot mid-rangers. He likes to really just get to the line." — Kel'el Ware on defending Myles Turner's mid-range game** [00:20](https://www.youtube.com/watch?v=RvSQXme5nK4&t=20s)
+**15. Kel'el Ware — "He likes to shoot mid-rangers. He likes to really just get to the line." — Kel'el Ware on defending Myles Turner's mid-range game** [00:20](https://www.youtube.com/watch?v=RvSQXme5nK4&t=20s)
 
 Kel'el Ware: "He likes to shoot mid-rangers. He likes to really just get to the line. So I feel like in the first half I didn't really do a good job. I think he got me on two of them. I should have just stayed down and contested it late after he shot it, but I'm a shot blocker so I'm trying to go after it. But yeah, I got to stay on my feet more."
 
@@ -128,7 +148,7 @@ From: [Kel'el Ware Postgame Media Availability \| 1.1.27](https://www.youtube.co
 
 <small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=20&q=1) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=20&q=1&slack=1)</small>
 
-**14. Kobe Bufkin — "He's still super mobile, super athletic at the same time." — Kobe Bufkin on Alandre's versatility as a big man** [04:08](https://www.youtube.com/watch?v=heBD5BdcdG8&t=248s)
+**16. Kobe Bufkin — "He's still super mobile, super athletic at the same time." — Kobe Bufkin on Alandre's versatility as a big man** [04:08](https://www.youtube.com/watch?v=heBD5BdcdG8&t=248s)
 
 Kobe Bufkin: "He's a big guy, but he's what, 6'7" or something like this? So it's not like he's like 6'10" huge. He's still super mobile, super athletic at the same time. So to be able to do that, you know, he can guard one through five and then come clean shots and then go on offense and dunk on your best player. It's just high level stuff that we're witnessing right now."
 
@@ -466,6 +486,54 @@ Mitch Johnson: "I think a lot of maturity. I think there'd be times where since 
 
 ---
 
+## Oso Ighodaro Shootaround Media Availability | 1-2-27 — *Phoenix Suns*
+
+Source: [https://www.youtube.com/watch?v=UZeQVWMoJiw](https://www.youtube.com/watch?v=UZeQVWMoJiw)
+
+_Speakers identified: Oso Ighodaro_
+
+**1. Oso Ighodaro — "I felt a lot better the second game, felt more like myself." — Oso Ighodaro on his improved performance in the second game** [00:51](https://www.youtube.com/watch?v=UZeQVWMoJiw&t=51s)
+
+Oso Ighodaro: "I felt a lot better the second game, felt more like myself. I got over that hump and got better each day."
+
+[https://www.youtube.com/watch?v=UZeQVWMoJiw&t=51s](https://www.youtube.com/watch?v=UZeQVWMoJiw&t=51s)
+
+<small>[Clip it](presserclips://clip?v=UZeQVWMoJiw&t=51&q=1) · [Send to Slack](presserclips://clip?v=UZeQVWMoJiw&t=51&q=1&slack=1)</small>
+
+**2. Oso Ighodaro — "I was trying to play with an edge, play with a ton of energy." — Oso Ighodaro on his focus on rebounding and playing with energy** [01:11](https://www.youtube.com/watch?v=UZeQVWMoJiw&t=71s)
+
+Oso Ighodaro: "I was trying to play with an edge, play with a ton of energy. I contribute to winning and I feel like that's something that I can continue to do at a high level. Coach has been on me about that, so I'm trying to keep that at the front of my mind."
+
+[https://www.youtube.com/watch?v=UZeQVWMoJiw&t=71s](https://www.youtube.com/watch?v=UZeQVWMoJiw&t=71s)
+
+<small>[Clip it](presserclips://clip?v=UZeQVWMoJiw&t=71&q=2) · [Send to Slack](presserclips://clip?v=UZeQVWMoJiw&t=71&q=2&slack=1)</small>
+
+**3. Oso Ighodaro — "He coaches me extremely hard. I was say probably one of the hardest on the team." — Oso Ighodaro on his relationship with his coach and constructive criticism** [02:40](https://www.youtube.com/watch?v=UZeQVWMoJiw&t=160s)
+
+Oso Ighodaro: "He coaches me extremely hard. I was say probably one of the hardest on the team, but that's what I want. I want to be a great player in this league, and I know that I'm not playing to my standard and he's going to remind me of that. I know I can be a special player and I feel like I haven't shown that as consistently as I would have liked."
+
+[https://www.youtube.com/watch?v=UZeQVWMoJiw&t=160s](https://www.youtube.com/watch?v=UZeQVWMoJiw&t=160s)
+
+<small>[Clip it](presserclips://clip?v=UZeQVWMoJiw&t=160&q=3) · [Send to Slack](presserclips://clip?v=UZeQVWMoJiw&t=160&q=3&slack=1)</small>
+
+**4. Oso Ighodaro — "It's always fun playing with someone who knows the game like he does." — Oso Ighodaro on playing alongside Tyus Jones** [03:10](https://www.youtube.com/watch?v=UZeQVWMoJiw&t=190s)
+
+Oso Ighodaro: "It's always fun playing with someone who knows the game like he does. Just reading pick and roll reads, reading the weak side as well as he does, so he's been great since he's been here."
+
+[https://www.youtube.com/watch?v=UZeQVWMoJiw&t=190s](https://www.youtube.com/watch?v=UZeQVWMoJiw&t=190s)
+
+<small>[Clip it](presserclips://clip?v=UZeQVWMoJiw&t=190&q=4) · [Send to Slack](presserclips://clip?v=UZeQVWMoJiw&t=190&q=4&slack=1)</small>
+
+**5. Oso Ighodaro — "I'm going to try to weed more this year, try to break 90 in golf." — Oso Ighodaro on his goals for the new year** [03:37](https://www.youtube.com/watch?v=UZeQVWMoJiw&t=217s)
+
+Oso Ighodaro: "I'm going to try to weed more this year, try to break 90 in golf. Try to get in the playoffs and win some games, win some series this year, so all good goals."
+
+[https://www.youtube.com/watch?v=UZeQVWMoJiw&t=217s](https://www.youtube.com/watch?v=UZeQVWMoJiw&t=217s)
+
+<small>[Clip it](presserclips://clip?v=UZeQVWMoJiw&t=217&q=5) · [Send to Slack](presserclips://clip?v=UZeQVWMoJiw&t=217&q=5&slack=1)</small>
+
+---
+
 ## Will Hardy talks about the physicality battle, Cam Thomas' contributions vs Boston — *Utah Jazz*
 
 Source: [https://www.youtube.com/watch?v=W35r2SFYvoI](https://www.youtube.com/watch?v=W35r2SFYvoI)
@@ -769,6 +837,86 @@ Ja'Kobi Gillespie: "We might not get more opportunities, so just trying to take 
 [https://www.youtube.com/watch?v=aP3E87cqs4w&t=96s](https://www.youtube.com/watch?v=aP3E87cqs4w&t=96s)
 
 <small>[Clip it](presserclips://clip?v=aP3E87cqs4w&t=96&q=4) · [Send to Slack](presserclips://clip?v=aP3E87cqs4w&t=96&q=4&slack=1)</small>
+
+---
+
+## Shootaround Media Availability with Jaylin Williams | January 2, 2027 | OKC Thunder — *Oklahoma City Thunder*
+
+Source: [https://www.youtube.com/watch?v=d2Tjs-KO_1Q](https://www.youtube.com/watch?v=d2Tjs-KO_1Q)
+
+_Speakers identified: Jaylin Williams, Nick Gallo_
+
+**1. Jaylin Williams — "You don't realize how much you miss just competing, really just doing the small things." — Jaylin Williams on his return to the lineup and competing** [00:05](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=5s)
+
+Jaylin Williams: "I feel amazing. Just happy to be back out there competing. Happy to be back out there with the guys. You don't realize how much you miss just competing, really just doing the small things, the energy, the things that come with playing basketball. You don't realize how much you miss it so you don't have it. I love being back out there with the guys and out there with Loud City."
+
+[https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=5s](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=5s)
+
+<small>[Clip it](presserclips://clip?v=d2Tjs-KO_1Q&t=5&q=1) · [Send to Slack](presserclips://clip?v=d2Tjs-KO_1Q&t=5&q=1&slack=1)</small>
+
+**2. Jaylin Williams — "Any time that you can play against a great or you can share the court with a great" — Jaylin Williams on the challenge of defending Giannis Antetokounmpo** [00:37](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=37s)
+
+Jaylin Williams: "Any time that you can play against a great or you can share the court with a great, it's always a great opportunity. He's obviously, everybody knows who he is. He's won a lot of awards, won a lot in this league, and being able to compete is always fun. It's a challenge, just going out there and giving everything I got while I'm out there, just trying to make his life hard."
+
+[https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=37s](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=37s)
+
+<small>[Clip it](presserclips://clip?v=d2Tjs-KO_1Q&t=37&q=2) · [Send to Slack](presserclips://clip?v=d2Tjs-KO_1Q&t=37&q=2&slack=1)</small>
+
+**3. Jaylin Williams — "It's still a learning curve, of course. I obviously haven't played much this year." — Jaylin Williams on integrating into the Thunder's big-heavy lineups** [01:08](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=68s)
+
+Jaylin Williams: "It's still a learning curve, of course. I obviously haven't played much this year. I haven't been able to stack a lot of games playing with those guys and getting used to playing the four or playing different positions that I'm not used to. Just growing through it. I know there's going to be challenges with me not playing, my shots going to be off, I'm going to be tired sometimes. There's going to be things like that, so just trying to stay level, not letting the downs discourage me from where I want to be or where we want to be as a team."
+
+[https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=68s](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=68s)
+
+<small>[Clip it](presserclips://clip?v=d2Tjs-KO_1Q&t=68&q=3) · [Send to Slack](presserclips://clip?v=d2Tjs-KO_1Q&t=68&q=3&slack=1)</small>
+
+**4. Jaylin Williams — "He puts in a lot of work. When we do our drills, he's shooting the threes with us." — Jaylin Williams on Chet Holmgren's work ethic and shooting** [01:43](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=103s)
+
+Jaylin Williams: "He puts in a lot of work. When we do our drills, he's shooting the threes with us. He's hitting, and honestly, he's been putting in the same amount of work since he's got here to now. Hard work's on that three, and since he's got here, we've told him that we're confident in you shooting it. We've seen his G League when he hit like seven or eight threes, I don't know how many threes it was, and I'm like, bro, shoot the ball. I'm just happy for him. Happy for him to shoot those threes. He's spamming every three-point celly that he can at the moment, so it's fun. It's just super fun to see somebody succeed, and you could tell that he's happy that he's out there hitting threes again."
+
+[https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=103s](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=103s)
+
+<small>[Clip it](presserclips://clip?v=d2Tjs-KO_1Q&t=103&q=4) · [Send to Slack](presserclips://clip?v=d2Tjs-KO_1Q&t=103&q=4&slack=1)</small>
+
+**5. Jaylin Williams — "Having my brother back out there with us, sharing those opportunities, cheering, talking, doing things like that." — Jaylin Williams on the return of Luguentz Dort to the bench** [02:45](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=165s)
+
+Jaylin Williams: "It's fun. For me, I'm a terrible person to sit next to on the bench if you want to like lock in because I'm always like joking and saying stuff that I probably should not say, and Dort's also a person that's like that. Having somebody out there where I'm able to talk bad about people or say crazy things and do things like that with is always enjoyable. It's my brother, so having my brother back out there with us, sharing those opportunities, cheering, talking, doing things like that, you miss those things, and I'm just happy for him to get a step of what his normal life was back."
+
+[https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=165s](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=165s)
+
+<small>[Clip it](presserclips://clip?v=d2Tjs-KO_1Q&t=165&q=5) · [Send to Slack](presserclips://clip?v=d2Tjs-KO_1Q&t=165&q=5&slack=1)</small>
+
+**6. Jaylin Williams — "I think we're just connected as a team right now. Everybody's playing hard on both ends of the ball." — Jaylin Williams on the Thunder's team chemistry and connectivity** [03:52](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=232s)
+
+Jaylin Williams: "I think we're just connected as a team right now. Of course, I've missed a lot of games, so I'm just trying to add to what they have going on already. From the outside looking in, they're just a connected team. Everybody's playing hard on both ends of the ball. We're building our chemistry, playing together. We know what everybody can do. I feel like we're growing, our chemistry is just growing night in and night out, and that's making us a better team."
+
+[https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=232s](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=232s)
+
+<small>[Clip it](presserclips://clip?v=d2Tjs-KO_1Q&t=232&q=6) · [Send to Slack](presserclips://clip?v=d2Tjs-KO_1Q&t=232&q=6&slack=1)</small>
+
+**7. Jaylin Williams — "Any night that I'm going into the game where I feel like I'm have to pull my pants up" — Jaylin Williams on guarding players who put the ball on the deck** [05:23](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=323s)
+
+Jaylin Williams: "Any night that I'm going into the game where I feel like I'm have to pull my pants up and get stops and do things like that, it's always super fun for me. And kind of the same outlook as I have with every player, just when I'm in the game, I want to make their life as hard as I can. I want us to be out there roughing the game up, doing things like that, and just making it hard, getting the crowd going, getting the team going, yelling at everybody, doing those sort of things. So, anytime I have a challenge or opportunity to go out there and guard somebody, I love it just because of the energy that it brings to the team."
+
+[https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=323s](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=323s)
+
+<small>[Clip it](presserclips://clip?v=d2Tjs-KO_1Q&t=323&q=7) · [Send to Slack](presserclips://clip?v=d2Tjs-KO_1Q&t=323&q=7&slack=1)</small>
+
+**8. Jaylin Williams — "It makes it a lot easier when you know that you have a elite shot blocker behind you." — Jaylin Williams on the impact of rim protection on team defense** [06:12](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=372s)
+
+Jaylin Williams: "It makes it a lot easier when you know that you have a elite shot blocker behind you. You're able to pressure the ball more, you're able to be more aggressive on the ball, rough those guys up, and I don't take it for granted when I'm out there on the court with those guys. A lot of times, if somebody's running to the paint, I'll just yell their name and just hope that they end up there. So, I love sharing the court with those guys, it makes everybody's job way easier."
+
+[https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=372s](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=372s)
+
+<small>[Clip it](presserclips://clip?v=d2Tjs-KO_1Q&t=372&q=8) · [Send to Slack](presserclips://clip?v=d2Tjs-KO_1Q&t=372&q=8&slack=1)</small>
+
+**9. Jaylin Williams — "In the NBA you can never take any game lightly. They're a great team, they have great players." — Jaylin Williams on the importance of team defense against Utah** [06:51](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=411s)
+
+Jaylin Williams: "In the NBA you can never take any game lightly. They're a great team, they have great players. We kind of just have to be a team defense. It's never one-on-one or two-on-two or three-on-three, like I've said plenty of times before. It's always going to be five-on-five. As long as we go into this game with the mindset that we're playing Thunder defense and Thunder basketball, that'll put us in the best position to win."
+
+[https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=411s](https://www.youtube.com/watch?v=d2Tjs-KO_1Q&t=411s)
+
+<small>[Clip it](presserclips://clip?v=d2Tjs-KO_1Q&t=411&q=9) · [Send to Slack](presserclips://clip?v=d2Tjs-KO_1Q&t=411&q=9&slack=1)</small>
 
 ---
 

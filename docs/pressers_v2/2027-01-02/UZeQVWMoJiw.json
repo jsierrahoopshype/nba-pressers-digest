@@ -1,0 +1,171 @@
+{
+  "video_title": "Oso Ighodaro Shootaround Media Availability | 1-2-27",
+  "speakers_seen": [
+    "Oso Ighodaro"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Oso Ighodaro",
+      "timestamp": "00:51",
+      "summary_phrase": "Oso Ighodaro on his improved performance in the second game",
+      "names_mentioned": [],
+      "excerpt": "I felt a lot better the second game, felt more like myself.",
+      "quote": "I felt a lot better the second game, felt more like myself. I got over that hump and got better each day.",
+      "verbatim_original_language": "",
+      "start_seconds": 51,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Oso Ighodaro says he felt much more like himself in his second game after getting over the initial hump.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Oso Ighodaro reflects on his improved performance and comfort level during his second game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Oso Ighodaro",
+      "timestamp": "01:11",
+      "summary_phrase": "Oso Ighodaro on his focus on rebounding and playing with energy",
+      "names_mentioned": [],
+      "excerpt": "I was trying to play with an edge, play with a ton of energy.",
+      "quote": "I was trying to play with an edge, play with a ton of energy. I contribute to winning and I feel like that's something that I can continue to do at a high level. Coach has been on me about that, so I'm trying to keep that at the front of my mind.",
+      "verbatim_original_language": "",
+      "start_seconds": 71,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Oso Ighodaro says he is focused on playing with an edge and high energy to contribute to winning as requested by his coaching staff.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Oso Ighodaro discusses his focus on rebounding and energy following instructions from his head coach.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Oso Ighodaro",
+      "timestamp": "02:40",
+      "summary_phrase": "Oso Ighodaro on his relationship with his coach and constructive criticism",
+      "names_mentioned": [],
+      "excerpt": "He coaches me extremely hard. I was say probably one of the hardest on the team.",
+      "quote": "He coaches me extremely hard. I was say probably one of the hardest on the team, but that's what I want. I want to be a great player in this league, and I know that I'm not playing to my standard and he's going to remind me of that. I know I can be a special player and I feel like I haven't shown that as consistently as I would have liked.",
+      "verbatim_original_language": "",
+      "start_seconds": 160,
+      "end_seconds": 188,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Oso Ighodaro says his coach is one of the hardest on him on the team, but he welcomes the tough coaching because he knows he is not yet playing to his standard.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Oso Ighodaro describes the demanding coaching style of his head coach and his desire to improve his consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Oso Ighodaro",
+      "timestamp": "03:10",
+      "summary_phrase": "Oso Ighodaro on playing alongside Tyus Jones",
+      "names_mentioned": [
+        "Tyus Jones"
+      ],
+      "excerpt": "It's always fun playing with someone who knows the game like he does.",
+      "quote": "It's always fun playing with someone who knows the game like he does. Just reading pick and roll reads, reading the weak side as well as he does, so he's been great since he's been here.",
+      "verbatim_original_language": "",
+      "start_seconds": 190,
+      "end_seconds": 204,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Oso Ighodaro praises playing alongside Tyus Jones, noting that it is fun to play with someone who reads the pick and roll and the weak side as well as he does.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyus Jones"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Oso Ighodaro praises the basketball IQ and playmaking ability of his teammate Tyus Jones.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Oso Ighodaro",
+      "timestamp": "03:37",
+      "summary_phrase": "Oso Ighodaro on his goals for the new year",
+      "names_mentioned": [],
+      "excerpt": "I'm going to try to weed more this year, try to break 90 in golf.",
+      "quote": "I'm going to try to weed more this year, try to break 90 in golf. Try to get in the playoffs and win some games, win some series this year, so all good goals.",
+      "verbatim_original_language": "",
+      "start_seconds": 217,
+      "end_seconds": 230,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Oso Ighodaro shares his goals for the new year, which include trying to break 90 in golf and helping the Suns win some playoff series.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Oso Ighodaro shares his personal and professional goals for the new year.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "UZeQVWMoJiw",
+  "url": "https://www.youtube.com/watch?v=UZeQVWMoJiw",
+  "channel_team": "Phoenix Suns",
+  "published": "2027-01-02T19:33:49Z",
+  "duration_seconds": 271,
+  "processed_at": "2027-01-02T20:18:27Z",
+  "run_id": "2027-01-02T2017Z-20utc",
+  "is_one_off": false
+}

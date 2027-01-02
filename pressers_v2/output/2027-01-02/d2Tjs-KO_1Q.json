@@ -1,0 +1,312 @@
+{
+  "video_title": "Shootaround Media Availability with Jaylin Williams | January 2, 2027 | OKC Thunder",
+  "speakers_seen": [
+    "Jaylin Williams",
+    "Nick Gallo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jaylin Williams",
+      "speakers": [],
+      "timestamp": "00:05",
+      "summary_phrase": "Jaylin Williams on his return to the lineup and competing",
+      "names_mentioned": [],
+      "excerpt": "You don't realize how much you miss just competing, really just doing the small things.",
+      "quote": "I feel amazing. Just happy to be back out there competing. Happy to be back out there with the guys. You don't realize how much you miss just competing, really just doing the small things, the energy, the things that come with playing basketball. You don't realize how much you miss it so you don't have it. I love being back out there with the guys and out there with Loud City.",
+      "verbatim_original_language": "",
+      "start_seconds": 5,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jaylin Williams is happy to be back on the floor for the Thunder after his time away. He says he really missed the energy of competing and doing the small things that come with playing basketball.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jaylin Williams discusses his return to the lineup after missing time due to injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jaylin Williams",
+      "speakers": [],
+      "timestamp": "00:37",
+      "summary_phrase": "Jaylin Williams on the challenge of defending Giannis Antetokounmpo",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "Any time that you can play against a great or you can share the court with a great",
+      "quote": "Any time that you can play against a great or you can share the court with a great, it's always a great opportunity. He's obviously, everybody knows who he is. He's won a lot of awards, won a lot in this league, and being able to compete is always fun. It's a challenge, just going out there and giving everything I got while I'm out there, just trying to make his life hard.",
+      "verbatim_original_language": "",
+      "start_seconds": 37,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jaylin Williams on the challenge of facing Giannis Antetokounmpo. He says his goal is simple when sharing the court with a great player like him. He just wants to go out there and make his life hard.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "OKC",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Jaylin Williams discusses the challenge of defending Giannis Antetokounmpo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jaylin Williams",
+      "speakers": [],
+      "timestamp": "01:08",
+      "summary_phrase": "Jaylin Williams on integrating into the Thunder's big-heavy lineups",
+      "names_mentioned": [],
+      "excerpt": "It's still a learning curve, of course. I obviously haven't played much this year.",
+      "quote": "It's still a learning curve, of course. I obviously haven't played much this year. I haven't been able to stack a lot of games playing with those guys and getting used to playing the four or playing different positions that I'm not used to. Just growing through it. I know there's going to be challenges with me not playing, my shots going to be off, I'm going to be tired sometimes. There's going to be things like that, so just trying to stay level, not letting the downs discourage me from where I want to be or where we want to be as a team.",
+      "verbatim_original_language": "",
+      "start_seconds": 68,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jaylin Williams admits he is still working through a learning curve as he integrates into the Thunder rotation. He says he is trying to stay level headed while he gets his rhythm back after missing time.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jaylin Williams reflects on the learning curve of integrating into different positions within the team's rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jaylin Williams",
+      "speakers": [],
+      "timestamp": "01:43",
+      "summary_phrase": "Jaylin Williams on Chet Holmgren's work ethic and shooting",
+      "names_mentioned": [
+        "Chet Holmgren"
+      ],
+      "excerpt": "He puts in a lot of work. When we do our drills, he's shooting the threes with us.",
+      "quote": "He puts in a lot of work. When we do our drills, he's shooting the threes with us. He's hitting, and honestly, he's been putting in the same amount of work since he's got here to now. Hard work's on that three, and since he's got here, we've told him that we're confident in you shooting it. We've seen his G League when he hit like seven or eight threes, I don't know how many threes it was, and I'm like, bro, shoot the ball. I'm just happy for him. Happy for him to shoot those threes. He's spamming every three-point celly that he can at the moment, so it's fun. It's just super fun to see somebody succeed, and you could tell that he's happy that he's out there hitting threes again.",
+      "verbatim_original_language": "",
+      "start_seconds": 103,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Jaylin Williams says the Thunder have been telling Chet Holmgren to shoot the ball since he arrived. He loves seeing Chet hitting threes and says he is currently spamming every three point celebration he can.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chet Holmgren"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaylin Williams praises the work ethic and shooting development of teammate Chet Holmgren.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jaylin Williams",
+      "speakers": [],
+      "timestamp": "02:45",
+      "summary_phrase": "Jaylin Williams on the return of Luguentz Dort to the bench",
+      "names_mentioned": [
+        "Luguentz Dort"
+      ],
+      "excerpt": "Having my brother back out there with us, sharing those opportunities, cheering, talking, doing things like that.",
+      "quote": "It's fun. For me, I'm a terrible person to sit next to on the bench if you want to like lock in because I'm always like joking and saying stuff that I probably should not say, and Dort's also a person that's like that. Having somebody out there where I'm able to talk bad about people or say crazy things and do things like that with is always enjoyable. It's my brother, so having my brother back out there with us, sharing those opportunities, cheering, talking, doing things like that, you miss those things, and I'm just happy for him to get a step of what his normal life was back.",
+      "verbatim_original_language": "",
+      "start_seconds": 165,
+      "end_seconds": 208,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 8,
+      "social_post": "Jaylin Williams on sitting next to Luguentz Dort on the bench. He jokes that he is a terrible person to sit next to if you want to lock in because they are always saying crazy things and talking bad about people.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luguentz Dort"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaylin Williams discusses the return of teammate Luguentz Dort to the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jaylin Williams",
+      "speakers": [],
+      "timestamp": "03:52",
+      "summary_phrase": "Jaylin Williams on the Thunder's team chemistry and connectivity",
+      "names_mentioned": [],
+      "excerpt": "I think we're just connected as a team right now. Everybody's playing hard on both ends of the ball.",
+      "quote": "I think we're just connected as a team right now. Of course, I've missed a lot of games, so I'm just trying to add to what they have going on already. From the outside looking in, they're just a connected team. Everybody's playing hard on both ends of the ball. We're building our chemistry, playing together. We know what everybody can do. I feel like we're growing, our chemistry is just growing night in and night out, and that's making us a better team.",
+      "verbatim_original_language": "",
+      "start_seconds": 232,
+      "end_seconds": 264,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jaylin Williams says the Thunder are a connected team right now. He believes their chemistry is growing night in and night out as they continue to play hard on both ends of the floor.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaylin Williams comments on the team's chemistry and connectivity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jaylin Williams",
+      "speakers": [],
+      "timestamp": "05:23",
+      "summary_phrase": "Jaylin Williams on guarding players who put the ball on the deck",
+      "names_mentioned": [
+        "Giannis Antetokounmpo",
+        "Bam Adebayo",
+        "Jaren Jackson Jr.",
+        "Lauri Markkanen"
+      ],
+      "excerpt": "Any night that I'm going into the game where I feel like I'm have to pull my pants up",
+      "quote": "Any night that I'm going into the game where I feel like I'm have to pull my pants up and get stops and do things like that, it's always super fun for me. And kind of the same outlook as I have with every player, just when I'm in the game, I want to make their life as hard as I can. I want us to be out there roughing the game up, doing things like that, and just making it hard, getting the crowd going, getting the team going, yelling at everybody, doing those sort of things. So, anytime I have a challenge or opportunity to go out there and guard somebody, I love it just because of the energy that it brings to the team.",
+      "verbatim_original_language": "",
+      "start_seconds": 323,
+      "end_seconds": 372,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Jaylin Williams loves the challenge of guarding players who put the ball on the deck. He says he wants to rough the game up and get the crowd going because of the energy it brings to the team.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jaylin Williams explains his defensive mindset and approach to guarding opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jaylin Williams",
+      "speakers": [],
+      "timestamp": "06:12",
+      "summary_phrase": "Jaylin Williams on the impact of rim protection on team defense",
+      "names_mentioned": [],
+      "excerpt": "It makes it a lot easier when you know that you have a elite shot blocker behind you.",
+      "quote": "It makes it a lot easier when you know that you have a elite shot blocker behind you. You're able to pressure the ball more, you're able to be more aggressive on the ball, rough those guys up, and I don't take it for granted when I'm out there on the court with those guys. A lot of times, if somebody's running to the paint, I'll just yell their name and just hope that they end up there. So, I love sharing the court with those guys, it makes everybody's job way easier.",
+      "verbatim_original_language": "",
+      "start_seconds": 372,
+      "end_seconds": 408,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jaylin Williams says having an elite shot blocker behind him makes his job much easier. He admits he will often just yell a teammate's name when someone drives to the paint and hope they end up there.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jaylin Williams discusses how having elite rim protection makes the team's perimeter defense easier.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jaylin Williams",
+      "speakers": [],
+      "timestamp": "06:51",
+      "summary_phrase": "Jaylin Williams on the importance of team defense against Utah",
+      "names_mentioned": [],
+      "excerpt": "In the NBA you can never take any game lightly. They're a great team, they have great players.",
+      "quote": "In the NBA you can never take any game lightly. They're a great team, they have great players. We kind of just have to be a team defense. It's never one-on-one or two-on-two or three-on-three, like I've said plenty of times before. It's always going to be five-on-five. As long as we go into this game with the mindset that we're playing Thunder defense and Thunder basketball, that'll put us in the best position to win.",
+      "verbatim_original_language": "",
+      "start_seconds": 411,
+      "end_seconds": 439,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jaylin Williams on the upcoming game against Utah. He says the Thunder cannot take any game lightly and must rely on team defense to put themselves in the best position to win.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Jaylin Williams discusses the importance of team defense ahead of a matchup against the Utah Jazz.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "d2Tjs-KO_1Q",
+  "url": "https://www.youtube.com/watch?v=d2Tjs-KO_1Q",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2027-01-02T18:48:53Z",
+  "duration_seconds": 439,
+  "processed_at": "2027-01-02T20:18:33Z",
+  "run_id": "2027-01-02T2017Z-20utc",
+  "is_one_off": false
+}
