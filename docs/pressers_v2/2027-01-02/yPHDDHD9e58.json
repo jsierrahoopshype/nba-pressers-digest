@@ -1,8 +1,7 @@
 {
   "video_title": "Victor Wembanyama on Spurs Youth Seizing Every Opportunity During Win Streak",
   "speakers_seen": [
-    "Victor Wembanyama",
-    "Unidentified speaker"
+    "Victor Wembanyama"
   ],
   "quotes": [
     {
@@ -14,15 +13,15 @@
         "Malaki Branham",
         "Blake Wesley"
       ],
-      "excerpt": "these guys are seizing every opportunity",
-      "quote": "I am proud of them. It is a little fun. All of them are at different levels obviously, but these guys are seizing every opportunity.",
+      "excerpt": "These guys are seizing every opportunity.",
+      "quote": "I am proud of them. It is a lot of fun. All of them are at different levels obviously, but these guys are seizing every opportunity.",
       "verbatim_original_language": "",
       "start_seconds": 15,
       "end_seconds": 25,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 3,
-      "social_post": "Victor Wembanyama on the development of his young teammates: I am proud of them. All of them are at different levels obviously, but these guys are seizing every opportunity.",
+      "social_post": "Victor Wembanyama is impressed with the development of his teammates, saying he is proud of how Malaki Branham and Blake Wesley are seizing every opportunity.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
@@ -45,17 +44,17 @@
       "rank": 2,
       "speaker": "Victor Wembanyama",
       "timestamp": "00:36",
-      "summary_phrase": "Victor Wembanyama on the team's resilience despite injury setbacks",
+      "summary_phrase": "Victor Wembanyama on the Spurs' resilience despite recent injury challenges",
       "names_mentioned": [],
-      "excerpt": "the standard that we set every day",
-      "quote": "The standard that we set every day, the will to win, and also the fact that we are having injuries, also reveals different roles and different degrees of responsibility in everybody.",
+      "excerpt": "The standard that we set every day, the will to win.",
+      "quote": "The standard that we set every day, the will to win. And also the fact that we are having injuries also reveals different roles and different degrees of responsibility in everybody.",
       "verbatim_original_language": "",
       "start_seconds": 36,
       "end_seconds": 48,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 2,
-      "social_post": "Victor Wembanyama says the Spurs dealing with injuries has revealed different roles and degrees of responsibility for everyone on the roster.",
+      "social_post": "Victor Wembanyama says the Spurs' recent injury challenges have forced the team to adapt, revealing different roles and degrees of responsibility for everyone on the roster.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
@@ -66,7 +65,7 @@
         "topics": [
           "injuries"
         ],
-        "context": "Victor Wembanyama explains how the team is adapting to various injuries and shifting responsibilities.",
+        "context": "Victor Wembanyama explains how the team is managing recent injuries and adjusting roles.",
         "best": false,
         "prompt": "47544341"
       }
@@ -77,7 +76,7 @@
       "timestamp": "01:05",
       "summary_phrase": "Victor Wembanyama on the team's increased maturity compared to last season",
       "names_mentioned": [],
-      "excerpt": "I feel like we are more mature now",
+      "excerpt": "It does feel different. I feel like we are more mature now.",
       "quote": "It does feel different. I feel like we are more mature now.",
       "verbatim_original_language": "",
       "start_seconds": 65,
@@ -85,7 +84,7 @@
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Victor Wembanyama on the growth of the Spurs: It does feel different. I feel like we are more mature now.",
+      "social_post": "Victor Wembanyama notes a clear shift in the Spurs' locker room this season, stating that the team feels more mature compared to last year.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
@@ -105,15 +104,15 @@
       "timestamp": "01:38",
       "summary_phrase": "Victor Wembanyama on the importance of love as a guiding principle",
       "names_mentioned": [],
-      "excerpt": "a guiding principle that is stronger than anything is love",
-      "quote": "A guiding principle that is stronger than anything is love, and you cannot fake love. Anything that you love enough to put energy into, nothing should stop you from doing it, you know? No matter what it is. If it is basketball, then it is all green light for you because we all choose what to do with our lives.",
+      "excerpt": "Anything that you love enough to to put energy into, nothing should stop you from doing it.",
+      "quote": "Anything that you love enough to put energy into, nothing should stop you from doing it, you know? No matter what it is. If it is basketball, then it is all green light for you because we all choose what to do with our lives.",
       "verbatim_original_language": "",
       "start_seconds": 98,
-      "end_seconds": 121,
+      "end_seconds": 115,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 5,
-      "social_post": "Victor Wembanyama on his philosophy: A guiding principle that is stronger than anything is love, and you cannot fake love. If it is basketball, then it is all green light for you.",
+      "social_post": "Victor Wembanyama on his philosophy: Anything you love enough to put energy into, nothing should stop you from doing it. If it is basketball, then it is all green light.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
@@ -122,7 +121,7 @@
           "SAS"
         ],
         "topics": [],
-        "context": "Victor Wembanyama shares his personal philosophy on the importance of love and passion in basketball.",
+        "context": "Victor Wembanyama shares his personal philosophy on the importance of passion and energy in life and basketball.",
         "best": false,
         "prompt": "47544341"
       }
@@ -135,15 +134,15 @@
       "names_mentioned": [
         "AJ Johnson"
       ],
-      "excerpt": "I think his footwork",
+      "excerpt": "I think his footwork.",
       "quote": "I think his footwork.",
       "verbatim_original_language": "",
       "start_seconds": 149,
       "end_seconds": 154,
       "speaker_confidence": "named",
-      "news_score": 2,
-      "social_score": 1,
-      "social_post": "Victor Wembanyama highlights AJ Johnson for his footwork.",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "When asked about AJ Johnson, Victor Wembanyama highlights his footwork as a standout trait.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
@@ -154,7 +153,7 @@
           "SAS"
         ],
         "topics": [],
-        "context": "Victor Wembanyama briefly comments on the footwork of his teammate AJ Johnson.",
+        "context": "Victor Wembanyama briefly highlights the footwork of his teammate AJ Johnson.",
         "best": false,
         "prompt": "47544341"
       }
@@ -163,19 +162,19 @@
       "rank": 6,
       "speaker": "Victor Wembanyama",
       "timestamp": "02:43",
-      "summary_phrase": "Victor Wembanyama on his pride in French players succeeding in the NBA",
+      "summary_phrase": "Victor Wembanyama on the pride of having multiple French players in the NBA",
       "names_mentioned": [
         "Sidy Cissoko"
       ],
-      "excerpt": "I am very proud",
-      "quote": "I am very proud. We have three French guys on the court multiple times tonight. It is good. I really like to see these guys. I view them very differently as I do the other players, obviously, because even like when they play well, even if it is against me, I am like, yeah, okay, this is for the national team.",
+      "excerpt": "I am very proud, you know, to have three French guys on the court.",
+      "quote": "I am very proud, you know, to have three French guys on the court multiple times tonight. It is good. I really like to see these guys. I view them very differently as I do the other players, obviously, because even like when they play well, even if it is against me, I am like, yeah, okay, this is for the national team.",
       "verbatim_original_language": "",
       "start_seconds": 163,
-      "end_seconds": 186,
+      "end_seconds": 187,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 6,
-      "social_post": "Victor Wembanyama on seeing other French players succeed in the NBA: I view them very differently. Even if it is against me, I am like, yeah, okay, this is for the national team.",
+      "social_score": 7,
+      "social_post": "Victor Wembanyama admits he views French players differently on the court, saying even when they play well against him, he is happy because it is good for the national team.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
@@ -184,7 +183,7 @@
           "SAS"
         ],
         "topics": [],
-        "context": "Victor Wembanyama expresses pride in seeing fellow French players succeeding in the NBA.",
+        "context": "Victor Wembanyama expresses pride in seeing other French players competing in the NBA.",
         "best": false,
         "prompt": "47544341"
       }
@@ -192,54 +191,20 @@
     {
       "rank": 7,
       "speaker": "Victor Wembanyama",
-      "timestamp": "03:27",
-      "summary_phrase": "Victor Wembanyama on balancing personal performance with health and team needs",
-      "names_mentioned": [
-        "Tre Jones"
-      ],
-      "excerpt": "I tried, but I got to stay healthy",
-      "quote": "I tried, but I got to stay healthy, so we have to do the right thing. It was more for Tre Jones.",
-      "verbatim_original_language": "",
-      "start_seconds": 207,
-      "end_seconds": 215,
-      "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 2,
-      "social_post": "Victor Wembanyama on managing his health: I tried, but I got to stay healthy, so we have to do the right thing.",
-      "team": "San Antonio Spurs",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [
-          "Tre Jones"
-        ],
-        "teams": [
-          "SAS"
-        ],
-        "topics": [
-          "injuries"
-        ],
-        "context": "Victor Wembanyama mentions the necessity of managing his health and references teammate Tre Jones.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 8,
-      "speaker": "Victor Wembanyama",
       "timestamp": "04:03",
-      "summary_phrase": "Victor Wembanyama on the growth of Devin Vassell in his second season",
+      "summary_phrase": "Victor Wembanyama on the growth and efficiency of Devin Vassell",
       "names_mentioned": [
         "Devin Vassell"
       ],
-      "excerpt": "he is just learning the game more and more",
-      "quote": "I love growth. He is just learning the game more and more. I feel like he has always known how to get a bucket, but he is learning how to use his abilities to the best for the system, for all of us. He has always been willing to sacrifice, just like all of us, but he is doing it in a more and more efficient way because we also trust him to go get a bucket, which he knows how to do.",
+      "excerpt": "He is just learning the game more and more.",
+      "quote": "He is just learning the game more and more. I feel like he has always known how to get a bucket, but he is learning how to use his abilities to the best for the system. He has always been willing to sacrifice, just like all of us, but he is doing it in a more and more efficient way because we also trust him to go get a bucket, which he knows how to do.",
       "verbatim_original_language": "",
       "start_seconds": 243,
-      "end_seconds": 275,
+      "end_seconds": 272,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 2,
-      "social_post": "Victor Wembanyama on Devin Vassell: He is learning how to use his abilities to the best for the system. He is doing it in a more and more efficient way.",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama praises Devin Vassell for his growth, noting that he is learning how to use his scoring abilities more efficiently within the team system.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
@@ -252,26 +217,26 @@
         "topics": [
           "teammates"
         ],
-        "context": "Victor Wembanyama discusses the growth and improved efficiency of teammate Devin Vassell.",
+        "context": "Victor Wembanyama discusses the growth and improved efficiency of his teammate Devin Vassell within the team system.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 9,
+      "rank": 8,
       "speaker": "Victor Wembanyama",
       "timestamp": "04:46",
-      "summary_phrase": "Victor Wembanyama on balancing load management with the desire to play",
+      "summary_phrase": "Victor Wembanyama on balancing load management with playing for the fans",
       "names_mentioned": [],
-      "excerpt": "at the end of the day my main responsibility is for my team",
-      "quote": "At the end of the day my main responsibility is for my team. It is my job. I want to play 82 games, of course, but I want to play as many games as possible and sometimes that goes with resting an injury, you know, resting a thing or soreness. So it is always a hard thing to balance, but I try to always do the best thing for my team.",
+      "excerpt": "At the end of the day, my main responsibility is for my team.",
+      "quote": "At the end of the day, my main responsibility is for my team. It is my job. I want to play 82 games, of course, but I want to play as many games as possible, and sometimes that goes with resting an injury, you know, resting a thing or soreness. So it is always a hard thing to balance, but I try to always do the best thing for my team.",
       "verbatim_original_language": "",
       "start_seconds": 286,
       "end_seconds": 313,
       "speaker_confidence": "named",
       "news_score": 7,
-      "social_score": 3,
-      "social_post": "Victor Wembanyama on load management: I want to play 82 games, of course, but I want to play as many games as possible and sometimes that goes with resting an injury. It is always a hard thing to balance.",
+      "social_score": 4,
+      "social_post": "Victor Wembanyama on load management: I want to play 82 games, but my main responsibility is to my team. It is a hard balance to strike between playing for the fans and managing soreness.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
@@ -282,7 +247,35 @@
         "topics": [
           "injuries"
         ],
-        "context": "Victor Wembanyama explains his perspective on balancing the desire to play every game with the need to manage injuries.",
+        "context": "Victor Wembanyama explains the difficulty of balancing his desire to play every game with the necessity of managing injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "06:19",
+      "summary_phrase": "Victor Wembanyama on his appreciation for thoughtful media questions",
+      "names_mentioned": [],
+      "excerpt": "I appreciate the good questions.",
+      "quote": "I appreciate the good questions. I appreciate the interesting lists, the questions that are more profound. Sometimes I am just too tired and I just want to leave.",
+      "verbatim_original_language": "J'apprécie les bonnes questions. J'apprécie les listes intéressantes, les questions plus profondes. Après parfois, je suis juste trop fatigué et j'ai juste envie de partir.",
+      "start_seconds": 379,
+      "end_seconds": 390,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 8,
+      "social_post": "Victor Wembanyama keeps it real on media availability: I appreciate the profound questions, but sometimes I am just too tired and I just want to leave.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama comments on his preference for thoughtful and profound questions during media availability.",
         "best": false,
         "prompt": "47544341"
       }
@@ -290,98 +283,30 @@
     {
       "rank": 10,
       "speaker": "Victor Wembanyama",
-      "speakers": [
-        "Unidentified speaker",
-        "Victor Wembanyama"
-      ],
-      "timestamp": "06:02",
-      "summary_phrase": "Victor Wembanyama on his appreciation for media engagement and thoughtful questions",
+      "timestamp": "06:44",
+      "summary_phrase": "Victor Wembanyama on the rising competitive level of the NBA",
       "names_mentioned": [],
-      "excerpt": "I appreciate good questions",
-      "quote": "",
-      "verbatim_original_language": "",
-      "text_blocks": [
-        {
-          "speaker": "Unidentified speaker",
-          "text": "I wanted to know to what extent do you appreciate the media exercise you are doing right now, with all these journalists in front of you? You send a message every time we send one, but you still manage to give different answers each time and even convey messages from time to time. How do you appreciate it?"
-        },
-        {
-          "speaker": "Victor Wembanyama",
-          "text": "I appreciate good questions. There are certain questions that I have heard 100 times. I appreciate the good questions, I appreciate the interesting lists, the deeper questions. Sometimes I am just too tired and I just want to leave."
-        }
-      ],
-      "start_seconds": 362,
-      "end_seconds": 399,
+      "excerpt": "I find that the general level of the league has increased.",
+      "quote": "I find that the general level of the league has increased. The defense of the Boston Celtics, I did not think it was that strong. The Utah Jazz, for example, who had a very bad record at the beginning of the season, but who were not that bad, who had a series of difficult matches but who were better than what their record said. The Los Angeles Clippers also, it is the same. I find that the general level of the league has increased.",
+      "verbatim_original_language": "Je trouve que le niveau général de la ligue a augmenté. La défense des Boston Celtics, je ne pensais pas qu'elle était aussi forte. Le Jazz, par exemple, qui avait un très mauvais bilan en début de saison mais qui n'était pas aussi mauvais que ça, qui avait eu une série de matchs difficiles mais qui était meilleur que ce que leur bilan disait. Les Clippers aussi, c'est pareil. Je trouve que le niveau général de la ligue a augmenté.",
+      "start_seconds": 404,
+      "end_seconds": 436,
       "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 8,
-      "social_post": "Victor Wembanyama on media availability: I appreciate the good questions, I appreciate the interesting lists, the deeper questions. Sometimes I am just too tired and I just want to leave.",
-      "team": "San Antonio Spurs",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "SAS"
-        ],
-        "topics": [],
-        "context": "Victor Wembanyama shares his thoughts on the media availability process and his preference for deeper questions.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 11,
-      "speaker": "Victor Wembanyama",
-      "timestamp": "07:00",
-      "summary_phrase": "Victor Wembanyama on the rising competitive level across the NBA",
-      "names_mentioned": [],
-      "excerpt": "the general level of the league has gone up",
-      "quote": "I think it is Boston. The defense of Boston, I did not think it was that strong. I think the general level of the league has gone up.",
-      "verbatim_original_language": "",
-      "start_seconds": 420,
-      "end_seconds": 431,
-      "speaker_confidence": "named",
-      "news_score": 7,
-      "social_score": 6,
-      "social_post": "Victor Wembanyama on the toughest defense he has faced: I think it is Boston. The defense of Boston, I did not think it was that strong. I think the general level of the league has gone up.",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Victor Wembanyama believes the general level of the NBA has increased, noting that teams like the Jazz and Clippers are much tougher than their records might suggest.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
         "subjects": [],
         "teams": [
           "SAS",
-          "BOS"
+          "BOS",
+          "UTA",
+          "LAC"
         ],
         "topics": [],
-        "context": "Victor Wembanyama comments on the high defensive level of the Boston Celtics and the overall improvement of the league.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 12,
-      "speaker": "Victor Wembanyama",
-      "timestamp": "07:32",
-      "summary_phrase": "Victor Wembanyama on his perception of his popularity in France versus the US",
-      "names_mentioned": [],
-      "excerpt": "it is much easier to realize it here",
-      "quote": "It is much easier to realize it here. I do not really realize it, because in addition, in France, it will often be to go out, walk, market, etc. Here it is rarer.",
-      "verbatim_original_language": "C'est beaucoup plus facile de m'en rendre compte ici. Je ne m'en rends pas vraiment compte, parce que en plus en France, ça va être souvent de sortir, marcher, marché, etc. Ici c'est plus rare.",
-      "start_seconds": 452,
-      "end_seconds": 465,
-      "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 4,
-      "social_post": "Victor Wembanyama on his popularity: It is much easier to realize it here. I do not really realize it, because in France, it will often be to go out, walk, market, etc. Here it is rarer.",
-      "team": "San Antonio Spurs",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "SAS"
-        ],
-        "topics": [],
-        "context": "Victor Wembanyama discusses the differences in how he is perceived and recognized in France versus the United States.",
+        "context": "Victor Wembanyama shares his observation that the overall competitive level of the NBA has increased this season.",
         "best": false,
         "prompt": "47544341"
       }
@@ -397,7 +322,7 @@
   "channel_team": "San Antonio Spurs",
   "published": "2027-01-02T05:25:13Z",
   "duration_seconds": 494,
-  "processed_at": "2027-01-02T05:25:40Z",
+  "processed_at": "2027-01-02T05:42:10Z",
   "run_id": "2027-01-02-overnight",
   "is_one_off": false
 }

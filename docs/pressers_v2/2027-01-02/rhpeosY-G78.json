@@ -8,18 +8,18 @@
     {
       "rank": 1,
       "speaker": "Tyronn Lue",
-      "timestamp": "00:04",
-      "summary_phrase": "Tyronn Lue on Clippers' high turnover rate and poor decision-making",
+      "timestamp": "00:05",
+      "summary_phrase": "Tyronn Lue on the Clippers' high turnover rate",
       "names_mentioned": [],
-      "excerpt": "it can be a dribble too late. It probably got to be a dribble too early",
-      "quote": "I think a couple times just getting a little too deep. They lead the league in turnovers. We talked about it before the game and it can be a dribble too late. It probably got to be a dribble too early when you make the pass and make the play. Sometimes I thought we over-penetrated, got caught in some bad spots and they took advantage of it.",
+      "excerpt": "they are the lead league in turnovers, you know, we talked about before the game",
+      "quote": "I think a couple times just getting a little too deep. But they are the lead league in turnovers, you know, we talked about before the game and it can be a dribble too late. It probably got to be a dribble too early when you make the pass and make the play. Sometimes I thought we over-penetrated, got caught in some bad spots and they took advantage of it.",
       "verbatim_original_language": "",
-      "start_seconds": 4,
-      "end_seconds": 30,
+      "start_seconds": 5,
+      "end_seconds": 32,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 2,
-      "social_post": "Tyronn Lue says the Clippers are struggling with turnovers because they are over penetrating and getting caught in bad spots. He notes the team needs to make the play a dribble earlier.",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Tyronn Lue says the Clippers are struggling with turnovers because they are over penetrating and getting caught in bad spots on the floor",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "coach",
@@ -28,7 +28,7 @@
           "LAC"
         ],
         "topics": [],
-        "context": "Tyronn Lue discusses the team's high turnover rate and poor decision-making during the game.",
+        "context": "Tyronn Lue discusses the team's high turnover rate during a postgame press conference.",
         "best": false,
         "prompt": "47544341"
       }
@@ -36,20 +36,20 @@
     {
       "rank": 2,
       "speaker": "Tyronn Lue",
-      "timestamp": "00:27",
-      "summary_phrase": "Tyronn Lue praises Keon Johnson's aggressive downhill play",
+      "timestamp": "00:29",
+      "summary_phrase": "Tyronn Lue praises Keon Johnson's aggressive playstyle",
       "names_mentioned": [
         "Keon Johnson"
       ],
-      "excerpt": "not looking to butt-dribble as much, just like going, creating the space and separation",
-      "quote": "The pace he played with, like getting downhill, not looking to butt-dribble as much, just like going, creating the space and separation, either getting to his three-point shot or getting downhill, getting to the basket.",
+      "excerpt": "the pace he played with, like getting downhill, not looking to butt dribble as much",
+      "quote": "The pace he played with, like getting downhill, not looking to butt dribble as much just like going, creating the space and separation, either getting to his three-point shot or getting downhill, getting to the basket.",
       "verbatim_original_language": "",
-      "start_seconds": 27,
-      "end_seconds": 40,
+      "start_seconds": 29,
+      "end_seconds": 43,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Tyronn Lue praises Keon Johnson for his aggressive downhill play and for cutting out the butt dribbling to create better separation for his shot.",
+      "social_post": "Tyronn Lue likes the pace Keon Johnson is playing with lately saying he is doing a better job of getting downhill and creating separation",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "coach",
@@ -60,7 +60,7 @@
           "LAC"
         ],
         "topics": [],
-        "context": "Tyronn Lue praises Keon Johnson for his aggressive play and ability to create space.",
+        "context": "Tyronn Lue praises the aggressive playstyle of Keon Johnson.",
         "best": false,
         "prompt": "47544341"
       }
@@ -69,30 +69,28 @@
       "rank": 3,
       "speaker": "Tyronn Lue",
       "timestamp": "01:26",
-      "summary_phrase": "Tyronn Lue on mentoring young players and building confidence",
+      "summary_phrase": "Tyronn Lue on veteran mentorship for young players",
       "names_mentioned": [],
-      "excerpt": "they definitely give him the confidence and talking to him every timeout",
-      "quote": "They definitely give him the confidence and talking to him every timeout when he makes mistakes, being encouraging and just learning from your mistakes. I think he is getting better and better each game, understanding where he is going to find his shots, how to make other guys better.",
+      "excerpt": "they definitely give him the confidence and talking to him every time out",
+      "quote": "They definitely give him the confidence and talking to him every time out, you know, when he makes mistakes, being encouraging and just learning from your mistakes. But I say I think he's getting better and better each game, understanding where he's going to find his shots, how to make other guys better.",
       "verbatim_original_language": "",
       "start_seconds": 86,
-      "end_seconds": 105,
+      "end_seconds": 106,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 3,
       "social_score": 2,
-      "social_post": "Tyronn Lue on developing young players like Keon Johnson: We are talking to him every timeout when he makes mistakes and encouraging him to learn from them.",
+      "social_post": "Tyronn Lue says the veterans on the team are doing a good job of keeping young players confident and encouraging them to learn from their mistakes",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "coach",
-        "subjects": [
-          "Keon Johnson"
-        ],
+        "subjects": [],
         "teams": [
           "LAC"
         ],
         "topics": [
           "teammates"
         ],
-        "context": "Tyronn Lue discusses the team's efforts to mentor Keon Johnson and build his confidence.",
+        "context": "Tyronn Lue discusses how veteran players are mentoring younger teammates.",
         "best": false,
         "prompt": "47544341"
       }
@@ -100,20 +98,20 @@
     {
       "rank": 4,
       "speaker": "Tyronn Lue",
-      "timestamp": "01:54",
+      "timestamp": "01:53",
       "summary_phrase": "Tyronn Lue on managing Brandon Boston Jr.'s return from injury",
       "names_mentioned": [
         "Brandon Boston Jr."
       ],
       "excerpt": "it's a back-to-back, coming off an injury, and so just tough to even get to be",
-      "quote": "It's a back-to-back, coming off an injury, and so just tough to even get to be probably every play back-to-backs, but he is giving everything he got, especially the circumstances that we are in. I got to do a better job of getting him in a better rhythm.",
+      "quote": "It's a back-to-back, coming off an injury, and so just tough to even get to be probably every play back-to-backs, but you know, he's giving everything he got, especially the circumstances we're in. And so just got to get him, I got to do a better job of getting him in a better rhythm.",
       "verbatim_original_language": "",
-      "start_seconds": 114,
-      "end_seconds": 132,
+      "start_seconds": 113,
+      "end_seconds": 134,
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 2,
-      "social_post": "Tyronn Lue admits he needs to do a better job managing Brandon Boston Jr. as he returns from injury during a back to back set.",
+      "social_post": "Tyronn Lue admits he needs to do a better job of managing Brandon Boston Jr as he returns from injury during a tough back to back stretch",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "coach",
@@ -126,7 +124,7 @@
         "topics": [
           "injuries"
         ],
-        "context": "Tyronn Lue explains the difficulty of managing Brandon Boston Jr.'s return from injury during a back-to-back schedule.",
+        "context": "Tyronn Lue explains the challenges of managing Brandon Boston Jr. as he returns from injury.",
         "best": true,
         "prompt": "47544341"
       }
@@ -134,18 +132,18 @@
     {
       "rank": 5,
       "speaker": "Brady Manek",
-      "timestamp": "02:15",
-      "summary_phrase": "Brady Manek on returning to Toronto after the trade",
+      "timestamp": "02:14",
+      "summary_phrase": "Brady Manek on his return to Toronto",
       "names_mentioned": [],
-      "excerpt": "it was definitely different, you know, coming back after my first time kind of being back",
-      "quote": "It was definitely different, you know, coming back after my first time kind of being back in the city and I remember flying in yesterday or last night and kind of seeing all the the same spots, drove by where I used to live and it was kind of bittersweet in a way, but just good times I remember.",
+      "excerpt": "it was definitely different, you know, coming back after, you know, my first time being back",
+      "quote": "It was definitely different, you know, coming back after, you know, my first time being back in the city and you know, I remember flying in yesterday, or last night, and kind of seeing all the the same spots, drove by where I used to live and it was kind of bitter-sweet in a way, but you know, just good times I remember.",
       "verbatim_original_language": "",
-      "start_seconds": 135,
+      "start_seconds": 134,
       "end_seconds": 158,
       "speaker_confidence": "named",
       "news_score": 3,
-      "social_score": 4,
-      "social_post": "Brady Manek describes his return to Toronto after being traded as bittersweet. It was strange driving by his old home but he says there were good times there.",
+      "social_score": 3,
+      "social_post": "Brady Manek describes his return to Toronto as bittersweet after driving by his old neighborhood and reflecting on his time in the city",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "player",
@@ -154,10 +152,8 @@
           "LAC",
           "TOR"
         ],
-        "topics": [
-          "trades"
-        ],
-        "context": "Brady Manek reflects on his feelings returning to Toronto after being traded.",
+        "topics": [],
+        "context": "Brady Manek reflects on his return to Toronto where he previously lived.",
         "best": false,
         "prompt": "47544341"
       }
@@ -165,18 +161,18 @@
     {
       "rank": 6,
       "speaker": "Brady Manek",
-      "timestamp": "02:59",
-      "summary_phrase": "Brady Manek on maintaining focus during the trade process",
+      "timestamp": "02:58",
+      "summary_phrase": "Brady Manek on his mindset during the trade process",
       "names_mentioned": [],
-      "excerpt": "just being prepared, you know, with whatever outcome presented itself",
-      "quote": "Just being prepared, you know, with whatever outcome presented itself. That's kind of how I carry that mentality into playing games. It's just always being prepared and really just learning to control things that I can control. A lot of the things with the trade, I'm not going there making decisions. I was acting as if I was a Clipper in that time and in the end, I was a Clipper.",
+      "excerpt": "just being prepared, you know, with whatever outcome, you know, presented itself",
+      "quote": "Just being prepared, you know, with whatever outcome, you know, presented itself. That's kind of how I carry that mentality into, you know, playing games. It's just, you know, always being prepared, and really just learning to control things that I can control. I was acting as if I was a Clipper in that time, and in the end, I was a Clipper.",
       "verbatim_original_language": "",
-      "start_seconds": 179,
-      "end_seconds": 206,
+      "start_seconds": 178,
+      "end_seconds": 202,
       "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 2,
-      "social_post": "Brady Manek on the trade process: I was acting as if I was a Clipper in that time and in the end I was a Clipper. You just learn to control what you can control.",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Brady Manek says he kept a professional mindset during the trade process by focusing on controlling what he could control and acting like a Clipper before the deal was official",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "player",
@@ -187,7 +183,7 @@
         "topics": [
           "trades"
         ],
-        "context": "Brady Manek describes his mindset during the trade process and focusing on what he can control.",
+        "context": "Brady Manek discusses his mindset while navigating the trade process.",
         "best": false,
         "prompt": "47544341"
       }
@@ -196,32 +192,30 @@
       "rank": 7,
       "speaker": "Brady Manek",
       "timestamp": "04:07",
-      "summary_phrase": "Brady Manek on Bamba Miller's versatility and character",
+      "summary_phrase": "Brady Manek on Baba Miller's versatility and character",
       "names_mentioned": [
-        "Bamba Miller"
+        "Baba Miller"
       ],
-      "excerpt": "he's great, as a rookie and doesn't seem like a rookie at all",
-      "quote": "He's great, as a rookie and doesn't seem like a rookie at all, you know, the way he's been playing and the versatility that he brings as a player on the court but off the court, you know, he's even better person. I remember we went golfing in one of the other cities and he was playing his music from where he's from and just learned a lot about each other and building that chemistry off the court.",
+      "excerpt": "he's great, you know, as a rookie and doesn't seem like a rookie at all",
+      "quote": "He's great, you know, as a rookie and doesn't seem like a rookie at all, you know, the way he's been playing and the versatility that he brings as a player on the court but off the court, you know, he's even better person.",
       "verbatim_original_language": "",
       "start_seconds": 247,
-      "end_seconds": 277,
+      "end_seconds": 264,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 5,
-      "social_post": "Brady Manek on teammate Bamba Miller: He does not seem like a rookie at all. We went golfing in another city and learned a lot about each other. He is an even better person off the court.",
+      "social_score": 3,
+      "social_post": "Brady Manek praises rookie Baba Miller for his versatility on the court and calls him an even better person off the court",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "Bamba Miller"
+          "Baba Miller"
         ],
         "teams": [
           "LAC"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Brady Manek praises rookie Bamba Miller for his versatility and character.",
+        "topics": [],
+        "context": "Brady Manek comments on the versatility and character of rookie teammate Baba Miller.",
         "best": false,
         "prompt": "47544341"
       }
@@ -229,20 +223,20 @@
     {
       "rank": 8,
       "speaker": "Brady Manek",
-      "timestamp": "04:52",
-      "summary_phrase": "Brady Manek on building relationships with teammates during long series",
+      "timestamp": "04:51",
+      "summary_phrase": "Brady Manek on the importance of support from former teammates",
       "names_mentioned": [
-        "Jamal"
+        "Jamal Murray"
       ],
-      "excerpt": "when you're playing in an 82-game series, you're going to have to become friends",
-      "quote": "It shows more what type of people they are. You got guys like I feel like Jamal always leads it and he's a great person. When you're playing in an 82-game series, you're going to have to become friends, you know what I mean, whether you like it or not. Fortunately, it's just good people at the end of the day.",
+      "excerpt": "it shows more, you know, what type of people they are",
+      "quote": "It shows more, you know, what type of people they are. You got guys like, I feel like Jamal always leads it, and you know, he's a great person that, you know, I was talking to my girlfriend and she was bummed that she couldn't be out here and see Jamal and her family and his family.",
       "verbatim_original_language": "",
-      "start_seconds": 292,
-      "end_seconds": 315,
+      "start_seconds": 291,
+      "end_seconds": 313,
       "speaker_confidence": "named",
       "news_score": 3,
-      "social_score": 3,
-      "social_post": "Brady Manek on the 82 game grind: You are going to have to become friends whether you like it or not. Fortunately it is just good people at the end of the day.",
+      "social_score": 4,
+      "social_post": "Brady Manek reflects on the importance of off court relationships in the NBA and the support he receives from players like Jamal Murray",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "player",
@@ -250,12 +244,13 @@
           "Jamal Murray"
         ],
         "teams": [
-          "LAC"
+          "LAC",
+          "DEN"
         ],
         "topics": [
           "teammates"
         ],
-        "context": "Brady Manek discusses the importance of building relationships with teammates over the course of an 82-game season.",
+        "context": "Brady Manek discusses the support he receives from former teammates like Jamal Murray.",
         "best": false,
         "prompt": "47544341"
       }
@@ -263,20 +258,20 @@
     {
       "rank": 9,
       "speaker": "Brady Manek",
-      "timestamp": "05:37",
-      "summary_phrase": "Brady Manek on his relationship with his first NBA coach",
+      "timestamp": "05:36",
+      "summary_phrase": "Brady Manek on maintaining relationships with former coaches",
       "names_mentioned": [
-        "Darko"
+        "Darko Rajakovic"
       ],
-      "excerpt": "it's cool when you can still kind of put the the teams aside",
-      "quote": "It's cool when you can still kind of put the the teams aside and at the end of the day it's relationships built. That's what makes the game of basketball so special. You build these relationships through this game and it doesn't have to be taken so seriously unless you're on the court.",
+      "excerpt": "it's cool when you can kind of, you know, still kind of put the teams aside",
+      "quote": "It's cool when you can kind of, you know, still kind of put the teams aside and at the end of the day it's relationships built. That's what makes the game of basketball so special. You build these relationships through this game and it doesn't have to be taken so seriously, unless you're on the court, you know, you're battling it out.",
       "verbatim_original_language": "",
-      "start_seconds": 337,
-      "end_seconds": 357,
+      "start_seconds": 336,
+      "end_seconds": 360,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 3,
-      "social_post": "Brady Manek on the human side of the NBA: You build these relationships through this game and it does not have to be taken so seriously unless you are on the court.",
+      "social_post": "Brady Manek on the human side of the NBA saying it is cool to put teams aside and focus on the relationships built through the game",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "player",
@@ -285,7 +280,7 @@
           "LAC"
         ],
         "topics": [],
-        "context": "Brady Manek reflects on the value of personal relationships built through basketball regardless of team affiliations.",
+        "context": "Brady Manek talks about the importance of maintaining relationships with former coaches and teammates.",
         "best": false,
         "prompt": "47544341"
       }
@@ -294,17 +289,17 @@
       "rank": 10,
       "speaker": "Brady Manek",
       "timestamp": "06:31",
-      "summary_phrase": "Brady Manek on balancing his competitive edge with his personality",
+      "summary_phrase": "Brady Manek on his off-court personality",
       "names_mentioned": [],
-      "excerpt": "when you're on the court, you're a whole different person. Off the court, I have that goofy side",
-      "quote": "I love life, I love living life and I think it's so fun to kind of have I wouldn't really say two different identities, but it's kind of that competitor edge where you have when you're on the court, you're a whole different person. Off the court, I have that goofy side, excuse me. But yeah, when they say that, it's off the court those relationships and you're away from the basketball court just having fun, having a good time.",
+      "excerpt": "I love life, I love living life, and I think it's so fun to kind of have",
+      "quote": "I love life, I love living life, and I think it's so fun to kind of have, I wouldn't really say two different identities, but it's kind of that competitor, competing, competing edge where it's, you have, when you're on the court, you're a whole different, you know, person. Off the court, I have that goofy side, excuse me.",
       "verbatim_original_language": "",
       "start_seconds": 391,
-      "end_seconds": 422,
+      "end_seconds": 414,
       "speaker_confidence": "named",
       "news_score": 3,
-      "social_score": 5,
-      "social_post": "Brady Manek on his personality: I have that competitor edge on the court but off the court I have that goofy side. I love living life.",
+      "social_score": 7,
+      "social_post": "Brady Manek says he has a goofy side off the court but turns into a completely different person when he is competing during a game",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "player",
@@ -313,7 +308,7 @@
           "LAC"
         ],
         "topics": [],
-        "context": "Brady Manek discusses balancing his competitive on-court persona with his personality off the court.",
+        "context": "Brady Manek describes the difference between his on-court competitive nature and his off-court personality.",
         "best": false,
         "prompt": "47544341"
       }
@@ -322,26 +317,31 @@
       "rank": 11,
       "speaker": "Brady Manek",
       "timestamp": "07:25",
-      "summary_phrase": "Brady Manek on the challenge of playing against defensive-minded players",
-      "names_mentioned": [],
+      "summary_phrase": "Brady Manek on the challenge of defending Jamal Murray",
+      "names_mentioned": [
+        "Jamal Murray"
+      ],
       "excerpt": "he has that versatility of at his size that he can move",
-      "quote": "It's tough for sure. I mean you saw it tonight. He has that versatility of at his size that he can move. You have a big on him where most of the times he may be a little faster too, but at his size he's just as strong. So he's going to be a problem for sure and so early in his career it's going to be dangerous.",
+      "quote": "It's tough for sure. I mean you saw it tonight, you know, he has that versatility of at his size that he can move. You have a big on him where most of the times he may be a little faster too, but at his size he's just as strong, so he's going to be he's going to be a problem for sure.",
       "verbatim_original_language": "",
       "start_seconds": 445,
-      "end_seconds": 471,
+      "end_seconds": 469,
       "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 2,
-      "social_post": "Brady Manek on facing defensive versatility: He is going to be a problem for sure. At his size he is just as strong and he can move. It is going to be dangerous early in his career.",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Brady Manek says Jamal Murray is a problem for defenders because of his unique combination of size strength and speed",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "player",
-        "subjects": [],
+        "subjects": [
+          "Jamal Murray"
+        ],
         "teams": [
-          "LAC"
+          "LAC",
+          "DEN"
         ],
         "topics": [],
-        "context": "Brady Manek discusses the challenge of playing against a versatile and strong defensive-minded opponent.",
+        "context": "Brady Manek discusses the difficulty of defending Jamal Murray due to his size and strength.",
         "best": false,
         "prompt": "47544341"
       }
@@ -349,20 +349,20 @@
     {
       "rank": 12,
       "speaker": "Brady Manek",
-      "timestamp": "07:54",
+      "timestamp": "07:53",
       "summary_phrase": "Brady Manek on working with Amir Johnson",
       "names_mentioned": [
         "Amir Johnson"
       ],
       "excerpt": "he's great, you know, he's usually with the bigs, but he's still playing when we have scrimmages",
-      "quote": "He's great, you know, he's usually with the bigs, but he's still playing when we have scrimmages and stuff. He'll hop in and play and he always hits me with the fact that he was the last high school, I'm drafty, so all that good stuff, yeah he's great.",
+      "quote": "He's great, you know, he's usually with the bigs, but he's still playing when we have scrimmages and stuff, he'll hop in and play and he always hits me with the fact that he was the last high school, you know, I'm drafty, so all that good stuff, yeah he's great.",
       "verbatim_original_language": "",
-      "start_seconds": 474,
+      "start_seconds": 473,
       "end_seconds": 493,
       "speaker_confidence": "named",
       "news_score": 3,
-      "social_score": 3,
-      "social_post": "Brady Manek says Amir Johnson still hops in to play during scrimmages and likes to remind the younger guys that he was the last high school draft pick.",
+      "social_score": 4,
+      "social_post": "Brady Manek shares that Amir Johnson still jumps into scrimmages and loves to remind the younger guys that he was the last high school player drafted",
       "team": "LA Clippers",
       "structured": {
         "speaker_role": "player",
@@ -372,10 +372,8 @@
         "teams": [
           "LAC"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Brady Manek talks about his experience working with Amir Johnson during team scrimmages.",
+        "topics": [],
+        "context": "Brady Manek shares his experience working with Amir Johnson during team practices.",
         "best": false,
         "prompt": "47544341"
       }
@@ -391,7 +389,7 @@
   "channel_team": "LA Clippers",
   "published": "2027-01-02T05:23:04Z",
   "duration_seconds": 498,
-  "processed_at": "2027-01-02T05:25:34Z",
+  "processed_at": "2027-01-02T05:42:11Z",
   "run_id": "2027-01-02-overnight",
   "is_one_off": false
 }
