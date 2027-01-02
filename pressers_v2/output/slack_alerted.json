@@ -1251,6 +1251,12 @@
    "run_id": "2026-12-22-overnight",
    "slot_date": "2026-12-22"
   },
+  "UZeQVWMoJiw": {
+   "at": "2027-01-02T20:18:36Z",
+   "quote": "i felt a lot better the second game felt more like myself i got over that hump and got better each day",
+   "run_id": "2027-01-02T2017Z-20utc",
+   "slot_date": "2027-01-02"
+  },
   "UefX0YZCe3k": {
    "at": "2026-12-24T09:17:10Z",
    "quote": "caleb martin s timely shots great finishes he defends he plays every possession like it s very important and it s nice to see guys that do that have success putting the ball in the hole especially wit",
@@ -1631,6 +1637,12 @@
    "quote": "i don t make much of them except maybe accomplishing them it s got nothing to do with the expectations the expectations that matter are mine and my teammates my coaches and it s a very few select peop",
    "run_id": "2027-01-01-overnight",
    "slot_date": "2027-01-01"
+  },
+  "d2Tjs-KO_1Q": {
+   "at": "2027-01-02T20:18:36Z",
+   "quote": "i feel amazing just happy to be back out there competing happy to be back out there with the guys you don t realize how much you miss just competing really just doing the small things the energy the t",
+   "run_id": "2027-01-02T2017Z-20utc",
+   "slot_date": "2027-01-02"
   },
   "dFFQs9HGFKk": {
    "at": "2026-12-23T09:10:48Z",
@@ -2650,38 +2662,5 @@
    "slot_date": "2027-01-01"
   }
  },
- "pending": {
-  "UZeQVWMoJiw": {
-   "channel": "Phoenix Suns",
-   "clip_count": 5,
-   "content_type": "presser",
-   "date": "2027-01-02",
-   "is_one_off": false,
-   "queued_at": "2027-01-02T20:18:36Z",
-   "run_id": "2027-01-02T2017Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2027-01-02",
-   "speaker": "Oso Ighodaro",
-   "title": "Oso Ighodaro Shootaround Media Availability | 1-2-27",
-   "top_quote": "I felt a lot better the second game, felt more like myself. I got over that hump and got better each day.",
-   "video_id": "UZeQVWMoJiw"
-  },
-  "d2Tjs-KO_1Q": {
-   "channel": "Oklahoma City Thunder",
-   "clip_count": 9,
-   "content_type": "presser",
-   "date": "2027-01-02",
-   "is_one_off": false,
-   "queued_at": "2027-01-02T20:18:36Z",
-   "run_id": "2027-01-02T2017Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2027-01-02",
-   "speaker": "Jaylin Williams",
-   "title": "Shootaround Media Availability with Jaylin Williams | January 2, 2027 | OKC Thunder",
-   "top_quote": "I feel amazing. Just happy to be back out there competing. Happy to be back out there with the guys. You don't realize how much you miss just competing, really just doing the small things, the energy, the things that come with playing basketball. You don't realize how much you miss it so you don't have it. I love being back out there with the guys and out there with Loud City.",
-   "video_id": "d2Tjs-KO_1Q"
-  }
- }
+ "pending": {}
 }
