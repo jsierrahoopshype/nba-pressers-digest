@@ -20,7 +20,19 @@ From: [Dylan Harper On Spurs Putting Depth on Display During Win Streak](https:/
 
 <small>[Clip it](presserclips://clip?v=tACeYgfxd4o&t=155&q=5) · [Send to Slack](presserclips://clip?v=tACeYgfxd4o&t=155&q=5&slack=1)</small>
 
-**3. Collin Murray-Boyles — "Me developing an offensive game, being able to get to the rim, being able to space out." — Murray-Boyles on developing his offensive game and spacing** [02:47](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=167s)
+**3. Victor Wembanyama — "I appreciate good questions" — Victor Wembanyama on his appreciation for media engagement and thoughtful questions** [06:02](https://www.youtube.com/watch?v=yPHDDHD9e58&t=362s)
+
+**Unidentified speaker:** "I wanted to know to what extent do you appreciate the media exercise you are doing right now, with all these journalists in front of you? You send a message every time we send one, but you still manage to give different answers each time and even convey messages from time to time. How do you appreciate it?"
+
+**Victor Wembanyama:** "I appreciate good questions. There are certain questions that I have heard 100 times. I appreciate the good questions, I appreciate the interesting lists, the deeper questions. Sometimes I am just too tired and I just want to leave."
+
+[https://www.youtube.com/watch?v=yPHDDHD9e58&t=362s](https://www.youtube.com/watch?v=yPHDDHD9e58&t=362s)
+
+From: [Victor Wembanyama on Spurs Youth Seizing Every Opportunity During Win Streak](https://www.youtube.com/watch?v=yPHDDHD9e58) · *San Antonio Spurs*
+
+<small>[Clip it](presserclips://clip?v=yPHDDHD9e58&t=362&q=10) · [Send to Slack](presserclips://clip?v=yPHDDHD9e58&t=362&q=10&slack=1)</small>
+
+**4. Collin Murray-Boyles — "Me developing an offensive game, being able to get to the rim, being able to space out." — Murray-Boyles on developing his offensive game and spacing** [02:47](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=167s)
 
 Collin Murray-Boyles: "Definitely, definitely being able to relieve pressure off of them. Me developing an offensive game, being able to get to the rim, being able to space out on the three-point line. Me playing more as a wing, especially when it is me, Scottie, and Kawhi, being able to be viable and user-friendly in that lineup. Just creating habits, obviously Coach has been putting in a lot of work with me, creating this regimen that we have going on, me being better on-ball and off-ball, me holding my spots and stuff like that. So, it is just a lot of work going into it, but I think when Scottie comes back, me being viable on that side and then relieving pressure off of him and Kawhi when he comes back is going to be very crucial."
 
@@ -30,7 +42,7 @@ From: [Collin Murray-Boyles \| Post Game vs Clippers \| January 01, 2027](https:
 
 <small>[Clip it](presserclips://clip?v=Yn7Vn2vCqqE&t=167&q=3) · [Send to Slack](presserclips://clip?v=Yn7Vn2vCqqE&t=167&q=3&slack=1)</small>
 
-**4. Wendell Carter Jr. — "he's also fitting into our system too while doing that, which is hard to do" — Wendell Carter Jr. on Kevin Porter Jr.'s impact and fit** [03:48](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=228s)
+**5. Wendell Carter Jr. — "he's also fitting into our system too while doing that, which is hard to do" — Wendell Carter Jr. on Kevin Porter Jr.'s impact and fit** [03:48](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=228s)
 
 Wendell Carter Jr.: "Man, I've always loved his game since he first got in the league. I've always been a fan of his game and you know, he's very free-spirited. He plays his game the way he plays it and you know, he's also fitting into our system too while doing that, which is hard to do. And you know, he's one of those guys, instant offense, a lot of intensity, a lot of attention to detail, very high IQ player, very crafty. So he's one of those guys you love to have on your team for sure."
 
@@ -40,7 +52,7 @@ From: [POSTGAME SOUND: ORLANDO MAGIC VS. DETROIT PISTONS \| COACH SWEENEY & WEND
 
 <small>[Clip it](presserclips://clip?v=aEzDRSoCRQI&t=228&q=5) · [Send to Slack](presserclips://clip?v=aEzDRSoCRQI&t=228&q=5&slack=1)</small>
 
-**5. Ja'Kobi Walter — "His hands are just so active that you really always got to be on high alert" — Ja'Kobi Walter on the defensive impact of his teammate** [00:15](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=15s)
+**6. Ja'Kobi Walter — "His hands are just so active that you really always got to be on high alert" — Ja'Kobi Walter on the defensive impact of his teammate** [00:15](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=15s)
 
 Ja'Kobi Walter: "His hands are just so active that you really always got to be on high alert to get out in transition. He brings a lot of energy defensively. You know that you can ride the hip, get him to the basket, and he is always going to come clean it up. That is what he has been doing lately, and he really found that niche. He is really using every ability he has at a high level right now. It is insane."
 
@@ -50,7 +62,7 @@ From: [Ja'Kobi Walter \| Post Game vs Wizards \| January 1, 2027](https://www.yo
 
 <small>[Clip it](presserclips://clip?v=7lf7PJPDwZI&t=15&q=1) · [Send to Slack](presserclips://clip?v=7lf7PJPDwZI&t=15&q=1&slack=1)</small>
 
-**6. Kevin Huerter — "Offensively I feel like we've been pretty good in this homestand. Defensively I think we're putting together pretty good patches." — Kevin Huerter on the Pistons' improved offensive and defensive play** [00:04](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=4s)
+**7. Kevin Huerter — "Offensively I feel like we've been pretty good in this homestand. Defensively I think we're putting together pretty good patches." — Kevin Huerter on the Pistons' improved offensive and defensive play** [00:04](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=4s)
 
 Kevin Huerter: "Offensively I feel like we've been pretty good in this homestand. Defensively I think we're putting together pretty good patches throughout the game. I still think everyone in the locker room would tell you we think there's another level we can get to. Offensively we're playing for each other. You look at the shots every night, they're evenly distributed. We were talking about this the other day, how many teams in the league play that way, and right now it gets everyone going, clearly with two out, and that's how we got to play and we've been doing well at it."
 
@@ -60,7 +72,7 @@ From: [Post Game Press Conference l Kevin Huerter l Pistons vs. Orlando Magic I 
 
 <small>[Clip it](presserclips://clip?v=Br2ExpA4Srs&t=4&q=1) · [Send to Slack](presserclips://clip?v=Br2ExpA4Srs&t=4&q=1&slack=1)</small>
 
-**7. Santi Aldama — "I don't think I've been with a coach that's so methodical and tries to exploit every single action" — Santi Aldama on the coach's direct and methodical approach** [03:37](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=217s)
+**8. Santi Aldama — "I don't think I've been with a coach that's so methodical and tries to exploit every single action" — Santi Aldama on the coach's direct and methodical approach** [03:37](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=217s)
 
 Santi Aldama: "The way he goes about everything, he's just direct. He knows what he wants. He embraces whatever principles he wants to instill in us. He's like, 'Hey, this is what I want,' and we just kind of figure it out. That's why I think we're far away from our best version, because the more we learn the system, the more we're going to just exploit the other team. I don't think I've been with a coach that's so methodical and tries to exploit every single action. For us, it's just how can we put that to our advantage and kind of just do it every single time."
 
@@ -68,7 +80,7 @@ Santi Aldama: "The way he goes about everything, he's just direct. He knows what
 
 From: [Santi Aldama on Reading Houston’s Switches After 23 Points \| Mavericks Postgame vs. Rockets](https://www.youtube.com/watch?v=hOzCx9lG9GY) · *Dallas Mavericks*
 
-**8. Marcus Sasser — "He gets you going for sure. You need a coach like that though." — Marcus Sasser on Jason Kidd's coaching style** [01:41](https://www.youtube.com/watch?v=vKi9eob_u_E&t=101s)
+**9. Marcus Sasser — "He gets you going for sure. You need a coach like that though." — Marcus Sasser on Jason Kidd's coaching style** [01:41](https://www.youtube.com/watch?v=vKi9eob_u_E&t=101s)
 
 Marcus Sasser: "Fire. He gets you going for sure. You need a coach like that though. With 82 games, you are going to have games where you have low energy. He brings that same energy every day. So, being consistent like that as the leader he is, we need that."
 
@@ -76,7 +88,7 @@ Marcus Sasser: "Fire. He gets you going for sure. You need a coach like that tho
 
 From: [Marcus Sasser on His Houston Return, 20 Points and 5 Steals \| Mavericks Postgame vs. Rockets](https://www.youtube.com/watch?v=vKi9eob_u_E) · *Dallas Mavericks*
 
-**9. Kel'el Ware — "He likes to shoot mid-rangers. He likes to really just get to the line." — Kel'el Ware on defending Myles Turner's mid-range game** [00:20](https://www.youtube.com/watch?v=RvSQXme5nK4&t=20s)
+**10. Kel'el Ware — "He likes to shoot mid-rangers. He likes to really just get to the line." — Kel'el Ware on defending Myles Turner's mid-range game** [00:20](https://www.youtube.com/watch?v=RvSQXme5nK4&t=20s)
 
 Kel'el Ware: "He likes to shoot mid-rangers. He likes to really just get to the line. So I feel like in the first half I didn't really do a good job. I think he got me on two of them. I should have just stayed down and contested it late after he shot it, but I'm a shot blocker so I'm trying to go after it. But yeah, I got to stay on my feet more."
 
@@ -86,7 +98,7 @@ From: [Kel'el Ware Postgame Media Availability \| 1.1.27](https://www.youtube.co
 
 <small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=20&q=1) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=20&q=1&slack=1)</small>
 
-**10. Kobe Bufkin — "He's still super mobile, super athletic at the same time." — Kobe Bufkin on Alandre's versatility as a big man** [04:08](https://www.youtube.com/watch?v=heBD5BdcdG8&t=248s)
+**11. Kobe Bufkin — "He's still super mobile, super athletic at the same time." — Kobe Bufkin on Alandre's versatility as a big man** [04:08](https://www.youtube.com/watch?v=heBD5BdcdG8&t=248s)
 
 Kobe Bufkin: "He's a big guy, but he's what, 6'7" or something like this? So it's not like he's like 6'10" huge. He's still super mobile, super athletic at the same time. So to be able to do that, you know, he can guard one through five and then come clean shots and then go on offense and dunk on your best player. It's just high level stuff that we're witnessing right now."
 
@@ -95,6 +107,26 @@ Kobe Bufkin: "He's a big guy, but he's what, 6'7" or something like this? So it'
 From: [Toronto Raptors Full Media Availability \| Post Game vs Clippers \| January 1, 2027](https://www.youtube.com/watch?v=heBD5BdcdG8) · *Toronto Raptors*
 
 <small>[Clip it](presserclips://clip?v=heBD5BdcdG8&t=248&q=7) · [Send to Slack](presserclips://clip?v=heBD5BdcdG8&t=248&q=7&slack=1)</small>
+
+**12. Brady Manek — "he's great, as a rookie and doesn't seem like a rookie at all" — Brady Manek on Bamba Miller's versatility and character** [04:07](https://www.youtube.com/watch?v=rhpeosY-G78&t=247s)
+
+Brady Manek: "He's great, as a rookie and doesn't seem like a rookie at all, you know, the way he's been playing and the versatility that he brings as a player on the court but off the court, you know, he's even better person. I remember we went golfing in one of the other cities and he was playing his music from where he's from and just learned a lot about each other and building that chemistry off the court."
+
+[https://www.youtube.com/watch?v=rhpeosY-G78&t=247s](https://www.youtube.com/watch?v=rhpeosY-G78&t=247s)
+
+From: [Postgame Interviews \| Jan. 1, 2027 \| LA Clippers](https://www.youtube.com/watch?v=rhpeosY-G78) · *LA Clippers*
+
+<small>[Clip it](presserclips://clip?v=rhpeosY-G78&t=247&q=7) · [Send to Slack](presserclips://clip?v=rhpeosY-G78&t=247&q=7&slack=1)</small>
+
+**13. Tyler Herro — "playing a veteran team like that tonight, I think we fouled them too many times" — Tyler Herro on mentoring young teammates and defensive discipline** [00:36](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=36s)
+
+Tyler Herro: "It's really just encouraging them to keep going. Obviously, playing a veteran team like that tonight, I think we fouled them too many times, allowing them to get to the free throw line, which slows the game down and gets their guys in rhythm. Part of it was just the refs in this league are going to call fouls against younger players. So just being able to be as disciplined as possible, keeping our hands back. But overall, I thought all the young guys, **Brandon**, **Nate** obviously, **Cade** played really well tonight."
+
+[https://www.youtube.com/watch?v=yAaVx3cfkOY&t=36s](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=36s)
+
+From: [Tyler Herro Postgame Media Availability \| 1.1.27](https://www.youtube.com/watch?v=yAaVx3cfkOY) · *Milwaukee Bucks*
+
+<small>[Clip it](presserclips://clip?v=yAaVx3cfkOY&t=36&q=2) · [Send to Slack](presserclips://clip?v=yAaVx3cfkOY&t=36&q=2&slack=1)</small>
 
 ---
 
@@ -770,6 +802,110 @@ Santi Aldama: "I don't think I've been with a coach that's so methodical, trying
 
 ---
 
+## Postgame Interviews | Jan. 1, 2027 | LA Clippers — *LA Clippers*
+
+Source: [https://www.youtube.com/watch?v=rhpeosY-G78](https://www.youtube.com/watch?v=rhpeosY-G78)
+
+_Speakers identified: Tyronn Lue, Brady Manek_
+
+**1. Tyronn Lue — "it can be a dribble too late. It probably got to be a dribble too early" — Tyronn Lue on Clippers' high turnover rate and poor decision-making** [00:04](https://www.youtube.com/watch?v=rhpeosY-G78&t=4s)
+
+Tyronn Lue: "I think a couple times just getting a little too deep. They lead the league in turnovers. We talked about it before the game and it can be a dribble too late. It probably got to be a dribble too early when you make the pass and make the play. Sometimes I thought we over-penetrated, got caught in some bad spots and they took advantage of it."
+
+[https://www.youtube.com/watch?v=rhpeosY-G78&t=4s](https://www.youtube.com/watch?v=rhpeosY-G78&t=4s)
+
+<small>[Clip it](presserclips://clip?v=rhpeosY-G78&t=4&q=1) · [Send to Slack](presserclips://clip?v=rhpeosY-G78&t=4&q=1&slack=1)</small>
+
+**2. Tyronn Lue — "not looking to butt-dribble as much, just like going, creating the space and separation" — Tyronn Lue praises Keon Johnson's aggressive downhill play** [00:27](https://www.youtube.com/watch?v=rhpeosY-G78&t=27s)
+
+Tyronn Lue: "The pace he played with, like getting downhill, not looking to butt-dribble as much, just like going, creating the space and separation, either getting to his three-point shot or getting downhill, getting to the basket."
+
+[https://www.youtube.com/watch?v=rhpeosY-G78&t=27s](https://www.youtube.com/watch?v=rhpeosY-G78&t=27s)
+
+<small>[Clip it](presserclips://clip?v=rhpeosY-G78&t=27&q=2) · [Send to Slack](presserclips://clip?v=rhpeosY-G78&t=27&q=2&slack=1)</small>
+
+**3. Tyronn Lue — "they definitely give him the confidence and talking to him every timeout" — Tyronn Lue on mentoring young players and building confidence** [01:26](https://www.youtube.com/watch?v=rhpeosY-G78&t=86s)
+
+Tyronn Lue: "They definitely give him the confidence and talking to him every timeout when he makes mistakes, being encouraging and just learning from your mistakes. I think he is getting better and better each game, understanding where he is going to find his shots, how to make other guys better."
+
+[https://www.youtube.com/watch?v=rhpeosY-G78&t=86s](https://www.youtube.com/watch?v=rhpeosY-G78&t=86s)
+
+<small>[Clip it](presserclips://clip?v=rhpeosY-G78&t=86&q=3) · [Send to Slack](presserclips://clip?v=rhpeosY-G78&t=86&q=3&slack=1)</small>
+
+**4. Tyronn Lue — "it's a back-to-back, coming off an injury, and so just tough to even get to be" — Tyronn Lue on managing Brandon Boston Jr.'s return from injury** [01:54](https://www.youtube.com/watch?v=rhpeosY-G78&t=114s)
+
+Tyronn Lue: "It's a back-to-back, coming off an injury, and so just tough to even get to be probably every play back-to-backs, but he is giving everything he got, especially the circumstances that we are in. I got to do a better job of getting him in a better rhythm."
+
+[https://www.youtube.com/watch?v=rhpeosY-G78&t=114s](https://www.youtube.com/watch?v=rhpeosY-G78&t=114s)
+
+<small>[Clip it](presserclips://clip?v=rhpeosY-G78&t=114&q=4) · [Send to Slack](presserclips://clip?v=rhpeosY-G78&t=114&q=4&slack=1)</small>
+
+**5. Brady Manek — "it was definitely different, you know, coming back after my first time kind of being back" — Brady Manek on returning to Toronto after the trade** [02:15](https://www.youtube.com/watch?v=rhpeosY-G78&t=135s)
+
+Brady Manek: "It was definitely different, you know, coming back after my first time kind of being back in the city and I remember flying in yesterday or last night and kind of seeing all the the same spots, drove by where I used to live and it was kind of bittersweet in a way, but just good times I remember."
+
+[https://www.youtube.com/watch?v=rhpeosY-G78&t=135s](https://www.youtube.com/watch?v=rhpeosY-G78&t=135s)
+
+<small>[Clip it](presserclips://clip?v=rhpeosY-G78&t=135&q=5) · [Send to Slack](presserclips://clip?v=rhpeosY-G78&t=135&q=5&slack=1)</small>
+
+**6. Brady Manek — "just being prepared, you know, with whatever outcome presented itself" — Brady Manek on maintaining focus during the trade process** [02:59](https://www.youtube.com/watch?v=rhpeosY-G78&t=179s)
+
+Brady Manek: "Just being prepared, you know, with whatever outcome presented itself. That's kind of how I carry that mentality into playing games. It's just always being prepared and really just learning to control things that I can control. A lot of the things with the trade, I'm not going there making decisions. I was acting as if I was a Clipper in that time and in the end, I was a Clipper."
+
+[https://www.youtube.com/watch?v=rhpeosY-G78&t=179s](https://www.youtube.com/watch?v=rhpeosY-G78&t=179s)
+
+<small>[Clip it](presserclips://clip?v=rhpeosY-G78&t=179&q=6) · [Send to Slack](presserclips://clip?v=rhpeosY-G78&t=179&q=6&slack=1)</small>
+
+**7. Brady Manek — "he's great, as a rookie and doesn't seem like a rookie at all" — Brady Manek on Bamba Miller's versatility and character** [04:07](https://www.youtube.com/watch?v=rhpeosY-G78&t=247s)
+
+Brady Manek: "He's great, as a rookie and doesn't seem like a rookie at all, you know, the way he's been playing and the versatility that he brings as a player on the court but off the court, you know, he's even better person. I remember we went golfing in one of the other cities and he was playing his music from where he's from and just learned a lot about each other and building that chemistry off the court."
+
+[https://www.youtube.com/watch?v=rhpeosY-G78&t=247s](https://www.youtube.com/watch?v=rhpeosY-G78&t=247s)
+
+<small>[Clip it](presserclips://clip?v=rhpeosY-G78&t=247&q=7) · [Send to Slack](presserclips://clip?v=rhpeosY-G78&t=247&q=7&slack=1)</small>
+
+**8. Brady Manek — "when you're playing in an 82-game series, you're going to have to become friends" — Brady Manek on building relationships with teammates during long series** [04:52](https://www.youtube.com/watch?v=rhpeosY-G78&t=292s)
+
+Brady Manek: "It shows more what type of people they are. You got guys like I feel like **Jamal** always leads it and he's a great person. When you're playing in an 82-game series, you're going to have to become friends, you know what I mean, whether you like it or not. Fortunately, it's just good people at the end of the day."
+
+[https://www.youtube.com/watch?v=rhpeosY-G78&t=292s](https://www.youtube.com/watch?v=rhpeosY-G78&t=292s)
+
+<small>[Clip it](presserclips://clip?v=rhpeosY-G78&t=292&q=8) · [Send to Slack](presserclips://clip?v=rhpeosY-G78&t=292&q=8&slack=1)</small>
+
+**9. Brady Manek — "it's cool when you can still kind of put the the teams aside" — Brady Manek on his relationship with his first NBA coach** [05:37](https://www.youtube.com/watch?v=rhpeosY-G78&t=337s)
+
+Brady Manek: "It's cool when you can still kind of put the the teams aside and at the end of the day it's relationships built. That's what makes the game of basketball so special. You build these relationships through this game and it doesn't have to be taken so seriously unless you're on the court."
+
+[https://www.youtube.com/watch?v=rhpeosY-G78&t=337s](https://www.youtube.com/watch?v=rhpeosY-G78&t=337s)
+
+<small>[Clip it](presserclips://clip?v=rhpeosY-G78&t=337&q=9) · [Send to Slack](presserclips://clip?v=rhpeosY-G78&t=337&q=9&slack=1)</small>
+
+**10. Brady Manek — "when you're on the court, you're a whole different person. Off the court, I have that goofy side" — Brady Manek on balancing his competitive edge with his personality** [06:31](https://www.youtube.com/watch?v=rhpeosY-G78&t=391s)
+
+Brady Manek: "I love life, I love living life and I think it's so fun to kind of have I wouldn't really say two different identities, but it's kind of that competitor edge where you have when you're on the court, you're a whole different person. Off the court, I have that goofy side, excuse me. But yeah, when they say that, it's off the court those relationships and you're away from the basketball court just having fun, having a good time."
+
+[https://www.youtube.com/watch?v=rhpeosY-G78&t=391s](https://www.youtube.com/watch?v=rhpeosY-G78&t=391s)
+
+<small>[Clip it](presserclips://clip?v=rhpeosY-G78&t=391&q=10) · [Send to Slack](presserclips://clip?v=rhpeosY-G78&t=391&q=10&slack=1)</small>
+
+**11. Brady Manek — "he has that versatility of at his size that he can move" — Brady Manek on the challenge of playing against defensive-minded players** [07:25](https://www.youtube.com/watch?v=rhpeosY-G78&t=445s)
+
+Brady Manek: "It's tough for sure. I mean you saw it tonight. He has that versatility of at his size that he can move. You have a big on him where most of the times he may be a little faster too, but at his size he's just as strong. So he's going to be a problem for sure and so early in his career it's going to be dangerous."
+
+[https://www.youtube.com/watch?v=rhpeosY-G78&t=445s](https://www.youtube.com/watch?v=rhpeosY-G78&t=445s)
+
+<small>[Clip it](presserclips://clip?v=rhpeosY-G78&t=445&q=11) · [Send to Slack](presserclips://clip?v=rhpeosY-G78&t=445&q=11&slack=1)</small>
+
+**12. Brady Manek — "he's great, you know, he's usually with the bigs, but he's still playing when we have scrimmages" — Brady Manek on working with Amir Johnson** [07:54](https://www.youtube.com/watch?v=rhpeosY-G78&t=474s)
+
+Brady Manek: "He's great, you know, he's usually with the bigs, but he's still playing when we have scrimmages and stuff. He'll hop in and play and he always hits me with the fact that he was the last high school, I'm drafty, so all that good stuff, yeah he's great."
+
+[https://www.youtube.com/watch?v=rhpeosY-G78&t=474s](https://www.youtube.com/watch?v=rhpeosY-G78&t=474s)
+
+<small>[Clip it](presserclips://clip?v=rhpeosY-G78&t=474&q=12) · [Send to Slack](presserclips://clip?v=rhpeosY-G78&t=474&q=12&slack=1)</small>
+
+---
+
 ## Ime Udoka on Marcus Smart, Tari Eason and Dusty May | Rockets Pregame vs. Mavericks — *Dallas Mavericks*
 
 Source: [https://www.youtube.com/watch?v=soXkOK_XfJU](https://www.youtube.com/watch?v=soXkOK_XfJU)
@@ -975,3 +1111,109 @@ Tyler Herro: "Obviously he's been playing a lot more right now. I think I said i
 [https://www.youtube.com/watch?v=yAaVx3cfkOY&t=270s](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=270s)
 
 <small>[Clip it](presserclips://clip?v=yAaVx3cfkOY&t=270&q=6) · [Send to Slack](presserclips://clip?v=yAaVx3cfkOY&t=270&q=6&slack=1)</small>
+
+---
+
+## Victor Wembanyama on Spurs Youth Seizing Every Opportunity During Win Streak — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=yPHDDHD9e58](https://www.youtube.com/watch?v=yPHDDHD9e58)
+
+_Speakers identified: Victor Wembanyama, Unidentified speaker_
+
+**1. Victor Wembanyama — "these guys are seizing every opportunity" — Victor Wembanyama on the development of teammates Malaki Branham and Blake Wesley** [00:15](https://www.youtube.com/watch?v=yPHDDHD9e58&t=15s)
+
+Victor Wembanyama: "I am proud of them. It is a little fun. All of them are at different levels obviously, but these guys are seizing every opportunity."
+
+[https://www.youtube.com/watch?v=yPHDDHD9e58&t=15s](https://www.youtube.com/watch?v=yPHDDHD9e58&t=15s)
+
+<small>[Clip it](presserclips://clip?v=yPHDDHD9e58&t=15&q=1) · [Send to Slack](presserclips://clip?v=yPHDDHD9e58&t=15&q=1&slack=1)</small>
+
+**2. Victor Wembanyama — "the standard that we set every day" — Victor Wembanyama on the team's resilience despite injury setbacks** [00:36](https://www.youtube.com/watch?v=yPHDDHD9e58&t=36s)
+
+Victor Wembanyama: "The standard that we set every day, the will to win, and also the fact that we are having injuries, also reveals different roles and different degrees of responsibility in everybody."
+
+[https://www.youtube.com/watch?v=yPHDDHD9e58&t=36s](https://www.youtube.com/watch?v=yPHDDHD9e58&t=36s)
+
+<small>[Clip it](presserclips://clip?v=yPHDDHD9e58&t=36&q=2) · [Send to Slack](presserclips://clip?v=yPHDDHD9e58&t=36&q=2&slack=1)</small>
+
+**3. Victor Wembanyama — "I feel like we are more mature now" — Victor Wembanyama on the team's increased maturity compared to last season** [01:05](https://www.youtube.com/watch?v=yPHDDHD9e58&t=65s)
+
+Victor Wembanyama: "It does feel different. I feel like we are more mature now."
+
+[https://www.youtube.com/watch?v=yPHDDHD9e58&t=65s](https://www.youtube.com/watch?v=yPHDDHD9e58&t=65s)
+
+<small>[Clip it](presserclips://clip?v=yPHDDHD9e58&t=65&q=3) · [Send to Slack](presserclips://clip?v=yPHDDHD9e58&t=65&q=3&slack=1)</small>
+
+**4. Victor Wembanyama — "a guiding principle that is stronger than anything is love" — Victor Wembanyama on the importance of love as a guiding principle** [01:38](https://www.youtube.com/watch?v=yPHDDHD9e58&t=98s)
+
+Victor Wembanyama: "A guiding principle that is stronger than anything is love, and you cannot fake love. Anything that you love enough to put energy into, nothing should stop you from doing it, you know? No matter what it is. If it is basketball, then it is all green light for you because we all choose what to do with our lives."
+
+[https://www.youtube.com/watch?v=yPHDDHD9e58&t=98s](https://www.youtube.com/watch?v=yPHDDHD9e58&t=98s)
+
+<small>[Clip it](presserclips://clip?v=yPHDDHD9e58&t=98&q=4) · [Send to Slack](presserclips://clip?v=yPHDDHD9e58&t=98&q=4&slack=1)</small>
+
+**5. Victor Wembanyama — "I think his footwork" — Victor Wembanyama on the impressive footwork of AJ Johnson** [02:29](https://www.youtube.com/watch?v=yPHDDHD9e58&t=149s)
+
+Victor Wembanyama: "I think his footwork."
+
+[https://www.youtube.com/watch?v=yPHDDHD9e58&t=149s](https://www.youtube.com/watch?v=yPHDDHD9e58&t=149s)
+
+<small>[Clip it](presserclips://clip?v=yPHDDHD9e58&t=149&q=5) · [Send to Slack](presserclips://clip?v=yPHDDHD9e58&t=149&q=5&slack=1)</small>
+
+**6. Victor Wembanyama — "I am very proud" — Victor Wembanyama on his pride in French players succeeding in the NBA** [02:43](https://www.youtube.com/watch?v=yPHDDHD9e58&t=163s)
+
+Victor Wembanyama: "I am very proud. We have three French guys on the court multiple times tonight. It is good. I really like to see these guys. I view them very differently as I do the other players, obviously, because even like when they play well, even if it is against me, I am like, yeah, okay, this is for the national team."
+
+[https://www.youtube.com/watch?v=yPHDDHD9e58&t=163s](https://www.youtube.com/watch?v=yPHDDHD9e58&t=163s)
+
+<small>[Clip it](presserclips://clip?v=yPHDDHD9e58&t=163&q=6) · [Send to Slack](presserclips://clip?v=yPHDDHD9e58&t=163&q=6&slack=1)</small>
+
+**7. Victor Wembanyama — "I tried, but I got to stay healthy" — Victor Wembanyama on balancing personal performance with health and team needs** [03:27](https://www.youtube.com/watch?v=yPHDDHD9e58&t=207s)
+
+Victor Wembanyama: "I tried, but I got to stay healthy, so we have to do the right thing. It was more for **Tre Jones**."
+
+[https://www.youtube.com/watch?v=yPHDDHD9e58&t=207s](https://www.youtube.com/watch?v=yPHDDHD9e58&t=207s)
+
+<small>[Clip it](presserclips://clip?v=yPHDDHD9e58&t=207&q=7) · [Send to Slack](presserclips://clip?v=yPHDDHD9e58&t=207&q=7&slack=1)</small>
+
+**8. Victor Wembanyama — "he is just learning the game more and more" — Victor Wembanyama on the growth of Devin Vassell in his second season** [04:03](https://www.youtube.com/watch?v=yPHDDHD9e58&t=243s)
+
+Victor Wembanyama: "I love growth. He is just learning the game more and more. I feel like he has always known how to get a bucket, but he is learning how to use his abilities to the best for the system, for all of us. He has always been willing to sacrifice, just like all of us, but he is doing it in a more and more efficient way because we also trust him to go get a bucket, which he knows how to do."
+
+[https://www.youtube.com/watch?v=yPHDDHD9e58&t=243s](https://www.youtube.com/watch?v=yPHDDHD9e58&t=243s)
+
+<small>[Clip it](presserclips://clip?v=yPHDDHD9e58&t=243&q=8) · [Send to Slack](presserclips://clip?v=yPHDDHD9e58&t=243&q=8&slack=1)</small>
+
+**9. Victor Wembanyama — "at the end of the day my main responsibility is for my team" — Victor Wembanyama on balancing load management with the desire to play** [04:46](https://www.youtube.com/watch?v=yPHDDHD9e58&t=286s)
+
+Victor Wembanyama: "At the end of the day my main responsibility is for my team. It is my job. I want to play 82 games, of course, but I want to play as many games as possible and sometimes that goes with resting an injury, you know, resting a thing or soreness. So it is always a hard thing to balance, but I try to always do the best thing for my team."
+
+[https://www.youtube.com/watch?v=yPHDDHD9e58&t=286s](https://www.youtube.com/watch?v=yPHDDHD9e58&t=286s)
+
+<small>[Clip it](presserclips://clip?v=yPHDDHD9e58&t=286&q=9) · [Send to Slack](presserclips://clip?v=yPHDDHD9e58&t=286&q=9&slack=1)</small>
+
+**10. Victor Wembanyama — "I appreciate good questions" — Victor Wembanyama on his appreciation for media engagement and thoughtful questions** [06:02](https://www.youtube.com/watch?v=yPHDDHD9e58&t=362s)
+
+**Unidentified speaker:** "I wanted to know to what extent do you appreciate the media exercise you are doing right now, with all these journalists in front of you? You send a message every time we send one, but you still manage to give different answers each time and even convey messages from time to time. How do you appreciate it?"
+
+**Victor Wembanyama:** "I appreciate good questions. There are certain questions that I have heard 100 times. I appreciate the good questions, I appreciate the interesting lists, the deeper questions. Sometimes I am just too tired and I just want to leave."
+
+[https://www.youtube.com/watch?v=yPHDDHD9e58&t=362s](https://www.youtube.com/watch?v=yPHDDHD9e58&t=362s)
+
+<small>[Clip it](presserclips://clip?v=yPHDDHD9e58&t=362&q=10) · [Send to Slack](presserclips://clip?v=yPHDDHD9e58&t=362&q=10&slack=1)</small>
+
+**11. Victor Wembanyama — "the general level of the league has gone up" — Victor Wembanyama on the rising competitive level across the NBA** [07:00](https://www.youtube.com/watch?v=yPHDDHD9e58&t=420s)
+
+Victor Wembanyama: "I think it is Boston. The defense of Boston, I did not think it was that strong. I think the general level of the league has gone up."
+
+[https://www.youtube.com/watch?v=yPHDDHD9e58&t=420s](https://www.youtube.com/watch?v=yPHDDHD9e58&t=420s)
+
+<small>[Clip it](presserclips://clip?v=yPHDDHD9e58&t=420&q=11) · [Send to Slack](presserclips://clip?v=yPHDDHD9e58&t=420&q=11&slack=1)</small>
+
+**12. Victor Wembanyama — "it is much easier to realize it here" — Victor Wembanyama on his perception of his popularity in France versus the US** [07:32](https://www.youtube.com/watch?v=yPHDDHD9e58&t=452s)
+
+Victor Wembanyama: "It is much easier to realize it here. I do not really realize it, because in addition, in France, it will often be to go out, walk, market, etc. Here it is rarer."
+
+[https://www.youtube.com/watch?v=yPHDDHD9e58&t=452s](https://www.youtube.com/watch?v=yPHDDHD9e58&t=452s)
+
+<small>[Clip it](presserclips://clip?v=yPHDDHD9e58&t=452&q=12) · [Send to Slack](presserclips://clip?v=yPHDDHD9e58&t=452&q=12&slack=1)</small>
