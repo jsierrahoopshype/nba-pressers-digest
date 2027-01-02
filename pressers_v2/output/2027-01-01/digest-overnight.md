@@ -1,5 +1,7 @@
 # NBA Pressers — 2027-01-01
 
+[Podcasts & shows](podcasts-overnight.md)
+
 # Best of the best
 
 **1. Anthony Davis — "we want to look at the team, see what we have. It's going to be tricky" — Anthony Davis on the team's approach to the trade deadline** [13:46](https://www.youtube.com/watch?v=4GIkkqQUqvM&t=826s)

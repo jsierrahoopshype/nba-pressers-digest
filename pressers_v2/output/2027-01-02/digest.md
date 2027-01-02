@@ -1,5 +1,7 @@
 # NBA Pressers — 2027-01-02
 
+[Podcasts & shows](podcasts.md)
+
 # Best of the best
 
 **1. Trae Young — "Obviously it's tough obviously not having him here anymore, but me as a teammate of his, I am" — Trae Young on his reaction to Anthony Davis's trade** [08:52](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=532s)
