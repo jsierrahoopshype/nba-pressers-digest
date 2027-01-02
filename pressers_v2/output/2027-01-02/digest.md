@@ -80,7 +80,27 @@ From: [Post Game Press Conference l Kevin Huerter l Pistons vs. Orlando Magic I 
 
 <small>[Clip it](presserclips://clip?v=Br2ExpA4Srs&t=4&q=1) · [Send to Slack](presserclips://clip?v=Br2ExpA4Srs&t=4&q=1&slack=1)</small>
 
-**9. Santi Aldama — "I don't think I've been with a coach that's so methodical and tries to exploit every single action" — Santi Aldama on the coach's direct and methodical approach** [03:37](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=217s)
+**9. Trae Young — "It's going to take some time for him to still understand this game" — Trae Young on AJ Dybantsa's growth after Anthony Davis's departure** [07:37](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=457s)
+
+Trae Young: "He's going to continue to get better throughout this whole season, not just these first few games. Without **Anthony Davis** being here anymore, it's going to take some time for him to still understand this game. He's a rookie, he's going to have great games, he's going to have games that he looks like a rookie and we may have to pick him up, but tonight he played really good, was aggressive, got to the line, was getting some calls tonight and that's good."
+
+[https://www.youtube.com/watch?v=XqEVMZd6jDs&t=457s](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=457s)
+
+From: [Media Availability: Coach Caporn, Trae Young, and AJ Dybantsa \| 1.1.27](https://www.youtube.com/watch?v=XqEVMZd6jDs) · *Washington Wizards*
+
+<small>[Clip it](presserclips://clip?v=XqEVMZd6jDs&t=457&q=4) · [Send to Slack](presserclips://clip?v=XqEVMZd6jDs&t=457&q=4&slack=1)</small>
+
+**10. AJ Dybantsa — "He was like the perfect vet for me, kind of taught me the ins and outs" — AJ Dybantsa on the impact of Anthony Davis as his veteran mentor** [13:06](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=786s)
+
+AJ Dybantsa: "Coming into the league, you want somebody that's been in the game for 15 plus years, who won a championship, who's top 75 all time. He was like the perfect vet for me, kind of taught me the ins and outs, taught me a little routine that I'm going to keep probably throughout my whole NBA career. Taught me easy ways to score, easy way to get rebounds, like that's somebody you want."
+
+[https://www.youtube.com/watch?v=XqEVMZd6jDs&t=786s](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=786s)
+
+From: [Media Availability: Coach Caporn, Trae Young, and AJ Dybantsa \| 1.1.27](https://www.youtube.com/watch?v=XqEVMZd6jDs) · *Washington Wizards*
+
+<small>[Clip it](presserclips://clip?v=XqEVMZd6jDs&t=786&q=6) · [Send to Slack](presserclips://clip?v=XqEVMZd6jDs&t=786&q=6&slack=1)</small>
+
+**11. Santi Aldama — "I don't think I've been with a coach that's so methodical and tries to exploit every single action" — Santi Aldama on the coach's direct and methodical approach** [03:37](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=217s)
 
 Santi Aldama: "The way he goes about everything, he's just direct. He knows what he wants. He embraces whatever principles he wants to instill in us. He's like, 'Hey, this is what I want,' and we just kind of figure it out. That's why I think we're far away from our best version, because the more we learn the system, the more we're going to just exploit the other team. I don't think I've been with a coach that's so methodical and tries to exploit every single action. For us, it's just how can we put that to our advantage and kind of just do it every single time."
 
@@ -88,7 +108,7 @@ Santi Aldama: "The way he goes about everything, he's just direct. He knows what
 
 From: [Santi Aldama on Reading Houston’s Switches After 23 Points \| Mavericks Postgame vs. Rockets](https://www.youtube.com/watch?v=hOzCx9lG9GY) · *Dallas Mavericks*
 
-**10. Marcus Sasser — "He gets you going for sure. You need a coach like that though." — Marcus Sasser on Jason Kidd's coaching style** [01:41](https://www.youtube.com/watch?v=vKi9eob_u_E&t=101s)
+**12. Marcus Sasser — "He gets you going for sure. You need a coach like that though." — Marcus Sasser on Jason Kidd's coaching style** [01:41](https://www.youtube.com/watch?v=vKi9eob_u_E&t=101s)
 
 Marcus Sasser: "Fire. He gets you going for sure. You need a coach like that though. With 82 games, you are going to have games where you have low energy. He brings that same energy every day. So, being consistent like that as the leader he is, we need that."
 
@@ -96,7 +116,7 @@ Marcus Sasser: "Fire. He gets you going for sure. You need a coach like that tho
 
 From: [Marcus Sasser on His Houston Return, 20 Points and 5 Steals \| Mavericks Postgame vs. Rockets](https://www.youtube.com/watch?v=vKi9eob_u_E) · *Dallas Mavericks*
 
-**11. Kel'el Ware — "He likes to shoot mid-rangers. He likes to really just get to the line." — Kel'el Ware on defending Myles Turner's mid-range game** [00:20](https://www.youtube.com/watch?v=RvSQXme5nK4&t=20s)
+**13. Kel'el Ware — "He likes to shoot mid-rangers. He likes to really just get to the line." — Kel'el Ware on defending Myles Turner's mid-range game** [00:20](https://www.youtube.com/watch?v=RvSQXme5nK4&t=20s)
 
 Kel'el Ware: "He likes to shoot mid-rangers. He likes to really just get to the line. So I feel like in the first half I didn't really do a good job. I think he got me on two of them. I should have just stayed down and contested it late after he shot it, but I'm a shot blocker so I'm trying to go after it. But yeah, I got to stay on my feet more."
 
@@ -106,7 +126,7 @@ From: [Kel'el Ware Postgame Media Availability \| 1.1.27](https://www.youtube.co
 
 <small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=20&q=1) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=20&q=1&slack=1)</small>
 
-**12. Kobe Bufkin — "He's still super mobile, super athletic at the same time." — Kobe Bufkin on Alandre's versatility as a big man** [04:08](https://www.youtube.com/watch?v=heBD5BdcdG8&t=248s)
+**14. Kobe Bufkin — "He's still super mobile, super athletic at the same time." — Kobe Bufkin on Alandre's versatility as a big man** [04:08](https://www.youtube.com/watch?v=heBD5BdcdG8&t=248s)
 
 Kobe Bufkin: "He's a big guy, but he's what, 6'7" or something like this? So it's not like he's like 6'10" huge. He's still super mobile, super athletic at the same time. So to be able to do that, you know, he can guard one through five and then come clean shots and then go on offense and dunk on your best player. It's just high level stuff that we're witnessing right now."
 
@@ -116,15 +136,21 @@ From: [Toronto Raptors Full Media Availability \| Post Game vs Clippers \| Janua
 
 <small>[Clip it](presserclips://clip?v=heBD5BdcdG8&t=248&q=7) · [Send to Slack](presserclips://clip?v=heBD5BdcdG8&t=248&q=7&slack=1)</small>
 
-**13. Tyler Herro — "playing a veteran team like that tonight, I think we fouled them too many times" — Tyler Herro on mentoring young teammates and defensive discipline** [00:36](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=36s)
+---
 
-Tyler Herro: "It's really just encouraging them to keep going. Obviously, playing a veteran team like that tonight, I think we fouled them too many times, allowing them to get to the free throw line, which slows the game down and gets their guys in rhythm. Part of it was just the refs in this league are going to call fouls against younger players. So just being able to be as disciplined as possible, keeping our hands back. But overall, I thought all the young guys, **Brandon**, **Nate** obviously, **Cade** played really well tonight."
+## Full Spurs at Wizards Postgame Media Availability: Mitch Johnson, Victor Wembanyama and Others — *San Antonio Spurs*
 
-[https://www.youtube.com/watch?v=yAaVx3cfkOY&t=36s](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=36s)
+Source: [https://www.youtube.com/watch?v=-hdJkj0dDK8](https://www.youtube.com/watch?v=-hdJkj0dDK8)
 
-From: [Tyler Herro Postgame Media Availability \| 1.1.27](https://www.youtube.com/watch?v=yAaVx3cfkOY) · *Milwaukee Bucks*
+_Speakers identified: Mitch Johnson, Victor Wembanyama, Ja'Kobi Gillespie_
 
-<small>[Clip it](presserclips://clip?v=yAaVx3cfkOY&t=36&q=2) · [Send to Slack](presserclips://clip?v=yAaVx3cfkOY&t=36&q=2&slack=1)</small>
+**15. Victor Wembanyama — "I find that the level general of the league has augmented" — Victor Wembanyama on the improved level of the NBA** [18:22](https://www.youtube.com/watch?v=-hdJkj0dDK8&t=1102s)
+
+Victor Wembanyama: "Je trouve que le niveau général de la ligue a augmenté. Après il y a certains c'est pas forcément c'est pas forcément la question mais le Jazz par exemple qui était qui avait un très mauvais bilan en début de saison mais qui était pas aussi mauvais que ça au final qui avait eu une série de matchs difficiles mais qui était meilleur que ce que leur bilan disait. Les Clippers aussi c'est pareil. Je trouve que le niveau général de la ligue a augmenté."
+
+[https://www.youtube.com/watch?v=-hdJkj0dDK8&t=1102s](https://www.youtube.com/watch?v=-hdJkj0dDK8&t=1102s)
+
+<small>[Clip it](presserclips://clip?v=-hdJkj0dDK8&t=1102&q=15) · [Send to Slack](presserclips://clip?v=-hdJkj0dDK8&t=1102&q=15&slack=1)</small>
 
 ---
 
@@ -463,6 +489,70 @@ Will Hardy: "I think he's learning his teammates pretty quickly. I think he's un
 [https://www.youtube.com/watch?v=W35r2SFYvoI&t=274s](https://www.youtube.com/watch?v=W35r2SFYvoI&t=274s)
 
 <small>[Clip it](presserclips://clip?v=W35r2SFYvoI&t=274&q=5) · [Send to Slack](presserclips://clip?v=W35r2SFYvoI&t=274&q=5&slack=1)</small>
+
+---
+
+## Media Availability: Coach Caporn, Trae Young, and AJ Dybantsa | 1.1.27 — *Washington Wizards*
+
+Source: [https://www.youtube.com/watch?v=XqEVMZd6jDs](https://www.youtube.com/watch?v=XqEVMZd6jDs)
+
+_Speakers identified: Adam Caporn, Trae Young, AJ Dybantsa_
+
+**1. Adam Caporn — "They're putting a small guy on him and cross-matching and that, credit to his shooting, probably helps" — Adam Caporn on the challenges of cross-matching against Trae Young** [01:12](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=72s)
+
+Adam Caporn: "They're putting a small guy on him and cross-matching and that, credit to his shooting, probably helps take away some of that. We've worked on it, but we've got more work to do to be able to generate opportunities for him to find the pocket and catch in the paint. I thought he did a pretty good job of that, we didn't find him enough because we just got to work on it more and get better at it, so we'll look at that."
+
+[https://www.youtube.com/watch?v=XqEVMZd6jDs&t=72s](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=72s)
+
+<small>[Clip it](presserclips://clip?v=XqEVMZd6jDs&t=72&q=1) · [Send to Slack](presserclips://clip?v=XqEVMZd6jDs&t=72&q=1&slack=1)</small>
+
+**2. Adam Caporn — "What they're putting a small on him and Victor Wembanyama is standing in the paint, it's hard" — Adam Caporn on the difficulty of playing with Victor Wembanyama** [01:40](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=100s)
+
+Adam Caporn: "What they're putting a small on him and **Victor Wembanyama** is standing in the paint, it's hard. It's hard for him to pop and shoot threes because they just got a small and they're switching, so we've got to find solutions to that and help him."
+
+[https://www.youtube.com/watch?v=XqEVMZd6jDs&t=100s](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=100s)
+
+<small>[Clip it](presserclips://clip?v=XqEVMZd6jDs&t=100&q=2) · [Send to Slack](presserclips://clip?v=XqEVMZd6jDs&t=100&q=2&slack=1)</small>
+
+**3. Adam Caporn — "The minutes when Anthony Davis was out, Alex would be the five, that's our strategy now" — Adam Caporn on team strategy following Anthony Davis's trade** [04:05](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=245s)
+
+Adam Caporn: "When Alex and **Anthony Davis** were on the court together, you got to play a little bit differently and we had a plan for that. Then the minutes when **Anthony Davis** was out, Alex would be the five, that's our strategy now. That's something we'd already been doing. We need to do a better job keeping teams away from the rim while we are smaller."
+
+[https://www.youtube.com/watch?v=XqEVMZd6jDs&t=245s](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=245s)
+
+<small>[Clip it](presserclips://clip?v=XqEVMZd6jDs&t=245&q=3) · [Send to Slack](presserclips://clip?v=XqEVMZd6jDs&t=245&q=3&slack=1)</small>
+
+**4. Trae Young — "It's going to take some time for him to still understand this game" — Trae Young on AJ Dybantsa's growth after Anthony Davis's departure** [07:37](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=457s)
+
+Trae Young: "He's going to continue to get better throughout this whole season, not just these first few games. Without **Anthony Davis** being here anymore, it's going to take some time for him to still understand this game. He's a rookie, he's going to have great games, he's going to have games that he looks like a rookie and we may have to pick him up, but tonight he played really good, was aggressive, got to the line, was getting some calls tonight and that's good."
+
+[https://www.youtube.com/watch?v=XqEVMZd6jDs&t=457s](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=457s)
+
+<small>[Clip it](presserclips://clip?v=XqEVMZd6jDs&t=457&q=4) · [Send to Slack](presserclips://clip?v=XqEVMZd6jDs&t=457&q=4&slack=1)</small>
+
+**5. Trae Young — "I have a relationship with him, I used to be with his agency too" — Trae Young on his relationship with Draymond Green** [09:41](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=581s)
+
+Trae Young: "I have a relationship with him, I used to be with his agency too, so we have a good relationship for sure."
+
+[https://www.youtube.com/watch?v=XqEVMZd6jDs&t=581s](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=581s)
+
+<small>[Clip it](presserclips://clip?v=XqEVMZd6jDs&t=581&q=5) · [Send to Slack](presserclips://clip?v=XqEVMZd6jDs&t=581&q=5&slack=1)</small>
+
+**6. AJ Dybantsa — "He was like the perfect vet for me, kind of taught me the ins and outs" — AJ Dybantsa on the impact of Anthony Davis as his veteran mentor** [13:06](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=786s)
+
+AJ Dybantsa: "Coming into the league, you want somebody that's been in the game for 15 plus years, who won a championship, who's top 75 all time. He was like the perfect vet for me, kind of taught me the ins and outs, taught me a little routine that I'm going to keep probably throughout my whole NBA career. Taught me easy ways to score, easy way to get rebounds, like that's somebody you want."
+
+[https://www.youtube.com/watch?v=XqEVMZd6jDs&t=786s](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=786s)
+
+<small>[Clip it](presserclips://clip?v=XqEVMZd6jDs&t=786&q=6) · [Send to Slack](presserclips://clip?v=XqEVMZd6jDs&t=786&q=6&slack=1)</small>
+
+**7. AJ Dybantsa — "The way that they can trust their teammates, the way that they can easily get two feet" — AJ Dybantsa on what the team can learn from the Spurs** [14:36](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=876s)
+
+AJ Dybantsa: "The way that they can trust their teammates, the way that they can easily get two feet in the paint, play off two, draw fouls, I think we can take that from them. I knew **Dylan Harper** for a long time, probably since seventh grade, growing up going all these camps together, but I mean his downhill ability, super crazy, could finish with both hands, damn near had a triple double today."
+
+[https://www.youtube.com/watch?v=XqEVMZd6jDs&t=876s](https://www.youtube.com/watch?v=XqEVMZd6jDs&t=876s)
+
+<small>[Clip it](presserclips://clip?v=XqEVMZd6jDs&t=876&q=7) · [Send to Slack](presserclips://clip?v=XqEVMZd6jDs&t=876&q=7&slack=1)</small>
 
 ---
 
