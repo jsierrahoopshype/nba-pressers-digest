@@ -1,0 +1,257 @@
+{
+  "video_title": "Santi Aldama on Reading Houston’s Switches After 23 Points | Mavericks Postgame vs. Rockets",
+  "speakers_seen": [
+    "Santi Aldama"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Santi Aldama",
+      "timestamp": "00:18",
+      "summary_phrase": "Santi Aldama on the team's collective energy and discipline",
+      "names_mentioned": [
+        "Musa",
+        "Zack"
+      ],
+      "excerpt": "We were not thinking about who wasn't playing, we were thinking about who was playing",
+      "quote": "We just wanted it more. We played with great energy, great poise, great game plan discipline. We were not thinking about who wasn't playing, we were thinking about who was playing and how we could maximize that. We made great reads, we were thinking about putting the team first all the time. We were making hustle plays like Musa, Rez, I think throughout the game they just made big, big plays, energy plays. Zack, SAS, obviously. So yeah, I just think we wanted it more.",
+      "text_blocks": [],
+      "start_seconds": 18,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Santi Aldama on the Mavericks win over Houston: We just wanted it more. We played with great energy, great poise, and great game plan discipline.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Santi Aldama discusses the team's collective energy and discipline following a victory against the Houston Rockets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Santi Aldama",
+      "timestamp": "00:50",
+      "summary_phrase": "Santi Aldama on exploiting defensive switches",
+      "names_mentioned": [],
+      "excerpt": "Once you exploit that, then they're going to help, find the open guy and just make the right read",
+      "quote": "Just read the defense. They were switching one through five. You can't really do that if you have undersized guys, so just taking advantage of that. Once you exploit that, then they're going to help, find the open guy and just make the right read. At the end of the day, I wanted the Mavericks to get the best shot every time and I feel like we all did a great job at just finding that.",
+      "text_blocks": [],
+      "start_seconds": 50,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Santi Aldama on exploiting the Rockets defensive switches: You cannot really do that if you have undersized guys. Once you exploit that, then they are going to help, find the open guy and just make the right read.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Santi Aldama explains how the Mavericks exploited the Rockets' defensive switching scheme during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Santi Aldama",
+      "timestamp": "01:10",
+      "summary_phrase": "Santi Aldama on team rim protection and extra effort",
+      "names_mentioned": [
+        "Zack"
+      ],
+      "excerpt": "I think this was an extra effort game",
+      "quote": "I think this was an extra effort game. They are a great offensive rebounding team and I don't think they punished us as much as they punish other teams. Obviously Musa and Rez were unbelievable, but for them to be unbelievable, we and the rest of us had to help them out. Just jumping, getting a hand on the ball, that kind of deal. Zack obviously does what he does. SAS had a bunch of steals, so I think just energy plays, being in the right spot, talking. Late in the game we made a couple mistakes and we never put our head down. We were just next play, next play, next play. How can we win this game? And that's what high-level teams do.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Santi Aldama on the team effort against Houston: I think this was an extra effort game. They are a great offensive rebounding team and I do not think they punished us as much as they punish other teams.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Santi Aldama highlights the team's defensive effort and rebounding against the Rockets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Santi Aldama",
+      "timestamp": "02:09",
+      "summary_phrase": "Santi Aldama on team chemistry and system familiarity",
+      "names_mentioned": [],
+      "excerpt": "We're far away from our best version, but every day we take steps in the right direction",
+      "quote": "Chemistry, having guys back, familiarity with the system, with the coaches. At the end of the day, we're a very new team in lots of aspects. I feel like as time goes by, we're far away from our best version, but every day we take steps in the right direction. We take every day very seriously and I think our daily work is what's allowing us to gel faster than normal.",
+      "text_blocks": [],
+      "start_seconds": 129,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Santi Aldama on the new Mavericks roster: We are a very new team in lots of aspects. I feel like as time goes by, we are far away from our best version, but every day we take steps in the right direction.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama reflects on the team's growing chemistry and familiarity with the coaching staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Santi Aldama",
+      "timestamp": "03:37",
+      "summary_phrase": "Santi Aldama on the coach's direct and methodical approach",
+      "names_mentioned": [],
+      "excerpt": "I don't think I've been with a coach that's so methodical and tries to exploit every single action",
+      "quote": "The way he goes about everything, he's just direct. He knows what he wants. He embraces whatever principles he wants to instill in us. He's like, 'Hey, this is what I want,' and we just kind of figure it out. That's why I think we're far away from our best version, because the more we learn the system, the more we're going to just exploit the other team. I don't think I've been with a coach that's so methodical and tries to exploit every single action. For us, it's just how can we put that to our advantage and kind of just do it every single time.",
+      "text_blocks": [],
+      "start_seconds": 217,
+      "end_seconds": 258,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Santi Aldama on his coach: I do not think I have been with a coach that is so methodical and tries to exploit every single action. For us, it is just how can we put that to our advantage.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Santi Aldama describes the head coach's methodical and direct approach to implementing the team's system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Santi Aldama",
+      "timestamp": "04:40",
+      "summary_phrase": "Santi Aldama on his role as a hub in the offense",
+      "names_mentioned": [],
+      "excerpt": "Whatever, you know, I'm a hub or I have the ball in my hands, I make the right read",
+      "quote": "Whatever, you know, I'm a hub or I have the ball in my hands, I make the right read. Sometimes that's scoring more points, sometimes that's being a decoy, sometimes that's passing the ball. But at the end of the day, if we can win, I'm normally satisfied with how things go. They were throwing different stuff at us and every time they changed something, we always found the best option.",
+      "text_blocks": [],
+      "start_seconds": 280,
+      "end_seconds": 307,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Santi Aldama on his role as an offensive hub: Sometimes that is scoring more points, sometimes that is being a decoy, sometimes that is passing the ball. But at the end of the day, if we can win, I am normally satisfied.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama discusses his versatile role as an offensive hub for the Mavericks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Santi Aldama",
+      "timestamp": "05:14",
+      "summary_phrase": "Santi Aldama on the mindset for back-to-back games",
+      "names_mentioned": [],
+      "excerpt": "You go to sleep as early as possible, you wake up, you forget about what happened today",
+      "quote": "You go to sleep as early as possible, you wake up, you forget about what happened today and just new day. Sometimes you've got to want it more. When you play back-to-back on the road, there's nothing you can do. You're going to be tired, but you come in, you play as hard as you want and then the next day is off. So that's what you've got to think about.",
+      "text_blocks": [],
+      "start_seconds": 314,
+      "end_seconds": 341,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Santi Aldama on the mindset for back to back games: You go to sleep as early as possible, you wake up, you forget about what happened today and just new day. Sometimes you have to want it more.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama explains the mindset required to compete during back-to-back road games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Santi Aldama",
+      "timestamp": "05:46",
+      "summary_phrase": "Santi Aldama on exploiting defensive mismatches",
+      "names_mentioned": [],
+      "excerpt": "That's an advantage obviously, that's why it's called mismatch",
+      "quote": "That's an advantage obviously, that's why it's called mismatch. I get the ball and normally it's easier than when it's somebody my size to score. But then teams know that, so now they're trying to, so I'm trying to score every single time. But that's what I tell guys, just find the open spot because teams tend to overhelp when that happens and we tend to get open shots. It's a weird thing because when you're big and you normally have coaches, especially when you're younger, just go, go, go and it's like, no, take your time, you got time.",
+      "text_blocks": [],
+      "start_seconds": 346,
+      "end_seconds": 384,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Santi Aldama on attacking mismatches: That is an advantage obviously, that is why it is called mismatch. I get the ball and normally it is easier than when it is somebody my size to score.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama discusses the strategy of exploiting defensive mismatches and finding open teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "hOzCx9lG9GY",
+  "url": "https://www.youtube.com/watch?v=hOzCx9lG9GY",
+  "channel_team": "Dallas Mavericks",
+  "published": "2027-01-02T04:28:14Z",
+  "duration_seconds": 397,
+  "processed_at": "2027-01-02T04:50:18Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -20,15 +20,15 @@ From: [Dylan Harper On Spurs Putting Depth on Display During Win Streak](https:/
 
 <small>[Clip it](presserclips://clip?v=tACeYgfxd4o&t=155&q=5) · [Send to Slack](presserclips://clip?v=tACeYgfxd4o&t=155&q=5&slack=1)</small>
 
-**3. Collin Murray-Boyles — "He's really knowledgeable of the game. He's kind of doing what Kawhi was doing." — Collin Murray-Boyles on learning from Kawhi Leonard** [03:49](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=229s)
+**3. Collin Murray-Boyles — "Me developing an offensive game, being able to get to the rim, being able to space out." — Murray-Boyles on developing his offensive game and spacing** [02:47](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=167s)
 
-Collin Murray-Boyles: "He's like one of those guys, obviously y'all don't think he is a talker, nobody would see it on the outside, but very vocal. He's really knowledgeable of the game. He's kind of doing what Kawhi was doing, just being vocal, seeing stuff that I wouldn't normally see. He'll be pointing it out and he will always be pushing me to get better."
+Collin Murray-Boyles: "Definitely, definitely being able to relieve pressure off of them. Me developing an offensive game, being able to get to the rim, being able to space out on the three-point line. Me playing more as a wing, especially when it is me, Scottie, and Kawhi, being able to be viable and user-friendly in that lineup. Just creating habits, obviously Coach has been putting in a lot of work with me, creating this regimen that we have going on, me being better on-ball and off-ball, me holding my spots and stuff like that. So, it is just a lot of work going into it, but I think when Scottie comes back, me being viable on that side and then relieving pressure off of him and Kawhi when he comes back is going to be very crucial."
 
-[https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=229s](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=229s)
+[https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=167s](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=167s)
 
 From: [Collin Murray-Boyles \| Post Game vs Clippers \| January 01, 2027](https://www.youtube.com/watch?v=Yn7Vn2vCqqE) · *Toronto Raptors*
 
-<small>[Clip it](presserclips://clip?v=Yn7Vn2vCqqE&t=229&q=4) · [Send to Slack](presserclips://clip?v=Yn7Vn2vCqqE&t=229&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=Yn7Vn2vCqqE&t=167&q=3) · [Send to Slack](presserclips://clip?v=Yn7Vn2vCqqE&t=167&q=3&slack=1)</small>
 
 **4. Wendell Carter Jr. — "he's also fitting into our system too while doing that, which is hard to do" — Wendell Carter Jr. on Kevin Porter Jr.'s impact and fit** [03:48](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=228s)
 
@@ -40,7 +40,17 @@ From: [POSTGAME SOUND: ORLANDO MAGIC VS. DETROIT PISTONS \| COACH SWEENEY & WEND
 
 <small>[Clip it](presserclips://clip?v=aEzDRSoCRQI&t=228&q=5) · [Send to Slack](presserclips://clip?v=aEzDRSoCRQI&t=228&q=5&slack=1)</small>
 
-**5. Kevin Huerter — "Offensively I feel like we've been pretty good in this homestand. Defensively I think we're putting together pretty good patches." — Kevin Huerter on the Pistons' improved offensive and defensive play** [00:04](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=4s)
+**5. Ja'Kobi Walter — "His hands are just so active that you really always got to be on high alert" — Ja'Kobi Walter on the defensive impact of his teammate** [00:15](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=15s)
+
+Ja'Kobi Walter: "His hands are just so active that you really always got to be on high alert to get out in transition. He brings a lot of energy defensively. You know that you can ride the hip, get him to the basket, and he is always going to come clean it up. That is what he has been doing lately, and he really found that niche. He is really using every ability he has at a high level right now. It is insane."
+
+[https://www.youtube.com/watch?v=7lf7PJPDwZI&t=15s](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=15s)
+
+From: [Ja'Kobi Walter \| Post Game vs Wizards \| January 1, 2027](https://www.youtube.com/watch?v=7lf7PJPDwZI) · *Toronto Raptors*
+
+<small>[Clip it](presserclips://clip?v=7lf7PJPDwZI&t=15&q=1) · [Send to Slack](presserclips://clip?v=7lf7PJPDwZI&t=15&q=1&slack=1)</small>
+
+**6. Kevin Huerter — "Offensively I feel like we've been pretty good in this homestand. Defensively I think we're putting together pretty good patches." — Kevin Huerter on the Pistons' improved offensive and defensive play** [00:04](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=4s)
 
 Kevin Huerter: "Offensively I feel like we've been pretty good in this homestand. Defensively I think we're putting together pretty good patches throughout the game. I still think everyone in the locker room would tell you we think there's another level we can get to. Offensively we're playing for each other. You look at the shots every night, they're evenly distributed. We were talking about this the other day, how many teams in the league play that way, and right now it gets everyone going, clearly with two out, and that's how we got to play and we've been doing well at it."
 
@@ -50,9 +60,25 @@ From: [Post Game Press Conference l Kevin Huerter l Pistons vs. Orlando Magic I 
 
 <small>[Clip it](presserclips://clip?v=Br2ExpA4Srs&t=4&q=1) · [Send to Slack](presserclips://clip?v=Br2ExpA4Srs&t=4&q=1&slack=1)</small>
 
-**6. Kel'el Ware — "He likes to shoot middies. He likes to really just get to the line." — Kel'el Ware on defending Myles Turner's pump fakes** [00:20](https://www.youtube.com/watch?v=RvSQXme5nK4&t=20s)
+**7. Santi Aldama — "I don't think I've been with a coach that's so methodical and tries to exploit every single action" — Santi Aldama on the coach's direct and methodical approach** [03:37](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=217s)
 
-Kel'el Ware: "He likes to shoot middies. He likes to really just get to the line. I feel like in the first half I didn't really do a good job. I think he got me on two of them. I should have just stayed down and contested it late after he shot it, but I'm a shot blocker so I'm trying to go after it. But yeah, I got to stay on my feet more."
+Santi Aldama: "The way he goes about everything, he's just direct. He knows what he wants. He embraces whatever principles he wants to instill in us. He's like, 'Hey, this is what I want,' and we just kind of figure it out. That's why I think we're far away from our best version, because the more we learn the system, the more we're going to just exploit the other team. I don't think I've been with a coach that's so methodical and tries to exploit every single action. For us, it's just how can we put that to our advantage and kind of just do it every single time."
+
+[https://www.youtube.com/watch?v=hOzCx9lG9GY&t=217s](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=217s)
+
+From: [Santi Aldama on Reading Houston’s Switches After 23 Points \| Mavericks Postgame vs. Rockets](https://www.youtube.com/watch?v=hOzCx9lG9GY) · *Dallas Mavericks*
+
+**8. Marcus Sasser — "He gets you going for sure. You need a coach like that though." — Marcus Sasser on Jason Kidd's coaching style** [01:41](https://www.youtube.com/watch?v=vKi9eob_u_E&t=101s)
+
+Marcus Sasser: "Fire. He gets you going for sure. You need a coach like that though. With 82 games, you are going to have games where you have low energy. He brings that same energy every day. So, being consistent like that as the leader he is, we need that."
+
+[https://www.youtube.com/watch?v=vKi9eob_u_E&t=101s](https://www.youtube.com/watch?v=vKi9eob_u_E&t=101s)
+
+From: [Marcus Sasser on His Houston Return, 20 Points and 5 Steals \| Mavericks Postgame vs. Rockets](https://www.youtube.com/watch?v=vKi9eob_u_E) · *Dallas Mavericks*
+
+**9. Kel'el Ware — "He likes to shoot mid-rangers. He likes to really just get to the line." — Kel'el Ware on defending Myles Turner's mid-range game** [00:20](https://www.youtube.com/watch?v=RvSQXme5nK4&t=20s)
+
+Kel'el Ware: "He likes to shoot mid-rangers. He likes to really just get to the line. So I feel like in the first half I didn't really do a good job. I think he got me on two of them. I should have just stayed down and contested it late after he shot it, but I'm a shot blocker so I'm trying to go after it. But yeah, I got to stay on my feet more."
 
 [https://www.youtube.com/watch?v=RvSQXme5nK4&t=20s](https://www.youtube.com/watch?v=RvSQXme5nK4&t=20s)
 
@@ -60,25 +86,15 @@ From: [Kel'el Ware Postgame Media Availability \| 1.1.27](https://www.youtube.co
 
 <small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=20&q=1) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=20&q=1&slack=1)</small>
 
-**7. Tyler Herro — "picking things up on the fly, learning on the fly." — Tyler Herro on the development of his young teammates** [01:15](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=75s)
+**10. Kobe Bufkin — "He's still super mobile, super athletic at the same time." — Kobe Bufkin on Alandre's versatility as a big man** [04:08](https://www.youtube.com/watch?v=heBD5BdcdG8&t=248s)
 
-Tyler Herro: "I think everywhere on both sides of the ball for sure. The last two, three matchups he has had, you know, **Shai** and OKC, **Bron** tonight, just picking things up on the fly, learning on the fly. It is obviously detrimental for his growth and his success down the line, going up against those kind of guys so early in his career is going to build him for success."
+Kobe Bufkin: "He's a big guy, but he's what, 6'7" or something like this? So it's not like he's like 6'10" huge. He's still super mobile, super athletic at the same time. So to be able to do that, you know, he can guard one through five and then come clean shots and then go on offense and dunk on your best player. It's just high level stuff that we're witnessing right now."
 
-[https://www.youtube.com/watch?v=yAaVx3cfkOY&t=75s](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=75s)
+[https://www.youtube.com/watch?v=heBD5BdcdG8&t=248s](https://www.youtube.com/watch?v=heBD5BdcdG8&t=248s)
 
-From: [Tyler Herro Postgame Media Availability \| 1.1.27](https://www.youtube.com/watch?v=yAaVx3cfkOY) · *Milwaukee Bucks*
+From: [Toronto Raptors Full Media Availability \| Post Game vs Clippers \| January 1, 2027](https://www.youtube.com/watch?v=heBD5BdcdG8) · *Toronto Raptors*
 
-<small>[Clip it](presserclips://clip?v=yAaVx3cfkOY&t=75&q=3) · [Send to Slack](presserclips://clip?v=yAaVx3cfkOY&t=75&q=3&slack=1)</small>
-
-**8. Ja'Kobi Walter — "His hands are just so active that you really always got to be on high alert." — Ja'Kobi Walter on the defensive impact of his teammate** [00:15](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=15s)
-
-Ja'Kobi Walter: "His hands are just so active that you really always got to be on high alert to get out in transition. He brings a lot of energy defensively. You know that you can ride the hip, get him to the basket, and he's always going to come clean it up. That's what he's been doing lately and he really found that niche and he's really using every ability he has at a high level right now. It's insane."
-
-[https://www.youtube.com/watch?v=7lf7PJPDwZI&t=15s](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=15s)
-
-From: [Ja'Kobi Walter \| Post Game vs Wizards \| January 1, 2027](https://www.youtube.com/watch?v=7lf7PJPDwZI) · *Toronto Raptors*
-
-<small>[Clip it](presserclips://clip?v=7lf7PJPDwZI&t=15&q=1) · [Send to Slack](presserclips://clip?v=7lf7PJPDwZI&t=15&q=1&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=heBD5BdcdG8&t=248&q=7) · [Send to Slack](presserclips://clip?v=heBD5BdcdG8&t=248&q=7&slack=1)</small>
 
 ---
 
@@ -88,25 +104,25 @@ Source: [https://www.youtube.com/watch?v=7lf7PJPDwZI](https://www.youtube.com/wa
 
 _Speakers identified: Ja'Kobi Walter_
 
-**1. Ja'Kobi Walter — "His hands are just so active that you really always got to be on high alert." — Ja'Kobi Walter on the defensive impact of his teammate** [00:15](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=15s)
+**1. Ja'Kobi Walter — "His hands are just so active that you really always got to be on high alert" — Ja'Kobi Walter on the defensive impact of his teammate** [00:15](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=15s)
 
-Ja'Kobi Walter: "His hands are just so active that you really always got to be on high alert to get out in transition. He brings a lot of energy defensively. You know that you can ride the hip, get him to the basket, and he's always going to come clean it up. That's what he's been doing lately and he really found that niche and he's really using every ability he has at a high level right now. It's insane."
+Ja'Kobi Walter: "His hands are just so active that you really always got to be on high alert to get out in transition. He brings a lot of energy defensively. You know that you can ride the hip, get him to the basket, and he is always going to come clean it up. That is what he has been doing lately, and he really found that niche. He is really using every ability he has at a high level right now. It is insane."
 
 [https://www.youtube.com/watch?v=7lf7PJPDwZI&t=15s](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=15s)
 
 <small>[Clip it](presserclips://clip?v=7lf7PJPDwZI&t=15&q=1) · [Send to Slack](presserclips://clip?v=7lf7PJPDwZI&t=15&q=1&slack=1)</small>
 
-**2. Ja'Kobi Walter — "The shots are always going to come around. I'm never going to stop shooting at the end." — Ja'Kobi Walter on maintaining confidence in his shooting** [01:30](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=90s)
+**2. Ja'Kobi Walter — "Shots are always going to come around. I am never going to stop shooting" — Ja'Kobi Walter on maintaining confidence in his shooting** [01:23](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=83s)
 
-Ja'Kobi Walter: "It's a new year, new shots. It feels good. Like I said, the shots are always going to come around. I'm never going to stop shooting at the end of the day. When you knock them down, they're going to love it. When you miss, they're going to hate it. So it's just like, I'm not going to change at the end of the day. Shots are going to fall."
+Ja'Kobi Walter: "It is a new year, new shots. It feels good. Like I said, shots are always going to come around. I am never going to stop shooting at the end of the day. When you knock them down, they are going to love it. When you miss, they are going to hate it. So it is just like, I am not going to change at the end of the day. Shots are going to fall."
 
-[https://www.youtube.com/watch?v=7lf7PJPDwZI&t=90s](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=90s)
+[https://www.youtube.com/watch?v=7lf7PJPDwZI&t=83s](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=83s)
 
-<small>[Clip it](presserclips://clip?v=7lf7PJPDwZI&t=90&q=2) · [Send to Slack](presserclips://clip?v=7lf7PJPDwZI&t=90&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=7lf7PJPDwZI&t=83&q=2) · [Send to Slack](presserclips://clip?v=7lf7PJPDwZI&t=83&q=2&slack=1)</small>
 
-**3. Ja'Kobi Walter — "I'm talking to them during the game, after the game, before the game, just chopping it up." — Ja'Kobi Walter on team chemistry and competitive relationships** [02:06](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=126s)
+**3. Ja'Kobi Walter — "I am talking to them during the game, after the game, before the game" — Ja'Kobi Walter on maintaining team chemistry during the season** [02:06](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=126s)
 
-Ja'Kobi Walter: "I'm talking to them during the game, after the game, before the game, just chopping it up. Just trying to get in their head, make jokes and stuff. Think it's cool, but at the end of the day it's competition. Those are my guys. We still always got a good connection. Every time we see them, it's a lot of laughs, a lot of jokes."
+Ja'Kobi Walter: "I am talking to them during the game, after the game, before the game, just chopping it up. Just trying to get in their head, make jokes and stuff. Think it is cool, but at the end of the day, it is competition. But yeah, those are my guys. We still always got a good connection every time we see them. It is a lot of laughs, a lot of jokes."
 
 [https://www.youtube.com/watch?v=7lf7PJPDwZI&t=126s](https://www.youtube.com/watch?v=7lf7PJPDwZI&t=126s)
 
@@ -256,53 +272,63 @@ Source: [https://www.youtube.com/watch?v=RvSQXme5nK4](https://www.youtube.com/wa
 
 _Speakers identified: Kel'el Ware_
 
-**1. Kel'el Ware — "He likes to shoot middies. He likes to really just get to the line." — Kel'el Ware on defending Myles Turner's pump fakes** [00:20](https://www.youtube.com/watch?v=RvSQXme5nK4&t=20s)
+**1. Kel'el Ware — "He likes to shoot mid-rangers. He likes to really just get to the line." — Kel'el Ware on defending Myles Turner's mid-range game** [00:20](https://www.youtube.com/watch?v=RvSQXme5nK4&t=20s)
 
-Kel'el Ware: "He likes to shoot middies. He likes to really just get to the line. I feel like in the first half I didn't really do a good job. I think he got me on two of them. I should have just stayed down and contested it late after he shot it, but I'm a shot blocker so I'm trying to go after it. But yeah, I got to stay on my feet more."
+Kel'el Ware: "He likes to shoot mid-rangers. He likes to really just get to the line. So I feel like in the first half I didn't really do a good job. I think he got me on two of them. I should have just stayed down and contested it late after he shot it, but I'm a shot blocker so I'm trying to go after it. But yeah, I got to stay on my feet more."
 
 [https://www.youtube.com/watch?v=RvSQXme5nK4&t=20s](https://www.youtube.com/watch?v=RvSQXme5nK4&t=20s)
 
 <small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=20&q=1) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=20&q=1&slack=1)</small>
 
-**2. Kel'el Ware — "figuring out ways to tag up and then also maneuver around the defense" — Kel'el Ware on team offensive rebounding and spacing** [01:00](https://www.youtube.com/watch?v=RvSQXme5nK4&t=60s)
+**2. Kel'el Ware — "It's something we're always talking about, just figuring out ways to tag up and then also maneuver around the defense" — Kel'el Ware on focusing on offensive rebounding** [00:40](https://www.youtube.com/watch?v=RvSQXme5nK4&t=40s)
 
-Kel'el Ware: "It's something we're always talking about, just figuring out ways to tag up and then also maneuver around the defense so I can get the extra possessions, or you can get it and go up, get a foul maybe, and an and-one, or just get the bucket. We've been talking about it, so each game is getting better and better."
+**Unidentified reporter:** "**Taylor** said pregame offensive rebounding is something you can be the lead at and impactful at, and here we see it today."
 
-[https://www.youtube.com/watch?v=RvSQXme5nK4&t=60s](https://www.youtube.com/watch?v=RvSQXme5nK4&t=60s)
+**Kel'el Ware:** "It's something we're always talking about, just figuring out ways to tag up and then also maneuver around the defense so I can get the extra possessions, or even get to the line, get a foul maybe, an and-one, or just get the bucket. We've been talking about it, so each game is getting better and better."
 
-<small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=60&q=2) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=60&q=2&slack=1)</small>
+[https://www.youtube.com/watch?v=RvSQXme5nK4&t=40s](https://www.youtube.com/watch?v=RvSQXme5nK4&t=40s)
 
-**3. Kel'el Ware — "taking the first bumps to them before they get farther down" — Kel'el Ware on defensive improvements and taking the first bump** [01:22](https://www.youtube.com/watch?v=RvSQXme5nK4&t=82s)
+<small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=40&q=2) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=40&q=2&slack=1)</small>
 
-Kel'el Ware: "Just staying more front, taking the first bumps to them before they get farther down, and then everybody doing the foul-baiting thing and now they're going to the line. So just taking more initiative with that, getting the first bump."
+**3. Kel'el Ware — "Staying more front, taking the first bumps to them before they get further down." — Kel'el Ware on rookie defensive improvements** [01:18](https://www.youtube.com/watch?v=RvSQXme5nK4&t=78s)
 
-[https://www.youtube.com/watch?v=RvSQXme5nK4&t=82s](https://www.youtube.com/watch?v=RvSQXme5nK4&t=82s)
+Kel'el Ware: "Staying more front, taking the first bumps to them before they get further down, and then everybody doing the foul-baiting thing and now they're going to the line. So just taking more initiative with that, taking the first bump."
 
-<small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=82&q=3) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=82&q=3&slack=1)</small>
+[https://www.youtube.com/watch?v=RvSQXme5nK4&t=78s](https://www.youtube.com/watch?v=RvSQXme5nK4&t=78s)
 
-**4. Kel'el Ware — "it takes a while in the league for everything to start slowing down" — Kel'el Ware on the team's growth and learning process** [01:47](https://www.youtube.com/watch?v=RvSQXme5nK4&t=107s)
+<small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=78&q=3) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=78&q=3&slack=1)</small>
 
-Kel'el Ware: "They're studying the game, studying the minutes, figuring out how to come back better each game. It takes a while in the league for everything to start slowing down, and once everything starts slowing down for you, it'll be better."
+**4. Kel'el Ware — "They're studying the game, studying the minutes, figuring out how to come back better each game." — Kel'el Ware on rookie mentality and growth** [01:37](https://www.youtube.com/watch?v=RvSQXme5nK4&t=97s)
 
-[https://www.youtube.com/watch?v=RvSQXme5nK4&t=107s](https://www.youtube.com/watch?v=RvSQXme5nK4&t=107s)
+Kel'el Ware: "They're studying the game, studying the minutes, figuring out how to come back better each game. They're just being better, playing more as a team, and getting the flow of things. It takes a while in the league for everything to start slowing down, and once everything starts slowing down for you, it'll be better."
 
-<small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=107&q=4) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=107&q=4&slack=1)</small>
+[https://www.youtube.com/watch?v=RvSQXme5nK4&t=97s](https://www.youtube.com/watch?v=RvSQXme5nK4&t=97s)
 
-**5. Kel'el Ware — "we know we're a young group, so especially the young guys with other people being injured" — Kel'el Ware on managing injuries and young team depth** [02:36](https://www.youtube.com/watch?v=RvSQXme5nK4&t=156s)
+<small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=97&q=4) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=97&q=4&slack=1)</small>
 
-Kel'el Ware: "We know we're a young group, so especially the young guys with other people being injured, they're getting more of an opportunity to go out there, so just making the most of their opportunities. We're just waiting for the injured guys to come back so they can help us even more, but even with them being out, we can still play together, still play with effort, and still come together."
+**5. Kel'el Ware — "We're a young group, a couple people are injured, just dealing with those things." — Kel'el Ware on maintaining team chemistry despite losses** [02:11](https://www.youtube.com/watch?v=RvSQXme5nK4&t=131s)
 
-[https://www.youtube.com/watch?v=RvSQXme5nK4&t=156s](https://www.youtube.com/watch?v=RvSQXme5nK4&t=156s)
+Kel'el Ware: "We're a young group, a couple people are injured, just dealing with those things. We know we're a young group, so especially the young guys with other people being injured, they're getting more of an opportunity to go out there, so just making the most of their opportunities. And waiting for the injured guys to come back so they can help us even more. But even with them being out, we can still play together, still play with effort, and still come together."
 
-<small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=156&q=5) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=156&q=5&slack=1)</small>
+[https://www.youtube.com/watch?v=RvSQXme5nK4&t=131s](https://www.youtube.com/watch?v=RvSQXme5nK4&t=131s)
 
-**6. Kel'el Ware — "they're telling us to keep shooting, it'll come, find your flow" — Kel'el Ware on coaching staff support during shooting slumps** [03:58](https://www.youtube.com/watch?v=RvSQXme5nK4&t=238s)
+<small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=131&q=5) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=131&q=5&slack=1)</small>
 
-Kel'el Ware: "They've been important, telling us to even if we're missing shots, we work out every day. They see us, they work us out, they see it, they make those shots. So us missing those shots is not like a down to any of us. They're telling us to keep shooting, it'll come, find your flow, so just keep working."
+**6. Kel'el Ware — "We have moments where we're hooping, we're balling, we're playing together." — Kel'el Ware on individual and collective growth** [03:10](https://www.youtube.com/watch?v=RvSQXme5nK4&t=190s)
 
-[https://www.youtube.com/watch?v=RvSQXme5nK4&t=238s](https://www.youtube.com/watch?v=RvSQXme5nK4&t=238s)
+Kel'el Ware: "We have moments where we're hooping, we're balling, we're playing together, and then it'll be just like, this is the learning experience of not having those down moments where other teams are able to just punch back. And then we just got to come back and punch back again. So it's all a learning experience, and we just got to grow from it."
 
-<small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=238&q=6) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=238&q=6&slack=1)</small>
+[https://www.youtube.com/watch?v=RvSQXme5nK4&t=190s](https://www.youtube.com/watch?v=RvSQXme5nK4&t=190s)
+
+<small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=190&q=6) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=190&q=6&slack=1)</small>
+
+**7. Kel'el Ware — "They're telling us to keep shooting, it'll come, find your flow, so just keep working." — Kel'el Ware on coaching staff support** [03:50](https://www.youtube.com/watch?v=RvSQXme5nK4&t=230s)
+
+Kel'el Ware: "They're telling us to keep shooting, it'll come, find your flow, so just keep working. They see us, they work us out, they see it, they make those shots. So us missing those shots is not like a down to any of us. They're telling us to keep shooting, it'll come, find your flow, so just keep working."
+
+[https://www.youtube.com/watch?v=RvSQXme5nK4&t=230s](https://www.youtube.com/watch?v=RvSQXme5nK4&t=230s)
+
+<small>[Clip it](presserclips://clip?v=RvSQXme5nK4&t=230&q=7) · [Send to Slack](presserclips://clip?v=RvSQXme5nK4&t=230&q=7&slack=1)</small>
 
 ---
 
@@ -368,37 +394,45 @@ Source: [https://www.youtube.com/watch?v=Yn7Vn2vCqqE](https://www.youtube.com/wa
 
 _Speakers identified: Collin Murray-Boyles_
 
-**1. Collin Murray-Boyles — "Just be aggressive, active hands. That's about it." — Collin Murray-Boyles on his defensive aggression and active hands** [00:25](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=25s)
+**1. Collin Murray-Boyles — "Just be aggressive, active hands. That's about it." — Collin Murray-Boyles on his aggressive defensive play and steals** [00:12](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=12s)
 
 Collin Murray-Boyles: "There is no secret. Y'all really saw what I was doing. It's not like I was doing some tricks or something like that to get steals. Just be aggressive, active hands. That's about it."
 
-[https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=25s](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=25s)
+[https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=12s](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=12s)
 
-<small>[Clip it](presserclips://clip?v=Yn7Vn2vCqqE&t=25&q=1) · [Send to Slack](presserclips://clip?v=Yn7Vn2vCqqE&t=25&q=1&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=Yn7Vn2vCqqE&t=12&q=1) · [Send to Slack](presserclips://clip?v=Yn7Vn2vCqqE&t=12&q=1&slack=1)</small>
 
-**2. Collin Murray-Boyles — "My teammates just telling me that that's fine. And they've been giving me a lot of confidence." — Collin Murray-Boyles on team support and building confidence** [01:09](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=69s)
+**2. Collin Murray-Boyles — "My teammates just telling me that that's fine, and they've been giving me a lot of confidence." — Murray-Boyles credits teammates and coaching staff for his confidence** [01:09](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=69s)
 
-Collin Murray-Boyles: "Just playing through mistakes. I make a lot of mistakes and my teammates just telling me that that's fine. And they've been giving me a lot of confidence, I feel like. Scottie has been doing a really good job of communicating. He's been in my ear since he's been out, just telling me to keep going, keep being aggressive."
+Collin Murray-Boyles: "Just playing through mistakes. I make a lot of mistakes and my teammates just telling me that that's fine, and they've been giving me a lot of confidence, I feel like. Scottie has been doing a really good job of communicating. He has been in my ear since he has been out, just telling me to keep going, keep being aggressive. All of them guys just been really pushing me to be better, be more aggressive. It helps the team ultimately."
 
 [https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=69s](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=69s)
 
 <small>[Clip it](presserclips://clip?v=Yn7Vn2vCqqE&t=69&q=2) · [Send to Slack](presserclips://clip?v=Yn7Vn2vCqqE&t=69&q=2&slack=1)</small>
 
-**3. Collin Murray-Boyles — "Me developing an offensive game, being able to get to the rim, being able to space out." — Collin Murray-Boyles on his offensive development and spacing** [02:47](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=167s)
+**3. Collin Murray-Boyles — "Me developing an offensive game, being able to get to the rim, being able to space out." — Murray-Boyles on developing his offensive game and spacing** [02:47](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=167s)
 
-Collin Murray-Boyles: "Definitely, definitely being able to relieve pressure off of them. I think me developing an offensive game, being able to get to the rim, being able to space out on the three-point line, me playing more as a wing, especially when it's me, Scottie, and Kawhi, being able to be viable and user-friendly in that lineup. Just creating habits. Coach has been putting in a lot of work with me, creating this regimen that we have going on, me being better on-ball and off-ball, me holding my spots. It's just a lot of work going into it, but I think when Scottie comes back, me being viable on that side and relieving pressure off of him and Kawhi when he comes back is going to be very crucial."
+Collin Murray-Boyles: "Definitely, definitely being able to relieve pressure off of them. Me developing an offensive game, being able to get to the rim, being able to space out on the three-point line. Me playing more as a wing, especially when it is me, Scottie, and Kawhi, being able to be viable and user-friendly in that lineup. Just creating habits, obviously Coach has been putting in a lot of work with me, creating this regimen that we have going on, me being better on-ball and off-ball, me holding my spots and stuff like that. So, it is just a lot of work going into it, but I think when Scottie comes back, me being viable on that side and then relieving pressure off of him and Kawhi when he comes back is going to be very crucial."
 
 [https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=167s](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=167s)
 
 <small>[Clip it](presserclips://clip?v=Yn7Vn2vCqqE&t=167&q=3) · [Send to Slack](presserclips://clip?v=Yn7Vn2vCqqE&t=167&q=3&slack=1)</small>
 
-**4. Collin Murray-Boyles — "He's really knowledgeable of the game. He's kind of doing what Kawhi was doing." — Collin Murray-Boyles on learning from Kawhi Leonard** [03:49](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=229s)
+**4. Collin Murray-Boyles — "It was amazing. It is my guy, you know. We don't see him a lot." — Murray-Boyles on reuniting and playing against Brandon Boston Jr.** [03:36](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=216s)
 
-Collin Murray-Boyles: "He's like one of those guys, obviously y'all don't think he is a talker, nobody would see it on the outside, but very vocal. He's really knowledgeable of the game. He's kind of doing what Kawhi was doing, just being vocal, seeing stuff that I wouldn't normally see. He'll be pointing it out and he will always be pushing me to get better."
+Collin Murray-Boyles: "It was amazing. It is my guy, you know. We don't see him a lot, so being able to see him, rekindle with him, it is amazing."
+
+[https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=216s](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=216s)
+
+<small>[Clip it](presserclips://clip?v=Yn7Vn2vCqqE&t=216&q=4) · [Send to Slack](presserclips://clip?v=Yn7Vn2vCqqE&t=216&q=4&slack=1)</small>
+
+**5. Collin Murray-Boyles — "He is very vocal, he is really knowledgeable of the game." — Murray-Boyles on Brandon Boston Jr.'s vocal leadership and knowledge** [03:49](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=229s)
+
+Collin Murray-Boyles: "He is like one of those guys, obviously y'all don't think he is a talker, nobody would see it on the outside, but very vocal. He is really knowledgeable of the game. He is kind of doing what Kawhi was doing, just being vocal, seeing stuff that I wouldn't normally see. He will be pointing it out and he will always be pushing me to get better."
 
 [https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=229s](https://www.youtube.com/watch?v=Yn7Vn2vCqqE&t=229s)
 
-<small>[Clip it](presserclips://clip?v=Yn7Vn2vCqqE&t=229&q=4) · [Send to Slack](presserclips://clip?v=Yn7Vn2vCqqE&t=229&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=Yn7Vn2vCqqE&t=229&q=5) · [Send to Slack](presserclips://clip?v=Yn7Vn2vCqqE&t=229&q=5&slack=1)</small>
 
 ---
 
@@ -546,61 +580,193 @@ Source: [https://www.youtube.com/watch?v=dGooIC1vh-4](https://www.youtube.com/wa
 
 _Speakers identified: Darko Rajakovic_
 
-**1. Darko Rajakovic — "Modern era basketball is being played through big men that's a lot of playing outside" — Darko Rajakovic on the defensive aggression of his big men** [00:11](https://www.youtube.com/watch?v=dGooIC1vh-4&t=11s)
+**1. Darko Rajakovic — "modern era basketball is being played through big men that's a lot of playing outside" — Scottie Barnes' defensive aggression and versatility on the perimeter** [00:10](https://www.youtube.com/watch?v=dGooIC1vh-4&t=10s)
 
-Darko Rajakovic: "Aggressiveness on the ball. Modern era basketball is being played through big men that's a lot of playing outside, outside the three-point line, and that's where he has advantage. He can pressure their bigs and have really good hands and make them put the ball on the floor. But also he's using aggressiveness around the rim. He's going to block some shots, definitely, but around the rim he's elite with his hands and getting some deflections there."
+Darko Rajakovic: "Aggressiveness on the ball. Modern era basketball is being played through big men that's a lot of playing outside, outside the three-point line, and that's where he has advantage, you know, where he can pressure their bigs and have really good hands and make them put the ball on the floor. But also he's using aggressiveness around the rim. He's going to block some shots, definitely, but around the rim he's elite with his hands and getting some deflections there."
 
-[https://www.youtube.com/watch?v=dGooIC1vh-4&t=11s](https://www.youtube.com/watch?v=dGooIC1vh-4&t=11s)
+[https://www.youtube.com/watch?v=dGooIC1vh-4&t=10s](https://www.youtube.com/watch?v=dGooIC1vh-4&t=10s)
 
-<small>[Clip it](presserclips://clip?v=dGooIC1vh-4&t=11&q=1) · [Send to Slack](presserclips://clip?v=dGooIC1vh-4&t=11&q=1&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=dGooIC1vh-4&t=10&q=1) · [Send to Slack](presserclips://clip?v=dGooIC1vh-4&t=10&q=1&slack=1)</small>
 
-**2. Darko Rajakovic — "When we get the steals it really helps with the running with transition" — How defensive steals fuel the team's transition offense** [00:44](https://www.youtube.com/watch?v=dGooIC1vh-4&t=44s)
+**2. Darko Rajakovic — "when we get the steals it did really helps with the running with transition" — How defensive steals fuel the team's transition offense** [00:41](https://www.youtube.com/watch?v=dGooIC1vh-4&t=41s)
 
-Darko Rajakovic: "When we get the steals it really helps with the running with transition. The whole team is ready to get out. It's creating a number advantage on the other side."
+Darko Rajakovic: "When we get the steals it did really helps with the running with transition. Whole team is ready to get out, you know, it's creating a number advantages on the other side."
 
-[https://www.youtube.com/watch?v=dGooIC1vh-4&t=44s](https://www.youtube.com/watch?v=dGooIC1vh-4&t=44s)
+[https://www.youtube.com/watch?v=dGooIC1vh-4&t=41s](https://www.youtube.com/watch?v=dGooIC1vh-4&t=41s)
 
-<small>[Clip it](presserclips://clip?v=dGooIC1vh-4&t=44&q=2) · [Send to Slack](presserclips://clip?v=dGooIC1vh-4&t=44&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=dGooIC1vh-4&t=41&q=2) · [Send to Slack](presserclips://clip?v=dGooIC1vh-4&t=41&q=2&slack=1)</small>
 
-**3. Darko Rajakovic — "We kept trusting the pass, trusting next man open up even when we were missing shots" — The team's offensive ball movement and trust in passing** [01:00](https://www.youtube.com/watch?v=dGooIC1vh-4&t=60s)
+**3. Darko Rajakovic — "we kept trusting the pass, trusting next man open up even when we were missing shots" — Team's offensive growth and trust in ball movement** [00:56](https://www.youtube.com/watch?v=dGooIC1vh-4&t=56s)
 
-Darko Rajakovic: "The whole team is doing a good job of moving the ball. We had 33 assists tonight, 20 assists in the first half. We kept trusting the pass, trusting next man open up even when we were missing shots, we kept trusting the pass."
+Darko Rajakovic: "Absolutely. Whole team as you can see is doing good job of moving the ball. We had 33 assists tonight, 20 assists in the first half. We kept trusting the pass, trusting next man open up even when we were missing shots, we kept trusting the pass."
 
-[https://www.youtube.com/watch?v=dGooIC1vh-4&t=60s](https://www.youtube.com/watch?v=dGooIC1vh-4&t=60s)
+[https://www.youtube.com/watch?v=dGooIC1vh-4&t=56s](https://www.youtube.com/watch?v=dGooIC1vh-4&t=56s)
 
-<small>[Clip it](presserclips://clip?v=dGooIC1vh-4&t=60&q=3) · [Send to Slack](presserclips://clip?v=dGooIC1vh-4&t=60&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=dGooIC1vh-4&t=56&q=3) · [Send to Slack](presserclips://clip?v=dGooIC1vh-4&t=56&q=3&slack=1)</small>
 
-**4. Darko Rajakovic — "More than ever we're going to be focused on process and daily improvements" — Focusing on process and daily improvement for the team** [01:24](https://www.youtube.com/watch?v=dGooIC1vh-4&t=84s)
+**4. Darko Rajakovic — "more than ever we're going to be focused on process and daily improvements" — Maintaining focus on process and daily improvements** [01:16](https://www.youtube.com/watch?v=dGooIC1vh-4&t=76s)
 
-Darko Rajakovic: "Our team has a lot of life, our team has a lot of competitiveness whole year. Nothing is changing with us outside of outcome of some of those games and more than ever we're going to be focused on process and daily improvements."
+Darko Rajakovic: "Our team has a lot of life whole year, our team has a lot of competitiveness whole year. Nothing is changing with us outside of outcome of some of those games and more than ever we're going to be focused on process and daily improvements."
 
-[https://www.youtube.com/watch?v=dGooIC1vh-4&t=84s](https://www.youtube.com/watch?v=dGooIC1vh-4&t=84s)
+[https://www.youtube.com/watch?v=dGooIC1vh-4&t=76s](https://www.youtube.com/watch?v=dGooIC1vh-4&t=76s)
 
-<small>[Clip it](presserclips://clip?v=dGooIC1vh-4&t=84&q=4) · [Send to Slack](presserclips://clip?v=dGooIC1vh-4&t=84&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=dGooIC1vh-4&t=76&q=4) · [Send to Slack](presserclips://clip?v=dGooIC1vh-4&t=76&q=4&slack=1)</small>
 
-**5. Darko Rajakovic — "He's really really improving as a point guard as a floor general for us" — The chemistry and development of Scottie Barnes and Immanuel Quickley** [01:53](https://www.youtube.com/watch?v=dGooIC1vh-4&t=113s)
+**5. Darko Rajakovic — "both high IQ basketball players both of them they understand how they can help each other" — Chemistry development between Immanuel Quickley and Scottie Barnes** [01:39](https://www.youtube.com/watch?v=dGooIC1vh-4&t=99s)
 
-Darko Rajakovic: "Both are high IQ basketball players. Both of them, they understand how they can help each other. **Immanuel Quickley** is trying to help **Scottie Barnes** to get open shots and Scottie when he's going downhill, he's making great passes, he's making lobs, he's making pocket passes. He's really really improving as a point guard as a floor general for us."
+Darko Rajakovic: "Both high IQ basketball players both of them they understand how they can help each other. Quickley is trying to help Scottie to get open shots and Scottie when he's going downhill he's making great passes, he's making lobs, he's making pocket passes. He's really really improving as a point guard as a floor general for us."
 
-[https://www.youtube.com/watch?v=dGooIC1vh-4&t=113s](https://www.youtube.com/watch?v=dGooIC1vh-4&t=113s)
+[https://www.youtube.com/watch?v=dGooIC1vh-4&t=99s](https://www.youtube.com/watch?v=dGooIC1vh-4&t=99s)
 
-<small>[Clip it](presserclips://clip?v=dGooIC1vh-4&t=113&q=5) · [Send to Slack](presserclips://clip?v=dGooIC1vh-4&t=113&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=dGooIC1vh-4&t=99&q=5) · [Send to Slack](presserclips://clip?v=dGooIC1vh-4&t=99&q=5&slack=1)</small>
 
-**6. Darko Rajakovic — "He's going to show up and try to help the team where the team needs it most" — Scottie Barnes' defensive impact and rebounding performance** [02:21](https://www.youtube.com/watch?v=dGooIC1vh-4&t=141s)
+**6. Darko Rajakovic — "defensively he did great job for big part of the game staying in front of the ball" — Scottie Barnes' defensive impact and rebounding performance** [02:17](https://www.youtube.com/watch?v=dGooIC1vh-4&t=137s)
 
-Darko Rajakovic: "I thought that he played a great game. I thought that defensively he did a great job for a big part of the game staying in front of the ball, knowing coverages is being locked in. He got great wide open looks and his 14 rebounds just shows that he's going to show up and try to help the team where the team needs it most and tonight we really needed to rebound the ball well against that team that had a lot of size advantage."
+Darko Rajakovic: "I thought that he played great game. I thought that defensively he did great job for big part of the game staying in front of the ball, knowing coverages is being locked in. He got great wide open looks and his 14 rebounds just shows that he's going to show up and try to help the team where the team needs it most and tonight we really needed to rebound the ball well against that team that had a lot of size advantage."
 
-[https://www.youtube.com/watch?v=dGooIC1vh-4&t=141s](https://www.youtube.com/watch?v=dGooIC1vh-4&t=141s)
+[https://www.youtube.com/watch?v=dGooIC1vh-4&t=137s](https://www.youtube.com/watch?v=dGooIC1vh-4&t=137s)
 
-<small>[Clip it](presserclips://clip?v=dGooIC1vh-4&t=141&q=6) · [Send to Slack](presserclips://clip?v=dGooIC1vh-4&t=141&q=6&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=dGooIC1vh-4&t=137&q=6) · [Send to Slack](presserclips://clip?v=dGooIC1vh-4&t=137&q=6&slack=1)</small>
 
-**7. Darko Rajakovic — "I want to see those two guys competing who's going to be better defensively" — The defensive potential of pairing Scottie Barnes and Immanuel Quickley** [02:54](https://www.youtube.com/watch?v=dGooIC1vh-4&t=174s)
+**7. Darko Rajakovic — "they complement each other great both of them super competitive" — Integrating Scottie Barnes and Immanuel Quickley back into the lineup** [02:45](https://www.youtube.com/watch?v=dGooIC1vh-4&t=165s)
 
-Darko Rajakovic: "They complement each other great. Both of them super competitive. **Scottie Barnes**, his defense is elite, **Immanuel Quickley** defense is elite and what I want to see is I want to see those two guys competing who's going to be better defensively."
+Darko Rajakovic: "It's going to be great. They complement each other great, both of them super competitive. Scottie his defense is elite, Quickley defense is elite and what I want to see is I want to see those two guys competing who's going to be better defensively."
 
-[https://www.youtube.com/watch?v=dGooIC1vh-4&t=174s](https://www.youtube.com/watch?v=dGooIC1vh-4&t=174s)
+[https://www.youtube.com/watch?v=dGooIC1vh-4&t=165s](https://www.youtube.com/watch?v=dGooIC1vh-4&t=165s)
 
-<small>[Clip it](presserclips://clip?v=dGooIC1vh-4&t=174&q=7) · [Send to Slack](presserclips://clip?v=dGooIC1vh-4&t=174&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=dGooIC1vh-4&t=165&q=7) · [Send to Slack](presserclips://clip?v=dGooIC1vh-4&t=165&q=7&slack=1)</small>
+
+---
+
+## Santi Aldama on Reading Houston’s Switches After 23 Points | Mavericks Postgame vs. Rockets — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=hOzCx9lG9GY](https://www.youtube.com/watch?v=hOzCx9lG9GY)
+
+_Speakers identified: Santi Aldama_
+
+**1. Santi Aldama — "We were not thinking about who wasn't playing, we were thinking about who was playing" — Santi Aldama on the team's collective energy and discipline** [00:18](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=18s)
+
+Santi Aldama: "We just wanted it more. We played with great energy, great poise, great game plan discipline. We were not thinking about who wasn't playing, we were thinking about who was playing and how we could maximize that. We made great reads, we were thinking about putting the team first all the time. We were making hustle plays like **Musa**, Rez, I think throughout the game they just made big, big plays, energy plays. **Zack**, SAS, obviously. So yeah, I just think we wanted it more."
+
+[https://www.youtube.com/watch?v=hOzCx9lG9GY&t=18s](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=18s)
+
+**2. Santi Aldama — "Once you exploit that, then they're going to help, find the open guy and just make the right read" — Santi Aldama on exploiting defensive switches** [00:50](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=50s)
+
+Santi Aldama: "Just read the defense. They were switching one through five. You can't really do that if you have undersized guys, so just taking advantage of that. Once you exploit that, then they're going to help, find the open guy and just make the right read. At the end of the day, I wanted the Mavericks to get the best shot every time and I feel like we all did a great job at just finding that."
+
+[https://www.youtube.com/watch?v=hOzCx9lG9GY&t=50s](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=50s)
+
+**3. Santi Aldama — "I think this was an extra effort game" — Santi Aldama on team rim protection and extra effort** [01:10](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=70s)
+
+Santi Aldama: "I think this was an extra effort game. They are a great offensive rebounding team and I don't think they punished us as much as they punish other teams. Obviously Musa and Rez were unbelievable, but for them to be unbelievable, we and the rest of us had to help them out. Just jumping, getting a hand on the ball, that kind of deal. **Zack** obviously does what he does. SAS had a bunch of steals, so I think just energy plays, being in the right spot, talking. Late in the game we made a couple mistakes and we never put our head down. We were just next play, next play, next play. How can we win this game? And that's what high-level teams do."
+
+[https://www.youtube.com/watch?v=hOzCx9lG9GY&t=70s](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=70s)
+
+**4. Santi Aldama — "We're far away from our best version, but every day we take steps in the right direction" — Santi Aldama on team chemistry and system familiarity** [02:09](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=129s)
+
+Santi Aldama: "Chemistry, having guys back, familiarity with the system, with the coaches. At the end of the day, we're a very new team in lots of aspects. I feel like as time goes by, we're far away from our best version, but every day we take steps in the right direction. We take every day very seriously and I think our daily work is what's allowing us to gel faster than normal."
+
+[https://www.youtube.com/watch?v=hOzCx9lG9GY&t=129s](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=129s)
+
+**5. Santi Aldama — "I don't think I've been with a coach that's so methodical and tries to exploit every single action" — Santi Aldama on the coach's direct and methodical approach** [03:37](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=217s)
+
+Santi Aldama: "The way he goes about everything, he's just direct. He knows what he wants. He embraces whatever principles he wants to instill in us. He's like, 'Hey, this is what I want,' and we just kind of figure it out. That's why I think we're far away from our best version, because the more we learn the system, the more we're going to just exploit the other team. I don't think I've been with a coach that's so methodical and tries to exploit every single action. For us, it's just how can we put that to our advantage and kind of just do it every single time."
+
+[https://www.youtube.com/watch?v=hOzCx9lG9GY&t=217s](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=217s)
+
+**6. Santi Aldama — "Whatever, you know, I'm a hub or I have the ball in my hands, I make the right read" — Santi Aldama on his role as a hub in the offense** [04:40](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=280s)
+
+Santi Aldama: "Whatever, you know, I'm a hub or I have the ball in my hands, I make the right read. Sometimes that's scoring more points, sometimes that's being a decoy, sometimes that's passing the ball. But at the end of the day, if we can win, I'm normally satisfied with how things go. They were throwing different stuff at us and every time they changed something, we always found the best option."
+
+[https://www.youtube.com/watch?v=hOzCx9lG9GY&t=280s](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=280s)
+
+**7. Santi Aldama — "You go to sleep as early as possible, you wake up, you forget about what happened today" — Santi Aldama on the mindset for back-to-back games** [05:14](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=314s)
+
+Santi Aldama: "You go to sleep as early as possible, you wake up, you forget about what happened today and just new day. Sometimes you've got to want it more. When you play back-to-back on the road, there's nothing you can do. You're going to be tired, but you come in, you play as hard as you want and then the next day is off. So that's what you've got to think about."
+
+[https://www.youtube.com/watch?v=hOzCx9lG9GY&t=314s](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=314s)
+
+**8. Santi Aldama — "That's an advantage obviously, that's why it's called mismatch" — Santi Aldama on exploiting defensive mismatches** [05:46](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=346s)
+
+Santi Aldama: "That's an advantage obviously, that's why it's called mismatch. I get the ball and normally it's easier than when it's somebody my size to score. But then teams know that, so now they're trying to, so I'm trying to score every single time. But that's what I tell guys, just find the open spot because teams tend to overhelp when that happens and we tend to get open shots. It's a weird thing because when you're big and you normally have coaches, especially when you're younger, just go, go, go and it's like, no, take your time, you got time."
+
+[https://www.youtube.com/watch?v=hOzCx9lG9GY&t=346s](https://www.youtube.com/watch?v=hOzCx9lG9GY&t=346s)
+
+---
+
+## Toronto Raptors Full Media Availability | Post Game vs Clippers | January 1, 2027 — *Toronto Raptors*
+
+Source: [https://www.youtube.com/watch?v=heBD5BdcdG8](https://www.youtube.com/watch?v=heBD5BdcdG8)
+
+_Speakers identified: Kobe Bufkin, Gradey Dick, Collin Murray-Boyles, Darko Rajakovic, Ja'Kobi Walter_
+
+**7. Kobe Bufkin — "He's still super mobile, super athletic at the same time." — Kobe Bufkin on Alandre's versatility as a big man** [04:08](https://www.youtube.com/watch?v=heBD5BdcdG8&t=248s)
+
+Kobe Bufkin: "He's a big guy, but he's what, 6'7" or something like this? So it's not like he's like 6'10" huge. He's still super mobile, super athletic at the same time. So to be able to do that, you know, he can guard one through five and then come clean shots and then go on offense and dunk on your best player. It's just high level stuff that we're witnessing right now."
+
+[https://www.youtube.com/watch?v=heBD5BdcdG8&t=248s](https://www.youtube.com/watch?v=heBD5BdcdG8&t=248s)
+
+<small>[Clip it](presserclips://clip?v=heBD5BdcdG8&t=248&q=7) · [Send to Slack](presserclips://clip?v=heBD5BdcdG8&t=248&q=7&slack=1)</small>
+
+**12. Gradey Dick — "To make sure I get them." — Gradey Dick on his focus on blocking shots** [07:23](https://www.youtube.com/watch?v=heBD5BdcdG8&t=443s)
+
+Gradey Dick: "To make sure I get them. That's about it. Just to make sure I get the block. It ain't nothing like that."
+
+[https://www.youtube.com/watch?v=heBD5BdcdG8&t=443s](https://www.youtube.com/watch?v=heBD5BdcdG8&t=443s)
+
+<small>[Clip it](presserclips://clip?v=heBD5BdcdG8&t=443&q=12) · [Send to Slack](presserclips://clip?v=heBD5BdcdG8&t=443&q=12&slack=1)</small>
+
+**13. Gradey Dick — "Steals are better. Get the possession." — Gradey Dick on prioritizing steals over blocks** [07:46](https://www.youtube.com/watch?v=heBD5BdcdG8&t=466s)
+
+Gradey Dick: "It depends on how the block is. Steals are more like, I feel like steals in general, but like if it's like a really good block, can't can't, you know, that's a highlight. But steals, steals are better. Get the possession."
+
+[https://www.youtube.com/watch?v=heBD5BdcdG8&t=466s](https://www.youtube.com/watch?v=heBD5BdcdG8&t=466s)
+
+<small>[Clip it](presserclips://clip?v=heBD5BdcdG8&t=466&q=13) · [Send to Slack](presserclips://clip?v=heBD5BdcdG8&t=466&q=13&slack=1)</small>
+
+---
+
+## Dusty May, Santi Aldama & Marcus Sasser | Full Mavericks Postgame After 114-104 Win in Houston — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=kCT_BbBHfnw](https://www.youtube.com/watch?v=kCT_BbBHfnw)
+
+_Speakers identified: Dusty May, Santi Aldama, Marcus Sasser_
+
+**1. Dusty May — "Our guys earned that with hard work, with effort, with togetherness." — Dusty May on the Mavericks' collective effort and resilience** [00:06](https://www.youtube.com/watch?v=kCT_BbBHfnw&t=6s)
+
+Dusty May: "Someone said they stole the game. When you look at our guys, they go get 16 offensive rebounds, they go get 16 steals, 30 plus deflections. We shot 25% from three and we come on the road and get a win against a team like Houston. Our guys earned that with hard work, with effort, with togetherness. They took some shots, countered some runs by Houston, but overall just a great effort by our guys. It's a testament to them and the staff just staying ready, the guys that haven't had extended minutes just staying at it every single day. Separate the emotion from what you need to do and just putting in the work, and because of that they're ready to compete and find a way to win."
+
+[https://www.youtube.com/watch?v=kCT_BbBHfnw&t=6s](https://www.youtube.com/watch?v=kCT_BbBHfnw&t=6s)
+
+**2. Dusty May — "We're significantly better as a group and individually." — Dusty May on the Mavericks' growth as a group** [01:29](https://www.youtube.com/watch?v=kCT_BbBHfnw&t=89s)
+
+Dusty May: "We're significantly better as a group and individually. I think guys have really bought into their roles and what they need to do. It could be a little bit different on each given night based on matchups and who's in and who's out, but overall we just look like a group that really enjoys competing with each other. When you respect the effort and intensity that the guys to the right and left are playing with, it's hard to fall back."
+
+[https://www.youtube.com/watch?v=kCT_BbBHfnw&t=89s](https://www.youtube.com/watch?v=kCT_BbBHfnw&t=89s)
+
+**3. Dusty May — "Santi is able to process the game in real time at such a high level." — Dusty May on Santi Aldama's high-level processing** [02:52](https://www.youtube.com/watch?v=kCT_BbBHfnw&t=172s)
+
+Dusty May: "Santi is able to process the game in real time at such a high level that he recognizes matchups, he knows how to leverage the matchups. He plays in slow motion in a good way and just has a real knack for playing offensive basketball. We needed all of it. He made big shots, finished around the rim. Sometimes he goes with finesse, sometimes he goes with power, but the ball seems to find him and he's playing at a high level right now."
+
+[https://www.youtube.com/watch?v=kCT_BbBHfnw&t=172s](https://www.youtube.com/watch?v=kCT_BbBHfnw&t=172s)
+
+**4. Dusty May — "If you can steal an extra possession and then get a basket out of it, it settles you down." — Dusty May on the importance of second-chance points** [03:34](https://www.youtube.com/watch?v=kCT_BbBHfnw&t=214s)
+
+Dusty May: "Those plays, especially when you're going against a team that's explosive as Houston, and they can make the runs that they do, if you can steal an extra possession and then get a basket out of it, it settles you down. It settles the group down, it stalls their runs a little bit, and keeps the ball out of their scorers' hands for another 15, 20, 30 seconds. I just thought those second and third possessions, even in the first half there was one where we were struggling to make shots and we had four shots at it. Those plays are energizing plays for the group, they're inspiring, and we made a lot of them tonight."
+
+[https://www.youtube.com/watch?v=kCT_BbBHfnw&t=214s](https://www.youtube.com/watch?v=kCT_BbBHfnw&t=214s)
+
+**5. Dusty May — "He's not defining himself as a jump shooter anymore. He's becoming a more complete player." — Dusty May on Marcus Sasser's development as a complete player** [05:56](https://www.youtube.com/watch?v=kCT_BbBHfnw&t=356s)
+
+Dusty May: "His ball handling, his passing, his defense are the areas that are growing exponentially by the day. He's not defining himself as a jump shooter anymore. He's becoming a more complete player. He's playing well off ball screens, he's reading closeouts, he's making the right plays, and he's been shooting well in practice, so he's still got to jump to make as far as shooting the ball. But just the pride he takes in being so disruptive defensively is exactly what we need him to be night in and night out."
+
+[https://www.youtube.com/watch?v=kCT_BbBHfnw&t=356s](https://www.youtube.com/watch?v=kCT_BbBHfnw&t=356s)
+
+**8. Santi Aldama — "I don't think I've been with a coach that's so methodical, trying to exploit every single action." — Santi Aldama on Dusty May's methodical coaching style** [12:18](https://www.youtube.com/watch?v=kCT_BbBHfnw&t=738s)
+
+Santi Aldama: "I don't think I've been with a coach that's so methodical, trying to exploit every single action. So for us, it's just how can we, you know, put that to like our advantage and kind of just do it every single time. Sometimes we play fast, sometimes we don't really play fast, but we get what we want. So I think that's what's allowed him to have so much success throughout his career and obviously the first year in the NBA."
+
+[https://www.youtube.com/watch?v=kCT_BbBHfnw&t=738s](https://www.youtube.com/watch?v=kCT_BbBHfnw&t=738s)
 
 ---
 
@@ -700,64 +866,112 @@ Dylan Harper: "The biggest thing that I went through last year was just showing 
 
 ---
 
+## Marcus Sasser on His Houston Return, 20 Points and 5 Steals | Mavericks Postgame vs. Rockets — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=vKi9eob_u_E](https://www.youtube.com/watch?v=vKi9eob_u_E)
+
+_Speakers identified: Marcus Sasser, Unidentified speaker_
+
+**1. Marcus Sasser — "Always fun coming back home. A lot of people in the stands, a lot of family, friends." — Marcus Sasser on returning to his hometown of Houston** [00:04](https://www.youtube.com/watch?v=vKi9eob_u_E&t=4s)
+
+Marcus Sasser: "Always fun coming back home. A lot of people in the stands, a lot of family, friends and stuff like that. So, always good to come back."
+
+[https://www.youtube.com/watch?v=vKi9eob_u_E&t=4s](https://www.youtube.com/watch?v=vKi9eob_u_E&t=4s)
+
+**2. Marcus Sasser — "Just staying active, being aggressive on both sides of the ball, not being on my back foot." — Marcus Sasser on his aggressive defensive mindset** [00:27](https://www.youtube.com/watch?v=vKi9eob_u_E&t=27s)
+
+Marcus Sasser: "Just staying active, being aggressive on both sides of the ball, not being on my back foot. Just not so-called gambling, but like I said, just being aggressive and staying in the passing lanes and just trying to disrupt the offense. So, the energy led to the five steals."
+
+[https://www.youtube.com/watch?v=vKi9eob_u_E&t=27s](https://www.youtube.com/watch?v=vKi9eob_u_E&t=27s)
+
+**3. Marcus Sasser — "I feel like we have a lot of depth. We got a culture that we play by." — Marcus Sasser on the Mavericks' team depth and culture** [01:21](https://www.youtube.com/watch?v=vKi9eob_u_E&t=81s)
+
+Marcus Sasser: "I feel like we have a lot of depth. We got a culture that we play by no matter who is on the floor. So, I just feel like the culture that we play by is going to be good for us no matter who is on the floor."
+
+[https://www.youtube.com/watch?v=vKi9eob_u_E&t=81s](https://www.youtube.com/watch?v=vKi9eob_u_E&t=81s)
+
+**4. Marcus Sasser — "He gets you going for sure. You need a coach like that though." — Marcus Sasser on Jason Kidd's coaching style** [01:41](https://www.youtube.com/watch?v=vKi9eob_u_E&t=101s)
+
+Marcus Sasser: "Fire. He gets you going for sure. You need a coach like that though. With 82 games, you are going to have games where you have low energy. He brings that same energy every day. So, being consistent like that as the leader he is, we need that."
+
+[https://www.youtube.com/watch?v=vKi9eob_u_E&t=101s](https://www.youtube.com/watch?v=vKi9eob_u_E&t=101s)
+
+**5. Marcus Sasser — "Coach Sam has a culture there that he lived by and it's been there ever since." — Marcus Sasser on the Mavericks' team culture under Jason Kidd** [02:35](https://www.youtube.com/watch?v=vKi9eob_u_E&t=155s)
+
+Marcus Sasser: "Coach Sam has a culture there that he lived by and it's been there ever since I was there and it's still going on. All credit to him. It's all love over there. I feel like they should go get that. They are going to get this one this year."
+
+[https://www.youtube.com/watch?v=vKi9eob_u_E&t=155s](https://www.youtube.com/watch?v=vKi9eob_u_E&t=155s)
+
+**6. Marcus Sasser — "Been in the league for four years now, I know how to be a professional." — Marcus Sasser on his preparation and professional mindset** [03:24](https://www.youtube.com/watch?v=vKi9eob_u_E&t=204s)
+
+Marcus Sasser: "Every day, preparing like I am playing 20 minutes a night. And then just my faith, just staying strong with the Lord. Just staying ready because it is easy to get down on yourself and not be ready. But I have been in the league for four years now, I know how to be a professional. I know stuff is going to be hard and I know what my name is called, that is my job to be ready."
+
+[https://www.youtube.com/watch?v=vKi9eob_u_E&t=204s](https://www.youtube.com/watch?v=vKi9eob_u_E&t=204s)
+
+**7. Marcus Sasser — "Just puts a chip on your shoulder. Feel like we want to prove people wrong." — Marcus Sasser on the team's underdog mentality** [05:19](https://www.youtube.com/watch?v=vKi9eob_u_E&t=319s)
+
+Marcus Sasser: "Just puts a chip on your shoulder. Feel like we want to prove people wrong. I feel like that has kind of been the talk since the beginning of the season. We just have to improve everybody wrong. So, that is kind of what we do every game."
+
+[https://www.youtube.com/watch?v=vKi9eob_u_E&t=319s](https://www.youtube.com/watch?v=vKi9eob_u_E&t=319s)
+
+**8. Marcus Sasser — "He is amazing, man. He just the energy guy." — Marcus Sasser on Moussa Cisse's energy** [05:38](https://www.youtube.com/watch?v=vKi9eob_u_E&t=338s)
+
+Marcus Sasser: "He is amazing, man. He just the energy guy. The way he keeps the ball alive and he continues to just show like he can continue to get us more possessions on the offensive end. I think that is really important, just to have more possession than the other team. And then his presence even on the defensive side was amazing tonight."
+
+[https://www.youtube.com/watch?v=vKi9eob_u_E&t=338s](https://www.youtube.com/watch?v=vKi9eob_u_E&t=338s)
+
+---
+
 ## Tyler Herro Postgame Media Availability | 1.1.27 — *Milwaukee Bucks*
 
 Source: [https://www.youtube.com/watch?v=yAaVx3cfkOY](https://www.youtube.com/watch?v=yAaVx3cfkOY)
 
 _Speakers identified: Tyler Herro_
 
-**1. Tyler Herro — "got to continue to be more aggressive and find my spots." — Tyler Herro on his offensive rhythm and aggressive play** [00:08](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=8s)
+**1. Tyler Herro — "gotta continue to be more aggressive and find my spots" — Tyler Herro on finding his offensive rhythm and aggressiveness** [00:08](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=8s)
 
-Tyler Herro: "It felt good. Obviously to see some go through the net. I feel like early on, just trying to feed off my teammates, play off them a little bit, and then as the rhythm and the flow of the game keeps going on and the time presents itself for me to step up and hit some shots and make some plays, I just got to continue to be more aggressive and find my spots."
+Tyler Herro: "It felt good. Obviously to see some go through the net. I feel like early on, just trying to feed off my teammates, play off them a little bit. And then as the rhythm and the flow of the game keeps going on, and the time presents itself for me to step up and hit some shots and make some plays, I just gotta continue to be more aggressive and find my spots."
 
 [https://www.youtube.com/watch?v=yAaVx3cfkOY&t=8s](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=8s)
 
 <small>[Clip it](presserclips://clip?v=yAaVx3cfkOY&t=8&q=1) · [Send to Slack](presserclips://clip?v=yAaVx3cfkOY&t=8&q=1&slack=1)</small>
 
-**2. Tyler Herro — "just really just encouraging them to keep going." — Tyler Herro on encouraging young teammates and defensive discipline** [00:36](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=36s)
+**2. Tyler Herro — "playing a veteran team like that tonight, I think we fouled them too many times" — Tyler Herro on mentoring young teammates and defensive discipline** [00:36](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=36s)
 
-Tyler Herro: "It is really just encouraging them to keep going. Obviously, playing a veteran team like that tonight, I think we fouled them too many times, allowing them to get to the free-throw line, which slows the game down and gets their guys in rhythm. Part of it was just the refs in this league are going to call fouls against younger players. So just being able to be as disciplined as possible, keeping our hands back. But overall, I thought all the young guys, **Brandon**, **Nate** obviously, **Cash** played really well tonight."
+Tyler Herro: "It's really just encouraging them to keep going. Obviously, playing a veteran team like that tonight, I think we fouled them too many times, allowing them to get to the free throw line, which slows the game down and gets their guys in rhythm. Part of it was just the refs in this league are going to call fouls against younger players. So just being able to be as disciplined as possible, keeping our hands back. But overall, I thought all the young guys, **Brandon**, **Nate** obviously, **Cade** played really well tonight."
 
 [https://www.youtube.com/watch?v=yAaVx3cfkOY&t=36s](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=36s)
 
 <small>[Clip it](presserclips://clip?v=yAaVx3cfkOY&t=36&q=2) · [Send to Slack](presserclips://clip?v=yAaVx3cfkOY&t=36&q=2&slack=1)</small>
 
-**3. Tyler Herro — "picking things up on the fly, learning on the fly." — Tyler Herro on the development of his young teammates** [01:15](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=75s)
+**3. Tyler Herro — "picking things up on the fly, learning on the fly, is obviously detrimental for his growth" — Tyler Herro on the development of his young teammates** [01:15](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=75s)
 
-Tyler Herro: "I think everywhere on both sides of the ball for sure. The last two, three matchups he has had, you know, **Shai** and OKC, **Bron** tonight, just picking things up on the fly, learning on the fly. It is obviously detrimental for his growth and his success down the line, going up against those kind of guys so early in his career is going to build him for success."
+Tyler Herro: "I think everywhere on both sides of the ball for sure. The last two, three matchups he's had, **Shai** and OKC, tonight, just picking things up on the fly, learning on the fly, is obviously detrimental for his growth and his success down the line. Going up against those kind of guys so early in his career is just going to build him for success."
 
 [https://www.youtube.com/watch?v=yAaVx3cfkOY&t=75s](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=75s)
 
 <small>[Clip it](presserclips://clip?v=yAaVx3cfkOY&t=75&q=3) · [Send to Slack](presserclips://clip?v=yAaVx3cfkOY&t=75&q=3&slack=1)</small>
 
-**4. Tyler Herro — "it is a mental thing for me, just being able to continue to stay confident." — Tyler Herro on maintaining confidence during shooting slumps** [02:05](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=125s)
+**4. Tyler Herro — "it's a mental thing for me, just being able to continue to stay confident" — Tyler Herro on maintaining mental confidence during shooting slumps** [02:05](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=125s)
 
-Tyler Herro: "It is a mental thing for me, just being able to continue to stay confident, staying in attack mode, and seeing the best defenders every night, so being able to use their aggression against themselves. Trying to get to the free-throw line more, I feel like my free throws went down towards the late end of December. So it is all on me being aggressive, getting to the paint, using my body, but a lot of it is mental, so just got to be able to stay in that mode."
+Tyler Herro: "It's a mental thing for me, just being able to continue to stay confident, staying in attack mode, and seeing the best defenders every night. So being able to use their aggression against themselves, trying to get to the free throw line more. I feel like my free throws went down towards the late end of December. So it's all on me being aggressive, getting to the paint, using my body, but a lot of it's mental. So I just gotta be able to stay in that mode."
 
 [https://www.youtube.com/watch?v=yAaVx3cfkOY&t=125s](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=125s)
 
 <small>[Clip it](presserclips://clip?v=yAaVx3cfkOY&t=125&q=4) · [Send to Slack](presserclips://clip?v=yAaVx3cfkOY&t=125&q=4&slack=1)</small>
 
-**5. Tyler Herro — "every time he shoots, I feel like the ball is going in." — Tyler Herro on the team's process and shooting consistency** [03:18](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=198s)
+**5. Tyler Herro — "every time he shoots, I feel like the ball is going in" — Tyler Herro on the team's process and shooting consistency** [03:18](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=198s)
 
-Tyler Herro: "It is a part of the game. Obviously, the losing streak is one thing, but at the end of the day, just doing the right things over and over again, the result eventually will be there. Right now it is not the results we want, but I feel like we generated the great shots toward the end. **AJ** had I think three or four threes go in and out. Every time he shoots, I feel like the ball is going in. So, obviously, no one else on the team I want shooting wide-open threes more than **AJ**, and we just got to keep continuing to let him fly."
+Tyler Herro: "Obviously the losing streak is one thing, but it's at the end of the day, just doing the right things over and over again. The result eventually will be there. Right now it's not the results we want, but I feel like we generated the great shots towards the end. **AJ** had I think three or four threes go in and out. Every time he shoots, I feel like the ball is going in. So obviously no one else on the team I want shooting wide open threes more than **AJ**, and he just gotta keep continuing to let him fly."
 
 [https://www.youtube.com/watch?v=yAaVx3cfkOY&t=198s](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=198s)
 
 <small>[Clip it](presserclips://clip?v=yAaVx3cfkOY&t=198&q=5) · [Send to Slack](presserclips://clip?v=yAaVx3cfkOY&t=198&q=5&slack=1)</small>
 
-**6. Tyler Herro — "we are having better, more good nights than bad nights." — Tyler Herro on the team's defensive progress and consistency** [03:57](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=237s)
+**6. Tyler Herro — "when people believe in him, which we obviously all do, he can really mount a lot on his shoulders" — Tyler Herro on the growth and impact of teammate Cal** [04:30](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=270s)
 
-Tyler Herro: "We are doing better. We are young, we got guys who are in new roles this year. It is a new system for a lot of guys as well. But it is halfway through the year almost, so I feel like we are having better, more good nights than bad nights, which is obviously good. We just got to find ways to get out of the game with some wins. We need to find one for sure right now."
-
-[https://www.youtube.com/watch?v=yAaVx3cfkOY&t=237s](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=237s)
-
-<small>[Clip it](presserclips://clip?v=yAaVx3cfkOY&t=237&q=6) · [Send to Slack](presserclips://clip?v=yAaVx3cfkOY&t=237&q=6&slack=1)</small>
-
-**7. Tyler Herro — "when people believe in him, which we obviously all do, he can really mount a lot on his shoulders." — Tyler Herro on the growth of his teammate** [04:30](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=270s)
-
-Tyler Herro: "He has been playing a lot more right now. I think I said it before, when people believe in him, which we obviously all do, he can really mount a lot on his shoulders and he can continue to get better every single night. I think the one thing for him is he impacts the game whether it is scoring, not scoring, him rebounding, him running the floor, blocking shots. He really impacts the game in a lot of different ways."
+Tyler Herro: "Obviously he's been playing a lot more right now. I think I said it before, when people believe in him, which we obviously all do, he can really mount a lot on his shoulders. He's going to continue to get better every single night. I think the one thing for him is he impacts the game whether he's scoring, not scoring, him rebounding, him running the floor, blocking shots. He really impacts the game in a lot of different ways."
 
 [https://www.youtube.com/watch?v=yAaVx3cfkOY&t=270s](https://www.youtube.com/watch?v=yAaVx3cfkOY&t=270s)
 
-<small>[Clip it](presserclips://clip?v=yAaVx3cfkOY&t=270&q=7) · [Send to Slack](presserclips://clip?v=yAaVx3cfkOY&t=270&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=yAaVx3cfkOY&t=270&q=6) · [Send to Slack](presserclips://clip?v=yAaVx3cfkOY&t=270&q=6&slack=1)</small>

@@ -1,0 +1,480 @@
+{
+  "video_title": "Dusty May, Santi Aldama & Marcus Sasser | Full Mavericks Postgame After 114-104 Win in Houston",
+  "speakers_seen": [
+    "Dusty May",
+    "Santi Aldama",
+    "Marcus Sasser"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:06",
+      "summary_phrase": "Dusty May on the Mavericks' collective effort and resilience",
+      "names_mentioned": [],
+      "excerpt": "Our guys earned that with hard work, with effort, with togetherness.",
+      "quote": "Someone said they stole the game. When you look at our guys, they go get 16 offensive rebounds, they go get 16 steals, 30 plus deflections. We shot 25% from three and we come on the road and get a win against a team like Houston. Our guys earned that with hard work, with effort, with togetherness. They took some shots, countered some runs by Houston, but overall just a great effort by our guys. It's a testament to them and the staff just staying ready, the guys that haven't had extended minutes just staying at it every single day. Separate the emotion from what you need to do and just putting in the work, and because of that they're ready to compete and find a way to win.",
+      "verbatim_original_language": "",
+      "start_seconds": 6,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May on the Mavericks gritty win in Houston: Our guys earned that with hard work, effort, and togetherness. They took some shots, countered some runs, but overall just a great effort by our guys.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Dusty May reflects on the Mavericks' win over Houston, highlighting the team's collective effort and resilience despite poor three-point shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "01:29",
+      "summary_phrase": "Dusty May on the Mavericks' growth as a group",
+      "names_mentioned": [],
+      "excerpt": "We're significantly better as a group and individually.",
+      "quote": "We're significantly better as a group and individually. I think guys have really bought into their roles and what they need to do. It could be a little bit different on each given night based on matchups and who's in and who's out, but overall we just look like a group that really enjoys competing with each other. When you respect the effort and intensity that the guys to the right and left are playing with, it's hard to fall back.",
+      "verbatim_original_language": "",
+      "start_seconds": 89,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dusty May on the Mavericks growth: We just look like a group that really enjoys competing with each other. When you respect the effort and intensity that the guys to the right and left are playing with, it is hard to fall back.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the growth of his team and how players have bought into their roles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "02:52",
+      "summary_phrase": "Dusty May on Santi Aldama's high-level processing",
+      "names_mentioned": [
+        "Santi Aldama"
+      ],
+      "excerpt": "Santi is able to process the game in real time at such a high level.",
+      "quote": "Santi is able to process the game in real time at such a high level that he recognizes matchups, he knows how to leverage the matchups. He plays in slow motion in a good way and just has a real knack for playing offensive basketball. We needed all of it. He made big shots, finished around the rim. Sometimes he goes with finesse, sometimes he goes with power, but the ball seems to find him and he's playing at a high level right now.",
+      "verbatim_original_language": "",
+      "start_seconds": 172,
+      "end_seconds": 204,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Dusty May on Santi Aldama: Santi is able to process the game in real time at such a high level. He plays in slow motion in a good way and just has a real knack for playing offensive basketball.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Santi Aldama"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May praises Santi Aldama for his high-level processing and ability to leverage matchups on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "03:34",
+      "summary_phrase": "Dusty May on the importance of second-chance points",
+      "names_mentioned": [],
+      "excerpt": "If you can steal an extra possession and then get a basket out of it, it settles you down.",
+      "quote": "Those plays, especially when you're going against a team that's explosive as Houston, and they can make the runs that they do, if you can steal an extra possession and then get a basket out of it, it settles you down. It settles the group down, it stalls their runs a little bit, and keeps the ball out of their scorers' hands for another 15, 20, 30 seconds. I just thought those second and third possessions, even in the first half there was one where we were struggling to make shots and we had four shots at it. Those plays are energizing plays for the group, they're inspiring, and we made a lot of them tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 214,
+      "end_seconds": 259,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on the importance of second-chance points: Those plays are energizing plays for the group, they are inspiring, and we made a lot of them tonight.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Dusty May explains the importance of securing second-chance points to stall Houston's momentum.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "05:56",
+      "summary_phrase": "Dusty May on Marcus Sasser's development as a complete player",
+      "names_mentioned": [
+        "Marcus Sasser"
+      ],
+      "excerpt": "He's not defining himself as a jump shooter anymore. He's becoming a more complete player.",
+      "quote": "His ball handling, his passing, his defense are the areas that are growing exponentially by the day. He's not defining himself as a jump shooter anymore. He's becoming a more complete player. He's playing well off ball screens, he's reading closeouts, he's making the right plays, and he's been shooting well in practice, so he's still got to jump to make as far as shooting the ball. But just the pride he takes in being so disruptive defensively is exactly what we need him to be night in and night out.",
+      "verbatim_original_language": "",
+      "start_seconds": 356,
+      "end_seconds": 391,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May on Marcus Sasser: He is not defining himself as a jump shooter anymore. He is becoming a more complete player. The pride he takes in being so disruptive defensively is exactly what we need him to be.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Marcus Sasser"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May evaluates Marcus Sasser's development into a more complete player beyond just being a jump shooter.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Santi Aldama",
+      "timestamp": "08:38",
+      "summary_phrase": "Santi Aldama on the Mavericks' energy and game plan",
+      "names_mentioned": [
+        "Musa",
+        "Rez",
+        "Zach",
+        "Sass"
+      ],
+      "excerpt": "We were not thinking about who wasn't playing, we were thinking about who was playing.",
+      "quote": "We just wanted it more. I think we played with great energy, great poise, great game plan discipline. We were not thinking about who wasn't playing, we were thinking about who was playing and how we could maximize that. We made great reads, we were thinking putting the team first all the time, we were making hustle plays like Musa, Rez, I think throughout the game they just made big, big plays, energy plays, Zach, Sass obviously. So yeah, I just think we wanted it more.",
+      "verbatim_original_language": "",
+      "start_seconds": 518,
+      "end_seconds": 551,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Santi Aldama on the Mavericks win: We just wanted it more. I think we played with great energy, great poise, great game plan discipline. We were not thinking about who was not playing, we were thinking about who was playing.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama credits the team's energy and discipline for the win against Houston.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "hOzCx9lG9GY",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Santi Aldama",
+      "timestamp": "10:29",
+      "summary_phrase": "Santi Aldama on team chemistry and system familiarity",
+      "names_mentioned": [],
+      "excerpt": "Every day we take steps in the right direction, we take every day very seriously.",
+      "quote": "I think chemistry, having guys back, familiarity with the system, with the coaches at the end of the day. There's a very new team in lots of aspects and I feel like as time goes by, we're far away from our best version, but every day we take steps in the right direction, we take every day very seriously. And I think our daily work is what's allowing us to gel faster than normal.",
+      "verbatim_original_language": "",
+      "start_seconds": 629,
+      "end_seconds": 657,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Santi Aldama on team chemistry: We are far away from our best version, but every day we take steps in the right direction. Our daily work is what is allowing us to gel faster than normal.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama discusses the team's chemistry and progress in learning the new system.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "hOzCx9lG9GY",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Santi Aldama",
+      "timestamp": "12:18",
+      "summary_phrase": "Santi Aldama on Dusty May's methodical coaching style",
+      "names_mentioned": [],
+      "excerpt": "I don't think I've been with a coach that's so methodical, trying to exploit every single action.",
+      "quote": "I don't think I've been with a coach that's so methodical, trying to exploit every single action. So for us, it's just how can we, you know, put that to like our advantage and kind of just do it every single time. Sometimes we play fast, sometimes we don't really play fast, but we get what we want. So I think that's what's allowed him to have so much success throughout his career and obviously the first year in the NBA.",
+      "verbatim_original_language": "",
+      "start_seconds": 738,
+      "end_seconds": 769,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Santi Aldama on Dusty May: I do not think I have been with a coach that is so methodical, trying to exploit every single action. Sometimes we play fast, sometimes we do not really play fast, but we get what we want.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dusty May"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Santi Aldama describes Dusty May's methodical coaching style and how it helps the team exploit actions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Marcus Sasser",
+      "timestamp": "15:20",
+      "summary_phrase": "Marcus Sasser on his defensive intensity and steals",
+      "names_mentioned": [],
+      "excerpt": "Being aggressive on both sides of the ball, not being on my back foot.",
+      "quote": "Just staying active, being aggressive on both sides of the ball, not being on my back foot. Just trying to disrupt the offense. So that energy, it led to the five steals.",
+      "verbatim_original_language": "",
+      "start_seconds": 920,
+      "end_seconds": 932,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Marcus Sasser on his defensive intensity: Just staying active, being aggressive on both sides of the ball, not being on my back foot. Just trying to disrupt the offense. So that energy, it led to the five steals.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Marcus Sasser explains his defensive mindset that led to five steals in the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "vKi9eob_u_E",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Marcus Sasser",
+      "timestamp": "16:17",
+      "summary_phrase": "Marcus Sasser on the Mavericks' depth and culture",
+      "names_mentioned": [],
+      "excerpt": "We got a culture that we play by no matter who's on the floor.",
+      "quote": "I think it just speaks to our team. I feel like we have a lot of depth. We got a culture that we play by no matter who's on the floor. So I just feel like the culture that we play by is going to be good for us no matter who's on the floor.",
+      "verbatim_original_language": "",
+      "start_seconds": 977,
+      "end_seconds": 998,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Marcus Sasser on Mavericks culture: I feel like we have a lot of depth. We got a culture that we play by no matter who is on the floor. So I just feel like the culture that we play by is going to be good for us.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Marcus Sasser highlights the depth and culture of the Mavericks team.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "vKi9eob_u_E",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Marcus Sasser",
+      "timestamp": "16:38",
+      "summary_phrase": "Marcus Sasser on Dusty May's leadership",
+      "names_mentioned": [
+        "Dusty May"
+      ],
+      "excerpt": "He gets you going for sure. You need a coach like that though.",
+      "quote": "He gets you going for sure. You need a coach like that though. With 82 games, you're going to have games where you have low energy. He brings that same energy every day. So being consistent like that as the leader he is, we need that.",
+      "verbatim_original_language": "",
+      "start_seconds": 998,
+      "end_seconds": 1016,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Marcus Sasser on Dusty May: He gets you going for sure. With 82 games, you are going to have games where you have low energy. He brings that same energy every day. So being consistent like that as the leader he is, we need that.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dusty May"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Marcus Sasser discusses the importance of Dusty May's consistent energy as a leader throughout the long season.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "vKi9eob_u_E",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Marcus Sasser",
+      "timestamp": "18:20",
+      "summary_phrase": "Marcus Sasser on staying ready for his opportunity",
+      "names_mentioned": [
+        "the Lord"
+      ],
+      "excerpt": "My faith, just staying strong with the Lord, just staying ready.",
+      "quote": "Every day, preparing like I'm playing 20 minutes a night. And then my faith, just staying strong with the Lord, just staying ready because you can easily get down on yourself and not be ready. But been in the league for four years now, I know how to be a professional. I know stuff going to be hard and knowing my name is called, that's my job to be ready.",
+      "verbatim_original_language": "",
+      "start_seconds": 1100,
+      "end_seconds": 1127,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Marcus Sasser on staying ready: Every day, preparing like I am playing 20 minutes a night. I know stuff going to be hard and knowing my name is called, that is my job to be ready.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Marcus Sasser explains his professional preparation and mindset for staying ready for his playing time.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "vKi9eob_u_E",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Marcus Sasser",
+      "timestamp": "20:15",
+      "summary_phrase": "Marcus Sasser on the team's underdog mentality",
+      "names_mentioned": [],
+      "excerpt": "Just puts a chip on your shoulder. Feel like we want to prove people wrong.",
+      "quote": "Just puts a chip on your shoulder. Feel like we want to prove people wrong. I feel like that's kind of been the talk since the beginning of the season. We just have to prove everybody wrong. So that's kind of what we do every game.",
+      "verbatim_original_language": "",
+      "start_seconds": 1215,
+      "end_seconds": 1233,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Marcus Sasser on the team's underdog mentality: Just puts a chip on your shoulder. Feel like we want to prove people wrong. I feel like that is kind of been the talk since the beginning of the season.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Marcus Sasser describes the underdog mentality the team has adopted this season.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "vKi9eob_u_E",
+        "rank": 7
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Marcus Sasser",
+      "timestamp": "20:35",
+      "summary_phrase": "Marcus Sasser on Musa's energy and importance",
+      "names_mentioned": [
+        "Musa"
+      ],
+      "excerpt": "He's amazing, man. He keeps the ball alive and he just is an energy guy.",
+      "quote": "He's amazing, man. He keeps the ball alive and he just is an energy guy. The way he keeps the ball alive and he continues to just show he can continue to get us more possessions on the offensive end. I think that's really important, just to have more possessions than the other team. And his presence even on the defensive side was amazing tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 1235,
+      "end_seconds": 1260,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Marcus Sasser on Musa: He is amazing, man. He keeps the ball alive and he just is an energy guy. I think that is really important, just to have more possessions than the other team.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Musa"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Marcus Sasser praises his teammate Musa for his energy and ability to create extra possessions.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "vKi9eob_u_E",
+        "rank": 8
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "kCT_BbBHfnw",
+  "url": "https://www.youtube.com/watch?v=kCT_BbBHfnw",
+  "channel_team": "Dallas Mavericks",
+  "published": "2027-01-02T04:49:05Z",
+  "duration_seconds": 1262,
+  "processed_at": "2027-01-02T04:50:32Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

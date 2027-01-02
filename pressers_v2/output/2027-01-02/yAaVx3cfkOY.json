@@ -8,17 +8,17 @@
       "rank": 1,
       "speaker": "Tyler Herro",
       "timestamp": "00:08",
-      "summary_phrase": "Tyler Herro on his offensive rhythm and aggressive play",
+      "summary_phrase": "Tyler Herro on finding his offensive rhythm and aggressiveness",
       "names_mentioned": [],
-      "excerpt": "got to continue to be more aggressive and find my spots.",
-      "quote": "It felt good. Obviously to see some go through the net. I feel like early on, just trying to feed off my teammates, play off them a little bit, and then as the rhythm and the flow of the game keeps going on and the time presents itself for me to step up and hit some shots and make some plays, I just got to continue to be more aggressive and find my spots.",
-      "verbatim_original_language": "",
+      "excerpt": "gotta continue to be more aggressive and find my spots",
+      "quote": "It felt good. Obviously to see some go through the net. I feel like early on, just trying to feed off my teammates, play off them a little bit. And then as the rhythm and the flow of the game keeps going on, and the time presents itself for me to step up and hit some shots and make some plays, I just gotta continue to be more aggressive and find my spots.",
+      "text_blocks": [],
       "start_seconds": 8,
       "end_seconds": 36,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Tyler Herro on finding his rhythm after a tough shooting stretch: It felt good to see some go through the net. I just have to continue to be more aggressive and find my spots.",
+      "social_post": "Tyler Herro on finding his offensive rhythm tonight: As the flow of the game goes on and the time presents itself for me to step up and hit some shots and make some plays I just have to continue to be more aggressive and find my spots",
       "team": "Milwaukee Bucks",
       "structured": {
         "speaker_role": "player",
@@ -27,7 +27,7 @@
           "MIL"
         ],
         "topics": [],
-        "context": "Tyler Herro discusses his offensive rhythm and his approach to being aggressive during the game.",
+        "context": "Tyler Herro discusses his offensive performance and finding his rhythm during the postgame media availability.",
         "best": false,
         "prompt": "47544341"
       }
@@ -36,28 +36,28 @@
       "rank": 2,
       "speaker": "Tyler Herro",
       "timestamp": "00:36",
-      "summary_phrase": "Tyler Herro on encouraging young teammates and defensive discipline",
+      "summary_phrase": "Tyler Herro on mentoring young teammates and defensive discipline",
       "names_mentioned": [
         "Brandon",
         "Nate",
-        "Cash"
+        "Cade"
       ],
-      "excerpt": "just really just encouraging them to keep going.",
-      "quote": "It is really just encouraging them to keep going. Obviously, playing a veteran team like that tonight, I think we fouled them too many times, allowing them to get to the free-throw line, which slows the game down and gets their guys in rhythm. Part of it was just the refs in this league are going to call fouls against younger players. So just being able to be as disciplined as possible, keeping our hands back. But overall, I thought all the young guys, Brandon, Nate obviously, Cash played really well tonight.",
-      "verbatim_original_language": "",
+      "excerpt": "playing a veteran team like that tonight, I think we fouled them too many times",
+      "quote": "It's really just encouraging them to keep going. Obviously, playing a veteran team like that tonight, I think we fouled them too many times, allowing them to get to the free throw line, which slows the game down and gets their guys in rhythm. Part of it was just the refs in this league are going to call fouls against younger players. So just being able to be as disciplined as possible, keeping our hands back. But overall, I thought all the young guys, Brandon, Nate obviously, Cade played really well tonight.",
+      "text_blocks": [],
       "start_seconds": 36,
       "end_seconds": 71,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Tyler Herro on the team's defensive struggles against veterans: I think we fouled them too many times. The refs in this league are going to call fouls against younger players so we have to be as disciplined as possible.",
+      "social_post": "Tyler Herro on the young guys learning defensive discipline: The refs in this league are going to call fouls against younger players so just being able to be as disciplined as possible keeping our hands back is key",
       "team": "Milwaukee Bucks",
       "structured": {
         "speaker_role": "player",
         "subjects": [
           "Brandon",
           "Nate",
-          "Cash"
+          "Cade"
         ],
         "teams": [
           "MIL"
@@ -65,7 +65,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Tyler Herro discusses the need for defensive discipline and praises the performance of his younger teammates.",
+        "context": "Tyler Herro reflects on the team's defensive discipline and praises the performance of his younger teammates.",
         "best": false,
         "prompt": "47544341"
       }
@@ -77,33 +77,29 @@
       "summary_phrase": "Tyler Herro on the development of his young teammates",
       "names_mentioned": [
         "Shai",
-        "Bron"
+        "Cade"
       ],
-      "excerpt": "picking things up on the fly, learning on the fly.",
-      "quote": "I think everywhere on both sides of the ball for sure. The last two, three matchups he has had, you know, Shai and OKC, Bron tonight, just picking things up on the fly, learning on the fly. It is obviously detrimental for his growth and his success down the line, going up against those kind of guys so early in his career is going to build him for success.",
-      "verbatim_original_language": "",
+      "excerpt": "picking things up on the fly, learning on the fly, is obviously detrimental for his growth",
+      "quote": "I think everywhere on both sides of the ball for sure. The last two, three matchups he's had, Shai and OKC, tonight, just picking things up on the fly, learning on the fly, is obviously detrimental for his growth and his success down the line. Going up against those kind of guys so early in his career is just going to build him for success.",
+      "text_blocks": [],
       "start_seconds": 75,
-      "end_seconds": 102,
+      "end_seconds": 100,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 3,
-      "social_post": "Tyler Herro on his young teammates facing stars like Shai Gilgeous-Alexander and LeBron James: Learning on the fly is detrimental for his growth and his success down the line.",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyler Herro says going up against elite guards like Shai Gilgeous Alexander early in his career is going to build his young teammates for success down the line",
       "team": "Milwaukee Bucks",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "Shai Gilgeous-Alexander",
-          "LeBron James"
+          "Shai Gilgeous-Alexander"
         ],
         "teams": [
           "MIL",
-          "OKC",
-          "LAL"
+          "OKC"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Tyler Herro discusses the growth of a young teammate who has been tasked with guarding elite players.",
+        "topics": [],
+        "context": "Tyler Herro discusses the development of a young teammate after playing against Shai Gilgeous-Alexander and the Oklahoma City Thunder.",
         "best": false,
         "prompt": "47544341"
       }
@@ -112,17 +108,17 @@
       "rank": 4,
       "speaker": "Tyler Herro",
       "timestamp": "02:05",
-      "summary_phrase": "Tyler Herro on maintaining confidence during shooting slumps",
+      "summary_phrase": "Tyler Herro on maintaining mental confidence during shooting slumps",
       "names_mentioned": [],
-      "excerpt": "it is a mental thing for me, just being able to continue to stay confident.",
-      "quote": "It is a mental thing for me, just being able to continue to stay confident, staying in attack mode, and seeing the best defenders every night, so being able to use their aggression against themselves. Trying to get to the free-throw line more, I feel like my free throws went down towards the late end of December. So it is all on me being aggressive, getting to the paint, using my body, but a lot of it is mental, so just got to be able to stay in that mode.",
-      "verbatim_original_language": "",
+      "excerpt": "it's a mental thing for me, just being able to continue to stay confident",
+      "quote": "It's a mental thing for me, just being able to continue to stay confident, staying in attack mode, and seeing the best defenders every night. So being able to use their aggression against themselves, trying to get to the free throw line more. I feel like my free throws went down towards the late end of December. So it's all on me being aggressive, getting to the paint, using my body, but a lot of it's mental. So I just gotta be able to stay in that mode.",
+      "text_blocks": [],
       "start_seconds": 125,
-      "end_seconds": 160,
+      "end_seconds": 159,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "Tyler Herro on his approach to shooting slumps: It is a mental thing for me. Just being able to continue to stay confident and stay in attack mode. I have to get to the free throw line more.",
+      "social_post": "Tyler Herro on his shooting slump: It is a mental thing for me just being able to continue to stay confident staying in attack mode and seeing the best defenders every night",
       "team": "Milwaukee Bucks",
       "structured": {
         "speaker_role": "player",
@@ -131,7 +127,7 @@
           "MIL"
         ],
         "topics": [],
-        "context": "Tyler Herro explains his mental approach to maintaining confidence and staying aggressive during shooting slumps.",
+        "context": "Tyler Herro explains his mental approach to maintaining confidence and aggressiveness while facing tough defenders.",
         "best": false,
         "prompt": "47544341"
       }
@@ -144,15 +140,15 @@
       "names_mentioned": [
         "AJ"
       ],
-      "excerpt": "every time he shoots, I feel like the ball is going in.",
-      "quote": "It is a part of the game. Obviously, the losing streak is one thing, but at the end of the day, just doing the right things over and over again, the result eventually will be there. Right now it is not the results we want, but I feel like we generated the great shots toward the end. AJ had I think three or four threes go in and out. Every time he shoots, I feel like the ball is going in. So, obviously, no one else on the team I want shooting wide-open threes more than AJ, and we just got to keep continuing to let him fly.",
-      "verbatim_original_language": "",
+      "excerpt": "every time he shoots, I feel like the ball is going in",
+      "quote": "Obviously the losing streak is one thing, but it's at the end of the day, just doing the right things over and over again. The result eventually will be there. Right now it's not the results we want, but I feel like we generated the great shots towards the end. AJ had I think three or four threes go in and out. Every time he shoots, I feel like the ball is going in. So obviously no one else on the team I want shooting wide open threes more than AJ, and he just gotta keep continuing to let him fly.",
+      "text_blocks": [],
       "start_seconds": 198,
-      "end_seconds": 240,
+      "end_seconds": 237,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Tyler Herro on the team's shooting consistency: No one else on the team I want shooting wide open threes more than AJ and we just have to keep continuing to let him fly.",
+      "social_post": "Tyler Herro on AJ: No one else on the team I want shooting wide open threes more than AJ and he just has to keep continuing to let him fly",
       "team": "Milwaukee Bucks",
       "structured": {
         "speaker_role": "player",
@@ -165,7 +161,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Tyler Herro discusses the team's shooting consistency and expresses confidence in his teammate AJ.",
+        "context": "Tyler Herro addresses the team's recent losing streak and expresses confidence in his teammate AJ's shooting ability.",
         "best": false,
         "prompt": "47544341"
       }
@@ -173,59 +169,33 @@
     {
       "rank": 6,
       "speaker": "Tyler Herro",
-      "timestamp": "03:57",
-      "summary_phrase": "Tyler Herro on the team's defensive progress and consistency",
-      "names_mentioned": [],
-      "excerpt": "we are having better, more good nights than bad nights.",
-      "quote": "We are doing better. We are young, we got guys who are in new roles this year. It is a new system for a lot of guys as well. But it is halfway through the year almost, so I feel like we are having better, more good nights than bad nights, which is obviously good. We just got to find ways to get out of the game with some wins. We need to find one for sure right now.",
-      "verbatim_original_language": "",
-      "start_seconds": 237,
-      "end_seconds": 267,
-      "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 2,
-      "social_post": "Tyler Herro on the team's defensive progress: We are having better more good nights than bad nights. We just have to find ways to get out of the game with some wins.",
-      "team": "Milwaukee Bucks",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "MIL"
-        ],
-        "topics": [
-          "coaching decisions"
-        ],
-        "context": "Tyler Herro assesses the team's defensive progress and the challenges of adjusting to a new system.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 7,
-      "speaker": "Tyler Herro",
       "timestamp": "04:30",
-      "summary_phrase": "Tyler Herro on the growth of his teammate",
-      "names_mentioned": [],
-      "excerpt": "when people believe in him, which we obviously all do, he can really mount a lot on his shoulders.",
-      "quote": "He has been playing a lot more right now. I think I said it before, when people believe in him, which we obviously all do, he can really mount a lot on his shoulders and he can continue to get better every single night. I think the one thing for him is he impacts the game whether it is scoring, not scoring, him rebounding, him running the floor, blocking shots. He really impacts the game in a lot of different ways.",
-      "verbatim_original_language": "",
+      "summary_phrase": "Tyler Herro on the growth and impact of teammate Cal",
+      "names_mentioned": [
+        "Cal"
+      ],
+      "excerpt": "when people believe in him, which we obviously all do, he can really mount a lot on his shoulders",
+      "quote": "Obviously he's been playing a lot more right now. I think I said it before, when people believe in him, which we obviously all do, he can really mount a lot on his shoulders. He's going to continue to get better every single night. I think the one thing for him is he impacts the game whether he's scoring, not scoring, him rebounding, him running the floor, blocking shots. He really impacts the game in a lot of different ways.",
+      "text_blocks": [],
       "start_seconds": 270,
       "end_seconds": 301,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "Tyler Herro on his teammate's development: He impacts the game whether it is scoring or not. He can really mount a lot on his shoulders and he can continue to get better every single night.",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyler Herro on Cal: He impacts the game whether he is scoring or not scoring him rebounding him running the floor blocking shots he really impacts the game in a lot of different ways",
       "team": "Milwaukee Bucks",
       "structured": {
         "speaker_role": "player",
-        "subjects": [],
+        "subjects": [
+          "Cal"
+        ],
         "teams": [
           "MIL"
         ],
         "topics": [
           "teammates"
         ],
-        "context": "Tyler Herro discusses the multi-faceted impact a teammate has on the game beyond just scoring.",
+        "context": "Tyler Herro discusses the growth and versatile impact of his teammate Cal on the court.",
         "best": false,
         "prompt": "47544341"
       }
@@ -241,7 +211,7 @@
   "channel_team": "Milwaukee Bucks",
   "published": "2027-01-02T04:15:36Z",
   "duration_seconds": 315,
-  "processed_at": "2027-01-02T04:26:48Z",
+  "processed_at": "2027-01-02T04:50:27Z",
   "run_id": "2027-01-02-overnight",
   "is_one_off": false
 }

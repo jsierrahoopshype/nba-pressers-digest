@@ -1,0 +1,603 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Post Game vs Clippers | January 1, 2027",
+  "speakers_seen": [
+    "Kobe Bufkin",
+    "Gradey Dick",
+    "Collin Murray-Boyles",
+    "Darko Rajakovic",
+    "Ja'Kobi Walter"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:11",
+      "summary_phrase": "Darko Rajakovic on Kobe Bufkin's defensive aggression and perimeter impact",
+      "names_mentioned": [
+        "Kobe Bufkin"
+      ],
+      "excerpt": "Modern era basketball is being played through big men that's a lot of playing outside the three-point line.",
+      "quote": "Aggressiveness on the ball. Modern era basketball is being played through big men that's a lot of playing outside the three-point line, and that's where he has advantage. He can pressure their bigs and have really good hands and make them put the ball on the floor. But also he's using aggressiveness around the rim. He's going to block some shots, definitely, but around the rim he's elite with his hands and getting some deflections there.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on Kobe Bufkin's defensive growth: He is using aggressiveness around the rim and is elite with his hands getting deflections.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kobe Bufkin"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Darko Rajakovic discusses the defensive impact and perimeter pressure provided by Kobe Bufkin.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "dGooIC1vh-4",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:45",
+      "summary_phrase": "Darko Rajakovic on the team's transition offense and ball movement",
+      "names_mentioned": [],
+      "excerpt": "When we get the steals it really helps with the running with transition.",
+      "quote": "When we get the steals it really helps with the running with transition. Whole team is ready to get out. It's creating a number advantages on the other side.",
+      "text_blocks": [],
+      "start_seconds": 45,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Darko Rajakovic on the Raptors transition game: When we get the steals it really helps with the running. It is creating number advantages on the other side.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic explains how the team's defensive steals are fueling their transition offense.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "dGooIC1vh-4",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:54",
+      "summary_phrase": "Darko Rajakovic on the chemistry between Kobe Bufkin and Coby White",
+      "names_mentioned": [
+        "Kobe Bufkin",
+        "Coby White"
+      ],
+      "excerpt": "Coby White is trying to help Kobe Bufkin to get open shots.",
+      "quote": "Both high IQ basketball players. Both of them understand how they can help each other. Coby White is trying to help Kobe Bufkin to get open shots and Kobe Bufkin when he's going downhill, he's making great passes. He's making lobs, he's making pocket passes. He's really improving as a point guard as a floor general for us.",
+      "text_blocks": [],
+      "start_seconds": 114,
+      "end_seconds": 136,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on the chemistry between Kobe Bufkin and Coby White: Both are high IQ players who understand how to help each other. Bufkin is really improving as a floor general.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kobe Bufkin",
+          "Coby White"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic analyzes the growing chemistry and playmaking partnership between Kobe Bufkin and Coby White.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "dGooIC1vh-4",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:21",
+      "summary_phrase": "Darko Rajakovic on Alandre's defensive performance and rebounding",
+      "names_mentioned": [
+        "Alandre"
+      ],
+      "excerpt": "He got great wide open looks and his 14 rebounds just shows that he's going to show up.",
+      "quote": "I thought that he played a great game. I thought that defensively he did a great job for a big part of the game staying in front of the ball, knowing coverages is being locked in. He got great wide open looks and his 14 rebounds just shows that he's going to show up and try to help the team where the team needs it most.",
+      "text_blocks": [],
+      "start_seconds": 141,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic praises Alandre after a 14 rebound performance: He did a great job staying in front of the ball and knowing coverages.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alandre"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic praises the defensive effort and rebounding performance of Alandre following the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "dGooIC1vh-4",
+        "rank": 6
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:54",
+      "summary_phrase": "Darko Rajakovic on the return of Scotty Barnes and his fit with Coby White",
+      "names_mentioned": [
+        "Scotty Barnes",
+        "Coby White"
+      ],
+      "excerpt": "Scotty Barnes, his defense is elite, Coby White defense is elite.",
+      "quote": "It's going to be great. They complement each other great. Both of them super competitive. Scotty Barnes, his defense is elite, Coby White defense is elite. And what I want to see is I want to see those two guys competing who's going to be better defensively.",
+      "text_blocks": [],
+      "start_seconds": 174,
+      "end_seconds": 192,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Darko Rajakovic on the return of Scottie Barnes: It is going to be great. I want to see Scottie and Coby White competing who is going to be better defensively.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scotty Barnes",
+          "Coby White"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic discusses the upcoming return of Scotty Barnes and his expected defensive synergy with Coby White.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "dGooIC1vh-4",
+        "rank": 7
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 6,
+      "speaker": "Ja'Kobi Walter",
+      "timestamp": "03:25",
+      "summary_phrase": "Ja'Kobi Walter on the defensive challenge of playing with Alandre",
+      "names_mentioned": [
+        "Alandre"
+      ],
+      "excerpt": "His hands are just so active that like you really just always got to be on high alert.",
+      "quote": "His hands are just so active that like you really just always got to be on high alert to get out in transition. And he brings a lot of energy defensively. You know that you can ride the hip, get him to the basket, and he's always going to come clean it up. That's what he been doing lately and he really found that niche.",
+      "text_blocks": [],
+      "start_seconds": 205,
+      "end_seconds": 230,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kobe Bufkin on playing with Alandre: His hands are so active you always have to be on high alert to get out in transition. He really found that niche.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Alandre"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kobe Bufkin describes the energy and defensive support Alandre provides as a rim protector.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "7lf7PJPDwZI",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 7,
+      "speaker": "Kobe Bufkin",
+      "timestamp": "04:08",
+      "summary_phrase": "Kobe Bufkin on Alandre's versatility as a big man",
+      "names_mentioned": [
+        "Alandre"
+      ],
+      "excerpt": "He's still super mobile, super athletic at the same time.",
+      "quote": "He's a big guy, but he's what, 6'7\" or something like this? So it's not like he's like 6'10\" huge. He's still super mobile, super athletic at the same time. So to be able to do that, you know, he can guard one through five and then come clean shots and then go on offense and dunk on your best player. It's just high level stuff that we're witnessing right now.",
+      "text_blocks": [],
+      "start_seconds": 248,
+      "end_seconds": 275,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kobe Bufkin on Alandre: He can guard one through five and then come clean shots and then go on offense and dunk on your best player. It is high level stuff.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Alandre"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Kobe Bufkin highlights the versatility and mobility of Alandre as a defensive presence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Ja'Kobi Walter",
+      "timestamp": "04:41",
+      "summary_phrase": "Ja'Kobi Walter on maintaining confidence during shooting slumps",
+      "names_mentioned": [],
+      "excerpt": "Shots always going to come around. I'm never going to stop shooting at the end of the day.",
+      "quote": "Shots always going to come around. I'm never going to stop shooting at the end of the day and you know when you knock them down they going to love it, when you miss they going to hate it. So it's just like I'm not going to change at the end of the day and shots going to fall.",
+      "text_blocks": [],
+      "start_seconds": 281,
+      "end_seconds": 304,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Kobe Bufkin on shooting slumps: Shots are always going to come around. I am never going to stop shooting at the end of the day.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Kobe Bufkin discusses his mindset regarding his shooting performance and maintaining confidence during a slump.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "7lf7PJPDwZI",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 9,
+      "speaker": "Ja'Kobi Walter",
+      "timestamp": "05:17",
+      "summary_phrase": "Ja'Kobi Walter on maintaining connections with former teammates",
+      "names_mentioned": [],
+      "excerpt": "I'm talking to them during the game, after the game, before the game.",
+      "quote": "I'm talking to them during the game, after the game, before the game, just trying to get in their head, you know, make jokes and stuff. Think it's cool, but you know at the end of the day it's competition. But yeah, those are my guys. You know we still always got a good connection every time we see them.",
+      "text_blocks": [],
+      "start_seconds": 317,
+      "end_seconds": 340,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Kobe Bufkin on trash talking former teammates: I am talking to them during the game just trying to get in their head and make jokes. At the end of the day it is competition.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Kobe Bufkin talks about maintaining personal connections with former teammates while competing against them.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "7lf7PJPDwZI",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 10,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "06:02",
+      "summary_phrase": "Collin Murray-Boyles on his defensive approach and getting steals",
+      "names_mentioned": [],
+      "excerpt": "Just be aggressive, active hands.",
+      "quote": "There's no secret. Y'all really saw what I was doing. It's not like I was doing some tricks or something like that to get steals. Just be aggressive, active hands.",
+      "text_blocks": [],
+      "start_seconds": 362,
+      "end_seconds": 374,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Gradey Dick on his defensive approach: There is no secret. Just be aggressive, active hands.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Gradey Dick explains his defensive approach to generating steals.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Yn7Vn2vCqqE",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 11,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "06:47",
+      "summary_phrase": "Collin Murray-Boyles on his offensive growth and learning from mistakes",
+      "names_mentioned": [
+        "Scotty Barnes",
+        "Darko Rajaković"
+      ],
+      "excerpt": "Just playing through mistakes, make a lot of mistakes and just my teammates just telling me.",
+      "quote": "Just playing through mistakes, make a lot of mistakes and just my teammates just telling me that that's fine. And they've been giving me a lot of confidence, I feel like. Scotty Barnes has been uber, you know, he's been doing a really good job of, you know, just communicating. He's been in my ear since he's been out, just telling me like keep going, keep being aggressive. Coach Darko has been doing a really good job all of them guys just been really, you know, pushing me to to be better, be more aggressive. It helps the team ultimately.",
+      "text_blocks": [],
+      "start_seconds": 407,
+      "end_seconds": 445,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Gradey Dick on his development: Scottie Barnes has been in my ear since he has been out, just telling me to keep going and keep being aggressive.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scotty Barnes",
+          "Darko Rajaković"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Gradey Dick discusses his offensive development and the support he receives from Scotty Barnes and coach Darko Rajakovic.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Yn7Vn2vCqqE",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 12,
+      "speaker": "Gradey Dick",
+      "timestamp": "07:23",
+      "summary_phrase": "Gradey Dick on his focus on blocking shots",
+      "names_mentioned": [],
+      "excerpt": "To make sure I get them.",
+      "quote": "To make sure I get them. That's about it. Just to make sure I get the block. It ain't nothing like that.",
+      "text_blocks": [],
+      "start_seconds": 443,
+      "end_seconds": 451,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 1,
+      "social_post": "Gradey Dick on blocking shots: To make sure I get them. That is about it.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Gradey Dick briefly comments on his focus when attempting to block shots.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Gradey Dick",
+      "timestamp": "07:46",
+      "summary_phrase": "Gradey Dick on prioritizing steals over blocks",
+      "names_mentioned": [],
+      "excerpt": "Steals are better. Get the possession.",
+      "quote": "It depends on how the block is. Steals are more like, I feel like steals in general, but like if it's like a really good block, can't can't, you know, that's a highlight. But steals, steals are better. Get the possession.",
+      "text_blocks": [],
+      "start_seconds": 466,
+      "end_seconds": 482,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Gradey Dick on defense: If it is a really good block that is a highlight, but steals are better. Get the possession.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Gradey Dick explains why he prefers recording steals over blocks for the team's benefit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "08:17",
+      "summary_phrase": "Collin Murray-Boyles on his development as a wing player",
+      "names_mentioned": [
+        "Scotty Barnes",
+        "Kawhi Leonard",
+        "Darko Rajaković"
+      ],
+      "excerpt": "Me developing an offensive game, being able to get to the rim, being able to space out.",
+      "quote": "Me developing an offensive game, being able to get to the rim, being able to space out on the three-point line. You know, me playing more as a wing, especially when it's me, Scotty Barnes and Kawhi Leonard, being able to be viable and user-friendly in that lineup. Just creating habits. Obviously Coach Darko has been putting in a lot of work with me, creating this regiment that we have going on, me being better on ball and off ball, me holding my spot and stuff like that. So, you know, it's just a lot of work going into it. But yeah, I think when Scotty comes back, me being viable on that side and then relieving pressure off of him and Kawhi when he comes back is going to be very crucial.",
+      "text_blocks": [],
+      "start_seconds": 497,
+      "end_seconds": 548,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Gradey Dick on his role: When Scottie Barnes comes back, me being viable on that side and relieving pressure off of him and Kawhi Leonard is going to be very crucial.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scotty Barnes",
+          "Kawhi Leonard",
+          "Darko Rajaković"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Gradey Dick discusses his role as a wing player and how he fits alongside Scotty Barnes and Kawhi Leonard.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Yn7Vn2vCqqE",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 15,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "09:12",
+      "summary_phrase": "Collin Murray-Boyles on the experience of playing against Brandon Ingram",
+      "names_mentioned": [
+        "Brandon Ingram"
+      ],
+      "excerpt": "It was amazing. He's my guy.",
+      "quote": "It was amazing. He's my guy, you know. We don't see him a lot, so you know being able to see him, rekindle with him, it's amazing.",
+      "text_blocks": [],
+      "start_seconds": 552,
+      "end_seconds": 562,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Gradey Dick on playing against Brandon Ingram: It was amazing. He is my guy, we do not see him a lot so being able to rekindle with him is amazing.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brandon Ingram"
+        ],
+        "teams": [
+          "TOR",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Gradey Dick shares his thoughts on playing against and reconnecting with Brandon Ingram.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Yn7Vn2vCqqE",
+        "rank": 4
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 16,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "09:27",
+      "summary_phrase": "Collin Murray-Boyles on Brandon Ingram's vocal leadership",
+      "names_mentioned": [
+        "Brandon Ingram",
+        "Kawhi Leonard"
+      ],
+      "excerpt": "He's like one of those guys, like obviously y'all don't think he like is a talker.",
+      "quote": "He's like one of those guys, like obviously y'all don't think he like is a talker or y'all wouldn't nobody would see it on the outside, but very vocal. You know, he's really knowledgeable the game. He was he's kind of doing what Kawhi was doing, just and being vocal, you know, seeing stuff that I wouldn't normally see, he'd be pointing it out and he will always be pushing me to get better.",
+      "text_blocks": [],
+      "start_seconds": 567,
+      "end_seconds": 595,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Gradey Dick on Brandon Ingram: He is very vocal. He is kind of doing what Kawhi was doing, seeing stuff that I would not normally see and pushing me to get better.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brandon Ingram"
+        ],
+        "teams": [
+          "TOR",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Gradey Dick describes the vocal leadership and basketball knowledge displayed by Brandon Ingram.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Yn7Vn2vCqqE",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "heBD5BdcdG8",
+  "url": "https://www.youtube.com/watch?v=heBD5BdcdG8",
+  "channel_team": "Toronto Raptors",
+  "published": "2027-01-02T04:28:04Z",
+  "duration_seconds": 619,
+  "processed_at": "2027-01-02T04:50:37Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false
+}

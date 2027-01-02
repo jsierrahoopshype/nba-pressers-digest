@@ -1,0 +1,263 @@
+{
+  "video_title": "Marcus Sasser on His Houston Return, 20 Points and 5 Steals | Mavericks Postgame vs. Rockets",
+  "speakers_seen": [
+    "Marcus Sasser",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Marcus Sasser",
+      "timestamp": "00:04",
+      "summary_phrase": "Marcus Sasser on returning to his hometown of Houston",
+      "names_mentioned": [],
+      "excerpt": "Always fun coming back home. A lot of people in the stands, a lot of family, friends.",
+      "quote": "Always fun coming back home. A lot of people in the stands, a lot of family, friends and stuff like that. So, always good to come back.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 14,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Marcus Sasser says it is always fun coming back home to Houston to play in front of family and friends",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Marcus Sasser discusses his feelings about playing a game in his hometown of Houston.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Marcus Sasser",
+      "timestamp": "00:27",
+      "summary_phrase": "Marcus Sasser on his aggressive defensive mindset",
+      "names_mentioned": [],
+      "excerpt": "Just staying active, being aggressive on both sides of the ball, not being on my back foot.",
+      "quote": "Just staying active, being aggressive on both sides of the ball, not being on my back foot. Just not so-called gambling, but like I said, just being aggressive and staying in the passing lanes and just trying to disrupt the offense. So, the energy led to the five steals.",
+      "verbatim_original_language": "",
+      "start_seconds": 27,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Marcus Sasser on his five steal performance against the Rockets: I was just staying active and being aggressive on both sides of the ball",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Marcus Sasser explains his defensive approach that led to his five steals against the Rockets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Marcus Sasser",
+      "timestamp": "01:21",
+      "summary_phrase": "Marcus Sasser on the Mavericks' team depth and culture",
+      "names_mentioned": [],
+      "excerpt": "I feel like we have a lot of depth. We got a culture that we play by.",
+      "quote": "I feel like we have a lot of depth. We got a culture that we play by no matter who is on the floor. So, I just feel like the culture that we play by is going to be good for us no matter who is on the floor.",
+      "verbatim_original_language": "",
+      "start_seconds": 81,
+      "end_seconds": 100,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Marcus Sasser says the Mavericks have a strong culture that holds up no matter who is on the floor",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Marcus Sasser comments on the depth and team culture of the Dallas Mavericks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Marcus Sasser",
+      "timestamp": "01:41",
+      "summary_phrase": "Marcus Sasser on Jason Kidd's coaching style",
+      "names_mentioned": [
+        "Jason Kidd"
+      ],
+      "excerpt": "He gets you going for sure. You need a coach like that though.",
+      "quote": "Fire. He gets you going for sure. You need a coach like that though. With 82 games, you are going to have games where you have low energy. He brings that same energy every day. So, being consistent like that as the leader he is, we need that.",
+      "verbatim_original_language": "",
+      "start_seconds": 101,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Marcus Sasser describes Jason Kidd as fire: He brings that same energy every day and as the leader he is we need that",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jason Kidd"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Marcus Sasser praises head coach Jason Kidd for his consistent energy and leadership throughout the long season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Marcus Sasser",
+      "timestamp": "02:35",
+      "summary_phrase": "Marcus Sasser on the Mavericks' team culture under Jason Kidd",
+      "names_mentioned": [
+        "Jason Kidd"
+      ],
+      "excerpt": "Coach Sam has a culture there that he lived by and it's been there ever since.",
+      "quote": "Coach Sam has a culture there that he lived by and it's been there ever since I was there and it's still going on. All credit to him. It's all love over there. I feel like they should go get that. They are going to get this one this year.",
+      "verbatim_original_language": "",
+      "start_seconds": 155,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Marcus Sasser gives credit to Sam Cassell for the culture he helped build: It is all love over there",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Marcus Sasser reflects on the culture established by the coaching staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Marcus Sasser",
+      "timestamp": "03:24",
+      "summary_phrase": "Marcus Sasser on his preparation and professional mindset",
+      "names_mentioned": [],
+      "excerpt": "Been in the league for four years now, I know how to be a professional.",
+      "quote": "Every day, preparing like I am playing 20 minutes a night. And then just my faith, just staying strong with the Lord. Just staying ready because it is easy to get down on yourself and not be ready. But I have been in the league for four years now, I know how to be a professional. I know stuff is going to be hard and I know what my name is called, that is my job to be ready.",
+      "verbatim_original_language": "",
+      "start_seconds": 204,
+      "end_seconds": 234,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Marcus Sasser on staying ready: I prepare like I am playing 20 minutes a night. I have been in the league for four years now, I know how to be a professional",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Marcus Sasser discusses his professional preparation and mindset regarding his playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Marcus Sasser",
+      "timestamp": "05:19",
+      "summary_phrase": "Marcus Sasser on the team's underdog mentality",
+      "names_mentioned": [],
+      "excerpt": "Just puts a chip on your shoulder. Feel like we want to prove people wrong.",
+      "quote": "Just puts a chip on your shoulder. Feel like we want to prove people wrong. I feel like that has kind of been the talk since the beginning of the season. We just have to improve everybody wrong. So, that is kind of what we do every game.",
+      "verbatim_original_language": "",
+      "start_seconds": 319,
+      "end_seconds": 337,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Marcus Sasser says the Mavericks are playing with a chip on their shoulder to prove people wrong this season",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Marcus Sasser describes the team's underdog mentality and motivation for the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Marcus Sasser",
+      "timestamp": "05:38",
+      "summary_phrase": "Marcus Sasser on Moussa Cisse's energy",
+      "names_mentioned": [
+        "Moussa Cisse"
+      ],
+      "excerpt": "He is amazing, man. He just the energy guy.",
+      "quote": "He is amazing, man. He just the energy guy. The way he keeps the ball alive and he continues to just show like he can continue to get us more possessions on the offensive end. I think that is really important, just to have more possession than the other team. And then his presence even on the defensive side was amazing tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 338,
+      "end_seconds": 362,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Marcus Sasser praises Moussa Cisse for his energy and ability to create extra possessions for the team",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Moussa Cisse"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Marcus Sasser praises his teammate Moussa Cisse for his energy and defensive presence during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "vKi9eob_u_E",
+  "url": "https://www.youtube.com/watch?v=vKi9eob_u_E",
+  "channel_team": "Dallas Mavericks",
+  "published": "2027-01-02T04:35:46Z",
+  "duration_seconds": 366,
+  "processed_at": "2027-01-02T04:50:19Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
