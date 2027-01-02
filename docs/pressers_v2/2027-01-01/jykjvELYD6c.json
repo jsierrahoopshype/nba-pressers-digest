@@ -1,0 +1,220 @@
+{
+  "video_title": "Head Coach Jordan Ott Postgame Media Availability | 12-31-26",
+  "speakers_seen": [
+    "Jordan Ott"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:11",
+      "summary_phrase": "Jordan Ott praises the bench's impact and team-wide contribution",
+      "names_mentioned": [
+        "Miles Bridges",
+        "Bouye"
+      ],
+      "excerpt": "Everyone who came into the game impacted winning in many different ways.",
+      "quote": "I think it was similar to last night too, the bench really helped us out. Overall it was just a great team win. Everyone who came into the game impacted winning in many different ways. Miles Bridges had to go in last night, tonight he did everything else: defense, rebounding. I thought his first-half defense was fantastic. Then when Bouye's name is called, he goes out there and does it again. That's not the first time, so it won't be the last time either.",
+      "verbatim_original_language": "",
+      "start_seconds": 11,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott credits the Suns bench for their impact in the win, highlighting the defensive contributions of Miles Bridges and Bouye: Everyone who came into the game impacted winning in many different ways.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Miles Bridges",
+          "Bouye"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Jordan Ott discusses the impact of bench players Miles Bridges and Bouye in a postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Ott",
+      "timestamp": "01:02",
+      "summary_phrase": "Jordan Ott on the team's evolving identity and defensive rebounding",
+      "names_mentioned": [
+        "Oso"
+      ],
+      "excerpt": "That's what this group's about, that's the identity we're starting to form.",
+      "quote": "Last year we won a lot of the rebounding battle, at least offensive rebounding, we're getting better there. This year it's more the turnovers, we're taking care of the basketball. The defensive rebounding is always something that we've harped on. I really thought in the third quarter when they went big, our response was, we can't get much bigger, we got to still go get the ball. And I thought Oso had a big stretch there. That's what this group's about, that's the identity we're starting to form. Definitely it's more on the defensive end, we got to continue to get better, but that possession game still matters.",
+      "verbatim_original_language": "",
+      "start_seconds": 62,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the Suns identity: We are taking better care of the basketball this year. He emphasized that the team is focusing on defensive rebounding and maintaining a strong possession game.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Oso Ighodaro"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott explains the team's defensive rebounding identity and praises Oso Ighodaro for his performance during a specific stretch.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Ott",
+      "timestamp": "01:42",
+      "summary_phrase": "Jordan Ott evaluates Devin Booker's elite level of play",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "He's playing the best basketball that I've seen here in two years.",
+      "quote": "There's a player of the month, there's no one playing better than him. What he sees every single night for our group, the amount of minutes that he plays, the amount of defense and what they're doing, and he's still scoring. I thought he made every right play. He's playing the best basketball that I've seen here in two years and it just continues to get better. His game is evolving as it progresses. Even the way he attacked the traps in the last two nights, it's a clinic. It's not just passing out of it, it's hitting the roll, short roll, hitting the long roll.",
+      "verbatim_original_language": "",
+      "start_seconds": 102,
+      "end_seconds": 143,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Jordan Ott says Devin Booker is playing the best basketball he has seen in two years: There is a player of the month, there is no one playing better than him. He added that Booker's ability to attack traps has been a clinic.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott evaluates Devin Booker's recent high level of play and his ability to handle defensive pressure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:25",
+      "summary_phrase": "Jordan Ott discusses defensive adjustments against Cade Cunningham",
+      "names_mentioned": [
+        "Cade Cunningham"
+      ],
+      "excerpt": "We want to minimize rotations but also taking things away from Cade.",
+      "quote": "We talked in pregame about what you wanted to do with minimizing rotations but also taking things away from Cade. We saw the cross-matching. The first one he shot, he rimmed in and out. The second one I thought we had a good contest, and the third one was more transition, so he made two of those. Obviously he had it going early, but we've done it a little bit before, we did it in Memphis for a minute. That's just something we need in our package.",
+      "verbatim_original_language": "",
+      "start_seconds": 205,
+      "end_seconds": 238,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the defensive plan against Cade Cunningham: We talked in pregame about minimizing rotations but also taking things away from Cade. He noted that the cross-matching strategy is something they need in their package.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cade Cunningham"
+        ],
+        "teams": [
+          "PHX",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses the defensive adjustments made by the team to limit Cade Cunningham during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordan Ott",
+      "timestamp": "04:56",
+      "summary_phrase": "Jordan Ott on the importance of bench depth and adaptability",
+      "names_mentioned": [
+        "Booker"
+      ],
+      "excerpt": "It's the other stuff that we need. We need that possession, we need the defense.",
+      "quote": "Everyone looks at the box score and you see guys score, but it's the other stuff that we need. We need that possession, we need the defense. We need to put you in the game knowing that you're not going to mess up coverages, that you can play with multiple different players. Booker's in the game part of that bench unit and then he's not. So being adaptable when Booker is in and when he's not, I think all those guys are ready to step up. These games are good reminders that your work does pay off.",
+      "verbatim_original_language": "",
+      "start_seconds": 296,
+      "end_seconds": 333,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott on bench adaptability: Everyone looks at the box score and you see guys score, but it is the other stuff that we need. He emphasized the importance of players who can execute coverages regardless of who is on the floor.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jordan Ott emphasizes the importance of bench adaptability and role players when Devin Booker is on or off the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jordan Ott",
+      "timestamp": "06:07",
+      "summary_phrase": "Jordan Ott on Bouye's growth and confidence as an NBA player",
+      "names_mentioned": [
+        "Bouye"
+      ],
+      "excerpt": "He's an NBA player. He's a really good NBA player.",
+      "quote": "We talked about it before, playing multiple together, that's a good conversation to have when you have so much depth. But we also know he's ready. He's ready. When you fight your way in the league, you're always wondering what's next. He's an NBA player. He's a really good NBA player. It's come through his work, but also now he has the confidence to know, I just played against the world champs in a tough back-to-back and I can go out there and play. So that stuff translates later into the season, it's great to see.",
+      "verbatim_original_language": "",
+      "start_seconds": 367,
+      "end_seconds": 400,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jordan Ott on the growth of Bouye: He is a really good NBA player. Ott noted that Bouye has earned the confidence to know he can compete against the best after a tough back-to-back.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bouye"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses the growth and confidence of Bouye as an NBA player following a tough back-to-back game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "jykjvELYD6c",
+  "url": "https://www.youtube.com/watch?v=jykjvELYD6c",
+  "channel_team": "Phoenix Suns",
+  "published": "2027-01-01T18:53:52Z",
+  "duration_seconds": 400,
+  "processed_at": "2027-01-02T01:25:14Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false
+}

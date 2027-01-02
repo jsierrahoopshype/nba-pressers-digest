@@ -1,0 +1,269 @@
+{
+  "video_title": "Devin Booker Postgame Media Availability | 12-31-26",
+  "speakers_seen": [
+    "Devin Booker",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Devin Booker",
+      "timestamp": "00:14",
+      "summary_phrase": "Devin Booker on team's improved spacing and defensive rebounding",
+      "names_mentioned": [],
+      "excerpt": "Our defense has picked up a lot, our rebounding has gotten better, so that allows us to play out in transition.",
+      "quote": "Being put in the right places with spacing. Our defense has picked up a lot, our rebounding has gotten better, so that allows us to play out in transition and not playing against a set defense every possession.",
+      "verbatim_original_language": "",
+      "start_seconds": 14,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Booker credits the Suns recent success to improved spacing and defensive rebounding which allows the team to play more in transition.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker discusses the team's improved spacing, defensive effort, and rebounding performance during his postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Devin Booker",
+      "timestamp": "00:37",
+      "summary_phrase": "Devin Booker praises the team's effort and bench performance",
+      "names_mentioned": [
+        "Jamari"
+      ],
+      "excerpt": "Every time his name is called, he is ready to go, so shout out to the stay ready group.",
+      "quote": "It is tough, it is a back-to-back, we know they are around 1-2, so we just want to come out and continue to play hard like we did last night. Jamari, every time his name is called, he is ready to go, so shout out to the stay ready group. They have been getting after it on off days and tonight was a product of that.",
+      "verbatim_original_language": "",
+      "start_seconds": 37,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Devin Booker praises the Suns bench for staying ready during a tough back to back schedule saying Jamari is always ready when his name is called.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jamari"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Devin Booker praises the effort of his teammates and specifically highlights Jamari's readiness during a back-to-back game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Unidentified speaker",
+        "Devin Booker"
+      ],
+      "timestamp": "00:57",
+      "summary_phrase": "Devin Booker addresses the flagrant foul upgrade on his play",
+      "names_mentioned": [
+        "Maxi"
+      ],
+      "excerpt": "I am just glad he is okay. He jumped from far away too, with his body exposed.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "I know you addressed it last night as far as the foul on the edge, but now it has been upgraded to a flagrant two. Just curious, your reaction?"
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "I am just glad he is okay. Did he play tonight? I see he is questionable for tomorrow. I just reached out to him, he said everything was fine, so that is the most important thing. If you look at it back, I think the second part where I grabbed his jersey a little bit makes it look a lot worse. In real time, it is kind of hard to gauge that when it is a 2-on-1 break with him and Maxi. He jumped from far away too, with his body exposed, so I am glad he is healthy, I am glad he is okay, it is probably just a bone bruise."
+        }
+      ],
+      "start_seconds": 57,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "Devin Booker on his flagrant two upgrade: I am just glad he is okay. Booker says he reached out to the player and believes the jersey grab made the play look worse than it was in real time.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker reacts to his foul being upgraded to a flagrant two and expresses relief that the opposing player is healthy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Devin Booker",
+      "timestamp": "02:22",
+      "summary_phrase": "Devin Booker on his relationship with a former teammate",
+      "names_mentioned": [],
+      "excerpt": "That is one of my favorite teammates I have ever had. We still stay in touch.",
+      "quote": "That is one of my favorite teammates I have ever had. We still stay in touch. I was super happy and proud of him for getting a ring, and he has been doing incredible things there in New York, but anytime I can give him a little friendly banter, I am going to do that.",
+      "verbatim_original_language": "",
+      "start_seconds": 142,
+      "end_seconds": 163,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Devin Booker calls a former teammate one of his favorite teammates ever and says he is proud of his success in New York but will always keep the friendly banter going.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX",
+          "NYK"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Devin Booker discusses his ongoing friendship and positive relationship with a former teammate who now plays for the New York Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Devin Booker",
+      "timestamp": "02:46",
+      "summary_phrase": "Devin Booker on the importance of spacing and blitzing defenses",
+      "names_mentioned": [],
+      "excerpt": "It will get teams out of their defense quick and I will be able to see one-on-one coverage.",
+      "quote": "We have to take advantage of those opportunities. It will get teams out of their defense quick and I will be able to see one-on-one coverage or if they stay in it, I am still going to trust the guys to make plays and knock down open shots.",
+      "verbatim_original_language": "",
+      "start_seconds": 166,
+      "end_seconds": 184,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Booker on how the Suns plan to punish defensive blitzes: We have to take advantage of those opportunities and trust the guys to make plays and knock down open shots.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker explains the importance of spacing and trusting his teammates to make shots when defenses choose to blitz him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Devin Booker",
+      "timestamp": "03:18",
+      "summary_phrase": "Devin Booker on punishing teams that blitz him",
+      "names_mentioned": [],
+      "excerpt": "It just makes teams pay for blitzing that far from out. When you make teams pay for it, it hurts.",
+      "quote": "It just makes teams pay for blitzing that far from out. Ideally, I know we do not like to blitz people, but sometimes guys have it going and it just puts your defense in a big-time scramble and when you make teams pay for it, it hurts.",
+      "verbatim_original_language": "",
+      "start_seconds": 198,
+      "end_seconds": 216,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Booker says making teams pay for blitzing from far out puts the defense in a big time scramble and really hurts them.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker discusses the strategic advantage of punishing opposing defenses that choose to blitz him far from the basket.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Devin Booker",
+      "timestamp": "03:51",
+      "summary_phrase": "Devin Booker on skill development and reading defensive coverage",
+      "names_mentioned": [],
+      "excerpt": "We say stay eye-to-eye and stay in that pocket and we are gearing up to catch in that pocket.",
+      "quote": "Just understanding the coverage first. Obviously been working my handle a lot and just having that big-guard relationship when they feel their man blitzing, they cannot turn their head and get out of it. We say stay eye-to-eye and stay in that pocket and we are gearing up to catch in that pocket and slow down and make the play on the backside.",
+      "verbatim_original_language": "",
+      "start_seconds": 231,
+      "end_seconds": 255,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Devin Booker explains the importance of the big guard relationship when facing blitzes saying they need to stay eye to eye and make the play on the backside.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker describes his focus on ball-handling and improving communication with teammates to better handle defensive blitzes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Devin Booker",
+      "timestamp": "04:15",
+      "summary_phrase": "Devin Booker on the importance of not setting screens against blitzes",
+      "names_mentioned": [],
+      "excerpt": "There is no reason to set a screen once there is already two on the ball.",
+      "quote": "There is no reason to set a screen once there is already two on the ball, I tell them that all the time. Majority of the nights when teams are in drop, I am telling them to stick it so I can have one-on-one with the big, but when the big gets above their level and they get out of it immediately, now we have more space on the backside to play 4-on-3.",
+      "verbatim_original_language": "",
+      "start_seconds": 255,
+      "end_seconds": 283,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Booker on his instructions to teammates when facing a blitz: There is no reason to set a screen once there is already two on the ball. He prefers to play 4 on 3.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker explains his tactical instruction to teammates regarding when to set screens and how to space the floor against different defensive coverages.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "nk565R4nARM",
+  "url": "https://www.youtube.com/watch?v=nk565R4nARM",
+  "channel_team": "Phoenix Suns",
+  "published": "2027-01-01T18:52:14Z",
+  "duration_seconds": 283,
+  "processed_at": "2027-01-02T01:25:17Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false
+}

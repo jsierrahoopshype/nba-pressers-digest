@@ -1,0 +1,254 @@
+{
+  "video_title": "Dusty May on Cooper Flagg’s Dive and Dallas’ Guard Rotation | Mavericks Pregame vs. Rockets",
+  "speakers_seen": [
+    "Dusty May"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:16",
+      "summary_phrase": "Dusty May on the development and opportunities for young players",
+      "names_mentioned": [],
+      "excerpt": "a lot of times it's just opportunity and situation and it allows all these guys an opportunity",
+      "quote": "I'm excited to see their development. These guys, you see the work they put in with the staff and with each other every day. I've said repeatedly that a lot of times it's just opportunity and situation and it allows all these guys an opportunity to do a little bit more, to be more involved, to play through some mistakes, to play extended periods. So, really just to maintain a level of play and expectations, regardless of who's suiting up that night.",
+      "verbatim_original_language": "",
+      "start_seconds": 16,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on the development of the young guys: It is often just about opportunity and situation, allowing them to play through mistakes and get extended minutes.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the development and opportunities for young players on the roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "00:47",
+      "summary_phrase": "Dusty May on the playmaking responsibilities for Clayton Jr. and Larea",
+      "names_mentioned": [
+        "Clayton Jr.",
+        "Dela Rea"
+      ],
+      "excerpt": "we want to share the playmaking responsibilities because of Houston has some very impactful defenders",
+      "quote": "We want to share the playmaking responsibilities because of Houston has some very impactful defenders and some guys that we need to challenge a little less than maybe some others. But also, Sasser is going to get a real opportunity and he's played well in practice. It's exciting for us to see those guys play. But yes, Serge, Walt, they're going to have to be very sound with the ball and they're going to have to create some advantages for us and then we've got to make good decisions with our spacing and our cutting off of those advantages.",
+      "verbatim_original_language": "",
+      "start_seconds": 47,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May says the Mavs want to share playmaking duties tonight against Houston to challenge their defense, noting that Sasser will get a real opportunity to show what he can do.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Marcus Sasser"
+        ],
+        "teams": [
+          "DAL",
+          "HOU"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dusty May explains the playmaking responsibilities and rotation plans for the upcoming game against the Rockets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "01:41",
+      "summary_phrase": "Dusty May on Cooper Flagg's competitive nature and commitment to winning",
+      "names_mentioned": [
+        "Cooper Flagg",
+        "Naji"
+      ],
+      "excerpt": "it's tough to turn off his competitive instincts",
+      "quote": "It's tough to turn off his competitive instincts. At that point, we were kind of just hoping he'd go stand in the corner and we could milk 20, 23 seconds off the clock and he immediately gets back in the mix and goes and gets the ball and Naji throws it to him and then he dies for a loose ball and it just shows his commitment to winning and playing the game the right way.",
+      "verbatim_original_language": "",
+      "start_seconds": 101,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 8,
+      "social_post": "Dusty May on Cooper Flagg diving for a loose ball when the team just wanted him to stand in the corner: It is tough to turn off his competitive instincts. It just shows his commitment to winning and playing the game the right way.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg",
+          "Naji Marshall"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May praises Cooper Flagg for his competitive instincts and commitment to winning during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "02:46",
+      "summary_phrase": "Dusty May on the defensive impact of Dereck Lively II",
+      "names_mentioned": [
+        "Dereck Lively II",
+        "Gafford"
+      ],
+      "excerpt": "Dereck Lively II is extremely impactful defensively",
+      "quote": "Dereck Lively II is extremely impactful defensively and that was a group effort. Obviously, we had Gafford behind him and we built some walls and had some trade-off with maybe Gafford and even some of their shooters and trying to build out and they made us pay in the second and third quarter especially. But Dereck Lively II is gap presence, his positioning, he's almost always in the right spots. He supports his teammates and he builds out and guards his guy and he plays a great physicality.",
+      "verbatim_original_language": "",
+      "start_seconds": 166,
+      "end_seconds": 200,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May praises the defensive impact of Dereck Lively II, noting his gap presence and positioning are almost always in the right spots.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II",
+          "Daniel Gafford"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May evaluates the defensive impact and positioning of Dereck Lively II and Daniel Gafford.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "04:01",
+      "summary_phrase": "Dusty May on the team's preparation for a high-energy Rockets team",
+      "names_mentioned": [],
+      "excerpt": "much like Miami, they're going to be chomping at the bit to get a win",
+      "quote": "Much like Miami, they're going to be chomping at the bit to get a win and write the ship, especially being back home. We don't anticipate any letdown from them. It's going to take a real group effort for us to find a way to get out of here and be in a competitive game.",
+      "verbatim_original_language": "",
+      "start_seconds": 241,
+      "end_seconds": 262,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Dusty May on facing the Rockets: We do not anticipate any letdown from them. It is going to take a real group effort for us to find a way to be in a competitive game.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "HOU",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the team's preparation for a high-energy Rockets team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dusty May",
+      "timestamp": "04:46",
+      "summary_phrase": "Dusty May on the team's second-quarter struggles against the Rockets",
+      "names_mentioned": [
+        "PJ"
+      ],
+      "excerpt": "the questionable call on PJ's dunk just kind of opened the floodgates for them",
+      "quote": "As far as that game, just a disastrous second quarter. They we played well early. I remember the questionable call on PJ's dunk just kind of opened the floodgates for them and it shows how explosive they are, especially in the second quarters. They they have a mixed lineup with starters and reserves and they're explosive and I think that game we were very competitive for three of the four, but the second one was just it was detrimental to us even being in a competitive game.",
+      "verbatim_original_language": "",
+      "start_seconds": 286,
+      "end_seconds": 319,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May reflects on the previous matchup against Houston: We were very competitive for three of the four quarters, but that second quarter was just detrimental to us.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "PJ Washington"
+        ],
+        "teams": [
+          "DAL",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Dusty May reflects on the team's previous performance and their struggles during the second quarter against the Rockets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dusty May",
+      "timestamp": "06:35",
+      "summary_phrase": "Dusty May confirms Tari Eason will play tonight",
+      "names_mentioned": [
+        "Tari Eason"
+      ],
+      "excerpt": "Tari Eason is going to play tonight",
+      "quote": "Tari Eason is going to play tonight. Yes, not just because we're limited in numbers, but his size and shooting and he's back looking more like himself. He had a really good practice against the legends. He looked good, he played great intensity and looked like he was back ready to compete in games.",
+      "verbatim_original_language": "",
+      "start_seconds": 395,
+      "end_seconds": 416,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Dusty May confirms that Tari Eason is available to play tonight after a strong practice session.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tari Eason"
+        ],
+        "teams": [
+          "DAL",
+          "HOU"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dusty May confirms that Tari Eason is available to play in the upcoming game after returning from injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "_Q3Z2mbKEnQ",
+  "url": "https://www.youtube.com/watch?v=_Q3Z2mbKEnQ",
+  "channel_team": "Dallas Mavericks",
+  "published": "2027-01-02T00:14:55Z",
+  "duration_seconds": 417,
+  "processed_at": "2027-01-02T01:25:04Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

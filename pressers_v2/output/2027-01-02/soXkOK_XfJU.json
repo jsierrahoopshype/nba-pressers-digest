@@ -1,0 +1,157 @@
+{
+  "video_title": "Ime Udoka on Marcus Smart, Tari Eason and Dusty May | Rockets Pregame vs. Mavericks",
+  "speakers_seen": [
+    "Ime Udoka"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:26",
+      "summary_phrase": "Ime Udoka identifies rebounding and defense as key areas for improvement",
+      "names_mentioned": [],
+      "excerpt": "rebounding's been bad on both ends, defensively, we're around 20th and our offensive rebounding slipped to 10th",
+      "quote": "There are quite a few effort things that stand out. Rebounding's been bad on both ends, defensively, we're around 20th and our offensive rebounding slipped to 10th. For us being one of the best in those areas, those areas have hurt us. One-on-one defense definitely got to improve as well as team defense, and so we'll switch up some things eventually and add to that, and then offensively the ball sticking a little bit too much, less pace, a little more stagnant, less variety.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Ime Udoka says the Rockets need to improve their rebounding and defense, noting that the team has been stagnant offensively and needs to increase their pace.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Ime Udoka discusses the team's recent struggles with rebounding, defense, and offensive ball movement before the game against the Mavericks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ime Udoka",
+      "timestamp": "01:09",
+      "summary_phrase": "Ime Udoka on managing Marcus Smart's shot selection and offensive role",
+      "names_mentioned": [
+        "Marcus Smart"
+      ],
+      "excerpt": "if the shot isn't falling, do something else to impact the game",
+      "quote": "There are things that Marcus Smart does really well. He's initiating and getting us into sets, makes the right reads. Teams are selling out on certain guys and trying to make others beat us. If the shot isn't falling, do something else to impact the game. Some nights you're going to have go-wide-open shots if the ball gets moved and corner threes, but he's really good at setting screens, finding the pocket, and making reads. We put him in a lot of ATO actions and he makes the right delivery. His defensive impact is already known and we're one of the best with him on the court defensively with any lineup.",
+      "text_blocks": [],
+      "start_seconds": 69,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ime Udoka on Marcus Smart: If the shot is not falling, do something else to impact the game. He emphasizes Smart's value as a playmaker and defensive anchor even when he is not scoring.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Marcus Smart"
+        ],
+        "teams": [
+          "HOU",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Ime Udoka explains how Marcus Smart contributes to the team's offense and defense beyond his shooting performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ime Udoka",
+      "timestamp": "02:18",
+      "summary_phrase": "Ime Udoka on rotating Marcus Smart's minutes with other guards",
+      "names_mentioned": [
+        "Marcus Smart",
+        "Tari Eason",
+        "Reed Sheppard"
+      ],
+      "excerpt": "it's not really a Marcus Smart versus Tari Eason or Reed Sheppard thing",
+      "quote": "It's a lot to do with defense and offense. We brought him here for a reason to man the second unit as far as the point guard and the defensive impact we knew what we'd get as far as that. It's not really a Marcus Smart versus Tari Eason or Reed Sheppard thing. I think they're going to get their minutes that we allocate to them and whoever plays better will get extended, and so that kind of goes across the board and not just about Marcus.",
+      "text_blocks": [],
+      "start_seconds": 138,
+      "end_seconds": 171,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ime Udoka clarifies that the rotation is not a competition between Marcus Smart and the younger guards, stating that whoever plays better will get extended minutes.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Marcus Smart",
+          "Tari Eason",
+          "Reed Sheppard"
+        ],
+        "teams": [
+          "HOU",
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ime Udoka addresses the rotation of minutes between Marcus Smart, Tari Eason, and Reed Sheppard.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ime Udoka",
+      "timestamp": "03:39",
+      "summary_phrase": "Ime Udoka on Dusty May's impact and development as a point guard",
+      "names_mentioned": [
+        "Dusty May"
+      ],
+      "excerpt": "building on what he's done in the first three years since I've been here",
+      "quote": "Building on what he's done in the first three years since I've been here and who he's always been, passing ability, handling ability, ability to play all over the floor, but just done it at a higher, more consistent level. Being more aggressive at times, but also understanding how teams are guarding him and just taking what the game gives him. Some nights it's going to be higher scoring load, other nights every night pretty much his assist numbers are up there and leading us as far as that. I think the aggressiveness and confidence in himself and the jumper and all these different things has really improved.",
+      "text_blocks": [],
+      "start_seconds": 219,
+      "end_seconds": 261,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ime Udoka praises his point guard's development over the last three years, highlighting his increased aggressiveness, consistent passing, and improved confidence in his jumper.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dusty May"
+        ],
+        "teams": [
+          "HOU",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Ime Udoka evaluates the development and consistent performance of Dusty May as a playmaker.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "soXkOK_XfJU",
+  "url": "https://www.youtube.com/watch?v=soXkOK_XfJU",
+  "channel_team": "Dallas Mavericks",
+  "published": "2027-01-02T00:13:54Z",
+  "duration_seconds": 299,
+  "processed_at": "2027-01-02T01:25:02Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

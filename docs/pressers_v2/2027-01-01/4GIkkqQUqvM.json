@@ -1,0 +1,211 @@
+{
+  "video_title": "Anthony Davis Warriors Introductory Press Conference",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Anthony Davis"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified speaker",
+        "Anthony Davis"
+      ],
+      "timestamp": "02:20",
+      "summary_phrase": "Anthony Davis on his desire for a long-term extension",
+      "names_mentioned": [
+        "Anthony Davis"
+      ],
+      "excerpt": "we see this as a long-term thing. We're not trading for him as a rental",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Immediately what comes to mind when he gets here is the extension potential. I'm just curious both your thoughts on the idea of making this a long-term fit."
+        },
+        {
+          "speaker": "Anthony Davis",
+          "text": "From our end, we see this as a long-term thing. We're not trading for him as a rental or anything like that. He's a tremendous player at his age, still performing at a high level, so we want to make this work."
+        }
+      ],
+      "start_seconds": 140,
+      "end_seconds": 167,
+      "speaker_confidence": "inferred",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "The Warriors front office confirms they view the Anthony Davis trade as a long term move and not a rental. They are looking to make this work for the future.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Anthony Davis"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "contracts",
+          "trades"
+        ],
+        "context": "An executive discusses the team's long-term commitment to Anthony Davis following his trade to the Golden State Warriors.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Anthony Davis",
+      "timestamp": "06:04",
+      "summary_phrase": "Anthony Davis on his fit within the Warriors' system",
+      "names_mentioned": [
+        "Anthony Davis"
+      ],
+      "excerpt": "I'm a basketball player. Obviously I have a preference, but I want to win championships",
+      "quote": "I'm going to talk to Steve about it. At the end of the day, I'm a basketball player. Obviously I have a preference, but I want to win championships and win basketball games. I'm going to talk to Steve and we're going to break down how we see this thing working and just go from there. When you have a team full of guys who can shoot the basketball and move without the basketball, that might be the best way. I'm definitely open to it and the most important thing is does it help us win basketball games and be effective on the floor.",
+      "start_seconds": 364,
+      "end_seconds": 404,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Anthony Davis on his fit in the Warriors system: I am going to talk to Steve and we are going to break down how we see this working. The most important thing is does it help us win basketball games.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Steve Kerr"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Anthony Davis discusses his upcoming conversations with Steve Kerr regarding his role and fit within the Warriors' offensive system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Anthony Davis",
+      "speakers": [
+        "Unidentified speaker",
+        "Anthony Davis"
+      ],
+      "timestamp": "08:22",
+      "summary_phrase": "Anthony Davis on the departure of Draymond Green",
+      "names_mentioned": [
+        "Draymond Green"
+      ],
+      "excerpt": "when you think of Warriors, Draymond is part of that memory",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You touched on Draymond and him leaving, but can you tell me what that was like, that phone call in telling him that he was going away and what has he meant for this organization?"
+        },
+        {
+          "speaker": "Anthony Davis",
+          "text": "For me, not a fun phone call to make. He handled it tremendously well. We wanted to get with him in person, it didn't work out logistically, so we called him. It is not easy for any of us. When you think of Warriors, Draymond is part of that memory. In this business, you have to do what you have to do, you have to do what's best for the team, for the organization, and we feel like we've done that."
+        }
+      ],
+      "start_seconds": 502,
+      "end_seconds": 547,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "The Warriors organization on the difficult phone call to inform Draymond Green of his departure: It was not a fun phone call to make. When you think of Warriors Draymond is part of that memory.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Draymond Green"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "An executive reflects on the difficult decision to move on from Draymond Green and the impact he had on the organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Anthony Davis",
+      "timestamp": "13:46",
+      "summary_phrase": "Anthony Davis on the team's approach to the trade deadline",
+      "names_mentioned": [
+        "Anthony Davis",
+        "Jimmy"
+      ],
+      "excerpt": "we want to look at the team, see what we have. It's going to be tricky",
+      "quote": "We want to look at the team, see what we have. It's going to be tricky. I don't think Jimmy and Pods are going to miss some continue to miss time. And so those are two key pieces for us. To really have a sense of what this team is, maybe maybe hard, but we're going to keep looking at how do we get better. We have about six weeks to to look at it before the deadline. We'll continue to be aggressive. That doesn't change and if there's anything out there that we can do, we'll we'll do it.",
+      "start_seconds": 826,
+      "end_seconds": 864,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "The Warriors front office says they will continue to be aggressive ahead of the trade deadline. We have about six weeks to look at it and if there is anything out there that we can do we will do it.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Jimmy Butler",
+          "Brandin Podziemski"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries",
+          "trades"
+        ],
+        "context": "An executive discusses the team's trade deadline strategy while noting the ongoing injury absences of Jimmy Butler and Brandin Podziemski.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Anthony Davis",
+      "timestamp": "14:30",
+      "summary_phrase": "Anthony Davis on the team's potential when healthy",
+      "names_mentioned": [
+        "Anthony Davis"
+      ],
+      "excerpt": "we come in with the mindset of just one day at a time, one foot in front of the other",
+      "quote": "I'm not going to put pressure on our guys. We haven't even had a practice together yet. It's going to take some time trying to integrate myself and the playing style of what the coaching staff wants to do, which is still yet to be talked about. We come in with the mindset of just one day at a time, one foot in front of the other and putting in the work. The game will take care of itself. We know what our aspirations are, what this franchise has been about for a very long time. It doesn't always click right away. We definitely hope it does starting tomorrow where we get it rolling and going on a winning streak and things like that, but we also got to have realistic expectations where it takes time to try to integrate a player like myself into a system that's been away for some time.",
+      "start_seconds": 870,
+      "end_seconds": 929,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Anthony Davis on integrating into the Warriors lineup: We have not even had a practice together yet. It is going to take some time to try to integrate myself into a system that has been away for some time.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Anthony Davis discusses the process of integrating into a new team and the need for patience as the roster adjusts to his arrival.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "4GIkkqQUqvM",
+  "url": "https://www.youtube.com/watch?v=4GIkkqQUqvM",
+  "channel_team": "Golden State Warriors",
+  "published": "2027-01-01T20:24:48Z",
+  "duration_seconds": 1393,
+  "processed_at": "2027-01-02T01:25:16Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false
+}

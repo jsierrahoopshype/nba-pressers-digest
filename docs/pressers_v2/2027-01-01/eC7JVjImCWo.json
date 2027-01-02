@@ -1,0 +1,265 @@
+{
+  "video_title": "Mitch Johnson on Spurs Players Putting the Team First",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:12",
+      "summary_phrase": "Mitch Johnson on the selflessness and commitment of his players",
+      "names_mentioned": [],
+      "excerpt": "It's also an example that probably won't get enough awareness of just the selflessness and the commitment",
+      "quote": "Extremely impressive. Obviously the rarity of it happening in our league is the easiest example of why it's so impressive. I think it's also an example that probably won't get enough awareness of just the selflessness and the commitment to the greater goal and good for the team. He is setting aside a personal or individual recognition that is very difficult and rare, and understanding that he trusts our medical staff and myself and the coaching staff in terms of the big picture and what we think is best for him and best for the team.",
+      "verbatim_original_language": "",
+      "start_seconds": 12,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mitch Johnson praises the selflessness of Spurs players who prioritize the team over individual recognition, noting that trusting the medical and coaching staff is rare in the modern NBA.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the selflessness of players who accept coaching decisions regarding their playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:32",
+      "summary_phrase": "Mitch Johnson on the reasoning behind resting players during the season",
+      "names_mentioned": [],
+      "excerpt": "Hopefully missing a game keeps you from missing games plural.",
+      "quote": "There is some surface level stuff where you can just look at a calendar, look at the congestion of games, you can look at the travel, you can look at the way that we track the cumulative physical toll on guys. And then there is also everybody has their own bumps, bruises, sprains, and sores during the season, especially during this time of the year. I think the goal when you do something like this is hopefully missing a game keeps you from missing games plural. And so there is no science, there is no guarantee, but you are just trying to stay ahead of something.",
+      "verbatim_original_language": "",
+      "start_seconds": 92,
+      "end_seconds": 133,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Mitch Johnson explains the Spurs approach to player rest, stating the goal is to ensure that missing one game prevents a player from missing multiple games later in the season.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson explains the team's philosophy and reasoning behind resting players during the season to prevent further injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:50",
+      "summary_phrase": "Mitch Johnson on maintaining team processes despite the results",
+      "names_mentioned": [],
+      "excerpt": "The hardest thing in this business is to not operate in the results",
+      "quote": "The hardest thing in this business is to not operate in the results, but we are in a results-based business, so it is a very contradicting approach. I was obviously very fortunate to work for Coach Pop, and he used to tell us all the time we had to operate and play the right way, and that was from the players but also from the staff. And if we did that, it would eventually lead to wins, and that may be next week, that may be next month, that may be next year or years.",
+      "verbatim_original_language": "",
+      "start_seconds": 170,
+      "end_seconds": 207,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson reflects on the challenge of balancing a results based business with the need to focus on the process, citing the influence of Gregg Popovich on his coaching philosophy.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Gregg Popovich"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on the challenge of balancing long-term process with the immediate pressure of winning games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "04:37",
+      "summary_phrase": "Mitch Johnson on Jaden McDaniels' progress during his injury recovery",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "Jaden is doing great. He is evolving in his rehab. He is doing a great job.",
+      "quote": "Jaden is doing great. I have not actually even yet gotten to that point to even answer that honestly. He is evolving in his rehab. He is doing a great job. He is attacking it. He is doing more and more, and it has just been really fun to see that for a young man. And very impressive for a first-round pick who is as young as he is, who is chomping at the bit to try to participate with his teammates but also being patient and trusting the process of trying to get this thing right.",
+      "verbatim_original_language": "",
+      "start_seconds": 277,
+      "end_seconds": 314,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mitch Johnson provides an update on Jaden McDaniels, noting the young player is doing great in his rehab and showing impressive patience while working to return to the court.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson provides an update on Jaden McDaniels' progress and attitude during his injury rehabilitation process.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "07:17",
+      "summary_phrase": "Mitch Johnson on player input regarding rest and playing time",
+      "names_mentioned": [],
+      "excerpt": "Players are not going to tell you they want to not play. And so that's why a lot times we don't ask them.",
+      "quote": "Every conversation we have, whether it's a lengthy medical decision or rehab process or it's a one-game rest conversation, every player is included in part of the conversation. With that being said, players are not going to tell you they want to not play. And so that's why a lot times we don't ask them. That doesn't mean they don't share their opinions, and that's why I use the word conversation. But we want these guys to want to play. No different than I got 17 guys on our roster, all of them want to play 48 minutes, all of them want to shoot the ball, all of them want to have the basketball in their hands, and I'm okay with that.",
+      "verbatim_original_language": "",
+      "start_seconds": 437,
+      "end_seconds": 484,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Mitch Johnson on why the Spurs often do not ask players if they want to rest, saying players will always want to play and that he is okay with that competitive mindset.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson describes how the coaching staff manages conversations with players regarding rest and playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "08:38",
+      "summary_phrase": "Mitch Johnson on the team's maturity and growth over the last year",
+      "names_mentioned": [],
+      "excerpt": "I do think there's been a maturity with the group",
+      "quote": "I do think there's been a maturity with the group, whether that's experience, which I know that word was used a lot last year or lack thereof. And it's true, how could a year from the cup in Vegas to the cup in Indianapolis, how could all those experiences, whatever the positive or negative attachment to those, how could they not help you if you use them in the right way? I do think there's been some natural maturity just in terms of individuals also which helps the collective group. We have young players, so I think there's some individual collective maturation.",
+      "verbatim_original_language": "",
+      "start_seconds": 518,
+      "end_seconds": 557,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson discusses the natural maturity of the Spurs roster, noting that the collective experience gained over the last year is helping the team grow.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the growth and increased maturity of the young Spurs roster over the past year.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mitch Johnson",
+      "timestamp": "10:25",
+      "summary_phrase": "Mitch Johnson on how the team handles external opinions and visibility",
+      "names_mentioned": [],
+      "excerpt": "Usually when you have a player that's unique, when you are playing in a lot of games that are highly visible, that usually creates fans or people that want to see you lose.",
+      "quote": "I would expect so. I think that Victor is a unique player, and we have played in some highly visible games in the last year or so. And so typically when you have a player that's unique, when you are playing in a lot of games that are highly visible, that usually creates fans or people that want to see you lose opinions. And so I think that's what you're seeing because probably if we have maybe fans, it may also make the people that are not fans of us that much more motivated to be against us.",
+      "verbatim_original_language": "",
+      "start_seconds": 625,
+      "end_seconds": 663,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Mitch Johnson says the increased external noise around the Spurs is a byproduct of having a unique player like Victor Wembanyama and playing in highly visible games.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson addresses how the team handles increased visibility and external opinions due to the presence of Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Mitch Johnson",
+      "timestamp": "11:47",
+      "summary_phrase": "Mitch Johnson on Darius Songaila's transition to coaching",
+      "names_mentioned": [
+        "Darius Songaila"
+      ],
+      "excerpt": "Darius is obviously a veteran player in this league",
+      "quote": "Darius is obviously a veteran player in this league, and we got to work together in San Antonio for a few years. And so his knowledge of the game in this league in terms of playing for different teams and the success that he's had, and then also the international experience that he's had, he's just a worldly basketball mind who has played and now coached at many different levels and in a few different stops. And just very happy for this opportunity for him because he put in a lot of hard work and he's built for it.",
+      "verbatim_original_language": "",
+      "start_seconds": 707,
+      "end_seconds": 745,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson praises Darius Songaila for his transition to coaching, calling him a worldly basketball mind who has earned his opportunity through hard work.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Songaila"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson praises Darius Songaila for his transition into coaching and his extensive basketball background.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "eC7JVjImCWo",
+  "url": "https://www.youtube.com/watch?v=eC7JVjImCWo",
+  "channel_team": "San Antonio Spurs",
+  "published": "2027-01-01T21:35:52Z",
+  "duration_seconds": 769,
+  "processed_at": "2027-01-02T01:25:05Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false
+}

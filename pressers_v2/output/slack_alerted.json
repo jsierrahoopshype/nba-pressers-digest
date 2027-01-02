@@ -24,12 +24,6 @@
    "run_id": "2026-12-28-overnight",
    "slot_date": "2026-12-28"
   },
-  "0FnMlXMXi-8": {
-   "at": "2026-12-18T23:43:47Z",
-   "quote": "the main goal is to just put your head down and not be distracted by the result of winning or losing and just stick to the process at some point you obviously have to lift your head it took on a life ",
-   "run_id": "2026-12-18T2342Z-20utc",
-   "slot_date": "2026-12-18"
-  },
   "0VHjtBf9nCc": {
    "at": "2026-12-30T09:11:53Z",
    "quote": "i remember just diving i think i dove into his foot he was kind of running forward so we were going two different directions and it hit my bicep we will see obviously the x rays were good we will take",
@@ -53,12 +47,6 @@
    "quote": "the lord strengthens and empowers me every day so i know that s where the most credit goes secondly i got teammates that speak life into me every day coaches that speak life into me every day and that",
    "run_id": "2026-12-19-overnight",
    "slot_date": "2026-12-19"
-  },
-  "1FlTdwIJ0DM": {
-   "at": "2026-12-18T23:43:47Z",
-   "quote": "it has been up and down certainly more downs than ups when you consider the expectations but there is also this feeling with the team that has won a championship that you think all right either they a",
-   "run_id": "2026-12-18T2342Z-20utc",
-   "slot_date": "2026-12-18"
   },
   "1PmvKcKtK6Y": {
    "at": "2026-12-31T09:09:20Z",
@@ -1807,12 +1795,6 @@
    "run_id": "2026-12-29-overnight",
    "slot_date": "2026-12-29"
   },
-  "gBUdqh-fd4c": {
-   "at": "2026-12-18T23:43:47Z",
-   "quote": "he s already had a 40 ball against boston his first game against boston so maybe he can bring something that s extra special that requires the government name to be used but no i m excited to see him ",
-   "run_id": "2026-12-18T2342Z-20utc",
-   "slot_date": "2026-12-18"
-  },
   "gCnhk6yg9sc": {
    "at": "2026-12-23T09:10:48Z",
    "quote": "i thought res was elite defensively and on the glass and with his decision making i can t think of one possession where i didn t feel like he made the right play and in his one on one defense he was a",
@@ -2175,12 +2157,6 @@
    "run_id": "2026-12-19-overnight",
    "slot_date": "2026-12-19"
   },
-  "oKxepiYIvnQ": {
-   "at": "2026-12-18T23:43:47Z",
-   "quote": "there was a time when the cavs were concerned he had cancer they had found a tumor and he was overnighted at the cleveland clinic under observation for a health issue these are things that were happen",
-   "run_id": "2026-12-18T2342Z-20utc",
-   "slot_date": "2026-12-18"
-  },
   "oMbrMB7mZHE": {
    "at": "2026-12-29T09:20:19Z",
    "quote": "no i thought tonight was we only had 13 turnovers there were possessions they definitely did a good job you know i mean they are a good defensive team but we definitely missed some wide open looks tha",
@@ -2246,12 +2222,6 @@
    "quote": "we had 20 assists in the first half only nine in the second when we re at our best that ball is moving i thought that we allowed their switching to slow us down a little bit but give our guys a ton of",
    "run_id": "2026-12-28-overnight",
    "slot_date": "2026-12-28"
-  },
-  "poMvlLw_V0w": {
-   "at": "2026-12-18T23:43:47Z",
-   "quote": "i think they re having such a fascinating and amazing season i just think they re one of the cooler stories in the nba this year and obviously you re so close to what s happening on the ground so i ju",
-   "run_id": "2026-12-18T2342Z-20utc",
-   "slot_date": "2026-12-18"
   },
   "psf8T0Ey1ac": {
    "at": "2026-12-28T09:12:28Z",
@@ -2763,12 +2733,6 @@
    "run_id": "2026-12-27-overnight",
    "slot_date": "2026-12-27"
   },
-  "zr3spqOBsW0": {
-   "at": "2026-12-18T23:43:47Z",
-   "quote": "the changing coaching running different sets playing a different style of basketball and some of the things they re running just getting acclimated to that and not taking it for granted the games that",
-   "run_id": "2026-12-18T2342Z-20utc",
-   "slot_date": "2026-12-18"
-  },
   "zyHMppFO4Ck": {
    "at": "2027-01-01T09:09:33Z",
    "quote": "i think we just couldn t get stops and that s not who we are i think they finished with more than 120 points tonight so it s just not our standards it s not who we are and it s not easy to win a baske",
@@ -2776,5 +2740,102 @@
    "slot_date": "2027-01-01"
   }
  },
- "pending": {}
+ "pending": {
+  "4GIkkqQUqvM": {
+   "channel": "Golden State Warriors",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2027-01-01",
+   "is_one_off": false,
+   "queued_at": "2027-01-02T01:25:23Z",
+   "run_id": "2027-01-02-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-02",
+   "speaker": "",
+   "title": "Anthony Davis Warriors Introductory Press Conference",
+   "top_quote": "Immediately what comes to mind when he gets here is the extension potential. I'm just curious both your thoughts on the idea of making this a long-term fit. From our end, we see this as a long-term thing. We're not trading for him as a rental or anything like that. He's a tremendous player at his age, still performing at a high level, so we want to make this work.",
+   "video_id": "4GIkkqQUqvM"
+  },
+  "_Q3Z2mbKEnQ": {
+   "channel": "Dallas Mavericks",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2027-01-02",
+   "is_one_off": false,
+   "queued_at": "2027-01-02T01:25:23Z",
+   "run_id": "2027-01-02-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-02",
+   "speaker": "Dusty May",
+   "title": "Dusty May on Cooper Flagg’s Dive and Dallas’ Guard Rotation | Mavericks Pregame vs. Rockets",
+   "top_quote": "I'm excited to see their development. These guys, you see the work they put in with the staff and with each other every day. I've said repeatedly that a lot of times it's just opportunity and situation and it allows all these guys an opportunity to do a little bit more, to be more involved, to play through some mistakes, to play extended periods. So, really just to maintain a level of play and expectations, regardless of who's suiting up that night.",
+   "video_id": "_Q3Z2mbKEnQ"
+  },
+  "eC7JVjImCWo": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2027-01-01",
+   "is_one_off": false,
+   "queued_at": "2027-01-02T01:25:23Z",
+   "run_id": "2027-01-02-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-02",
+   "speaker": "Mitch Johnson",
+   "title": "Mitch Johnson on Spurs Players Putting the Team First",
+   "top_quote": "Extremely impressive. Obviously the rarity of it happening in our league is the easiest example of why it's so impressive. I think it's also an example that probably won't get enough awareness of just the selflessness and the commitment to the greater goal and good for the team. He is setting aside a personal or individual recognition that is very difficult and rare, and understanding that he trusts our medical staff and myself and the coaching staff in terms of the big picture and what we think is best for him and best for the team.",
+   "video_id": "eC7JVjImCWo"
+  },
+  "jykjvELYD6c": {
+   "channel": "Phoenix Suns",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2027-01-01",
+   "is_one_off": false,
+   "queued_at": "2027-01-02T01:25:23Z",
+   "run_id": "2027-01-02-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-02",
+   "speaker": "Jordan Ott",
+   "title": "Head Coach Jordan Ott Postgame Media Availability | 12-31-26",
+   "top_quote": "I think it was similar to last night too, the bench really helped us out. Overall it was just a great team win. Everyone who came into the game impacted winning in many different ways. Miles Bridges had to go in last night, tonight he did everything else: defense, rebounding. I thought his first-half defense was fantastic. Then when Bouye's name is called, he goes out there and does it again. That's not the first time, so it won't be the last time either.",
+   "video_id": "jykjvELYD6c"
+  },
+  "nk565R4nARM": {
+   "channel": "Phoenix Suns",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2027-01-01",
+   "is_one_off": false,
+   "queued_at": "2027-01-02T01:25:23Z",
+   "run_id": "2027-01-02-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-02",
+   "speaker": "Devin Booker",
+   "title": "Devin Booker Postgame Media Availability | 12-31-26",
+   "top_quote": "Being put in the right places with spacing. Our defense has picked up a lot, our rebounding has gotten better, so that allows us to play out in transition and not playing against a set defense every possession.",
+   "video_id": "nk565R4nARM"
+  },
+  "soXkOK_XfJU": {
+   "channel": "Dallas Mavericks",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2027-01-02",
+   "is_one_off": false,
+   "queued_at": "2027-01-02T01:25:23Z",
+   "run_id": "2027-01-02-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2027-01-02",
+   "speaker": "Ime Udoka",
+   "title": "Ime Udoka on Marcus Smart, Tari Eason and Dusty May | Rockets Pregame vs. Mavericks",
+   "top_quote": "There are quite a few effort things that stand out. Rebounding's been bad on both ends, defensively, we're around 20th and our offensive rebounding slipped to 10th. For us being one of the best in those areas, those areas have hurt us. One-on-one defense definitely got to improve as well as team defense, and so we'll switch up some things eventually and add to that, and then offensively the ball sticking a little bit too much, less pace, a little more stagnant, less variety.",
+   "video_id": "soXkOK_XfJU"
+  }
+ }
 }
