@@ -1,0 +1,206 @@
+{
+  "video_title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs. Orlando Magic I 1.1.27 #NBA",
+  "speakers_seen": [
+    "J.B. Bickerstaff"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:05",
+      "summary_phrase": "J.B. Bickerstaff on the Pistons' recent offensive improvement",
+      "names_mentioned": [],
+      "excerpt": "The more we move the ball, the more we cut, we're just that much more difficult to guard.",
+      "quote": "Sharing the game, I think that's the biggest difference. The more we move the ball, the more we cut, we're just that much more difficult to guard. Our defense is going to stay pretty consistent, but I just like the way the ball is moving. Teams are having to chase us all over the floor. Our cuts have been really good, so I'm really pleased with that part.",
+      "verbatim_original_language": "",
+      "start_seconds": 5,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff says the biggest difference for the Pistons lately is ball movement. He notes that by sharing the game and cutting more, the team is becoming much more difficult to guard.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Head coach J.B. Bickerstaff discusses the improvement in the Pistons' offensive ball movement and cutting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:37",
+      "summary_phrase": "J.B. Bickerstaff on the team's defensive identity and turnover forced",
+      "names_mentioned": [],
+      "excerpt": "It's a scrap factor for us. It's a grit and toughness and a willingness to be disruptive.",
+      "quote": "It's a scrap factor for us. It's a grit and toughness and a willingness to be disruptive, and that's what our guys are. And then being intelligent as we do it. We're not just running around gambling, breaking the integrity of our defense down. We're doing it because we're executing the system. We know where the outlets are now, we know how to force teams into turnovers, and we've just been consistent in it.",
+      "verbatim_original_language": "",
+      "start_seconds": 37,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on the Pistons defensive identity: It is a scrap factor. He says the team is focusing on being disruptive while maintaining defensive integrity rather than just gambling for steals.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff explains the team's defensive philosophy and their ability to force turnovers while maintaining system integrity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:09",
+      "summary_phrase": "J.B. Bickerstaff on Jalen Duren's continued growth and development",
+      "names_mentioned": [
+        "Jalen Duren"
+      ],
+      "excerpt": "For him to be this be his floor, says a lot about where his ceiling is going to be.",
+      "quote": "It's what we expect of him. He had a phenomenal year doing all those things last year, obviously, and he's just continuing to do it and continue to get better at it. And he's only going to get better and better. He's got to get his rhythm, got to get back to the speed of the game and all those things. But for him to be this be his floor, says a lot about where his ceiling is going to be for us this year.",
+      "verbatim_original_language": "",
+      "start_seconds": 69,
+      "end_seconds": 102,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "JB Bickerstaff says Jalen Duren is still finding his rhythm but notes that his current level of play is just his floor. He believes Duren has a very high ceiling for the Pistons this season.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Duren"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff comments on Jalen Duren's ongoing development and high potential.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:45",
+      "summary_phrase": "J.B. Bickerstaff on Ausar Thompson's defensive discipline and impact",
+      "names_mentioned": [
+        "Ausar Thompson"
+      ],
+      "excerpt": "Not fouling and having to go sit down because he's in foul trouble allows us to have him.",
+      "quote": "It's most important for him and for us. We know how valuable he is and how much he means to us when he's on the floor. So, not fouling and having to go sit down because he's in foul trouble allows us to have him on the floor more. And then we just know how impactful he is. It was a mindset for him coming in. We knew we needed to extend his minutes, and in order to do that, he had to be disciplined.",
+      "verbatim_original_language": "",
+      "start_seconds": 105,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff says Ausar Thompson has made a conscious effort to be more disciplined to avoid foul trouble. He notes that keeping Thompson on the floor is a priority because of his defensive impact.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ausar Thompson"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff discusses the importance of Ausar Thompson avoiding foul trouble to stay on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "02:30",
+      "summary_phrase": "J.B. Bickerstaff on Ron Holland's three-point shooting development",
+      "names_mentioned": [
+        "Ron Holland"
+      ],
+      "excerpt": "Normally guys who come in the league who are good free throw shooters can develop a three-point shot.",
+      "quote": "You look at Ron and Ron has always been a good free throw shooter. So normally guys who come in the league who are good free throw shooters can develop a three-point shot just with time and reps. And you've seen Ron put in the reps and the time, and that's why he's been more consistent with it.",
+      "verbatim_original_language": "",
+      "start_seconds": 150,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff credits Ron Hollands development as a shooter to his work ethic and his natural ability as a free throw shooter. He says the consistency is coming from the time and reps Holland has put in.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ron Holland"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff explains the progress Ron Holland has made in developing his three-point shot through repetition.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "03:18",
+      "summary_phrase": "J.B. Bickerstaff on Kevin Huerter's all-around contributions",
+      "names_mentioned": [
+        "Kevin Huerter"
+      ],
+      "excerpt": "He's a well-rounded basketball player that just does a lot of the little things.",
+      "quote": "He does everything. He takes defensive assignments, contains the ball one-on-one. Offensively, he gets to the paint, he can make plays for others. He's a well-rounded basketball player that just does a lot of the little things that make basketball teams successful.",
+      "verbatim_original_language": "",
+      "start_seconds": 198,
+      "end_seconds": 214,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff praises Kevin Huerter for being a well rounded player who does all the little things, from taking tough defensive assignments to making plays for others in the paint.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kevin Huerter"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff praises Kevin Huerter for his well-rounded contributions on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "PfEwF2GyjQQ",
+  "url": "https://www.youtube.com/watch?v=PfEwF2GyjQQ",
+  "channel_team": "Detroit Pistons",
+  "published": "2027-01-02T03:42:44Z",
+  "duration_seconds": 225,
+  "processed_at": "2027-01-02T03:58:56Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false
+}

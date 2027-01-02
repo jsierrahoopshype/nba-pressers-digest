@@ -1,0 +1,145 @@
+{
+  "video_title": "Post Game Press Conference l Kevin Huerter l Pistons vs. Orlando Magic I 1.1.27 #NBA",
+  "speakers_seen": [
+    "Kevin Huerter"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kevin Huerter",
+      "timestamp": "00:04",
+      "summary_phrase": "Kevin Huerter on the Pistons' improved offensive and defensive play",
+      "names_mentioned": [],
+      "excerpt": "Offensively I feel like we've been pretty good in this homestand. Defensively I think we're putting together pretty good patches.",
+      "quote": "Offensively I feel like we've been pretty good in this homestand. Defensively I think we're putting together pretty good patches throughout the game. I still think everyone in the locker room would tell you we think there's another level we can get to. Offensively we're playing for each other. You look at the shots every night, they're evenly distributed. We were talking about this the other day, how many teams in the league play that way, and right now it gets everyone going, clearly with two out, and that's how we got to play and we've been doing well at it.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kevin Huerter says the Pistons are finding success by playing for each other and distributing shots evenly during this homestand. He believes the team still has another level to reach defensively.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Kevin Huerter discusses the Detroit Pistons' recent offensive and defensive performance during their current homestand.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kevin Huerter",
+      "timestamp": "00:54",
+      "summary_phrase": "Jalen Duren's impact on the Pistons' interior presence",
+      "names_mentioned": [
+        "Jalen Duren"
+      ],
+      "excerpt": "JD just takes up a lot of space on the floor. You feel that when he's in the paint.",
+      "quote": "JD just takes up a lot of space on the floor. You feel that when he's in the paint, just clearing guys out, being a force, being dominant. When he gets the ball, teams got to react to him. So just helping us shore up the painted area is going to be huge for us. It's great to have him out there.",
+      "text_blocks": [],
+      "start_seconds": 54,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Kevin Huerter on the impact of Jalen Duren returning to the lineup. He says Duren takes up so much space in the paint and forces teams to react to him every time he touches the ball.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Duren"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Huerter describes the impact Jalen Duren has on the team's interior presence and paint protection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kevin Huerter",
+      "timestamp": "01:18",
+      "summary_phrase": "Kevin Huerter on his rhythm shooting off the dribble",
+      "names_mentioned": [],
+      "excerpt": "I think it's probably a rhythm thing. It was something I was doing in the summer.",
+      "quote": "I think it's probably a rhythm thing. It was something I was doing in the summer, kind of a part of my drill work, and trying to get back to it if I feel like I got time. It's been something that's been successful in a short period, but still just figuring things out, clearly, finding a rhythm, trying to be myself.",
+      "text_blocks": [],
+      "start_seconds": 78,
+      "end_seconds": 102,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kevin Huerter says his recent success shooting off the dribble is a rhythm thing he worked on all summer. He is still trying to find his groove and be himself on the floor.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Kevin Huerter explains his process for finding his shooting rhythm off the dribble.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kevin Huerter",
+      "timestamp": "01:52",
+      "summary_phrase": "Kevin Huerter on Jalen Duren's defensive development",
+      "names_mentioned": [
+        "Jalen Duren"
+      ],
+      "excerpt": "Duren is just so physical. When he comes in the game, he's like a wrecking ball.",
+      "quote": "Duren is just so physical. When he comes in the game, he's like a wrecking ball. Feels like he's just creating space, he's hitting guys, he's boxing out. He's been a lot better too getting downhill, connecting the floor, playing both sides, getting to the next action, and then we're hitting him in that pocket and he's being aggressive going to the rim. Duren, he plays so aggressive, he likes contact, he brings the physicality to the game for us and you can definitely feel his presence too when he's out there.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kevin Huerter describes Jalen Duren as a wrecking ball on the court. He says Duren brings a necessary physicality and aggressiveness that the team feels every time he checks into the game.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Duren"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Huerter praises Jalen Duren for his physical play and development on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "Br2ExpA4Srs",
+  "url": "https://www.youtube.com/watch?v=Br2ExpA4Srs",
+  "channel_team": "Detroit Pistons",
+  "published": "2027-01-02T03:49:56Z",
+  "duration_seconds": 158,
+  "processed_at": "2027-01-02T03:58:46Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false
+}

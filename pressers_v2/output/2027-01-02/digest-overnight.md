@@ -20,7 +20,27 @@ From: [Dylan Harper On Spurs Putting Depth on Display During Win Streak](https:/
 
 <small>[Clip it](presserclips://clip?v=tACeYgfxd4o&t=155&q=5) · [Send to Slack](presserclips://clip?v=tACeYgfxd4o&t=155&q=5&slack=1)</small>
 
-**3. Ja'Kobi Gillespie — "Everyone stepping up and a team win tonight on the road on the back-to-back." — Gillespie on the Spurs' team-wide commitment to winning** [00:42](https://www.youtube.com/watch?v=aP3E87cqs4w&t=42s)
+**3. Wendell Carter Jr. — "he's also fitting into our system too while doing that, which is hard to do" — Wendell Carter Jr. on Kevin Porter Jr.'s impact and fit** [03:48](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=228s)
+
+Wendell Carter Jr.: "Man, I've always loved his game since he first got in the league. I've always been a fan of his game and you know, he's very free-spirited. He plays his game the way he plays it and you know, he's also fitting into our system too while doing that, which is hard to do. And you know, he's one of those guys, instant offense, a lot of intensity, a lot of attention to detail, very high IQ player, very crafty. So he's one of those guys you love to have on your team for sure."
+
+[https://www.youtube.com/watch?v=aEzDRSoCRQI&t=228s](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=228s)
+
+From: [POSTGAME SOUND: ORLANDO MAGIC VS. DETROIT PISTONS \| COACH SWEENEY & WENDELL](https://www.youtube.com/watch?v=aEzDRSoCRQI) · *Orlando Magic*
+
+<small>[Clip it](presserclips://clip?v=aEzDRSoCRQI&t=228&q=5) · [Send to Slack](presserclips://clip?v=aEzDRSoCRQI&t=228&q=5&slack=1)</small>
+
+**4. Kevin Huerter — "Offensively I feel like we've been pretty good in this homestand. Defensively I think we're putting together pretty good patches." — Kevin Huerter on the Pistons' improved offensive and defensive play** [00:04](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=4s)
+
+Kevin Huerter: "Offensively I feel like we've been pretty good in this homestand. Defensively I think we're putting together pretty good patches throughout the game. I still think everyone in the locker room would tell you we think there's another level we can get to. Offensively we're playing for each other. You look at the shots every night, they're evenly distributed. We were talking about this the other day, how many teams in the league play that way, and right now it gets everyone going, clearly with two out, and that's how we got to play and we've been doing well at it."
+
+[https://www.youtube.com/watch?v=Br2ExpA4Srs&t=4s](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=4s)
+
+From: [Post Game Press Conference l Kevin Huerter l Pistons vs. Orlando Magic I 1.1.27 #NBA](https://www.youtube.com/watch?v=Br2ExpA4Srs) · *Detroit Pistons*
+
+<small>[Clip it](presserclips://clip?v=Br2ExpA4Srs&t=4&q=1) · [Send to Slack](presserclips://clip?v=Br2ExpA4Srs&t=4&q=1&slack=1)</small>
+
+**5. Ja'Kobi Gillespie — "Everyone stepping up and a team win tonight on the road on the back-to-back." — Gillespie on the Spurs' team-wide commitment to winning** [00:42](https://www.youtube.com/watch?v=aP3E87cqs4w&t=42s)
 
 Ja'Kobi Gillespie: "I think that speaks on the program we have, the organization we have, and how we like to play every night. Honestly, just relying on the habits we built in training camp, just trying to keep going. We're going to compete every night no matter who's playing. We had some pretty big pieces out tonight with **Steph** and **Julian**, but everyone stepping up and a team win tonight on the road on the back-to-back speaks on how important that is."
 
@@ -29,6 +49,142 @@ Ja'Kobi Gillespie: "I think that speaks on the program we have, the organization
 From: [Ja'Kobi Gillespie on Getting More Comfortable After His First Career Start in the NBA](https://www.youtube.com/watch?v=aP3E87cqs4w) · *San Antonio Spurs*
 
 <small>[Clip it](presserclips://clip?v=aP3E87cqs4w&t=42&q=2) · [Send to Slack](presserclips://clip?v=aP3E87cqs4w&t=42&q=2&slack=1)</small>
+
+---
+
+## Post Game Press Conference l Kevin Huerter l Pistons vs. Orlando Magic I 1.1.27 #NBA — *Detroit Pistons*
+
+Source: [https://www.youtube.com/watch?v=Br2ExpA4Srs](https://www.youtube.com/watch?v=Br2ExpA4Srs)
+
+_Speakers identified: Kevin Huerter_
+
+**1. Kevin Huerter — "Offensively I feel like we've been pretty good in this homestand. Defensively I think we're putting together pretty good patches." — Kevin Huerter on the Pistons' improved offensive and defensive play** [00:04](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=4s)
+
+Kevin Huerter: "Offensively I feel like we've been pretty good in this homestand. Defensively I think we're putting together pretty good patches throughout the game. I still think everyone in the locker room would tell you we think there's another level we can get to. Offensively we're playing for each other. You look at the shots every night, they're evenly distributed. We were talking about this the other day, how many teams in the league play that way, and right now it gets everyone going, clearly with two out, and that's how we got to play and we've been doing well at it."
+
+[https://www.youtube.com/watch?v=Br2ExpA4Srs&t=4s](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=4s)
+
+<small>[Clip it](presserclips://clip?v=Br2ExpA4Srs&t=4&q=1) · [Send to Slack](presserclips://clip?v=Br2ExpA4Srs&t=4&q=1&slack=1)</small>
+
+**2. Kevin Huerter — "JD just takes up a lot of space on the floor. You feel that when he's in the paint." — Jalen Duren's impact on the Pistons' interior presence** [00:54](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=54s)
+
+Kevin Huerter: "JD just takes up a lot of space on the floor. You feel that when he's in the paint, just clearing guys out, being a force, being dominant. When he gets the ball, teams got to react to him. So just helping us shore up the painted area is going to be huge for us. It's great to have him out there."
+
+[https://www.youtube.com/watch?v=Br2ExpA4Srs&t=54s](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=54s)
+
+<small>[Clip it](presserclips://clip?v=Br2ExpA4Srs&t=54&q=2) · [Send to Slack](presserclips://clip?v=Br2ExpA4Srs&t=54&q=2&slack=1)</small>
+
+**3. Kevin Huerter — "I think it's probably a rhythm thing. It was something I was doing in the summer." — Kevin Huerter on his rhythm shooting off the dribble** [01:18](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=78s)
+
+Kevin Huerter: "I think it's probably a rhythm thing. It was something I was doing in the summer, kind of a part of my drill work, and trying to get back to it if I feel like I got time. It's been something that's been successful in a short period, but still just figuring things out, clearly, finding a rhythm, trying to be myself."
+
+[https://www.youtube.com/watch?v=Br2ExpA4Srs&t=78s](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=78s)
+
+<small>[Clip it](presserclips://clip?v=Br2ExpA4Srs&t=78&q=3) · [Send to Slack](presserclips://clip?v=Br2ExpA4Srs&t=78&q=3&slack=1)</small>
+
+**4. Kevin Huerter — "Duren is just so physical. When he comes in the game, he's like a wrecking ball." — Kevin Huerter on Jalen Duren's defensive development** [01:52](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=112s)
+
+Kevin Huerter: "Duren is just so physical. When he comes in the game, he's like a wrecking ball. Feels like he's just creating space, he's hitting guys, he's boxing out. He's been a lot better too getting downhill, connecting the floor, playing both sides, getting to the next action, and then we're hitting him in that pocket and he's being aggressive going to the rim. Duren, he plays so aggressive, he likes contact, he brings the physicality to the game for us and you can definitely feel his presence too when he's out there."
+
+[https://www.youtube.com/watch?v=Br2ExpA4Srs&t=112s](https://www.youtube.com/watch?v=Br2ExpA4Srs&t=112s)
+
+<small>[Clip it](presserclips://clip?v=Br2ExpA4Srs&t=112&q=4) · [Send to Slack](presserclips://clip?v=Br2ExpA4Srs&t=112&q=4&slack=1)</small>
+
+---
+
+## Taylor Jenkins Postgame Press Conference | 1.1.27 — *Milwaukee Bucks*
+
+Source: [https://www.youtube.com/watch?v=Jn7hbOIDwJM](https://www.youtube.com/watch?v=Jn7hbOIDwJM)
+
+_Speakers identified: Taylor Jenkins_
+
+**1. Taylor Jenkins — "I thought our guys played a great game. Wish we did a little bit better job." — Taylor Jenkins on team performance and late-game execution** [00:27](https://www.youtube.com/watch?v=Jn7hbOIDwJM&t=27s)
+
+Taylor Jenkins: "I am not frustrated at all. I thought our guys played a great game. Wish we did a little bit better job keeping them off the free throw line. I thought we executed a great game plan. Obviously they made some shots. **Brown** got going there in the fourth quarter, and **Maxi** in the first half with a couple buckets there that we got to clean up those possessions. But understand what their game plan was against us offensively, prioritizing taking away Tyler who had a great second matchup against them. Tyler still found a way to have a good scoring night, playmaking. We just missed shots."
+
+[https://www.youtube.com/watch?v=Jn7hbOIDwJM&t=27s](https://www.youtube.com/watch?v=Jn7hbOIDwJM&t=27s)
+
+<small>[Clip it](presserclips://clip?v=Jn7hbOIDwJM&t=27&q=1) · [Send to Slack](presserclips://clip?v=Jn7hbOIDwJM&t=27&q=1&slack=1)</small>
+
+**2. Taylor Jenkins — "He recognized that he caught himself on that third one and towards the end of the second quarter." — Taylor Jenkins on Kel's second-half performance and pump-fake fouls** [01:33](https://www.youtube.com/watch?v=Jn7hbOIDwJM&t=93s)
+
+Taylor Jenkins: "Some of those were in the post, it was the perimeter. Obviously **Joel**, he just gets you. He is such a skilled player. He has that shot jumper going, puts you in a tough spot. But he did a much better job. He recognized that he caught himself on that third one and towards the end of the second quarter. But he did a much better job. Still tried to find a way to be aggressive, up at the top, level the screens, pick and rolls, handoffs. Luckily I don't think he was in many of those situations in the second half having to deal with pump fakes, but overall just great learning from him."
+
+[https://www.youtube.com/watch?v=Jn7hbOIDwJM&t=93s](https://www.youtube.com/watch?v=Jn7hbOIDwJM&t=93s)
+
+<small>[Clip it](presserclips://clip?v=Jn7hbOIDwJM&t=93&q=2) · [Send to Slack](presserclips://clip?v=Jn7hbOIDwJM&t=93&q=2&slack=1)</small>
+
+**3. Taylor Jenkins — "His ability to read the game is on both sides of the floor." — Taylor Jenkins on Nate Amen's development and defensive versatility** [02:24](https://www.youtube.com/watch?v=Jn7hbOIDwJM&t=144s)
+
+Taylor Jenkins: "I think his ability to read the game is on both sides of the floor. Obviously I thought he did some good things on the offensive side. He was taking good shots, they just didn't fall. Had a couple good drives and finishes, got fouled I think in front of our bench and then a couple good finishes there in the fourth quarter, second half. Just making air-time decisions we talk about with these guys. When you are playing off the ball and we get the ball moving like we need to, his cutting awareness, his spacing awareness is great on the offensive side. He is making a lot of progress there. But then even defensively, just his assignments tonight, are we in switch or are we in high-center coverage, pick up points. He and I's dialogue throughout the game was great. This kid is so tapped in, wants to be great on both sides of the floor."
+
+[https://www.youtube.com/watch?v=Jn7hbOIDwJM&t=144s](https://www.youtube.com/watch?v=Jn7hbOIDwJM&t=144s)
+
+<small>[Clip it](presserclips://clip?v=Jn7hbOIDwJM&t=144&q=3) · [Send to Slack](presserclips://clip?v=Jn7hbOIDwJM&t=144&q=3&slack=1)</small>
+
+**4. Taylor Jenkins — "I am loving the conversations, just the guys seeking each other out." — Taylor Jenkins on the poise of the young players** [03:36](https://www.youtube.com/watch?v=Jn7hbOIDwJM&t=216s)
+
+Taylor Jenkins: "I think it is growth opportunities still for all those guys. We have had good moments, we have had struggle moments of having that poise down the stretch, whether that is something required of us offensively or defensively. But I am loving the conversations, just the guys seeking each other out, but also with me, just whatever we are communicating at timeout, their ability tonight to go out and execute I thought was pretty at a high level, whether it was offense or defensively. Seeing **Braden** take a leadership role in that, but even **Tyler** too, knowing that he was going to be an advantage creator for us. If it is something defensively, just the conversations I am having with guys coming off. There are so many touch points throughout the game, those guys understanding what is the game plan, how do we go execute, how do we still play free and play our style of play, not overthink things."
+
+[https://www.youtube.com/watch?v=Jn7hbOIDwJM&t=216s](https://www.youtube.com/watch?v=Jn7hbOIDwJM&t=216s)
+
+<small>[Clip it](presserclips://clip?v=Jn7hbOIDwJM&t=216&q=4) · [Send to Slack](presserclips://clip?v=Jn7hbOIDwJM&t=216&q=4&slack=1)</small>
+
+---
+
+## Post Game Press Conference l J.B. Bickerstaff l Pistons vs. Orlando Magic I 1.1.27 #NBA — *Detroit Pistons*
+
+Source: [https://www.youtube.com/watch?v=PfEwF2GyjQQ](https://www.youtube.com/watch?v=PfEwF2GyjQQ)
+
+_Speakers identified: J.B. Bickerstaff_
+
+**1. J.B. Bickerstaff — "The more we move the ball, the more we cut, we're just that much more difficult to guard." — J.B. Bickerstaff on the Pistons' recent offensive improvement** [00:05](https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=5s)
+
+J.B. Bickerstaff: "Sharing the game, I think that's the biggest difference. The more we move the ball, the more we cut, we're just that much more difficult to guard. Our defense is going to stay pretty consistent, but I just like the way the ball is moving. Teams are having to chase us all over the floor. Our cuts have been really good, so I'm really pleased with that part."
+
+[https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=5s](https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=5s)
+
+<small>[Clip it](presserclips://clip?v=PfEwF2GyjQQ&t=5&q=1) · [Send to Slack](presserclips://clip?v=PfEwF2GyjQQ&t=5&q=1&slack=1)</small>
+
+**2. J.B. Bickerstaff — "It's a scrap factor for us. It's a grit and toughness and a willingness to be disruptive." — J.B. Bickerstaff on the team's defensive identity and turnover forced** [00:37](https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=37s)
+
+J.B. Bickerstaff: "It's a scrap factor for us. It's a grit and toughness and a willingness to be disruptive, and that's what our guys are. And then being intelligent as we do it. We're not just running around gambling, breaking the integrity of our defense down. We're doing it because we're executing the system. We know where the outlets are now, we know how to force teams into turnovers, and we've just been consistent in it."
+
+[https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=37s](https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=37s)
+
+<small>[Clip it](presserclips://clip?v=PfEwF2GyjQQ&t=37&q=2) · [Send to Slack](presserclips://clip?v=PfEwF2GyjQQ&t=37&q=2&slack=1)</small>
+
+**3. J.B. Bickerstaff — "For him to be this be his floor, says a lot about where his ceiling is going to be." — J.B. Bickerstaff on Jalen Duren's continued growth and development** [01:09](https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=69s)
+
+J.B. Bickerstaff: "It's what we expect of him. He had a phenomenal year doing all those things last year, obviously, and he's just continuing to do it and continue to get better at it. And he's only going to get better and better. He's got to get his rhythm, got to get back to the speed of the game and all those things. But for him to be this be his floor, says a lot about where his ceiling is going to be for us this year."
+
+[https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=69s](https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=69s)
+
+<small>[Clip it](presserclips://clip?v=PfEwF2GyjQQ&t=69&q=3) · [Send to Slack](presserclips://clip?v=PfEwF2GyjQQ&t=69&q=3&slack=1)</small>
+
+**4. J.B. Bickerstaff — "Not fouling and having to go sit down because he's in foul trouble allows us to have him." — J.B. Bickerstaff on Ausar Thompson's defensive discipline and impact** [01:45](https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=105s)
+
+J.B. Bickerstaff: "It's most important for him and for us. We know how valuable he is and how much he means to us when he's on the floor. So, not fouling and having to go sit down because he's in foul trouble allows us to have him on the floor more. And then we just know how impactful he is. It was a mindset for him coming in. We knew we needed to extend his minutes, and in order to do that, he had to be disciplined."
+
+[https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=105s](https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=105s)
+
+<small>[Clip it](presserclips://clip?v=PfEwF2GyjQQ&t=105&q=4) · [Send to Slack](presserclips://clip?v=PfEwF2GyjQQ&t=105&q=4&slack=1)</small>
+
+**5. J.B. Bickerstaff — "Normally guys who come in the league who are good free throw shooters can develop a three-point shot." — J.B. Bickerstaff on Ron Holland's three-point shooting development** [02:30](https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=150s)
+
+J.B. Bickerstaff: "You look at Ron and Ron has always been a good free throw shooter. So normally guys who come in the league who are good free throw shooters can develop a three-point shot just with time and reps. And you've seen Ron put in the reps and the time, and that's why he's been more consistent with it."
+
+[https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=150s](https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=150s)
+
+<small>[Clip it](presserclips://clip?v=PfEwF2GyjQQ&t=150&q=5) · [Send to Slack](presserclips://clip?v=PfEwF2GyjQQ&t=150&q=5&slack=1)</small>
+
+**6. J.B. Bickerstaff — "He's a well-rounded basketball player that just does a lot of the little things." — J.B. Bickerstaff on Kevin Huerter's all-around contributions** [03:18](https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=198s)
+
+J.B. Bickerstaff: "He does everything. He takes defensive assignments, contains the ball one-on-one. Offensively, he gets to the paint, he can make plays for others. He's a well-rounded basketball player that just does a lot of the little things that make basketball teams successful."
+
+[https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=198s](https://www.youtube.com/watch?v=PfEwF2GyjQQ&t=198s)
+
+<small>[Clip it](presserclips://clip?v=PfEwF2GyjQQ&t=198&q=6) · [Send to Slack](presserclips://clip?v=PfEwF2GyjQQ&t=198&q=6&slack=1)</small>
 
 ---
 
@@ -135,6 +291,54 @@ Dusty May: "As far as that game, just a disastrous second quarter. They we playe
 Dusty May: "**Tari Eason** is going to play tonight. Yes, not just because we're limited in numbers, but his size and shooting and he's back looking more like himself. He had a really good practice against the legends. He looked good, he played great intensity and looked like he was back ready to compete in games."
 
 [https://www.youtube.com/watch?v=_Q3Z2mbKEnQ&t=395s](https://www.youtube.com/watch?v=_Q3Z2mbKEnQ&t=395s)
+
+---
+
+## POSTGAME SOUND: ORLANDO MAGIC VS. DETROIT PISTONS | COACH SWEENEY & WENDELL — *Orlando Magic*
+
+Source: [https://www.youtube.com/watch?v=aEzDRSoCRQI](https://www.youtube.com/watch?v=aEzDRSoCRQI)
+
+_Speakers identified: Coach Sweeney, Wendell Carter Jr._
+
+**1. Coach Sweeney — "they looked way too comfortable on the offensive end, guys were moving freely" — Coach Sweeney on Detroit's offensive performance and shooting** [00:03](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=3s)
+
+Coach Sweeney: "I think early they were shooting the ball well from three. That first quarter, I think they made five threes. They looked way too comfortable on the offensive end, guys were moving freely, too many cutters where we weren't to their bodies, not into the ball enough. **Jenkins** had a great night, credit to him, credit to them with how well they ran their offense, and not really how we want to play with giving up three straight quarters of 30-plus points."
+
+[https://www.youtube.com/watch?v=aEzDRSoCRQI&t=3s](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=3s)
+
+<small>[Clip it](presserclips://clip?v=aEzDRSoCRQI&t=3&q=1) · [Send to Slack](presserclips://clip?v=aEzDRSoCRQI&t=3&q=1&slack=1)</small>
+
+**2. Coach Sweeney — "I think we definitely could have been better there at times" — Coach Sweeney on Orlando's lack of defensive physicality** [00:32](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=32s)
+
+Coach Sweeney: "I think we definitely could have been better there at times. At times I thought it was where it needed to be, but we definitely could have been better there at times, doing a better job with their cutters, giving them one way, better job on the basketball, a little bit more physicality on the rebounding. I think there's a number of areas where we could have been a little bit better."
+
+[https://www.youtube.com/watch?v=aEzDRSoCRQI&t=32s](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=32s)
+
+<small>[Clip it](presserclips://clip?v=aEzDRSoCRQI&t=32&q=2) · [Send to Slack](presserclips://clip?v=aEzDRSoCRQI&t=32&q=2&slack=1)</small>
+
+**3. Wendell Carter Jr. — "I think we did a good job of taking away their hot shooters" — Wendell Carter Jr. on defensive focus against Detroit's shooters** [01:49](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=109s)
+
+Wendell Carter Jr.: "I think we did a good job of taking away their hot shooters, getting them off the three-point line. I think they shot almost 50% from three. I think other than that, I think we had some stall-outs on the offensive end. We gave ourselves a chance somewhat late, parts of the fourth, you know, we got it to single digits, but we just didn't withstand it."
+
+[https://www.youtube.com/watch?v=aEzDRSoCRQI&t=109s](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=109s)
+
+<small>[Clip it](presserclips://clip?v=aEzDRSoCRQI&t=109&q=3) · [Send to Slack](presserclips://clip?v=aEzDRSoCRQI&t=109&q=3&slack=1)</small>
+
+**4. Wendell Carter Jr. — "especially going against a team like this, you got to come with some physicality" — Wendell Carter Jr. on the importance of team physicality** [02:23](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=143s)
+
+Wendell Carter Jr.: "Good. Good. I think especially going against a team like this, you got to come with some physicality, or it was going to be a whole different type of game. So I think in terms of being physical and touching the guys, I think we did a really good job of that throughout the night."
+
+[https://www.youtube.com/watch?v=aEzDRSoCRQI&t=143s](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=143s)
+
+<small>[Clip it](presserclips://clip?v=aEzDRSoCRQI&t=143&q=4) · [Send to Slack](presserclips://clip?v=aEzDRSoCRQI&t=143&q=4&slack=1)</small>
+
+**5. Wendell Carter Jr. — "he's also fitting into our system too while doing that, which is hard to do" — Wendell Carter Jr. on Kevin Porter Jr.'s impact and fit** [03:48](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=228s)
+
+Wendell Carter Jr.: "Man, I've always loved his game since he first got in the league. I've always been a fan of his game and you know, he's very free-spirited. He plays his game the way he plays it and you know, he's also fitting into our system too while doing that, which is hard to do. And you know, he's one of those guys, instant offense, a lot of intensity, a lot of attention to detail, very high IQ player, very crafty. So he's one of those guys you love to have on your team for sure."
+
+[https://www.youtube.com/watch?v=aEzDRSoCRQI&t=228s](https://www.youtube.com/watch?v=aEzDRSoCRQI&t=228s)
+
+<small>[Clip it](presserclips://clip?v=aEzDRSoCRQI&t=228&q=5) · [Send to Slack](presserclips://clip?v=aEzDRSoCRQI&t=228&q=5&slack=1)</small>
 
 ---
 
