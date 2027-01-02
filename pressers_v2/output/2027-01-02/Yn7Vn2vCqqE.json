@@ -1,0 +1,151 @@
+{
+  "video_title": "Collin Murray-Boyles | Post Game vs Clippers | January 01, 2027",
+  "speakers_seen": [
+    "Collin Murray-Boyles"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "00:25",
+      "summary_phrase": "Collin Murray-Boyles on his defensive aggression and active hands",
+      "names_mentioned": [],
+      "excerpt": "Just be aggressive, active hands. That's about it.",
+      "quote": "There is no secret. Y'all really saw what I was doing. It's not like I was doing some tricks or something like that to get steals. Just be aggressive, active hands. That's about it.",
+      "text_blocks": [],
+      "start_seconds": 25,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Collin Murray-Boyles on his defensive approach: There is no secret. It is not like I was doing some tricks or something like that to get steals. Just be aggressive, active hands. That is about it.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Collin Murray-Boyles explains his defensive approach and how he generates steals during his post-game media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "01:09",
+      "summary_phrase": "Collin Murray-Boyles on team support and building confidence",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "My teammates just telling me that that's fine. And they've been giving me a lot of confidence.",
+      "quote": "Just playing through mistakes. I make a lot of mistakes and my teammates just telling me that that's fine. And they've been giving me a lot of confidence, I feel like. Scottie has been doing a really good job of communicating. He's been in my ear since he's been out, just telling me to keep going, keep being aggressive.",
+      "text_blocks": [],
+      "start_seconds": 69,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Collin Murray-Boyles credits Scottie Barnes for keeping him confident while playing through mistakes: He has been in my ear since he has been out, just telling me to keep going, keep being aggressive.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Collin Murray-Boyles discusses how his teammates and Scottie Barnes provide him with confidence while he plays through mistakes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "02:47",
+      "summary_phrase": "Collin Murray-Boyles on his offensive development and spacing",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Kawhi Leonard"
+      ],
+      "excerpt": "Me developing an offensive game, being able to get to the rim, being able to space out.",
+      "quote": "Definitely, definitely being able to relieve pressure off of them. I think me developing an offensive game, being able to get to the rim, being able to space out on the three-point line, me playing more as a wing, especially when it's me, Scottie, and Kawhi, being able to be viable and user-friendly in that lineup. Just creating habits. Coach has been putting in a lot of work with me, creating this regimen that we have going on, me being better on-ball and off-ball, me holding my spots. It's just a lot of work going into it, but I think when Scottie comes back, me being viable on that side and relieving pressure off of him and Kawhi when he comes back is going to be very crucial.",
+      "text_blocks": [],
+      "start_seconds": 167,
+      "end_seconds": 216,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Collin Murray-Boyles on his role alongside Scottie Barnes and Kawhi Leonard: Me being viable on that side and relieving pressure off of him and Kawhi when he comes back is going to be very crucial.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Collin Murray-Boyles discusses his offensive development and his role alongside Scottie Barnes and Kawhi Leonard.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "03:49",
+      "summary_phrase": "Collin Murray-Boyles on learning from Kawhi Leonard",
+      "names_mentioned": [
+        "Kawhi Leonard"
+      ],
+      "excerpt": "He's really knowledgeable of the game. He's kind of doing what Kawhi was doing.",
+      "quote": "He's like one of those guys, obviously y'all don't think he is a talker, nobody would see it on the outside, but very vocal. He's really knowledgeable of the game. He's kind of doing what Kawhi was doing, just being vocal, seeing stuff that I wouldn't normally see. He'll be pointing it out and he will always be pushing me to get better.",
+      "text_blocks": [],
+      "start_seconds": 229,
+      "end_seconds": 253,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Collin Murray-Boyles says Kawhi Leonard is much more vocal than people realize: He is like one of those guys, obviously yall do not think he is a talker, nobody would see it on the outside, but very vocal.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kawhi Leonard"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Collin Murray-Boyles describes how Kawhi Leonard mentors him and provides vocal leadership during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "Yn7Vn2vCqqE",
+  "url": "https://www.youtube.com/watch?v=Yn7Vn2vCqqE",
+  "channel_team": "Toronto Raptors",
+  "published": "2027-01-02T04:12:40Z",
+  "duration_seconds": 281,
+  "processed_at": "2027-01-02T04:26:42Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,238 @@
+{
+  "video_title": "Darko Rajakovic | Post Game vs Clippers | January 1, 2027",
+  "speakers_seen": [
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:11",
+      "summary_phrase": "Darko Rajakovic on the defensive aggression of his big men",
+      "names_mentioned": [],
+      "excerpt": "Modern era basketball is being played through big men that's a lot of playing outside",
+      "quote": "Aggressiveness on the ball. Modern era basketball is being played through big men that's a lot of playing outside, outside the three-point line, and that's where he has advantage. He can pressure their bigs and have really good hands and make them put the ball on the floor. But also he's using aggressiveness around the rim. He's going to block some shots, definitely, but around the rim he's elite with his hands and getting some deflections there.",
+      "verbatim_original_language": "",
+      "start_seconds": 11,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on his big men playing with aggressiveness on the ball and using their hands to force turnovers and deflections against opposing bigs.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the defensive aggressiveness of his big men against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:44",
+      "summary_phrase": "How defensive steals fuel the team's transition offense",
+      "names_mentioned": [],
+      "excerpt": "When we get the steals it really helps with the running with transition",
+      "quote": "When we get the steals it really helps with the running with transition. The whole team is ready to get out. It's creating a number advantage on the other side.",
+      "verbatim_original_language": "",
+      "start_seconds": 44,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Darko Rajakovic says the Raptors transition offense is fueled by defensive steals that create a numbers advantage on the other end.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic explains how defensive steals contribute to the team's transition offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:00",
+      "summary_phrase": "The team's offensive ball movement and trust in passing",
+      "names_mentioned": [],
+      "excerpt": "We kept trusting the pass, trusting next man open up even when we were missing shots",
+      "quote": "The whole team is doing a good job of moving the ball. We had 33 assists tonight, 20 assists in the first half. We kept trusting the pass, trusting next man open up even when we were missing shots, we kept trusting the pass.",
+      "verbatim_original_language": "",
+      "start_seconds": 60,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic credits the team for trusting the pass and moving the ball well after recording 33 assists against the Clippers.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic praises the team's ball movement and commitment to passing during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:24",
+      "summary_phrase": "Focusing on process and daily improvement for the team",
+      "names_mentioned": [],
+      "excerpt": "More than ever we're going to be focused on process and daily improvements",
+      "quote": "Our team has a lot of life, our team has a lot of competitiveness whole year. Nothing is changing with us outside of outcome of some of those games and more than ever we're going to be focused on process and daily improvements.",
+      "verbatim_original_language": "",
+      "start_seconds": 84,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Darko Rajakovic says the team remains focused on the process and daily improvements regardless of the outcome of individual games.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic emphasizes the team's commitment to the process and daily improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:53",
+      "summary_phrase": "The chemistry and development of Scottie Barnes and Immanuel Quickley",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Immanuel Quickley"
+      ],
+      "excerpt": "He's really really improving as a point guard as a floor general for us",
+      "quote": "Both are high IQ basketball players. Both of them, they understand how they can help each other. Immanuel Quickley is trying to help Scottie Barnes to get open shots and Scottie when he's going downhill, he's making great passes, he's making lobs, he's making pocket passes. He's really really improving as a point guard as a floor general for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 113,
+      "end_seconds": 136,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Darko Rajakovic praises Scottie Barnes for his growth as a floor general, noting that he is really improving as a point guard.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic discusses the chemistry and development of Scottie Barnes and Immanuel Quickley.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:21",
+      "summary_phrase": "Scottie Barnes' defensive impact and rebounding performance",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "He's going to show up and try to help the team where the team needs it most",
+      "quote": "I thought that he played a great game. I thought that defensively he did a great job for a big part of the game staying in front of the ball, knowing coverages is being locked in. He got great wide open looks and his 14 rebounds just shows that he's going to show up and try to help the team where the team needs it most and tonight we really needed to rebound the ball well against that team that had a lot of size advantage.",
+      "verbatim_original_language": "",
+      "start_seconds": 141,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic highlights Scottie Barnes performance against the Clippers, noting his elite defense and 14 rebounds to help combat the size advantage.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic evaluates Scottie Barnes' defensive performance and rebounding against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:54",
+      "summary_phrase": "The defensive potential of pairing Scottie Barnes and Immanuel Quickley",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Immanuel Quickley"
+      ],
+      "excerpt": "I want to see those two guys competing who's going to be better defensively",
+      "quote": "They complement each other great. Both of them super competitive. Scottie Barnes, his defense is elite, Immanuel Quickley defense is elite and what I want to see is I want to see those two guys competing who's going to be better defensively.",
+      "verbatim_original_language": "",
+      "start_seconds": 174,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Darko Rajakovic wants to see Scottie Barnes and Immanuel Quickley compete to see who can be the better defender, calling both of their defensive efforts elite.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic discusses the defensive potential and competitiveness of Scottie Barnes and Immanuel Quickley.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "dGooIC1vh-4",
+  "url": "https://www.youtube.com/watch?v=dGooIC1vh-4",
+  "channel_team": "Toronto Raptors",
+  "published": "2027-01-02T04:01:45Z",
+  "duration_seconds": 194,
+  "processed_at": "2027-01-02T04:26:54Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false
+}

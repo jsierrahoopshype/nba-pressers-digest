@@ -1,0 +1,198 @@
+{
+  "video_title": "Kel'el Ware Postgame Media Availability | 1.1.27",
+  "speakers_seen": [
+    "Kel'el Ware"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kel'el Ware",
+      "timestamp": "00:20",
+      "summary_phrase": "Kel'el Ware on defending Myles Turner's pump fakes",
+      "names_mentioned": [
+        "Myles Turner"
+      ],
+      "excerpt": "He likes to shoot middies. He likes to really just get to the line.",
+      "quote": "He likes to shoot middies. He likes to really just get to the line. I feel like in the first half I didn't really do a good job. I think he got me on two of them. I should have just stayed down and contested it late after he shot it, but I'm a shot blocker so I'm trying to go after it. But yeah, I got to stay on my feet more.",
+      "text_blocks": [],
+      "start_seconds": 20,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kel'el Ware on defending Myles Turner's pump fakes: I am a shot blocker so I am trying to go after it, but I have to stay on my feet more.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Myles Turner"
+        ],
+        "teams": [
+          "MIL",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware discusses his defensive performance against Myles Turner during his postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kel'el Ware",
+      "timestamp": "01:00",
+      "summary_phrase": "Kel'el Ware on team offensive rebounding and spacing",
+      "names_mentioned": [],
+      "excerpt": "figuring out ways to tag up and then also maneuver around the defense",
+      "quote": "It's something we're always talking about, just figuring out ways to tag up and then also maneuver around the defense so I can get the extra possessions, or you can get it and go up, get a foul maybe, and an and-one, or just get the bucket. We've been talking about it, so each game is getting better and better.",
+      "text_blocks": [],
+      "start_seconds": 60,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kel'el Ware says the Bucks are focusing on better spacing and maneuvering around the defense to create extra possessions and second chance opportunities.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware talks about the team's offensive rebounding and spacing improvements during his postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kel'el Ware",
+      "timestamp": "01:22",
+      "summary_phrase": "Kel'el Ware on defensive improvements and taking the first bump",
+      "names_mentioned": [],
+      "excerpt": "taking the first bumps to them before they get farther down",
+      "quote": "Just staying more front, taking the first bumps to them before they get farther down, and then everybody doing the foul-baiting thing and now they're going to the line. So just taking more initiative with that, getting the first bump.",
+      "text_blocks": [],
+      "start_seconds": 82,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kel'el Ware on defensive adjustments: We need to take the first bump to them before they get further down and stop the foul baiting.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware explains his defensive adjustments regarding physical play and foul avoidance after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kel'el Ware",
+      "timestamp": "01:47",
+      "summary_phrase": "Kel'el Ware on the team's growth and learning process",
+      "names_mentioned": [],
+      "excerpt": "it takes a while in the league for everything to start slowing down",
+      "quote": "They're studying the game, studying the minutes, figuring out how to come back better each game. It takes a while in the league for everything to start slowing down, and once everything starts slowing down for you, it'll be better.",
+      "text_blocks": [],
+      "start_seconds": 107,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kel'el Ware on the learning curve for young players: It takes a while in the league for everything to start slowing down, and once it does, it will be better.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware reflects on the team's learning process and the adjustment to the speed of the NBA game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kel'el Ware",
+      "timestamp": "02:36",
+      "summary_phrase": "Kel'el Ware on managing injuries and young team depth",
+      "names_mentioned": [],
+      "excerpt": "we know we're a young group, so especially the young guys with other people being injured",
+      "quote": "We know we're a young group, so especially the young guys with other people being injured, they're getting more of an opportunity to go out there, so just making the most of their opportunities. We're just waiting for the injured guys to come back so they can help us even more, but even with them being out, we can still play together, still play with effort, and still come together.",
+      "text_blocks": [],
+      "start_seconds": 156,
+      "end_seconds": 183,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kel'el Ware on the Bucks dealing with injuries: We are a young group and guys are making the most of their opportunities while we wait for the injured players to return.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Kel'el Ware discusses how the team is managing current injuries and providing opportunities for younger players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kel'el Ware",
+      "timestamp": "03:58",
+      "summary_phrase": "Kel'el Ware on coaching staff support during shooting slumps",
+      "names_mentioned": [],
+      "excerpt": "they're telling us to keep shooting, it'll come, find your flow",
+      "quote": "They've been important, telling us to even if we're missing shots, we work out every day. They see us, they work us out, they see it, they make those shots. So us missing those shots is not like a down to any of us. They're telling us to keep shooting, it'll come, find your flow, so just keep working.",
+      "text_blocks": [],
+      "start_seconds": 238,
+      "end_seconds": 261,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kel'el Ware says the coaching staff is encouraging the team to keep shooting through slumps because they see the work being put in every day.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kel'el Ware describes how the coaching staff is supporting the players through recent shooting struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "RvSQXme5nK4",
+  "url": "https://www.youtube.com/watch?v=RvSQXme5nK4",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2027-01-02T04:14:53Z",
+  "duration_seconds": 267,
+  "processed_at": "2027-01-02T04:26:46Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false
+}
