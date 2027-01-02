@@ -1,0 +1,141 @@
+{
+  "video_title": "Ja'Kobi Gillespie on Getting More Comfortable After His First Career Start in the NBA",
+  "speakers_seen": [
+    "Ja'Kobi Gillespie"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ja'Kobi Gillespie",
+      "timestamp": "00:06",
+      "summary_phrase": "Ja'Kobi Gillespie on learning about his first career start",
+      "names_mentioned": [],
+      "excerpt": "They told me an hour and a half before the game. We were watching film and the matchup.",
+      "quote": "They told me an hour and a half before the game. We were watching film and the matchup, so they told me then.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 15,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "JaKobi Gillespie says he found out he was making his first career start just an hour and a half before tipoff.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Ja'Kobi Gillespie explains when he was notified about his first career NBA start.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ja'Kobi Gillespie",
+      "timestamp": "00:42",
+      "summary_phrase": "Gillespie on the Spurs' team-wide commitment to winning",
+      "names_mentioned": [
+        "Steph",
+        "Julian"
+      ],
+      "excerpt": "Everyone stepping up and a team win tonight on the road on the back-to-back.",
+      "quote": "I think that speaks on the program we have, the organization we have, and how we like to play every night. Honestly, just relying on the habits we built in training camp, just trying to keep going. We're going to compete every night no matter who's playing. We had some pretty big pieces out tonight with Steph and Julian, but everyone stepping up and a team win tonight on the road on the back-to-back speaks on how important that is.",
+      "text_blocks": [],
+      "start_seconds": 42,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JaKobi Gillespie credits the Spurs organization and training camp habits for the team's ability to compete and win even when key players like Steph and Julian are sidelined.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Castle",
+          "Julian Champagnie"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Ja'Kobi Gillespie discusses the team's competitive mindset despite the absence of teammates Stephen Castle and Julian Champagnie.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ja'Kobi Gillespie",
+      "timestamp": "01:07",
+      "summary_phrase": "Gillespie on his growing comfort level with consistent playing time",
+      "names_mentioned": [],
+      "excerpt": "I feel like I'm getting more comfortable every game.",
+      "quote": "I feel like I'm getting more comfortable every game. Just trying to keep playing hard, just doing what I do, not trying to overthink it. Just playing hard for real.",
+      "text_blocks": [],
+      "start_seconds": 67,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "JaKobi Gillespie on his development with the Spurs: I feel like I am getting more comfortable every game. Just trying to keep playing hard and not overthink it.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Ja'Kobi Gillespie reflects on his increasing comfort level during his recent playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ja'Kobi Gillespie",
+      "timestamp": "01:36",
+      "summary_phrase": "Gillespie on the importance of depth for the Spurs",
+      "names_mentioned": [],
+      "excerpt": "Take advantage of all the opportunities we have right now.",
+      "quote": "We might not get more opportunities, so just trying to take advantage of them when they're there. Coach said it before the game, just take advantage of all the opportunities we have right now. It's super important.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 110,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "JaKobi Gillespie says the Spurs are focused on taking advantage of every opportunity they get while they are on the floor.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Ja'Kobi Gillespie discusses the importance of maximizing playing opportunities as emphasized by his coach.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "aP3E87cqs4w",
+  "url": "https://www.youtube.com/watch?v=aP3E87cqs4w",
+  "channel_team": "San Antonio Spurs",
+  "published": "2027-01-02T01:50:25Z",
+  "duration_seconds": 139,
+  "processed_at": "2027-01-02T02:16:24Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false
+}

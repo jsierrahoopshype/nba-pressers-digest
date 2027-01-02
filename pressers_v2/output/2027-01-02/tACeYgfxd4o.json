@@ -1,0 +1,238 @@
+{
+  "video_title": "Dylan Harper On Spurs Putting Depth on Display During Win Streak",
+  "speakers_seen": [
+    "Dylan Harper"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dylan Harper",
+      "timestamp": "00:12",
+      "summary_phrase": "Dylan Harper on the impact of recent starters for the Spurs",
+      "names_mentioned": [
+        "Carter",
+        "Jakob"
+      ],
+      "excerpt": "Obviously Jakob has been playing better game by game, no matter if it's scoring points on the defensive side",
+      "quote": "It's been great. Obviously Jakob has been playing better game by game, no matter if it's scoring points on the defensive side, him doing his job, the whole nine. He's really been impacting the game for us and he deserved every minute he got tonight. Obviously, Carter and a bunch of other guys stepped up big for us during this stretch and that's what you need in an 82-game season. We're just happy and blessed enough that we got so many good people on the team.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dylan Harper credits the Spurs depth for their recent success noting that guys like Jakob and Carter stepping up is exactly what is needed to survive an 82 game season.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jakob Poeltl",
+          "Carter"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dylan Harper discusses the contributions of his teammates during the recent winning streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dylan Harper",
+      "timestamp": "00:46",
+      "summary_phrase": "Dylan Harper on the team's high confidence level",
+      "names_mentioned": [],
+      "excerpt": "I feel like when we're all focused and dialed in, we're the best one through 17.",
+      "quote": "It's very high. The preparation and the work you all put in is night and day. Regardless if it's an off day or game day, I feel like when we're all focused and dialed in, we're the best one through 17.",
+      "text_blocks": [],
+      "start_seconds": 46,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dylan Harper says the confidence level in the Spurs locker room is very high adding that when the team is focused and dialed in they feel like they are the best one through 17.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper describes the team's confidence level and their preparation process.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dylan Harper",
+      "timestamp": "01:05",
+      "summary_phrase": "Dylan Harper on the growth and potential of AJ",
+      "names_mentioned": [
+        "AJ"
+      ],
+      "excerpt": "I've known him since I was in eighth grade, so just to see his growth",
+      "quote": "He looked like a number one pick. Obviously, I grew up with him. I've known him since I was in eighth grade, so just to see his growth and just to see everything he's coming into has been great. Best of luck to him during the season and every time he steps on the court, he should have that same mentality he had tonight.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Dylan Harper on AJ after his big performance: He looked like a number one pick. Harper has known him since eighth grade and says it has been great to see his growth.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "AJ"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper reflects on the growth and performance of his long-time acquaintance AJ.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dylan Harper",
+      "timestamp": "01:30",
+      "summary_phrase": "Dylan Harper on prioritizing team flow over personal stats",
+      "names_mentioned": [],
+      "excerpt": "I'd rather my triple-double come in the flow of the game.",
+      "quote": "I'd rather my triple-double come in the flow of the game. I probably could have fought to stay back in the game, but I feel like I didn't want to get my triple-double like that. I kind of want to be in the flow of the game and the biggest thing for me was just bouncing back and getting a win.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Dylan Harper explains why he did not chase a triple double: I would rather my triple double come in the flow of the game. I did not want to get it like that.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper explains why he prioritized the team win over chasing a triple-double.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dylan Harper",
+      "timestamp": "02:35",
+      "summary_phrase": "Dylan Harper on missing the energy of Kelden and Dieran",
+      "names_mentioned": [
+        "Kelden",
+        "Dieran",
+        "Foch"
+      ],
+      "excerpt": "Kelden is the loudest guy in the room. If I was sitting here doing an interview, you'd probably hear his music.",
+      "quote": "Definitely Kelden. He's the loudest guy in the room. If I was sitting here doing an interview, you'd probably hear his music and him just yelling. So we definitely miss that energy and vibe and we try to match it, but you kind of can't match that energy. And then with Foch, just his veteran presence on the court and off the court, he understands the NBA. He's been through the NBA, so for me personally, he's been someone who's guided me and helped me get to where I am now.",
+      "text_blocks": [],
+      "start_seconds": 155,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 8,
+      "social_post": "Dylan Harper says the Spurs miss the energy of Kelden: He is the loudest guy in the room. If I was sitting here doing an interview you would probably hear his music and him just yelling.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kelden",
+          "Foch"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dylan Harper discusses the impact of missing the energy and veteran presence of teammates Kelden and Foch.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dylan Harper",
+      "timestamp": "03:42",
+      "summary_phrase": "Dylan Harper on the team's post-cup mentality",
+      "names_mentioned": [],
+      "excerpt": "Experience is the teacher and last year taught us that after the cup",
+      "quote": "Experience is the teacher and last year taught us that after the cup, we were 500 even and the big emphasis was, we're fortunate enough to go to the cup, but we still got a lot more games left. So how do we come out strong and keep throwing the first punch? And I think, like you just said, 11 out of 12, we just keep doing it over and over again.",
+      "text_blocks": [],
+      "start_seconds": 222,
+      "end_seconds": 250,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dylan Harper on the Spurs post cup mentality: Experience is the teacher. The big emphasis was that we are fortunate to go to the cup but we still have a lot more games left.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper discusses the team's mindset following the In-Season Tournament.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dylan Harper",
+      "timestamp": "04:30",
+      "summary_phrase": "Dylan Harper on the importance of consistent habits",
+      "names_mentioned": [],
+      "excerpt": "The biggest thing that I went through last year was just showing up for work every day.",
+      "quote": "The biggest thing that I went through last year was just showing up for work every day. He obviously loves basketball, you can tell, but there gets a point of time where you kind of hit January, February, and you play double the amount of college games you played in the same timeline or even shorter. So the biggest thing is just showing up and having a consistent habit and routine.",
+      "text_blocks": [],
+      "start_seconds": 270,
+      "end_seconds": 297,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dylan Harper reflects on his growth: The biggest thing I went through last year was just showing up for work every day. The biggest thing is just showing up and having a consistent habit and routine.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper explains the importance of maintaining consistent habits throughout the long NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "tACeYgfxd4o",
+  "url": "https://www.youtube.com/watch?v=tACeYgfxd4o",
+  "channel_team": "San Antonio Spurs",
+  "published": "2027-01-02T02:08:59Z",
+  "duration_seconds": 323,
+  "processed_at": "2027-01-02T02:16:29Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false
+}

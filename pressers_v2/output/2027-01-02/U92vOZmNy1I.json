@@ -1,0 +1,215 @@
+{
+  "video_title": "Mitch Johnson on Ja'Kobi Gillespie's Impact in His First NBA Career Start",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:18",
+      "summary_phrase": "Mitch Johnson on Ja'Kobi Gillespie's first career start",
+      "names_mentioned": [
+        "Ja'Kobi Gillespie"
+      ],
+      "excerpt": "He's handled a lot of things pretty appropriately like he's right where he's supposed to be.",
+      "quote": "He's handled a lot of things pretty appropriately like he's right where he's supposed to be. But happy for him again, it can't be understated starting an NBA game like that and it wasn't like he had a whole bunch of time to prepare for it. So he's a mature kid, he's a tough kid, and he was one of those guys obviously with the uptick in opportunity took the most advantage of it.",
+      "text_blocks": [],
+      "start_seconds": 18,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mitch Johnson praised Ja'Kobi Gillespie for his first career start, noting he is a mature and tough kid who took advantage of his opportunity despite having little time to prepare.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ja'Kobi Gillespie"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Spurs coach Mitch Johnson discusses Ja'Kobi Gillespie's performance in his first career NBA start.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:48",
+      "summary_phrase": "Mitch Johnson on Jordan's hustle and contribution",
+      "names_mentioned": [
+        "Jordan"
+      ],
+      "excerpt": "One of those nights where Jordan's numbers may not be very big but had a lot of hustle.",
+      "quote": "One of those nights where Jordan's numbers may not be very big but had a lot of hustle plays and stepped up tonight. Yeah, and I think he's done that quite a bit this season. His court awareness shows, his toughness shows, his ability to make plays and I think the more that we make plays, whether that's defensively where it allows the four other guys to be connected and the ball to keep finding someone else or make plays on offense, which doesn't necessarily mean you're making the final play of the possession.",
+      "text_blocks": [],
+      "start_seconds": 48,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson highlighted the hustle plays from Jordan, noting that his impact goes beyond the box score and his court awareness helps keep the team connected on both ends.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jordan"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson praises Jordan for his hustle and contributions during the game despite his low statistical output.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:30",
+      "summary_phrase": "Mitch Johnson on the importance of player development during the season",
+      "names_mentioned": [],
+      "excerpt": "It's a long season, everybody's got to be ready and I think it's just nice at times.",
+      "quote": "It's a long season, everybody's got to be ready and I think it's just nice at times. You want it to go well, but you talk to a lot of guys about opportunities, especially the guys that aren't getting them. Can't play everybody on the roster, so there's a lot of time and work that's gone into opportunities for these guys from the players and the staff all around. And so when they get the opportunity to make the most of it, it's just a nice nod to the program as a whole in my opinion.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson discussed the importance of player development, calling it a nice nod to the program when players who aren't getting consistent minutes step up and make the most of their opportunities.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on the importance of player development and readiness for roster players throughout the long season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:16",
+      "summary_phrase": "Mitch Johnson on Victor Wembanyama's 25-point streak",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "Dylan"
+      ],
+      "excerpt": "I would say the stomach is queasy and the leash is short.",
+      "quote": "I would say the stomach is queasy and the leash is short, but I understand all those things are important. Dylan almost had a triple-double and what not, but I appreciate that they also understand that there's greater goals and things that we have our eyes set on, but heck of a game by both of them.",
+      "text_blocks": [],
+      "start_seconds": 136,
+      "end_seconds": 158,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Mitch Johnson on the team's performance: I would say the stomach is queasy and the leash is short, but I appreciate that they understand there are greater goals that we have our eyes set on.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama",
+          "Dylan Harper"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson comments on the team's performance and the contributions of Victor Wembanyama and Dylan Harper.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:12",
+      "summary_phrase": "Mitch Johnson on AJ Johnson's potential and growth",
+      "names_mentioned": [
+        "AJ Johnson"
+      ],
+      "excerpt": "He's big, skilled, can score at all three levels.",
+      "quote": "He's big, skilled, can score at all three levels. I think guys like that, just continue to give them time. You want them to take on the world because they're probably capable of it, but he's a young player. Everything that I've heard has a great head on his shoulders and a bright future ahead.",
+      "text_blocks": [],
+      "start_seconds": 192,
+      "end_seconds": 213,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on AJ Johnson: He is big, skilled, and can score at all three levels. You want him to take on the world because he is capable of it, but he is a young player with a bright future ahead.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "AJ Johnson"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the potential and development of young player AJ Johnson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:30",
+      "summary_phrase": "Mitch Johnson on Dylan Harper's maturity and decision-making",
+      "names_mentioned": [
+        "Dylan Harper",
+        "De'Aaron Fox",
+        "Steph Castle"
+      ],
+      "excerpt": "I think a lot of maturity. I think there'd be times where since he's been here, the talent's been there.",
+      "quote": "I think a lot of maturity. I think there'd be times where since he's been here, the talent's been there. But when you say De'Aaron Fox and Steph Castle's not going to be on the court and someone's got to have the basketball in their hands and kind of, you know, lead the decision-making, I thought he did a great job of that was very sound with that and I think that's an example of his maturity.",
+      "text_blocks": [],
+      "start_seconds": 210,
+      "end_seconds": 240,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson praised Dylan Harper for his maturity and decision-making, noting that he did a great job leading the offense when the team needed someone to step up.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan Harper",
+          "De'Aaron Fox",
+          "Stephon Castle"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson praises Dylan Harper's maturity and decision-making while filling in for teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "U92vOZmNy1I",
+  "url": "https://www.youtube.com/watch?v=U92vOZmNy1I",
+  "channel_team": "San Antonio Spurs",
+  "published": "2027-01-02T01:24:53Z",
+  "duration_seconds": 242,
+  "processed_at": "2027-01-02T02:16:27Z",
+  "run_id": "2027-01-02-overnight",
+  "is_one_off": false
+}
