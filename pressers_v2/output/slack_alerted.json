@@ -73,6 +73,12 @@
    "run_id": "2026-12-28-overnight",
    "slot_date": "2026-12-28"
   },
+  "1jmGxV38u5Y": {
+   "at": "2027-01-02T14:17:31Z",
+   "quote": "just get back up and go to work tomorrow and see what happens at the gym tomorrow watch film figure it out figure out individually how you can be better nobody going to feel sorry for us we just got t",
+   "run_id": "2027-01-02T1416Z-14utc",
+   "slot_date": "2027-01-02"
+  },
   "1vQUH3OsyeE": {
    "at": "2026-12-29T09:20:19Z",
    "quote": "it s not my first time in foul trouble you know i m learning how to play maintaining the aggressiveness learning how to be better a couple of them are unfortunate but you can t be mad at it or you can",
@@ -975,6 +981,12 @@
    "run_id": "2026-12-26-overnight",
    "slot_date": "2026-12-26"
   },
+  "MnSlS4Se3Zg": {
+   "at": "2027-01-02T14:17:31Z",
+   "quote": "i think they made one last attempt to try to get steph curry close to a championship or even win a championship if ad comes and plays lights out the rookie the way he is playing good steph curry is pl",
+   "run_id": "2027-01-02T1416Z-14utc",
+   "slot_date": "2027-01-02"
+  },
   "NIyHTWbiNA4": {
    "at": "2026-12-27T20:19:12Z",
    "quote": "i thought we did a great job defensively especially in that fourth quarter i thought we got stops when needed so many different lineups that we are playing at this point new lineups tonight that we ha",
@@ -1630,6 +1642,12 @@
    "at": "2027-01-02T09:06:30Z",
    "quote": "aggressiveness on the ball modern era basketball is being played through big men that s a lot of playing outside outside the three point line and that s where he has advantage you know where he can pr",
    "run_id": "2027-01-02-overnight",
+   "slot_date": "2027-01-02"
+  },
+  "dPr9IDSSJ6o": {
+   "at": "2027-01-02T14:17:31Z",
+   "quote": "i am at chase center where anthony davis was just introduced as a golden state warrior because things are weird they are just going to stay weird forever with this basketball team in the spirit of wei",
+   "run_id": "2027-01-02T1416Z-14utc",
    "slot_date": "2027-01-02"
   },
   "dWeZsms7Vss": {
@@ -2632,51 +2650,5 @@
    "slot_date": "2027-01-01"
   }
  },
- "pending": {
-  "1jmGxV38u5Y": {
-   "channel": "Chaz NBA",
-   "clip_count": 4,
-   "content_type": "oneoff",
-   "date": "2027-01-02",
-   "is_one_off": true,
-   "queued_at": "2027-01-02T14:17:31Z",
-   "run_id": "2027-01-02T1416Z-14utc",
-   "run_slot": "14utc",
-   "slot_date": "2027-01-02",
-   "speaker": "Kevin Durant",
-   "title": "Kevin Durant suggests Rockets go on Twitter to avoid 5 game losing streak 😭",
-   "top_quote": "Just get back up and go to work tomorrow and see what happens at the gym tomorrow. Watch film, figure it out, figure out individually how you can be better. Nobody going to feel sorry for us. We just got to go out there and get a win.",
-   "video_id": "1jmGxV38u5Y"
-  },
-  "MnSlS4Se3Zg": {
-   "channel": "The Pivot Podcast Clips",
-   "clip_count": 7,
-   "content_type": "oneoff",
-   "date": "2027-01-01",
-   "is_one_off": true,
-   "queued_at": "2027-01-02T14:17:31Z",
-   "run_id": "2027-01-02T1416Z-14utc",
-   "run_slot": "14utc",
-   "slot_date": "2027-01-02",
-   "speaker": "Shaquille O'Neal",
-   "title": "Shaq On The AD Trade, The Snowtime Lakers, Wemby, And Jokic",
-   "top_quote": "I think they made one last attempt to try to get Steph Curry close to a championship or even win a championship. If AD comes and plays lights out, the rookie, the way he is playing good, Steph Curry is playing lights out, the role players are playing under the system, they have a legitimate shot.",
-   "video_id": "MnSlS4Se3Zg"
-  },
-  "dPr9IDSSJ6o": {
-   "channel": "Dieter Kurtenbach",
-   "clip_count": 5,
-   "content_type": "oneoff",
-   "date": "2027-01-01",
-   "is_one_off": true,
-   "queued_at": "2027-01-02T14:17:31Z",
-   "run_id": "2027-01-02T1416Z-14utc",
-   "run_slot": "14utc",
-   "slot_date": "2027-01-02",
-   "speaker": "",
-   "title": "Mike Dunleavy Empties the Clip on Kristaps Porzingis",
-   "top_quote": "I am at Chase Center where Anthony Davis was just introduced as a Golden State Warrior because things are weird. They are just going to stay weird forever with this basketball team. In the spirit of weirdness, Mike Dunleavy Jr. decided to get in a shot or two. He has been known to take a shot or two, former NBA player, knocked down a couple in his day. This might have been the biggest shot that he has ever taken. Landing Anthony Davis in a trade, that's a big shot. Getting Jimmy Butler, he has made some moves before, but he really did save the flourish for the end here.",
-   "video_id": "dPr9IDSSJ6o"
-  }
- }
+ "pending": {}
 }
