@@ -15,14 +15,14 @@
         "Trae Young"
       ],
       "excerpt": "They're putting a small guy on him and cross-matching and that, credit to his shooting, probably helps",
-      "quote": "They're putting a small guy on him and cross-matching and that, credit to his shooting, probably helps take away some of that. We've worked on it, but we've got more work to do to be able to generate opportunities for him to find the pocket and catch in the paint. I thought he did a pretty good job of that, we didn't find him enough because we just got to work on it more and get better at it, so we'll look at that.",
+      "quote": "They're putting a small guy on him and cross-matching and that, credit to his shooting, probably helps take away some of that. We've worked on it, but we've got more work to do to be able to generate opportunities for him to find the pocket and catch in the paint. I thought he did a pretty good job of that. We didn't find him enough because we just got to work on it more and get better at it. So we'll look at that and figure out how we're going to change that.",
       "text_blocks": [],
       "start_seconds": 72,
-      "end_seconds": 104,
+      "end_seconds": 108,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Coach Adam Caporn says the team is still working on finding ways to get Trae Young the ball in the paint against cross-matching defenses.",
+      "social_post": "Coach Adam Caporn says the Wizards need to work on generating better opportunities for their players to find the pocket and catch in the paint against cross-matching defenses.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "coach",
@@ -33,7 +33,7 @@
           "WAS"
         ],
         "topics": [],
-        "context": "Coach Adam Caporn discusses the offensive challenges of cross-matching against Trae Young during a media availability session.",
+        "context": "Coach Adam Caporn discusses the team's offensive challenges when opponents use cross-matching strategies against Trae Young.",
         "best": false,
         "prompt": "47544341"
       }
@@ -46,15 +46,15 @@
       "names_mentioned": [
         "Victor Wembanyama"
       ],
-      "excerpt": "What they're putting a small on him and Victor Wembanyama is standing in the paint, it's hard",
-      "quote": "What they're putting a small on him and Victor Wembanyama is standing in the paint, it's hard. It's hard for him to pop and shoot threes because they just got a small and they're switching, so we've got to find solutions to that and help him.",
+      "excerpt": "When they're putting a small on him and Victor Wembanyama is standing in the paint, it's hard.",
+      "quote": "When they're putting a small on him and Victor Wembanyama is standing in the paint, it's hard because it's hard for him to pop and shoot threes as they've just got a small and they're switching. So we've got to find solutions to that and help him.",
       "text_blocks": [],
       "start_seconds": 100,
       "end_seconds": 118,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Adam Caporn admits it is difficult to generate offense for Victor Wembanyama when opponents use small defenders to switch and crowd the paint.",
+      "social_post": "Adam Caporn discusses the tactical challenge of playing against Victor Wembanyama when opponents switch small defenders onto the Wizards players.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "coach",
@@ -62,11 +62,10 @@
           "Victor Wembanyama"
         ],
         "teams": [
-          "WAS",
-          "SAS"
+          "WAS"
         ],
         "topics": [],
-        "context": "Coach Adam Caporn explains the difficulty of playing against Victor Wembanyama while the opponent utilizes small-ball defensive switching.",
+        "context": "Coach Adam Caporn explains the difficulty of finding offensive solutions when Victor Wembanyama is defended by smaller players.",
         "best": false,
         "prompt": "47544341"
       }
@@ -75,19 +74,19 @@
       "rank": 3,
       "speaker": "Adam Caporn",
       "timestamp": "04:05",
-      "summary_phrase": "Adam Caporn on team strategy following Anthony Davis's trade",
+      "summary_phrase": "Adam Caporn on the team's defensive strategy following Anthony Davis's trade",
       "names_mentioned": [
         "Anthony Davis"
       ],
-      "excerpt": "The minutes when Anthony Davis was out, Alex would be the five, that's our strategy now",
-      "quote": "When Alex and Anthony Davis were on the court together, you got to play a little bit differently and we had a plan for that. Then the minutes when Anthony Davis was out, Alex would be the five, that's our strategy now. That's something we'd already been doing. We need to do a better job keeping teams away from the rim while we are smaller.",
+      "excerpt": "When Anthony Davis and Alex were on the court together, you got to play a little bit differently.",
+      "quote": "When Anthony Davis and Alex were on the court together, you got to play a little bit differently, and we had a plan for that. Then the minutes when Anthony Davis was out, Alex would be the five. That's our strategy now. That's something we'd already been doing. We need to do a better job keeping teams away from the rim while we are smaller.",
       "text_blocks": [],
       "start_seconds": 245,
       "end_seconds": 270,
       "speaker_confidence": "named",
-      "news_score": 7,
+      "news_score": 6,
       "social_score": 2,
-      "social_post": "Coach Adam Caporn outlines the team strategy following the Anthony Davis trade, noting they must improve at protecting the rim while playing smaller lineups.",
+      "social_post": "Coach Caporn confirms the Wizards defensive strategy moving forward involves Alex playing the five when Anthony Davis is off the floor.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "coach",
@@ -95,13 +94,12 @@
           "Anthony Davis"
         ],
         "teams": [
-          "WAS",
-          "LAL"
+          "WAS"
         ],
         "topics": [
           "trades"
         ],
-        "context": "Coach Adam Caporn addresses the team's strategic adjustments following the trade of Anthony Davis.",
+        "context": "Coach Adam Caporn discusses the team's defensive strategy adjustments following the trade of Anthony Davis.",
         "best": true,
         "prompt": "47544341"
       }
@@ -109,36 +107,34 @@
     {
       "rank": 4,
       "speaker": "Trae Young",
-      "timestamp": "07:37",
-      "summary_phrase": "Trae Young on AJ Dybantsa's growth after Anthony Davis's departure",
+      "timestamp": "08:52",
+      "summary_phrase": "Trae Young on his reaction to Anthony Davis's trade",
       "names_mentioned": [
-        "AJ Dybantsa",
         "Anthony Davis"
       ],
-      "excerpt": "It's going to take some time for him to still understand this game",
-      "quote": "He's going to continue to get better throughout this whole season, not just these first few games. Without Anthony Davis being here anymore, it's going to take some time for him to still understand this game. He's a rookie, he's going to have great games, he's going to have games that he looks like a rookie and we may have to pick him up, but tonight he played really good, was aggressive, got to the line, was getting some calls tonight and that's good.",
+      "excerpt": "Obviously it's tough obviously not having him here anymore, but me as a teammate of his, I am",
+      "quote": "Obviously it's tough obviously not having him here anymore, but me as a teammate of his, I am all about my teammates first and their happiness and making sure that they're happy. With him and his situation, obviously contract stuff, for me this whole season before the season when I first met him, I just wanted him to be happy, and obviously I wanted him to be here still and in us go try to win a lot more games together, but it just didn't work out that way.",
       "text_blocks": [],
-      "start_seconds": 457,
-      "end_seconds": 489,
+      "start_seconds": 532,
+      "end_seconds": 566,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 3,
-      "social_post": "Trae Young says rookie AJ Dybantsa will have ups and downs this season as he adjusts to a larger role following the departure of Anthony Davis.",
+      "news_score": 9,
+      "social_score": 7,
+      "social_post": "Trae Young on the Anthony Davis trade: I wanted him to be here and for us to go try to win a lot more games together, but it just did not work out that way.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "AJ Dybantsa",
           "Anthony Davis"
         ],
         "teams": [
-          "WAS",
-          "LAL"
+          "WAS"
         ],
         "topics": [
-          "teammates"
+          "trades",
+          "contracts"
         ],
-        "context": "Trae Young discusses the development of rookie AJ Dybantsa following the departure of veteran Anthony Davis.",
+        "context": "Trae Young reflects on his reaction to the trade of his teammate Anthony Davis.",
         "best": false,
         "prompt": "47544341"
       }
@@ -146,20 +142,20 @@
     {
       "rank": 5,
       "speaker": "Trae Young",
-      "timestamp": "09:41",
+      "timestamp": "09:42",
       "summary_phrase": "Trae Young on his relationship with Draymond Green",
       "names_mentioned": [
         "Draymond Green"
       ],
-      "excerpt": "I have a relationship with him, I used to be with his agency too",
+      "excerpt": "I have a relationship with him, I used to be with his agency too, so we have",
       "quote": "I have a relationship with him, I used to be with his agency too, so we have a good relationship for sure.",
       "text_blocks": [],
-      "start_seconds": 581,
-      "end_seconds": 589,
+      "start_seconds": 582,
+      "end_seconds": 590,
       "speaker_confidence": "named",
       "news_score": 3,
-      "social_score": 4,
-      "social_post": "Trae Young confirms he has a good relationship with Draymond Green, noting they share a history through the same agency.",
+      "social_score": 3,
+      "social_post": "Trae Young notes he has a good relationship with Draymond Green, mentioning they were both represented by the same agency.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "player",
@@ -167,11 +163,10 @@
           "Draymond Green"
         ],
         "teams": [
-          "WAS",
-          "GSW"
+          "WAS"
         ],
         "topics": [],
-        "context": "Trae Young describes his personal relationship with Draymond Green during a media session.",
+        "context": "Trae Young describes his personal and professional relationship with Draymond Green.",
         "best": false,
         "prompt": "47544341"
       }
@@ -179,20 +174,20 @@
     {
       "rank": 6,
       "speaker": "AJ Dybantsa",
-      "timestamp": "13:06",
-      "summary_phrase": "AJ Dybantsa on the impact of Anthony Davis as his veteran mentor",
+      "timestamp": "13:31",
+      "summary_phrase": "AJ Dybantsa on Anthony Davis's impact as a veteran teammate",
       "names_mentioned": [
         "Anthony Davis"
       ],
-      "excerpt": "He was like the perfect vet for me, kind of taught me the ins and outs",
-      "quote": "Coming into the league, you want somebody that's been in the game for 15 plus years, who won a championship, who's top 75 all time. He was like the perfect vet for me, kind of taught me the ins and outs, taught me a little routine that I'm going to keep probably throughout my whole NBA career. Taught me easy ways to score, easy way to get rebounds, like that's somebody you want.",
+      "excerpt": "You want somebody that's been in the game for 15 plus years who wanted a championship, who's",
+      "quote": "You want somebody that's been in the game for 15 plus years who wanted a championship, who's top 75 all time. Like he was like the perfect vet for me, kind of taught me the ins and outs, taught me like a little routine that I'm going to keep probably throughout my whole NBA career. Taught me easy ways to score, easy way to get rebounds, like that's somebody you want.",
       "text_blocks": [],
-      "start_seconds": 786,
-      "end_seconds": 814,
+      "start_seconds": 811,
+      "end_seconds": 838,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 6,
-      "social_post": "AJ Dybantsa calls Anthony Davis the perfect veteran mentor, saying he taught him the routines and habits he plans to use for his entire NBA career.",
+      "social_post": "AJ Dybantsa calls Anthony Davis the perfect vet who taught him the ins and outs of the NBA and a routine he plans to keep throughout his entire career.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "player",
@@ -200,13 +195,12 @@
           "Anthony Davis"
         ],
         "teams": [
-          "WAS",
-          "LAL"
+          "WAS"
         ],
         "topics": [
           "teammates"
         ],
-        "context": "AJ Dybantsa reflects on the mentorship he received from veteran Anthony Davis.",
+        "context": "AJ Dybantsa discusses the mentorship and impact of veteran teammate Anthony Davis.",
         "best": false,
         "prompt": "47544341"
       }
@@ -214,20 +208,52 @@
     {
       "rank": 7,
       "speaker": "AJ Dybantsa",
-      "timestamp": "14:36",
-      "summary_phrase": "AJ Dybantsa on what the team can learn from the Spurs",
+      "timestamp": "14:17",
+      "summary_phrase": "AJ Dybantsa on stepping up as a leader after Anthony Davis's departure",
       "names_mentioned": [
-        "Dylan Harper"
+        "Anthony Davis"
       ],
-      "excerpt": "The way that they can trust their teammates, the way that they can easily get two feet",
-      "quote": "The way that they can trust their teammates, the way that they can easily get two feet in the paint, play off two, draw fouls, I think we can take that from them. I knew Dylan Harper for a long time, probably since seventh grade, growing up going all these camps together, but I mean his downhill ability, super crazy, could finish with both hands, damn near had a triple double today.",
+      "excerpt": "He was kind of that guy that was leading by example doing everything day in and day out.",
+      "quote": "He was kind of that guy that was leading by example doing everything day in and day out, practice, games. So trying to lead by example also just be a voice too.",
       "text_blocks": [],
-      "start_seconds": 876,
-      "end_seconds": 904,
+      "start_seconds": 857,
+      "end_seconds": 869,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 3,
-      "social_post": "AJ Dybantsa praises Dylan Harper after their matchup, calling his downhill ability super crazy.",
+      "social_post": "With Anthony Davis gone, AJ Dybantsa says he is trying to step up and lead by example while also becoming more of a voice for the team.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Anthony Davis"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa explains his intent to step up as a leader following the departure of Anthony Davis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "15:07",
+      "summary_phrase": "AJ Dybantsa on his long-term relationship with Dylan Harper",
+      "names_mentioned": [
+        "Dylan Harper"
+      ],
+      "excerpt": "I knew Dylan for a long time, probably since seventh grade, growing up going all these camps together",
+      "quote": "I knew Dylan for a long time, probably since seventh grade, growing up going all these camps together, but I mean his downhill ability, super crazy, can finish with both hands. Damn near had a triple-double today. I mean it's my dog forever, but I mean a really tough scorer, really tough passer, and now he's getting in there getting rebounds, so I mean I think I'll be seeing him throughout my whole career.",
+      "text_blocks": [],
+      "start_seconds": 907,
+      "end_seconds": 935,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "AJ Dybantsa praises his longtime friend Dylan Harper, calling him his dog forever and noting his impressive ability to score, pass, and rebound.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "player",
@@ -237,8 +263,10 @@
         "teams": [
           "WAS"
         ],
-        "topics": [],
-        "context": "AJ Dybantsa discusses what the team can learn from the Spurs and praises the performance of Dylan Harper.",
+        "topics": [
+          "teammates"
+        ],
+        "context": "AJ Dybantsa talks about his long-standing relationship and the playing style of teammate Dylan Harper.",
         "best": false,
         "prompt": "47544341"
       }
@@ -254,7 +282,7 @@
   "channel_team": "Washington Wizards",
   "published": "2027-01-02T05:53:57Z",
   "duration_seconds": 1111,
-  "processed_at": "2027-01-02T06:32:00Z",
+  "processed_at": "2027-01-02T06:33:45Z",
   "run_id": "2027-01-02-overnight",
   "is_one_off": false
 }

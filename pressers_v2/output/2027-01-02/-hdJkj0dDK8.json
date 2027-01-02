@@ -2,27 +2,28 @@
   "video_title": "Full Spurs at Wizards Postgame Media Availability: Mitch Johnson, Victor Wembanyama and Others",
   "speakers_seen": [
     "Mitch Johnson",
+    "Julian Champagnie",
+    "Tre Jones",
     "Victor Wembanyama",
-    "Ja'Kobi Gillespie"
+    "Dylan Harper"
   ],
   "quotes": [
     {
       "rank": 1,
       "speaker": "Mitch Johnson",
-      "timestamp": "00:14",
-      "summary_phrase": "Mitch Johnson on Cissoko's first career NBA start",
+      "timestamp": "00:16",
+      "summary_phrase": "Mitch Johnson on Cissoko's performance in his first career start",
       "names_mentioned": [
         "Sidy Cissoko"
       ],
       "excerpt": "can't be understated starting an NBA game like that and it wasn't like he had a whole bunch",
-      "quote": "Like he's handled a lot of things pretty appropriately. Like he's right where he's supposed to be. So, but happy for him. Again, it's it's uh can't be understated starting an NBA game like that and it wasn't like he had a whole bunch of time to prepare for it. So, he's a mature kid, he's a tough kid, and he was one of those guys obviously with the uptick in opportunity took the most advantage of it.",
-      "verbatim_original_language": "",
-      "start_seconds": 14,
-      "end_seconds": 44,
+      "quote": "Sidy Cissoko handled a lot of things pretty appropriately. He was right where he was supposed to be. Happy for him. Again, it can't be understated starting an NBA game like that and it wasn't like he had a whole bunch of time to prepare for it. He is a mature kid, he is a tough kid, and he was one of those guys obviously with the uptick in opportunity, he took the most advantage of it.",
+      "start_seconds": 16,
+      "end_seconds": 46,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Mitch Johnson praised Sidy Cissoko for his poise in his first career NBA start, noting that he is a mature kid who took full advantage of his opportunity.",
+      "social_post": "Mitch Johnson on Sidy Cissoko after his first NBA start: He handled things appropriately and took advantage of the uptick in opportunity. He is a mature kid and a tough kid.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "coach",
@@ -32,8 +33,10 @@
         "teams": [
           "SAS"
         ],
-        "topics": [],
-        "context": "Mitch Johnson discusses Sidy Cissoko making his first career NBA start.",
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mitch Johnson discusses Sidy Cissoko's performance in his first career NBA start.",
         "best": false,
         "prompt": "47544341"
       },
@@ -46,51 +49,49 @@
       "rank": 2,
       "speaker": "Mitch Johnson",
       "timestamp": "00:50",
-      "summary_phrase": "Mitch Johnson on Jordan's hustle and corporate knowledge",
+      "summary_phrase": "Mitch Johnson on Tre Jones's hustle and impact",
       "names_mentioned": [
-        "Jordan"
+        "Tre Jones"
       ],
       "excerpt": "his corporate knowledge shows, his toughness shows, his ability to make plays",
-      "quote": "And I think he's done that quite a bit this season. I mean, his corporate knowledge shows, his toughness shows, his ability to make plays and I think the more that we make plays, whether that's defensively, where it allows the four other guys to be connected and the ball to keep finding someone else or make plays on offense, which doesn't necessarily mean you're making the final play of the possession. So you can make a pass, there's two more passes to be made, but that kick ahead you might have made creates the advantage for the next guy to continue to make plays.",
-      "verbatim_original_language": "",
+      "quote": "Tre Jones's corporate knowledge shows, his toughness shows, his ability to make plays. The more that we make plays, whether that's defensively, where it allows the four other guys to be connected and the ball to keep finding someone else, or make plays on offense, which doesn't necessarily mean you're making the final play of the possession. You can make a pass, there's two more passes to be made, but that kick ahead you might have made creates the advantage for the next guy to continue to make plays. He has been great for us all year.",
       "start_seconds": 50,
-      "end_seconds": 90,
+      "end_seconds": 87,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 1,
-      "social_post": "Mitch Johnson on the Spurs' offensive philosophy: It is not always about making the final play, but making the kick ahead pass that creates an advantage for the next guy.",
+      "social_post": "Mitch Johnson on Tre Jones: His corporate knowledge and toughness show. He makes plays that allow the four other guys to be connected.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "coach",
-        "subjects": [],
+        "subjects": [
+          "Tre Jones"
+        ],
         "teams": [
           "SAS"
         ],
-        "topics": [],
-        "context": "Mitch Johnson comments on a player's hustle and basketball IQ during a postgame availability.",
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mitch Johnson praises Tre Jones for his basketball IQ and impact on the team's floor spacing.",
         "best": false,
         "prompt": "47544341"
-      },
-      "duplicate_of": {
-        "video_id": "U92vOZmNy1I",
-        "rank": 2
       }
     },
     {
       "rank": 3,
       "speaker": "Mitch Johnson",
-      "timestamp": "01:26",
-      "summary_phrase": "Mitch Johnson on the importance of rotation depth and experience",
+      "timestamp": "01:40",
+      "summary_phrase": "Mitch Johnson on the importance of providing opportunities to players",
       "names_mentioned": [],
       "excerpt": "you talk to a lot of guys about opportunities, especially the guys that aren't getting them",
-      "quote": "I just think that's what the season calls for. It's a long season. Everybody's got to be ready and I think it's just nice at times, you know, you want it to go well, but you talk to a lot of guys about opportunities, especially the guys that aren't getting them. Can't play everybody on the roster. So there's a lot of time and work that's gone into opportunities for these guys from the players and the staff all around. And so when they get the opportunity to make the most of it, it's just a nice nod to the program as a whole in my opinion.",
-      "verbatim_original_language": "",
-      "start_seconds": 86,
-      "end_seconds": 127,
+      "quote": "It is just nice at times, you want it to go well, but you talk to a lot of guys about opportunities, especially the guys that aren't getting them. You can't play everybody on the roster. So, there is a lot of time and work that's gone into opportunities for these guys from the players and the staff all around. And so when they get the opportunity to make the most of it, it is just a nice nod to the program as a whole in my opinion.",
+      "start_seconds": 100,
+      "end_seconds": 134,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 3,
       "social_score": 2,
-      "social_post": "Mitch Johnson on the Spurs' rotation depth: It is a long season and everyone has to be ready. When guys get an opportunity and make the most of it, it is a nice nod to the program as a whole.",
+      "social_post": "Mitch Johnson on the Spurs rotation: You cannot play everybody on the roster. When guys get the opportunity to make the most of it, it is a nice nod to the program as a whole.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "coach",
@@ -99,7 +100,7 @@
           "SAS"
         ],
         "topics": [],
-        "context": "Mitch Johnson discusses the importance of rotation depth and providing opportunities to players throughout a long season.",
+        "context": "Mitch Johnson explains the importance of providing playing time and opportunities to players on the roster.",
         "best": false,
         "prompt": "47544341"
       },
@@ -111,33 +112,32 @@
     {
       "rank": 4,
       "speaker": "Mitch Johnson",
-      "timestamp": "02:12",
-      "summary_phrase": "Mitch Johnson on Victor Wembanyama's 25-point streak",
+      "timestamp": "02:27",
+      "summary_phrase": "Mitch Johnson on the decision to leave players in the game",
       "names_mentioned": [
-        "Victor Wembanyama",
         "Dylan Windler"
       ],
-      "excerpt": "the stomach is queasy and the leash is short but I understand all those things are important",
-      "quote": "I would say the stomach is queasy and the leash is short but I understand all those things are important. Dylan almost had a triple-double and what not but I appreciate that they also understand that there's greater goals and things that we have our eye set on but heck of a game by both of them.",
-      "verbatim_original_language": "",
-      "start_seconds": 132,
-      "end_seconds": 154,
+      "excerpt": "the stomach is queasy and the leash is short",
+      "quote": "The stomach is queasy and the leash is short, but I understand all those things are important. Dylan Windler almost had a triple-double and what not, but I appreciate that they also understand that there are greater goals and things that we have our eyes set on, but heck of a game by both of them.",
+      "start_seconds": 147,
+      "end_seconds": 169,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "Mitch Johnson on managing players like Dylan Harper: I would say the stomach is queasy and the leash is short but I understand all those things are important.",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the team effort: The stomach is queasy and the leash is short, but I appreciate that they understand there are greater goals we have our eyes set on.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
-          "Victor Wembanyama",
-          "Dylan Harper"
+          "Dylan Windler"
         ],
         "teams": [
           "SAS"
         ],
-        "topics": [],
-        "context": "Mitch Johnson reacts to the performances of Victor Wembanyama and Dylan Harper after a game.",
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson discusses the decision-making process regarding player rotations and the team's long-term goals.",
         "best": false,
         "prompt": "47544341"
       },
@@ -149,20 +149,19 @@
     {
       "rank": 5,
       "speaker": "Mitch Johnson",
-      "timestamp": "03:05",
+      "timestamp": "03:07",
       "summary_phrase": "Mitch Johnson on AJ Johnson's development",
       "names_mentioned": [
         "AJ Johnson"
       ],
-      "excerpt": "he's big, skilled, can score at all three levels",
-      "quote": "He's big, skilled, can score at all three levels. I think guys like that just continue to give them time. You want them to take on the world because they're probably capable of it but he's a young player. Everything that I've heard has a great head on his shoulders and bright future ahead.",
-      "verbatim_original_language": "",
-      "start_seconds": 185,
-      "end_seconds": 206,
+      "excerpt": "he is big, skilled, can score at all three levels",
+      "quote": "AJ Johnson is big, skilled, can score at all three levels. I think guys like that, just continue to give them time. You want them to take on the world because they are probably capable of it, but he is a young player. Everything that I've heard has a great head on his shoulders and bright future ahead.",
+      "start_seconds": 187,
+      "end_seconds": 209,
       "speaker_confidence": "named",
-      "news_score": 3,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Mitch Johnson on AJ Johnson: He is big, skilled, and can score at all three levels. He is a young player with a great head on his shoulders and a bright future ahead.",
+      "social_post": "Mitch Johnson on AJ Johnson: He is big, skilled, and can score at all three levels. You want young players to take on the world because they are capable of it.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "coach",
@@ -173,7 +172,7 @@
           "SAS"
         ],
         "topics": [],
-        "context": "Mitch Johnson evaluates the development and potential of young player AJ Johnson.",
+        "context": "Mitch Johnson comments on the development and future potential of young player AJ Johnson.",
         "best": false,
         "prompt": "47544341"
       },
@@ -185,33 +184,34 @@
     {
       "rank": 6,
       "speaker": "Mitch Johnson",
-      "timestamp": "03:25",
-      "summary_phrase": "Mitch Johnson on Dylan Harper's maturity",
+      "timestamp": "03:30",
+      "summary_phrase": "Mitch Johnson on Dylan Harper's maturity and decision-making",
       "names_mentioned": [
         "Dylan Harper",
         "De'Aaron Fox",
-        "Steph Curry"
+        "Stephen Castle"
       ],
-      "excerpt": "I think there'd be times where since he's been here the talent's been there",
-      "quote": "I think there'd be times where since he's been here the talent's been there. But when you say De'Aaron Fox and Steph Curry is not going to be on the court and someone's got to have the basketball in their hands and kind of lead the decision making, I thought he did a great job of that was very sound with that and I think that's an example of his maturity.",
-      "verbatim_original_language": "",
-      "start_seconds": 205,
-      "end_seconds": 232,
+      "excerpt": "since he's been here, the talent's been there, but when you say De'Aaron Fox and Stephen Castle",
+      "quote": "I think a lot of maturity. I think there'd be times where, since he's been here, the talent's been there, but when you say De'Aaron Fox and Stephen Castle's not going to be on the court and someone's got to have the basketball in their hands and kind of lead the decision-making, I thought he did a great job of that. That was very sound with that, and I think that's an example of his maturity.",
+      "start_seconds": 210,
+      "end_seconds": 239,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Mitch Johnson on Dylan Harper's maturity: When you need someone to have the ball in their hands and lead the decision making, he did a great job and that is an example of his maturity.",
+      "social_post": "Mitch Johnson on Dylan Harper: When key guys are out and someone has to lead the decision making, he did a great job. That is an example of his maturity.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
-          "Dylan Harper"
+          "Dylan Harper",
+          "De'Aaron Fox",
+          "Stephen Castle"
         ],
         "teams": [
           "SAS"
         ],
         "topics": [],
-        "context": "Mitch Johnson praises Dylan Harper for his maturity and decision-making during the game.",
+        "context": "Mitch Johnson highlights the maturity shown by Dylan Harper in leading the team's decision-making on the court.",
         "best": false,
         "prompt": "47544341"
       },
@@ -222,22 +222,31 @@
     },
     {
       "rank": 7,
-      "speaker": "Ja'Kobi Gillespie",
-      "timestamp": "04:30",
-      "summary_phrase": "Ja'Kobi Gillespie on the team's collective effort",
-      "names_mentioned": [
-        "Sidy Cissoko",
-        "Julian Champagnie"
+      "speaker": "Julian Champagnie",
+      "text_blocks": [
+        {
+          "speaker": "Julian Champagnie",
+          "text": "I probably found out about an hour and a half before the game. We were watching film and the matchups, so they told me then."
+        },
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What are some of the emotions that go into that, obviously just kind of wanting to keep things the same, but it's a big milestone?"
+        },
+        {
+          "speaker": "Julian Champagnie",
+          "text": "Honestly, I'm glad I found out kind of right near the game because I was just still locked in, just ready to do my job and just compete."
+        }
       ],
-      "excerpt": "I think that just speaks on the program we have the organization we have",
-      "quote": "I think that just speaks on the program we have the organization we have and how we like to play every night. Honestly, just relying on the habits we built in training camp, just trying to keep going and yeah, we're going to compete every night no matter who's playing.",
-      "verbatim_original_language": "",
-      "start_seconds": 270,
-      "end_seconds": 289,
+      "timestamp": "04:03",
+      "summary_phrase": "Julian Champagnie on finding out about his starting role",
+      "names_mentioned": [],
+      "excerpt": "I'm glad I found out kind of right near the game because I was just still locked in",
+      "start_seconds": 243,
+      "end_seconds": 273,
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 2,
-      "social_post": "Julian Champagnie on the Spurs' mindset: We are going to compete every night no matter who is playing, relying on the habits we built in training camp.",
+      "social_post": "Julian Champagnie on finding out he was starting: I found out about an hour and a half before the game during film. I was just still locked in and ready to do my job.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
@@ -246,31 +255,24 @@
           "SAS"
         ],
         "topics": [],
-        "context": "Julian Champagnie reflects on the team's collective effort and competitive mindset.",
+        "context": "Julian Champagnie describes finding out he would be in the starting lineup shortly before the game.",
         "best": false,
         "prompt": "47544341"
-      },
-      "duplicate_of": {
-        "video_id": "aP3E87cqs4w",
-        "rank": 2
-      },
-      "speaker_source": "single-speaker video"
+      }
     },
     {
       "rank": 8,
-      "speaker": "Ja'Kobi Gillespie",
-      "timestamp": "05:33",
-      "summary_phrase": "Ja'Kobi Gillespie on the importance of rotation depth",
+      "speaker": "Julian Champagnie",
+      "timestamp": "04:40",
+      "summary_phrase": "Julian Champagnie on team depth and next-man-up mentality",
       "names_mentioned": [],
-      "excerpt": "we might not get more opportunities so just trying to take advantage of them when they're there",
-      "quote": "We might not get more opportunities so just trying to take advantage of them when they're there. Yeah, like coach said it before the game just take advantage of all the opportunities we have right now so yeah, it's super important.",
-      "verbatim_original_language": "",
-      "start_seconds": 333,
-      "end_seconds": 349,
+      "excerpt": "I think that just speaks on the program we have, the organization we have and how we like",
+      "start_seconds": 280,
+      "end_seconds": 285,
       "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 2,
-      "social_post": "Julian Champagnie on rotation opportunities: We might not get more opportunities so just trying to take advantage of them when they are there. It is super important.",
+      "news_score": 1,
+      "social_score": 1,
+      "social_post": "",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
@@ -279,31 +281,236 @@
           "SAS"
         ],
         "topics": [],
-        "context": "Julian Champagnie discusses the importance of players taking advantage of their rotation opportunities.",
+        "context": "Julian Champagnie was asked about team depth and the next-man-up mentality but provided no text.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Dylan Harper",
+      "timestamp": "06:36",
+      "summary_phrase": "Dylan Harper on Sidy Cissoko's growth and impact",
+      "names_mentioned": [
+        "Sidy Cissoko"
+      ],
+      "excerpt": "obviously Sidy Cissoko's been playing better game by game, no matter if it's scoring points",
+      "quote": "It's been great. Obviously Sidy Cissoko's been playing better game by game, no matter if it's scoring points, on the defensive side, him doing his job, just the whole nine. He's just really been impacting the game for us and he deserved every minute he got tonight.",
+      "start_seconds": 396,
+      "end_seconds": 414,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tre Jones on Sidy Cissoko: He has been playing better game by game. He is really impacting the game for us and he deserved every minute he got tonight.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Sidy Cissoko"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tre Jones discusses the growth and consistent impact of Sidy Cissoko during recent games.",
         "best": false,
         "prompt": "47544341"
       },
       "duplicate_of": {
-        "video_id": "aP3E87cqs4w",
-        "rank": 4
+        "video_id": "tACeYgfxd4o",
+        "rank": 1
       },
       "speaker_source": "single-speaker video"
     },
     {
-      "rank": 9,
+      "rank": 10,
+      "speaker": "Dylan Harper",
+      "timestamp": "07:25",
+      "summary_phrase": "Dylan Harper on AJ Johnson's growth",
+      "names_mentioned": [
+        "AJ Johnson"
+      ],
+      "excerpt": "I've known him since like I was in like eighth grade, so just to see his growth",
+      "quote": "Obviously I kind of grew up with him. I've known him since like I was in like eighth grade, so just to see his growth and just to see everything he's coming into has been great. And I mean, best of luck to him during the season and every time he steps on the court, I mean he should have that same mentality he had tonight.",
+      "start_seconds": 445,
+      "end_seconds": 470,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Tre Jones on AJ Johnson: I have known him since I was in eighth grade. To see his growth and everything he is coming into has been great.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "AJ Johnson"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tre Jones reflects on his long-standing relationship with AJ Johnson and his growth as a player.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "tACeYgfxd4o",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 11,
+      "speaker": "Dylan Harper",
+      "timestamp": "08:50",
+      "summary_phrase": "Dylan Harper on missing Keldon Johnson and Zach Collins",
+      "names_mentioned": [
+        "Keldon Johnson",
+        "Zach Collins"
+      ],
+      "excerpt": "definitely Keldon Johnson, I mean he's the loudest guy in the room",
+      "quote": "Definitely Keldon Johnson, I mean he's the loudest guy in the room. If I was sitting here doing an interview, you'd probably hear his music and he's just so loud, Luke. Him just yelling. So I mean we definitely miss that energy and vibe and we try to match it, but you kind of can't match that energy.",
+      "start_seconds": 530,
+      "end_seconds": 552,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Tre Jones on missing Keldon Johnson: He is the loudest guy in the room. If I was doing an interview, you would hear his music and him yelling. We definitely miss that energy.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Keldon Johnson",
+          "Zach Collins"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tre Jones discusses the impact of missing Keldon Johnson and Zach Collins from the team's energy and locker room.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "tACeYgfxd4o",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 12,
+      "speaker": "Tre Jones",
+      "timestamp": "09:23",
+      "summary_phrase": "Tre Jones on his own game development",
+      "names_mentioned": [],
+      "excerpt": "I think reading the game, the game's slowing down for me, me getting to my spots",
+      "quote": "I think reading the game, the game's slowing down for me, me getting to my spots and me ultimately making the plays I want to make and me just making the plays that I know I can make and just whatever the defense gives me I'm going to take.",
+      "start_seconds": 563,
+      "end_seconds": 582,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tre Jones on his development: The game is slowing down for me. I am getting to my spots and making the plays I know I can make.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tre Jones describes his personal development and his approach to reading the game on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Dylan Harper",
+      "timestamp": "10:40",
+      "summary_phrase": "Dylan Harper on the mindset for rookies",
+      "names_mentioned": [
+        "AJ Johnson"
+      ],
+      "excerpt": "the biggest thing like I went through last year is just showing up for work every day",
+      "quote": "If that's his learning curve out there, then he's going to be totally fine. But the biggest thing like I went through last year is just showing up for work every day. He obviously loves basketball, you can tell, but there gets a point of time where you kind of hit January, February and you play double the amount of college games you played in the same timeline or even shorter. So, the biggest thing is just showing up and be consistent, having a consistent habit and routine.",
+      "start_seconds": 640,
+      "end_seconds": 674,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tre Jones on rookie development: The biggest thing is just showing up for work every day. You have to have a consistent habit and routine.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tre Jones offers advice to rookies regarding the importance of consistency and routine throughout the long NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "tACeYgfxd4o",
+        "rank": 7
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 14,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "11:53",
+      "summary_phrase": "Victor Wembanyama on teammates getting their first starts",
+      "names_mentioned": [
+        "Julian Champagnie",
+        "Sidy Cissoko"
+      ],
+      "excerpt": "I'm proud of them. It's a little fun. All of them are at different level obviously",
+      "quote": "I'm proud of them. It's a little fun. All of them are at different level obviously, but these guys are seizing every opportunity.",
+      "start_seconds": 713,
+      "end_seconds": 722,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on his teammates: I am proud of them. It is a little fun to see these guys seizing every opportunity.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama expresses pride in his teammates for seizing their opportunities during recent games.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "yPHDDHD9e58",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 15,
       "speaker": "Victor Wembanyama",
       "timestamp": "12:14",
-      "summary_phrase": "Victor Wembanyama on team resilience despite injuries",
+      "summary_phrase": "Victor Wembanyama on the team's resilience despite injuries",
       "names_mentioned": [],
-      "excerpt": "the world to win and also the fact that we're having injuries also reveals different roles",
-      "quote": "The world to win and also the fact that we're having injuries also reveals different roles and different degrees of responsibility in everybody.",
-      "verbatim_original_language": "",
+      "excerpt": "the world to win and also the fact that we're having injuries, also reveals different roles",
+      "quote": "The world to win and also the fact that we're having injuries, also reveals different roles and different degrees of responsibility in everybody.",
       "start_seconds": 734,
       "end_seconds": 743,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 3,
-      "social_post": "Victor Wembanyama on dealing with injuries: The fact that we are having injuries also reveals different roles and different degrees of responsibility in everybody.",
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on injuries: The fact that we are having injuries reveals different roles and different degrees of responsibility in everybody.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
@@ -314,7 +521,7 @@
         "topics": [
           "injuries"
         ],
-        "context": "Victor Wembanyama discusses how the team is dealing with injuries and shifting responsibilities.",
+        "context": "Victor Wembanyama discusses how the team's injury situation has forced players to step into new roles and responsibilities.",
         "best": false,
         "prompt": "47544341"
       },
@@ -324,52 +531,19 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 16,
       "speaker": "Victor Wembanyama",
-      "timestamp": "12:43",
-      "summary_phrase": "Victor Wembanyama on team maturity compared to last year",
-      "names_mentioned": [],
-      "excerpt": "it does feel different it does feel different I feel like we're we're more mature now",
-      "quote": "It does feel different it does feel different I feel like we're we're more mature now.",
-      "verbatim_original_language": "",
-      "start_seconds": 763,
-      "end_seconds": 769,
-      "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 3,
-      "social_post": "Victor Wembanyama on the team's growth: It does feel different, I feel like we are more mature now.",
-      "team": "San Antonio Spurs",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "SAS"
-        ],
-        "topics": [],
-        "context": "Victor Wembanyama notes that the team feels more mature compared to the previous season.",
-        "best": false,
-        "prompt": "47544341"
-      },
-      "duplicate_of": {
-        "video_id": "yPHDDHD9e58",
-        "rank": 3
-      }
-    },
-    {
-      "rank": 11,
-      "speaker": "Victor Wembanyama",
-      "timestamp": "13:16",
+      "timestamp": "13:17",
       "summary_phrase": "Victor Wembanyama on the guiding principle of love",
       "names_mentioned": [],
-      "excerpt": "a guiding principle that is stronger than anything is love and you can't fake love",
-      "quote": "A guiding principle that is stronger than anything is love and you can't fake love. Anything that you love enough to to put energy into, nothing should stop you from doing it, you know, no matter what it is. If it's basketball, then it's all all green light for you because we all choose what what to do with our lives.",
-      "verbatim_original_language": "",
-      "start_seconds": 796,
-      "end_seconds": 819,
+      "excerpt": "a guiding principle that is stronger than anything is love, and you can't fake love",
+      "quote": "A guiding principle that is stronger than anything is love, and you can't fake love. Anything that you love enough to to put energy into, really nothing should stop you from doing it, you know, no matter what it is. If it's basketball, then it's all all green light for you because we all choose what what to do with our lives, of course with different levels of opportunities.",
+      "start_seconds": 797,
+      "end_seconds": 824,
       "speaker_confidence": "named",
       "news_score": 3,
-      "social_score": 7,
-      "social_post": "Victor Wembanyama on his philosophy: A guiding principle that is stronger than anything is love and you cannot fake love. If it is basketball, then it is all green light for you.",
+      "social_score": 8,
+      "social_post": "Victor Wembanyama on his philosophy: A guiding principle that is stronger than anything is love, and you cannot fake love. If you love it enough to put energy into it, nothing should stop you.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
@@ -378,7 +552,7 @@
           "SAS"
         ],
         "topics": [],
-        "context": "Victor Wembanyama shares his personal philosophy on the importance of love in his professional life.",
+        "context": "Victor Wembanyama shares his philosophy on the importance of love and passion in pursuing one's career.",
         "best": false,
         "prompt": "47544341"
       },
@@ -388,23 +562,22 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 17,
       "speaker": "Victor Wembanyama",
       "timestamp": "14:30",
-      "summary_phrase": "Victor Wembanyama on French players in the league",
+      "summary_phrase": "Victor Wembanyama on the presence of French players",
       "names_mentioned": [
         "Sidy Cissoko",
         "Bilal Coulibaly"
       ],
-      "excerpt": "I'm very proud you know to have three French guys on the court multiple times tonight",
-      "quote": "I'm very proud you know to have three French guys on the court multiple times tonight. It's it's good. I really like to see these guys. I view them very differently as I do the other players obviously because even like when they play well, even if it's against me, I'm like, yeah, okay, this is for the national team.",
-      "verbatim_original_language": "",
+      "excerpt": "I'm very proud, you know, to have three French guys on the court multiple times tonight",
+      "quote": "I'm very proud, you know, to have three French guys on the court multiple times tonight, today. It's a it's good. I really like to see these guys. I view them very differently as I do the other players obviously because even like when they play well, even if it's against me, I'm like, yeah, okay, this is for the national team.",
       "start_seconds": 870,
-      "end_seconds": 893,
+      "end_seconds": 894,
       "speaker_confidence": "named",
-      "news_score": 3,
+      "news_score": 4,
       "social_score": 6,
-      "social_post": "Victor Wembanyama on French players in the NBA: I am very proud to have three French guys on the court. I view them very differently, even when they play well against me, I am like, yeah, okay, this is for the national team.",
+      "social_post": "Victor Wembanyama on French players: I am very proud to have three French guys on the court. Even when they play well against me, I am like yeah, okay, this is for the national team.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
@@ -413,7 +586,7 @@
           "SAS"
         ],
         "topics": [],
-        "context": "Victor Wembanyama expresses pride in seeing multiple French players on the court during the game.",
+        "context": "Victor Wembanyama discusses the significance of seeing multiple French players on the court during the game.",
         "best": false,
         "prompt": "47544341"
       },
@@ -423,22 +596,21 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 18,
       "speaker": "Victor Wembanyama",
-      "timestamp": "15:41",
+      "timestamp": "15:43",
       "summary_phrase": "Victor Wembanyama on Dylan Harper's growth",
       "names_mentioned": [
         "Dylan Harper"
       ],
-      "excerpt": "he's just learning the game more and more I feel like he's always known how to get",
-      "quote": "I mean I love growth. He's just learning the game more and more I feel like he's always known how to get a bucket but he's learning how to use his abilities to the best for the system, you know, for all of us and I think just he's always been willing to sacrifice just like like all of us but he's doing it in a more and more efficient way because we also trust him to go get a bucket which he knows how to do.",
-      "verbatim_original_language": "",
-      "start_seconds": 941,
-      "end_seconds": 974,
+      "excerpt": "I love growth. He just he's just learning the game more and more",
+      "quote": "I love growth. He just he's just learning the game more and more. I feel like he's always known how to get a bucket, but he's learning how to use his abilities to the best for the system, you know, for all of us. And I think just he's always been willing to sacrifice, just like like all of us, but he's doing it in a more and more efficient way.",
+      "start_seconds": 943,
+      "end_seconds": 970,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 3,
-      "social_post": "Victor Wembanyama on Dylan Harper: He is learning how to use his abilities to the best for the system and he is always willing to sacrifice, but he is doing it in a more and more efficient way.",
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on Dylan Harper: He is learning how to use his abilities for the system. He is always willing to sacrifice, just like all of us.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
@@ -451,7 +623,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Victor Wembanyama discusses the growth and development of teammate Dylan Harper.",
+        "context": "Victor Wembanyama praises the growth and improved efficiency of Dylan Harper within the team system.",
         "best": false,
         "prompt": "47544341"
       },
@@ -461,20 +633,19 @@
       }
     },
     {
-      "rank": 14,
+      "rank": 19,
       "speaker": "Victor Wembanyama",
       "timestamp": "16:44",
-      "summary_phrase": "Victor Wembanyama on balancing load management and playing time",
+      "summary_phrase": "Victor Wembanyama on his responsibility to the team",
       "names_mentioned": [],
-      "excerpt": "at the end of the day my main responsibility is for my team it's my job",
-      "quote": "At the end of the day my main responsibility is for my team. It's my job. I want I want to play 82 games of course but I want to play as many games as possible and sometimes that goes with resting an injury you know, resting a thing you know or soreness. So it's always a hard thing to balance but I try to always do the best thing for my team.",
-      "verbatim_original_language": "",
+      "excerpt": "at the end of the day my main responsibility is for my team. It's my job",
+      "quote": "At the end of the day my main responsibility is for my team. It's my job. I want I want to play 82 games of course, but I want to play as many games as possible and sometimes that goes with resting an injury, you know, resting a thing, you know, or soreness. So, it's always a hard thing to balance but I try to always do the best thing for my team.",
       "start_seconds": 1004,
       "end_seconds": 1032,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 4,
-      "social_post": "Victor Wembanyama on load management: I want to play 82 games of course but I want to play as many games as possible and sometimes that goes with resting an injury. It is always a hard thing to balance.",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on load management: My main responsibility is for my team. I want to play 82 games, but sometimes that goes with resting an injury. It is a hard thing to balance.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
@@ -485,7 +656,7 @@
         "topics": [
           "injuries"
         ],
-        "context": "Victor Wembanyama explains his approach to balancing load management, injuries, and his commitment to the team.",
+        "context": "Victor Wembanyama discusses the difficulty of balancing his desire to play every game with the need to manage injuries.",
         "best": false,
         "prompt": "47544341"
       },
@@ -495,35 +666,37 @@
       }
     },
     {
-      "rank": 15,
+      "rank": 20,
       "speaker": "Victor Wembanyama",
-      "timestamp": "18:22",
-      "summary_phrase": "Victor Wembanyama on the improved level of the NBA",
-      "names_mentioned": [
-        "Donovan Mitchell"
-      ],
-      "excerpt": "I find that the level general of the league has augmented",
-      "quote": "Je trouve que le niveau général de la ligue a augmenté. Après il y a certains c'est pas forcément c'est pas forcément la question mais le Jazz par exemple qui était qui avait un très mauvais bilan en début de saison mais qui était pas aussi mauvais que ça au final qui avait eu une série de matchs difficiles mais qui était meilleur que ce que leur bilan disait. Les Clippers aussi c'est pareil. Je trouve que le niveau général de la ligue a augmenté.",
-      "verbatim_original_language": "Je trouve que le niveau général de la ligue a augmenté. Après il y a certains c'est pas forcément c'est pas forcément la question mais le Jazz par exemple qui était qui avait un très mauvais bilan en début de saison mais qui était pas aussi mauvais que ça au final qui avait eu une série de matchs difficiles mais qui était meilleur que ce que leur bilan disait. Les Clippers aussi c'est pareil. Je trouve que le niveau général de la ligue a augmenté.",
-      "start_seconds": 1102,
-      "end_seconds": 1135,
+      "timestamp": "18:38",
+      "summary_phrase": "Victor Wembanyama on the general level of the NBA",
+      "names_mentioned": [],
+      "excerpt": "I find that the general level of the league has increased",
+      "quote": "I find that the general level of the league has increased. I think the defense of Boston, for example, I've never seen it so strong. After there are certain, it's not necessarily, it's not necessarily the question, but the Jazz for example, who had a very bad bilan in the beginning of the season but who were not as bad as that, in the end who had a series of difficult matches but who were better than what their bilan said. The Clippers also, it's the same. I find that the general level of the league has increased.",
+      "start_seconds": 1118,
+      "end_seconds": 1156,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "Victor Wembanyama on the state of the NBA: I find that the general level of the league has increased. Even teams with bad records are better than they look.",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Victor Wembanyama on the NBA: I find that the general level of the league has increased. I have never seen a defense as strong as Boston's.",
       "team": "San Antonio Spurs",
       "structured": {
         "speaker_role": "player",
         "subjects": [],
         "teams": [
           "SAS",
+          "BOS",
           "UTA",
           "LAC"
         ],
         "topics": [],
-        "context": "Victor Wembanyama shares his opinion that the overall level of competition in the NBA has increased.",
+        "context": "Victor Wembanyama shares his observation that the general level of competition in the NBA has increased significantly.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "yPHDDHD9e58",
+        "rank": 10
       }
     }
   ],
@@ -537,7 +710,7 @@
   "channel_team": "San Antonio Spurs",
   "published": "2027-01-02T05:43:25Z",
   "duration_seconds": 1192,
-  "processed_at": "2027-01-02T06:32:06Z",
+  "processed_at": "2027-01-02T06:33:50Z",
   "run_id": "2027-01-02-overnight",
   "is_one_off": false
 }
